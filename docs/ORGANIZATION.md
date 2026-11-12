@@ -260,12 +260,13 @@ example `districts/2022/house/182.toml`.
 This sheet has no Philly equivalent yet. Philly's councilmanic districts
 would fit the same shape.
 
-- **Population needs care.** The examples come from PA Housing Votes'
-  district build, which splits each municipality's population by land area.
-  That's fine in townships but wrong inside Philadelphia and other cities
-  that span several districts.
-- **The real sheet should take population from census blocks or tracts.**
-  The examples omit population, and see `examples/README.md` for details.
+- **Population needs care.** Split municipal figures among districts by
+  census-block population, never by land area. Inside cities, land area is
+  badly wrong: PA Housing Votes' first build put Philadelphia's House
+  districts between 18k and 168k people.
+  - Its build now splits by 2020 blocks, and the examples use it.
+  - A sanity check is cheap. Districts are drawn to near-equal population,
+    so any House district far from about 64k means a bug.
 
 ### Later
 

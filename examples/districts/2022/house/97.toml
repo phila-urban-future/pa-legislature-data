@@ -1,19 +1,22 @@
 chamber = "house"
 district = "97"
-facts_source = "ACS 2023 5-year, census tracts weighted into the district. Built 2026-05-18 by PA Housing Votes build_districts.py."
+facts_source = "Population: ACS 2023 5-year by municipality, split among districts by 2020 Census block population. Income, home value and cost burden: ACS 2023 5-year by census tract. Permits: Census Building Permits Survey, except Philadelphia (L&I) and Pittsburgh (PLI) permits placed by address. Population change: Census estimates, municipality level, so every district inside one city shows that city's rate. Built 2026-11-12 by PA Housing Votes build_districts.py."
 land_area_sq_mi = 106.6
 map = "2022"
-shares_note = "population_share values split each municipality's population by land area, so they are approximate where a municipality spans districts."
+population = 65988
 
 [facts]
 median_home_value = 305079
 median_household_income = 96206
 owner_burdened_pct = 19.0
+permits_5yr_total = 1225
+permits_per_1k_per_year = 3.7
+pop_change_2020_to_2024_pct = 3.2
 rent_burdened_pct = 46.0
 
 [municipal_class_shares]
-first_class_township = 0.1779
-second_class_township = 0.8221
+first_class_township = 0.1086
+second_class_township = 0.8914
 
 [[overlapping_districts]]
 chamber = "senate"
@@ -34,25 +37,25 @@ population_share = 1.0
 
 [[top_municipalities]]
 class = "second_class_township"
-name = "Manor"
-population_share = 0.2569
-
-[[top_municipalities]]
-class = "second_class_township"
 name = "East Lampeter"
-population_share = 0.2239
+population_share = 0.2684
 
 [[top_municipalities]]
 class = "second_class_township"
 name = "West Lampeter"
-population_share = 0.2194
+population_share = 0.263
+
+[[top_municipalities]]
+class = "second_class_township"
+name = "Manor"
+population_share = 0.2137
 
 [[top_municipalities]]
 class = "first_class_township"
 name = "Manheim"
-population_share = 0.1779
+population_share = 0.1086
 
 [[top_municipalities]]
 class = "second_class_township"
 name = "Pequea"
-population_share = 0.0727
+population_share = 0.0871

@@ -1,20 +1,23 @@
 chamber = "house"
 district = "106"
-facts_source = "ACS 2023 5-year, census tracts weighted into the district. Built 2026-05-18 by PA Housing Votes build_districts.py."
+facts_source = "Population: ACS 2023 5-year by municipality, split among districts by 2020 Census block population. Income, home value and cost burden: ACS 2023 5-year by census tract. Permits: Census Building Permits Survey, except Philadelphia (L&I) and Pittsburgh (PLI) permits placed by address. Population change: Census estimates, municipality level, so every district inside one city shows that city's rate. Built 2026-11-12 by PA Housing Votes build_districts.py."
 land_area_sq_mi = 130.9
 map = "2022"
-shares_note = "population_share values split each municipality's population by land area, so they are approximate where a municipality spans districts."
+population = 66785
 
 [facts]
 median_home_value = 284371
 median_household_income = 89776
 owner_burdened_pct = 18.8
+permits_5yr_total = 605
+permits_per_1k_per_year = 1.8
+pop_change_2020_to_2024_pct = 2.0
 rent_burdened_pct = 41.3
 
 [municipal_class_shares]
-borough = 0.2232
-first_class_township = 0.0914
-second_class_township = 0.6854
+borough = 0.2242
+first_class_township = 0.0877
+second_class_township = 0.6882
 
 [[overlapping_districts]]
 chamber = "senate"
@@ -30,24 +33,24 @@ population_share = 1.0
 [[top_municipalities]]
 class = "second_class_township"
 name = "Derry"
-population_share = 0.3707
+population_share = 0.3722
 
 [[top_municipalities]]
 class = "borough"
 name = "Middletown"
-population_share = 0.1427
+population_share = 0.1433
 
 [[top_municipalities]]
 class = "second_class_township"
 name = "South Hanover"
-population_share = 0.1078
-
-[[top_municipalities]]
-class = "first_class_township"
-name = "Lower Swatara"
-population_share = 0.0914
+population_share = 0.1082
 
 [[top_municipalities]]
 class = "second_class_township"
 name = "East Hanover"
-population_share = 0.0895
+population_share = 0.0899
+
+[[top_municipalities]]
+class = "first_class_township"
+name = "Lower Swatara"
+population_share = 0.0877

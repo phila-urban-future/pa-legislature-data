@@ -1,19 +1,22 @@
 chamber = "house"
 district = "163"
-facts_source = "ACS 2023 5-year, census tracts weighted into the district. Built 2026-05-18 by PA Housing Votes build_districts.py."
+facts_source = "Population: ACS 2023 5-year by municipality, split among districts by 2020 Census block population. Income, home value and cost burden: ACS 2023 5-year by census tract. Permits: Census Building Permits Survey, except Philadelphia (L&I) and Pittsburgh (PLI) permits placed by address. Population change: Census estimates, municipality level, so every district inside one city shows that city's rate. Built 2026-11-12 by PA Housing Votes build_districts.py."
 land_area_sq_mi = 7.3
 map = "2022"
-shares_note = "population_share values split each municipality's population by land area, so they are approximate where a municipality spans districts."
+population = 63289
 
 [facts]
 median_home_value = 217626
 median_household_income = 79851
 owner_burdened_pct = 27.9
+permits_5yr_total = 12
+permits_per_1k_per_year = 0.0
+pop_change_2020_to_2024_pct = 0.4
 rent_burdened_pct = 45.7
 
 [municipal_class_shares]
-borough = 0.2684
-first_class_township = 0.7316
+borough = 0.3145
+first_class_township = 0.6855
 
 [[overlapping_districts]]
 chamber = "senate"
@@ -35,24 +38,24 @@ population_share = 1.0
 [[top_municipalities]]
 class = "first_class_township"
 name = "Upper Darby"
-population_share = 0.682
+population_share = 0.5933
 
 [[top_municipalities]]
 class = "borough"
 name = "Collingdale"
-population_share = 0.1195
+population_share = 0.14
 
 [[top_municipalities]]
 class = "borough"
 name = "Clifton Heights"
-population_share = 0.092
-
-[[top_municipalities]]
-class = "borough"
-name = "Aldan"
-population_share = 0.0569
+population_share = 0.1078
 
 [[top_municipalities]]
 class = "first_class_township"
 name = "Darby"
-population_share = 0.0496
+population_share = 0.0922
+
+[[top_municipalities]]
+class = "borough"
+name = "Aldan"
+population_share = 0.0667

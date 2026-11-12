@@ -1,21 +1,24 @@
 chamber = "house"
 district = "39"
-facts_source = "ACS 2023 5-year, census tracts weighted into the district. Built 2026-05-18 by PA Housing Votes build_districts.py."
+facts_source = "Population: ACS 2023 5-year by municipality, split among districts by 2020 Census block population. Income, home value and cost burden: ACS 2023 5-year by census tract. Permits: Census Building Permits Survey, except Philadelphia (L&I) and Pittsburgh (PLI) permits placed by address. Population change: Census estimates, municipality level, so every district inside one city shows that city's rate. Built 2026-11-12 by PA Housing Votes build_districts.py."
 land_area_sq_mi = 93.8
 map = "2022"
-shares_note = "population_share values split each municipality's population by land area, so they are approximate where a municipality spans districts."
+population = 65330
 
 [facts]
 median_home_value = 210318
 median_household_income = 90751
 owner_burdened_pct = 14.3
+permits_5yr_total = 690
+permits_per_1k_per_year = 2.1
+pop_change_2020_to_2024_pct = -1.5
 rent_burdened_pct = 39.0
 
 [municipal_class_shares]
-borough = 0.3799
-first_class_township = 0.1943
-second_class_township = 0.3633
-third_class_city = 0.0625
+borough = 0.3827
+first_class_township = 0.1958
+second_class_township = 0.3586
+third_class_city = 0.063
 
 [[overlapping_districts]]
 chamber = "senate"
@@ -38,34 +41,34 @@ share_of_senate_district = 0.0157
 [[top_counties]]
 geoid = "42003"
 name = "Allegheny"
-population_share = 0.7902
+population_share = 0.7961
 
 [[top_counties]]
 geoid = "42125"
 name = "Washington"
-population_share = 0.2098
+population_share = 0.2039
 
 [[top_municipalities]]
 class = "second_class_township"
 name = "South Park"
-population_share = 0.208
+population_share = 0.2095
 
 [[top_municipalities]]
 class = "first_class_township"
 name = "Elizabeth"
-population_share = 0.1943
+population_share = 0.1958
 
 [[top_municipalities]]
 class = "borough"
 name = "Jefferson Hills"
-population_share = 0.1871
+population_share = 0.1885
 
 [[top_municipalities]]
 class = "borough"
 name = "Pleasant Hills"
-population_share = 0.1279
+population_share = 0.1289
 
 [[top_municipalities]]
 class = "second_class_township"
 name = "Union"
-population_share = 0.0819
+population_share = 0.0826

@@ -1,14 +1,17 @@
 chamber = "house"
 district = "71"
-facts_source = "ACS 2023 5-year, census tracts weighted into the district. Built 2026-05-18 by PA Housing Votes build_districts.py."
+facts_source = "Population: ACS 2023 5-year by municipality, split among districts by 2020 Census block population. Income, home value and cost burden: ACS 2023 5-year by census tract. Permits: Census Building Permits Survey, except Philadelphia (L&I) and Pittsburgh (PLI) permits placed by address. Population change: Census estimates, municipality level, so every district inside one city shows that city's rate. Built 2026-11-12 by PA Housing Votes build_districts.py."
 land_area_sq_mi = 425.6
 map = "2022"
-shares_note = "population_share values split each municipality's population by land area, so they are approximate where a municipality spans districts."
+population = 62433
 
 [facts]
 median_home_value = 141715
 median_household_income = 64231
 owner_burdened_pct = 14.0
+permits_5yr_total = 237
+permits_per_1k_per_year = 0.8
+pop_change_2020_to_2024_pct = -2.3
 rent_burdened_pct = 39.9
 
 [municipal_class_shares]
@@ -31,17 +34,17 @@ share_of_senate_district = 0.024
 [[top_counties]]
 geoid = "42021"
 name = "Cambria"
-population_share = 0.8651
+population_share = 0.8652
 
 [[top_counties]]
 geoid = "42111"
 name = "Somerset"
-population_share = 0.1349
+population_share = 0.1348
 
 [[top_municipalities]]
 class = "second_class_township"
 name = "Richland"
-population_share = 0.1942
+population_share = 0.1944
 
 [[top_municipalities]]
 class = "second_class_township"

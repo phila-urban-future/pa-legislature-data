@@ -1,19 +1,22 @@
 chamber = "house"
 district = "183"
-facts_source = "ACS 2023 5-year, census tracts weighted into the district. Built 2026-05-18 by PA Housing Votes build_districts.py."
+facts_source = "Population: ACS 2023 5-year by municipality, split among districts by 2020 Census block population. Income, home value and cost burden: ACS 2023 5-year by census tract. Permits: Census Building Permits Survey, except Philadelphia (L&I) and Pittsburgh (PLI) permits placed by address. Population change: Census estimates, municipality level, so every district inside one city shows that city's rate. Built 2026-11-12 by PA Housing Votes build_districts.py."
 land_area_sq_mi = 121.9
 map = "2022"
-shares_note = "population_share values split each municipality's population by land area, so they are approximate where a municipality spans districts."
+population = 65984
 
 [facts]
 median_home_value = 281325
 median_household_income = 95180
 owner_burdened_pct = 20.9
+permits_5yr_total = 938
+permits_per_1k_per_year = 2.8
+pop_change_2020_to_2024_pct = 2.4
 rent_burdened_pct = 45.3
 
 [municipal_class_shares]
-borough = 0.3378
-second_class_township = 0.6622
+borough = 0.3398
+second_class_township = 0.6602
 
 [[overlapping_districts]]
 chamber = "senate"
@@ -30,34 +33,34 @@ share_of_senate_district = 0.0793
 [[top_counties]]
 geoid = "42095"
 name = "Northampton"
-population_share = 0.666
+population_share = 0.6641
 
 [[top_counties]]
 geoid = "42077"
 name = "Lehigh"
-population_share = 0.334
+population_share = 0.3359
 
 [[top_municipalities]]
 class = "second_class_township"
 name = "North Whitehall"
-population_share = 0.2366
+population_share = 0.238
 
 [[top_municipalities]]
 class = "second_class_township"
 name = "Lehigh"
-population_share = 0.1619
+population_share = 0.1629
 
 [[top_municipalities]]
 class = "borough"
 name = "Northampton"
-population_share = 0.1562
+population_share = 0.1571
 
 [[top_municipalities]]
 class = "second_class_township"
 name = "Allen"
-population_share = 0.082
+population_share = 0.0825
 
 [[top_municipalities]]
 class = "second_class_township"
 name = "East Allen"
-population_share = 0.0771
+population_share = 0.0776

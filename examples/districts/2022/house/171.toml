@@ -1,19 +1,22 @@
 chamber = "house"
 district = "171"
-facts_source = "ACS 2023 5-year, census tracts weighted into the district. Built 2026-05-18 by PA Housing Votes build_districts.py."
+facts_source = "Population: ACS 2023 5-year by municipality, split among districts by 2020 Census block population. Income, home value and cost burden: ACS 2023 5-year by census tract. Permits: Census Building Permits Survey, except Philadelphia (L&I) and Pittsburgh (PLI) permits placed by address. Population change: Census estimates, municipality level, so every district inside one city shows that city's rate. Built 2026-11-12 by PA Housing Votes build_districts.py."
 land_area_sq_mi = 657.3
 map = "2022"
-shares_note = "population_share values split each municipality's population by land area, so they are approximate where a municipality spans districts."
+population = 65573
 
 [facts]
 median_home_value = 196894
 median_household_income = 66206
 owner_burdened_pct = 20.4
+permits_5yr_total = 820
+permits_per_1k_per_year = 2.5
+pop_change_2020_to_2024_pct = 0.3
 rent_burdened_pct = 35.8
 
 [municipal_class_shares]
-borough = 0.2777
-second_class_township = 0.7223
+borough = 0.278
+second_class_township = 0.722
 
 [[overlapping_districts]]
 chamber = "senate"
@@ -30,32 +33,32 @@ share_of_senate_district = 0.0595
 [[top_counties]]
 geoid = "42087"
 name = "Mifflin"
-population_share = 0.5201
+population_share = 0.5207
 
 [[top_counties]]
 geoid = "42027"
 name = "Centre"
-population_share = 0.4799
+population_share = 0.4793
 
 [[top_municipalities]]
 class = "borough"
 name = "Lewistown"
-population_share = 0.1296
+population_share = 0.1297
 
 [[top_municipalities]]
 class = "second_class_township"
 name = "Spring"
-population_share = 0.1215
+population_share = 0.1217
 
 [[top_municipalities]]
 class = "borough"
 name = "Bellefonte"
-population_share = 0.0917
+population_share = 0.0918
 
 [[top_municipalities]]
 class = "second_class_township"
 name = "Walker"
-population_share = 0.0707
+population_share = 0.0708
 
 [[top_municipalities]]
 class = "second_class_township"

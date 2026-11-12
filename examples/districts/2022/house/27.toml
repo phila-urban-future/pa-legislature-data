@@ -1,20 +1,23 @@
 chamber = "house"
 district = "27"
-facts_source = "ACS 2023 5-year, census tracts weighted into the district. Built 2026-05-18 by PA Housing Votes build_districts.py."
+facts_source = "Population: ACS 2023 5-year by municipality, split among districts by 2020 Census block population. Income, home value and cost burden: ACS 2023 5-year by census tract. Permits: Census Building Permits Survey, except Philadelphia (L&I) and Pittsburgh (PLI) permits placed by address. Population change: Census estimates, municipality level, so every district inside one city shows that city's rate. Built 2026-11-12 by PA Housing Votes build_districts.py."
 land_area_sq_mi = 16.5
 map = "2022"
-shares_note = "population_share values split each municipality's population by land area, so they are approximate where a municipality spans districts."
+population = 61275
 
 [facts]
 median_home_value = 180709
 median_household_income = 76815
 owner_burdened_pct = 16.1
+permits_5yr_total = 813
+permits_per_1k_per_year = 2.7
+pop_change_2020_to_2024_pct = -1.4
 rent_burdened_pct = 34.3
 
 [municipal_class_shares]
-borough = 0.2188
-first_class_township = 0.2327
-second_class_city = 0.5485
+borough = 0.2665
+first_class_township = 0.2835
+second_class_city = 0.45
 
 [[overlapping_districts]]
 chamber = "senate"
@@ -36,24 +39,24 @@ population_share = 1.0
 [[top_municipalities]]
 class = "second_class_city"
 name = "Pittsburgh"
-population_share = 0.5485
+population_share = 0.45
 
 [[top_municipalities]]
 class = "first_class_township"
 name = "Scott"
-population_share = 0.2327
+population_share = 0.2835
 
 [[top_municipalities]]
 class = "borough"
 name = "Crafton"
-population_share = 0.0803
+population_share = 0.0978
 
 [[top_municipalities]]
 class = "borough"
 name = "Green Tree"
-population_share = 0.0651
+population_share = 0.0792
 
 [[top_municipalities]]
 class = "borough"
 name = "Ingram"
-population_share = 0.0447
+population_share = 0.0544

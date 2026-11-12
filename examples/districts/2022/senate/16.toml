@@ -1,21 +1,24 @@
 chamber = "senate"
 district = "16"
-facts_source = "ACS 2023 5-year, census tracts weighted into the district. Built 2026-05-18 by PA Housing Votes build_districts.py."
+facts_source = "Population: ACS 2023 5-year by municipality, split among districts by 2020 Census block population. Income, home value and cost burden: ACS 2023 5-year by census tract. Permits: Census Building Permits Survey, except Philadelphia (L&I) and Pittsburgh (PLI) permits placed by address. Population change: Census estimates, municipality level, so every district inside one city shows that city's rate. Built 2026-11-12 by PA Housing Votes build_districts.py."
 land_area_sq_mi = 548.6
 map = "2022"
-shares_note = "population_share values split each municipality's population by land area, so they are approximate where a municipality spans districts."
+population = 266071
 
 [facts]
 median_home_value = 367751
 median_household_income = 110666
 owner_burdened_pct = 19.7
+permits_5yr_total = 3901
+permits_per_1k_per_year = 2.9
+pop_change_2020_to_2024_pct = 3.3
 rent_burdened_pct = 40.8
 
 [municipal_class_shares]
-borough = 0.1628
-first_class_township = 0.1769
-second_class_township = 0.6285
-third_class_city = 0.0318
+borough = 0.1649
+first_class_township = 0.1591
+second_class_township = 0.6365
+third_class_city = 0.0395
 
 [[overlapping_districts]]
 chamber = "house"
@@ -62,34 +65,34 @@ share_of_senate_district = 0.0007
 [[top_counties]]
 geoid = "42077"
 name = "Lehigh"
-population_share = 0.6005
+population_share = 0.5954
 
 [[top_counties]]
 geoid = "42017"
 name = "Bucks"
-population_share = 0.3995
+population_share = 0.4046
 
 [[top_municipalities]]
 class = "first_class_township"
 name = "Lower Macungie"
-population_share = 0.1205
+population_share = 0.122
 
 [[top_municipalities]]
 class = "second_class_township"
 name = "Upper Macungie"
-population_share = 0.1006
+population_share = 0.1019
 
 [[top_municipalities]]
 class = "second_class_township"
 name = "Upper Saucon"
-population_share = 0.0637
+population_share = 0.0645
 
 [[top_municipalities]]
 class = "second_class_township"
 name = "Hilltown"
-population_share = 0.0616
+population_share = 0.0624
 
 [[top_municipalities]]
 class = "second_class_township"
 name = "North Whitehall"
-population_share = 0.0583
+population_share = 0.059

@@ -1,19 +1,22 @@
 chamber = "house"
 district = "5"
-facts_source = "ACS 2023 5-year, census tracts weighted into the district. Built 2026-05-18 by PA Housing Votes build_districts.py."
+facts_source = "Population: ACS 2023 5-year by municipality, split among districts by 2020 Census block population. Income, home value and cost burden: ACS 2023 5-year by census tract. Permits: Census Building Permits Survey, except Philadelphia (L&I) and Pittsburgh (PLI) permits placed by address. Population change: Census estimates, municipality level, so every district inside one city shows that city's rate. Built 2026-11-12 by PA Housing Votes build_districts.py."
 land_area_sq_mi = 247.0
 map = "2022"
-shares_note = "population_share values split each municipality's population by land area, so they are approximate where a municipality spans districts."
+population = 65194
 
 [facts]
 median_home_value = 280850
 median_household_income = 96148
 owner_burdened_pct = 20.9
+permits_5yr_total = 823
+permits_per_1k_per_year = 2.5
+pop_change_2020_to_2024_pct = 4.0
 rent_burdened_pct = 36.9
 
 [municipal_class_shares]
-borough = 0.1928
-second_class_township = 0.8072
+borough = 0.1908
+second_class_township = 0.8092
 
 [[overlapping_districts]]
 chamber = "senate"
@@ -35,24 +38,24 @@ population_share = 1.0
 [[top_municipalities]]
 class = "second_class_township"
 name = "South Heidelberg"
-population_share = 0.1195
+population_share = 0.1183
 
 [[top_municipalities]]
 class = "second_class_township"
 name = "Bern"
-population_share = 0.1039
+population_share = 0.1028
 
 [[top_municipalities]]
 class = "second_class_township"
 name = "Lower Heidelberg"
-population_share = 0.0987
+population_share = 0.0977
 
 [[top_municipalities]]
 class = "second_class_township"
 name = "Spring"
-population_share = 0.0854
+population_share = 0.0946
 
 [[top_municipalities]]
 class = "second_class_township"
 name = "Centre"
-population_share = 0.0642
+population_share = 0.0635

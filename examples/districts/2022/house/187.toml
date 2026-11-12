@@ -1,20 +1,23 @@
 chamber = "house"
 district = "187"
-facts_source = "ACS 2023 5-year, census tracts weighted into the district. Built 2026-05-18 by PA Housing Votes build_districts.py."
+facts_source = "Population: ACS 2023 5-year by municipality, split among districts by 2020 Census block population. Income, home value and cost burden: ACS 2023 5-year by census tract. Permits: Census Building Permits Survey, except Philadelphia (L&I) and Pittsburgh (PLI) permits placed by address. Population change: Census estimates, municipality level, so every district inside one city shows that city's rate. Built 2026-11-12 by PA Housing Votes build_districts.py."
 land_area_sq_mi = 153.4
 map = "2022"
-shares_note = "population_share values split each municipality's population by land area, so they are approximate where a municipality spans districts."
+population = 66562
 
 [facts]
 median_home_value = 352583
 median_household_income = 112608
 owner_burdened_pct = 18.3
+permits_5yr_total = 987
+permits_per_1k_per_year = 3.0
+pop_change_2020_to_2024_pct = 3.6
 rent_burdened_pct = 35.0
 
 [municipal_class_shares]
-borough = 0.0823
-first_class_township = 0.4578
-second_class_township = 0.4599
+borough = 0.0876
+first_class_township = 0.4877
+second_class_township = 0.4247
 
 [[overlapping_districts]]
 chamber = "senate"
@@ -30,24 +33,24 @@ population_share = 1.0
 [[top_municipalities]]
 class = "first_class_township"
 name = "Lower Macungie"
-population_share = 0.4578
+population_share = 0.4877
 
 [[top_municipalities]]
 class = "second_class_township"
 name = "Upper Macungie"
-population_share = 0.1902
+population_share = 0.1374
 
 [[top_municipalities]]
 class = "second_class_township"
 name = "Washington"
-population_share = 0.0925
+population_share = 0.0985
 
 [[top_municipalities]]
 class = "second_class_township"
 name = "Weisenberg"
-population_share = 0.0702
+population_share = 0.0748
 
 [[top_municipalities]]
 class = "second_class_township"
 name = "Lynn"
-population_share = 0.0599
+population_share = 0.0638

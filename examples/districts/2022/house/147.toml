@@ -1,19 +1,22 @@
 chamber = "house"
 district = "147"
-facts_source = "ACS 2023 5-year, census tracts weighted into the district. Built 2026-05-18 by PA Housing Votes build_districts.py."
+facts_source = "Population: ACS 2023 5-year by municipality, split among districts by 2020 Census block population. Income, home value and cost burden: ACS 2023 5-year by census tract. Permits: Census Building Permits Survey, except Philadelphia (L&I) and Pittsburgh (PLI) permits placed by address. Population change: Census estimates, municipality level, so every district inside one city shows that city's rate. Built 2026-11-12 by PA Housing Votes build_districts.py."
 land_area_sq_mi = 94.6
 map = "2022"
-shares_note = "population_share values split each municipality's population by land area, so they are approximate where a municipality spans districts."
+population = 66343
 
 [facts]
 median_home_value = 411031
 median_household_income = 133191
 owner_burdened_pct = 15.8
+permits_5yr_total = 1049
+permits_per_1k_per_year = 3.2
+pop_change_2020_to_2024_pct = 4.0
 rent_burdened_pct = 39.4
 
 [municipal_class_shares]
-first_class_township = 0.0869
-second_class_township = 0.9131
+first_class_township = 0.0897
+second_class_township = 0.9103
 
 [[overlapping_districts]]
 chamber = "senate"
@@ -35,24 +38,24 @@ population_share = 1.0
 [[top_municipalities]]
 class = "second_class_township"
 name = "Lower Salford"
-population_share = 0.2334
+population_share = 0.2412
 
 [[top_municipalities]]
 class = "second_class_township"
 name = "New Hanover"
-population_share = 0.1937
-
-[[top_municipalities]]
-class = "second_class_township"
-name = "Franconia"
-population_share = 0.1587
+population_share = 0.2001
 
 [[top_municipalities]]
 class = "second_class_township"
 name = "Douglass"
-population_share = 0.1557
+population_share = 0.1608
+
+[[top_municipalities]]
+class = "second_class_township"
+name = "Franconia"
+population_share = 0.131
 
 [[top_municipalities]]
 class = "first_class_township"
 name = "Upper Pottsgrove"
-population_share = 0.0869
+population_share = 0.0897

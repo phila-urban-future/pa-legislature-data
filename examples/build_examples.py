@@ -319,25 +319,28 @@ def r4(x):
 def district_records(boundaries_dir):
     """PA Housing Votes' enriched district GeoJSON -> district records + bare geometry.
 
-    Facts are attached as they were built (ACS 2023 5-year, Census permits,
-    TIGER 2024 shapes, built 2026-05-18); see the boundaries README in
+    Facts are attached as they were built: ACS 2023 5-year, Census permits,
+    TIGER 2024 shapes, rebuilt 2026-11-12. See the boundaries README in
     tfp-data for method and caveats.
 
-    Left out on purpose: population, permits and population change. The
-    source splits each municipality's population among districts by land
-    area, which is badly wrong inside big cities (Philadelphia's House
-    districts come out between 18k and 168k people; each really holds about
-    64k). Income, home value and cost-burden figures are tract-based and kept.
+    Needs the 2026-11-12 build (pa-housing-votes 6180614 or later). Earlier
+    builds split each municipality's population among districts by land
+    area, which puts Philadelphia's House districts between 18k and 168k
+    people. This script refuses such a file instead of publishing it.
     """
     for chamber in ("house", "senate"):
         gj = json.loads((Path(boundaries_dir) / f"pa_{chamber}_districts.geojson").read_text())
         geo = {"type": "FeatureCollection", "features": []}
+        pops = [f["properties"]["population"] for f in gj["features"]]
+        if max(pops) > 1.25 * min(pops):
+            raise SystemExit(f"{chamber} district populations run {min(pops)}-{max(pops)}; "
+                             "this looks like the old land-area build. Use 6180614 or later.")
         for f in gj["features"]:
             p = f["properties"]
             other = p.get("parentSenateDistricts") or p.get("nestedHouseDistricts") or []
             rec = {
                 "map": MAP_2022, "chamber": chamber, "district": p["district"],
-                "land_area_sq_mi": p["landAreaSqMi"],
+                "population": p["population"], "land_area_sq_mi": p["landAreaSqMi"],
                 "top_counties": [{"name": c["name"], "geoid": c["geoid"],
                                   "population_share": r4(c["populationShare"])} for c in p["topCounties"]],
                 "top_municipalities": [{"name": m["name"], "class": m["classCode"],
@@ -350,12 +353,17 @@ def district_records(boundaries_dir):
                                           for o in other],
                 "facts": {k2: r4(p[k1]) for k1, k2 in [
                     ("medianIncome", "median_household_income"), ("medianHomeValue", "median_home_value"),
-                    ("rentBurdenedPct", "rent_burdened_pct"), ("ownerBurdenedPct", "owner_burdened_pct")]
+                    ("rentBurdenedPct", "rent_burdened_pct"), ("ownerBurdenedPct", "owner_burdened_pct"),
+                    ("permitsPer1kPerYear", "permits_per_1k_per_year"), ("permits5yrTotal", "permits_5yr_total"),
+                    ("popChange2020to2024Pct", "pop_change_2020_to_2024_pct")]
                     if p.get(k1) is not None},
-                "facts_source": "ACS 2023 5-year, census tracts weighted into the district. "
-                                "Built 2026-05-18 by PA Housing Votes build_districts.py.",
-                "shares_note": "population_share values split each municipality's population by land "
-                               "area, so they are approximate where a municipality spans districts.",
+                "facts_source": "Population: ACS 2023 5-year by municipality, split among districts by "
+                                "2020 Census block population. Income, home value and cost burden: ACS "
+                                "2023 5-year by census tract. Permits: Census Building Permits Survey, "
+                                "except Philadelphia (L&I) and Pittsburgh (PLI) permits placed by address. "
+                                "Population change: Census estimates, municipality level, so every "
+                                "district inside one city shows that city's rate. Built 2026-11-12 by "
+                                "PA Housing Votes build_districts.py.",
             }
             if p.get("classShares"):
                 rec["municipal_class_shares"] = {k: r4(v) for k, v in p["classShares"].items()}

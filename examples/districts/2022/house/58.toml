@@ -1,21 +1,24 @@
 chamber = "house"
 district = "58"
-facts_source = "ACS 2023 5-year, census tracts weighted into the district. Built 2026-05-18 by PA Housing Votes build_districts.py."
+facts_source = "Population: ACS 2023 5-year by municipality, split among districts by 2020 Census block population. Income, home value and cost burden: ACS 2023 5-year by census tract. Permits: Census Building Permits Survey, except Philadelphia (L&I) and Pittsburgh (PLI) permits placed by address. Population change: Census estimates, municipality level, so every district inside one city shows that city's rate. Built 2026-11-12 by PA Housing Votes build_districts.py."
 land_area_sq_mi = 164.8
 map = "2022"
-shares_note = "population_share values split each municipality's population by land area, so they are approximate where a municipality spans districts."
+population = 63968
 
 [facts]
 median_home_value = 182448
 median_household_income = 69646
 owner_burdened_pct = 17.1
+permits_5yr_total = 392
+permits_per_1k_per_year = 1.2
+pop_change_2020_to_2024_pct = -1.4
 rent_burdened_pct = 27.8
 
 [municipal_class_shares]
-borough = 0.2365
-first_class_township = 0.3074
-second_class_township = 0.3447
-third_class_city = 0.1113
+borough = 0.2267
+first_class_township = 0.3061
+second_class_township = 0.3605
+third_class_city = 0.1067
 
 [[overlapping_districts]]
 chamber = "senate"
@@ -37,24 +40,24 @@ population_share = 1.0
 [[top_municipalities]]
 class = "first_class_township"
 name = "Rostraver"
-population_share = 0.186
-
-[[top_municipalities]]
-class = "second_class_township"
-name = "East Huntingdon"
-population_share = 0.1247
+population_share = 0.1783
 
 [[top_municipalities]]
 class = "first_class_township"
 name = "North Huntingdon"
-population_share = 0.1214
+population_share = 0.1278
+
+[[top_municipalities]]
+class = "second_class_township"
+name = "East Huntingdon"
+population_share = 0.1195
 
 [[top_municipalities]]
 class = "third_class_city"
 name = "Monessen"
-population_share = 0.1113
+population_share = 0.1067
 
 [[top_municipalities]]
 class = "second_class_township"
 name = "Sewickley"
-population_share = 0.0917
+population_share = 0.0879

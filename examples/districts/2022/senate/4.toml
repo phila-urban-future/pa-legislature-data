@@ -1,20 +1,23 @@
 chamber = "senate"
 district = "4"
-facts_source = "ACS 2023 5-year, census tracts weighted into the district. Built 2026-05-18 by PA Housing Votes build_districts.py."
+facts_source = "Population: ACS 2023 5-year by municipality, split among districts by 2020 Census block population. Income, home value and cost burden: ACS 2023 5-year by census tract. Permits: Census Building Permits Survey, except Philadelphia (L&I) and Pittsburgh (PLI) permits placed by address. Population change: Census estimates, municipality level, so every district inside one city shows that city's rate. Built 2026-11-12 by PA Housing Votes build_districts.py."
 land_area_sq_mi = 45.0
 map = "2022"
-shares_note = "population_share values split each municipality's population by land area, so they are approximate where a municipality spans districts."
+population = 266119
 
 [facts]
 median_home_value = 314192
 median_household_income = 84623
 owner_burdened_pct = 25.7
+permits_5yr_total = 1917
+permits_per_1k_per_year = 1.4
+pop_change_2020_to_2024_pct = -0.1
 rent_burdened_pct = 50.7
 
 [municipal_class_shares]
-borough = 0.0274
-first_class_city = 0.5333
-first_class_township = 0.4393
+borough = 0.0275
+first_class_city = 0.5314
+first_class_township = 0.4411
 
 [[overlapping_districts]]
 chamber = "house"
@@ -61,34 +64,34 @@ share_of_senate_district = 0.0109
 [[top_counties]]
 geoid = "42101"
 name = "Philadelphia"
-population_share = 0.5333
+population_share = 0.5314
 
 [[top_counties]]
 geoid = "42091"
 name = "Montgomery"
-population_share = 0.4667
+population_share = 0.4686
 
 [[top_municipalities]]
 class = "first_class_city"
 name = "Philadelphia"
-population_share = 0.5333
+population_share = 0.5314
 
 [[top_municipalities]]
 class = "first_class_township"
 name = "Abington"
-population_share = 0.2188
+population_share = 0.2197
 
 [[top_municipalities]]
 class = "first_class_township"
 name = "Cheltenham"
-population_share = 0.1423
+population_share = 0.1429
 
 [[top_municipalities]]
 class = "first_class_township"
 name = "Springfield"
-population_share = 0.0781
+population_share = 0.0784
 
 [[top_municipalities]]
 class = "borough"
 name = "Jenkintown"
-population_share = 0.0176
+population_share = 0.0177

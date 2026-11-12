@@ -1,20 +1,23 @@
 chamber = "senate"
 district = "42"
-facts_source = "ACS 2023 5-year, census tracts weighted into the district. Built 2026-05-18 by PA Housing Votes build_districts.py."
+facts_source = "Population: ACS 2023 5-year by municipality, split among districts by 2020 Census block population. Income, home value and cost burden: ACS 2023 5-year by census tract. Permits: Census Building Permits Survey, except Philadelphia (L&I) and Pittsburgh (PLI) permits placed by address. Population change: Census estimates, municipality level, so every district inside one city shows that city's rate. Built 2026-11-12 by PA Housing Votes build_districts.py."
 land_area_sq_mi = 56.8
 map = "2022"
-shares_note = "population_share values split each municipality's population by land area, so they are approximate where a municipality spans districts."
+population = 248217
 
 [facts]
 median_home_value = 215634
 median_household_income = 77636
 owner_burdened_pct = 16.0
+permits_5yr_total = 4087
+permits_per_1k_per_year = 3.3
+pop_change_2020_to_2024_pct = -1.1
 rent_burdened_pct = 37.2
 
 [municipal_class_shares]
-borough = 0.2119
-first_class_township = 0.2617
-second_class_city = 0.5263
+borough = 0.2286
+first_class_township = 0.2822
+second_class_city = 0.4892
 
 [[overlapping_districts]]
 chamber = "house"
@@ -72,24 +75,24 @@ population_share = 1.0
 [[top_municipalities]]
 class = "second_class_city"
 name = "Pittsburgh"
-population_share = 0.5263
+population_share = 0.4892
 
 [[top_municipalities]]
 class = "first_class_township"
 name = "Mount Lebanon"
-population_share = 0.1254
+population_share = 0.1352
 
 [[top_municipalities]]
 class = "first_class_township"
 name = "Scott"
-population_share = 0.0649
+population_share = 0.07
 
 [[top_municipalities]]
 class = "first_class_township"
 name = "Kennedy"
-population_share = 0.032
+population_share = 0.0346
 
 [[top_municipalities]]
 class = "borough"
 name = "Bellevue"
-population_share = 0.0306
+population_share = 0.033

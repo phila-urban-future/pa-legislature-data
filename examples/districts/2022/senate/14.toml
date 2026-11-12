@@ -1,21 +1,24 @@
 chamber = "senate"
 district = "14"
-facts_source = "ACS 2023 5-year, census tracts weighted into the district. Built 2026-05-18 by PA Housing Votes build_districts.py."
+facts_source = "Population: ACS 2023 5-year by municipality, split among districts by 2020 Census block population. Income, home value and cost burden: ACS 2023 5-year by census tract. Permits: Census Building Permits Survey, except Philadelphia (L&I) and Pittsburgh (PLI) permits placed by address. Population change: Census estimates, municipality level, so every district inside one city shows that city's rate. Built 2026-11-12 by PA Housing Votes build_districts.py."
 land_area_sq_mi = 183.3
 map = "2022"
-shares_note = "population_share values split each municipality's population by land area, so they are approximate where a municipality spans districts."
+population = 266410
 
 [facts]
 median_home_value = 239101
 median_household_income = 72849
 owner_burdened_pct = 23.6
+permits_5yr_total = 2031
+permits_per_1k_per_year = 1.5
+pop_change_2020_to_2024_pct = 1.7
 rent_burdened_pct = 54.6
 
 [municipal_class_shares]
-borough = 0.1703
-first_class_township = 0.1851
-second_class_township = 0.2007
-third_class_city = 0.4438
+borough = 0.1681
+first_class_township = 0.2028
+second_class_township = 0.1982
+third_class_city = 0.4309
 
 [[overlapping_districts]]
 chamber = "house"
@@ -74,34 +77,34 @@ share_of_senate_district = 0.0067
 [[top_counties]]
 geoid = "42077"
 name = "Lehigh"
-population_share = 0.7367
+population_share = 0.7401
 
 [[top_counties]]
 geoid = "42095"
 name = "Northampton"
-population_share = 0.2633
+population_share = 0.2599
 
 [[top_municipalities]]
 class = "third_class_city"
 name = "Allentown"
-population_share = 0.4438
+population_share = 0.4309
 
 [[top_municipalities]]
 class = "first_class_township"
 name = "Whitehall"
-population_share = 0.1107
+population_share = 0.1093
 
 [[top_municipalities]]
 class = "first_class_township"
 name = "Salisbury"
-population_share = 0.0517
+population_share = 0.0511
 
 [[top_municipalities]]
 class = "borough"
 name = "Emmaus"
-population_share = 0.0446
+population_share = 0.044
 
 [[top_municipalities]]
 class = "second_class_township"
 name = "Hanover"
-population_share = 0.0445
+population_share = 0.0439

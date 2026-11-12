@@ -1,20 +1,23 @@
 chamber = "senate"
 district = "8"
-facts_source = "ACS 2023 5-year, census tracts weighted into the district. Built 2026-05-18 by PA Housing Votes build_districts.py."
+facts_source = "Population: ACS 2023 5-year by municipality, split among districts by 2020 Census block population. Income, home value and cost burden: ACS 2023 5-year by census tract. Permits: Census Building Permits Survey, except Philadelphia (L&I) and Pittsburgh (PLI) permits placed by address. Population change: Census estimates, municipality level, so every district inside one city shows that city's rate. Built 2026-11-12 by PA Housing Votes build_districts.py."
 land_area_sq_mi = 24.3
 map = "2022"
-shares_note = "population_share values split each municipality's population by land area, so they are approximate where a municipality spans districts."
+population = 252753
 
 [facts]
 median_home_value = 216642
 median_household_income = 56501
 owner_burdened_pct = 28.1
+permits_5yr_total = 2658
+permits_per_1k_per_year = 2.1
+pop_change_2020_to_2024_pct = -1.1
 rent_burdened_pct = 50.3
 
 [municipal_class_shares]
-borough = 0.2794
-first_class_city = 0.6512
-first_class_township = 0.0694
+borough = 0.2095
+first_class_city = 0.7385
+first_class_township = 0.052
 
 [[overlapping_districts]]
 chamber = "house"
@@ -61,34 +64,34 @@ share_of_senate_district = 0.009
 [[top_counties]]
 geoid = "42101"
 name = "Philadelphia"
-population_share = 0.6512
+population_share = 0.7385
 
 [[top_counties]]
 geoid = "42045"
 name = "Delaware"
-population_share = 0.3488
+population_share = 0.2615
 
 [[top_municipalities]]
 class = "first_class_city"
 name = "Philadelphia"
-population_share = 0.6512
+population_share = 0.7385
 
 [[top_municipalities]]
 class = "borough"
 name = "Yeadon"
-population_share = 0.0638
+population_share = 0.0478
 
 [[top_municipalities]]
 class = "borough"
 name = "Darby"
-population_share = 0.0563
+population_share = 0.0422
 
 [[top_municipalities]]
 class = "first_class_township"
 name = "Darby"
-population_share = 0.0484
+population_share = 0.0363
 
 [[top_municipalities]]
 class = "borough"
 name = "Collingdale"
-population_share = 0.0468
+population_share = 0.0351

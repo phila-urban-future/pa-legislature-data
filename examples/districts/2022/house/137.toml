@@ -1,20 +1,23 @@
 chamber = "house"
 district = "137"
-facts_source = "ACS 2023 5-year, census tracts weighted into the district. Built 2026-05-18 by PA Housing Votes build_districts.py."
+facts_source = "Population: ACS 2023 5-year by municipality, split among districts by 2020 Census block population. Income, home value and cost burden: ACS 2023 5-year by census tract. Permits: Census Building Permits Survey, except Philadelphia (L&I) and Pittsburgh (PLI) permits placed by address. Population change: Census estimates, municipality level, so every district inside one city shows that city's rate. Built 2026-11-12 by PA Housing Votes build_districts.py."
 land_area_sq_mi = 46.9
 map = "2022"
-shares_note = "population_share values split each municipality's population by land area, so they are approximate where a municipality spans districts."
+population = 66315
 
 [facts]
 median_home_value = 339450
 median_household_income = 109829
 owner_burdened_pct = 18.5
+permits_5yr_total = 1035
+permits_per_1k_per_year = 3.1
+pop_change_2020_to_2024_pct = 2.9
 rent_burdened_pct = 42.5
 
 [municipal_class_shares]
-borough = 0.1079
-first_class_township = 0.3771
-second_class_township = 0.515
+borough = 0.1123
+first_class_township = 0.3922
+second_class_township = 0.4955
 
 [[overlapping_districts]]
 chamber = "senate"
@@ -36,24 +39,24 @@ population_share = 1.0
 [[top_municipalities]]
 class = "first_class_township"
 name = "Bethlehem"
-population_share = 0.3771
+population_share = 0.3922
 
 [[top_municipalities]]
 class = "second_class_township"
 name = "Palmer"
-population_share = 0.2621
+population_share = 0.234
 
 [[top_municipalities]]
 class = "second_class_township"
 name = "Upper Nazareth"
-population_share = 0.119
+population_share = 0.1238
 
 [[top_municipalities]]
 class = "second_class_township"
 name = "Lower Nazareth"
-population_share = 0.1017
+population_share = 0.1058
 
 [[top_municipalities]]
 class = "borough"
 name = "Nazareth"
-population_share = 0.0874
+population_share = 0.091

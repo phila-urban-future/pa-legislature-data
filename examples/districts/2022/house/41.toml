@@ -1,19 +1,22 @@
 chamber = "house"
 district = "41"
-facts_source = "ACS 2023 5-year, census tracts weighted into the district. Built 2026-05-18 by PA Housing Votes build_districts.py."
+facts_source = "Population: ACS 2023 5-year by municipality, split among districts by 2020 Census block population. Income, home value and cost burden: ACS 2023 5-year by census tract. Permits: Census Building Permits Survey, except Philadelphia (L&I) and Pittsburgh (PLI) permits placed by address. Population change: Census estimates, municipality level, so every district inside one city shows that city's rate. Built 2026-11-12 by PA Housing Votes build_districts.py."
 land_area_sq_mi = 46.2
 map = "2022"
-shares_note = "population_share values split each municipality's population by land area, so they are approximate where a municipality spans districts."
+population = 64631
 
 [facts]
 median_home_value = 276813
 median_household_income = 88345
 owner_burdened_pct = 16.7
+permits_5yr_total = 927
+permits_per_1k_per_year = 2.9
+pop_change_2020_to_2024_pct = 2.1
 rent_burdened_pct = 47.5
 
 [municipal_class_shares]
-borough = 0.2264
-second_class_township = 0.7736
+borough = 0.2046
+second_class_township = 0.7954
 
 [[overlapping_districts]]
 chamber = "senate"
@@ -35,24 +38,24 @@ population_share = 1.0
 [[top_municipalities]]
 class = "second_class_township"
 name = "East Hempfield"
-population_share = 0.4538
+population_share = 0.4101
 
 [[top_municipalities]]
 class = "second_class_township"
 name = "West Hempfield"
-population_share = 0.2931
+population_share = 0.2649
 
 [[top_municipalities]]
 class = "borough"
 name = "Columbia"
-population_share = 0.1749
-
-[[top_municipalities]]
-class = "borough"
-name = "Mountville"
-population_share = 0.0515
+population_share = 0.1581
 
 [[top_municipalities]]
 class = "second_class_township"
 name = "Manor"
-population_share = 0.0268
+population_share = 0.1204
+
+[[top_municipalities]]
+class = "borough"
+name = "Mountville"
+population_share = 0.0465

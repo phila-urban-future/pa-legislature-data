@@ -73,14 +73,16 @@ map year is part of the key. Sessions from 2023-0 on use the 2022 map.
     have.
   - One SB 121 roll call left a senator's vote blank. It's skipped, with a
     `note` on the roll call.
-- **District population is left out on purpose.** The source splits each
-  municipality's population among districts by land area. That's badly
-  wrong inside big cities: Philadelphia's House districts come out between
-  18k and 168k people, when each really holds about 64k. Permit rates and
-  population change depend on the same figure, so they're left out too.
-  Income, home value and cost-burden figures are built from census tracts
-  and are kept. The county and municipality `population_share` values are
-  approximate, which each record notes.
+- **District population is split from municipal totals.** Each
+  municipality's ACS population is divided among its districts by 2020
+  Census block population. House districts come out between 60,214 and
+  67,970 people.
+  - An earlier build split by land area, which put Philadelphia's House
+    districts between 18k and 168k. It was fixed on 2026-11-12, and
+    `build_examples.py` now refuses a file that looks like the old build.
+  - Population change exists only at the municipality level, so every
+    district inside one city shows that city's rate.
+  - `facts_source` on each record says where each figure comes from.
 - **`status` is the last action's text, without its date.** It doesn't say
   which chamber the bill is in. `outcome` follows Philly's vocabulary:
   `passed`, `died` and `pending`. A 2025-26 bill that hasn't passed is
