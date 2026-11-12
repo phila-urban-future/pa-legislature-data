@@ -1,0 +1,68 @@
+# One record per House or Senate district under one district map. The map
+# is part of the key: districts are redrawn after every census, so House
+# District 182 under the 2012 map is a different place from HD-182 under
+# the 2022 map. Members' terms join here on (map, chamber, district).
+#
+# Shapes are not in these records; they are GeoJSON in
+# district_shapes/<map>/<chamber>.geojson.
+[gitsheet]
+root = 'districts'
+path = '${{ map }}/${{ district_id }}'
+
+[gitsheet.schema]
+type = 'object'
+required = ['district_id', 'map', 'chamber', 'district']
+additionalProperties = false
+
+[gitsheet.schema.properties.district_id]
+description = 'chamber-district, e.g. "house-182".'
+type = 'string'
+pattern = '^(house|senate)-[0-9]+$'
+
+[gitsheet.schema.properties.map]
+description = 'Year the district map was first used, e.g. "2022".'
+type = 'string'
+pattern = '^(19|20)[0-9]{2}$'
+
+[gitsheet.schema.properties.chamber]
+enum = ['house', 'senate']
+
+[gitsheet.schema.properties.district]
+type = 'string'
+pattern = '^[0-9]+$'
+
+[gitsheet.schema.properties.population]
+description = "ACS 2023 5-year population, each municipality's total split among its districts by 2020 Census block population."
+type = 'integer'
+
+[gitsheet.schema.properties.land_area_sq_mi]
+type = 'number'
+
+[gitsheet.schema.properties.top_counties]
+description = 'Up to five counties by share of the district population.'
+type = 'array'
+items = { type = 'object', required = ['name'], additionalProperties = false, properties = { name = { type = 'string' }, geoid = { type = 'string' }, population_share = { type = 'number' } } }
+
+[gitsheet.schema.properties.top_municipalities]
+description = 'Up to five municipalities by share of the district population.'
+type = 'array'
+items = { type = 'object', required = ['name'], additionalProperties = false, properties = { name = { type = 'string' }, class = { type = 'string' }, population_share = { type = 'number' } } }
+
+[gitsheet.schema.properties.municipal_class_shares]
+description = 'Share of district population in each class of municipality.'
+type = 'object'
+additionalProperties = { type = 'number' }
+
+[gitsheet.schema.properties.overlapping_districts]
+description = 'Districts of the other chamber that overlap this one, with the share of each that the overlap covers.'
+type = 'array'
+items = { type = 'object', required = ['chamber', 'district'], additionalProperties = false, properties = { chamber = { enum = ['house', 'senate'] }, district = { type = 'string' }, share_of_house_district = { type = 'number' }, share_of_senate_district = { type = 'number' } } }
+
+[gitsheet.schema.properties.facts]
+description = 'Census figures for the district. facts_source says where each comes from.'
+type = 'object'
+additionalProperties = false
+properties = { median_household_income = { type = 'integer' }, median_home_value = { type = 'integer' }, rent_burdened_pct = { type = 'number' }, owner_burdened_pct = { type = 'number' }, permits_per_1k_per_year = { type = 'number' }, permits_5yr_total = { type = 'integer' }, pop_change_2020_to_2024_pct = { type = 'number' } }
+
+[gitsheet.schema.properties.facts_source]
+type = 'string'

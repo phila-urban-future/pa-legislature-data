@@ -1,0 +1,113 @@
+# One record per bill or resolution in the Pennsylvania General Assembly,
+# from palegis.us. Sponsors, printer's numbers, the action history,
+# amendments and roll calls all live inside the bill's record, so a day in
+# which a bill moves is a diff to exactly one file.
+#
+# Partitioned by the year the session began (2025 for the 2025-26 session).
+# Bill numbers restart each session; bills in a special session carry a
+# suffix ("hb1-ss1") because that session numbers its bills separately.
+[gitsheet]
+root = 'bills'
+path = '${{ session_year }}/${{ bill_id }}'
+
+[gitsheet.schema]
+type = 'object'
+required = ['bill_id', 'session_year', 'palegis_id', 'chamber', 'type', 'title', 'outcome', 'url']
+additionalProperties = false
+
+[gitsheet.schema.properties.bill_id]
+description = 'Chamber, type and number, lowercase and unpadded, as in palegis URLs: "hb2186", "sr211"; "hb1-ss1" in a special session.'
+type = 'string'
+pattern = '^(hb|sb|hr|sr)[0-9]+(-ss[0-9]+)?$'
+
+[gitsheet.schema.properties.session_year]
+description = 'Year the session began. Used to partition the tree.'
+type = 'string'
+pattern = '^(19|20)[0-9]{2}$'
+
+[gitsheet.schema.properties.special_session]
+description = 'Special session number. Absent for the regular session.'
+type = 'integer'
+minimum = 1
+
+[gitsheet.schema.properties.palegis_id]
+description = 'palegis identifier, e.g. "20250HB2186" (year, session, chamber, type, zero-padded number).'
+type = 'string'
+
+[gitsheet.schema.properties.chamber]
+description = 'Chamber of origin.'
+enum = ['house', 'senate']
+
+[gitsheet.schema.properties.type]
+enum = ['House Bill', 'Senate Bill', 'House Resolution', 'Senate Resolution']
+
+[gitsheet.schema.properties.title]
+description = "palegis short title, whitespace normalized."
+type = 'string'
+minLength = 1
+
+[gitsheet.schema.properties.status]
+description = "The last action's text, without its date."
+type = 'string'
+
+[gitsheet.schema.properties.outcome]
+description = 'passed (signed, became an Act, or a resolution adopted), vetoed, died (session ended without passing), or pending (session still open). Same vocabulary as phl-council-data, plus vetoed.'
+enum = ['passed', 'vetoed', 'died', 'pending']
+
+[gitsheet.schema.properties.act_number]
+description = 'Act number, when the bill became law.'
+type = 'integer'
+
+[gitsheet.schema.properties.url]
+type = 'string'
+format = 'uri'
+
+[gitsheet.schema.properties.cosponsorship_memo_url]
+type = 'string'
+format = 'uri'
+
+[gitsheet.schema.properties.cosponsorship_memo_title]
+type = 'string'
+
+[gitsheet.schema.properties.prime_sponsor]
+description = 'member_id of the first-listed sponsor.'
+type = 'string'
+
+[gitsheet.schema.properties.sponsors]
+description = 'In palegis order; seq 0 is the prime sponsor. palegis_name is the name as palegis printed it.'
+type = 'array'
+items = { type = 'object', required = ['member_id', 'role', 'seq'], additionalProperties = false, properties = { member_id = { type = 'string' }, palegis_name = { type = 'string' }, role = { enum = ['prime', 'co'] }, seq = { type = 'integer' } } }
+
+[gitsheet.schema.properties.printers_numbers]
+description = "Each printing of the bill. PA bills are re-printed under a new printer's number when amended."
+type = 'array'
+items = { type = 'object', required = ['seq', 'pn'], additionalProperties = false, properties = { seq = { type = 'integer' }, pn = { type = 'string' }, pdf_url = { type = 'string', format = 'uri' } } }
+
+[gitsheet.schema.properties.actions]
+description = 'Action history in palegis order. chamber is governor for executive actions. body is the committee, when there is one; tally is the vote count palegis prints with the action; full_action is the original text.'
+type = 'array'
+items = { type = 'object', required = ['seq', 'action', 'full_action'], additionalProperties = false, properties = { seq = { type = 'integer' }, date = { type = 'string', format = 'date' }, chamber = { enum = ['house', 'senate', 'governor'] }, body = { type = 'string' }, action = { type = 'string' }, pn = { type = 'string' }, tally = { type = 'string' }, full_action = { type = 'string' } } }
+
+[gitsheet.schema.properties.amendments]
+type = 'array'
+items = { type = 'object', required = ['number'], additionalProperties = false, properties = { number = { type = 'string' }, chamber = { enum = ['house', 'senate'] }, date = { type = 'string', format = 'date' }, amends_pn = { type = 'string' }, url = { type = 'string', format = 'uri' } } }
+
+[gitsheet.schema.properties.roll_calls]
+description = "Floor and committee roll calls with each member's vote. votes maps member_id to Ayes/Nays/Excused/Not voting; palegis_names maps member_id to the name palegis printed. Committee roll calls are identified by palegis committee_code and roll call id (rc_number); palegis does not show their date inline."
+type = 'array'
+items = { type = 'object', required = ['chamber', 'kind', 'tally', 'url', 'votes'], additionalProperties = false, properties = { chamber = { enum = ['house', 'senate'] }, kind = { enum = ['floor', 'committee'] }, committee_code = { type = 'integer' }, rc_number = { type = 'integer' }, date = { type = 'string', format = 'date' }, motion = { type = 'string' }, tally = { type = 'string' }, url = { type = 'string', format = 'uri' }, note = { type = 'string' }, votes = { type = 'object', additionalProperties = { enum = ['Ayes', 'Nays', 'Excused', 'Not voting'] } }, palegis_names = { type = 'object', additionalProperties = { type = 'string' } } } }
+
+[gitsheet.fields.sponsors]
+sort = ['seq']
+
+[gitsheet.fields.printers_numbers]
+sort = ['seq']
+
+[gitsheet.fields.actions]
+sort = ['seq']
+
+[gitsheet.fields.amendments]
+sort = ['number']
+
+[gitsheet.fields.roll_calls]
+sort = ['url']

@@ -1,0 +1,49 @@
+# One record per legislator who appears in this record. member_id is the
+# stable key every other sheet uses. palegis prints sponsors by surname
+# ("M. MACKENZIE") and roll calls by full name, so never join on names.
+#
+# member_id is the surname, lowercased; when two legislators share a
+# surname, both get their first name appended (ward_judy, ward_kim), the
+# same rule as phl-council-data.
+[gitsheet]
+root = 'members'
+path = '${{ member_id }}'
+
+[gitsheet.schema]
+type = 'object'
+required = ['member_id', 'full_name', 'palegis_names', 'terms']
+additionalProperties = false
+
+[gitsheet.schema.properties.member_id]
+type = 'string'
+pattern = '^[a-z][a-z0-9_]*$'
+
+[gitsheet.schema.properties.full_name]
+type = 'string'
+minLength = 1
+
+[gitsheet.schema.properties.palegis_bio_id]
+description = "palegis's stable id for the person, from /members/bio/<id>."
+type = 'string'
+pattern = '^[0-9]+$'
+
+[gitsheet.schema.properties.palegis_names]
+description = 'Every display string palegis has used for this member in this record.'
+type = 'array'
+minItems = 1
+items = { type = 'string' }
+
+[gitsheet.schema.properties.terms]
+description = 'Seats held, one per chamber per session. (map, chamber, district) joins to districts/.'
+type = 'array'
+minItems = 1
+items = { type = 'object', required = ['chamber', 'session_year'], additionalProperties = false, properties = { chamber = { enum = ['house', 'senate'] }, district = { type = 'string', pattern = '^[0-9]+$' }, map = { type = 'string' }, party = { type = 'string' }, session_year = { type = 'string', pattern = '^(19|20)[0-9]{2}$' } } }
+
+[gitsheet.schema.properties.note]
+type = 'string'
+
+[gitsheet.fields.palegis_names]
+sort = true
+
+[gitsheet.fields.terms]
+sort = ['session_year', 'chamber']
