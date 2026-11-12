@@ -1,0 +1,56 @@
+chamber = "house"
+district = "91"
+district_id = "house-91"
+facts_source = "Population: ACS 2023 5-year by municipality, split among districts by 2020 Census block population. Income, home value and cost burden: ACS 2023 5-year by census tract. Permits: Census Building Permits Survey, except Philadelphia (L&I) and Pittsburgh (PLI) permits placed by address. Population change: Census estimates, municipality level, so every district inside one city shows that city's rate. Built 2026-11-12 by PA Housing Votes build_districts.py."
+land_area_sq_mi = 323.3
+map = "2022"
+population = 66896
+
+[facts]
+median_home_value = 267282
+median_household_income = 82763
+owner_burdened_pct = 23.1
+permits_5yr_total = 0
+permits_per_1k_per_year = 0
+pop_change_2020_to_2024_pct = 4.6
+rent_burdened_pct = 36.4
+
+[municipal_class_shares]
+borough = 0.335
+second_class_township = 0.665
+
+[[overlapping_districts]]
+chamber = "senate"
+district = "33"
+share_of_house_district = 1
+share_of_senate_district = 0.2509
+
+[[top_counties]]
+geoid = "42001"
+name = "Adams"
+population_share = 1
+
+[[top_municipalities]]
+class = "borough"
+name = "Gettysburg"
+population_share = 0.1185
+
+[[top_municipalities]]
+class = "second_class_township"
+name = "Conewago"
+population_share = 0.118
+
+[[top_municipalities]]
+class = "second_class_township"
+name = "Cumberland"
+population_share = 0.1055
+
+[[top_municipalities]]
+class = "second_class_township"
+name = "Straban"
+population_share = 0.073
+
+[[top_municipalities]]
+class = "borough"
+name = "Littlestown"
+population_share = 0.0719

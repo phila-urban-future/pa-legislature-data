@@ -1,0 +1,109 @@
+chamber = "senate"
+district = "44"
+district_id = "senate-44"
+facts_source = "Population: ACS 2023 5-year by municipality, split among districts by 2020 Census block population. Income, home value and cost burden: ACS 2023 5-year by census tract. Permits: Census Building Permits Survey, except Philadelphia (L&I) and Pittsburgh (PLI) permits placed by address. Population change: Census estimates, municipality level, so every district inside one city shows that city's rate. Built 2026-11-12 by PA Housing Votes build_districts.py."
+land_area_sq_mi = 357.3
+map = "2022"
+population = 268149
+
+[facts]
+median_home_value = 441694
+median_household_income = 133551
+owner_burdened_pct = 19.1
+permits_5yr_total = 5486
+permits_per_1k_per_year = 4.1
+pop_change_2020_to_2024_pct = 4.8
+rent_burdened_pct = 43.6
+
+[municipal_class_shares]
+borough = 0.154
+first_class_township = 0.0543
+second_class_township = 0.7917
+
+[[overlapping_districts]]
+chamber = "house"
+district = "26"
+share_of_house_district = 1
+share_of_senate_district = 0.3
+
+[[overlapping_districts]]
+chamber = "house"
+district = "74"
+share_of_house_district = 0.8808
+share_of_senate_district = 0.2016
+
+[[overlapping_districts]]
+chamber = "house"
+district = "155"
+share_of_house_district = 0.9649
+share_of_senate_district = 0.1683
+
+[[overlapping_districts]]
+chamber = "house"
+district = "167"
+share_of_house_district = 0.7149
+share_of_senate_district = 0.1414
+
+[[overlapping_districts]]
+chamber = "house"
+district = "150"
+share_of_house_district = 0.8478
+share_of_senate_district = 0.0926
+
+[[overlapping_districts]]
+chamber = "house"
+district = "128"
+share_of_house_district = 0.1804
+share_of_senate_district = 0.0693
+
+[[overlapping_districts]]
+chamber = "house"
+district = "157"
+share_of_house_district = 0.1611
+share_of_senate_district = 0.0245
+
+[[overlapping_districts]]
+chamber = "house"
+district = "146"
+share_of_house_district = 0.0211
+share_of_senate_district = 0.0023
+
+[[top_counties]]
+geoid = "42029"
+name = "Chester"
+population_share = 0.761
+
+[[top_counties]]
+geoid = "42091"
+name = "Montgomery"
+population_share = 0.2054
+
+[[top_counties]]
+geoid = "42011"
+name = "Berks"
+population_share = 0.0336
+
+[[top_municipalities]]
+class = "second_class_township"
+name = "Lower Providence"
+population_share = 0.0961
+
+[[top_municipalities]]
+class = "second_class_township"
+name = "Upper Providence"
+population_share = 0.091
+
+[[top_municipalities]]
+class = "second_class_township"
+name = "Uwchlan"
+population_share = 0.0717
+
+[[top_municipalities]]
+class = "borough"
+name = "Phoenixville"
+population_share = 0.0711
+
+[[top_municipalities]]
+class = "first_class_township"
+name = "Caln"
+population_share = 0.0543

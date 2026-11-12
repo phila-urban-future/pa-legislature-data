@@ -1,0 +1,63 @@
+chamber = "house"
+district = "113"
+district_id = "house-113"
+facts_source = "Population: ACS 2023 5-year by municipality, split among districts by 2020 Census block population. Income, home value and cost burden: ACS 2023 5-year by census tract. Permits: Census Building Permits Survey, except Philadelphia (L&I) and Pittsburgh (PLI) permits placed by address. Population change: Census estimates, municipality level, so every district inside one city shows that city's rate. Built 2026-11-12 by PA Housing Votes build_districts.py."
+land_area_sq_mi = 158.3
+map = "2022"
+population = 61839
+
+[facts]
+median_home_value = 163780
+median_household_income = 59168
+owner_burdened_pct = 22
+permits_5yr_total = 208
+permits_per_1k_per_year = 0.7
+pop_change_2020_to_2024_pct = -0.1
+rent_burdened_pct = 43.5
+
+[municipal_class_shares]
+borough = 0.0295
+second_class_a_city = 0.7643
+second_class_township = 0.2062
+
+[[overlapping_districts]]
+chamber = "senate"
+district = "40"
+share_of_house_district = 0.9071
+share_of_senate_district = 0.1354
+
+[[overlapping_districts]]
+chamber = "senate"
+district = "22"
+share_of_house_district = 0.0929
+share_of_senate_district = 0.052
+
+[[top_counties]]
+geoid = "42069"
+name = "Lackawanna"
+population_share = 1
+
+[[top_municipalities]]
+class = "second_class_a_city"
+name = "Scranton"
+population_share = 0.7643
+
+[[top_municipalities]]
+class = "second_class_township"
+name = "Spring Brook"
+population_share = 0.0446
+
+[[top_municipalities]]
+class = "second_class_township"
+name = "Madison"
+population_share = 0.0385
+
+[[top_municipalities]]
+class = "second_class_township"
+name = "Roaring Brook"
+population_share = 0.0375
+
+[[top_municipalities]]
+class = "second_class_township"
+name = "Covington"
+population_share = 0.0364

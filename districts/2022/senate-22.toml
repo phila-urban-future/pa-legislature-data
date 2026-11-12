@@ -1,0 +1,94 @@
+chamber = "senate"
+district = "22"
+district_id = "senate-22"
+facts_source = "Population: ACS 2023 5-year by municipality, split among districts by 2020 Census block population. Income, home value and cost burden: ACS 2023 5-year by census tract. Permits: Census Building Permits Survey, except Philadelphia (L&I) and Pittsburgh (PLI) permits placed by address. Population change: Census estimates, municipality level, so every district inside one city shows that city's rate. Built 2026-11-12 by PA Housing Votes build_districts.py."
+land_area_sq_mi = 281.9
+map = "2022"
+population = 251186
+
+[facts]
+median_home_value = 167936
+median_household_income = 63750
+owner_burdened_pct = 19.9
+permits_5yr_total = 845
+permits_per_1k_per_year = 0.7
+pop_change_2020_to_2024_pct = 0.7
+rent_burdened_pct = 42.2
+
+[municipal_class_shares]
+borough = 0.2986
+first_class_township = 0.0392
+second_class_a_city = 0.3029
+second_class_township = 0.153
+third_class_city = 0.2064
+
+[[overlapping_districts]]
+chamber = "house"
+district = "114"
+share_of_house_district = 1
+share_of_senate_district = 0.3997
+
+[[overlapping_districts]]
+chamber = "house"
+district = "118"
+share_of_house_district = 1
+share_of_senate_district = 0.3929
+
+[[overlapping_districts]]
+chamber = "house"
+district = "121"
+share_of_house_district = 0.2489
+share_of_senate_district = 0.1012
+
+[[overlapping_districts]]
+chamber = "house"
+district = "113"
+share_of_house_district = 0.0929
+share_of_senate_district = 0.052
+
+[[overlapping_districts]]
+chamber = "house"
+district = "112"
+share_of_house_district = 0.1181
+share_of_senate_district = 0.0487
+
+[[overlapping_districts]]
+chamber = "house"
+district = "120"
+share_of_house_district = 0.0173
+share_of_senate_district = 0.0054
+
+[[top_counties]]
+geoid = "42069"
+name = "Lackawanna"
+population_share = 0.624
+
+[[top_counties]]
+geoid = "42079"
+name = "Luzerne"
+population_share = 0.376
+
+[[top_municipalities]]
+class = "second_class_a_city"
+name = "Scranton"
+population_share = 0.3029
+
+[[top_municipalities]]
+class = "third_class_city"
+name = "Wilkes-Barre"
+population_share = 0.176
+
+[[top_municipalities]]
+class = "borough"
+name = "Dunmore"
+population_share = 0.0562
+
+[[top_municipalities]]
+class = "first_class_township"
+name = "Plains"
+population_share = 0.0392
+
+[[top_municipalities]]
+class = "second_class_township"
+name = "South Abington"
+population_share = 0.038

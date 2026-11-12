@@ -1,0 +1,62 @@
+chamber = "house"
+district = "158"
+district_id = "house-158"
+facts_source = "Population: ACS 2023 5-year by municipality, split among districts by 2020 Census block population. Income, home value and cost burden: ACS 2023 5-year by census tract. Permits: Census Building Permits Survey, except Philadelphia (L&I) and Pittsburgh (PLI) permits placed by address. Population change: Census estimates, municipality level, so every district inside one city shows that city's rate. Built 2026-11-12 by PA Housing Votes build_districts.py."
+land_area_sq_mi = 119.6
+map = "2022"
+population = 63958
+
+[facts]
+median_home_value = 498667
+median_household_income = 143982
+owner_burdened_pct = 19.9
+permits_5yr_total = 1343
+permits_per_1k_per_year = 4.2
+pop_change_2020_to_2024_pct = 5.6
+rent_burdened_pct = 45.3
+
+[municipal_class_shares]
+borough = 0.1154
+second_class_township = 0.8846
+
+[[overlapping_districts]]
+chamber = "senate"
+district = "19"
+share_of_house_district = 0.5257
+share_of_senate_district = 0.193
+
+[[overlapping_districts]]
+chamber = "senate"
+district = "9"
+share_of_house_district = 0.4743
+share_of_senate_district = 0.2563
+
+[[top_counties]]
+geoid = "42029"
+name = "Chester"
+population_share = 1
+
+[[top_municipalities]]
+class = "second_class_township"
+name = "West Bradford"
+population_share = 0.227
+
+[[top_municipalities]]
+class = "second_class_township"
+name = "New Garden"
+population_share = 0.1786
+
+[[top_municipalities]]
+class = "second_class_township"
+name = "Kennett"
+population_share = 0.137
+
+[[top_municipalities]]
+class = "second_class_township"
+name = "East Fallowfield"
+population_share = 0.121
+
+[[top_municipalities]]
+class = "second_class_township"
+name = "East Marlborough"
+population_share = 0.1183

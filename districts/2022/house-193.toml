@@ -1,0 +1,67 @@
+chamber = "house"
+district = "193"
+district_id = "house-193"
+facts_source = "Population: ACS 2023 5-year by municipality, split among districts by 2020 Census block population. Income, home value and cost burden: ACS 2023 5-year by census tract. Permits: Census Building Permits Survey, except Philadelphia (L&I) and Pittsburgh (PLI) permits placed by address. Population change: Census estimates, municipality level, so every district inside one city shows that city's rate. Built 2026-11-12 by PA Housing Votes build_districts.py."
+land_area_sq_mi = 357
+map = "2022"
+population = 64384
+
+[facts]
+median_home_value = 249802
+median_household_income = 79040
+owner_burdened_pct = 21.1
+permits_5yr_total = 510
+permits_per_1k_per_year = 1.6
+pop_change_2020_to_2024_pct = 3.7
+rent_burdened_pct = 41.6
+
+[municipal_class_shares]
+borough = 0.1878
+second_class_township = 0.8122
+
+[[overlapping_districts]]
+chamber = "senate"
+district = "33"
+share_of_house_district = 0.5481
+share_of_senate_district = 0.1521
+
+[[overlapping_districts]]
+chamber = "senate"
+district = "34"
+share_of_house_district = 0.4519
+share_of_senate_district = 0.1215
+
+[[top_counties]]
+geoid = "42001"
+name = "Adams"
+population_share = 0.5947
+
+[[top_counties]]
+geoid = "42041"
+name = "Cumberland"
+population_share = 0.4053
+
+[[top_municipalities]]
+class = "second_class_township"
+name = "Southampton"
+population_share = 0.1202
+
+[[top_municipalities]]
+class = "second_class_township"
+name = "Oxford"
+population_share = 0.0927
+
+[[top_municipalities]]
+class = "second_class_township"
+name = "Reading"
+population_share = 0.0906
+
+[[top_municipalities]]
+class = "second_class_township"
+name = "Dickinson"
+population_share = 0.0831
+
+[[top_municipalities]]
+class = "borough"
+name = "Shippensburg"
+population_share = 0.0675

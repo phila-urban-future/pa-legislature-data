@@ -1,0 +1,56 @@
+chamber = "house"
+district = "90"
+district_id = "house-90"
+facts_source = "Population: ACS 2023 5-year by municipality, split among districts by 2020 Census block population. Income, home value and cost burden: ACS 2023 5-year by census tract. Permits: Census Building Permits Survey, except Philadelphia (L&I) and Pittsburgh (PLI) permits placed by address. Population change: Census estimates, municipality level, so every district inside one city shows that city's rate. Built 2026-11-12 by PA Housing Votes build_districts.py."
+land_area_sq_mi = 314.6
+map = "2022"
+population = 65562
+
+[facts]
+median_home_value = 245472
+median_household_income = 79773
+owner_burdened_pct = 17.9
+permits_5yr_total = 901
+permits_per_1k_per_year = 2.7
+pop_change_2020_to_2024_pct = 1.8
+rent_burdened_pct = 37.3
+
+[municipal_class_shares]
+borough = 0.286
+second_class_township = 0.714
+
+[[overlapping_districts]]
+chamber = "senate"
+district = "33"
+share_of_house_district = 1
+share_of_senate_district = 0.2432
+
+[[top_counties]]
+geoid = "42055"
+name = "Franklin"
+population_share = 1
+
+[[top_municipalities]]
+class = "second_class_township"
+name = "Antrim"
+population_share = 0.2422
+
+[[top_municipalities]]
+class = "second_class_township"
+name = "Washington"
+population_share = 0.2297
+
+[[top_municipalities]]
+class = "borough"
+name = "Waynesboro"
+population_share = 0.1685
+
+[[top_municipalities]]
+class = "second_class_township"
+name = "Montgomery"
+population_share = 0.0878
+
+[[top_municipalities]]
+class = "second_class_township"
+name = "Quincy"
+population_share = 0.0808

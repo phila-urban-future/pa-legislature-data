@@ -1,0 +1,98 @@
+chamber = "senate"
+district = "17"
+district_id = "senate-17"
+facts_source = "Population: ACS 2023 5-year by municipality, split among districts by 2020 Census block population. Income, home value and cost burden: ACS 2023 5-year by census tract. Permits: Census Building Permits Survey, except Philadelphia (L&I) and Pittsburgh (PLI) permits placed by address. Population change: Census estimates, municipality level, so every district inside one city shows that city's rate. Built 2026-11-12 by PA Housing Votes build_districts.py."
+land_area_sq_mi = 81.8
+map = "2022"
+population = 259171
+
+[facts]
+median_home_value = 528560
+median_household_income = 133329
+owner_burdened_pct = 21.4
+permits_5yr_total = 3037
+permits_per_1k_per_year = 2.3
+pop_change_2020_to_2024_pct = 2.7
+rent_burdened_pct = 44.6
+
+[municipal_class_shares]
+borough = 0.1808
+first_class_township = 0.6329
+second_class_township = 0.1863
+
+[[overlapping_districts]]
+chamber = "house"
+district = "149"
+share_of_house_district = 1
+share_of_senate_district = 0.338
+
+[[overlapping_districts]]
+chamber = "house"
+district = "148"
+share_of_house_district = 0.5076
+share_of_senate_district = 0.1839
+
+[[overlapping_districts]]
+chamber = "house"
+district = "168"
+share_of_house_district = 0.3199
+share_of_senate_district = 0.1664
+
+[[overlapping_districts]]
+chamber = "house"
+district = "166"
+share_of_house_district = 0.7385
+share_of_senate_district = 0.12
+
+[[overlapping_districts]]
+chamber = "house"
+district = "70"
+share_of_house_district = 0.2023
+share_of_senate_district = 0.1197
+
+[[overlapping_districts]]
+chamber = "house"
+district = "54"
+share_of_house_district = 0.2744
+share_of_senate_district = 0.0435
+
+[[overlapping_districts]]
+chamber = "house"
+district = "150"
+share_of_house_district = 0.0595
+share_of_senate_district = 0.0285
+
+[[top_counties]]
+geoid = "42091"
+name = "Montgomery"
+population_share = 0.6762
+
+[[top_counties]]
+geoid = "42045"
+name = "Delaware"
+population_share = 0.3238
+
+[[top_municipalities]]
+class = "first_class_township"
+name = "Lower Merion"
+population_share = 0.2466
+
+[[top_municipalities]]
+class = "first_class_township"
+name = "Haverford"
+population_share = 0.1947
+
+[[top_municipalities]]
+class = "borough"
+name = "Norristown"
+population_share = 0.1381
+
+[[top_municipalities]]
+class = "second_class_township"
+name = "Upper Merion"
+population_share = 0.1322
+
+[[top_municipalities]]
+class = "first_class_township"
+name = "Radnor"
+population_share = 0.1291

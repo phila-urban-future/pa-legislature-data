@@ -1,0 +1,51 @@
+chamber = "house"
+district = "164"
+district_id = "house-164"
+facts_source = "Population: ACS 2023 5-year by municipality, split among districts by 2020 Census block population. Income, home value and cost burden: ACS 2023 5-year by census tract. Permits: Census Building Permits Survey, except Philadelphia (L&I) and Pittsburgh (PLI) permits placed by address. Population change: Census estimates, municipality level, so every district inside one city shows that city's rate. Built 2026-11-12 by PA Housing Votes build_districts.py."
+land_area_sq_mi = 4.6
+map = "2022"
+population = 62702
+
+[facts]
+median_home_value = 165724
+median_household_income = 62674
+owner_burdened_pct = 29.1
+permits_5yr_total = 44
+permits_per_1k_per_year = 0.1
+pop_change_2020_to_2024_pct = 0.6
+rent_burdened_pct = 54.6
+
+[municipal_class_shares]
+borough = 0.2402
+first_class_township = 0.7598
+
+[[overlapping_districts]]
+chamber = "senate"
+district = "26"
+share_of_house_district = 1
+share_of_senate_district = 0.0859
+
+[[top_counties]]
+geoid = "42045"
+name = "Delaware"
+population_share = 1
+
+[[top_municipalities]]
+class = "first_class_township"
+name = "Upper Darby"
+population_share = 0.7598
+
+[[top_municipalities]]
+class = "borough"
+name = "Lansdowne"
+population_share = 0.1765
+
+[[top_municipalities]]
+class = "borough"
+name = "East Lansdowne"
+population_share = 0.043
+
+[[top_municipalities]]
+class = "borough"
+name = "Millbourne"
+population_share = 0.0207

@@ -1,0 +1,62 @@
+chamber = "house"
+district = "116"
+district_id = "house-116"
+facts_source = "Population: ACS 2023 5-year by municipality, split among districts by 2020 Census block population. Income, home value and cost burden: ACS 2023 5-year by census tract. Permits: Census Building Permits Survey, except Philadelphia (L&I) and Pittsburgh (PLI) permits placed by address. Population change: Census estimates, municipality level, so every district inside one city shows that city's rate. Built 2026-11-12 by PA Housing Votes build_districts.py."
+land_area_sq_mi = 156.8
+map = "2022"
+population = 65152
+
+[facts]
+median_home_value = 131954
+median_household_income = 50443
+owner_burdened_pct = 25.5
+permits_5yr_total = 185
+permits_per_1k_per_year = 0.6
+pop_change_2020_to_2024_pct = 1
+rent_burdened_pct = 49.5
+
+[municipal_class_shares]
+borough = 0.2503
+second_class_township = 0.291
+third_class_city = 0.4587
+
+[[overlapping_districts]]
+chamber = "senate"
+district = "29"
+share_of_house_district = 1
+share_of_senate_district = 0.1131
+
+[[top_counties]]
+geoid = "42079"
+name = "Luzerne"
+population_share = 0.6942
+
+[[top_counties]]
+geoid = "42107"
+name = "Schuylkill"
+population_share = 0.3058
+
+[[top_municipalities]]
+class = "third_class_city"
+name = "Hazleton"
+population_share = 0.4587
+
+[[top_municipalities]]
+class = "second_class_township"
+name = "Hazle"
+population_share = 0.1563
+
+[[top_municipalities]]
+class = "borough"
+name = "West Hazleton"
+population_share = 0.0791
+
+[[top_municipalities]]
+class = "borough"
+name = "Shenandoah"
+population_share = 0.0653
+
+[[top_municipalities]]
+class = "borough"
+name = "Mahanoy City"
+population_share = 0.0541

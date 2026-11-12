@@ -1,0 +1,57 @@
+chamber = "house"
+district = "114"
+district_id = "house-114"
+facts_source = "Population: ACS 2023 5-year by municipality, split among districts by 2020 Census block population. Income, home value and cost burden: ACS 2023 5-year by census tract. Permits: Census Building Permits Survey, except Philadelphia (L&I) and Pittsburgh (PLI) permits placed by address. Population change: Census estimates, municipality level, so every district inside one city shows that city's rate. Built 2026-11-12 by PA Housing Votes build_districts.py."
+land_area_sq_mi = 112.5
+map = "2022"
+population = 62855
+
+[facts]
+median_home_value = 209849
+median_household_income = 74152
+owner_burdened_pct = 22.8
+permits_5yr_total = 278
+permits_per_1k_per_year = 0.9
+pop_change_2020_to_2024_pct = 0
+rent_burdened_pct = 47
+
+[municipal_class_shares]
+borough = 0.2016
+second_class_a_city = 0.4584
+second_class_township = 0.34
+
+[[overlapping_districts]]
+chamber = "senate"
+district = "22"
+share_of_house_district = 1
+share_of_senate_district = 0.3997
+
+[[top_counties]]
+geoid = "42069"
+name = "Lackawanna"
+population_share = 1
+
+[[top_municipalities]]
+class = "second_class_a_city"
+name = "Scranton"
+population_share = 0.4584
+
+[[top_municipalities]]
+class = "second_class_township"
+name = "South Abington"
+population_share = 0.1517
+
+[[top_municipalities]]
+class = "borough"
+name = "Dickson City"
+population_share = 0.0958
+
+[[top_municipalities]]
+class = "borough"
+name = "Clarks Summit"
+population_share = 0.0805
+
+[[top_municipalities]]
+class = "second_class_township"
+name = "Scott"
+population_share = 0.0737

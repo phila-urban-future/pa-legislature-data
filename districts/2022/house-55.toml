@@ -1,0 +1,63 @@
+chamber = "house"
+district = "55"
+district_id = "house-55"
+facts_source = "Population: ACS 2023 5-year by municipality, split among districts by 2020 Census block population. Income, home value and cost burden: ACS 2023 5-year by census tract. Permits: Census Building Permits Survey, except Philadelphia (L&I) and Pittsburgh (PLI) permits placed by address. Population change: Census estimates, municipality level, so every district inside one city shows that city's rate. Built 2026-11-12 by PA Housing Votes build_districts.py."
+land_area_sq_mi = 219.4
+map = "2022"
+population = 65650
+
+[facts]
+median_home_value = 208689
+median_household_income = 84144
+owner_burdened_pct = 15.4
+permits_5yr_total = 303
+permits_per_1k_per_year = 0.9
+pop_change_2020_to_2024_pct = -1.6
+rent_burdened_pct = 36.3
+
+[municipal_class_shares]
+borough = 0.4063
+second_class_township = 0.3189
+third_class_city = 0.2748
+
+[[overlapping_districts]]
+chamber = "senate"
+district = "41"
+share_of_house_district = 0.6159
+share_of_senate_district = 0.0645
+
+[[overlapping_districts]]
+chamber = "senate"
+district = "39"
+share_of_house_district = 0.3841
+share_of_senate_district = 0.1414
+
+[[top_counties]]
+geoid = "42129"
+name = "Westmoreland"
+population_share = 1
+
+[[top_municipalities]]
+class = "borough"
+name = "Murrysville"
+population_share = 0.3174
+
+[[top_municipalities]]
+class = "third_class_city"
+name = "New Kensington"
+population_share = 0.1839
+
+[[top_municipalities]]
+class = "second_class_township"
+name = "Washington"
+population_share = 0.1045
+
+[[top_municipalities]]
+class = "second_class_township"
+name = "Salem"
+population_share = 0.0923
+
+[[top_municipalities]]
+class = "third_class_city"
+name = "Arnold"
+population_share = 0.0722

@@ -1,0 +1,63 @@
+chamber = "house"
+district = "61"
+district_id = "house-61"
+facts_source = "Population: ACS 2023 5-year by municipality, split among districts by 2020 Census block population. Income, home value and cost burden: ACS 2023 5-year by census tract. Permits: Census Building Permits Survey, except Philadelphia (L&I) and Pittsburgh (PLI) permits placed by address. Population change: Census estimates, municipality level, so every district inside one city shows that city's rate. Built 2026-11-12 by PA Housing Votes build_districts.py."
+land_area_sq_mi = 37
+map = "2022"
+population = 63962
+
+[facts]
+median_home_value = 497335
+median_household_income = 130768
+owner_burdened_pct = 19.2
+permits_5yr_total = 227
+permits_per_1k_per_year = 0.7
+pop_change_2020_to_2024_pct = 1.4
+rent_burdened_pct = 52.9
+
+[municipal_class_shares]
+borough = 0.0535
+first_class_township = 0.2675
+second_class_township = 0.679
+
+[[overlapping_districts]]
+chamber = "senate"
+district = "12"
+share_of_house_district = 0.5031
+share_of_senate_district = 0.1274
+
+[[overlapping_districts]]
+chamber = "senate"
+district = "24"
+share_of_house_district = 0.4969
+share_of_senate_district = 0.0525
+
+[[top_counties]]
+geoid = "42091"
+name = "Montgomery"
+population_share = 1
+
+[[top_municipalities]]
+class = "second_class_township"
+name = "Towamencin"
+population_share = 0.2811
+
+[[top_municipalities]]
+class = "first_class_township"
+name = "Upper Gwynedd"
+population_share = 0.2675
+
+[[top_municipalities]]
+class = "second_class_township"
+name = "Whitpain"
+population_share = 0.2083
+
+[[top_municipalities]]
+class = "second_class_township"
+name = "Lower Gwynedd"
+population_share = 0.1895
+
+[[top_municipalities]]
+class = "borough"
+name = "North Wales"
+population_share = 0.0535

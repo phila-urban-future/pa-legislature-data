@@ -1,0 +1,87 @@
+chamber = "senate"
+district = "28"
+district_id = "senate-28"
+facts_source = "Population: ACS 2023 5-year by municipality, split among districts by 2020 Census block population. Income, home value and cost burden: ACS 2023 5-year by census tract. Permits: Census Building Permits Survey, except Philadelphia (L&I) and Pittsburgh (PLI) permits placed by address. Population change: Census estimates, municipality level, so every district inside one city shows that city's rate. Built 2026-11-12 by PA Housing Votes build_districts.py."
+land_area_sq_mi = 599.6
+map = "2022"
+population = 263798
+
+[facts]
+median_home_value = 248344
+median_household_income = 89146
+owner_burdened_pct = 20.7
+permits_5yr_total = 3893
+permits_per_1k_per_year = 3
+pop_change_2020_to_2024_pct = 3.5
+rent_burdened_pct = 44.5
+
+[municipal_class_shares]
+borough = 0.2346
+first_class_township = 0.233
+second_class_township = 0.5324
+
+[[overlapping_districts]]
+chamber = "house"
+district = "94"
+share_of_house_district = 1
+share_of_senate_district = 0.2993
+
+[[overlapping_districts]]
+chamber = "house"
+district = "93"
+share_of_house_district = 1
+share_of_senate_district = 0.26
+
+[[overlapping_districts]]
+chamber = "house"
+district = "169"
+share_of_house_district = 1
+share_of_senate_district = 0.2088
+
+[[overlapping_districts]]
+chamber = "house"
+district = "196"
+share_of_house_district = 0.7061
+share_of_senate_district = 0.1528
+
+[[overlapping_districts]]
+chamber = "house"
+district = "47"
+share_of_house_district = 0.4081
+share_of_senate_district = 0.0674
+
+[[overlapping_districts]]
+chamber = "house"
+district = "95"
+share_of_house_district = 0.5467
+share_of_senate_district = 0.0117
+
+[[top_counties]]
+geoid = "42133"
+name = "York"
+population_share = 1
+
+[[top_municipalities]]
+class = "first_class_township"
+name = "York"
+population_share = 0.1139
+
+[[top_municipalities]]
+class = "second_class_township"
+name = "Springettsbury"
+population_share = 0.1027
+
+[[top_municipalities]]
+class = "second_class_township"
+name = "Windsor"
+population_share = 0.0678
+
+[[top_municipalities]]
+class = "first_class_township"
+name = "Penn"
+population_share = 0.0673
+
+[[top_municipalities]]
+class = "borough"
+name = "Hanover"
+population_share = 0.0625

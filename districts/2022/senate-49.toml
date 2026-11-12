@@ -1,0 +1,82 @@
+chamber = "senate"
+district = "49"
+district_id = "senate-49"
+facts_source = "Population: ACS 2023 5-year by municipality, split among districts by 2020 Census block population. Income, home value and cost burden: ACS 2023 5-year by census tract. Permits: Census Building Permits Survey, except Philadelphia (L&I) and Pittsburgh (PLI) permits placed by address. Population change: Census estimates, municipality level, so every district inside one city shows that city's rate. Built 2026-11-12 by PA Housing Votes build_districts.py."
+land_area_sq_mi = 720.4
+map = "2022"
+population = 260658
+
+[facts]
+median_home_value = 167731
+median_household_income = 66378
+owner_burdened_pct = 17.9
+permits_5yr_total = 1212
+permits_per_1k_per_year = 0.9
+pop_change_2020_to_2024_pct = -1.2
+rent_burdened_pct = 46.6
+
+[municipal_class_shares]
+borough = 0.1008
+first_class_township = 0.0145
+second_class_township = 0.5234
+third_class_city = 0.3612
+
+[[overlapping_districts]]
+chamber = "house"
+district = "1"
+share_of_house_district = 1
+share_of_senate_district = 0.5189
+
+[[overlapping_districts]]
+chamber = "house"
+district = "4"
+share_of_house_district = 0.8448
+share_of_senate_district = 0.2896
+
+[[overlapping_districts]]
+chamber = "house"
+district = "6"
+share_of_house_district = 0.1644
+share_of_senate_district = 0.0797
+
+[[overlapping_districts]]
+chamber = "house"
+district = "2"
+share_of_house_district = 1
+share_of_senate_district = 0.0696
+
+[[overlapping_districts]]
+chamber = "house"
+district = "3"
+share_of_house_district = 1
+share_of_senate_district = 0.0421
+
+[[top_counties]]
+geoid = "42049"
+name = "Erie"
+population_share = 1
+
+[[top_municipalities]]
+class = "third_class_city"
+name = "Erie"
+population_share = 0.3612
+
+[[top_municipalities]]
+class = "second_class_township"
+name = "Millcreek"
+population_share = 0.2058
+
+[[top_municipalities]]
+class = "second_class_township"
+name = "Harborcreek"
+population_share = 0.0638
+
+[[top_municipalities]]
+class = "second_class_township"
+name = "Fairview"
+population_share = 0.0428
+
+[[top_municipalities]]
+class = "second_class_township"
+name = "Summit"
+population_share = 0.028

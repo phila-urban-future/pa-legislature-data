@@ -1,0 +1,62 @@
+chamber = "house"
+district = "152"
+district_id = "house-152"
+facts_source = "Population: ACS 2023 5-year by municipality, split among districts by 2020 Census block population. Income, home value and cost burden: ACS 2023 5-year by census tract. Permits: Census Building Permits Survey, except Philadelphia (L&I) and Pittsburgh (PLI) permits placed by address. Population change: Census estimates, municipality level, so every district inside one city shows that city's rate. Built 2026-11-12 by PA Housing Votes build_districts.py."
+land_area_sq_mi = 20.6
+map = "2022"
+population = 61238
+
+[facts]
+median_home_value = 400371
+median_household_income = 109897
+owner_burdened_pct = 21.9
+permits_5yr_total = 250
+permits_per_1k_per_year = 0.8
+pop_change_2020_to_2024_pct = 1.1
+rent_burdened_pct = 40.8
+
+[municipal_class_shares]
+borough = 0.1535
+first_class_township = 0.8465
+
+[[overlapping_districts]]
+chamber = "senate"
+district = "12"
+share_of_house_district = 0.9028
+share_of_senate_district = 0.1274
+
+[[overlapping_districts]]
+chamber = "senate"
+district = "4"
+share_of_house_district = 0.0972
+share_of_senate_district = 0.0445
+
+[[top_counties]]
+geoid = "42091"
+name = "Montgomery"
+population_share = 1
+
+[[top_municipalities]]
+class = "first_class_township"
+name = "Upper Moreland"
+population_share = 0.4254
+
+[[top_municipalities]]
+class = "first_class_township"
+name = "Lower Moreland"
+population_share = 0.2286
+
+[[top_municipalities]]
+class = "first_class_township"
+name = "Abington"
+population_share = 0.1921
+
+[[top_municipalities]]
+class = "borough"
+name = "Hatboro"
+population_share = 0.1342
+
+[[top_municipalities]]
+class = "borough"
+name = "Bryn Athyn"
+population_share = 0.0193

@@ -1,0 +1,52 @@
+chamber = "house"
+district = "153"
+district_id = "house-153"
+facts_source = "Population: ACS 2023 5-year by municipality, split among districts by 2020 Census block population. Income, home value and cost burden: ACS 2023 5-year by census tract. Permits: Census Building Permits Survey, except Philadelphia (L&I) and Pittsburgh (PLI) permits placed by address. Population change: Census estimates, municipality level, so every district inside one city shows that city's rate. Built 2026-11-12 by PA Housing Votes build_districts.py."
+land_area_sq_mi = 20.5
+map = "2022"
+population = 62352
+
+[facts]
+median_home_value = 428650
+median_household_income = 117165
+owner_burdened_pct = 22.6
+permits_5yr_total = 250
+permits_per_1k_per_year = 0.8
+pop_change_2020_to_2024_pct = 1.3
+rent_burdened_pct = 48.2
+
+[municipal_class_shares]
+borough = 0.0418
+first_class_township = 0.9582
+
+[[overlapping_districts]]
+chamber = "senate"
+district = "4"
+share_of_house_district = 0.6765
+share_of_senate_district = 0.3078
+
+[[overlapping_districts]]
+chamber = "senate"
+district = "12"
+share_of_house_district = 0.3235
+share_of_senate_district = 0.0454
+
+[[top_counties]]
+geoid = "42091"
+name = "Montgomery"
+population_share = 1
+
+[[top_municipalities]]
+class = "first_class_township"
+name = "Abington"
+population_share = 0.7491
+
+[[top_municipalities]]
+class = "first_class_township"
+name = "Upper Dublin"
+population_share = 0.2091
+
+[[top_municipalities]]
+class = "borough"
+name = "Rockledge"
+population_share = 0.0418

@@ -1,0 +1,64 @@
+chamber = "house"
+district = "121"
+district_id = "house-121"
+facts_source = "Population: ACS 2023 5-year by municipality, split among districts by 2020 Census block population. Income, home value and cost burden: ACS 2023 5-year by census tract. Permits: Census Building Permits Survey, except Philadelphia (L&I) and Pittsburgh (PLI) permits placed by address. Population change: Census estimates, municipality level, so every district inside one city shows that city's rate. Built 2026-11-12 by PA Housing Votes build_districts.py."
+land_area_sq_mi = 113.9
+map = "2022"
+population = 61155
+
+[facts]
+median_home_value = 131660
+median_household_income = 54986
+owner_burdened_pct = 19.1
+permits_5yr_total = 70
+permits_per_1k_per_year = 0.2
+pop_change_2020_to_2024_pct = 1
+rent_burdened_pct = 42.7
+
+[municipal_class_shares]
+borough = 0.0137
+first_class_township = 0.1611
+second_class_township = 0.1022
+third_class_city = 0.723
+
+[[overlapping_districts]]
+chamber = "senate"
+district = "29"
+share_of_house_district = 0.7511
+share_of_senate_district = 0.0629
+
+[[overlapping_districts]]
+chamber = "senate"
+district = "22"
+share_of_house_district = 0.2489
+share_of_senate_district = 0.1012
+
+[[top_counties]]
+geoid = "42079"
+name = "Luzerne"
+population_share = 1
+
+[[top_municipalities]]
+class = "third_class_city"
+name = "Wilkes-Barre"
+population_share = 0.723
+
+[[top_municipalities]]
+class = "first_class_township"
+name = "Plains"
+population_share = 0.1611
+
+[[top_municipalities]]
+class = "second_class_township"
+name = "Wilkes-Barre"
+population_share = 0.0524
+
+[[top_municipalities]]
+class = "second_class_township"
+name = "Bear Creek"
+population_share = 0.0451
+
+[[top_municipalities]]
+class = "borough"
+name = "Laurel Run"
+population_share = 0.0078

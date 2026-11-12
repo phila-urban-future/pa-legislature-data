@@ -1,0 +1,69 @@
+chamber = "house"
+district = "70"
+district_id = "house-70"
+facts_source = "Population: ACS 2023 5-year by municipality, split among districts by 2020 Census block population. Income, home value and cost burden: ACS 2023 5-year by census tract. Permits: Census Building Permits Survey, except Philadelphia (L&I) and Pittsburgh (PLI) permits placed by address. Population change: Census estimates, municipality level, so every district inside one city shows that city's rate. Built 2026-11-12 by PA Housing Votes build_districts.py."
+land_area_sq_mi = 48.6
+map = "2022"
+population = 67625
+
+[facts]
+median_home_value = 423288
+median_household_income = 128877
+owner_burdened_pct = 19.7
+permits_5yr_total = 616
+permits_per_1k_per_year = 1.8
+pop_change_2020_to_2024_pct = 2.7
+rent_burdened_pct = 38.6
+
+[municipal_class_shares]
+borough = 0.0205
+first_class_township = 0.1659
+second_class_township = 0.8136
+
+[[overlapping_districts]]
+chamber = "senate"
+district = "12"
+share_of_house_district = 0.4033
+share_of_senate_district = 0.1353
+
+[[overlapping_districts]]
+chamber = "senate"
+district = "24"
+share_of_house_district = 0.3944
+share_of_senate_district = 0.0552
+
+[[overlapping_districts]]
+chamber = "senate"
+district = "17"
+share_of_house_district = 0.2023
+share_of_senate_district = 0.1197
+
+[[top_counties]]
+geoid = "42091"
+name = "Montgomery"
+population_share = 1
+
+[[top_municipalities]]
+class = "second_class_township"
+name = "Skippack"
+population_share = 0.2136
+
+[[top_municipalities]]
+class = "second_class_township"
+name = "East Norriton"
+population_share = 0.2072
+
+[[top_municipalities]]
+class = "first_class_township"
+name = "West Norriton"
+population_share = 0.1659
+
+[[top_municipalities]]
+class = "second_class_township"
+name = "Worcester"
+population_share = 0.1566
+
+[[top_municipalities]]
+class = "second_class_township"
+name = "Perkiomen"
+population_share = 0.1325

@@ -1,0 +1,83 @@
+chamber = "house"
+district = "85"
+district_id = "house-85"
+facts_source = "Population: ACS 2023 5-year by municipality, split among districts by 2020 Census block population. Income, home value and cost burden: ACS 2023 5-year by census tract. Permits: Census Building Permits Survey, except Philadelphia (L&I) and Pittsburgh (PLI) permits placed by address. Population change: Census estimates, municipality level, so every district inside one city shows that city's rate. Built 2026-11-12 by PA Housing Votes build_districts.py."
+land_area_sq_mi = 491.5
+map = "2022"
+population = 65684
+
+[facts]
+median_home_value = 225308
+median_household_income = 78227
+owner_burdened_pct = 16.2
+permits_5yr_total = 447
+permits_per_1k_per_year = 1.4
+pop_change_2020_to_2024_pct = -0.3
+rent_burdened_pct = 37
+
+[municipal_class_shares]
+borough = 0.2009
+second_class_township = 0.7991
+
+[[overlapping_districts]]
+chamber = "senate"
+district = "27"
+share_of_house_district = 0.6702
+share_of_senate_district = 0.1953
+
+[[overlapping_districts]]
+chamber = "senate"
+district = "30"
+share_of_house_district = 0.2763
+share_of_senate_district = 0.0513
+
+[[overlapping_districts]]
+chamber = "senate"
+district = "23"
+share_of_house_district = 0.0535
+share_of_senate_district = 0.0061
+
+[[top_counties]]
+geoid = "42109"
+name = "Snyder"
+population_share = 0.6046
+
+[[top_counties]]
+geoid = "42087"
+name = "Mifflin"
+population_share = 0.1816
+
+[[top_counties]]
+geoid = "42119"
+name = "Union"
+population_share = 0.1363
+
+[[top_counties]]
+geoid = "42067"
+name = "Juniata"
+population_share = 0.0775
+
+[[top_municipalities]]
+class = "second_class_township"
+name = "East Buffalo"
+population_share = 0.113
+
+[[top_municipalities]]
+class = "second_class_township"
+name = "Derry"
+population_share = 0.1101
+
+[[top_municipalities]]
+class = "borough"
+name = "Selinsgrove"
+population_share = 0.0861
+
+[[top_municipalities]]
+class = "second_class_township"
+name = "Monroe"
+population_share = 0.0631
+
+[[top_municipalities]]
+class = "second_class_township"
+name = "Penn"
+population_share = 0.0621

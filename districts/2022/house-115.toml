@@ -1,0 +1,57 @@
+chamber = "house"
+district = "115"
+district_id = "house-115"
+facts_source = "Population: ACS 2023 5-year by municipality, split among districts by 2020 Census block population. Income, home value and cost burden: ACS 2023 5-year by census tract. Permits: Census Building Permits Survey, except Philadelphia (L&I) and Pittsburgh (PLI) permits placed by address. Population change: Census estimates, municipality level, so every district inside one city shows that city's rate. Built 2026-11-12 by PA Housing Votes build_districts.py."
+land_area_sq_mi = 263
+map = "2022"
+population = 62558
+
+[facts]
+median_home_value = 221541
+median_household_income = 87812
+owner_burdened_pct = 26.5
+permits_5yr_total = 551
+permits_per_1k_per_year = 1.8
+pop_change_2020_to_2024_pct = -0.9
+rent_burdened_pct = 49.2
+
+[municipal_class_shares]
+borough = 0.0493
+first_class_township = 0.1741
+second_class_township = 0.7766
+
+[[overlapping_districts]]
+chamber = "senate"
+district = "40"
+share_of_house_district = 1
+share_of_senate_district = 0.2475
+
+[[top_counties]]
+geoid = "42089"
+name = "Monroe"
+population_share = 1
+
+[[top_municipalities]]
+class = "second_class_township"
+name = "Coolbaugh"
+population_share = 0.3318
+
+[[top_municipalities]]
+class = "first_class_township"
+name = "Pocono"
+population_share = 0.1741
+
+[[top_municipalities]]
+class = "second_class_township"
+name = "Stroud"
+population_share = 0.1512
+
+[[top_municipalities]]
+class = "second_class_township"
+name = "Middle Smithfield"
+population_share = 0.1231
+
+[[top_municipalities]]
+class = "second_class_township"
+name = "Barrett"
+population_share = 0.0646

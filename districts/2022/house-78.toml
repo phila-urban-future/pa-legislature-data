@@ -1,0 +1,67 @@
+chamber = "house"
+district = "78"
+district_id = "house-78"
+facts_source = "Population: ACS 2023 5-year by municipality, split among districts by 2020 Census block population. Income, home value and cost burden: ACS 2023 5-year by census tract. Permits: Census Building Permits Survey, except Philadelphia (L&I) and Pittsburgh (PLI) permits placed by address. Population change: Census estimates, municipality level, so every district inside one city shows that city's rate. Built 2026-11-12 by PA Housing Votes build_districts.py."
+land_area_sq_mi = 1449.5
+map = "2022"
+population = 62048
+
+[facts]
+median_home_value = 180146
+median_household_income = 62202
+owner_burdened_pct = 17.1
+permits_5yr_total = 464
+permits_per_1k_per_year = 1.5
+pop_change_2020_to_2024_pct = -0.1
+rent_burdened_pct = 35.7
+
+[municipal_class_shares]
+borough = 0.152
+second_class_township = 0.848
+
+[[overlapping_districts]]
+chamber = "senate"
+district = "32"
+share_of_house_district = 0.6989
+share_of_senate_district = 0.3508
+
+[[overlapping_districts]]
+chamber = "senate"
+district = "30"
+share_of_house_district = 0.3011
+share_of_senate_district = 0.1646
+
+[[top_counties]]
+geoid = "42009"
+name = "Bedford"
+population_share = 0.7656
+
+[[top_counties]]
+geoid = "42057"
+name = "Fulton"
+population_share = 0.2344
+
+[[top_municipalities]]
+class = "second_class_township"
+name = "Bedford"
+population_share = 0.082
+
+[[top_municipalities]]
+class = "second_class_township"
+name = "West Providence"
+population_share = 0.0494
+
+[[top_municipalities]]
+class = "second_class_township"
+name = "East St. Clair"
+population_share = 0.0468
+
+[[top_municipalities]]
+class = "borough"
+name = "Bedford"
+population_share = 0.0459
+
+[[top_municipalities]]
+class = "second_class_township"
+name = "South Woodbury"
+population_share = 0.0347

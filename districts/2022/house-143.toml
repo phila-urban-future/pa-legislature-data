@@ -1,0 +1,62 @@
+chamber = "house"
+district = "143"
+district_id = "house-143"
+facts_source = "Population: ACS 2023 5-year by municipality, split among districts by 2020 Census block population. Income, home value and cost burden: ACS 2023 5-year by census tract. Permits: Census Building Permits Survey, except Philadelphia (L&I) and Pittsburgh (PLI) permits placed by address. Population change: Census estimates, municipality level, so every district inside one city shows that city's rate. Built 2026-11-12 by PA Housing Votes build_districts.py."
+land_area_sq_mi = 132
+map = "2022"
+population = 66209
+
+[facts]
+median_home_value = 453681
+median_household_income = 129410
+owner_burdened_pct = 19.5
+permits_5yr_total = 848
+permits_per_1k_per_year = 2.6
+pop_change_2020_to_2024_pct = 2
+rent_burdened_pct = 41
+
+[municipal_class_shares]
+borough = 0.2553
+second_class_township = 0.7447
+
+[[overlapping_districts]]
+chamber = "senate"
+district = "16"
+share_of_house_district = 0.6989
+share_of_senate_district = 0.1694
+
+[[overlapping_districts]]
+chamber = "senate"
+district = "10"
+share_of_house_district = 0.3011
+share_of_senate_district = 0.1776
+
+[[top_counties]]
+geoid = "42017"
+name = "Bucks"
+population_share = 1
+
+[[top_municipalities]]
+class = "second_class_township"
+name = "Hilltown"
+population_share = 0.2506
+
+[[top_municipalities]]
+class = "second_class_township"
+name = "Plumstead"
+population_share = 0.2124
+
+[[top_municipalities]]
+class = "borough"
+name = "Perkasie"
+population_share = 0.1386
+
+[[top_municipalities]]
+class = "second_class_township"
+name = "Bedminster"
+population_share = 0.1133
+
+[[top_municipalities]]
+class = "second_class_township"
+name = "New Britain"
+population_share = 0.1108

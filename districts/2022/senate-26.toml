@@ -1,0 +1,93 @@
+chamber = "senate"
+district = "26"
+district_id = "senate-26"
+facts_source = "Population: ACS 2023 5-year by municipality, split among districts by 2020 Census block population. Income, home value and cost burden: ACS 2023 5-year by census tract. Permits: Census Building Permits Survey, except Philadelphia (L&I) and Pittsburgh (PLI) permits placed by address. Population change: Census estimates, municipality level, so every district inside one city shows that city's rate. Built 2026-11-12 by PA Housing Votes build_districts.py."
+land_area_sq_mi = 53.2
+map = "2022"
+population = 254095
+
+[facts]
+median_home_value = 309198
+median_household_income = 95754
+owner_burdened_pct = 23.6
+permits_5yr_total = 344
+permits_per_1k_per_year = 0.3
+pop_change_2020_to_2024_pct = 0.7
+rent_burdened_pct = 50.4
+
+[municipal_class_shares]
+borough = 0.2483
+first_class_township = 0.6497
+second_class_township = 0.1019
+
+[[overlapping_districts]]
+chamber = "house"
+district = "165"
+share_of_house_district = 1
+share_of_senate_district = 0.4009
+
+[[overlapping_districts]]
+chamber = "house"
+district = "168"
+share_of_house_district = 0.2341
+share_of_senate_district = 0.1867
+
+[[overlapping_districts]]
+chamber = "house"
+district = "162"
+share_of_house_district = 0.626
+share_of_senate_district = 0.1196
+
+[[overlapping_districts]]
+chamber = "house"
+district = "163"
+share_of_house_district = 0.8031
+share_of_senate_district = 0.1086
+
+[[overlapping_districts]]
+chamber = "house"
+district = "164"
+share_of_house_district = 1
+share_of_senate_district = 0.0859
+
+[[overlapping_districts]]
+chamber = "house"
+district = "166"
+share_of_house_district = 0.2615
+share_of_senate_district = 0.0651
+
+[[overlapping_districts]]
+chamber = "house"
+district = "161"
+share_of_house_district = 0.0858
+share_of_senate_district = 0.0331
+
+[[top_counties]]
+geoid = "42045"
+name = "Delaware"
+population_share = 1
+
+[[top_municipalities]]
+class = "first_class_township"
+name = "Upper Darby"
+population_share = 0.3353
+
+[[top_municipalities]]
+class = "first_class_township"
+name = "Ridley"
+population_share = 0.1213
+
+[[top_municipalities]]
+class = "first_class_township"
+name = "Springfield"
+population_share = 0.0982
+
+[[top_municipalities]]
+class = "first_class_township"
+name = "Marple"
+population_share = 0.095
+
+[[top_municipalities]]
+class = "second_class_township"
+name = "Newtown"
+population_share = 0.0594

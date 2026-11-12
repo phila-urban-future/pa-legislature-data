@@ -1,0 +1,61 @@
+chamber = "house"
+district = "84"
+district_id = "house-84"
+facts_source = "Population: ACS 2023 5-year by municipality, split among districts by 2020 Census block population. Income, home value and cost burden: ACS 2023 5-year by census tract. Permits: Census Building Permits Survey, except Philadelphia (L&I) and Pittsburgh (PLI) permits placed by address. Population change: Census estimates, municipality level, so every district inside one city shows that city's rate. Built 2026-11-12 by PA Housing Votes build_districts.py."
+land_area_sq_mi = 1530.2
+map = "2022"
+population = 63547
+
+[facts]
+median_home_value = 204169
+median_household_income = 70605
+owner_burdened_pct = 17.7
+permits_5yr_total = 299
+permits_per_1k_per_year = 0.9
+pop_change_2020_to_2024_pct = -0.6
+rent_burdened_pct = 38.3
+
+[municipal_class_shares]
+borough = 0.2493
+second_class_township = 0.7507
+
+[[overlapping_districts]]
+chamber = "senate"
+district = "23"
+share_of_house_district = 1
+share_of_senate_district = 0.358
+
+[[top_counties]]
+geoid = "42081"
+name = "Lycoming"
+population_share = 0.908
+
+[[top_counties]]
+geoid = "42113"
+name = "Sullivan"
+population_share = 0.092
+
+[[top_municipalities]]
+class = "second_class_township"
+name = "Old Lycoming"
+population_share = 0.078
+
+[[top_municipalities]]
+class = "borough"
+name = "Montoursville"
+population_share = 0.0741
+
+[[top_municipalities]]
+class = "borough"
+name = "Jersey Shore"
+population_share = 0.065
+
+[[top_municipalities]]
+class = "second_class_township"
+name = "Muncy Creek"
+population_share = 0.0559
+
+[[top_municipalities]]
+class = "second_class_township"
+name = "Wolf"
+population_share = 0.0487

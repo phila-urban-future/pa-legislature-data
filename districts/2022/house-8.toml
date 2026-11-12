@@ -1,0 +1,73 @@
+chamber = "house"
+district = "8"
+district_id = "house-8"
+facts_source = "Population: ACS 2023 5-year by municipality, split among districts by 2020 Census block population. Income, home value and cost burden: ACS 2023 5-year by census tract. Permits: Census Building Permits Survey, except Philadelphia (L&I) and Pittsburgh (PLI) permits placed by address. Population change: Census estimates, municipality level, so every district inside one city shows that city's rate. Built 2026-11-12 by PA Housing Votes build_districts.py."
+land_area_sq_mi = 417.9
+map = "2022"
+population = 64243
+
+[facts]
+median_home_value = 236023
+median_household_income = 82838
+owner_burdened_pct = 16.7
+permits_5yr_total = 1496
+permits_per_1k_per_year = 4.7
+pop_change_2020_to_2024_pct = 1.1
+rent_burdened_pct = 31.8
+
+[municipal_class_shares]
+borough = 0.2019
+second_class_township = 0.7981
+
+[[overlapping_districts]]
+chamber = "senate"
+district = "21"
+share_of_house_district = 0.4653
+share_of_senate_district = 0.0589
+
+[[overlapping_districts]]
+chamber = "senate"
+district = "47"
+share_of_house_district = 0.3373
+share_of_senate_district = 0.2423
+
+[[overlapping_districts]]
+chamber = "senate"
+district = "50"
+share_of_house_district = 0.1975
+share_of_senate_district = 0.0418
+
+[[top_counties]]
+geoid = "42019"
+name = "Butler"
+population_share = 0.6583
+
+[[top_counties]]
+geoid = "42073"
+name = "Lawrence"
+population_share = 0.3417
+
+[[top_municipalities]]
+class = "second_class_township"
+name = "Center"
+population_share = 0.1218
+
+[[top_municipalities]]
+class = "second_class_township"
+name = "Middlesex"
+population_share = 0.1104
+
+[[top_municipalities]]
+class = "borough"
+name = "Ellwood City"
+population_share = 0.1084
+
+[[top_municipalities]]
+class = "second_class_township"
+name = "Penn"
+population_share = 0.077
+
+[[top_municipalities]]
+class = "second_class_township"
+name = "Connoquenessing"
+population_share = 0.0655

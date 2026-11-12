@@ -1,0 +1,56 @@
+bill_id = "sb910"
+chamber = "senate"
+cosponsorship_memo_title = "Boosting PA's Revenue with Severance Tax"
+cosponsorship_memo_url = "https://www.palegis.us/senate/co-sponsorship/memo?memoID=44721&document=SB910"
+outcome = "pending"
+palegis_id = "20250SB0910"
+prime_sponsor = "haywood"
+session_year = "2025"
+status = "Referred to FINANCE"
+title = "An Act amending the act of March 4, 1971 (P.L.6, No.2), known as the Tax Reform Code of 1971, providing for natural gas severance tax; and repealing expiration provision relating to unconventional gas well fees."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2025/sb910"
+
+[[actions]]
+action = "Referred to"
+body = "FINANCE"
+chamber = "senate"
+date = "2025-07-08"
+full_action = "Referred to FINANCE, July 8, 2025"
+pn = "1037"
+seq = 1
+
+[[printers_numbers]]
+pdf_url = "https://www.palegis.us/legislation/bills/text/PDF/2025/0/SB0910/PN1037"
+pn = "1037"
+seq = 1
+
+[[sponsors]]
+member_id = "haywood"
+palegis_name = "HAYWOOD"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "hughes"
+palegis_name = "HUGHES"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "kearney"
+palegis_name = "KEARNEY"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "kane"
+palegis_name = "KANE"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "saval"
+palegis_name = "SAVAL"
+role = "co"
+seq = 4

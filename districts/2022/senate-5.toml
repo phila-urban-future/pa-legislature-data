@@ -1,0 +1,65 @@
+chamber = "senate"
+district = "5"
+district_id = "senate-5"
+facts_source = "Population: ACS 2023 5-year by municipality, split among districts by 2020 Census block population. Income, home value and cost burden: ACS 2023 5-year by census tract. Permits: Census Building Permits Survey, except Philadelphia (L&I) and Pittsburgh (PLI) permits placed by address. Population change: Census estimates, municipality level, so every district inside one city shows that city's rate. Built 2026-11-12 by PA Housing Votes build_districts.py."
+land_area_sq_mi = 34.5
+map = "2022"
+population = 263215
+
+[facts]
+median_home_value = 271740
+median_household_income = 71034
+owner_burdened_pct = 23.5
+permits_5yr_total = 443
+permits_per_1k_per_year = 0.3
+pop_change_2020_to_2024_pct = -1.9
+rent_burdened_pct = 49.9
+
+[municipal_class_shares]
+first_class_city = 1
+
+[[overlapping_districts]]
+chamber = "house"
+district = "170"
+share_of_house_district = 1
+share_of_senate_district = 0.3035
+
+[[overlapping_districts]]
+chamber = "house"
+district = "173"
+share_of_house_district = 1
+share_of_senate_district = 0.2295
+
+[[overlapping_districts]]
+chamber = "house"
+district = "172"
+share_of_house_district = 1
+share_of_senate_district = 0.22
+
+[[overlapping_districts]]
+chamber = "house"
+district = "174"
+share_of_house_district = 1
+share_of_senate_district = 0.2096
+
+[[overlapping_districts]]
+chamber = "house"
+district = "177"
+share_of_house_district = 0.1605
+share_of_senate_district = 0.0339
+
+[[overlapping_districts]]
+chamber = "house"
+district = "202"
+share_of_house_district = 0.0492
+share_of_senate_district = 0.0034
+
+[[top_counties]]
+geoid = "42101"
+name = "Philadelphia"
+population_share = 1
+
+[[top_municipalities]]
+class = "first_class_city"
+name = "Philadelphia"
+population_share = 1

@@ -1,0 +1,41 @@
+chamber = "house"
+district = "203"
+district_id = "house-203"
+facts_source = "Population: ACS 2023 5-year by municipality, split among districts by 2020 Census block population. Income, home value and cost burden: ACS 2023 5-year by census tract. Permits: Census Building Permits Survey, except Philadelphia (L&I) and Pittsburgh (PLI) permits placed by address. Population change: Census estimates, municipality level, so every district inside one city shows that city's rate. Built 2026-11-12 by PA Housing Votes build_districts.py."
+land_area_sq_mi = 3.5
+map = "2022"
+population = 64447
+
+[facts]
+median_home_value = 193487
+median_household_income = 54870
+owner_burdened_pct = 33.3
+permits_5yr_total = 1
+permits_per_1k_per_year = 0
+pop_change_2020_to_2024_pct = -1.9
+rent_burdened_pct = 48.9
+
+[municipal_class_shares]
+first_class_city = 1
+
+[[overlapping_districts]]
+chamber = "senate"
+district = "2"
+share_of_house_district = 0.6418
+share_of_senate_district = 0.1315
+
+[[overlapping_districts]]
+chamber = "senate"
+district = "3"
+share_of_house_district = 0.3582
+share_of_senate_district = 0.0898
+
+[[top_counties]]
+geoid = "42101"
+name = "Philadelphia"
+population_share = 1
+
+[[top_municipalities]]
+class = "first_class_city"
+name = "Philadelphia"
+population_share = 1

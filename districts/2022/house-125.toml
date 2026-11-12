@@ -1,0 +1,62 @@
+chamber = "house"
+district = "125"
+district_id = "house-125"
+facts_source = "Population: ACS 2023 5-year by municipality, split among districts by 2020 Census block population. Income, home value and cost burden: ACS 2023 5-year by census tract. Permits: Census Building Permits Survey, except Philadelphia (L&I) and Pittsburgh (PLI) permits placed by address. Population change: Census estimates, municipality level, so every district inside one city shows that city's rate. Built 2026-11-12 by PA Housing Votes build_districts.py."
+land_area_sq_mi = 339.6
+map = "2022"
+population = 65274
+
+[facts]
+median_home_value = 234539
+median_household_income = 86644
+owner_burdened_pct = 18
+permits_5yr_total = 857
+permits_per_1k_per_year = 2.6
+pop_change_2020_to_2024_pct = 2.6
+rent_burdened_pct = 32.3
+
+[municipal_class_shares]
+borough = 0.1559
+second_class_township = 0.8441
+
+[[overlapping_districts]]
+chamber = "senate"
+district = "34"
+share_of_house_district = 0.7271
+share_of_senate_district = 0.1945
+
+[[overlapping_districts]]
+chamber = "senate"
+district = "15"
+share_of_house_district = 0.2729
+share_of_senate_district = 0.327
+
+[[top_counties]]
+geoid = "42043"
+name = "Dauphin"
+population_share = 1
+
+[[top_municipalities]]
+class = "second_class_township"
+name = "Lower Paxton"
+population_share = 0.3228
+
+[[top_municipalities]]
+class = "second_class_township"
+name = "West Hanover"
+population_share = 0.1664
+
+[[top_municipalities]]
+class = "second_class_township"
+name = "Middle Paxton"
+population_share = 0.0776
+
+[[top_municipalities]]
+class = "second_class_township"
+name = "Upper Paxton"
+population_share = 0.0614
+
+[[top_municipalities]]
+class = "second_class_township"
+name = "Halifax"
+population_share = 0.0514

@@ -1,0 +1,57 @@
+chamber = "house"
+district = "109"
+district_id = "house-109"
+facts_source = "Population: ACS 2023 5-year by municipality, split among districts by 2020 Census block population. Income, home value and cost burden: ACS 2023 5-year by census tract. Permits: Census Building Permits Survey, except Philadelphia (L&I) and Pittsburgh (PLI) permits placed by address. Population change: Census estimates, municipality level, so every district inside one city shows that city's rate. Built 2026-11-12 by PA Housing Votes build_districts.py."
+land_area_sq_mi = 483.3
+map = "2022"
+population = 65055
+
+[facts]
+median_home_value = 200687
+median_household_income = 63026
+owner_burdened_pct = 20.3
+permits_5yr_total = 441
+permits_per_1k_per_year = 1.4
+pop_change_2020_to_2024_pct = 2
+rent_burdened_pct = 37.9
+
+[municipal_class_shares]
+borough = 0.2273
+second_class_township = 0.5743
+town = 0.1984
+
+[[overlapping_districts]]
+chamber = "senate"
+district = "27"
+share_of_house_district = 1
+share_of_senate_district = 0.2889
+
+[[top_counties]]
+geoid = "42037"
+name = "Columbia"
+population_share = 1
+
+[[top_municipalities]]
+class = "town"
+name = "Bloomsburg"
+population_share = 0.1984
+
+[[top_municipalities]]
+class = "borough"
+name = "Berwick"
+population_share = 0.1582
+
+[[top_municipalities]]
+class = "second_class_township"
+name = "Scott"
+population_share = 0.0853
+
+[[top_municipalities]]
+class = "second_class_township"
+name = "Briar Creek"
+population_share = 0.0461
+
+[[top_municipalities]]
+class = "second_class_township"
+name = "Hemlock"
+population_share = 0.035

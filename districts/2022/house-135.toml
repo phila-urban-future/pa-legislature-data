@@ -1,0 +1,47 @@
+chamber = "house"
+district = "135"
+district_id = "house-135"
+facts_source = "Population: ACS 2023 5-year by municipality, split among districts by 2020 Census block population. Income, home value and cost burden: ACS 2023 5-year by census tract. Permits: Census Building Permits Survey, except Philadelphia (L&I) and Pittsburgh (PLI) permits placed by address. Population change: Census estimates, municipality level, so every district inside one city shows that city's rate. Built 2026-11-12 by PA Housing Votes build_districts.py."
+land_area_sq_mi = 20.1
+map = "2022"
+population = 66818
+
+[facts]
+median_home_value = 266238
+median_household_income = 73965
+owner_burdened_pct = 20.4
+permits_5yr_total = 654
+permits_per_1k_per_year = 2
+pop_change_2020_to_2024_pct = 4.5
+rent_burdened_pct = 54.2
+
+[municipal_class_shares]
+second_class_township = 0.1435
+third_class_city = 0.8565
+
+[[overlapping_districts]]
+chamber = "senate"
+district = "18"
+share_of_house_district = 0.7387
+share_of_senate_district = 0.06
+
+[[overlapping_districts]]
+chamber = "senate"
+district = "14"
+share_of_house_district = 0.2613
+share_of_senate_district = 0.0286
+
+[[top_counties]]
+geoid = "42095"
+name = "Northampton"
+population_share = 1
+
+[[top_municipalities]]
+class = "third_class_city"
+name = "Bethlehem"
+population_share = 0.8565
+
+[[top_municipalities]]
+class = "second_class_township"
+name = "Hanover"
+population_share = 0.1435

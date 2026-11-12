@@ -1,0 +1,57 @@
+chamber = "house"
+district = "51"
+district_id = "house-51"
+facts_source = "Population: ACS 2023 5-year by municipality, split among districts by 2020 Census block population. Income, home value and cost burden: ACS 2023 5-year by census tract. Permits: Census Building Permits Survey, except Philadelphia (L&I) and Pittsburgh (PLI) permits placed by address. Population change: Census estimates, municipality level, so every district inside one city shows that city's rate. Built 2026-11-12 by PA Housing Votes build_districts.py."
+land_area_sq_mi = 362.6
+map = "2022"
+population = 63708
+
+[facts]
+median_home_value = 148173
+median_household_income = 60347
+owner_burdened_pct = 19.8
+permits_5yr_total = 246
+permits_per_1k_per_year = 0.8
+pop_change_2020_to_2024_pct = -3.7
+rent_burdened_pct = 36.9
+
+[municipal_class_shares]
+borough = 0.1122
+second_class_township = 0.7336
+third_class_city = 0.1541
+
+[[overlapping_districts]]
+chamber = "senate"
+district = "32"
+share_of_house_district = 1
+share_of_senate_district = 0.1262
+
+[[top_counties]]
+geoid = "42051"
+name = "Fayette"
+population_share = 1
+
+[[top_municipalities]]
+class = "second_class_township"
+name = "North Union"
+population_share = 0.1835
+
+[[top_municipalities]]
+class = "second_class_township"
+name = "South Union"
+population_share = 0.1678
+
+[[top_municipalities]]
+class = "third_class_city"
+name = "Uniontown"
+population_share = 0.1541
+
+[[top_municipalities]]
+class = "second_class_township"
+name = "Georges"
+population_share = 0.0984
+
+[[top_municipalities]]
+class = "second_class_township"
+name = "German"
+population_share = 0.0723

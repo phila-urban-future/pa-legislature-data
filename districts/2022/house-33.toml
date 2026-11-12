@@ -1,0 +1,57 @@
+chamber = "house"
+district = "33"
+district_id = "house-33"
+facts_source = "Population: ACS 2023 5-year by municipality, split among districts by 2020 Census block population. Income, home value and cost burden: ACS 2023 5-year by census tract. Permits: Census Building Permits Survey, except Philadelphia (L&I) and Pittsburgh (PLI) permits placed by address. Population change: Census estimates, municipality level, so every district inside one city shows that city's rate. Built 2026-11-12 by PA Housing Votes build_districts.py."
+land_area_sq_mi = 76.7
+map = "2022"
+population = 61029
+
+[facts]
+median_home_value = 273353
+median_household_income = 97493
+owner_burdened_pct = 18.3
+permits_5yr_total = 335
+permits_per_1k_per_year = 1.1
+pop_change_2020_to_2024_pct = -2.8
+rent_burdened_pct = 36.7
+
+[municipal_class_shares]
+borough = 0.4144
+first_class_township = 0.3618
+second_class_township = 0.2237
+
+[[overlapping_districts]]
+chamber = "senate"
+district = "38"
+share_of_house_district = 1
+share_of_senate_district = 0.3831
+
+[[top_counties]]
+geoid = "42003"
+name = "Allegheny"
+population_share = 1
+
+[[top_municipalities]]
+class = "first_class_township"
+name = "Harrison"
+population_share = 0.1642
+
+[[top_municipalities]]
+class = "first_class_township"
+name = "O'Hara"
+population_share = 0.1499
+
+[[top_municipalities]]
+class = "second_class_township"
+name = "Indiana"
+population_share = 0.1191
+
+[[top_municipalities]]
+class = "borough"
+name = "Fox Chapel"
+population_share = 0.0863
+
+[[top_municipalities]]
+class = "borough"
+name = "Tarentum"
+population_share = 0.0702

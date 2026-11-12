@@ -1,0 +1,87 @@
+chamber = "senate"
+district = "10"
+district_id = "senate-10"
+facts_source = "Population: ACS 2023 5-year by municipality, split among districts by 2020 Census block population. Income, home value and cost burden: ACS 2023 5-year by census tract. Permits: Census Building Permits Survey, except Philadelphia (L&I) and Pittsburgh (PLI) permits placed by address. Population change: Census estimates, municipality level, so every district inside one city shows that city's rate. Built 2026-11-12 by PA Housing Votes build_districts.py."
+land_area_sq_mi = 217.6
+map = "2022"
+population = 269298
+
+[facts]
+median_home_value = 476804
+median_household_income = 130752
+owner_burdened_pct = 22
+permits_5yr_total = 1762
+permits_per_1k_per_year = 1.3
+pop_change_2020_to_2024_pct = 0.5
+rent_burdened_pct = 45.2
+
+[municipal_class_shares]
+borough = 0.1667
+first_class_township = 0.2011
+second_class_township = 0.6323
+
+[[overlapping_districts]]
+chamber = "house"
+district = "29"
+share_of_house_district = 1
+share_of_senate_district = 0.3604
+
+[[overlapping_districts]]
+chamber = "house"
+district = "31"
+share_of_house_district = 1
+share_of_senate_district = 0.2351
+
+[[overlapping_districts]]
+chamber = "house"
+district = "143"
+share_of_house_district = 0.3011
+share_of_senate_district = 0.1776
+
+[[overlapping_districts]]
+chamber = "house"
+district = "140"
+share_of_house_district = 0.8917
+share_of_senate_district = 0.1343
+
+[[overlapping_districts]]
+chamber = "house"
+district = "141"
+share_of_house_district = 1
+share_of_senate_district = 0.0836
+
+[[overlapping_districts]]
+chamber = "house"
+district = "144"
+share_of_house_district = 0.0779
+share_of_senate_district = 0.009
+
+[[top_counties]]
+geoid = "42017"
+name = "Bucks"
+population_share = 1
+
+[[top_municipalities]]
+class = "first_class_township"
+name = "Bristol"
+population_share = 0.2011
+
+[[top_municipalities]]
+class = "second_class_township"
+name = "Falls"
+population_share = 0.1283
+
+[[top_municipalities]]
+class = "second_class_township"
+name = "Lower Makefield"
+population_share = 0.1235
+
+[[top_municipalities]]
+class = "second_class_township"
+name = "Buckingham"
+population_share = 0.0774
+
+[[top_municipalities]]
+class = "second_class_township"
+name = "Newtown"
+population_share = 0.0735

@@ -1,0 +1,52 @@
+chamber = "house"
+district = "127"
+district_id = "house-127"
+facts_source = "Population: ACS 2023 5-year by municipality, split among districts by 2020 Census block population. Income, home value and cost burden: ACS 2023 5-year by census tract. Permits: Census Building Permits Survey, except Philadelphia (L&I) and Pittsburgh (PLI) permits placed by address. Population change: Census estimates, municipality level, so every district inside one city shows that city's rate. Built 2026-11-12 by PA Housing Votes build_districts.py."
+land_area_sq_mi = 7.2
+map = "2022"
+population = 62070
+
+[facts]
+median_home_value = 118537
+median_household_income = 52940
+owner_burdened_pct = 19.1
+permits_5yr_total = 22
+permits_per_1k_per_year = 0.1
+pop_change_2020_to_2024_pct = 1
+rent_burdened_pct = 50.3
+
+[municipal_class_shares]
+borough = 0.1361
+first_class_township = 0.0697
+third_class_city = 0.7942
+
+[[overlapping_districts]]
+chamber = "senate"
+district = "11"
+share_of_house_district = 1
+share_of_senate_district = 0.0358
+
+[[top_counties]]
+geoid = "42011"
+name = "Berks"
+population_share = 1
+
+[[top_municipalities]]
+class = "third_class_city"
+name = "Reading"
+population_share = 0.7942
+
+[[top_municipalities]]
+class = "borough"
+name = "Shillington"
+population_share = 0.088
+
+[[top_municipalities]]
+class = "first_class_township"
+name = "Cumru"
+population_share = 0.0697
+
+[[top_municipalities]]
+class = "borough"
+name = "Kenhorst"
+population_share = 0.0481

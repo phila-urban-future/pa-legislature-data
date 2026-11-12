@@ -1,0 +1,56 @@
+chamber = "house"
+district = "82"
+district_id = "house-82"
+facts_source = "Population: ACS 2023 5-year by municipality, split among districts by 2020 Census block population. Income, home value and cost burden: ACS 2023 5-year by census tract. Permits: Census Building Permits Survey, except Philadelphia (L&I) and Pittsburgh (PLI) permits placed by address. Population change: Census estimates, municipality level, so every district inside one city shows that city's rate. Built 2026-11-12 by PA Housing Votes build_districts.py."
+land_area_sq_mi = 459
+map = "2022"
+population = 64644
+
+[facts]
+median_home_value = 353158
+median_household_income = 83320
+owner_burdened_pct = 19.4
+permits_5yr_total = 1169
+permits_per_1k_per_year = 3.6
+pop_change_2020_to_2024_pct = 1.2
+rent_burdened_pct = 52.5
+
+[municipal_class_shares]
+borough = 0.4452
+second_class_township = 0.5548
+
+[[overlapping_districts]]
+chamber = "senate"
+district = "25"
+share_of_house_district = 1
+share_of_senate_district = 0.0852
+
+[[top_counties]]
+geoid = "42027"
+name = "Centre"
+population_share = 1
+
+[[top_municipalities]]
+class = "borough"
+name = "State College"
+population_share = 0.4022
+
+[[top_municipalities]]
+class = "second_class_township"
+name = "College"
+population_share = 0.1677
+
+[[top_municipalities]]
+class = "second_class_township"
+name = "Benner"
+population_share = 0.1353
+
+[[top_municipalities]]
+class = "second_class_township"
+name = "Harris"
+population_share = 0.0914
+
+[[top_municipalities]]
+class = "second_class_township"
+name = "Boggs"
+population_share = 0.042

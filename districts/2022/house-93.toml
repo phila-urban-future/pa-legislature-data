@@ -1,0 +1,57 @@
+chamber = "house"
+district = "93"
+district_id = "house-93"
+facts_source = "Population: ACS 2023 5-year by municipality, split among districts by 2020 Census block population. Income, home value and cost burden: ACS 2023 5-year by census tract. Permits: Census Building Permits Survey, except Philadelphia (L&I) and Pittsburgh (PLI) permits placed by address. Population change: Census estimates, municipality level, so every district inside one city shows that city's rate. Built 2026-11-12 by PA Housing Votes build_districts.py."
+land_area_sq_mi = 156.2
+map = "2022"
+population = 65616
+
+[facts]
+median_home_value = 264373
+median_household_income = 93350
+owner_burdened_pct = 20.7
+permits_5yr_total = 1120
+permits_per_1k_per_year = 3.4
+pop_change_2020_to_2024_pct = 3.6
+rent_burdened_pct = 46.8
+
+[municipal_class_shares]
+borough = 0.2471
+first_class_township = 0.4579
+second_class_township = 0.295
+
+[[overlapping_districts]]
+chamber = "senate"
+district = "28"
+share_of_house_district = 1
+share_of_senate_district = 0.26
+
+[[top_counties]]
+geoid = "42133"
+name = "York"
+population_share = 1
+
+[[top_municipalities]]
+class = "first_class_township"
+name = "York"
+population_share = 0.4579
+
+[[top_municipalities]]
+class = "second_class_township"
+name = "Springfield"
+population_share = 0.0917
+
+[[top_municipalities]]
+class = "second_class_township"
+name = "Hopewell"
+population_share = 0.0804
+
+[[top_municipalities]]
+class = "borough"
+name = "Dallastown"
+population_share = 0.0636
+
+[[top_municipalities]]
+class = "borough"
+name = "Shrewsbury"
+population_share = 0.0589

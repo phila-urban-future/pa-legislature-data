@@ -1,0 +1,114 @@
+chamber = "senate"
+district = "21"
+district_id = "senate-21"
+facts_source = "Population: ACS 2023 5-year by municipality, split among districts by 2020 Census block population. Income, home value and cost burden: ACS 2023 5-year by census tract. Permits: Census Building Permits Survey, except Philadelphia (L&I) and Pittsburgh (PLI) permits placed by address. Population change: Census estimates, municipality level, so every district inside one city shows that city's rate. Built 2026-11-12 by PA Housing Votes build_districts.py."
+land_area_sq_mi = 3313.2
+map = "2022"
+population = 257465
+
+[facts]
+median_home_value = 167628
+median_household_income = 66300
+owner_burdened_pct = 15.5
+permits_5yr_total = 1587
+permits_per_1k_per_year = 1.2
+pop_change_2020_to_2024_pct = -1.2
+rent_burdened_pct = 36
+
+[municipal_class_shares]
+borough = 0.1364
+first_class_township = 0.0661
+second_class_township = 0.6255
+third_class_city = 0.172
+
+[[overlapping_districts]]
+chamber = "house"
+district = "65"
+share_of_house_district = 0.8145
+share_of_senate_district = 0.3962
+
+[[overlapping_districts]]
+chamber = "house"
+district = "64"
+share_of_house_district = 0.8347
+share_of_senate_district = 0.2036
+
+[[overlapping_districts]]
+chamber = "house"
+district = "63"
+share_of_house_district = 0.59
+share_of_senate_district = 0.1818
+
+[[overlapping_districts]]
+chamber = "house"
+district = "17"
+share_of_house_district = 0.3374
+share_of_senate_district = 0.072
+
+[[overlapping_districts]]
+chamber = "house"
+district = "11"
+share_of_house_district = 1
+share_of_senate_district = 0.0641
+
+[[overlapping_districts]]
+chamber = "house"
+district = "8"
+share_of_house_district = 0.4653
+share_of_senate_district = 0.0589
+
+[[overlapping_districts]]
+chamber = "house"
+district = "4"
+share_of_house_district = 0.1552
+share_of_senate_district = 0.0235
+
+[[top_counties]]
+geoid = "42019"
+name = "Butler"
+population_share = 0.4514
+
+[[top_counties]]
+geoid = "42121"
+name = "Venango"
+population_share = 0.1946
+
+[[top_counties]]
+geoid = "42123"
+name = "Warren"
+population_share = 0.1483
+
+[[top_counties]]
+geoid = "42031"
+name = "Clarion"
+population_share = 0.1449
+
+[[top_counties]]
+geoid = "42049"
+name = "Erie"
+population_share = 0.0345
+
+[[top_municipalities]]
+class = "first_class_township"
+name = "Butler"
+population_share = 0.0661
+
+[[top_municipalities]]
+class = "third_class_city"
+name = "Butler"
+population_share = 0.0517
+
+[[top_municipalities]]
+class = "third_class_city"
+name = "Oil City"
+population_share = 0.037
+
+[[top_municipalities]]
+class = "third_class_city"
+name = "Warren"
+population_share = 0.036
+
+[[top_municipalities]]
+class = "second_class_township"
+name = "Buffalo"
+population_share = 0.031

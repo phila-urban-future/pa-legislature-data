@@ -1,0 +1,113 @@
+chamber = "senate"
+district = "30"
+district_id = "senate-30"
+facts_source = "Population: ACS 2023 5-year by municipality, split among districts by 2020 Census block population. Income, home value and cost burden: ACS 2023 5-year by census tract. Permits: Census Building Permits Survey, except Philadelphia (L&I) and Pittsburgh (PLI) permits placed by address. Population change: Census estimates, municipality level, so every district inside one city shows that city's rate. Built 2026-11-12 by PA Housing Votes build_districts.py."
+land_area_sq_mi = 2639.6
+map = "2022"
+population = 249736
+
+[facts]
+median_home_value = 166403
+median_household_income = 63642
+owner_burdened_pct = 15.8
+permits_5yr_total = 1567
+permits_per_1k_per_year = 1.3
+pop_change_2020_to_2024_pct = -1.5
+rent_burdened_pct = 37.1
+
+[municipal_class_shares]
+borough = 0.1932
+second_class_township = 0.6325
+third_class_city = 0.1742
+
+[[overlapping_districts]]
+chamber = "house"
+district = "81"
+share_of_house_district = 0.7295
+share_of_senate_district = 0.3112
+
+[[overlapping_districts]]
+chamber = "house"
+district = "80"
+share_of_house_district = 1
+share_of_senate_district = 0.1882
+
+[[overlapping_districts]]
+chamber = "house"
+district = "78"
+share_of_house_district = 0.3011
+share_of_senate_district = 0.1646
+
+[[overlapping_districts]]
+chamber = "house"
+district = "171"
+share_of_house_district = 0.5106
+share_of_senate_district = 0.1268
+
+[[overlapping_districts]]
+chamber = "house"
+district = "86"
+share_of_house_district = 0.3755
+share_of_senate_district = 0.1255
+
+[[overlapping_districts]]
+chamber = "house"
+district = "85"
+share_of_house_district = 0.2763
+share_of_senate_district = 0.0513
+
+[[overlapping_districts]]
+chamber = "house"
+district = "79"
+share_of_house_district = 1
+share_of_senate_district = 0.0325
+
+[[top_counties]]
+geoid = "42013"
+name = "Blair"
+population_share = 0.4879
+
+[[top_counties]]
+geoid = "42087"
+name = "Mifflin"
+population_share = 0.1845
+
+[[top_counties]]
+geoid = "42061"
+name = "Huntingdon"
+population_share = 0.1756
+
+[[top_counties]]
+geoid = "42067"
+name = "Juniata"
+population_share = 0.0938
+
+[[top_counties]]
+geoid = "42057"
+name = "Fulton"
+population_share = 0.0582
+
+[[top_municipalities]]
+class = "third_class_city"
+name = "Altoona"
+population_share = 0.1742
+
+[[top_municipalities]]
+class = "second_class_township"
+name = "Logan"
+population_share = 0.0495
+
+[[top_municipalities]]
+class = "borough"
+name = "Lewistown"
+population_share = 0.0341
+
+[[top_municipalities]]
+class = "second_class_township"
+name = "Frankstown"
+population_share = 0.0297
+
+[[top_municipalities]]
+class = "second_class_township"
+name = "Derry"
+population_share = 0.029

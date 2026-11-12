@@ -1,0 +1,68 @@
+chamber = "house"
+district = "6"
+district_id = "house-6"
+facts_source = "Population: ACS 2023 5-year by municipality, split among districts by 2020 Census block population. Income, home value and cost burden: ACS 2023 5-year by census tract. Permits: Census Building Permits Survey, except Philadelphia (L&I) and Pittsburgh (PLI) permits placed by address. Population change: Census estimates, municipality level, so every district inside one city shows that city's rate. Built 2026-11-12 by PA Housing Votes build_districts.py."
+land_area_sq_mi = 693.4
+map = "2022"
+population = 63980
+
+[facts]
+median_home_value = 145962
+median_household_income = 63759
+owner_burdened_pct = 16.8
+permits_5yr_total = 317
+permits_per_1k_per_year = 1
+pop_change_2020_to_2024_pct = -2.3
+rent_burdened_pct = 34.7
+
+[municipal_class_shares]
+borough = 0.0928
+second_class_township = 0.7083
+third_class_city = 0.1989
+
+[[overlapping_districts]]
+chamber = "senate"
+district = "50"
+share_of_house_district = 0.8356
+share_of_senate_district = 0.2986
+
+[[overlapping_districts]]
+chamber = "senate"
+district = "49"
+share_of_house_district = 0.1644
+share_of_senate_district = 0.0797
+
+[[top_counties]]
+geoid = "42039"
+name = "Crawford"
+population_share = 0.8308
+
+[[top_counties]]
+geoid = "42049"
+name = "Erie"
+population_share = 0.1692
+
+[[top_municipalities]]
+class = "third_class_city"
+name = "Meadville"
+population_share = 0.1989
+
+[[top_municipalities]]
+class = "second_class_township"
+name = "Vernon"
+population_share = 0.0825
+
+[[top_municipalities]]
+class = "second_class_township"
+name = "West Mead"
+population_share = 0.0783
+
+[[top_municipalities]]
+class = "second_class_township"
+name = "Conneaut"
+population_share = 0.0644
+
+[[top_municipalities]]
+class = "second_class_township"
+name = "Springfield"
+population_share = 0.0478

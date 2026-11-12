@@ -1,0 +1,52 @@
+chamber = "house"
+district = "79"
+district_id = "house-79"
+facts_source = "Population: ACS 2023 5-year by municipality, split among districts by 2020 Census block population. Income, home value and cost burden: ACS 2023 5-year by census tract. Permits: Census Building Permits Survey, except Philadelphia (L&I) and Pittsburgh (PLI) permits placed by address. Population change: Census estimates, municipality level, so every district inside one city shows that city's rate. Built 2026-11-12 by PA Housing Votes build_districts.py."
+land_area_sq_mi = 86.1
+map = "2022"
+population = 62531
+
+[facts]
+median_home_value = 129354
+median_household_income = 56429
+owner_burdened_pct = 15.2
+permits_5yr_total = 136
+permits_per_1k_per_year = 0.4
+pop_change_2020_to_2024_pct = -2.4
+rent_burdened_pct = 47.2
+
+[municipal_class_shares]
+borough = 0.0017
+second_class_township = 0.3026
+third_class_city = 0.6958
+
+[[overlapping_districts]]
+chamber = "senate"
+district = "30"
+share_of_house_district = 1
+share_of_senate_district = 0.0325
+
+[[top_counties]]
+geoid = "42013"
+name = "Blair"
+population_share = 1
+
+[[top_municipalities]]
+class = "third_class_city"
+name = "Altoona"
+population_share = 0.6958
+
+[[top_municipalities]]
+class = "second_class_township"
+name = "Logan"
+population_share = 0.1976
+
+[[top_municipalities]]
+class = "second_class_township"
+name = "Allegheny"
+population_share = 0.105
+
+[[top_municipalities]]
+class = "borough"
+name = "Tunnelhill"
+population_share = 0.0017

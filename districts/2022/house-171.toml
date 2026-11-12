@@ -1,0 +1,67 @@
+chamber = "house"
+district = "171"
+district_id = "house-171"
+facts_source = "Population: ACS 2023 5-year by municipality, split among districts by 2020 Census block population. Income, home value and cost burden: ACS 2023 5-year by census tract. Permits: Census Building Permits Survey, except Philadelphia (L&I) and Pittsburgh (PLI) permits placed by address. Population change: Census estimates, municipality level, so every district inside one city shows that city's rate. Built 2026-11-12 by PA Housing Votes build_districts.py."
+land_area_sq_mi = 657.3
+map = "2022"
+population = 65573
+
+[facts]
+median_home_value = 196894
+median_household_income = 66206
+owner_burdened_pct = 20.4
+permits_5yr_total = 820
+permits_per_1k_per_year = 2.5
+pop_change_2020_to_2024_pct = 0.3
+rent_burdened_pct = 35.8
+
+[municipal_class_shares]
+borough = 0.278
+second_class_township = 0.722
+
+[[overlapping_districts]]
+chamber = "senate"
+district = "30"
+share_of_house_district = 0.5106
+share_of_senate_district = 0.1268
+
+[[overlapping_districts]]
+chamber = "senate"
+district = "25"
+share_of_house_district = 0.4894
+share_of_senate_district = 0.0595
+
+[[top_counties]]
+geoid = "42087"
+name = "Mifflin"
+population_share = 0.5207
+
+[[top_counties]]
+geoid = "42027"
+name = "Centre"
+population_share = 0.4793
+
+[[top_municipalities]]
+class = "borough"
+name = "Lewistown"
+population_share = 0.1297
+
+[[top_municipalities]]
+class = "second_class_township"
+name = "Spring"
+population_share = 0.1217
+
+[[top_municipalities]]
+class = "borough"
+name = "Bellefonte"
+population_share = 0.0918
+
+[[top_municipalities]]
+class = "second_class_township"
+name = "Walker"
+population_share = 0.0708
+
+[[top_municipalities]]
+class = "second_class_township"
+name = "Granville"
+population_share = 0.0704

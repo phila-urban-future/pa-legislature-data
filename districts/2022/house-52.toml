@@ -1,0 +1,57 @@
+chamber = "house"
+district = "52"
+district_id = "house-52"
+facts_source = "Population: ACS 2023 5-year by municipality, split among districts by 2020 Census block population. Income, home value and cost burden: ACS 2023 5-year by census tract. Permits: Census Building Permits Survey, except Philadelphia (L&I) and Pittsburgh (PLI) permits placed by address. Population change: Census estimates, municipality level, so every district inside one city shows that city's rate. Built 2026-11-12 by PA Housing Votes build_districts.py."
+land_area_sq_mi = 428.2
+map = "2022"
+population = 63259
+
+[facts]
+median_home_value = 126614
+median_household_income = 56053
+owner_burdened_pct = 17
+permits_5yr_total = 32
+permits_per_1k_per_year = 0.1
+pop_change_2020_to_2024_pct = -3.9
+rent_burdened_pct = 35
+
+[municipal_class_shares]
+borough = 0.1601
+second_class_township = 0.7306
+third_class_city = 0.1093
+
+[[overlapping_districts]]
+chamber = "senate"
+district = "32"
+share_of_house_district = 1
+share_of_senate_district = 0.1494
+
+[[top_counties]]
+geoid = "42051"
+name = "Fayette"
+population_share = 1
+
+[[top_municipalities]]
+class = "third_class_city"
+name = "Connellsville"
+population_share = 0.1093
+
+[[top_municipalities]]
+class = "second_class_township"
+name = "Bullskin"
+population_share = 0.105
+
+[[top_municipalities]]
+class = "second_class_township"
+name = "Dunbar"
+population_share = 0.1038
+
+[[top_municipalities]]
+class = "second_class_township"
+name = "Luzerne"
+population_share = 0.0862
+
+[[top_municipalities]]
+class = "second_class_township"
+name = "Redstone"
+population_share = 0.0792

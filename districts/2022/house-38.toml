@@ -1,0 +1,62 @@
+chamber = "house"
+district = "38"
+district_id = "house-38"
+facts_source = "Population: ACS 2023 5-year by municipality, split among districts by 2020 Census block population. Income, home value and cost burden: ACS 2023 5-year by census tract. Permits: Census Building Permits Survey, except Philadelphia (L&I) and Pittsburgh (PLI) permits placed by address. Population change: Census estimates, municipality level, so every district inside one city shows that city's rate. Built 2026-11-12 by PA Housing Votes build_districts.py."
+land_area_sq_mi = 28.6
+map = "2022"
+population = 63568
+
+[facts]
+median_home_value = 171777
+median_household_income = 74552
+owner_burdened_pct = 17.3
+permits_5yr_total = 162
+permits_per_1k_per_year = 0.5
+pop_change_2020_to_2024_pct = -3
+rent_burdened_pct = 40.5
+
+[municipal_class_shares]
+borough = 0.9307
+second_class_city = 0.0693
+
+[[overlapping_districts]]
+chamber = "senate"
+district = "45"
+share_of_house_district = 0.8791
+share_of_senate_district = 0.1536
+
+[[overlapping_districts]]
+chamber = "senate"
+district = "43"
+share_of_house_district = 0.1209
+share_of_senate_district = 0.0597
+
+[[top_counties]]
+geoid = "42003"
+name = "Allegheny"
+population_share = 1
+
+[[top_municipalities]]
+class = "borough"
+name = "Baldwin"
+population_share = 0.3329
+
+[[top_municipalities]]
+class = "borough"
+name = "West Mifflin"
+population_share = 0.2697
+
+[[top_municipalities]]
+class = "borough"
+name = "Whitehall"
+population_share = 0.2338
+
+[[top_municipalities]]
+class = "second_class_city"
+name = "Pittsburgh"
+population_share = 0.0693
+
+[[top_municipalities]]
+class = "borough"
+name = "Glassport"
+population_share = 0.0692

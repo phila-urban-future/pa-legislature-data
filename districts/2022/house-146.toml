@@ -1,0 +1,63 @@
+chamber = "house"
+district = "146"
+district_id = "house-146"
+facts_source = "Population: ACS 2023 5-year by municipality, split among districts by 2020 Census block population. Income, home value and cost burden: ACS 2023 5-year by census tract. Permits: Census Building Permits Survey, except Philadelphia (L&I) and Pittsburgh (PLI) permits placed by address. Population change: Census estimates, municipality level, so every district inside one city shows that city's rate. Built 2026-11-12 by PA Housing Votes build_districts.py."
+land_area_sq_mi = 38.4
+map = "2022"
+population = 65212
+
+[facts]
+median_home_value = 282370
+median_household_income = 86434
+owner_burdened_pct = 18.4
+permits_5yr_total = 685
+permits_per_1k_per_year = 2.1
+pop_change_2020_to_2024_pct = 3.1
+rent_burdened_pct = 53
+
+[municipal_class_shares]
+borough = 0.434
+first_class_township = 0.2483
+second_class_township = 0.3177
+
+[[overlapping_districts]]
+chamber = "senate"
+district = "24"
+share_of_house_district = 0.9789
+share_of_senate_district = 0.1087
+
+[[overlapping_districts]]
+chamber = "senate"
+district = "44"
+share_of_house_district = 0.0211
+share_of_senate_district = 0.0023
+
+[[top_counties]]
+geoid = "42091"
+name = "Montgomery"
+population_share = 1
+
+[[top_municipalities]]
+class = "borough"
+name = "Pottstown"
+population_share = 0.3587
+
+[[top_municipalities]]
+class = "second_class_township"
+name = "Limerick"
+population_share = 0.3177
+
+[[top_municipalities]]
+class = "first_class_township"
+name = "Lower Pottsgrove"
+population_share = 0.1901
+
+[[top_municipalities]]
+class = "borough"
+name = "Royersford"
+population_share = 0.0753
+
+[[top_municipalities]]
+class = "first_class_township"
+name = "West Pottsgrove"
+population_share = 0.0582

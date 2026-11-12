@@ -1,0 +1,67 @@
+chamber = "house"
+district = "98"
+district_id = "house-98"
+facts_source = "Population: ACS 2023 5-year by municipality, split among districts by 2020 Census block population. Income, home value and cost burden: ACS 2023 5-year by census tract. Permits: Census Building Permits Survey, except Philadelphia (L&I) and Pittsburgh (PLI) permits placed by address. Population change: Census estimates, municipality level, so every district inside one city shows that city's rate. Built 2026-11-12 by PA Housing Votes build_districts.py."
+land_area_sq_mi = 129.4
+map = "2022"
+population = 67148
+
+[facts]
+median_home_value = 272328
+median_household_income = 87698
+owner_burdened_pct = 16.1
+permits_5yr_total = 736
+permits_per_1k_per_year = 2.2
+pop_change_2020_to_2024_pct = 1.9
+rent_burdened_pct = 48.4
+
+[municipal_class_shares]
+borough = 0.3454
+second_class_township = 0.6546
+
+[[overlapping_districts]]
+chamber = "senate"
+district = "36"
+share_of_house_district = 0.6763
+share_of_senate_district = 0.2668
+
+[[overlapping_districts]]
+chamber = "senate"
+district = "48"
+share_of_house_district = 0.3237
+share_of_senate_district = 0.05
+
+[[top_counties]]
+geoid = "42071"
+name = "Lancaster"
+population_share = 0.8153
+
+[[top_counties]]
+geoid = "42075"
+name = "Lebanon"
+population_share = 0.1847
+
+[[top_municipalities]]
+class = "borough"
+name = "Elizabethtown"
+population_share = 0.1766
+
+[[top_municipalities]]
+class = "second_class_township"
+name = "Mount Joy"
+population_share = 0.1601
+
+[[top_municipalities]]
+class = "second_class_township"
+name = "West Donegal"
+population_share = 0.1342
+
+[[top_municipalities]]
+class = "second_class_township"
+name = "South Londonderry"
+population_share = 0.1306
+
+[[top_municipalities]]
+class = "second_class_township"
+name = "East Donegal"
+population_share = 0.1289

@@ -1,0 +1,64 @@
+chamber = "house"
+district = "119"
+district_id = "house-119"
+facts_source = "Population: ACS 2023 5-year by municipality, split among districts by 2020 Census block population. Income, home value and cost burden: ACS 2023 5-year by census tract. Permits: Census Building Permits Survey, except Philadelphia (L&I) and Pittsburgh (PLI) permits placed by address. Population change: Census estimates, municipality level, so every district inside one city shows that city's rate. Built 2026-11-12 by PA Housing Votes build_districts.py."
+land_area_sq_mi = 97.7
+map = "2022"
+population = 61231
+
+[facts]
+median_home_value = 154033
+median_household_income = 67515
+owner_burdened_pct = 20.1
+permits_5yr_total = 241
+permits_per_1k_per_year = 0.8
+pop_change_2020_to_2024_pct = 1.7
+rent_burdened_pct = 41.8
+
+[municipal_class_shares]
+borough = 0.3102
+first_class_township = 0.2598
+second_class_township = 0.2567
+third_class_city = 0.1733
+
+[[overlapping_districts]]
+chamber = "senate"
+district = "20"
+share_of_house_district = 0.6576
+share_of_senate_district = 0.0243
+
+[[overlapping_districts]]
+chamber = "senate"
+district = "27"
+share_of_house_district = 0.3424
+share_of_senate_district = 0.0201
+
+[[top_counties]]
+geoid = "42079"
+name = "Luzerne"
+population_share = 1
+
+[[top_municipalities]]
+class = "first_class_township"
+name = "Hanover"
+population_share = 0.187
+
+[[top_municipalities]]
+class = "third_class_city"
+name = "Nanticoke"
+population_share = 0.1733
+
+[[top_municipalities]]
+class = "borough"
+name = "Plymouth"
+population_share = 0.0941
+
+[[top_municipalities]]
+class = "second_class_township"
+name = "Wright"
+population_share = 0.0934
+
+[[top_municipalities]]
+class = "borough"
+name = "Edwardsville"
+population_share = 0.0803

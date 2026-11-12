@@ -1,0 +1,62 @@
+chamber = "house"
+district = "120"
+district_id = "house-120"
+facts_source = "Population: ACS 2023 5-year by municipality, split among districts by 2020 Census block population. Income, home value and cost burden: ACS 2023 5-year by census tract. Permits: Census Building Permits Survey, except Philadelphia (L&I) and Pittsburgh (PLI) permits placed by address. Population change: Census estimates, municipality level, so every district inside one city shows that city's rate. Built 2026-11-12 by PA Housing Votes build_districts.py."
+land_area_sq_mi = 88.5
+map = "2022"
+population = 63078
+
+[facts]
+median_home_value = 190524
+median_household_income = 75952
+owner_burdened_pct = 20.7
+permits_5yr_total = 193
+permits_per_1k_per_year = 0.6
+pop_change_2020_to_2024_pct = 1.4
+rent_burdened_pct = 36.9
+
+[municipal_class_shares]
+borough = 0.604
+second_class_township = 0.396
+
+[[overlapping_districts]]
+chamber = "senate"
+district = "20"
+share_of_house_district = 0.9827
+share_of_senate_district = 0.0331
+
+[[overlapping_districts]]
+chamber = "senate"
+district = "22"
+share_of_house_district = 0.0173
+share_of_senate_district = 0.0054
+
+[[top_counties]]
+geoid = "42079"
+name = "Luzerne"
+population_share = 1
+
+[[top_municipalities]]
+class = "borough"
+name = "Kingston"
+population_share = 0.2114
+
+[[top_municipalities]]
+class = "second_class_township"
+name = "Dallas"
+population_share = 0.1449
+
+[[top_municipalities]]
+class = "second_class_township"
+name = "Kingston"
+population_share = 0.1128
+
+[[top_municipalities]]
+class = "borough"
+name = "Exeter"
+population_share = 0.0874
+
+[[top_municipalities]]
+class = "borough"
+name = "Swoyersville"
+population_share = 0.0795

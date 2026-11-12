@@ -1,0 +1,56 @@
+chamber = "house"
+district = "145"
+district_id = "house-145"
+facts_source = "Population: ACS 2023 5-year by municipality, split among districts by 2020 Census block population. Income, home value and cost burden: ACS 2023 5-year by census tract. Permits: Census Building Permits Survey, except Philadelphia (L&I) and Pittsburgh (PLI) permits placed by address. Population change: Census estimates, municipality level, so every district inside one city shows that city's rate. Built 2026-11-12 by PA Housing Votes build_districts.py."
+land_area_sq_mi = 170.1
+map = "2022"
+population = 62848
+
+[facts]
+median_home_value = 373660
+median_household_income = 104684
+owner_burdened_pct = 21.2
+permits_5yr_total = 547
+permits_per_1k_per_year = 1.7
+pop_change_2020_to_2024_pct = 0.7
+rent_burdened_pct = 41.4
+
+[municipal_class_shares]
+borough = 0.2302
+second_class_township = 0.7698
+
+[[overlapping_districts]]
+chamber = "senate"
+district = "16"
+share_of_house_district = 1
+share_of_senate_district = 0.3115
+
+[[top_counties]]
+geoid = "42017"
+name = "Bucks"
+population_share = 1
+
+[[top_municipalities]]
+class = "second_class_township"
+name = "Richland"
+population_share = 0.2221
+
+[[top_municipalities]]
+class = "second_class_township"
+name = "Milford"
+population_share = 0.1625
+
+[[top_municipalities]]
+class = "borough"
+name = "Quakertown"
+population_share = 0.1479
+
+[[top_municipalities]]
+class = "second_class_township"
+name = "East Rockhill"
+population_share = 0.0924
+
+[[top_municipalities]]
+class = "second_class_township"
+name = "West Rockhill"
+population_share = 0.0865

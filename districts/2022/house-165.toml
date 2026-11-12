@@ -1,0 +1,57 @@
+chamber = "house"
+district = "165"
+district_id = "house-165"
+facts_source = "Population: ACS 2023 5-year by municipality, split among districts by 2020 Census block population. Income, home value and cost burden: ACS 2023 5-year by census tract. Permits: Census Building Permits Survey, except Philadelphia (L&I) and Pittsburgh (PLI) permits placed by address. Population change: Census estimates, municipality level, so every district inside one city shows that city's rate. Built 2026-11-12 by PA Housing Votes build_districts.py."
+land_area_sq_mi = 21.1
+map = "2022"
+population = 62495
+
+[facts]
+median_home_value = 460206
+median_household_income = 132653
+owner_burdened_pct = 20.3
+permits_5yr_total = 64
+permits_per_1k_per_year = 0.2
+pop_change_2020_to_2024_pct = 0.7
+rent_burdened_pct = 40
+
+[municipal_class_shares]
+borough = 0.2426
+first_class_township = 0.5846
+second_class_township = 0.1728
+
+[[overlapping_districts]]
+chamber = "senate"
+district = "26"
+share_of_house_district = 1
+share_of_senate_district = 0.4009
+
+[[top_counties]]
+geoid = "42045"
+name = "Delaware"
+population_share = 1
+
+[[top_municipalities]]
+class = "first_class_township"
+name = "Springfield"
+population_share = 0.3993
+
+[[top_municipalities]]
+class = "first_class_township"
+name = "Marple"
+population_share = 0.1853
+
+[[top_municipalities]]
+class = "second_class_township"
+name = "Upper Providence"
+population_share = 0.1728
+
+[[top_municipalities]]
+class = "borough"
+name = "Swarthmore"
+population_share = 0.1044
+
+[[top_municipalities]]
+class = "borough"
+name = "Media"
+population_share = 0.0939

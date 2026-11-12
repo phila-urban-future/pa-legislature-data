@@ -1,0 +1,89 @@
+chamber = "senate"
+district = "1"
+district_id = "senate-1"
+facts_source = "Population: ACS 2023 5-year by municipality, split among districts by 2020 Census block population. Income, home value and cost burden: ACS 2023 5-year by census tract. Permits: Census Building Permits Survey, except Philadelphia (L&I) and Pittsburgh (PLI) permits placed by address. Population change: Census estimates, municipality level, so every district inside one city shows that city's rate. Built 2026-11-12 by PA Housing Votes build_districts.py."
+land_area_sq_mi = 22.1
+map = "2022"
+population = 246505
+
+[facts]
+median_home_value = 453344
+median_household_income = 100677
+owner_burdened_pct = 24
+permits_5yr_total = 22011
+permits_per_1k_per_year = 17.9
+pop_change_2020_to_2024_pct = -1.9
+rent_burdened_pct = 38.8
+
+[municipal_class_shares]
+first_class_city = 1
+
+[[overlapping_districts]]
+chamber = "house"
+district = "185"
+share_of_house_district = 0.4656
+share_of_senate_district = 0.4123
+
+[[overlapping_districts]]
+chamber = "house"
+district = "184"
+share_of_house_district = 1
+share_of_senate_district = 0.2712
+
+[[overlapping_districts]]
+chamber = "house"
+district = "175"
+share_of_house_district = 1
+share_of_senate_district = 0.1434
+
+[[overlapping_districts]]
+chamber = "house"
+district = "182"
+share_of_house_district = 1
+share_of_senate_district = 0.0608
+
+[[overlapping_districts]]
+chamber = "house"
+district = "177"
+share_of_house_district = 0.1748
+share_of_senate_district = 0.0499
+
+[[overlapping_districts]]
+chamber = "house"
+district = "181"
+share_of_house_district = 0.2017
+share_of_senate_district = 0.0211
+
+[[overlapping_districts]]
+chamber = "house"
+district = "186"
+share_of_house_district = 0.1031
+share_of_senate_district = 0.0134
+
+[[overlapping_districts]]
+chamber = "house"
+district = "197"
+share_of_house_district = 0.096
+share_of_senate_district = 0.0116
+
+[[overlapping_districts]]
+chamber = "house"
+district = "10"
+share_of_house_district = 0.0982
+share_of_senate_district = 0.0111
+
+[[overlapping_districts]]
+chamber = "house"
+district = "195"
+share_of_house_district = 0.0474
+share_of_senate_district = 0.0051
+
+[[top_counties]]
+geoid = "42101"
+name = "Philadelphia"
+population_share = 1
+
+[[top_municipalities]]
+class = "first_class_city"
+name = "Philadelphia"
+population_share = 1

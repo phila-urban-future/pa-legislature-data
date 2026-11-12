@@ -1,0 +1,62 @@
+chamber = "house"
+district = "37"
+district_id = "house-37"
+facts_source = "Population: ACS 2023 5-year by municipality, split among districts by 2020 Census block population. Income, home value and cost burden: ACS 2023 5-year by census tract. Permits: Census Building Permits Survey, except Philadelphia (L&I) and Pittsburgh (PLI) permits placed by address. Population change: Census estimates, municipality level, so every district inside one city shows that city's rate. Built 2026-11-12 by PA Housing Votes build_districts.py."
+land_area_sq_mi = 139.9
+map = "2022"
+population = 66923
+
+[facts]
+median_home_value = 291814
+median_household_income = 91941
+owner_burdened_pct = 17.7
+permits_5yr_total = 1120
+permits_per_1k_per_year = 3.3
+pop_change_2020_to_2024_pct = 2.4
+rent_burdened_pct = 45.2
+
+[municipal_class_shares]
+borough = 0.2186
+second_class_township = 0.7814
+
+[[overlapping_districts]]
+chamber = "senate"
+district = "36"
+share_of_house_district = 0.8393
+share_of_senate_district = 0.3448
+
+[[overlapping_districts]]
+chamber = "senate"
+district = "48"
+share_of_house_district = 0.1607
+share_of_senate_district = 0.0259
+
+[[top_counties]]
+geoid = "42071"
+name = "Lancaster"
+population_share = 1
+
+[[top_municipalities]]
+class = "second_class_township"
+name = "Warwick"
+population_share = 0.2852
+
+[[top_municipalities]]
+class = "second_class_township"
+name = "Rapho"
+population_share = 0.1802
+
+[[top_municipalities]]
+class = "second_class_township"
+name = "Penn"
+population_share = 0.1536
+
+[[top_municipalities]]
+class = "borough"
+name = "Lititz"
+population_share = 0.1434
+
+[[top_municipalities]]
+class = "second_class_township"
+name = "Clay"
+population_share = 0.1031

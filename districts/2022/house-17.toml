@@ -1,0 +1,67 @@
+chamber = "house"
+district = "17"
+district_id = "house-17"
+facts_source = "Population: ACS 2023 5-year by municipality, split among districts by 2020 Census block population. Income, home value and cost burden: ACS 2023 5-year by census tract. Permits: Census Building Permits Survey, except Philadelphia (L&I) and Pittsburgh (PLI) permits placed by address. Population change: Census estimates, municipality level, so every district inside one city shows that city's rate. Built 2026-11-12 by PA Housing Votes build_districts.py."
+land_area_sq_mi = 709.9
+map = "2022"
+population = 66936
+
+[facts]
+median_home_value = 192025
+median_household_income = 66654
+owner_burdened_pct = 14.7
+permits_5yr_total = 402
+permits_per_1k_per_year = 1.2
+pop_change_2020_to_2024_pct = 1.4
+rent_burdened_pct = 34.3
+
+[municipal_class_shares]
+borough = 0.2633
+second_class_township = 0.7367
+
+[[overlapping_districts]]
+chamber = "senate"
+district = "50"
+share_of_house_district = 0.6626
+share_of_senate_district = 0.2362
+
+[[overlapping_districts]]
+chamber = "senate"
+district = "21"
+share_of_house_district = 0.3374
+share_of_senate_district = 0.072
+
+[[top_counties]]
+geoid = "42085"
+name = "Mercer"
+population_share = 0.6574
+
+[[top_counties]]
+geoid = "42019"
+name = "Butler"
+population_share = 0.3426
+
+[[top_municipalities]]
+class = "borough"
+name = "Grove City"
+population_share = 0.1174
+
+[[top_municipalities]]
+class = "second_class_township"
+name = "Slippery Rock"
+population_share = 0.1149
+
+[[top_municipalities]]
+class = "second_class_township"
+name = "Pine"
+population_share = 0.0714
+
+[[top_municipalities]]
+class = "borough"
+name = "Slippery Rock"
+population_share = 0.0513
+
+[[top_municipalities]]
+class = "second_class_township"
+name = "Findley"
+population_share = 0.0398

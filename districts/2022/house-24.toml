@@ -1,0 +1,41 @@
+chamber = "house"
+district = "24"
+district_id = "house-24"
+facts_source = "Population: ACS 2023 5-year by municipality, split among districts by 2020 Census block population. Income, home value and cost burden: ACS 2023 5-year by census tract. Permits: Census Building Permits Survey, except Philadelphia (L&I) and Pittsburgh (PLI) permits placed by address. Population change: Census estimates, municipality level, so every district inside one city shows that city's rate. Built 2026-11-12 by PA Housing Votes build_districts.py."
+land_area_sq_mi = 8.8
+map = "2022"
+population = 61337
+
+[facts]
+median_home_value = 272368
+median_household_income = 57794
+owner_burdened_pct = 21.5
+permits_5yr_total = 1679
+permits_per_1k_per_year = 5.5
+pop_change_2020_to_2024_pct = 1.6
+rent_burdened_pct = 48.3
+
+[municipal_class_shares]
+second_class_city = 1
+
+[[overlapping_districts]]
+chamber = "senate"
+district = "38"
+share_of_house_district = 0.5923
+share_of_senate_district = 0.0263
+
+[[overlapping_districts]]
+chamber = "senate"
+district = "43"
+share_of_house_district = 0.4077
+share_of_senate_district = 0.0634
+
+[[top_counties]]
+geoid = "42003"
+name = "Allegheny"
+population_share = 1
+
+[[top_municipalities]]
+class = "second_class_city"
+name = "Pittsburgh"
+population_share = 1

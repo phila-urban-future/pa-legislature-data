@@ -1,0 +1,67 @@
+chamber = "house"
+district = "110"
+district_id = "house-110"
+facts_source = "Population: ACS 2023 5-year by municipality, split among districts by 2020 Census block population. Income, home value and cost burden: ACS 2023 5-year by census tract. Permits: Census Building Permits Survey, except Philadelphia (L&I) and Pittsburgh (PLI) permits placed by address. Population change: Census estimates, municipality level, so every district inside one city shows that city's rate. Built 2026-11-12 by PA Housing Votes build_districts.py."
+land_area_sq_mi = 965.6
+map = "2022"
+population = 62996
+
+[facts]
+median_home_value = 194366
+median_household_income = 66679
+owner_burdened_pct = 18.6
+permits_5yr_total = 383
+permits_per_1k_per_year = 1.2
+pop_change_2020_to_2024_pct = -0.8
+rent_burdened_pct = 33.5
+
+[municipal_class_shares]
+borough = 0.2982
+second_class_township = 0.7018
+
+[[overlapping_districts]]
+chamber = "senate"
+district = "23"
+share_of_house_district = 0.5883
+share_of_senate_district = 0.1342
+
+[[overlapping_districts]]
+chamber = "senate"
+district = "20"
+share_of_house_district = 0.4117
+share_of_senate_district = 0.1505
+
+[[top_counties]]
+geoid = "42015"
+name = "Bradford"
+population_share = 0.5861
+
+[[top_counties]]
+geoid = "42131"
+name = "Wyoming"
+population_share = 0.4139
+
+[[top_municipalities]]
+class = "borough"
+name = "Sayre"
+population_share = 0.0864
+
+[[top_municipalities]]
+class = "second_class_township"
+name = "Athens"
+population_share = 0.082
+
+[[top_municipalities]]
+class = "second_class_township"
+name = "Tunkhannock"
+population_share = 0.0631
+
+[[top_municipalities]]
+class = "borough"
+name = "Athens"
+population_share = 0.0517
+
+[[top_municipalities]]
+class = "borough"
+name = "Towanda"
+population_share = 0.0444

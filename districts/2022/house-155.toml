@@ -1,0 +1,63 @@
+chamber = "house"
+district = "155"
+district_id = "house-155"
+facts_source = "Population: ACS 2023 5-year by municipality, split among districts by 2020 Census block population. Income, home value and cost burden: ACS 2023 5-year by census tract. Permits: Census Building Permits Survey, except Philadelphia (L&I) and Pittsburgh (PLI) permits placed by address. Population change: Census estimates, municipality level, so every district inside one city shows that city's rate. Built 2026-11-12 by PA Housing Votes build_districts.py."
+land_area_sq_mi = 62
+map = "2022"
+population = 65513
+
+[facts]
+median_home_value = 468624
+median_household_income = 149064
+owner_burdened_pct = 19.1
+permits_5yr_total = 1657
+permits_per_1k_per_year = 5.1
+pop_change_2020_to_2024_pct = 6.5
+rent_burdened_pct = 47.1
+
+[municipal_class_shares]
+borough = 0.1246
+first_class_township = 0.0639
+second_class_township = 0.8115
+
+[[overlapping_districts]]
+chamber = "senate"
+district = "44"
+share_of_house_district = 0.9649
+share_of_senate_district = 0.1683
+
+[[overlapping_districts]]
+chamber = "senate"
+district = "19"
+share_of_house_district = 0.0351
+share_of_senate_district = 0.0068
+
+[[top_counties]]
+geoid = "42029"
+name = "Chester"
+population_share = 1
+
+[[top_municipalities]]
+class = "second_class_township"
+name = "Uwchlan"
+population_share = 0.2935
+
+[[top_municipalities]]
+class = "second_class_township"
+name = "Upper Uwchlan"
+population_share = 0.1943
+
+[[top_municipalities]]
+class = "second_class_township"
+name = "East Brandywine"
+population_share = 0.1516
+
+[[top_municipalities]]
+class = "borough"
+name = "Downingtown"
+population_share = 0.1246
+
+[[top_municipalities]]
+class = "second_class_township"
+name = "West Brandywine"
+population_share = 0.115
