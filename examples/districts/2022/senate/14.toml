@@ -1,0 +1,107 @@
+chamber = "senate"
+district = "14"
+facts_source = "ACS 2023 5-year, census tracts weighted into the district. Built 2026-05-18 by PA Housing Votes build_districts.py."
+land_area_sq_mi = 183.3
+map = "2022"
+shares_note = "population_share values split each municipality's population by land area, so they are approximate where a municipality spans districts."
+
+[facts]
+median_home_value = 239101
+median_household_income = 72849
+owner_burdened_pct = 23.6
+rent_burdened_pct = 54.6
+
+[municipal_class_shares]
+borough = 0.1703
+first_class_township = 0.1851
+second_class_township = 0.2007
+third_class_city = 0.4438
+
+[[overlapping_districts]]
+chamber = "house"
+district = "183"
+share_of_house_district = 0.6446
+share_of_senate_district = 0.4291
+
+[[overlapping_districts]]
+chamber = "house"
+district = "138"
+share_of_house_district = 0.2514
+share_of_senate_district = 0.2368
+
+[[overlapping_districts]]
+chamber = "house"
+district = "133"
+share_of_house_district = 0.8183
+share_of_senate_district = 0.1065
+
+[[overlapping_districts]]
+chamber = "house"
+district = "134"
+share_of_house_district = 0.9711
+share_of_senate_district = 0.0696
+
+[[overlapping_districts]]
+chamber = "house"
+district = "22"
+share_of_house_district = 1.0
+share_of_senate_district = 0.065
+
+[[overlapping_districts]]
+chamber = "house"
+district = "132"
+share_of_house_district = 0.2417
+share_of_senate_district = 0.0453
+
+[[overlapping_districts]]
+chamber = "house"
+district = "135"
+share_of_house_district = 0.2613
+share_of_senate_district = 0.0286
+
+[[overlapping_districts]]
+chamber = "house"
+district = "131"
+share_of_house_district = 0.0191
+share_of_senate_district = 0.0126
+
+[[overlapping_districts]]
+chamber = "house"
+district = "137"
+share_of_house_district = 0.0263
+share_of_senate_district = 0.0067
+
+[[top_counties]]
+geoid = "42077"
+name = "Lehigh"
+population_share = 0.7367
+
+[[top_counties]]
+geoid = "42095"
+name = "Northampton"
+population_share = 0.2633
+
+[[top_municipalities]]
+class = "third_class_city"
+name = "Allentown"
+population_share = 0.4438
+
+[[top_municipalities]]
+class = "first_class_township"
+name = "Whitehall"
+population_share = 0.1107
+
+[[top_municipalities]]
+class = "first_class_township"
+name = "Salisbury"
+population_share = 0.0517
+
+[[top_municipalities]]
+class = "borough"
+name = "Emmaus"
+population_share = 0.0446
+
+[[top_municipalities]]
+class = "second_class_township"
+name = "Hanover"
+population_share = 0.0445

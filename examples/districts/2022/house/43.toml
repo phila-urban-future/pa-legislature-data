@@ -1,0 +1,58 @@
+chamber = "house"
+district = "43"
+facts_source = "ACS 2023 5-year, census tracts weighted into the district. Built 2026-05-18 by PA Housing Votes build_districts.py."
+land_area_sq_mi = 101.2
+map = "2022"
+shares_note = "population_share values split each municipality's population by land area, so they are approximate where a municipality spans districts."
+
+[facts]
+median_home_value = 283378
+median_household_income = 75832
+owner_burdened_pct = 19.7
+rent_burdened_pct = 38.1
+
+[municipal_class_shares]
+borough = 0.3666
+second_class_township = 0.6334
+
+[[overlapping_districts]]
+chamber = "senate"
+district = "36"
+share_of_house_district = 0.6188
+share_of_senate_district = 0.1831
+
+[[overlapping_districts]]
+chamber = "senate"
+district = "13"
+share_of_house_district = 0.3812
+share_of_senate_district = 0.064
+
+[[top_counties]]
+geoid = "42071"
+name = "Lancaster"
+population_share = 1.0
+
+[[top_municipalities]]
+class = "borough"
+name = "Ephrata"
+population_share = 0.2132
+
+[[top_municipalities]]
+class = "second_class_township"
+name = "Ephrata"
+population_share = 0.1639
+
+[[top_municipalities]]
+class = "second_class_township"
+name = "Upper Leacock"
+population_share = 0.1386
+
+[[top_municipalities]]
+class = "second_class_township"
+name = "West Earl"
+population_share = 0.1321
+
+[[top_municipalities]]
+class = "second_class_township"
+name = "Earl"
+population_share = 0.1109

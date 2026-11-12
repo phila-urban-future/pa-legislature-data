@@ -1,0 +1,63 @@
+chamber = "house"
+district = "139"
+facts_source = "ACS 2023 5-year, census tracts weighted into the district. Built 2026-05-18 by PA Housing Votes build_districts.py."
+land_area_sq_mi = 599.3
+map = "2022"
+shares_note = "population_share values split each municipality's population by land area, so they are approximate where a municipality spans districts."
+
+[facts]
+median_home_value = 257964
+median_household_income = 77190
+owner_burdened_pct = 23.1
+rent_burdened_pct = 40.0
+
+[municipal_class_shares]
+borough = 0.0753
+second_class_township = 0.9247
+
+[[overlapping_districts]]
+chamber = "senate"
+district = "20"
+share_of_house_district = 0.7342
+share_of_senate_district = 0.1712
+
+[[overlapping_districts]]
+chamber = "senate"
+district = "40"
+share_of_house_district = 0.2658
+share_of_senate_district = 0.155
+
+[[top_counties]]
+geoid = "42103"
+name = "Pike"
+population_share = 0.6357
+
+[[top_counties]]
+geoid = "42127"
+name = "Wayne"
+population_share = 0.3643
+
+[[top_municipalities]]
+class = "second_class_township"
+name = "Dingman"
+population_share = 0.1986
+
+[[top_municipalities]]
+class = "second_class_township"
+name = "Blooming Grove"
+population_share = 0.0857
+
+[[top_municipalities]]
+class = "second_class_township"
+name = "Lackawaxen"
+population_share = 0.0809
+
+[[top_municipalities]]
+class = "second_class_township"
+name = "Lake"
+population_share = 0.0762
+
+[[top_municipalities]]
+class = "second_class_township"
+name = "Salem"
+population_share = 0.0647

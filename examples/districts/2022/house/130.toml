@@ -1,0 +1,65 @@
+chamber = "house"
+district = "130"
+facts_source = "ACS 2023 5-year, census tracts weighted into the district. Built 2026-05-18 by PA Housing Votes build_districts.py."
+land_area_sq_mi = 207.6
+map = "2022"
+shares_note = "population_share values split each municipality's population by land area, so they are approximate where a municipality spans districts."
+
+[facts]
+median_home_value = 259919
+median_household_income = 90670
+owner_burdened_pct = 20.8
+rent_burdened_pct = 38.5
+
+[municipal_class_shares]
+borough = 0.2001
+first_class_township = 0.0781
+second_class_township = 0.7218
+
+[[overlapping_districts]]
+chamber = "senate"
+district = "24"
+share_of_house_district = 0.5713
+share_of_senate_district = 0.3417
+
+[[overlapping_districts]]
+chamber = "senate"
+district = "11"
+share_of_house_district = 0.359
+share_of_senate_district = 0.3669
+
+[[overlapping_districts]]
+chamber = "senate"
+district = "48"
+share_of_house_district = 0.0697
+share_of_senate_district = 0.0166
+
+[[top_counties]]
+geoid = "42011"
+name = "Berks"
+population_share = 1.0
+
+[[top_municipalities]]
+class = "second_class_township"
+name = "Maidencreek"
+population_share = 0.1402
+
+[[top_municipalities]]
+class = "second_class_township"
+name = "Longswamp"
+population_share = 0.0853
+
+[[top_municipalities]]
+class = "first_class_township"
+name = "Colebrookdale"
+population_share = 0.0781
+
+[[top_municipalities]]
+class = "second_class_township"
+name = "Washington"
+population_share = 0.0684
+
+[[top_municipalities]]
+class = "borough"
+name = "Boyertown"
+population_share = 0.0652

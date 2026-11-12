@@ -1,0 +1,63 @@
+chamber = "house"
+district = "189"
+facts_source = "ACS 2023 5-year, census tracts weighted into the district. Built 2026-05-18 by PA Housing Votes build_districts.py."
+land_area_sq_mi = 224.4
+map = "2022"
+shares_note = "population_share values split each municipality's population by land area, so they are approximate where a municipality spans districts."
+
+[facts]
+median_home_value = 233376
+median_household_income = 80234
+owner_burdened_pct = 27.7
+rent_burdened_pct = 55.7
+
+[municipal_class_shares]
+borough = 0.2544
+second_class_township = 0.7456
+
+[[overlapping_districts]]
+chamber = "senate"
+district = "20"
+share_of_house_district = 0.6763
+share_of_senate_district = 0.0581
+
+[[overlapping_districts]]
+chamber = "senate"
+district = "40"
+share_of_house_district = 0.3237
+share_of_senate_district = 0.0695
+
+[[top_counties]]
+geoid = "42089"
+name = "Monroe"
+population_share = 0.6944
+
+[[top_counties]]
+geoid = "42103"
+name = "Pike"
+population_share = 0.3056
+
+[[top_municipalities]]
+class = "second_class_township"
+name = "Stroud"
+population_share = 0.1865
+
+[[top_municipalities]]
+class = "second_class_township"
+name = "Lehman"
+population_share = 0.177
+
+[[top_municipalities]]
+class = "borough"
+name = "East Stroudsburg"
+population_share = 0.1496
+
+[[top_municipalities]]
+class = "second_class_township"
+name = "Smithfield"
+population_share = 0.1281
+
+[[top_municipalities]]
+class = "second_class_township"
+name = "Middle Smithfield"
+population_share = 0.1253

@@ -1,0 +1,59 @@
+chamber = "house"
+district = "168"
+facts_source = "ACS 2023 5-year, census tracts weighted into the district. Built 2026-05-18 by PA Housing Votes build_districts.py."
+land_area_sq_mi = 43.0
+map = "2022"
+shares_note = "population_share values split each municipality's population by land area, so they are approximate where a municipality spans districts."
+
+[facts]
+median_home_value = 671399
+median_household_income = 150282
+owner_burdened_pct = 21.8
+rent_burdened_pct = 54.0
+
+[municipal_class_shares]
+first_class_township = 0.5182
+second_class_township = 0.4818
+
+[[overlapping_districts]]
+chamber = "senate"
+district = "9"
+share_of_house_district = 0.4459
+share_of_senate_district = 0.0861
+
+[[overlapping_districts]]
+chamber = "senate"
+district = "17"
+share_of_house_district = 0.3199
+share_of_senate_district = 0.1664
+
+[[overlapping_districts]]
+chamber = "senate"
+district = "26"
+share_of_house_district = 0.2341
+share_of_senate_district = 0.1867
+
+[[top_counties]]
+geoid = "42045"
+name = "Delaware"
+population_share = 1.0
+
+[[top_municipalities]]
+class = "first_class_township"
+name = "Radnor"
+population_share = 0.5182
+
+[[top_municipalities]]
+class = "second_class_township"
+name = "Newtown"
+population_share = 0.2338
+
+[[top_municipalities]]
+class = "second_class_township"
+name = "Middletown"
+population_share = 0.18
+
+[[top_municipalities]]
+class = "second_class_township"
+name = "Edgmont"
+population_share = 0.0679

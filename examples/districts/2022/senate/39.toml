@@ -1,0 +1,78 @@
+chamber = "senate"
+district = "39"
+facts_source = "ACS 2023 5-year, census tracts weighted into the district. Built 2026-05-18 by PA Housing Votes build_districts.py."
+land_area_sq_mi = 603.7
+map = "2022"
+shares_note = "population_share values split each municipality's population by land area, so they are approximate where a municipality spans districts."
+
+[facts]
+median_home_value = 214307
+median_household_income = 80897
+owner_burdened_pct = 16.0
+rent_burdened_pct = 36.2
+
+[municipal_class_shares]
+borough = 0.2488
+first_class_township = 0.2437
+second_class_township = 0.3913
+third_class_city = 0.1163
+
+[[overlapping_districts]]
+chamber = "house"
+district = "59"
+share_of_house_district = 0.4558
+share_of_senate_district = 0.3432
+
+[[overlapping_districts]]
+chamber = "house"
+district = "58"
+share_of_house_district = 0.993
+share_of_senate_district = 0.2726
+
+[[overlapping_districts]]
+chamber = "house"
+district = "57"
+share_of_house_district = 1.0
+share_of_senate_district = 0.1464
+
+[[overlapping_districts]]
+chamber = "house"
+district = "55"
+share_of_house_district = 0.3841
+share_of_senate_district = 0.1414
+
+[[overlapping_districts]]
+chamber = "house"
+district = "56"
+share_of_house_district = 1.0
+share_of_senate_district = 0.0964
+
+[[top_counties]]
+geoid = "42129"
+name = "Westmoreland"
+population_share = 1.0
+
+[[top_municipalities]]
+class = "second_class_township"
+name = "Hempfield"
+population_share = 0.1598
+
+[[top_municipalities]]
+class = "first_class_township"
+name = "North Huntingdon"
+population_share = 0.1219
+
+[[top_municipalities]]
+class = "second_class_township"
+name = "Unity"
+population_share = 0.0825
+
+[[top_municipalities]]
+class = "borough"
+name = "Murrysville"
+population_share = 0.0799
+
+[[top_municipalities]]
+class = "first_class_township"
+name = "Penn"
+population_share = 0.078

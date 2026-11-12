@@ -1,0 +1,59 @@
+chamber = "house"
+district = "40"
+facts_source = "ACS 2023 5-year, census tracts weighted into the district. Built 2026-05-18 by PA Housing Votes build_districts.py."
+land_area_sq_mi = 36.0
+map = "2022"
+shares_note = "population_share values split each municipality's population by land area, so they are approximate where a municipality spans districts."
+
+[facts]
+median_home_value = 353405
+median_household_income = 124779
+owner_burdened_pct = 15.0
+rent_burdened_pct = 42.0
+
+[municipal_class_shares]
+borough = 0.4984
+first_class_township = 0.1538
+second_class_township = 0.3478
+
+[[overlapping_districts]]
+chamber = "senate"
+district = "46"
+share_of_house_district = 0.5442
+share_of_senate_district = 0.0131
+
+[[overlapping_districts]]
+chamber = "senate"
+district = "37"
+share_of_house_district = 0.4558
+share_of_senate_district = 0.0655
+
+[[top_counties]]
+geoid = "42003"
+name = "Allegheny"
+population_share = 0.6522
+
+[[top_counties]]
+geoid = "42125"
+name = "Washington"
+population_share = 0.3478
+
+[[top_municipalities]]
+class = "borough"
+name = "Bethel Park"
+population_share = 0.4984
+
+[[top_municipalities]]
+class = "second_class_township"
+name = "Peters"
+population_share = 0.3477
+
+[[top_municipalities]]
+class = "first_class_township"
+name = "Upper St. Clair"
+population_share = 0.1538
+
+[[top_municipalities]]
+class = "second_class_township"
+name = "Union"
+population_share = 0.0001

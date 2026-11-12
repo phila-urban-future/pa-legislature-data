@@ -1,0 +1,64 @@
+chamber = "house"
+district = "71"
+facts_source = "ACS 2023 5-year, census tracts weighted into the district. Built 2026-05-18 by PA Housing Votes build_districts.py."
+land_area_sq_mi = 425.6
+map = "2022"
+shares_note = "population_share values split each municipality's population by land area, so they are approximate where a municipality spans districts."
+
+[facts]
+median_home_value = 141715
+median_household_income = 64231
+owner_burdened_pct = 14.0
+rent_burdened_pct = 39.9
+
+[municipal_class_shares]
+borough = 0.3156
+first_class_township = 0.0435
+second_class_township = 0.6409
+
+[[overlapping_districts]]
+chamber = "senate"
+district = "35"
+share_of_house_district = 0.8381
+share_of_senate_district = 0.1658
+
+[[overlapping_districts]]
+chamber = "senate"
+district = "32"
+share_of_house_district = 0.1619
+share_of_senate_district = 0.024
+
+[[top_counties]]
+geoid = "42021"
+name = "Cambria"
+population_share = 0.8651
+
+[[top_counties]]
+geoid = "42111"
+name = "Somerset"
+population_share = 0.1349
+
+[[top_municipalities]]
+class = "second_class_township"
+name = "Richland"
+population_share = 0.1942
+
+[[top_municipalities]]
+class = "second_class_township"
+name = "Adams"
+population_share = 0.0914
+
+[[top_municipalities]]
+class = "borough"
+name = "Windber"
+population_share = 0.0625
+
+[[top_municipalities]]
+class = "second_class_township"
+name = "Portage"
+population_share = 0.0547
+
+[[top_municipalities]]
+class = "second_class_township"
+name = "Paint"
+population_share = 0.0485

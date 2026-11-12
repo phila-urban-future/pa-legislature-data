@@ -1,0 +1,53 @@
+chamber = "house"
+district = "136"
+facts_source = "ACS 2023 5-year, census tracts weighted into the district. Built 2026-05-18 by PA Housing Votes build_districts.py."
+land_area_sq_mi = 41.9
+map = "2022"
+shares_note = "population_share values split each municipality's population by land area, so they are approximate where a municipality spans districts."
+
+[facts]
+median_home_value = 226755
+median_household_income = 84241
+owner_burdened_pct = 18.0
+rent_burdened_pct = 43.6
+
+[municipal_class_shares]
+borough = 0.2887
+second_class_township = 0.2617
+third_class_city = 0.4496
+
+[[overlapping_districts]]
+chamber = "senate"
+district = "18"
+share_of_house_district = 1.0
+share_of_senate_district = 0.1719
+
+[[top_counties]]
+geoid = "42095"
+name = "Northampton"
+population_share = 1.0
+
+[[top_municipalities]]
+class = "third_class_city"
+name = "Easton"
+population_share = 0.4496
+
+[[top_municipalities]]
+class = "borough"
+name = "Wilson"
+population_share = 0.1267
+
+[[top_municipalities]]
+class = "second_class_township"
+name = "Williams"
+population_share = 0.1013
+
+[[top_municipalities]]
+class = "second_class_township"
+name = "Lower Saucon"
+population_share = 0.0948
+
+[[top_municipalities]]
+class = "borough"
+name = "Hellertown"
+population_share = 0.0946

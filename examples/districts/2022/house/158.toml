@@ -1,0 +1,58 @@
+chamber = "house"
+district = "158"
+facts_source = "ACS 2023 5-year, census tracts weighted into the district. Built 2026-05-18 by PA Housing Votes build_districts.py."
+land_area_sq_mi = 119.6
+map = "2022"
+shares_note = "population_share values split each municipality's population by land area, so they are approximate where a municipality spans districts."
+
+[facts]
+median_home_value = 498667
+median_household_income = 143982
+owner_burdened_pct = 19.9
+rent_burdened_pct = 45.3
+
+[municipal_class_shares]
+borough = 0.1154
+second_class_township = 0.8846
+
+[[overlapping_districts]]
+chamber = "senate"
+district = "19"
+share_of_house_district = 0.5257
+share_of_senate_district = 0.193
+
+[[overlapping_districts]]
+chamber = "senate"
+district = "9"
+share_of_house_district = 0.4743
+share_of_senate_district = 0.2563
+
+[[top_counties]]
+geoid = "42029"
+name = "Chester"
+population_share = 1.0
+
+[[top_municipalities]]
+class = "second_class_township"
+name = "West Bradford"
+population_share = 0.227
+
+[[top_municipalities]]
+class = "second_class_township"
+name = "New Garden"
+population_share = 0.1786
+
+[[top_municipalities]]
+class = "second_class_township"
+name = "Kennett"
+population_share = 0.137
+
+[[top_municipalities]]
+class = "second_class_township"
+name = "East Fallowfield"
+population_share = 0.121
+
+[[top_municipalities]]
+class = "second_class_township"
+name = "East Marlborough"
+population_share = 0.1183

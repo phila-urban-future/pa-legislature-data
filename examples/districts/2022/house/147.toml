@@ -1,0 +1,58 @@
+chamber = "house"
+district = "147"
+facts_source = "ACS 2023 5-year, census tracts weighted into the district. Built 2026-05-18 by PA Housing Votes build_districts.py."
+land_area_sq_mi = 94.6
+map = "2022"
+shares_note = "population_share values split each municipality's population by land area, so they are approximate where a municipality spans districts."
+
+[facts]
+median_home_value = 411031
+median_household_income = 133191
+owner_burdened_pct = 15.8
+rent_burdened_pct = 39.4
+
+[municipal_class_shares]
+first_class_township = 0.0869
+second_class_township = 0.9131
+
+[[overlapping_districts]]
+chamber = "senate"
+district = "24"
+share_of_house_district = 0.8809
+share_of_senate_district = 0.239
+
+[[overlapping_districts]]
+chamber = "senate"
+district = "12"
+share_of_house_district = 0.1191
+share_of_senate_district = 0.0775
+
+[[top_counties]]
+geoid = "42091"
+name = "Montgomery"
+population_share = 1.0
+
+[[top_municipalities]]
+class = "second_class_township"
+name = "Lower Salford"
+population_share = 0.2334
+
+[[top_municipalities]]
+class = "second_class_township"
+name = "New Hanover"
+population_share = 0.1937
+
+[[top_municipalities]]
+class = "second_class_township"
+name = "Franconia"
+population_share = 0.1587
+
+[[top_municipalities]]
+class = "second_class_township"
+name = "Douglass"
+population_share = 0.1557
+
+[[top_municipalities]]
+class = "first_class_township"
+name = "Upper Pottsgrove"
+population_share = 0.0869

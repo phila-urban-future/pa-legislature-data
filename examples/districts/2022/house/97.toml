@@ -1,0 +1,58 @@
+chamber = "house"
+district = "97"
+facts_source = "ACS 2023 5-year, census tracts weighted into the district. Built 2026-05-18 by PA Housing Votes build_districts.py."
+land_area_sq_mi = 106.6
+map = "2022"
+shares_note = "population_share values split each municipality's population by land area, so they are approximate where a municipality spans districts."
+
+[facts]
+median_home_value = 305079
+median_household_income = 96206
+owner_burdened_pct = 19.0
+rent_burdened_pct = 46.0
+
+[municipal_class_shares]
+first_class_township = 0.1779
+second_class_township = 0.8221
+
+[[overlapping_districts]]
+chamber = "senate"
+district = "13"
+share_of_house_district = 0.9356
+share_of_senate_district = 0.1842
+
+[[overlapping_districts]]
+chamber = "senate"
+district = "36"
+share_of_house_district = 0.0644
+share_of_senate_district = 0.0223
+
+[[top_counties]]
+geoid = "42071"
+name = "Lancaster"
+population_share = 1.0
+
+[[top_municipalities]]
+class = "second_class_township"
+name = "Manor"
+population_share = 0.2569
+
+[[top_municipalities]]
+class = "second_class_township"
+name = "East Lampeter"
+population_share = 0.2239
+
+[[top_municipalities]]
+class = "second_class_township"
+name = "West Lampeter"
+population_share = 0.2194
+
+[[top_municipalities]]
+class = "first_class_township"
+name = "Manheim"
+population_share = 0.1779
+
+[[top_municipalities]]
+class = "second_class_township"
+name = "Pequea"
+population_share = 0.0727

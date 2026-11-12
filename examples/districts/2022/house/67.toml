@@ -1,0 +1,63 @@
+chamber = "house"
+district = "67"
+facts_source = "ACS 2023 5-year, census tracts weighted into the district. Built 2026-05-18 by PA Housing Votes build_districts.py."
+land_area_sq_mi = 2457.2
+map = "2022"
+shares_note = "population_share values split each municipality's population by land area, so they are approximate where a municipality spans districts."
+
+[facts]
+median_home_value = 111624
+median_household_income = 61404
+owner_burdened_pct = 14.6
+rent_burdened_pct = 35.9
+
+[municipal_class_shares]
+borough = 0.2743
+second_class_township = 0.5986
+third_class_city = 0.1271
+
+[[overlapping_districts]]
+chamber = "senate"
+district = "25"
+share_of_house_district = 1.0
+share_of_senate_district = 0.4535
+
+[[top_counties]]
+geoid = "42083"
+name = "McKean"
+population_share = 0.6593
+
+[[top_counties]]
+geoid = "42105"
+name = "Potter"
+population_share = 0.2673
+
+[[top_counties]]
+geoid = "42023"
+name = "Cameron"
+population_share = 0.0735
+
+[[top_municipalities]]
+class = "third_class_city"
+name = "Bradford"
+population_share = 0.1271
+
+[[top_municipalities]]
+class = "second_class_township"
+name = "Bradford"
+population_share = 0.0778
+
+[[top_municipalities]]
+class = "second_class_township"
+name = "Foster"
+population_share = 0.0656
+
+[[top_municipalities]]
+class = "borough"
+name = "Kane"
+population_share = 0.0587
+
+[[top_municipalities]]
+class = "second_class_township"
+name = "Keating"
+population_share = 0.0445

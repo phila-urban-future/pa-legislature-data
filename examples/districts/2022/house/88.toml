@@ -1,0 +1,58 @@
+chamber = "house"
+district = "88"
+facts_source = "ACS 2023 5-year, census tracts weighted into the district. Built 2026-05-18 by PA Housing Votes build_districts.py."
+land_area_sq_mi = 27.5
+map = "2022"
+shares_note = "population_share values split each municipality's population by land area, so they are approximate where a municipality spans districts."
+
+[facts]
+median_home_value = 274679
+median_household_income = 95031
+owner_burdened_pct = 14.9
+rent_burdened_pct = 38.4
+
+[municipal_class_shares]
+borough = 0.2926
+first_class_township = 0.7074
+
+[[overlapping_districts]]
+chamber = "senate"
+district = "34"
+share_of_house_district = 0.6313
+share_of_senate_district = 0.0133
+
+[[overlapping_districts]]
+chamber = "senate"
+district = "31"
+share_of_house_district = 0.3687
+share_of_senate_district = 0.0309
+
+[[top_counties]]
+geoid = "42041"
+name = "Cumberland"
+population_share = 1.0
+
+[[top_municipalities]]
+class = "first_class_township"
+name = "Hampden"
+population_share = 0.5229
+
+[[top_municipalities]]
+class = "first_class_township"
+name = "Lower Allen"
+population_share = 0.1845
+
+[[top_municipalities]]
+class = "borough"
+name = "Mechanicsburg"
+population_share = 0.1484
+
+[[top_municipalities]]
+class = "borough"
+name = "New Cumberland"
+population_share = 0.1172
+
+[[top_municipalities]]
+class = "borough"
+name = "Shiremanstown"
+population_share = 0.027

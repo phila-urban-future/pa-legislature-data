@@ -1,0 +1,52 @@
+chamber = "house"
+district = "142"
+facts_source = "ACS 2023 5-year, census tracts weighted into the district. Built 2026-05-18 by PA Housing Votes build_districts.py."
+land_area_sq_mi = 26.9
+map = "2022"
+shares_note = "population_share values split each municipality's population by land area, so they are approximate where a municipality spans districts."
+
+[facts]
+median_home_value = 428297
+median_household_income = 109059
+owner_burdened_pct = 21.8
+rent_burdened_pct = 52.7
+
+[municipal_class_shares]
+borough = 0.0824
+second_class_township = 0.9176
+
+[[overlapping_districts]]
+chamber = "senate"
+district = "6"
+share_of_house_district = 1.0
+share_of_senate_district = 0.216
+
+[[top_counties]]
+geoid = "42017"
+name = "Bucks"
+population_share = 1.0
+
+[[top_municipalities]]
+class = "second_class_township"
+name = "Middletown"
+population_share = 0.5392
+
+[[top_municipalities]]
+class = "second_class_township"
+name = "Lower Southampton"
+population_share = 0.2988
+
+[[top_municipalities]]
+class = "second_class_township"
+name = "Northampton"
+population_share = 0.0796
+
+[[top_municipalities]]
+class = "borough"
+name = "Penndel"
+population_share = 0.0365
+
+[[top_municipalities]]
+class = "borough"
+name = "Langhorne Manor"
+population_share = 0.0231

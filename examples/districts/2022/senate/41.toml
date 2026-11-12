@@ -1,0 +1,98 @@
+chamber = "senate"
+district = "41"
+facts_source = "ACS 2023 5-year, census tracts weighted into the district. Built 2026-05-18 by PA Housing Votes build_districts.py."
+land_area_sq_mi = 2107.5
+map = "2022"
+shares_note = "population_share values split each municipality's population by land area, so they are approximate where a municipality spans districts."
+
+[facts]
+median_home_value = 152721
+median_household_income = 63574
+owner_burdened_pct = 15.5
+rent_burdened_pct = 37.9
+
+[municipal_class_shares]
+borough = 0.2498
+second_class_township = 0.6355
+third_class_city = 0.1147
+
+[[overlapping_districts]]
+chamber = "house"
+district = "66"
+share_of_house_district = 0.5446
+share_of_senate_district = 0.2534
+
+[[overlapping_districts]]
+chamber = "house"
+district = "62"
+share_of_house_district = 1.0
+share_of_senate_district = 0.2341
+
+[[overlapping_districts]]
+chamber = "house"
+district = "63"
+share_of_house_district = 0.41
+share_of_senate_district = 0.1988
+
+[[overlapping_districts]]
+chamber = "house"
+district = "60"
+share_of_house_district = 1.0
+share_of_senate_district = 0.1326
+
+[[overlapping_districts]]
+chamber = "house"
+district = "59"
+share_of_house_district = 0.5442
+share_of_senate_district = 0.1165
+
+[[overlapping_districts]]
+chamber = "house"
+district = "55"
+share_of_house_district = 0.6159
+share_of_senate_district = 0.0645
+
+[[top_counties]]
+geoid = "42129"
+name = "Westmoreland"
+population_share = 0.3473
+
+[[top_counties]]
+geoid = "42063"
+name = "Indiana"
+population_share = 0.328
+
+[[top_counties]]
+geoid = "42005"
+name = "Armstrong"
+population_share = 0.2565
+
+[[top_counties]]
+geoid = "42065"
+name = "Jefferson"
+population_share = 0.0683
+
+[[top_municipalities]]
+class = "second_class_township"
+name = "White"
+population_share = 0.0602
+
+[[top_municipalities]]
+class = "borough"
+name = "Indiana"
+population_share = 0.0558
+
+[[top_municipalities]]
+class = "second_class_township"
+name = "Derry"
+population_share = 0.0534
+
+[[top_municipalities]]
+class = "third_class_city"
+name = "New Kensington"
+population_share = 0.0476
+
+[[top_municipalities]]
+class = "third_class_city"
+name = "Lower Burrell"
+population_share = 0.046

@@ -1,0 +1,64 @@
+chamber = "house"
+district = "117"
+facts_source = "ACS 2023 5-year, census tracts weighted into the district. Built 2026-05-18 by PA Housing Votes build_districts.py."
+land_area_sq_mi = 496.8
+map = "2022"
+shares_note = "population_share values split each municipality's population by land area, so they are approximate where a municipality spans districts."
+
+[facts]
+median_home_value = 202863
+median_household_income = 79608
+owner_burdened_pct = 20.8
+rent_burdened_pct = 30.1
+
+[municipal_class_shares]
+borough = 0.2523
+second_class_township = 0.7477
+
+[[overlapping_districts]]
+chamber = "senate"
+district = "27"
+share_of_house_district = 0.4593
+share_of_senate_district = 0.1367
+
+[[overlapping_districts]]
+chamber = "senate"
+district = "20"
+share_of_house_district = 0.3761
+share_of_senate_district = 0.0706
+
+[[overlapping_districts]]
+chamber = "senate"
+district = "29"
+share_of_house_district = 0.1646
+share_of_senate_district = 0.0597
+
+[[top_counties]]
+geoid = "42079"
+name = "Luzerne"
+population_share = 1.0
+
+[[top_municipalities]]
+class = "second_class_township"
+name = "Butler"
+population_share = 0.1571
+
+[[top_municipalities]]
+class = "second_class_township"
+name = "Salem"
+population_share = 0.0653
+
+[[top_municipalities]]
+class = "second_class_township"
+name = "Sugarloaf"
+population_share = 0.0634
+
+[[top_municipalities]]
+class = "borough"
+name = "Freeland"
+population_share = 0.0621
+
+[[top_municipalities]]
+class = "second_class_township"
+name = "Foster"
+population_share = 0.0557

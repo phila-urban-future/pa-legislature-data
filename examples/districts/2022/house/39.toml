@@ -1,0 +1,71 @@
+chamber = "house"
+district = "39"
+facts_source = "ACS 2023 5-year, census tracts weighted into the district. Built 2026-05-18 by PA Housing Votes build_districts.py."
+land_area_sq_mi = 93.8
+map = "2022"
+shares_note = "population_share values split each municipality's population by land area, so they are approximate where a municipality spans districts."
+
+[facts]
+median_home_value = 210318
+median_household_income = 90751
+owner_burdened_pct = 14.3
+rent_burdened_pct = 39.0
+
+[municipal_class_shares]
+borough = 0.3799
+first_class_township = 0.1943
+second_class_township = 0.3633
+third_class_city = 0.0625
+
+[[overlapping_districts]]
+chamber = "senate"
+district = "45"
+share_of_house_district = 0.4542
+share_of_senate_district = 0.2618
+
+[[overlapping_districts]]
+chamber = "senate"
+district = "37"
+share_of_house_district = 0.3001
+share_of_senate_district = 0.1146
+
+[[overlapping_districts]]
+chamber = "senate"
+district = "46"
+share_of_house_district = 0.2458
+share_of_senate_district = 0.0157
+
+[[top_counties]]
+geoid = "42003"
+name = "Allegheny"
+population_share = 0.7902
+
+[[top_counties]]
+geoid = "42125"
+name = "Washington"
+population_share = 0.2098
+
+[[top_municipalities]]
+class = "second_class_township"
+name = "South Park"
+population_share = 0.208
+
+[[top_municipalities]]
+class = "first_class_township"
+name = "Elizabeth"
+population_share = 0.1943
+
+[[top_municipalities]]
+class = "borough"
+name = "Jefferson Hills"
+population_share = 0.1871
+
+[[top_municipalities]]
+class = "borough"
+name = "Pleasant Hills"
+population_share = 0.1279
+
+[[top_municipalities]]
+class = "second_class_township"
+name = "Union"
+population_share = 0.0819

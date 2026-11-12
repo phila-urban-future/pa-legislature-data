@@ -1,0 +1,42 @@
+chamber = "house"
+district = "1"
+facts_source = "ACS 2023 5-year, census tracts weighted into the district. Built 2026-05-18 by PA Housing Votes build_districts.py."
+land_area_sq_mi = 14.2
+map = "2022"
+shares_note = "population_share values split each municipality's population by land area, so they are approximate where a municipality spans districts."
+
+[facts]
+median_home_value = 105019
+median_household_income = 46543
+owner_burdened_pct = 20.5
+rent_burdened_pct = 51.6
+
+[municipal_class_shares]
+first_class_township = 0.0584
+third_class_city = 0.9416
+
+[[overlapping_districts]]
+chamber = "senate"
+district = "49"
+share_of_house_district = 1.0
+share_of_senate_district = 0.5189
+
+[[top_counties]]
+geoid = "42049"
+name = "Erie"
+population_share = 1.0
+
+[[top_municipalities]]
+class = "third_class_city"
+name = "Erie"
+population_share = 0.9416
+
+[[top_municipalities]]
+class = "first_class_township"
+name = "Lawrence Park"
+population_share = 0.0584
+
+[[top_municipalities]]
+class = "other"
+name = "County subdivisions not defined"
+population_share = 0.0

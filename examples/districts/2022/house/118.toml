@@ -1,0 +1,58 @@
+chamber = "house"
+district = "118"
+facts_source = "ACS 2023 5-year, census tracts weighted into the district. Built 2026-05-18 by PA Housing Votes build_districts.py."
+land_area_sq_mi = 111.0
+map = "2022"
+shares_note = "population_share values split each municipality's population by land area, so they are approximate where a municipality spans districts."
+
+[facts]
+median_home_value = 181240
+median_household_income = 68593
+owner_burdened_pct = 18.5
+rent_burdened_pct = 38.4
+
+[municipal_class_shares]
+borough = 0.6538
+second_class_township = 0.2234
+third_class_city = 0.1229
+
+[[overlapping_districts]]
+chamber = "senate"
+district = "22"
+share_of_house_district = 1.0
+share_of_senate_district = 0.3929
+
+[[top_counties]]
+geoid = "42079"
+name = "Luzerne"
+population_share = 0.5416
+
+[[top_counties]]
+geoid = "42069"
+name = "Lackawanna"
+population_share = 0.4584
+
+[[top_municipalities]]
+class = "borough"
+name = "Old Forge"
+population_share = 0.1376
+
+[[top_municipalities]]
+class = "third_class_city"
+name = "Pittston"
+population_share = 0.1229
+
+[[top_municipalities]]
+class = "borough"
+name = "Taylor"
+population_share = 0.101
+
+[[top_municipalities]]
+class = "borough"
+name = "Moosic"
+population_share = 0.096
+
+[[top_municipalities]]
+class = "borough"
+name = "Duryea"
+population_share = 0.0815

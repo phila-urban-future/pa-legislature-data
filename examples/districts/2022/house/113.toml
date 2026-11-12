@@ -1,0 +1,59 @@
+chamber = "house"
+district = "113"
+facts_source = "ACS 2023 5-year, census tracts weighted into the district. Built 2026-05-18 by PA Housing Votes build_districts.py."
+land_area_sq_mi = 158.3
+map = "2022"
+shares_note = "population_share values split each municipality's population by land area, so they are approximate where a municipality spans districts."
+
+[facts]
+median_home_value = 163780
+median_household_income = 59168
+owner_burdened_pct = 22.0
+rent_burdened_pct = 43.5
+
+[municipal_class_shares]
+borough = 0.0309
+second_class_a_city = 0.753
+second_class_township = 0.216
+
+[[overlapping_districts]]
+chamber = "senate"
+district = "40"
+share_of_house_district = 0.9071
+share_of_senate_district = 0.1354
+
+[[overlapping_districts]]
+chamber = "senate"
+district = "22"
+share_of_house_district = 0.0929
+share_of_senate_district = 0.052
+
+[[top_counties]]
+geoid = "42069"
+name = "Lackawanna"
+population_share = 1.0
+
+[[top_municipalities]]
+class = "second_class_a_city"
+name = "Scranton"
+population_share = 0.753
+
+[[top_municipalities]]
+class = "second_class_township"
+name = "Spring Brook"
+population_share = 0.0467
+
+[[top_municipalities]]
+class = "second_class_township"
+name = "Madison"
+population_share = 0.0404
+
+[[top_municipalities]]
+class = "second_class_township"
+name = "Roaring Brook"
+population_share = 0.0393
+
+[[top_municipalities]]
+class = "second_class_township"
+name = "Covington"
+population_share = 0.0381

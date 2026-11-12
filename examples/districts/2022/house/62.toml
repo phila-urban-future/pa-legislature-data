@@ -1,0 +1,52 @@
+chamber = "house"
+district = "62"
+facts_source = "ACS 2023 5-year, census tracts weighted into the district. Built 2026-05-18 by PA Housing Votes build_districts.py."
+land_area_sq_mi = 493.3
+map = "2022"
+shares_note = "population_share values split each municipality's population by land area, so they are approximate where a municipality spans districts."
+
+[facts]
+median_home_value = 151987
+median_household_income = 60138
+owner_burdened_pct = 16.5
+rent_burdened_pct = 43.7
+
+[municipal_class_shares]
+borough = 0.3275
+second_class_township = 0.6725
+
+[[overlapping_districts]]
+chamber = "senate"
+district = "41"
+share_of_house_district = 1.0
+share_of_senate_district = 0.2341
+
+[[top_counties]]
+geoid = "42063"
+name = "Indiana"
+population_share = 1.0
+
+[[top_municipalities]]
+class = "second_class_township"
+name = "White"
+population_share = 0.2336
+
+[[top_municipalities]]
+class = "borough"
+name = "Indiana"
+population_share = 0.2166
+
+[[top_municipalities]]
+class = "second_class_township"
+name = "Center"
+population_share = 0.067
+
+[[top_municipalities]]
+class = "second_class_township"
+name = "Burrell"
+population_share = 0.0532
+
+[[top_municipalities]]
+class = "borough"
+name = "Blairsville"
+population_share = 0.0491

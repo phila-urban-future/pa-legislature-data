@@ -1,0 +1,53 @@
+chamber = "house"
+district = "44"
+facts_source = "ACS 2023 5-year, census tracts weighted into the district. Built 2026-05-18 by PA Housing Votes build_districts.py."
+land_area_sq_mi = 106.8
+map = "2022"
+shares_note = "population_share values split each municipality's population by land area, so they are approximate where a municipality spans districts."
+
+[facts]
+median_home_value = 303348
+median_household_income = 110349
+owner_burdened_pct = 17.3
+rent_burdened_pct = 34.1
+
+[municipal_class_shares]
+borough = 0.1592
+first_class_township = 0.086
+second_class_township = 0.7547
+
+[[overlapping_districts]]
+chamber = "senate"
+district = "37"
+share_of_house_district = 1.0
+share_of_senate_district = 0.4293
+
+[[top_counties]]
+geoid = "42003"
+name = "Allegheny"
+population_share = 1.0
+
+[[top_municipalities]]
+class = "second_class_township"
+name = "Moon"
+population_share = 0.4108
+
+[[top_municipalities]]
+class = "second_class_township"
+name = "North Fayette"
+population_share = 0.2457
+
+[[top_municipalities]]
+class = "second_class_township"
+name = "Findlay"
+population_share = 0.0983
+
+[[top_municipalities]]
+class = "borough"
+name = "Sewickley"
+population_share = 0.0588
+
+[[top_municipalities]]
+class = "first_class_township"
+name = "Crescent"
+population_share = 0.0353

@@ -1,0 +1,52 @@
+chamber = "house"
+district = "69"
+facts_source = "ACS 2023 5-year, census tracts weighted into the district. Built 2026-05-18 by PA Housing Votes build_districts.py."
+land_area_sq_mi = 1005.7
+map = "2022"
+shares_note = "population_share values split each municipality's population by land area, so they are approximate where a municipality spans districts."
+
+[facts]
+median_home_value = 140196
+median_household_income = 60976
+owner_burdened_pct = 16.7
+rent_burdened_pct = 35.4
+
+[municipal_class_shares]
+borough = 0.295
+second_class_township = 0.705
+
+[[overlapping_districts]]
+chamber = "senate"
+district = "32"
+share_of_house_district = 1.0
+share_of_senate_district = 0.3492
+
+[[top_counties]]
+geoid = "42111"
+name = "Somerset"
+population_share = 1.0
+
+[[top_municipalities]]
+class = "second_class_township"
+name = "Somerset"
+population_share = 0.1795
+
+[[top_municipalities]]
+class = "second_class_township"
+name = "Conemaugh"
+population_share = 0.1035
+
+[[top_municipalities]]
+class = "borough"
+name = "Somerset"
+population_share = 0.0923
+
+[[top_municipalities]]
+class = "second_class_township"
+name = "Jenner"
+population_share = 0.0565
+
+[[top_municipalities]]
+class = "second_class_township"
+name = "Elk Lick"
+population_share = 0.0373

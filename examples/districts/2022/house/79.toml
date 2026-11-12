@@ -1,0 +1,48 @@
+chamber = "house"
+district = "79"
+facts_source = "ACS 2023 5-year, census tracts weighted into the district. Built 2026-05-18 by PA Housing Votes build_districts.py."
+land_area_sq_mi = 86.1
+map = "2022"
+shares_note = "population_share values split each municipality's population by land area, so they are approximate where a municipality spans districts."
+
+[facts]
+median_home_value = 129354
+median_household_income = 56429
+owner_burdened_pct = 15.2
+rent_burdened_pct = 47.2
+
+[municipal_class_shares]
+borough = 0.0017
+second_class_township = 0.3026
+third_class_city = 0.6958
+
+[[overlapping_districts]]
+chamber = "senate"
+district = "30"
+share_of_house_district = 1.0
+share_of_senate_district = 0.0325
+
+[[top_counties]]
+geoid = "42013"
+name = "Blair"
+population_share = 1.0
+
+[[top_municipalities]]
+class = "third_class_city"
+name = "Altoona"
+population_share = 0.6958
+
+[[top_municipalities]]
+class = "second_class_township"
+name = "Logan"
+population_share = 0.1976
+
+[[top_municipalities]]
+class = "second_class_township"
+name = "Allegheny"
+population_share = 0.105
+
+[[top_municipalities]]
+class = "borough"
+name = "Tunnelhill"
+population_share = 0.0017

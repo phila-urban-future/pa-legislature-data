@@ -1,0 +1,58 @@
+chamber = "house"
+district = "163"
+facts_source = "ACS 2023 5-year, census tracts weighted into the district. Built 2026-05-18 by PA Housing Votes build_districts.py."
+land_area_sq_mi = 7.3
+map = "2022"
+shares_note = "population_share values split each municipality's population by land area, so they are approximate where a municipality spans districts."
+
+[facts]
+median_home_value = 217626
+median_household_income = 79851
+owner_burdened_pct = 27.9
+rent_burdened_pct = 45.7
+
+[municipal_class_shares]
+borough = 0.2684
+first_class_township = 0.7316
+
+[[overlapping_districts]]
+chamber = "senate"
+district = "26"
+share_of_house_district = 0.8031
+share_of_senate_district = 0.1086
+
+[[overlapping_districts]]
+chamber = "senate"
+district = "8"
+share_of_house_district = 0.1969
+share_of_senate_district = 0.0516
+
+[[top_counties]]
+geoid = "42045"
+name = "Delaware"
+population_share = 1.0
+
+[[top_municipalities]]
+class = "first_class_township"
+name = "Upper Darby"
+population_share = 0.682
+
+[[top_municipalities]]
+class = "borough"
+name = "Collingdale"
+population_share = 0.1195
+
+[[top_municipalities]]
+class = "borough"
+name = "Clifton Heights"
+population_share = 0.092
+
+[[top_municipalities]]
+class = "borough"
+name = "Aldan"
+population_share = 0.0569
+
+[[top_municipalities]]
+class = "first_class_township"
+name = "Darby"
+population_share = 0.0496

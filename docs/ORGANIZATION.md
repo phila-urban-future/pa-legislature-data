@@ -26,6 +26,12 @@ Before starting, read these files in `phl-council-data`:
 
 The harvester history is on the `import-harvester` branch, PR #1.
 
+**For worked examples, see [`examples/`](../examples).** It holds 41 real
+bills (the housing and transportation bills CPUF projects already track),
+their 263 sponsors and voters, and all 253 House and Senate districts, all
+built in the shape this guide proposes. Its README lists what the examples
+get wrong.
+
 ---
 
 ## 1. Decided
@@ -134,6 +140,7 @@ data.
 | Source | What it gives | Notes |
 |---|---|---|
 | Bill History export, `https://www.palegis.us/data/file?documentType=BillHistoryData&session=2025_0` | Every bill in a session: type, short title, sponsors (with party, chamber and district), printer's-number history with PDF links, full action history, amendments, co-sponsorship memo link | A zip containing one XML file. The 2025–26 regular session had 5,280 bills on 2026-11-12. Sessions go back to 1969, and special sessions are `_1`, `_2` and so on. Refreshed hourly on weekdays. **This is the backbone.** |
+| (Bill History export, continued) | | The 2023-24 export spells the sponsor attribute `distictNumber`, where later exports use `districtNumber`. Accept both, and expect other quirks in older sessions. |
 | House and Senate RSS feeds (see `/data`) | Recent activity | Optional, as a cheap "did anything change" check between full pulls. |
 | Floor roll calls, `/{house\|senate}/roll-calls/summary?sessYr=2025&sessInd=0&rcNum=N` | Each member's vote | **The XML has only the tally** (`(203-0)`), not who voted how. Per-member votes come from these pages. |
 | Committee roll calls, `/{chamber}/committees/roll-call-votes/vote-list/vote-summary?committeecode=X&rollcallid=Y&sessYr=Z&sessInd=0` | Committee votes | Unlike in Philly, PA committee votes are recorded per member. |
@@ -210,7 +217,11 @@ Proposed path: `members/${{ member_id }}`.
     pattern.
 - Store palegis's stable key as `palegis_bio_id`.
 - People move between chambers. Make terms a list rather than Philly's text
-  field: `terms[] = {chamber, district, party, start, end}`.
+  field: `terms[] = {chamber, district, map, party, start, end}`.
+  - `map` names the district map in force, such as `2022`. With `chamber`
+    and `district`, it joins a term to `districts/`.
+  - The examples use `session` in place of `start` and `end`, because the
+    sources they're built from have no dates.
 - **No Council member and legislator should share a `member_id`.** The two
   repos are separate namespaces. Anyone joining across them should prefix
   the ID with the jurisdiction.
@@ -227,6 +238,34 @@ calls need it. Fields:
 - `code`
 - `name`
 - `members[]` for each session: `{session, member_id, role}`
+
+### `districts/` (proposal: one file per district per map)
+
+Proposed path: `districts/${{ map }}/${{ chamber }}/${{ district }}`, for
+example `districts/2022/house/182.toml`.
+
+- **The map is part of the key.** Districts are redrawn after every census,
+  so House District 182 under the 2012 map is a different place from HD-182
+  under the 2022 map.
+- **Fields:**
+  - `land_area_sq_mi`;
+  - `top_counties[]` and `top_municipalities[]`, each with a population
+    share;
+  - `overlapping_districts[]`: the Senate districts that cover a House
+    district, or the reverse;
+  - Census `facts`, with a `facts_source` saying which survey and year.
+- **Shapes stay out of TOML.** They're kept as one GeoJSON file per chamber
+  per map, with `map`, `chamber` and `district` on each feature.
+
+This sheet has no Philly equivalent yet. Philly's councilmanic districts
+would fit the same shape.
+
+- **Population needs care.** The examples come from PA Housing Votes'
+  district build, which splits each municipality's population by land area.
+  That's fine in townships but wrong inside Philadelphia and other cities
+  that span several districts.
+- **The real sheet should take population from census blocks or tracts.**
+  The examples omit population, and see `examples/README.md` for details.
 
 ### Later
 

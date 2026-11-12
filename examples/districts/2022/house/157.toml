@@ -1,0 +1,52 @@
+chamber = "house"
+district = "157"
+facts_source = "ACS 2023 5-year, census tracts weighted into the district. Built 2026-05-18 by PA Housing Votes build_districts.py."
+land_area_sq_mi = 54.6
+map = "2022"
+shares_note = "population_share values split each municipality's population by land area, so they are approximate where a municipality spans districts."
+
+[facts]
+median_home_value = 668658
+median_household_income = 182974
+owner_burdened_pct = 17.5
+rent_burdened_pct = 36.9
+
+[municipal_class_shares]
+second_class_township = 1.0
+
+[[overlapping_districts]]
+chamber = "senate"
+district = "19"
+share_of_house_district = 0.8389
+share_of_senate_district = 0.1412
+
+[[overlapping_districts]]
+chamber = "senate"
+district = "44"
+share_of_house_district = 0.1611
+share_of_senate_district = 0.0245
+
+[[top_counties]]
+geoid = "42029"
+name = "Chester"
+population_share = 1.0
+
+[[top_municipalities]]
+class = "second_class_township"
+name = "Tredyffrin"
+population_share = 0.5056
+
+[[top_municipalities]]
+class = "second_class_township"
+name = "Willistown"
+population_share = 0.1793
+
+[[top_municipalities]]
+class = "second_class_township"
+name = "Easttown"
+population_share = 0.175
+
+[[top_municipalities]]
+class = "second_class_township"
+name = "Schuylkill"
+population_share = 0.14

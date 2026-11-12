@@ -1,0 +1,63 @@
+chamber = "house"
+district = "98"
+facts_source = "ACS 2023 5-year, census tracts weighted into the district. Built 2026-05-18 by PA Housing Votes build_districts.py."
+land_area_sq_mi = 129.4
+map = "2022"
+shares_note = "population_share values split each municipality's population by land area, so they are approximate where a municipality spans districts."
+
+[facts]
+median_home_value = 272328
+median_household_income = 87698
+owner_burdened_pct = 16.1
+rent_burdened_pct = 48.4
+
+[municipal_class_shares]
+borough = 0.3454
+second_class_township = 0.6546
+
+[[overlapping_districts]]
+chamber = "senate"
+district = "36"
+share_of_house_district = 0.6763
+share_of_senate_district = 0.2668
+
+[[overlapping_districts]]
+chamber = "senate"
+district = "48"
+share_of_house_district = 0.3237
+share_of_senate_district = 0.05
+
+[[top_counties]]
+geoid = "42071"
+name = "Lancaster"
+population_share = 0.8153
+
+[[top_counties]]
+geoid = "42075"
+name = "Lebanon"
+population_share = 0.1847
+
+[[top_municipalities]]
+class = "borough"
+name = "Elizabethtown"
+population_share = 0.1766
+
+[[top_municipalities]]
+class = "second_class_township"
+name = "Mount Joy"
+population_share = 0.1601
+
+[[top_municipalities]]
+class = "second_class_township"
+name = "West Donegal"
+population_share = 0.1342
+
+[[top_municipalities]]
+class = "second_class_township"
+name = "South Londonderry"
+population_share = 0.1306
+
+[[top_municipalities]]
+class = "second_class_township"
+name = "East Donegal"
+population_share = 0.1289

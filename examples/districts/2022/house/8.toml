@@ -1,0 +1,69 @@
+chamber = "house"
+district = "8"
+facts_source = "ACS 2023 5-year, census tracts weighted into the district. Built 2026-05-18 by PA Housing Votes build_districts.py."
+land_area_sq_mi = 417.9
+map = "2022"
+shares_note = "population_share values split each municipality's population by land area, so they are approximate where a municipality spans districts."
+
+[facts]
+median_home_value = 236023
+median_household_income = 82838
+owner_burdened_pct = 16.7
+rent_burdened_pct = 31.8
+
+[municipal_class_shares]
+borough = 0.2019
+second_class_township = 0.7981
+
+[[overlapping_districts]]
+chamber = "senate"
+district = "21"
+share_of_house_district = 0.4653
+share_of_senate_district = 0.0589
+
+[[overlapping_districts]]
+chamber = "senate"
+district = "47"
+share_of_house_district = 0.3373
+share_of_senate_district = 0.2423
+
+[[overlapping_districts]]
+chamber = "senate"
+district = "50"
+share_of_house_district = 0.1975
+share_of_senate_district = 0.0418
+
+[[top_counties]]
+geoid = "42019"
+name = "Butler"
+population_share = 0.6583
+
+[[top_counties]]
+geoid = "42073"
+name = "Lawrence"
+population_share = 0.3417
+
+[[top_municipalities]]
+class = "second_class_township"
+name = "Center"
+population_share = 0.1218
+
+[[top_municipalities]]
+class = "second_class_township"
+name = "Middlesex"
+population_share = 0.1104
+
+[[top_municipalities]]
+class = "borough"
+name = "Ellwood City"
+population_share = 0.1084
+
+[[top_municipalities]]
+class = "second_class_township"
+name = "Penn"
+population_share = 0.077
+
+[[top_municipalities]]
+class = "second_class_township"
+name = "Connoquenessing"
+population_share = 0.0655

@@ -1,0 +1,58 @@
+chamber = "house"
+district = "37"
+facts_source = "ACS 2023 5-year, census tracts weighted into the district. Built 2026-05-18 by PA Housing Votes build_districts.py."
+land_area_sq_mi = 139.9
+map = "2022"
+shares_note = "population_share values split each municipality's population by land area, so they are approximate where a municipality spans districts."
+
+[facts]
+median_home_value = 291814
+median_household_income = 91941
+owner_burdened_pct = 17.7
+rent_burdened_pct = 45.2
+
+[municipal_class_shares]
+borough = 0.2186
+second_class_township = 0.7814
+
+[[overlapping_districts]]
+chamber = "senate"
+district = "36"
+share_of_house_district = 0.8393
+share_of_senate_district = 0.3448
+
+[[overlapping_districts]]
+chamber = "senate"
+district = "48"
+share_of_house_district = 0.1607
+share_of_senate_district = 0.0259
+
+[[top_counties]]
+geoid = "42071"
+name = "Lancaster"
+population_share = 1.0
+
+[[top_municipalities]]
+class = "second_class_township"
+name = "Warwick"
+population_share = 0.2852
+
+[[top_municipalities]]
+class = "second_class_township"
+name = "Rapho"
+population_share = 0.1802
+
+[[top_municipalities]]
+class = "second_class_township"
+name = "Penn"
+population_share = 0.1536
+
+[[top_municipalities]]
+class = "borough"
+name = "Lititz"
+population_share = 0.1434
+
+[[top_municipalities]]
+class = "second_class_township"
+name = "Clay"
+population_share = 0.1031

@@ -1,0 +1,54 @@
+chamber = "house"
+district = "95"
+facts_source = "ACS 2023 5-year, census tracts weighted into the district. Built 2026-05-18 by PA Housing Votes build_districts.py."
+land_area_sq_mi = 12.9
+map = "2022"
+shares_note = "population_share values split each municipality's population by land area, so they are approximate where a municipality spans districts."
+
+[facts]
+median_home_value = 140321
+median_household_income = 62421
+owner_burdened_pct = 21.3
+rent_burdened_pct = 48.4
+
+[municipal_class_shares]
+borough = 0.1148
+first_class_township = 0.2068
+third_class_city = 0.6784
+
+[[overlapping_districts]]
+chamber = "senate"
+district = "28"
+share_of_house_district = 0.5467
+share_of_senate_district = 0.0117
+
+[[overlapping_districts]]
+chamber = "senate"
+district = "31"
+share_of_house_district = 0.4533
+share_of_senate_district = 0.0174
+
+[[top_counties]]
+geoid = "42133"
+name = "York"
+population_share = 1.0
+
+[[top_municipalities]]
+class = "third_class_city"
+name = "York"
+population_share = 0.6784
+
+[[top_municipalities]]
+class = "first_class_township"
+name = "Spring Garden"
+population_share = 0.2068
+
+[[top_municipalities]]
+class = "borough"
+name = "West York"
+population_share = 0.0769
+
+[[top_municipalities]]
+class = "borough"
+name = "North York"
+population_share = 0.0379

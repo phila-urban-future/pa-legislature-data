@@ -1,0 +1,53 @@
+chamber = "house"
+district = "187"
+facts_source = "ACS 2023 5-year, census tracts weighted into the district. Built 2026-05-18 by PA Housing Votes build_districts.py."
+land_area_sq_mi = 153.4
+map = "2022"
+shares_note = "population_share values split each municipality's population by land area, so they are approximate where a municipality spans districts."
+
+[facts]
+median_home_value = 352583
+median_household_income = 112608
+owner_burdened_pct = 18.3
+rent_burdened_pct = 35.0
+
+[municipal_class_shares]
+borough = 0.0823
+first_class_township = 0.4578
+second_class_township = 0.4599
+
+[[overlapping_districts]]
+chamber = "senate"
+district = "16"
+share_of_house_district = 1.0
+share_of_senate_district = 0.2775
+
+[[top_counties]]
+geoid = "42077"
+name = "Lehigh"
+population_share = 1.0
+
+[[top_municipalities]]
+class = "first_class_township"
+name = "Lower Macungie"
+population_share = 0.4578
+
+[[top_municipalities]]
+class = "second_class_township"
+name = "Upper Macungie"
+population_share = 0.1902
+
+[[top_municipalities]]
+class = "second_class_township"
+name = "Washington"
+population_share = 0.0925
+
+[[top_municipalities]]
+class = "second_class_township"
+name = "Weisenberg"
+population_share = 0.0702
+
+[[top_municipalities]]
+class = "second_class_township"
+name = "Lynn"
+population_share = 0.0599

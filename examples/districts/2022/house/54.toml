@@ -1,0 +1,54 @@
+chamber = "house"
+district = "54"
+facts_source = "ACS 2023 5-year, census tracts weighted into the district. Built 2026-05-18 by PA Housing Votes build_districts.py."
+land_area_sq_mi = 12.9
+map = "2022"
+shares_note = "population_share values split each municipality's population by land area, so they are approximate where a municipality spans districts."
+
+[facts]
+median_home_value = 300717
+median_household_income = 88005
+owner_burdened_pct = 21.1
+rent_burdened_pct = 47.5
+
+[municipal_class_shares]
+borough = 0.7108
+first_class_township = 0.2892
+
+[[overlapping_districts]]
+chamber = "senate"
+district = "12"
+share_of_house_district = 0.6465
+share_of_senate_district = 0.0581
+
+[[overlapping_districts]]
+chamber = "senate"
+district = "17"
+share_of_house_district = 0.2744
+share_of_senate_district = 0.0435
+
+[[overlapping_districts]]
+chamber = "senate"
+district = "7"
+share_of_house_district = 0.0792
+share_of_senate_district = 0.0257
+
+[[top_counties]]
+geoid = "42091"
+name = "Montgomery"
+population_share = 1.0
+
+[[top_municipalities]]
+class = "borough"
+name = "Norristown"
+population_share = 0.565
+
+[[top_municipalities]]
+class = "first_class_township"
+name = "Plymouth"
+population_share = 0.2892
+
+[[top_municipalities]]
+class = "borough"
+name = "Conshohocken"
+population_share = 0.1458

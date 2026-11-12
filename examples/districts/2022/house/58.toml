@@ -1,0 +1,60 @@
+chamber = "house"
+district = "58"
+facts_source = "ACS 2023 5-year, census tracts weighted into the district. Built 2026-05-18 by PA Housing Votes build_districts.py."
+land_area_sq_mi = 164.8
+map = "2022"
+shares_note = "population_share values split each municipality's population by land area, so they are approximate where a municipality spans districts."
+
+[facts]
+median_home_value = 182448
+median_household_income = 69646
+owner_burdened_pct = 17.1
+rent_burdened_pct = 27.8
+
+[municipal_class_shares]
+borough = 0.2365
+first_class_township = 0.3074
+second_class_township = 0.3447
+third_class_city = 0.1113
+
+[[overlapping_districts]]
+chamber = "senate"
+district = "39"
+share_of_house_district = 0.993
+share_of_senate_district = 0.2726
+
+[[overlapping_districts]]
+chamber = "senate"
+district = "32"
+share_of_house_district = 0.007
+share_of_senate_district = 0.0004
+
+[[top_counties]]
+geoid = "42129"
+name = "Westmoreland"
+population_share = 1.0
+
+[[top_municipalities]]
+class = "first_class_township"
+name = "Rostraver"
+population_share = 0.186
+
+[[top_municipalities]]
+class = "second_class_township"
+name = "East Huntingdon"
+population_share = 0.1247
+
+[[top_municipalities]]
+class = "first_class_township"
+name = "North Huntingdon"
+population_share = 0.1214
+
+[[top_municipalities]]
+class = "third_class_city"
+name = "Monessen"
+population_share = 0.1113
+
+[[top_municipalities]]
+class = "second_class_township"
+name = "Sewickley"
+population_share = 0.0917

@@ -1,0 +1,53 @@
+chamber = "house"
+district = "48"
+facts_source = "ACS 2023 5-year, census tracts weighted into the district. Built 2026-05-18 by PA Housing Votes build_districts.py."
+land_area_sq_mi = 310.9
+map = "2022"
+shares_note = "population_share values split each municipality's population by land area, so they are approximate where a municipality spans districts."
+
+[facts]
+median_home_value = 224349
+median_household_income = 77030
+owner_burdened_pct = 17.1
+rent_burdened_pct = 38.4
+
+[municipal_class_shares]
+borough = 0.0876
+second_class_township = 0.7233
+third_class_city = 0.1891
+
+[[overlapping_districts]]
+chamber = "senate"
+district = "46"
+share_of_house_district = 1.0
+share_of_senate_district = 0.2067
+
+[[top_counties]]
+geoid = "42125"
+name = "Washington"
+population_share = 1.0
+
+[[top_municipalities]]
+class = "second_class_township"
+name = "North Strabane"
+population_share = 0.1965
+
+[[top_municipalities]]
+class = "third_class_city"
+name = "Washington"
+population_share = 0.1891
+
+[[top_municipalities]]
+class = "second_class_township"
+name = "South Strabane"
+population_share = 0.1363
+
+[[top_municipalities]]
+class = "second_class_township"
+name = "North Franklin"
+population_share = 0.0678
+
+[[top_municipalities]]
+class = "borough"
+name = "Donora"
+population_share = 0.0642

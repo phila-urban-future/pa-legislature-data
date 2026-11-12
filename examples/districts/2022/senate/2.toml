@@ -1,0 +1,61 @@
+chamber = "senate"
+district = "2"
+facts_source = "ACS 2023 5-year, census tracts weighted into the district. Built 2026-05-18 by PA Housing Votes build_districts.py."
+land_area_sq_mi = 16.4
+map = "2022"
+shares_note = "population_share values split each municipality's population by land area, so they are approximate where a municipality spans districts."
+
+[facts]
+median_home_value = 164312
+median_household_income = 48805
+owner_burdened_pct = 29.7
+rent_burdened_pct = 55.0
+
+[municipal_class_shares]
+first_class_city = 1.0
+
+[[overlapping_districts]]
+chamber = "house"
+district = "177"
+share_of_house_district = 0.6647
+share_of_senate_district = 0.2937
+
+[[overlapping_districts]]
+chamber = "house"
+district = "180"
+share_of_house_district = 1.0
+share_of_senate_district = 0.2249
+
+[[overlapping_districts]]
+chamber = "house"
+district = "179"
+share_of_house_district = 0.6446
+share_of_senate_district = 0.1622
+
+[[overlapping_districts]]
+chamber = "house"
+district = "202"
+share_of_house_district = 0.9508
+share_of_senate_district = 0.1382
+
+[[overlapping_districts]]
+chamber = "house"
+district = "203"
+share_of_house_district = 0.6418
+share_of_senate_district = 0.1315
+
+[[overlapping_districts]]
+chamber = "house"
+district = "197"
+share_of_house_district = 0.264
+share_of_senate_district = 0.0494
+
+[[top_counties]]
+geoid = "42101"
+name = "Philadelphia"
+population_share = 1.0
+
+[[top_municipalities]]
+class = "first_class_city"
+name = "Philadelphia"
+population_share = 1.0

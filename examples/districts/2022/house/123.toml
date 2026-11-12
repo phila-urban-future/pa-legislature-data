@@ -1,0 +1,53 @@
+chamber = "house"
+district = "123"
+facts_source = "ACS 2023 5-year, census tracts weighted into the district. Built 2026-05-18 by PA Housing Votes build_districts.py."
+land_area_sq_mi = 184.9
+map = "2022"
+shares_note = "population_share values split each municipality's population by land area, so they are approximate where a municipality spans districts."
+
+[facts]
+median_home_value = 122604
+median_household_income = 65044
+owner_burdened_pct = 17.7
+rent_burdened_pct = 36.5
+
+[municipal_class_shares]
+borough = 0.4163
+second_class_township = 0.3791
+third_class_city = 0.2046
+
+[[overlapping_districts]]
+chamber = "senate"
+district = "29"
+share_of_house_district = 1.0
+share_of_senate_district = 0.1332
+
+[[top_counties]]
+geoid = "42107"
+name = "Schuylkill"
+population_share = 1.0
+
+[[top_municipalities]]
+class = "third_class_city"
+name = "Pottsville"
+population_share = 0.2046
+
+[[top_municipalities]]
+class = "borough"
+name = "Schuylkill Haven"
+population_share = 0.0803
+
+[[top_municipalities]]
+class = "second_class_township"
+name = "Wayne"
+population_share = 0.0802
+
+[[top_municipalities]]
+class = "second_class_township"
+name = "Butler"
+population_share = 0.0757
+
+[[top_municipalities]]
+class = "borough"
+name = "Minersville"
+population_share = 0.0672

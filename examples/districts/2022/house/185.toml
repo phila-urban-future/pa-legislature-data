@@ -1,0 +1,54 @@
+chamber = "house"
+district = "185"
+facts_source = "ACS 2023 5-year, census tracts weighted into the district. Built 2026-05-18 by PA Housing Votes build_districts.py."
+land_area_sq_mi = 18.4
+map = "2022"
+shares_note = "population_share values split each municipality's population by land area, so they are approximate where a municipality spans districts."
+
+[facts]
+median_home_value = 219397
+median_household_income = 62023
+owner_burdened_pct = 28.4
+rent_burdened_pct = 53.4
+
+[municipal_class_shares]
+borough = 0.016
+first_class_city = 0.9604
+first_class_township = 0.0236
+
+[[overlapping_districts]]
+chamber = "senate"
+district = "8"
+share_of_house_district = 0.5344
+share_of_senate_district = 0.4517
+
+[[overlapping_districts]]
+chamber = "senate"
+district = "1"
+share_of_house_district = 0.4656
+share_of_senate_district = 0.4123
+
+[[top_counties]]
+geoid = "42101"
+name = "Philadelphia"
+population_share = 0.9604
+
+[[top_counties]]
+geoid = "42045"
+name = "Delaware"
+population_share = 0.0396
+
+[[top_municipalities]]
+class = "first_class_city"
+name = "Philadelphia"
+population_share = 0.9604
+
+[[top_municipalities]]
+class = "first_class_township"
+name = "Tinicum"
+population_share = 0.0236
+
+[[top_municipalities]]
+class = "borough"
+name = "Colwyn"
+population_share = 0.016

@@ -1,0 +1,60 @@
+chamber = "house"
+district = "74"
+facts_source = "ACS 2023 5-year, census tracts weighted into the district. Built 2026-05-18 by PA Housing Votes build_districts.py."
+land_area_sq_mi = 82.2
+map = "2022"
+shares_note = "population_share values split each municipality's population by land area, so they are approximate where a municipality spans districts."
+
+[facts]
+median_home_value = 276864
+median_household_income = 85974
+owner_burdened_pct = 22.5
+rent_burdened_pct = 53.7
+
+[municipal_class_shares]
+borough = 0.1446
+first_class_township = 0.1646
+second_class_township = 0.4879
+third_class_city = 0.2029
+
+[[overlapping_districts]]
+chamber = "senate"
+district = "44"
+share_of_house_district = 0.8808
+share_of_senate_district = 0.2016
+
+[[overlapping_districts]]
+chamber = "senate"
+district = "19"
+share_of_house_district = 0.1192
+share_of_senate_district = 0.0302
+
+[[top_counties]]
+geoid = "42029"
+name = "Chester"
+population_share = 1.0
+
+[[top_municipalities]]
+class = "third_class_city"
+name = "Coatesville"
+population_share = 0.2029
+
+[[top_municipalities]]
+class = "first_class_township"
+name = "Caln"
+population_share = 0.1646
+
+[[top_municipalities]]
+class = "second_class_township"
+name = "West Caln"
+population_share = 0.1361
+
+[[top_municipalities]]
+class = "second_class_township"
+name = "Honey Brook"
+population_share = 0.1267
+
+[[top_municipalities]]
+class = "second_class_township"
+name = "Valley"
+population_share = 0.1213

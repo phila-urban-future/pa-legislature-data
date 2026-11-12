@@ -1,0 +1,36 @@
+chamber = "house"
+district = "3"
+facts_source = "ACS 2023 5-year, census tracts weighted into the district. Built 2026-05-18 by PA Housing Votes build_districts.py."
+land_area_sq_mi = 61.0
+map = "2022"
+shares_note = "population_share values split each municipality's population by land area, so they are approximate where a municipality spans districts."
+
+[facts]
+median_home_value = 230754
+median_household_income = 85851
+owner_burdened_pct = 16.2
+rent_burdened_pct = 44.2
+
+[municipal_class_shares]
+second_class_township = 1.0
+
+[[overlapping_districts]]
+chamber = "senate"
+district = "49"
+share_of_house_district = 1.0
+share_of_senate_district = 0.0421
+
+[[top_counties]]
+geoid = "42049"
+name = "Erie"
+population_share = 1.0
+
+[[top_municipalities]]
+class = "second_class_township"
+name = "Millcreek"
+population_share = 0.8278
+
+[[top_municipalities]]
+class = "second_class_township"
+name = "Fairview"
+population_share = 0.1722

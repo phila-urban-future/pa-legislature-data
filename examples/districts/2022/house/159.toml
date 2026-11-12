@@ -1,0 +1,53 @@
+chamber = "house"
+district = "159"
+facts_source = "ACS 2023 5-year, census tracts weighted into the district. Built 2026-05-18 by PA Housing Votes build_districts.py."
+land_area_sq_mi = 16.0
+map = "2022"
+shares_note = "population_share values split each municipality's population by land area, so they are approximate where a municipality spans districts."
+
+[facts]
+median_home_value = 143880
+median_household_income = 58943
+owner_burdened_pct = 22.2
+rent_burdened_pct = 55.4
+
+[municipal_class_shares]
+borough = 0.1369
+first_class_township = 0.3267
+third_class_city = 0.5364
+
+[[overlapping_districts]]
+chamber = "senate"
+district = "9"
+share_of_house_district = 1.0
+share_of_senate_district = 0.0829
+
+[[top_counties]]
+geoid = "42045"
+name = "Delaware"
+population_share = 1.0
+
+[[top_municipalities]]
+class = "third_class_city"
+name = "Chester"
+population_share = 0.5364
+
+[[top_municipalities]]
+class = "first_class_township"
+name = "Upper Chichester"
+population_share = 0.2719
+
+[[top_municipalities]]
+class = "first_class_township"
+name = "Lower Chichester"
+population_share = 0.0548
+
+[[top_municipalities]]
+class = "borough"
+name = "Parkside"
+population_share = 0.0372
+
+[[top_municipalities]]
+class = "borough"
+name = "Marcus Hook"
+population_share = 0.0361

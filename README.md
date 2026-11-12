@@ -3,7 +3,8 @@
 > **Status: under construction.** Nothing has been harvested yet. This
 > README describes what the repository will hold. Before you add anything,
 > read [`docs/ORGANIZATION.md`](docs/ORGANIZATION.md), which explains how to
-> build it.
+> build it. To see real records in the proposed shape, look in
+> [`examples/`](examples).
 
 Every bill and resolution in the Pennsylvania House and Senate, with:
 
@@ -31,6 +32,7 @@ member directories.
 | `bills/<session>/<bill>.toml` | bill or resolution, with its sponsors, printer's numbers, actions and roll calls |
 | `members/<member_id>.toml` | legislator, with each House or Senate term |
 | `committees/<chamber>/<code>.toml` | standing committee |
+| `districts/<map>/<chamber>/<district>.toml` | House or Senate district under a given map, with its counties, municipalities and Census facts; shapes as GeoJSON |
 | `harvester/` | the code that collects and loads all of the above |
 
 The records will form a [gitsheets](https://github.com/JarvusInnovations/gitsheets)

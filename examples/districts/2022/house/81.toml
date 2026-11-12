@@ -1,0 +1,63 @@
+chamber = "house"
+district = "81"
+facts_source = "ACS 2023 5-year, census tracts weighted into the district. Built 2026-05-18 by PA Housing Votes build_districts.py."
+land_area_sq_mi = 1120.4
+map = "2022"
+shares_note = "population_share values split each municipality's population by land area, so they are approximate where a municipality spans districts."
+
+[facts]
+median_home_value = 191374
+median_household_income = 68365
+owner_burdened_pct = 16.8
+rent_burdened_pct = 30.9
+
+[municipal_class_shares]
+borough = 0.234
+second_class_township = 0.766
+
+[[overlapping_districts]]
+chamber = "senate"
+district = "30"
+share_of_house_district = 0.7295
+share_of_senate_district = 0.3112
+
+[[overlapping_districts]]
+chamber = "senate"
+district = "33"
+share_of_house_district = 0.2705
+share_of_senate_district = 0.2372
+
+[[top_counties]]
+geoid = "42061"
+name = "Huntingdon"
+population_share = 0.6311
+
+[[top_counties]]
+geoid = "42055"
+name = "Franklin"
+population_share = 0.3689
+
+[[top_municipalities]]
+class = "second_class_township"
+name = "Southampton"
+population_share = 0.1293
+
+[[top_municipalities]]
+class = "borough"
+name = "Huntingdon"
+population_share = 0.1041
+
+[[top_municipalities]]
+class = "second_class_township"
+name = "St. Thomas"
+population_share = 0.0897
+
+[[top_municipalities]]
+class = "second_class_township"
+name = "Smithfield"
+population_share = 0.0687
+
+[[top_municipalities]]
+class = "second_class_township"
+name = "Letterkenny"
+population_share = 0.0376

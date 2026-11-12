@@ -1,0 +1,58 @@
+chamber = "house"
+district = "60"
+facts_source = "ACS 2023 5-year, census tracts weighted into the district. Built 2026-05-18 by PA Housing Votes build_districts.py."
+land_area_sq_mi = 276.2
+map = "2022"
+shares_note = "population_share values split each municipality's population by land area, so they are approximate where a municipality spans districts."
+
+[facts]
+median_home_value = 161691
+median_household_income = 70661
+owner_burdened_pct = 13.7
+rent_burdened_pct = 35.3
+
+[municipal_class_shares]
+borough = 0.3134
+second_class_township = 0.5574
+third_class_city = 0.1292
+
+[[overlapping_districts]]
+chamber = "senate"
+district = "41"
+share_of_house_district = 1.0
+share_of_senate_district = 0.1326
+
+[[top_counties]]
+geoid = "42005"
+name = "Armstrong"
+population_share = 0.614
+
+[[top_counties]]
+geoid = "42129"
+name = "Westmoreland"
+population_share = 0.386
+
+[[top_municipalities]]
+class = "second_class_township"
+name = "Allegheny"
+population_share = 0.1354
+
+[[top_municipalities]]
+class = "third_class_city"
+name = "Lower Burrell"
+population_share = 0.1292
+
+[[top_municipalities]]
+class = "borough"
+name = "Vandergrift"
+population_share = 0.0823
+
+[[top_municipalities]]
+class = "second_class_township"
+name = "Kiskiminetas"
+population_share = 0.075
+
+[[top_municipalities]]
+class = "second_class_township"
+name = "Manor"
+population_share = 0.0678

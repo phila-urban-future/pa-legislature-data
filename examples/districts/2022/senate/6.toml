@@ -1,0 +1,76 @@
+chamber = "senate"
+district = "6"
+facts_source = "ACS 2023 5-year, census tracts weighted into the district. Built 2026-05-18 by PA Housing Votes build_districts.py."
+land_area_sq_mi = 124.5
+map = "2022"
+shares_note = "population_share values split each municipality's population by land area, so they are approximate where a municipality spans districts."
+
+[facts]
+median_home_value = 440885
+median_household_income = 113169
+owner_burdened_pct = 22.3
+rent_burdened_pct = 47.3
+
+[municipal_class_shares]
+borough = 0.028
+second_class_township = 0.972
+
+[[overlapping_districts]]
+chamber = "house"
+district = "178"
+share_of_house_district = 1.0
+share_of_senate_district = 0.3946
+
+[[overlapping_districts]]
+chamber = "house"
+district = "142"
+share_of_house_district = 1.0
+share_of_senate_district = 0.216
+
+[[overlapping_districts]]
+chamber = "house"
+district = "144"
+share_of_house_district = 0.9221
+share_of_senate_district = 0.1917
+
+[[overlapping_districts]]
+chamber = "house"
+district = "18"
+share_of_house_district = 1.0
+share_of_senate_district = 0.1683
+
+[[overlapping_districts]]
+chamber = "house"
+district = "140"
+share_of_house_district = 0.1083
+share_of_senate_district = 0.0293
+
+[[top_counties]]
+geoid = "42017"
+name = "Bucks"
+population_share = 1.0
+
+[[top_municipalities]]
+class = "second_class_township"
+name = "Bensalem"
+population_share = 0.233
+
+[[top_municipalities]]
+class = "second_class_township"
+name = "Middletown"
+population_share = 0.1705
+
+[[top_municipalities]]
+class = "second_class_township"
+name = "Northampton"
+population_share = 0.1482
+
+[[top_municipalities]]
+class = "second_class_township"
+name = "Warminster"
+population_share = 0.1245
+
+[[top_municipalities]]
+class = "second_class_township"
+name = "Warrington"
+population_share = 0.0958

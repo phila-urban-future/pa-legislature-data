@@ -1,0 +1,96 @@
+chamber = "senate"
+district = "45"
+facts_source = "ACS 2023 5-year, census tracts weighted into the district. Built 2026-05-18 by PA Housing Votes build_districts.py."
+land_area_sq_mi = 162.4
+map = "2022"
+shares_note = "population_share values split each municipality's population by land area, so they are approximate where a municipality spans districts."
+
+[facts]
+median_home_value = 148471
+median_household_income = 67626
+owner_burdened_pct = 16.8
+rent_burdened_pct = 44.1
+
+[municipal_class_shares]
+borough = 0.7692
+first_class_township = 0.1017
+second_class_township = 0.0123
+third_class_city = 0.1169
+
+[[overlapping_districts]]
+chamber = "house"
+district = "39"
+share_of_house_district = 0.4542
+share_of_senate_district = 0.2618
+
+[[overlapping_districts]]
+chamber = "house"
+district = "25"
+share_of_house_district = 1.0
+share_of_senate_district = 0.2339
+
+[[overlapping_districts]]
+chamber = "house"
+district = "35"
+share_of_house_district = 1.0
+share_of_senate_district = 0.189
+
+[[overlapping_districts]]
+chamber = "house"
+district = "38"
+share_of_house_district = 0.8791
+share_of_senate_district = 0.1536
+
+[[overlapping_districts]]
+chamber = "house"
+district = "32"
+share_of_house_district = 0.4892
+share_of_senate_district = 0.1248
+
+[[overlapping_districts]]
+chamber = "house"
+district = "34"
+share_of_house_district = 0.1616
+share_of_senate_district = 0.0156
+
+[[overlapping_districts]]
+chamber = "house"
+district = "42"
+share_of_house_district = 0.1506
+share_of_senate_district = 0.0126
+
+[[overlapping_districts]]
+chamber = "house"
+district = "36"
+share_of_house_district = 0.1369
+share_of_senate_district = 0.0087
+
+[[top_counties]]
+geoid = "42003"
+name = "Allegheny"
+population_share = 1.0
+
+[[top_municipalities]]
+class = "borough"
+name = "Monroeville"
+population_share = 0.1151
+
+[[top_municipalities]]
+class = "borough"
+name = "Plum"
+population_share = 0.109
+
+[[top_municipalities]]
+class = "borough"
+name = "Baldwin"
+population_share = 0.0858
+
+[[top_municipalities]]
+class = "borough"
+name = "West Mifflin"
+population_share = 0.0784
+
+[[top_municipalities]]
+class = "third_class_city"
+name = "McKeesport"
+population_share = 0.0711

@@ -1,0 +1,58 @@
+chamber = "house"
+district = "50"
+facts_source = "ACS 2023 5-year, census tracts weighted into the district. Built 2026-05-18 by PA Housing Votes build_districts.py."
+land_area_sq_mi = 696.3
+map = "2022"
+shares_note = "population_share values split each municipality's population by land area, so they are approximate where a municipality spans districts."
+
+[facts]
+median_home_value = 140606
+median_household_income = 64113
+owner_burdened_pct = 15.7
+rent_burdened_pct = 32.8
+
+[municipal_class_shares]
+borough = 0.4525
+first_class_township = 0.0314
+second_class_township = 0.5161
+
+[[overlapping_districts]]
+chamber = "senate"
+district = "46"
+share_of_house_district = 1.0
+share_of_senate_district = 0.4643
+
+[[top_counties]]
+geoid = "42059"
+name = "Greene"
+population_share = 0.5338
+
+[[top_counties]]
+geoid = "42125"
+name = "Washington"
+population_share = 0.4662
+
+[[top_municipalities]]
+class = "second_class_township"
+name = "Franklin"
+population_share = 0.1042
+
+[[top_municipalities]]
+class = "second_class_township"
+name = "Cumberland"
+population_share = 0.0951
+
+[[top_municipalities]]
+class = "borough"
+name = "California"
+population_share = 0.0764
+
+[[top_municipalities]]
+class = "borough"
+name = "Charleroi"
+population_share = 0.0636
+
+[[top_municipalities]]
+class = "borough"
+name = "Waynesburg"
+population_share = 0.0585

@@ -1,0 +1,52 @@
+chamber = "house"
+district = "94"
+facts_source = "ACS 2023 5-year, census tracts weighted into the district. Built 2026-05-18 by PA Housing Votes build_districts.py."
+land_area_sq_mi = 180.0
+map = "2022"
+shares_note = "population_share values split each municipality's population by land area, so they are approximate where a municipality spans districts."
+
+[facts]
+median_home_value = 235684
+median_household_income = 86261
+owner_burdened_pct = 20.0
+rent_burdened_pct = 42.6
+
+[municipal_class_shares]
+borough = 0.1716
+second_class_township = 0.8284
+
+[[overlapping_districts]]
+chamber = "senate"
+district = "28"
+share_of_house_district = 1.0
+share_of_senate_district = 0.2993
+
+[[top_counties]]
+geoid = "42133"
+name = "York"
+population_share = 1.0
+
+[[top_municipalities]]
+class = "second_class_township"
+name = "Windsor"
+population_share = 0.3081
+
+[[top_municipalities]]
+class = "second_class_township"
+name = "Springettsbury"
+population_share = 0.1497
+
+[[top_municipalities]]
+class = "second_class_township"
+name = "Lower Windsor"
+population_share = 0.13
+
+[[top_municipalities]]
+class = "borough"
+name = "Red Lion"
+population_share = 0.1118
+
+[[top_municipalities]]
+class = "second_class_township"
+name = "Chanceford"
+population_share = 0.1022

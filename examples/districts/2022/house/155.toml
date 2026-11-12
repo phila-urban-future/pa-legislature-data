@@ -1,0 +1,59 @@
+chamber = "house"
+district = "155"
+facts_source = "ACS 2023 5-year, census tracts weighted into the district. Built 2026-05-18 by PA Housing Votes build_districts.py."
+land_area_sq_mi = 62.0
+map = "2022"
+shares_note = "population_share values split each municipality's population by land area, so they are approximate where a municipality spans districts."
+
+[facts]
+median_home_value = 468624
+median_household_income = 149064
+owner_burdened_pct = 19.1
+rent_burdened_pct = 47.1
+
+[municipal_class_shares]
+borough = 0.1254
+first_class_township = 0.0576
+second_class_township = 0.817
+
+[[overlapping_districts]]
+chamber = "senate"
+district = "44"
+share_of_house_district = 0.9649
+share_of_senate_district = 0.1683
+
+[[overlapping_districts]]
+chamber = "senate"
+district = "19"
+share_of_house_district = 0.0351
+share_of_senate_district = 0.0068
+
+[[top_counties]]
+geoid = "42029"
+name = "Chester"
+population_share = 1.0
+
+[[top_municipalities]]
+class = "second_class_township"
+name = "Uwchlan"
+population_share = 0.2955
+
+[[top_municipalities]]
+class = "second_class_township"
+name = "Upper Uwchlan"
+population_share = 0.1956
+
+[[top_municipalities]]
+class = "second_class_township"
+name = "East Brandywine"
+population_share = 0.1527
+
+[[top_municipalities]]
+class = "borough"
+name = "Downingtown"
+population_share = 0.1254
+
+[[top_municipalities]]
+class = "second_class_township"
+name = "West Brandywine"
+population_share = 0.1158

@@ -1,0 +1,70 @@
+chamber = "house"
+district = "99"
+facts_source = "ACS 2023 5-year, census tracts weighted into the district. Built 2026-05-18 by PA Housing Votes build_districts.py."
+land_area_sq_mi = 171.2
+map = "2022"
+shares_note = "population_share values split each municipality's population by land area, so they are approximate where a municipality spans districts."
+
+[facts]
+median_home_value = 295122
+median_household_income = 97153
+owner_burdened_pct = 19.0
+rent_burdened_pct = 25.6
+
+[municipal_class_shares]
+borough = 0.1317
+first_class_township = 0.055
+second_class_township = 0.8133
+
+[[overlapping_districts]]
+chamber = "senate"
+district = "13"
+share_of_house_district = 0.4594
+share_of_senate_district = 0.1304
+
+[[overlapping_districts]]
+chamber = "senate"
+district = "48"
+share_of_house_district = 0.4393
+share_of_senate_district = 0.0861
+
+[[overlapping_districts]]
+chamber = "senate"
+district = "11"
+share_of_house_district = 0.1013
+share_of_senate_district = 0.0852
+
+[[top_counties]]
+geoid = "42071"
+name = "Lancaster"
+population_share = 0.6269
+
+[[top_counties]]
+geoid = "42011"
+name = "Berks"
+population_share = 0.3731
+
+[[top_municipalities]]
+class = "second_class_township"
+name = "Spring"
+population_share = 0.2194
+
+[[top_municipalities]]
+class = "second_class_township"
+name = "East Cocalico"
+population_share = 0.1416
+
+[[top_municipalities]]
+class = "second_class_township"
+name = "Brecknock"
+population_share = 0.0991
+
+[[top_municipalities]]
+class = "second_class_township"
+name = "West Cocalico"
+population_share = 0.0984
+
+[[top_municipalities]]
+class = "second_class_township"
+name = "East Earl"
+population_share = 0.088

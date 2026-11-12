@@ -1,0 +1,64 @@
+chamber = "house"
+district = "64"
+facts_source = "ACS 2023 5-year, census tracts weighted into the district. Built 2026-05-18 by PA Housing Votes build_districts.py."
+land_area_sq_mi = 809.4
+map = "2022"
+shares_note = "population_share values split each municipality's population by land area, so they are approximate where a municipality spans districts."
+
+[facts]
+median_home_value = 112099
+median_household_income = 59420
+owner_burdened_pct = 14.1
+rent_burdened_pct = 39.0
+
+[municipal_class_shares]
+borough = 0.153
+second_class_township = 0.5104
+third_class_city = 0.3366
+
+[[overlapping_districts]]
+chamber = "senate"
+district = "21"
+share_of_house_district = 0.8347
+share_of_senate_district = 0.2036
+
+[[overlapping_districts]]
+chamber = "senate"
+district = "50"
+share_of_house_district = 0.1653
+share_of_senate_district = 0.0673
+
+[[top_counties]]
+geoid = "42121"
+name = "Venango"
+population_share = 0.8118
+
+[[top_counties]]
+geoid = "42039"
+name = "Crawford"
+population_share = 0.1882
+
+[[top_municipalities]]
+class = "third_class_city"
+name = "Oil City"
+population_share = 0.1542
+
+[[top_municipalities]]
+class = "second_class_township"
+name = "Cranberry"
+population_share = 0.1021
+
+[[top_municipalities]]
+class = "third_class_city"
+name = "Franklin"
+population_share = 0.0976
+
+[[top_municipalities]]
+class = "third_class_city"
+name = "Titusville"
+population_share = 0.0847
+
+[[top_municipalities]]
+class = "borough"
+name = "Sugarcreek"
+population_share = 0.0769

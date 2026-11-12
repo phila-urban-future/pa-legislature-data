@@ -1,0 +1,64 @@
+chamber = "house"
+district = "46"
+facts_source = "ACS 2023 5-year, census tracts weighted into the district. Built 2026-05-18 by PA Housing Votes build_districts.py."
+land_area_sq_mi = 114.2
+map = "2022"
+shares_note = "population_share values split each municipality's population by land area, so they are approximate where a municipality spans districts."
+
+[facts]
+median_home_value = 280627
+median_household_income = 104737
+owner_burdened_pct = 15.5
+rent_burdened_pct = 37.7
+
+[municipal_class_shares]
+borough = 0.2359
+first_class_township = 0.2952
+second_class_township = 0.4689
+
+[[overlapping_districts]]
+chamber = "senate"
+district = "46"
+share_of_house_district = 0.8168
+share_of_senate_district = 0.062
+
+[[overlapping_districts]]
+chamber = "senate"
+district = "37"
+share_of_house_district = 0.1832
+share_of_senate_district = 0.0833
+
+[[top_counties]]
+geoid = "42125"
+name = "Washington"
+population_share = 0.6726
+
+[[top_counties]]
+geoid = "42003"
+name = "Allegheny"
+population_share = 0.3274
+
+[[top_municipalities]]
+class = "first_class_township"
+name = "South Fayette"
+population_share = 0.2952
+
+[[top_municipalities]]
+class = "second_class_township"
+name = "Cecil"
+population_share = 0.2374
+
+[[top_municipalities]]
+class = "borough"
+name = "Canonsburg"
+population_share = 0.156
+
+[[top_municipalities]]
+class = "second_class_township"
+name = "Chartiers"
+population_share = 0.1434
+
+[[top_municipalities]]
+class = "second_class_township"
+name = "Mount Pleasant"
+population_share = 0.0534

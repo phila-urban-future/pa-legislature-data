@@ -1,0 +1,108 @@
+chamber = "senate"
+district = "7"
+facts_source = "ACS 2023 5-year, census tracts weighted into the district. Built 2026-05-18 by PA Housing Votes build_districts.py."
+land_area_sq_mi = 39.6
+map = "2022"
+shares_note = "population_share values split each municipality's population by land area, so they are approximate where a municipality spans districts."
+
+[facts]
+median_home_value = 267142
+median_household_income = 68021
+owner_burdened_pct = 24.2
+rent_burdened_pct = 46.7
+
+[municipal_class_shares]
+borough = 0.0304
+first_class_city = 0.9044
+second_class_township = 0.0652
+
+[[overlapping_districts]]
+chamber = "house"
+district = "148"
+share_of_house_district = 0.4924
+share_of_senate_district = 0.3647
+
+[[overlapping_districts]]
+chamber = "house"
+district = "194"
+share_of_house_district = 0.782
+share_of_senate_district = 0.2248
+
+[[overlapping_districts]]
+chamber = "house"
+district = "190"
+share_of_house_district = 0.8542
+share_of_senate_district = 0.1724
+
+[[overlapping_districts]]
+chamber = "house"
+district = "192"
+share_of_house_district = 1.0
+share_of_senate_district = 0.0995
+
+[[overlapping_districts]]
+chamber = "house"
+district = "10"
+share_of_house_district = 0.8179
+share_of_senate_district = 0.0605
+
+[[overlapping_districts]]
+chamber = "house"
+district = "54"
+share_of_house_district = 0.0792
+share_of_senate_district = 0.0257
+
+[[overlapping_districts]]
+chamber = "house"
+district = "188"
+share_of_house_district = 0.2551
+share_of_senate_district = 0.0181
+
+[[overlapping_districts]]
+chamber = "house"
+district = "200"
+share_of_house_district = 0.1095
+share_of_senate_district = 0.0174
+
+[[overlapping_districts]]
+chamber = "house"
+district = "201"
+share_of_house_district = 0.0719
+share_of_senate_district = 0.0078
+
+[[overlapping_districts]]
+chamber = "house"
+district = "198"
+share_of_house_district = 0.0523
+share_of_senate_district = 0.0051
+
+[[overlapping_districts]]
+chamber = "house"
+district = "195"
+share_of_house_district = 0.0602
+share_of_senate_district = 0.0042
+
+[[top_counties]]
+geoid = "42101"
+name = "Philadelphia"
+population_share = 0.9044
+
+[[top_counties]]
+geoid = "42091"
+name = "Montgomery"
+population_share = 0.0956
+
+[[top_municipalities]]
+class = "first_class_city"
+name = "Philadelphia"
+population_share = 0.9044
+
+[[top_municipalities]]
+class = "second_class_township"
+name = "Whitemarsh"
+population_share = 0.0652
+
+[[top_municipalities]]
+class = "borough"
+name = "Conshohocken"
+population_share = 0.0304

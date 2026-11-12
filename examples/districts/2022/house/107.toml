@@ -1,0 +1,65 @@
+chamber = "house"
+district = "107"
+facts_source = "ACS 2023 5-year, census tracts weighted into the district. Built 2026-05-18 by PA Housing Votes build_districts.py."
+land_area_sq_mi = 507.5
+map = "2022"
+shares_note = "population_share values split each municipality's population by land area, so they are approximate where a municipality spans districts."
+
+[facts]
+median_home_value = 141620
+median_household_income = 66338
+owner_burdened_pct = 14.7
+rent_burdened_pct = 32.4
+
+[municipal_class_shares]
+borough = 0.2213
+first_class_township = 0.1462
+second_class_township = 0.5302
+third_class_city = 0.1023
+
+[[overlapping_districts]]
+chamber = "senate"
+district = "27"
+share_of_house_district = 0.5161
+share_of_senate_district = 0.1574
+
+[[overlapping_districts]]
+chamber = "senate"
+district = "29"
+share_of_house_district = 0.4839
+share_of_senate_district = 0.1797
+
+[[top_counties]]
+geoid = "42097"
+name = "Northumberland"
+population_share = 0.6628
+
+[[top_counties]]
+geoid = "42107"
+name = "Schuylkill"
+population_share = 0.3372
+
+[[top_municipalities]]
+class = "first_class_township"
+name = "Coal"
+population_share = 0.1462
+
+[[top_municipalities]]
+class = "third_class_city"
+name = "Shamokin"
+population_share = 0.1023
+
+[[top_municipalities]]
+class = "borough"
+name = "Mount Carmel"
+population_share = 0.0845
+
+[[top_municipalities]]
+class = "second_class_township"
+name = "Ralpho"
+population_share = 0.0621
+
+[[top_municipalities]]
+class = "second_class_township"
+name = "Pine Grove"
+population_share = 0.0598

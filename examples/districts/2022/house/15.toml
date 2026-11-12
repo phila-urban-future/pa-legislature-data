@@ -1,0 +1,64 @@
+chamber = "house"
+district = "15"
+facts_source = "ACS 2023 5-year, census tracts weighted into the district. Built 2026-05-18 by PA Housing Votes build_districts.py."
+land_area_sq_mi = 498.6
+map = "2022"
+shares_note = "population_share values split each municipality's population by land area, so they are approximate where a municipality spans districts."
+
+[facts]
+median_home_value = 202982
+median_household_income = 80652
+owner_burdened_pct = 17.5
+rent_burdened_pct = 27.0
+
+[municipal_class_shares]
+borough = 0.2339
+first_class_township = 0.0199
+second_class_township = 0.7462
+
+[[overlapping_districts]]
+chamber = "senate"
+district = "46"
+share_of_house_district = 0.7124
+share_of_senate_district = 0.2382
+
+[[overlapping_districts]]
+chamber = "senate"
+district = "47"
+share_of_house_district = 0.2876
+share_of_senate_district = 0.2453
+
+[[top_counties]]
+geoid = "42007"
+name = "Beaver"
+population_share = 0.5516
+
+[[top_counties]]
+geoid = "42125"
+name = "Washington"
+population_share = 0.4484
+
+[[top_municipalities]]
+class = "second_class_township"
+name = "Brighton"
+population_share = 0.1325
+
+[[top_municipalities]]
+class = "second_class_township"
+name = "Canton"
+population_share = 0.1247
+
+[[top_municipalities]]
+class = "borough"
+name = "Beaver"
+population_share = 0.0665
+
+[[top_municipalities]]
+class = "second_class_township"
+name = "Smith"
+population_share = 0.0638
+
+[[top_municipalities]]
+class = "borough"
+name = "Ohioville"
+population_share = 0.0502

@@ -1,0 +1,103 @@
+chamber = "senate"
+district = "25"
+facts_source = "ACS 2023 5-year, census tracts weighted into the district. Built 2026-05-18 by PA Housing Votes build_districts.py."
+land_area_sq_mi = 5405.8
+map = "2022"
+shares_note = "population_share values split each municipality's population by land area, so they are approximate where a municipality spans districts."
+
+[facts]
+median_home_value = 202909
+median_household_income = 66136
+owner_burdened_pct = 16.8
+rent_burdened_pct = 45.4
+
+[municipal_class_shares]
+borough = 0.3491
+second_class_township = 0.5432
+third_class_city = 0.1077
+
+[[overlapping_districts]]
+chamber = "house"
+district = "67"
+share_of_house_district = 1.0
+share_of_senate_district = 0.4535
+
+[[overlapping_districts]]
+chamber = "house"
+district = "76"
+share_of_house_district = 0.7964
+share_of_senate_district = 0.1653
+
+[[overlapping_districts]]
+chamber = "house"
+district = "75"
+share_of_house_district = 0.6824
+share_of_senate_district = 0.1531
+
+[[overlapping_districts]]
+chamber = "house"
+district = "82"
+share_of_house_district = 1.0
+share_of_senate_district = 0.0852
+
+[[overlapping_districts]]
+chamber = "house"
+district = "66"
+share_of_house_district = 0.4554
+share_of_senate_district = 0.0831
+
+[[overlapping_districts]]
+chamber = "house"
+district = "171"
+share_of_house_district = 0.4894
+share_of_senate_district = 0.0595
+
+[[top_counties]]
+geoid = "42027"
+name = "Centre"
+population_share = 0.415
+
+[[top_counties]]
+geoid = "42083"
+name = "McKean"
+population_share = 0.1505
+
+[[top_counties]]
+geoid = "42035"
+name = "Clinton"
+population_share = 0.1413
+
+[[top_counties]]
+geoid = "42047"
+name = "Elk"
+population_share = 0.1151
+
+[[top_counties]]
+geoid = "42065"
+name = "Jefferson"
+population_share = 0.1004
+
+[[top_municipalities]]
+class = "borough"
+name = "State College"
+population_share = 0.1524
+
+[[top_municipalities]]
+class = "third_class_city"
+name = "St. Marys"
+population_share = 0.0473
+
+[[top_municipalities]]
+class = "second_class_township"
+name = "College"
+population_share = 0.0406
+
+[[top_municipalities]]
+class = "second_class_township"
+name = "Benner"
+population_share = 0.0328
+
+[[top_municipalities]]
+class = "third_class_city"
+name = "Lock Haven"
+population_share = 0.0314

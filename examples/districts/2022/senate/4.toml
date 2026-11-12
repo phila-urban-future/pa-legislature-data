@@ -1,0 +1,94 @@
+chamber = "senate"
+district = "4"
+facts_source = "ACS 2023 5-year, census tracts weighted into the district. Built 2026-05-18 by PA Housing Votes build_districts.py."
+land_area_sq_mi = 45.0
+map = "2022"
+shares_note = "population_share values split each municipality's population by land area, so they are approximate where a municipality spans districts."
+
+[facts]
+median_home_value = 314192
+median_household_income = 84623
+owner_burdened_pct = 25.7
+rent_burdened_pct = 50.7
+
+[municipal_class_shares]
+borough = 0.0274
+first_class_city = 0.5333
+first_class_township = 0.4393
+
+[[overlapping_districts]]
+chamber = "house"
+district = "154"
+share_of_house_district = 1.0
+share_of_senate_district = 0.363
+
+[[overlapping_districts]]
+chamber = "house"
+district = "153"
+share_of_house_district = 0.6765
+share_of_senate_district = 0.3078
+
+[[overlapping_districts]]
+chamber = "house"
+district = "200"
+share_of_house_district = 0.8905
+share_of_senate_district = 0.1271
+
+[[overlapping_districts]]
+chamber = "house"
+district = "201"
+share_of_house_district = 0.9281
+share_of_senate_district = 0.0903
+
+[[overlapping_districts]]
+chamber = "house"
+district = "194"
+share_of_house_district = 0.218
+share_of_senate_district = 0.0564
+
+[[overlapping_districts]]
+chamber = "house"
+district = "152"
+share_of_house_district = 0.0972
+share_of_senate_district = 0.0445
+
+[[overlapping_districts]]
+chamber = "house"
+district = "198"
+share_of_house_district = 0.1257
+share_of_senate_district = 0.0109
+
+[[top_counties]]
+geoid = "42101"
+name = "Philadelphia"
+population_share = 0.5333
+
+[[top_counties]]
+geoid = "42091"
+name = "Montgomery"
+population_share = 0.4667
+
+[[top_municipalities]]
+class = "first_class_city"
+name = "Philadelphia"
+population_share = 0.5333
+
+[[top_municipalities]]
+class = "first_class_township"
+name = "Abington"
+population_share = 0.2188
+
+[[top_municipalities]]
+class = "first_class_township"
+name = "Cheltenham"
+population_share = 0.1423
+
+[[top_municipalities]]
+class = "first_class_township"
+name = "Springfield"
+population_share = 0.0781
+
+[[top_municipalities]]
+class = "borough"
+name = "Jenkintown"
+population_share = 0.0176

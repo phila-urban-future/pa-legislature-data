@@ -1,0 +1,84 @@
+chamber = "senate"
+district = "38"
+facts_source = "ACS 2023 5-year, census tracts weighted into the district. Built 2026-05-18 by PA Housing Votes build_districts.py."
+land_area_sq_mi = 203.2
+map = "2022"
+shares_note = "population_share values split each municipality's population by land area, so they are approximate where a municipality spans districts."
+
+[facts]
+median_home_value = 293859
+median_household_income = 100707
+owner_burdened_pct = 16.0
+rent_burdened_pct = 38.9
+
+[municipal_class_shares]
+borough = 0.1396
+first_class_township = 0.444
+second_class_city = 0.1355
+second_class_township = 0.281
+
+[[overlapping_districts]]
+chamber = "house"
+district = "33"
+share_of_house_district = 1.0
+share_of_senate_district = 0.3831
+
+[[overlapping_districts]]
+chamber = "house"
+district = "28"
+share_of_house_district = 0.8143
+share_of_senate_district = 0.3469
+
+[[overlapping_districts]]
+chamber = "house"
+district = "30"
+share_of_house_district = 0.4718
+share_of_senate_district = 0.1052
+
+[[overlapping_districts]]
+chamber = "house"
+district = "20"
+share_of_house_district = 0.8042
+share_of_senate_district = 0.075
+
+[[overlapping_districts]]
+chamber = "house"
+district = "21"
+share_of_house_district = 0.6546
+share_of_senate_district = 0.0635
+
+[[overlapping_districts]]
+chamber = "house"
+district = "24"
+share_of_house_district = 0.5923
+share_of_senate_district = 0.0263
+
+[[top_counties]]
+geoid = "42003"
+name = "Allegheny"
+population_share = 1.0
+
+[[top_municipalities]]
+class = "second_class_city"
+name = "Pittsburgh"
+population_share = 0.1355
+
+[[top_municipalities]]
+class = "first_class_township"
+name = "Ross"
+population_share = 0.131
+
+[[top_municipalities]]
+class = "first_class_township"
+name = "McCandless"
+population_share = 0.1158
+
+[[top_municipalities]]
+class = "first_class_township"
+name = "Shaler"
+population_share = 0.1098
+
+[[top_municipalities]]
+class = "second_class_township"
+name = "Hampton"
+population_share = 0.0723

@@ -1,0 +1,65 @@
+chamber = "house"
+district = "150"
+facts_source = "ACS 2023 5-year, census tracts weighted into the district. Built 2026-05-18 by PA Housing Votes build_districts.py."
+land_area_sq_mi = 38.9
+map = "2022"
+shares_note = "population_share values split each municipality's population by land area, so they are approximate where a municipality spans districts."
+
+[facts]
+median_home_value = 447291
+median_household_income = 132481
+owner_burdened_pct = 19.8
+rent_burdened_pct = 49.0
+
+[municipal_class_shares]
+borough = 0.1407
+first_class_township = 0.0939
+second_class_township = 0.7654
+
+[[overlapping_districts]]
+chamber = "senate"
+district = "44"
+share_of_house_district = 0.8478
+share_of_senate_district = 0.0926
+
+[[overlapping_districts]]
+chamber = "senate"
+district = "24"
+share_of_house_district = 0.0926
+share_of_senate_district = 0.0105
+
+[[overlapping_districts]]
+chamber = "senate"
+district = "17"
+share_of_house_district = 0.0595
+share_of_senate_district = 0.0285
+
+[[top_counties]]
+geoid = "42091"
+name = "Montgomery"
+population_share = 1.0
+
+[[top_municipalities]]
+class = "second_class_township"
+name = "Lower Providence"
+population_share = 0.3932
+
+[[top_municipalities]]
+class = "second_class_township"
+name = "Upper Providence"
+population_share = 0.3722
+
+[[top_municipalities]]
+class = "first_class_township"
+name = "West Norriton"
+population_share = 0.0939
+
+[[top_municipalities]]
+class = "borough"
+name = "Collegeville"
+population_share = 0.0797
+
+[[top_municipalities]]
+class = "borough"
+name = "Trappe"
+population_share = 0.0609

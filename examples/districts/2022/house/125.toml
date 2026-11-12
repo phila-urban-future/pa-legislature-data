@@ -1,0 +1,59 @@
+chamber = "house"
+district = "125"
+facts_source = "ACS 2023 5-year, census tracts weighted into the district. Built 2026-05-18 by PA Housing Votes build_districts.py."
+land_area_sq_mi = 339.6
+map = "2022"
+shares_note = "population_share values split each municipality's population by land area, so they are approximate where a municipality spans districts."
+
+[facts]
+median_home_value = 234539
+median_household_income = 86644
+owner_burdened_pct = 18.0
+rent_burdened_pct = 32.3
+
+[municipal_class_shares]
+borough = 0.1403
+first_class_township = 0.0
+second_class_township = 0.8597
+
+[[overlapping_districts]]
+chamber = "senate"
+district = "34"
+share_of_house_district = 0.7271
+share_of_senate_district = 0.1945
+
+[[overlapping_districts]]
+chamber = "senate"
+district = "15"
+share_of_house_district = 0.2729
+share_of_senate_district = 0.327
+
+[[top_counties]]
+geoid = "42043"
+name = "Dauphin"
+population_share = 1.0
+
+[[top_municipalities]]
+class = "second_class_township"
+name = "Lower Paxton"
+population_share = 0.3904
+
+[[top_municipalities]]
+class = "second_class_township"
+name = "West Hanover"
+population_share = 0.1497
+
+[[top_municipalities]]
+class = "second_class_township"
+name = "Middle Paxton"
+population_share = 0.0699
+
+[[top_municipalities]]
+class = "second_class_township"
+name = "Upper Paxton"
+population_share = 0.0553
+
+[[top_municipalities]]
+class = "second_class_township"
+name = "Halifax"
+population_share = 0.0463

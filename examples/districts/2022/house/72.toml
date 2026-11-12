@@ -1,0 +1,54 @@
+chamber = "house"
+district = "72"
+facts_source = "ACS 2023 5-year, census tracts weighted into the district. Built 2026-05-18 by PA Housing Votes build_districts.py."
+land_area_sq_mi = 218.3
+map = "2022"
+shares_note = "population_share values split each municipality's population by land area, so they are approximate where a municipality spans districts."
+
+[facts]
+median_home_value = 105444
+median_household_income = 56858
+owner_burdened_pct = 16.4
+rent_burdened_pct = 38.0
+
+[municipal_class_shares]
+borough = 0.2806
+first_class_township = 0.0001
+second_class_township = 0.4325
+third_class_city = 0.2867
+
+[[overlapping_districts]]
+chamber = "senate"
+district = "35"
+share_of_house_district = 1.0
+share_of_senate_district = 0.1012
+
+[[top_counties]]
+geoid = "42021"
+name = "Cambria"
+population_share = 1.0
+
+[[top_municipalities]]
+class = "third_class_city"
+name = "Johnstown"
+population_share = 0.2867
+
+[[top_municipalities]]
+class = "second_class_township"
+name = "Cambria"
+population_share = 0.0903
+
+[[top_municipalities]]
+class = "second_class_township"
+name = "Upper Yoder"
+population_share = 0.0804
+
+[[top_municipalities]]
+class = "borough"
+name = "Westmont"
+population_share = 0.0769
+
+[[top_municipalities]]
+class = "second_class_township"
+name = "Jackson"
+population_share = 0.0662

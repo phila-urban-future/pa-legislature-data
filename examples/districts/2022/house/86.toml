@@ -1,0 +1,63 @@
+chamber = "house"
+district = "86"
+facts_source = "ACS 2023 5-year, census tracts weighted into the district. Built 2026-05-18 by PA Housing Votes build_districts.py."
+land_area_sq_mi = 883.4
+map = "2022"
+shares_note = "population_share values split each municipality's population by land area, so they are approximate where a municipality spans districts."
+
+[facts]
+median_home_value = 217268
+median_household_income = 74631
+owner_burdened_pct = 16.9
+rent_burdened_pct = 32.6
+
+[municipal_class_shares]
+borough = 0.1801
+second_class_township = 0.8199
+
+[[overlapping_districts]]
+chamber = "senate"
+district = "34"
+share_of_house_district = 0.6245
+share_of_senate_district = 0.4158
+
+[[overlapping_districts]]
+chamber = "senate"
+district = "30"
+share_of_house_district = 0.3755
+share_of_senate_district = 0.1255
+
+[[top_counties]]
+geoid = "42099"
+name = "Perry"
+population_share = 0.7151
+
+[[top_counties]]
+geoid = "42067"
+name = "Juniata"
+population_share = 0.2849
+
+[[top_municipalities]]
+class = "second_class_township"
+name = "Carroll"
+population_share = 0.0818
+
+[[top_municipalities]]
+class = "second_class_township"
+name = "Wheatfield"
+population_share = 0.0497
+
+[[top_municipalities]]
+class = "second_class_township"
+name = "Penn"
+population_share = 0.0486
+
+[[top_municipalities]]
+class = "second_class_township"
+name = "Fermanagh"
+population_share = 0.0447
+
+[[top_municipalities]]
+class = "second_class_township"
+name = "Walker"
+population_share = 0.0433

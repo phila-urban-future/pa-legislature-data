@@ -1,0 +1,71 @@
+chamber = "house"
+district = "128"
+facts_source = "ACS 2023 5-year, census tracts weighted into the district. Built 2026-05-18 by PA Housing Votes build_districts.py."
+land_area_sq_mi = 137.5
+map = "2022"
+shares_note = "population_share values split each municipality's population by land area, so they are approximate where a municipality spans districts."
+
+[facts]
+median_home_value = 288476
+median_household_income = 103576
+owner_burdened_pct = 19.8
+rent_burdened_pct = 43.3
+
+[municipal_class_shares]
+borough = 0.0748
+first_class_township = 0.1534
+second_class_township = 0.7718
+
+[[overlapping_districts]]
+chamber = "senate"
+district = "13"
+share_of_house_district = 0.3504
+share_of_senate_district = 0.0805
+
+[[overlapping_districts]]
+chamber = "senate"
+district = "11"
+share_of_house_district = 0.246
+share_of_senate_district = 0.1674
+
+[[overlapping_districts]]
+chamber = "senate"
+district = "24"
+share_of_house_district = 0.2232
+share_of_senate_district = 0.0889
+
+[[overlapping_districts]]
+chamber = "senate"
+district = "44"
+share_of_house_district = 0.1804
+share_of_senate_district = 0.0693
+
+[[top_counties]]
+geoid = "42011"
+name = "Berks"
+population_share = 1.0
+
+[[top_municipalities]]
+class = "second_class_township"
+name = "Exeter"
+population_share = 0.298
+
+[[top_municipalities]]
+class = "second_class_township"
+name = "Amity"
+population_share = 0.1929
+
+[[top_municipalities]]
+class = "first_class_township"
+name = "Cumru"
+population_share = 0.1534
+
+[[top_municipalities]]
+class = "second_class_township"
+name = "Robeson"
+population_share = 0.1094
+
+[[top_municipalities]]
+class = "borough"
+name = "Birdsboro"
+population_share = 0.0734

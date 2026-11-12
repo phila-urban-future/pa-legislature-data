@@ -1,0 +1,53 @@
+chamber = "house"
+district = "169"
+facts_source = "ACS 2023 5-year, census tracts weighted into the district. Built 2026-05-18 by PA Housing Votes build_districts.py."
+land_area_sq_mi = 124.3
+map = "2022"
+shares_note = "population_share values split each municipality's population by land area, so they are approximate where a municipality spans districts."
+
+[facts]
+median_home_value = 251735
+median_household_income = 87363
+owner_burdened_pct = 22.4
+rent_burdened_pct = 43.7
+
+[municipal_class_shares]
+borough = 0.3728
+first_class_township = 0.269
+second_class_township = 0.3582
+
+[[overlapping_districts]]
+chamber = "senate"
+district = "28"
+share_of_house_district = 1.0
+share_of_senate_district = 0.2088
+
+[[top_counties]]
+geoid = "42133"
+name = "York"
+population_share = 1.0
+
+[[top_municipalities]]
+class = "first_class_township"
+name = "Penn"
+population_share = 0.269
+
+[[top_municipalities]]
+class = "borough"
+name = "Hanover"
+population_share = 0.2497
+
+[[top_municipalities]]
+class = "second_class_township"
+name = "West Manheim"
+population_share = 0.1431
+
+[[top_municipalities]]
+class = "second_class_township"
+name = "Shrewsbury"
+population_share = 0.103
+
+[[top_municipalities]]
+class = "borough"
+name = "New Freedom"
+population_share = 0.0758

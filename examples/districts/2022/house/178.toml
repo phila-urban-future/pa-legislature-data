@@ -1,0 +1,46 @@
+chamber = "house"
+district = "178"
+facts_source = "ACS 2023 5-year, census tracts weighted into the district. Built 2026-05-18 by PA Housing Votes build_districts.py."
+land_area_sq_mi = 49.4
+map = "2022"
+shares_note = "population_share values split each municipality's population by land area, so they are approximate where a municipality spans districts."
+
+[facts]
+median_home_value = 544590
+median_household_income = 146509
+owner_burdened_pct = 21.6
+rent_burdened_pct = 35.0
+
+[municipal_class_shares]
+second_class_township = 1.0
+
+[[overlapping_districts]]
+chamber = "senate"
+district = "6"
+share_of_house_district = 1.0
+share_of_senate_district = 0.3946
+
+[[top_counties]]
+geoid = "42017"
+name = "Bucks"
+population_share = 1.0
+
+[[top_municipalities]]
+class = "second_class_township"
+name = "Northampton"
+population_share = 0.5082
+
+[[top_municipalities]]
+class = "second_class_township"
+name = "Upper Southampton"
+population_share = 0.2245
+
+[[top_municipalities]]
+class = "second_class_township"
+name = "Warwick"
+population_share = 0.2189
+
+[[top_municipalities]]
+class = "second_class_township"
+name = "Wrightstown"
+population_share = 0.0484

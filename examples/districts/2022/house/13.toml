@@ -1,0 +1,58 @@
+chamber = "house"
+district = "13"
+facts_source = "ACS 2023 5-year, census tracts weighted into the district. Built 2026-05-18 by PA Housing Votes build_districts.py."
+land_area_sq_mi = 189.0
+map = "2022"
+shares_note = "population_share values split each municipality's population by land area, so they are approximate where a municipality spans districts."
+
+[facts]
+median_home_value = 384679
+median_household_income = 125175
+owner_burdened_pct = 19.0
+rent_burdened_pct = 52.1
+
+[municipal_class_shares]
+borough = 0.1328
+second_class_township = 0.8672
+
+[[overlapping_districts]]
+chamber = "senate"
+district = "19"
+share_of_house_district = 0.7856
+share_of_senate_district = 0.4554
+
+[[overlapping_districts]]
+chamber = "senate"
+district = "9"
+share_of_house_district = 0.2144
+share_of_senate_district = 0.183
+
+[[top_counties]]
+geoid = "42029"
+name = "Chester"
+population_share = 1.0
+
+[[top_municipalities]]
+class = "second_class_township"
+name = "East Nottingham"
+population_share = 0.1401
+
+[[top_municipalities]]
+class = "second_class_township"
+name = "London Grove"
+population_share = 0.138
+
+[[top_municipalities]]
+class = "second_class_township"
+name = "New London"
+population_share = 0.0904
+
+[[top_municipalities]]
+class = "borough"
+name = "Oxford"
+population_share = 0.0895
+
+[[top_municipalities]]
+class = "second_class_township"
+name = "Penn"
+population_share = 0.0878

@@ -1,0 +1,47 @@
+chamber = "house"
+district = "156"
+facts_source = "ACS 2023 5-year, census tracts weighted into the district. Built 2026-05-18 by PA Housing Votes build_districts.py."
+land_area_sq_mi = 36.1
+map = "2022"
+shares_note = "population_share values split each municipality's population by land area, so they are approximate where a municipality spans districts."
+
+[facts]
+median_home_value = 529021
+median_household_income = 118289
+owner_burdened_pct = 21.2
+rent_burdened_pct = 48.3
+
+[municipal_class_shares]
+borough = 0.2879
+second_class_township = 0.7121
+
+[[overlapping_districts]]
+chamber = "senate"
+district = "19"
+share_of_house_district = 1.0
+share_of_senate_district = 0.1113
+
+[[top_counties]]
+geoid = "42029"
+name = "Chester"
+population_share = 1.0
+
+[[top_municipalities]]
+class = "second_class_township"
+name = "West Goshen"
+population_share = 0.3484
+
+[[top_municipalities]]
+class = "borough"
+name = "West Chester"
+population_share = 0.2879
+
+[[top_municipalities]]
+class = "second_class_township"
+name = "East Goshen"
+population_share = 0.2051
+
+[[top_municipalities]]
+class = "second_class_township"
+name = "East Bradford"
+population_share = 0.1586

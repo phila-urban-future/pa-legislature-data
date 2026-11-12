@@ -1,0 +1,59 @@
+chamber = "house"
+district = "137"
+facts_source = "ACS 2023 5-year, census tracts weighted into the district. Built 2026-05-18 by PA Housing Votes build_districts.py."
+land_area_sq_mi = 46.9
+map = "2022"
+shares_note = "population_share values split each municipality's population by land area, so they are approximate where a municipality spans districts."
+
+[facts]
+median_home_value = 339450
+median_household_income = 109829
+owner_burdened_pct = 18.5
+rent_burdened_pct = 42.5
+
+[municipal_class_shares]
+borough = 0.1079
+first_class_township = 0.3771
+second_class_township = 0.515
+
+[[overlapping_districts]]
+chamber = "senate"
+district = "18"
+share_of_house_district = 0.9737
+share_of_senate_district = 0.1843
+
+[[overlapping_districts]]
+chamber = "senate"
+district = "14"
+share_of_house_district = 0.0263
+share_of_senate_district = 0.0067
+
+[[top_counties]]
+geoid = "42095"
+name = "Northampton"
+population_share = 1.0
+
+[[top_municipalities]]
+class = "first_class_township"
+name = "Bethlehem"
+population_share = 0.3771
+
+[[top_municipalities]]
+class = "second_class_township"
+name = "Palmer"
+population_share = 0.2621
+
+[[top_municipalities]]
+class = "second_class_township"
+name = "Upper Nazareth"
+population_share = 0.119
+
+[[top_municipalities]]
+class = "second_class_township"
+name = "Lower Nazareth"
+population_share = 0.1017
+
+[[top_municipalities]]
+class = "borough"
+name = "Nazareth"
+population_share = 0.0874

@@ -1,0 +1,53 @@
+chamber = "house"
+district = "102"
+facts_source = "ACS 2023 5-year, census tracts weighted into the district. Built 2026-05-18 by PA Housing Votes build_districts.py."
+land_area_sq_mi = 247.0
+map = "2022"
+shares_note = "population_share values split each municipality's population by land area, so they are approximate where a municipality spans districts."
+
+[facts]
+median_home_value = 241854
+median_household_income = 81109
+owner_burdened_pct = 16.3
+rent_burdened_pct = 47.3
+
+[municipal_class_shares]
+borough = 0.2482
+first_class_township = 0.074
+second_class_township = 0.6778
+
+[[overlapping_districts]]
+chamber = "senate"
+district = "48"
+share_of_house_district = 1.0
+share_of_senate_district = 0.2814
+
+[[top_counties]]
+geoid = "42075"
+name = "Lebanon"
+population_share = 1.0
+
+[[top_municipalities]]
+class = "second_class_township"
+name = "Jackson"
+population_share = 0.1415
+
+[[top_municipalities]]
+class = "second_class_township"
+name = "North Londonderry"
+population_share = 0.1357
+
+[[top_municipalities]]
+class = "borough"
+name = "Palmyra"
+population_share = 0.1183
+
+[[top_municipalities]]
+class = "second_class_township"
+name = "Bethel"
+population_share = 0.0802
+
+[[top_municipalities]]
+class = "second_class_township"
+name = "Swatara"
+population_share = 0.0768

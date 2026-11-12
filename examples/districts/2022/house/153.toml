@@ -1,0 +1,53 @@
+chamber = "house"
+district = "153"
+facts_source = "ACS 2023 5-year, census tracts weighted into the district. Built 2026-05-18 by PA Housing Votes build_districts.py."
+land_area_sq_mi = 20.5
+map = "2022"
+shares_note = "population_share values split each municipality's population by land area, so they are approximate where a municipality spans districts."
+
+[facts]
+median_home_value = 428650
+median_household_income = 117165
+owner_burdened_pct = 22.6
+rent_burdened_pct = 48.2
+
+[municipal_class_shares]
+borough = 0.04
+first_class_township = 0.96
+
+[[overlapping_districts]]
+chamber = "senate"
+district = "4"
+share_of_house_district = 0.6765
+share_of_senate_district = 0.3078
+
+[[overlapping_districts]]
+chamber = "senate"
+district = "12"
+share_of_house_district = 0.3235
+share_of_senate_district = 0.0454
+
+[[top_counties]]
+geoid = "42091"
+name = "Montgomery"
+population_share = 1.0
+
+[[top_municipalities]]
+class = "first_class_township"
+name = "Abington"
+population_share = 0.7595
+
+[[top_municipalities]]
+class = "first_class_township"
+name = "Upper Dublin"
+population_share = 0.2005
+
+[[top_municipalities]]
+class = "borough"
+name = "Rockledge"
+population_share = 0.0389
+
+[[top_municipalities]]
+class = "borough"
+name = "Jenkintown"
+population_share = 0.0011

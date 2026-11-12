@@ -1,0 +1,87 @@
+chamber = "house"
+district = "131"
+facts_source = "ACS 2023 5-year, census tracts weighted into the district. Built 2026-05-18 by PA Housing Votes build_districts.py."
+land_area_sq_mi = 120.9
+map = "2022"
+shares_note = "population_share values split each municipality's population by land area, so they are approximate where a municipality spans districts."
+
+[facts]
+median_home_value = 366029
+median_household_income = 115106
+owner_burdened_pct = 21.2
+rent_burdened_pct = 38.5
+
+[municipal_class_shares]
+borough = 0.1943
+first_class_township = 0.0439
+second_class_township = 0.7618
+
+[[overlapping_districts]]
+chamber = "senate"
+district = "16"
+share_of_house_district = 0.5173
+share_of_senate_district = 0.114
+
+[[overlapping_districts]]
+chamber = "senate"
+district = "24"
+share_of_house_district = 0.2964
+share_of_senate_district = 0.1035
+
+[[overlapping_districts]]
+chamber = "senate"
+district = "18"
+share_of_house_district = 0.0894
+share_of_senate_district = 0.0436
+
+[[overlapping_districts]]
+chamber = "senate"
+district = "12"
+share_of_house_district = 0.0777
+share_of_senate_district = 0.065
+
+[[overlapping_districts]]
+chamber = "senate"
+district = "14"
+share_of_house_district = 0.0191
+share_of_senate_district = 0.0126
+
+[[top_counties]]
+geoid = "42077"
+name = "Lehigh"
+population_share = 0.5315
+
+[[top_counties]]
+geoid = "42091"
+name = "Montgomery"
+population_share = 0.3916
+
+[[top_counties]]
+geoid = "42095"
+name = "Northampton"
+population_share = 0.0769
+
+[[top_municipalities]]
+class = "second_class_township"
+name = "Upper Saucon"
+population_share = 0.2671
+
+[[top_municipalities]]
+class = "second_class_township"
+name = "Upper Hanover"
+population_share = 0.1322
+
+[[top_municipalities]]
+class = "second_class_township"
+name = "Upper Milford"
+population_share = 0.1236
+
+[[top_municipalities]]
+class = "second_class_township"
+name = "Lower Saucon"
+population_share = 0.0769
+
+[[top_municipalities]]
+class = "borough"
+name = "Pennsburg"
+population_share = 0.0616

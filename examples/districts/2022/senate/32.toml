@@ -1,0 +1,98 @@
+chamber = "senate"
+district = "32"
+facts_source = "ACS 2023 5-year, census tracts weighted into the district. Built 2026-05-18 by PA Housing Votes build_districts.py."
+land_area_sq_mi = 2879.0
+map = "2022"
+shares_note = "population_share values split each municipality's population by land area, so they are approximate where a municipality spans districts."
+
+[facts]
+median_home_value = 143741
+median_household_income = 59355
+owner_burdened_pct = 17.6
+rent_burdened_pct = 36.2
+
+[municipal_class_shares]
+borough = 0.2148
+second_class_township = 0.7188
+third_class_city = 0.0664
+
+[[overlapping_districts]]
+chamber = "house"
+district = "78"
+share_of_house_district = 0.6989
+share_of_senate_district = 0.3508
+
+[[overlapping_districts]]
+chamber = "house"
+district = "69"
+share_of_house_district = 1.0
+share_of_senate_district = 0.3492
+
+[[overlapping_districts]]
+chamber = "house"
+district = "52"
+share_of_house_district = 1.0
+share_of_senate_district = 0.1494
+
+[[overlapping_districts]]
+chamber = "house"
+district = "51"
+share_of_house_district = 1.0
+share_of_senate_district = 0.1262
+
+[[overlapping_districts]]
+chamber = "house"
+district = "71"
+share_of_house_district = 0.1619
+share_of_senate_district = 0.024
+
+[[overlapping_districts]]
+chamber = "house"
+district = "58"
+share_of_house_district = 0.007
+share_of_senate_district = 0.0004
+
+[[top_counties]]
+geoid = "42051"
+name = "Fayette"
+population_share = 0.5036
+
+[[top_counties]]
+geoid = "42111"
+name = "Somerset"
+population_share = 0.2906
+
+[[top_counties]]
+geoid = "42009"
+name = "Bedford"
+population_share = 0.1884
+
+[[top_counties]]
+geoid = "42129"
+name = "Westmoreland"
+population_share = 0.0174
+
+[[top_municipalities]]
+class = "second_class_township"
+name = "North Union"
+population_share = 0.0464
+
+[[top_municipalities]]
+class = "second_class_township"
+name = "Somerset"
+population_share = 0.0462
+
+[[top_municipalities]]
+class = "second_class_township"
+name = "South Union"
+population_share = 0.0424
+
+[[top_municipalities]]
+class = "third_class_city"
+name = "Uniontown"
+population_share = 0.0389
+
+[[top_municipalities]]
+class = "third_class_city"
+name = "Connellsville"
+population_share = 0.0274

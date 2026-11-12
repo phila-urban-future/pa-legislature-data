@@ -1,0 +1,53 @@
+chamber = "house"
+district = "52"
+facts_source = "ACS 2023 5-year, census tracts weighted into the district. Built 2026-05-18 by PA Housing Votes build_districts.py."
+land_area_sq_mi = 428.2
+map = "2022"
+shares_note = "population_share values split each municipality's population by land area, so they are approximate where a municipality spans districts."
+
+[facts]
+median_home_value = 126614
+median_household_income = 56053
+owner_burdened_pct = 17.0
+rent_burdened_pct = 35.0
+
+[municipal_class_shares]
+borough = 0.1601
+second_class_township = 0.7306
+third_class_city = 0.1093
+
+[[overlapping_districts]]
+chamber = "senate"
+district = "32"
+share_of_house_district = 1.0
+share_of_senate_district = 0.1494
+
+[[top_counties]]
+geoid = "42051"
+name = "Fayette"
+population_share = 1.0
+
+[[top_municipalities]]
+class = "third_class_city"
+name = "Connellsville"
+population_share = 0.1093
+
+[[top_municipalities]]
+class = "second_class_township"
+name = "Bullskin"
+population_share = 0.105
+
+[[top_municipalities]]
+class = "second_class_township"
+name = "Dunbar"
+population_share = 0.1038
+
+[[top_municipalities]]
+class = "second_class_township"
+name = "Luzerne"
+population_share = 0.0862
+
+[[top_municipalities]]
+class = "second_class_township"
+name = "Redstone"
+population_share = 0.0792

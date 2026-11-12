@@ -1,0 +1,58 @@
+chamber = "house"
+district = "28"
+facts_source = "ACS 2023 5-year, census tracts weighted into the district. Built 2026-05-18 by PA Housing Votes build_districts.py."
+land_area_sq_mi = 87.9
+map = "2022"
+shares_note = "population_share values split each municipality's population by land area, so they are approximate where a municipality spans districts."
+
+[facts]
+median_home_value = 409949
+median_household_income = 139989
+owner_burdened_pct = 16.1
+rent_burdened_pct = 24.7
+
+[municipal_class_shares]
+borough = 0.0192
+second_class_township = 0.9808
+
+[[overlapping_districts]]
+chamber = "senate"
+district = "38"
+share_of_house_district = 0.8143
+share_of_senate_district = 0.3469
+
+[[overlapping_districts]]
+chamber = "senate"
+district = "37"
+share_of_house_district = 0.1857
+share_of_senate_district = 0.0648
+
+[[top_counties]]
+geoid = "42003"
+name = "Allegheny"
+population_share = 1.0
+
+[[top_municipalities]]
+class = "second_class_township"
+name = "Pine"
+population_share = 0.2383
+
+[[top_municipalities]]
+class = "second_class_township"
+name = "Hampton"
+population_share = 0.1988
+
+[[top_municipalities]]
+class = "second_class_township"
+name = "West Deer"
+population_share = 0.1945
+
+[[top_municipalities]]
+class = "second_class_township"
+name = "Richland"
+population_share = 0.1883
+
+[[top_municipalities]]
+class = "second_class_township"
+name = "Marshall"
+population_share = 0.1609

@@ -1,0 +1,53 @@
+chamber = "house"
+district = "109"
+facts_source = "ACS 2023 5-year, census tracts weighted into the district. Built 2026-05-18 by PA Housing Votes build_districts.py."
+land_area_sq_mi = 483.3
+map = "2022"
+shares_note = "population_share values split each municipality's population by land area, so they are approximate where a municipality spans districts."
+
+[facts]
+median_home_value = 200687
+median_household_income = 63026
+owner_burdened_pct = 20.3
+rent_burdened_pct = 37.9
+
+[municipal_class_shares]
+borough = 0.2273
+second_class_township = 0.5743
+town = 0.1984
+
+[[overlapping_districts]]
+chamber = "senate"
+district = "27"
+share_of_house_district = 1.0
+share_of_senate_district = 0.2889
+
+[[top_counties]]
+geoid = "42037"
+name = "Columbia"
+population_share = 1.0
+
+[[top_municipalities]]
+class = "town"
+name = "Bloomsburg"
+population_share = 0.1984
+
+[[top_municipalities]]
+class = "borough"
+name = "Berwick"
+population_share = 0.1582
+
+[[top_municipalities]]
+class = "second_class_township"
+name = "Scott"
+population_share = 0.0853
+
+[[top_municipalities]]
+class = "second_class_township"
+name = "Briar Creek"
+population_share = 0.0461
+
+[[top_municipalities]]
+class = "second_class_township"
+name = "Hemlock"
+population_share = 0.035

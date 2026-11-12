@@ -1,0 +1,58 @@
+chamber = "house"
+district = "196"
+facts_source = "ACS 2023 5-year, census tracts weighted into the district. Built 2026-05-18 by PA Housing Votes build_districts.py."
+land_area_sq_mi = 129.6
+map = "2022"
+shares_note = "population_share values split each municipality's population by land area, so they are approximate where a municipality spans districts."
+
+[facts]
+median_home_value = 231866
+median_household_income = 82785
+owner_burdened_pct = 20.7
+rent_burdened_pct = 44.5
+
+[municipal_class_shares]
+borough = 0.0943
+second_class_township = 0.9057
+
+[[overlapping_districts]]
+chamber = "senate"
+district = "28"
+share_of_house_district = 0.7061
+share_of_senate_district = 0.1528
+
+[[overlapping_districts]]
+chamber = "senate"
+district = "31"
+share_of_house_district = 0.2939
+share_of_senate_district = 0.114
+
+[[top_counties]]
+geoid = "42133"
+name = "York"
+population_share = 1.0
+
+[[top_municipalities]]
+class = "second_class_township"
+name = "West Manchester"
+population_share = 0.322
+
+[[top_municipalities]]
+class = "second_class_township"
+name = "Dover"
+population_share = 0.164
+
+[[top_municipalities]]
+class = "second_class_township"
+name = "North Codorus"
+population_share = 0.1536
+
+[[top_municipalities]]
+class = "second_class_township"
+name = "Jackson"
+population_share = 0.1481
+
+[[top_municipalities]]
+class = "second_class_township"
+name = "Paradise"
+population_share = 0.067

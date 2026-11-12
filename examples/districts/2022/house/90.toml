@@ -1,0 +1,52 @@
+chamber = "house"
+district = "90"
+facts_source = "ACS 2023 5-year, census tracts weighted into the district. Built 2026-05-18 by PA Housing Votes build_districts.py."
+land_area_sq_mi = 314.6
+map = "2022"
+shares_note = "population_share values split each municipality's population by land area, so they are approximate where a municipality spans districts."
+
+[facts]
+median_home_value = 245472
+median_household_income = 79773
+owner_burdened_pct = 17.9
+rent_burdened_pct = 37.3
+
+[municipal_class_shares]
+borough = 0.286
+second_class_township = 0.714
+
+[[overlapping_districts]]
+chamber = "senate"
+district = "33"
+share_of_house_district = 1.0
+share_of_senate_district = 0.2432
+
+[[top_counties]]
+geoid = "42055"
+name = "Franklin"
+population_share = 1.0
+
+[[top_municipalities]]
+class = "second_class_township"
+name = "Antrim"
+population_share = 0.2422
+
+[[top_municipalities]]
+class = "second_class_township"
+name = "Washington"
+population_share = 0.2297
+
+[[top_municipalities]]
+class = "borough"
+name = "Waynesboro"
+population_share = 0.1685
+
+[[top_municipalities]]
+class = "second_class_township"
+name = "Montgomery"
+population_share = 0.0878
+
+[[top_municipalities]]
+class = "second_class_township"
+name = "Quincy"
+population_share = 0.0808

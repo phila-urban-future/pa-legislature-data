@@ -1,0 +1,63 @@
+chamber = "house"
+district = "193"
+facts_source = "ACS 2023 5-year, census tracts weighted into the district. Built 2026-05-18 by PA Housing Votes build_districts.py."
+land_area_sq_mi = 357.0
+map = "2022"
+shares_note = "population_share values split each municipality's population by land area, so they are approximate where a municipality spans districts."
+
+[facts]
+median_home_value = 249802
+median_household_income = 79040
+owner_burdened_pct = 21.1
+rent_burdened_pct = 41.6
+
+[municipal_class_shares]
+borough = 0.1888
+second_class_township = 0.8112
+
+[[overlapping_districts]]
+chamber = "senate"
+district = "33"
+share_of_house_district = 0.5481
+share_of_senate_district = 0.1521
+
+[[overlapping_districts]]
+chamber = "senate"
+district = "34"
+share_of_house_district = 0.4519
+share_of_senate_district = 0.1215
+
+[[top_counties]]
+geoid = "42001"
+name = "Adams"
+population_share = 0.5939
+
+[[top_counties]]
+geoid = "42041"
+name = "Cumberland"
+population_share = 0.4061
+
+[[top_municipalities]]
+class = "second_class_township"
+name = "Southampton"
+population_share = 0.12
+
+[[top_municipalities]]
+class = "second_class_township"
+name = "Oxford"
+population_share = 0.0926
+
+[[top_municipalities]]
+class = "second_class_township"
+name = "Reading"
+population_share = 0.0905
+
+[[top_municipalities]]
+class = "second_class_township"
+name = "Dickinson"
+population_share = 0.083
+
+[[top_municipalities]]
+class = "borough"
+name = "Shippensburg"
+population_share = 0.0675

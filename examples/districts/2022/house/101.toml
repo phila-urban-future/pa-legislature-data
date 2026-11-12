@@ -1,0 +1,54 @@
+chamber = "house"
+district = "101"
+facts_source = "ACS 2023 5-year, census tracts weighted into the district. Built 2026-05-18 by PA Housing Votes build_districts.py."
+land_area_sq_mi = 70.8
+map = "2022"
+shares_note = "population_share values split each municipality's population by land area, so they are approximate where a municipality spans districts."
+
+[facts]
+median_home_value = 200497
+median_household_income = 70470
+owner_burdened_pct = 21.2
+rent_burdened_pct = 40.5
+
+[municipal_class_shares]
+borough = 0.0702
+first_class_township = 0.014
+second_class_township = 0.5098
+third_class_city = 0.4059
+
+[[overlapping_districts]]
+chamber = "senate"
+district = "48"
+share_of_house_district = 1.0
+share_of_senate_district = 0.0809
+
+[[top_counties]]
+geoid = "42075"
+name = "Lebanon"
+population_share = 1.0
+
+[[top_municipalities]]
+class = "third_class_city"
+name = "Lebanon"
+population_share = 0.4059
+
+[[top_municipalities]]
+class = "second_class_township"
+name = "North Lebanon"
+population_share = 0.1842
+
+[[top_municipalities]]
+class = "second_class_township"
+name = "South Lebanon"
+population_share = 0.1597
+
+[[top_municipalities]]
+class = "second_class_township"
+name = "North Cornwall"
+population_share = 0.1352
+
+[[top_municipalities]]
+class = "borough"
+name = "Cornwall"
+population_share = 0.0702

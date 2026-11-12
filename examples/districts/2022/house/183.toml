@@ -1,0 +1,63 @@
+chamber = "house"
+district = "183"
+facts_source = "ACS 2023 5-year, census tracts weighted into the district. Built 2026-05-18 by PA Housing Votes build_districts.py."
+land_area_sq_mi = 121.9
+map = "2022"
+shares_note = "population_share values split each municipality's population by land area, so they are approximate where a municipality spans districts."
+
+[facts]
+median_home_value = 281325
+median_household_income = 95180
+owner_burdened_pct = 20.9
+rent_burdened_pct = 45.3
+
+[municipal_class_shares]
+borough = 0.3378
+second_class_township = 0.6622
+
+[[overlapping_districts]]
+chamber = "senate"
+district = "14"
+share_of_house_district = 0.6446
+share_of_senate_district = 0.4291
+
+[[overlapping_districts]]
+chamber = "senate"
+district = "16"
+share_of_house_district = 0.3554
+share_of_senate_district = 0.0793
+
+[[top_counties]]
+geoid = "42095"
+name = "Northampton"
+population_share = 0.666
+
+[[top_counties]]
+geoid = "42077"
+name = "Lehigh"
+population_share = 0.334
+
+[[top_municipalities]]
+class = "second_class_township"
+name = "North Whitehall"
+population_share = 0.2366
+
+[[top_municipalities]]
+class = "second_class_township"
+name = "Lehigh"
+population_share = 0.1619
+
+[[top_municipalities]]
+class = "borough"
+name = "Northampton"
+population_share = 0.1562
+
+[[top_municipalities]]
+class = "second_class_township"
+name = "Allen"
+population_share = 0.082
+
+[[top_municipalities]]
+class = "second_class_township"
+name = "East Allen"
+population_share = 0.0771

@@ -1,0 +1,58 @@
+chamber = "house"
+district = "138"
+facts_source = "ACS 2023 5-year, census tracts weighted into the district. Built 2026-05-18 by PA Housing Votes build_districts.py."
+land_area_sq_mi = 171.5
+map = "2022"
+shares_note = "population_share values split each municipality's population by land area, so they are approximate where a municipality spans districts."
+
+[facts]
+median_home_value = 294057
+median_household_income = 91627
+owner_burdened_pct = 20.6
+rent_burdened_pct = 42.7
+
+[municipal_class_shares]
+borough = 0.2451
+second_class_township = 0.7549
+
+[[overlapping_districts]]
+chamber = "senate"
+district = "18"
+share_of_house_district = 0.7486
+share_of_senate_district = 0.5227
+
+[[overlapping_districts]]
+chamber = "senate"
+district = "14"
+share_of_house_district = 0.2514
+share_of_senate_district = 0.2368
+
+[[top_counties]]
+geoid = "42095"
+name = "Northampton"
+population_share = 1.0
+
+[[top_municipalities]]
+class = "second_class_township"
+name = "Forks"
+population_share = 0.2446
+
+[[top_municipalities]]
+class = "second_class_township"
+name = "Bushkill"
+population_share = 0.1291
+
+[[top_municipalities]]
+class = "second_class_township"
+name = "Upper Mount Bethel"
+population_share = 0.0968
+
+[[top_municipalities]]
+class = "second_class_township"
+name = "Plainfield"
+population_share = 0.0938
+
+[[top_municipalities]]
+class = "second_class_township"
+name = "Washington"
+population_share = 0.0777

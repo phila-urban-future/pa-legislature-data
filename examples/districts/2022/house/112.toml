@@ -1,0 +1,59 @@
+chamber = "house"
+district = "112"
+facts_source = "ACS 2023 5-year, census tracts weighted into the district. Built 2026-05-18 by PA Housing Votes build_districts.py."
+land_area_sq_mi = 117.4
+map = "2022"
+shares_note = "population_share values split each municipality's population by land area, so they are approximate where a municipality spans districts."
+
+[facts]
+median_home_value = 174093
+median_household_income = 65864
+owner_burdened_pct = 17.3
+rent_burdened_pct = 41.3
+
+[municipal_class_shares]
+borough = 0.746
+second_class_township = 0.1134
+third_class_city = 0.1406
+
+[[overlapping_districts]]
+chamber = "senate"
+district = "40"
+share_of_house_district = 0.8819
+share_of_senate_district = 0.0969
+
+[[overlapping_districts]]
+chamber = "senate"
+district = "22"
+share_of_house_district = 0.1181
+share_of_senate_district = 0.0487
+
+[[top_counties]]
+geoid = "42069"
+name = "Lackawanna"
+population_share = 1.0
+
+[[top_municipalities]]
+class = "borough"
+name = "Dunmore"
+population_share = 0.2252
+
+[[top_municipalities]]
+class = "third_class_city"
+name = "Carbondale"
+population_share = 0.1406
+
+[[top_municipalities]]
+class = "borough"
+name = "Archbald"
+population_share = 0.1172
+
+[[top_municipalities]]
+class = "borough"
+name = "Blakely"
+population_share = 0.1062
+
+[[top_municipalities]]
+class = "borough"
+name = "Olyphant"
+population_share = 0.0856

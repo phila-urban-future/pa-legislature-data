@@ -1,0 +1,59 @@
+chamber = "house"
+district = "61"
+facts_source = "ACS 2023 5-year, census tracts weighted into the district. Built 2026-05-18 by PA Housing Votes build_districts.py."
+land_area_sq_mi = 37.0
+map = "2022"
+shares_note = "population_share values split each municipality's population by land area, so they are approximate where a municipality spans districts."
+
+[facts]
+median_home_value = 497335
+median_household_income = 130768
+owner_burdened_pct = 19.2
+rent_burdened_pct = 52.9
+
+[municipal_class_shares]
+borough = 0.0523
+first_class_township = 0.2618
+second_class_township = 0.6859
+
+[[overlapping_districts]]
+chamber = "senate"
+district = "12"
+share_of_house_district = 0.5031
+share_of_senate_district = 0.1274
+
+[[overlapping_districts]]
+chamber = "senate"
+district = "24"
+share_of_house_district = 0.4969
+share_of_senate_district = 0.0525
+
+[[top_counties]]
+geoid = "42091"
+name = "Montgomery"
+population_share = 1.0
+
+[[top_municipalities]]
+class = "second_class_township"
+name = "Towamencin"
+population_share = 0.275
+
+[[top_municipalities]]
+class = "first_class_township"
+name = "Upper Gwynedd"
+population_share = 0.2618
+
+[[top_municipalities]]
+class = "second_class_township"
+name = "Whitpain"
+population_share = 0.2254
+
+[[top_municipalities]]
+class = "second_class_township"
+name = "Lower Gwynedd"
+population_share = 0.1855
+
+[[top_municipalities]]
+class = "borough"
+name = "North Wales"
+population_share = 0.0523

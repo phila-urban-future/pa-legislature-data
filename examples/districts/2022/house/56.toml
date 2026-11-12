@@ -1,0 +1,53 @@
+chamber = "house"
+district = "56"
+facts_source = "ACS 2023 5-year, census tracts weighted into the district. Built 2026-05-18 by PA Housing Votes build_districts.py."
+land_area_sq_mi = 58.4
+map = "2022"
+shares_note = "population_share values split each municipality's population by land area, so they are approximate where a municipality spans districts."
+
+[facts]
+median_home_value = 219140
+median_household_income = 91841
+owner_burdened_pct = 14.9
+rent_burdened_pct = 35.9
+
+[municipal_class_shares]
+borough = 0.184
+first_class_township = 0.6828
+third_class_city = 0.1332
+
+[[overlapping_districts]]
+chamber = "senate"
+district = "39"
+share_of_house_district = 1.0
+share_of_senate_district = 0.0964
+
+[[top_counties]]
+geoid = "42129"
+name = "Westmoreland"
+population_share = 1.0
+
+[[top_municipalities]]
+class = "first_class_township"
+name = "North Huntingdon"
+population_share = 0.3721
+
+[[top_municipalities]]
+class = "first_class_township"
+name = "Penn"
+population_share = 0.3107
+
+[[top_municipalities]]
+class = "third_class_city"
+name = "Jeannette"
+population_share = 0.1332
+
+[[top_municipalities]]
+class = "borough"
+name = "Irwin"
+population_share = 0.059
+
+[[top_municipalities]]
+class = "borough"
+name = "Manor"
+population_share = 0.0542

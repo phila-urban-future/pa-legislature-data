@@ -1,0 +1,53 @@
+chamber = "house"
+district = "57"
+facts_source = "ACS 2023 5-year, census tracts weighted into the district. Built 2026-05-18 by PA Housing Votes build_districts.py."
+land_area_sq_mi = 88.6
+map = "2022"
+shares_note = "population_share values split each municipality's population by land area, so they are approximate where a municipality spans districts."
+
+[facts]
+median_home_value = 205635
+median_household_income = 73881
+owner_burdened_pct = 15.5
+rent_burdened_pct = 39.8
+
+[municipal_class_shares]
+borough = 0.1522
+second_class_township = 0.6259
+third_class_city = 0.2219
+
+[[overlapping_districts]]
+chamber = "senate"
+district = "39"
+share_of_house_district = 1.0
+share_of_senate_district = 0.1464
+
+[[top_counties]]
+geoid = "42129"
+name = "Westmoreland"
+population_share = 1.0
+
+[[top_municipalities]]
+class = "second_class_township"
+name = "Hempfield"
+population_share = 0.6259
+
+[[top_municipalities]]
+class = "third_class_city"
+name = "Greensburg"
+population_share = 0.2219
+
+[[top_municipalities]]
+class = "borough"
+name = "Youngwood"
+population_share = 0.0441
+
+[[top_municipalities]]
+class = "borough"
+name = "New Stanton"
+population_share = 0.0381
+
+[[top_municipalities]]
+class = "borough"
+name = "South Greensburg"
+population_share = 0.0354

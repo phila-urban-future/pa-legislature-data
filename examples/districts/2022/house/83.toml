@@ -1,0 +1,58 @@
+chamber = "house"
+district = "83"
+facts_source = "ACS 2023 5-year, census tracts weighted into the district. Built 2026-05-18 by PA Housing Votes build_districts.py."
+land_area_sq_mi = 209.7
+map = "2022"
+shares_note = "population_share values split each municipality's population by land area, so they are approximate where a municipality spans districts."
+
+[facts]
+median_home_value = 179249
+median_household_income = 61619
+owner_burdened_pct = 18.1
+rent_burdened_pct = 47.5
+
+[municipal_class_shares]
+borough = 0.139
+second_class_township = 0.4341
+third_class_city = 0.4268
+
+[[overlapping_districts]]
+chamber = "senate"
+district = "23"
+share_of_house_district = 1.0
+share_of_senate_district = 0.0497
+
+[[top_counties]]
+geoid = "42081"
+name = "Lycoming"
+population_share = 0.8632
+
+[[top_counties]]
+geoid = "42119"
+name = "Union"
+population_share = 0.1368
+
+[[top_municipalities]]
+class = "third_class_city"
+name = "Williamsport"
+population_share = 0.4268
+
+[[top_municipalities]]
+class = "second_class_township"
+name = "Loyalsock"
+population_share = 0.1776
+
+[[top_municipalities]]
+class = "borough"
+name = "South Williamsport"
+population_share = 0.096
+
+[[top_municipalities]]
+class = "second_class_township"
+name = "Gregg"
+population_share = 0.0689
+
+[[top_municipalities]]
+class = "second_class_township"
+name = "White Deer"
+population_share = 0.0679

@@ -1,0 +1,49 @@
+chamber = "house"
+district = "96"
+facts_source = "ACS 2023 5-year, census tracts weighted into the district. Built 2026-05-18 by PA Housing Votes build_districts.py."
+land_area_sq_mi = 21.4
+map = "2022"
+shares_note = "population_share values split each municipality's population by land area, so they are approximate where a municipality spans districts."
+
+[facts]
+median_home_value = 297022
+median_household_income = 86228
+owner_burdened_pct = 16.8
+rent_burdened_pct = 44.2
+
+[municipal_class_shares]
+borough = 0.0697
+first_class_township = 0.4559
+third_class_city = 0.4745
+
+[[overlapping_districts]]
+chamber = "senate"
+district = "36"
+share_of_house_district = 0.8159
+share_of_senate_district = 0.051
+
+[[overlapping_districts]]
+chamber = "senate"
+district = "13"
+share_of_house_district = 0.1841
+share_of_senate_district = 0.0065
+
+[[top_counties]]
+geoid = "42071"
+name = "Lancaster"
+population_share = 1.0
+
+[[top_municipalities]]
+class = "third_class_city"
+name = "Lancaster"
+population_share = 0.4745
+
+[[top_municipalities]]
+class = "first_class_township"
+name = "Manheim"
+population_share = 0.4559
+
+[[top_municipalities]]
+class = "borough"
+name = "East Petersburg"
+population_share = 0.0697

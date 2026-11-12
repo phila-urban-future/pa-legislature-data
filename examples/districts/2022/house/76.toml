@@ -1,0 +1,64 @@
+chamber = "house"
+district = "76"
+facts_source = "ACS 2023 5-year, census tracts weighted into the district. Built 2026-05-18 by PA Housing Votes build_districts.py."
+land_area_sq_mi = 1118.1
+map = "2022"
+shares_note = "population_share values split each municipality's population by land area, so they are approximate where a municipality spans districts."
+
+[facts]
+median_home_value = 191281
+median_household_income = 62341
+owner_burdened_pct = 20.1
+rent_burdened_pct = 42.4
+
+[municipal_class_shares]
+borough = 0.2632
+second_class_township = 0.6026
+third_class_city = 0.1342
+
+[[overlapping_districts]]
+chamber = "senate"
+district = "25"
+share_of_house_district = 0.7964
+share_of_senate_district = 0.1653
+
+[[overlapping_districts]]
+chamber = "senate"
+district = "23"
+share_of_house_district = 0.2036
+share_of_senate_district = 0.0533
+
+[[top_counties]]
+geoid = "42035"
+name = "Clinton"
+population_share = 0.6036
+
+[[top_counties]]
+geoid = "42119"
+name = "Union"
+population_share = 0.3964
+
+[[top_municipalities]]
+class = "third_class_city"
+name = "Lock Haven"
+population_share = 0.1342
+
+[[top_municipalities]]
+class = "borough"
+name = "Lewisburg"
+population_share = 0.084
+
+[[top_municipalities]]
+class = "second_class_township"
+name = "Kelly"
+population_share = 0.0616
+
+[[top_municipalities]]
+class = "second_class_township"
+name = "Buffalo"
+population_share = 0.0574
+
+[[top_municipalities]]
+class = "borough"
+name = "Mifflinburg"
+population_share = 0.0555

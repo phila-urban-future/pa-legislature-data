@@ -1,0 +1,88 @@
+chamber = "senate"
+district = "35"
+facts_source = "ACS 2023 5-year, census tracts weighted into the district. Built 2026-05-18 by PA Housing Votes build_districts.py."
+land_area_sq_mi = 2156.6
+map = "2022"
+shares_note = "population_share values split each municipality's population by land area, so they are approximate where a municipality spans districts."
+
+[facts]
+median_home_value = 170127
+median_household_income = 66098
+owner_burdened_pct = 15.3
+rent_burdened_pct = 42.2
+
+[municipal_class_shares]
+borough = 0.2242
+first_class_township = 0.0105
+second_class_township = 0.6658
+third_class_city = 0.0994
+
+[[overlapping_districts]]
+chamber = "house"
+district = "73"
+share_of_house_district = 1.0
+share_of_senate_district = 0.4055
+
+[[overlapping_districts]]
+chamber = "house"
+district = "75"
+share_of_house_district = 0.3176
+share_of_senate_district = 0.1783
+
+[[overlapping_districts]]
+chamber = "house"
+district = "71"
+share_of_house_district = 0.8381
+share_of_senate_district = 0.1658
+
+[[overlapping_districts]]
+chamber = "house"
+district = "77"
+share_of_house_district = 0.9954
+share_of_senate_district = 0.1492
+
+[[overlapping_districts]]
+chamber = "house"
+district = "72"
+share_of_house_district = 1.0
+share_of_senate_district = 0.1012
+
+[[top_counties]]
+geoid = "42021"
+name = "Cambria"
+population_share = 0.5119
+
+[[top_counties]]
+geoid = "42033"
+name = "Clearfield"
+population_share = 0.3052
+
+[[top_counties]]
+geoid = "42027"
+name = "Centre"
+population_share = 0.1829
+
+[[top_municipalities]]
+class = "second_class_township"
+name = "Ferguson"
+population_share = 0.0734
+
+[[top_municipalities]]
+class = "third_class_city"
+name = "Johnstown"
+population_share = 0.0706
+
+[[top_municipalities]]
+class = "second_class_township"
+name = "Patton"
+population_share = 0.0608
+
+[[top_municipalities]]
+class = "second_class_township"
+name = "Richland"
+population_share = 0.0469
+
+[[top_municipalities]]
+class = "second_class_township"
+name = "Sandy"
+population_share = 0.0454

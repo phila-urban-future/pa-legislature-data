@@ -1,0 +1,70 @@
+chamber = "house"
+district = "103"
+facts_source = "ACS 2023 5-year, census tracts weighted into the district. Built 2026-05-18 by PA Housing Votes build_districts.py."
+land_area_sq_mi = 20.6
+map = "2022"
+shares_note = "population_share values split each municipality's population by land area, so they are approximate where a municipality spans districts."
+
+[facts]
+median_home_value = 192041
+median_household_income = 74924
+owner_burdened_pct = 17.3
+rent_burdened_pct = 39.0
+
+[municipal_class_shares]
+borough = 0.2123
+first_class_township = 0.2807
+third_class_city = 0.507
+
+[[overlapping_districts]]
+chamber = "senate"
+district = "34"
+share_of_house_district = 0.5659
+share_of_senate_district = 0.0103
+
+[[overlapping_districts]]
+chamber = "senate"
+district = "15"
+share_of_house_district = 0.3681
+share_of_senate_district = 0.0302
+
+[[overlapping_districts]]
+chamber = "senate"
+district = "31"
+share_of_house_district = 0.066
+share_of_senate_district = 0.0048
+
+[[top_counties]]
+geoid = "42043"
+name = "Dauphin"
+population_share = 0.507
+
+[[top_counties]]
+geoid = "42041"
+name = "Cumberland"
+population_share = 0.493
+
+[[top_municipalities]]
+class = "third_class_city"
+name = "Harrisburg"
+population_share = 0.507
+
+[[top_municipalities]]
+class = "first_class_township"
+name = "East Pennsboro"
+population_share = 0.2807
+
+[[top_municipalities]]
+class = "borough"
+name = "Camp Hill"
+population_share = 0.1088
+
+[[top_municipalities]]
+class = "borough"
+name = "Lemoyne"
+population_share = 0.0627
+
+[[top_municipalities]]
+class = "borough"
+name = "Wormleysburg"
+population_share = 0.0408

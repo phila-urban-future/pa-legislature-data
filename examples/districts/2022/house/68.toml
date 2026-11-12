@@ -1,0 +1,57 @@
+chamber = "house"
+district = "68"
+facts_source = "ACS 2023 5-year, census tracts weighted into the district. Built 2026-05-18 by PA Housing Votes build_districts.py."
+land_area_sq_mi = 1713.0
+map = "2022"
+shares_note = "population_share values split each municipality's population by land area, so they are approximate where a municipality spans districts."
+
+[facts]
+median_home_value = 176826
+median_household_income = 62990
+owner_burdened_pct = 18.6
+rent_burdened_pct = 35.0
+
+[municipal_class_shares]
+borough = 0.2786
+second_class_township = 0.7214
+
+[[overlapping_districts]]
+chamber = "senate"
+district = "23"
+share_of_house_district = 1.0
+share_of_senate_district = 0.3987
+
+[[top_counties]]
+geoid = "42117"
+name = "Tioga"
+population_share = 0.6406
+
+[[top_counties]]
+geoid = "42015"
+name = "Bradford"
+population_share = 0.3594
+
+[[top_municipalities]]
+class = "second_class_township"
+name = "Charleston"
+population_share = 0.0551
+
+[[top_municipalities]]
+class = "borough"
+name = "Wellsboro"
+population_share = 0.0537
+
+[[top_municipalities]]
+class = "borough"
+name = "Mansfield"
+population_share = 0.047
+
+[[top_municipalities]]
+class = "second_class_township"
+name = "Delmar"
+population_share = 0.0437
+
+[[top_municipalities]]
+class = "second_class_township"
+name = "Ridgebury"
+population_share = 0.0333

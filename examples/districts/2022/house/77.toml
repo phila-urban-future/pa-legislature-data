@@ -1,0 +1,52 @@
+chamber = "house"
+district = "77"
+facts_source = "ACS 2023 5-year, census tracts weighted into the district. Built 2026-05-18 by PA Housing Votes build_districts.py."
+land_area_sq_mi = 325.1
+map = "2022"
+shares_note = "population_share values split each municipality's population by land area, so they are approximate where a municipality spans districts."
+
+[facts]
+median_home_value = 353352
+median_household_income = 76563
+owner_burdened_pct = 15.3
+rent_burdened_pct = 55.8
+
+[municipal_class_shares]
+borough = 0.2727
+second_class_township = 0.7273
+
+[[overlapping_districts]]
+chamber = "senate"
+district = "35"
+share_of_house_district = 0.9954
+share_of_senate_district = 0.1492
+
+[[top_counties]]
+geoid = "42027"
+name = "Centre"
+population_share = 1.0
+
+[[top_municipalities]]
+class = "second_class_township"
+name = "Ferguson"
+population_share = 0.3137
+
+[[top_municipalities]]
+class = "second_class_township"
+name = "Patton"
+population_share = 0.2598
+
+[[top_municipalities]]
+class = "borough"
+name = "State College"
+population_share = 0.2181
+
+[[top_municipalities]]
+class = "second_class_township"
+name = "Rush"
+population_share = 0.0603
+
+[[top_municipalities]]
+class = "second_class_township"
+name = "Halfmoon"
+population_share = 0.0462

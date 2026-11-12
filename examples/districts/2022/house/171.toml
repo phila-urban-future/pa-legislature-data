@@ -1,0 +1,63 @@
+chamber = "house"
+district = "171"
+facts_source = "ACS 2023 5-year, census tracts weighted into the district. Built 2026-05-18 by PA Housing Votes build_districts.py."
+land_area_sq_mi = 657.3
+map = "2022"
+shares_note = "population_share values split each municipality's population by land area, so they are approximate where a municipality spans districts."
+
+[facts]
+median_home_value = 196894
+median_household_income = 66206
+owner_burdened_pct = 20.4
+rent_burdened_pct = 35.8
+
+[municipal_class_shares]
+borough = 0.2777
+second_class_township = 0.7223
+
+[[overlapping_districts]]
+chamber = "senate"
+district = "30"
+share_of_house_district = 0.5106
+share_of_senate_district = 0.1268
+
+[[overlapping_districts]]
+chamber = "senate"
+district = "25"
+share_of_house_district = 0.4894
+share_of_senate_district = 0.0595
+
+[[top_counties]]
+geoid = "42087"
+name = "Mifflin"
+population_share = 0.5201
+
+[[top_counties]]
+geoid = "42027"
+name = "Centre"
+population_share = 0.4799
+
+[[top_municipalities]]
+class = "borough"
+name = "Lewistown"
+population_share = 0.1296
+
+[[top_municipalities]]
+class = "second_class_township"
+name = "Spring"
+population_share = 0.1215
+
+[[top_municipalities]]
+class = "borough"
+name = "Bellefonte"
+population_share = 0.0917
+
+[[top_municipalities]]
+class = "second_class_township"
+name = "Walker"
+population_share = 0.0707
+
+[[top_municipalities]]
+class = "second_class_township"
+name = "Granville"
+population_share = 0.0704

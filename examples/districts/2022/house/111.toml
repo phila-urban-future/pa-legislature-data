@@ -1,0 +1,63 @@
+chamber = "house"
+district = "111"
+facts_source = "ACS 2023 5-year, census tracts weighted into the district. Built 2026-05-18 by PA Housing Votes build_districts.py."
+land_area_sq_mi = 1343.7
+map = "2022"
+shares_note = "population_share values split each municipality's population by land area, so they are approximate where a municipality spans districts."
+
+[facts]
+median_home_value = 215736
+median_household_income = 66609
+owner_burdened_pct = 22.1
+rent_burdened_pct = 37.8
+
+[municipal_class_shares]
+borough = 0.2355
+second_class_township = 0.7645
+
+[[overlapping_districts]]
+chamber = "senate"
+district = "20"
+share_of_house_district = 0.9692
+share_of_senate_district = 0.4921
+
+[[overlapping_districts]]
+chamber = "senate"
+district = "40"
+share_of_house_district = 0.0308
+share_of_senate_district = 0.0391
+
+[[top_counties]]
+geoid = "42115"
+name = "Susquehanna"
+population_share = 0.5793
+
+[[top_counties]]
+geoid = "42127"
+name = "Wayne"
+population_share = 0.4207
+
+[[top_municipalities]]
+class = "borough"
+name = "Honesdale"
+population_share = 0.0674
+
+[[top_municipalities]]
+class = "second_class_township"
+name = "Damascus"
+population_share = 0.0559
+
+[[top_municipalities]]
+class = "second_class_township"
+name = "Canaan"
+population_share = 0.0545
+
+[[top_municipalities]]
+class = "second_class_township"
+name = "Berlin"
+population_share = 0.0417
+
+[[top_municipalities]]
+class = "second_class_township"
+name = "Bridgewater"
+population_share = 0.0397

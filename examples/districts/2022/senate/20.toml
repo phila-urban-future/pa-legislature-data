@@ -1,0 +1,110 @@
+chamber = "senate"
+district = "20"
+facts_source = "ACS 2023 5-year, census tracts weighted into the district. Built 2026-05-18 by PA Housing Votes build_districts.py."
+land_area_sq_mi = 2626.8
+map = "2022"
+shares_note = "population_share values split each municipality's population by land area, so they are approximate where a municipality spans districts."
+
+[facts]
+median_home_value = 201506
+median_household_income = 71320
+owner_burdened_pct = 21.4
+rent_burdened_pct = 39.1
+
+[municipal_class_shares]
+borough = 0.2883
+first_class_township = 0.0585
+second_class_township = 0.6142
+third_class_city = 0.039
+
+[[overlapping_districts]]
+chamber = "house"
+district = "111"
+share_of_house_district = 0.9692
+share_of_senate_district = 0.4921
+
+[[overlapping_districts]]
+chamber = "house"
+district = "139"
+share_of_house_district = 0.7342
+share_of_senate_district = 0.1712
+
+[[overlapping_districts]]
+chamber = "house"
+district = "110"
+share_of_house_district = 0.4117
+share_of_senate_district = 0.1505
+
+[[overlapping_districts]]
+chamber = "house"
+district = "117"
+share_of_house_district = 0.3761
+share_of_senate_district = 0.0706
+
+[[overlapping_districts]]
+chamber = "house"
+district = "189"
+share_of_house_district = 0.6763
+share_of_senate_district = 0.0581
+
+[[overlapping_districts]]
+chamber = "house"
+district = "120"
+share_of_house_district = 0.9827
+share_of_senate_district = 0.0331
+
+[[overlapping_districts]]
+chamber = "house"
+district = "119"
+share_of_house_district = 0.6576
+share_of_senate_district = 0.0243
+
+[[top_counties]]
+geoid = "42079"
+name = "Luzerne"
+population_share = 0.4634
+
+[[top_counties]]
+geoid = "42103"
+name = "Pike"
+population_share = 0.2194
+
+[[top_counties]]
+geoid = "42115"
+name = "Susquehanna"
+population_share = 0.1409
+
+[[top_counties]]
+geoid = "42131"
+name = "Wyoming"
+population_share = 0.0958
+
+[[top_counties]]
+geoid = "42127"
+name = "Wayne"
+population_share = 0.0805
+
+[[top_municipalities]]
+class = "borough"
+name = "Kingston"
+population_share = 0.049
+
+[[top_municipalities]]
+class = "second_class_township"
+name = "Dingman"
+population_share = 0.0468
+
+[[top_municipalities]]
+class = "first_class_township"
+name = "Hanover"
+population_share = 0.0421
+
+[[top_municipalities]]
+class = "second_class_township"
+name = "Lehman"
+population_share = 0.0403
+
+[[top_municipalities]]
+class = "third_class_city"
+name = "Nanticoke"
+population_share = 0.039

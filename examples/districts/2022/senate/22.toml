@@ -1,0 +1,90 @@
+chamber = "senate"
+district = "22"
+facts_source = "ACS 2023 5-year, census tracts weighted into the district. Built 2026-05-18 by PA Housing Votes build_districts.py."
+land_area_sq_mi = 281.9
+map = "2022"
+shares_note = "population_share values split each municipality's population by land area, so they are approximate where a municipality spans districts."
+
+[facts]
+median_home_value = 167936
+median_household_income = 63750
+owner_burdened_pct = 19.9
+rent_burdened_pct = 42.2
+
+[municipal_class_shares]
+borough = 0.2986
+first_class_township = 0.0392
+second_class_a_city = 0.3029
+second_class_township = 0.153
+third_class_city = 0.2064
+
+[[overlapping_districts]]
+chamber = "house"
+district = "114"
+share_of_house_district = 1.0
+share_of_senate_district = 0.3997
+
+[[overlapping_districts]]
+chamber = "house"
+district = "118"
+share_of_house_district = 1.0
+share_of_senate_district = 0.3929
+
+[[overlapping_districts]]
+chamber = "house"
+district = "121"
+share_of_house_district = 0.2489
+share_of_senate_district = 0.1012
+
+[[overlapping_districts]]
+chamber = "house"
+district = "113"
+share_of_house_district = 0.0929
+share_of_senate_district = 0.052
+
+[[overlapping_districts]]
+chamber = "house"
+district = "112"
+share_of_house_district = 0.1181
+share_of_senate_district = 0.0487
+
+[[overlapping_districts]]
+chamber = "house"
+district = "120"
+share_of_house_district = 0.0173
+share_of_senate_district = 0.0054
+
+[[top_counties]]
+geoid = "42069"
+name = "Lackawanna"
+population_share = 0.624
+
+[[top_counties]]
+geoid = "42079"
+name = "Luzerne"
+population_share = 0.376
+
+[[top_municipalities]]
+class = "second_class_a_city"
+name = "Scranton"
+population_share = 0.3029
+
+[[top_municipalities]]
+class = "third_class_city"
+name = "Wilkes-Barre"
+population_share = 0.176
+
+[[top_municipalities]]
+class = "borough"
+name = "Dunmore"
+population_share = 0.0562
+
+[[top_municipalities]]
+class = "first_class_township"
+name = "Plains"
+population_share = 0.0392
+
+[[top_municipalities]]
+class = "second_class_township"
+name = "South Abington"
+population_share = 0.038

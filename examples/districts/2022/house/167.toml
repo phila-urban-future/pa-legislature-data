@@ -1,0 +1,58 @@
+chamber = "house"
+district = "167"
+facts_source = "ACS 2023 5-year, census tracts weighted into the district. Built 2026-05-18 by PA Housing Votes build_districts.py."
+land_area_sq_mi = 71.1
+map = "2022"
+shares_note = "population_share values split each municipality's population by land area, so they are approximate where a municipality spans districts."
+
+[facts]
+median_home_value = 564759
+median_household_income = 151685
+owner_burdened_pct = 13.5
+rent_burdened_pct = 37.3
+
+[municipal_class_shares]
+borough = 0.0527
+second_class_township = 0.9473
+
+[[overlapping_districts]]
+chamber = "senate"
+district = "44"
+share_of_house_district = 0.7149
+share_of_senate_district = 0.1414
+
+[[overlapping_districts]]
+chamber = "senate"
+district = "19"
+share_of_house_district = 0.2851
+share_of_senate_district = 0.0623
+
+[[top_counties]]
+geoid = "42029"
+name = "Chester"
+population_share = 1.0
+
+[[top_municipalities]]
+class = "second_class_township"
+name = "West Whiteland"
+population_share = 0.3071
+
+[[top_municipalities]]
+class = "second_class_township"
+name = "East Whiteland"
+population_share = 0.2226
+
+[[top_municipalities]]
+class = "second_class_township"
+name = "West Vincent"
+population_share = 0.1039
+
+[[top_municipalities]]
+class = "second_class_township"
+name = "Charlestown"
+population_share = 0.095
+
+[[top_municipalities]]
+class = "second_class_township"
+name = "East Caln"
+population_share = 0.0846

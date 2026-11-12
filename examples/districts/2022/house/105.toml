@@ -1,0 +1,43 @@
+chamber = "house"
+district = "105"
+facts_source = "ACS 2023 5-year, census tracts weighted into the district. Built 2026-05-18 by PA Housing Votes build_districts.py."
+land_area_sq_mi = 27.2
+map = "2022"
+shares_note = "population_share values split each municipality's population by land area, so they are approximate where a municipality spans districts."
+
+[facts]
+median_home_value = 237396
+median_household_income = 85828
+owner_burdened_pct = 19.0
+rent_burdened_pct = 42.4
+
+[municipal_class_shares]
+borough = 0.0583
+first_class_township = 0.4806
+second_class_township = 0.4611
+
+[[overlapping_districts]]
+chamber = "senate"
+district = "15"
+share_of_house_district = 1.0
+share_of_senate_district = 0.0975
+
+[[top_counties]]
+geoid = "42043"
+name = "Dauphin"
+population_share = 1.0
+
+[[top_municipalities]]
+class = "first_class_township"
+name = "Susquehanna"
+population_share = 0.4806
+
+[[top_municipalities]]
+class = "second_class_township"
+name = "Lower Paxton"
+population_share = 0.4611
+
+[[top_municipalities]]
+class = "borough"
+name = "Penbrook"
+population_share = 0.0583

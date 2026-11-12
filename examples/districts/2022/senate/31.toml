@@ -1,0 +1,95 @@
+chamber = "senate"
+district = "31"
+facts_source = "ACS 2023 5-year, census tracts weighted into the district. Built 2026-05-18 by PA Housing Votes build_districts.py."
+land_area_sq_mi = 334.1
+map = "2022"
+shares_note = "population_share values split each municipality's population by land area, so they are approximate where a municipality spans districts."
+
+[facts]
+median_home_value = 217546
+median_household_income = 83043
+owner_burdened_pct = 19.1
+rent_burdened_pct = 43.5
+
+[municipal_class_shares]
+borough = 0.1532
+first_class_township = 0.1665
+second_class_township = 0.5097
+third_class_city = 0.1706
+
+[[overlapping_districts]]
+chamber = "house"
+district = "92"
+share_of_house_district = 1.0
+share_of_senate_district = 0.6052
+
+[[overlapping_districts]]
+chamber = "house"
+district = "47"
+share_of_house_district = 0.5919
+share_of_senate_district = 0.1753
+
+[[overlapping_districts]]
+chamber = "house"
+district = "196"
+share_of_house_district = 0.2939
+share_of_senate_district = 0.114
+
+[[overlapping_districts]]
+chamber = "house"
+district = "87"
+share_of_house_district = 0.1552
+share_of_senate_district = 0.0524
+
+[[overlapping_districts]]
+chamber = "house"
+district = "88"
+share_of_house_district = 0.3687
+share_of_senate_district = 0.0309
+
+[[overlapping_districts]]
+chamber = "house"
+district = "95"
+share_of_house_district = 0.4533
+share_of_senate_district = 0.0174
+
+[[overlapping_districts]]
+chamber = "house"
+district = "103"
+share_of_house_district = 0.066
+share_of_senate_district = 0.0048
+
+[[top_counties]]
+geoid = "42133"
+name = "York"
+population_share = 0.7441
+
+[[top_counties]]
+geoid = "42041"
+name = "Cumberland"
+population_share = 0.2559
+
+[[top_municipalities]]
+class = "third_class_city"
+name = "York"
+population_share = 0.1706
+
+[[top_municipalities]]
+class = "first_class_township"
+name = "Upper Allen"
+population_share = 0.0891
+
+[[top_municipalities]]
+class = "second_class_township"
+name = "Dover"
+population_share = 0.0873
+
+[[top_municipalities]]
+class = "first_class_township"
+name = "Lower Allen"
+population_share = 0.0774
+
+[[top_municipalities]]
+class = "second_class_township"
+name = "Manchester"
+population_share = 0.0744

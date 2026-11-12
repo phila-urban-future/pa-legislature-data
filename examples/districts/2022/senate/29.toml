@@ -1,0 +1,99 @@
+chamber = "senate"
+district = "29"
+facts_source = "ACS 2023 5-year, census tracts weighted into the district. Built 2026-05-18 by PA Housing Votes build_districts.py."
+land_area_sq_mi = 1380.8
+map = "2022"
+shares_note = "population_share values split each municipality's population by land area, so they are approximate where a municipality spans districts."
+
+[facts]
+median_home_value = 153215
+median_household_income = 63910
+owner_burdened_pct = 20.7
+rent_burdened_pct = 40.2
+
+[municipal_class_shares]
+borough = 0.3769
+second_class_township = 0.4611
+third_class_city = 0.1621
+
+[[overlapping_districts]]
+chamber = "house"
+district = "122"
+share_of_house_district = 1.0
+share_of_senate_district = 0.278
+
+[[overlapping_districts]]
+chamber = "house"
+district = "107"
+share_of_house_district = 0.4839
+share_of_senate_district = 0.1797
+
+[[overlapping_districts]]
+chamber = "house"
+district = "124"
+share_of_house_district = 0.5678
+share_of_senate_district = 0.1735
+
+[[overlapping_districts]]
+chamber = "house"
+district = "123"
+share_of_house_district = 1.0
+share_of_senate_district = 0.1332
+
+[[overlapping_districts]]
+chamber = "house"
+district = "116"
+share_of_house_district = 1.0
+share_of_senate_district = 0.1131
+
+[[overlapping_districts]]
+chamber = "house"
+district = "121"
+share_of_house_district = 0.7511
+share_of_senate_district = 0.0629
+
+[[overlapping_districts]]
+chamber = "house"
+district = "117"
+share_of_house_district = 0.1646
+share_of_senate_district = 0.0597
+
+[[top_counties]]
+geoid = "42107"
+name = "Schuylkill"
+population_share = 0.5367
+
+[[top_counties]]
+geoid = "42025"
+name = "Carbon"
+population_share = 0.2442
+
+[[top_counties]]
+geoid = "42079"
+name = "Luzerne"
+population_share = 0.2191
+
+[[top_municipalities]]
+class = "third_class_city"
+name = "Hazleton"
+population_share = 0.112
+
+[[top_municipalities]]
+class = "third_class_city"
+name = "Pottsville"
+population_share = 0.0501
+
+[[top_municipalities]]
+class = "second_class_township"
+name = "Hazle"
+population_share = 0.0382
+
+[[top_municipalities]]
+class = "second_class_township"
+name = "Penn Forest"
+population_share = 0.0377
+
+[[top_municipalities]]
+class = "borough"
+name = "Tamaqua"
+population_share = 0.0259

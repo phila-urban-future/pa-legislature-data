@@ -1,0 +1,43 @@
+chamber = "house"
+district = "22"
+facts_source = "ACS 2023 5-year, census tracts weighted into the district. Built 2026-05-18 by PA Housing Votes build_districts.py."
+land_area_sq_mi = 11.7
+map = "2022"
+shares_note = "population_share values split each municipality's population by land area, so they are approximate where a municipality spans districts."
+
+[facts]
+median_home_value = 165675
+median_household_income = 48995
+owner_burdened_pct = 25.6
+rent_burdened_pct = 61.9
+
+[municipal_class_shares]
+first_class_township = 0.1504
+second_class_township = 0.0
+third_class_city = 0.8496
+
+[[overlapping_districts]]
+chamber = "senate"
+district = "14"
+share_of_house_district = 1.0
+share_of_senate_district = 0.065
+
+[[top_counties]]
+geoid = "42077"
+name = "Lehigh"
+population_share = 1.0
+
+[[top_municipalities]]
+class = "third_class_city"
+name = "Allentown"
+population_share = 0.8496
+
+[[top_municipalities]]
+class = "first_class_township"
+name = "Salisbury"
+population_share = 0.1504
+
+[[top_municipalities]]
+class = "second_class_township"
+name = "Hanover"
+population_share = 0.0

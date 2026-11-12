@@ -1,0 +1,100 @@
+chamber = "senate"
+district = "40"
+facts_source = "ACS 2023 5-year, census tracts weighted into the district. Built 2026-05-18 by PA Housing Votes build_districts.py."
+land_area_sq_mi = 1056.9
+map = "2022"
+shares_note = "population_share values split each municipality's population by land area, so they are approximate where a municipality spans districts."
+
+[facts]
+median_home_value = 225789
+median_household_income = 78383
+owner_burdened_pct = 24.9
+rent_burdened_pct = 47.3
+
+[municipal_class_shares]
+borough = 0.2153
+first_class_township = 0.0425
+second_class_township = 0.7078
+third_class_city = 0.0344
+
+[[overlapping_districts]]
+chamber = "house"
+district = "176"
+share_of_house_district = 1.0
+share_of_senate_district = 0.2565
+
+[[overlapping_districts]]
+chamber = "house"
+district = "115"
+share_of_house_district = 1.0
+share_of_senate_district = 0.2475
+
+[[overlapping_districts]]
+chamber = "house"
+district = "139"
+share_of_house_district = 0.2658
+share_of_senate_district = 0.155
+
+[[overlapping_districts]]
+chamber = "house"
+district = "113"
+share_of_house_district = 0.9071
+share_of_senate_district = 0.1354
+
+[[overlapping_districts]]
+chamber = "house"
+district = "112"
+share_of_house_district = 0.8819
+share_of_senate_district = 0.0969
+
+[[overlapping_districts]]
+chamber = "house"
+district = "189"
+share_of_house_district = 0.3237
+share_of_senate_district = 0.0695
+
+[[overlapping_districts]]
+chamber = "house"
+district = "111"
+share_of_house_district = 0.0308
+share_of_senate_district = 0.0391
+
+[[top_counties]]
+geoid = "42089"
+name = "Monroe"
+population_share = 0.655
+
+[[top_counties]]
+geoid = "42069"
+name = "Lackawanna"
+population_share = 0.2307
+
+[[top_counties]]
+geoid = "42127"
+name = "Wayne"
+population_share = 0.1143
+
+[[top_municipalities]]
+class = "second_class_township"
+name = "Coolbaugh"
+population_share = 0.081
+
+[[top_municipalities]]
+class = "second_class_township"
+name = "Stroud"
+population_share = 0.0773
+
+[[top_municipalities]]
+class = "second_class_township"
+name = "Chestnuthill"
+population_share = 0.0651
+
+[[top_municipalities]]
+class = "second_class_township"
+name = "Middle Smithfield"
+population_share = 0.0627
+
+[[top_municipalities]]
+class = "first_class_township"
+name = "Pocono"
+population_share = 0.0425

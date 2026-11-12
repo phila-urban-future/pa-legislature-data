@@ -1,0 +1,47 @@
+chamber = "house"
+district = "191"
+facts_source = "ACS 2023 5-year, census tracts weighted into the district. Built 2026-05-18 by PA Housing Votes build_districts.py."
+land_area_sq_mi = 4.5
+map = "2022"
+shares_note = "population_share values split each municipality's population by land area, so they are approximate where a municipality spans districts."
+
+[facts]
+median_home_value = 133003
+median_household_income = 43580
+owner_burdened_pct = 35.5
+rent_burdened_pct = 53.4
+
+[municipal_class_shares]
+borough = 0.4982
+first_class_city = 0.5018
+
+[[overlapping_districts]]
+chamber = "senate"
+district = "8"
+share_of_house_district = 1.0
+share_of_senate_district = 0.1615
+
+[[top_counties]]
+geoid = "42101"
+name = "Philadelphia"
+population_share = 0.5018
+
+[[top_counties]]
+geoid = "42045"
+name = "Delaware"
+population_share = 0.4982
+
+[[top_municipalities]]
+class = "first_class_city"
+name = "Philadelphia"
+population_share = 0.5018
+
+[[top_municipalities]]
+class = "borough"
+name = "Yeadon"
+population_share = 0.2647
+
+[[top_municipalities]]
+class = "borough"
+name = "Darby"
+population_share = 0.2335

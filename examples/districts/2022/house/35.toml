@@ -1,0 +1,53 @@
+chamber = "house"
+district = "35"
+facts_source = "ACS 2023 5-year, census tracts weighted into the district. Built 2026-05-18 by PA Housing Votes build_districts.py."
+land_area_sq_mi = 29.9
+map = "2022"
+shares_note = "population_share values split each municipality's population by land area, so they are approximate where a municipality spans districts."
+
+[facts]
+median_home_value = 91930
+median_household_income = 50565
+owner_burdened_pct = 17.9
+rent_burdened_pct = 47.3
+
+[municipal_class_shares]
+borough = 0.5362
+first_class_township = 0.0063
+third_class_city = 0.4575
+
+[[overlapping_districts]]
+chamber = "senate"
+district = "45"
+share_of_house_district = 1.0
+share_of_senate_district = 0.189
+
+[[top_counties]]
+geoid = "42003"
+name = "Allegheny"
+population_share = 1.0
+
+[[top_municipalities]]
+class = "third_class_city"
+name = "McKeesport"
+population_share = 0.2782
+
+[[top_municipalities]]
+class = "borough"
+name = "Munhall"
+population_share = 0.1688
+
+[[top_municipalities]]
+class = "borough"
+name = "White Oak"
+population_share = 0.1194
+
+[[top_municipalities]]
+class = "third_class_city"
+name = "Clairton"
+population_share = 0.0969
+
+[[top_municipalities]]
+class = "third_class_city"
+name = "Duquesne"
+population_share = 0.0824

@@ -1,0 +1,51 @@
+chamber = "house"
+district = "176"
+facts_source = "ACS 2023 5-year, census tracts weighted into the district. Built 2026-05-18 by PA Housing Votes build_districts.py."
+land_area_sq_mi = 272.2
+map = "2022"
+shares_note = "population_share values split each municipality's population by land area, so they are approximate where a municipality spans districts."
+
+[facts]
+median_home_value = 256686
+median_household_income = 82880
+owner_burdened_pct = 26.3
+rent_burdened_pct = 45.7
+
+[municipal_class_shares]
+second_class_township = 1.0
+
+[[overlapping_districts]]
+chamber = "senate"
+district = "40"
+share_of_house_district = 1.0
+share_of_senate_district = 0.2565
+
+[[top_counties]]
+geoid = "42089"
+name = "Monroe"
+population_share = 1.0
+
+[[top_municipalities]]
+class = "second_class_township"
+name = "Chestnuthill"
+population_share = 0.2655
+
+[[top_municipalities]]
+class = "second_class_township"
+name = "Hamilton"
+population_share = 0.1369
+
+[[top_municipalities]]
+class = "second_class_township"
+name = "Tobyhanna"
+population_share = 0.1328
+
+[[top_municipalities]]
+class = "second_class_township"
+name = "Polk"
+population_share = 0.1187
+
+[[top_municipalities]]
+class = "second_class_township"
+name = "Tunkhannock"
+population_share = 0.1112

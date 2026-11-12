@@ -1,0 +1,58 @@
+chamber = "house"
+district = "162"
+facts_source = "ACS 2023 5-year, census tracts weighted into the district. Built 2026-05-18 by PA Housing Votes build_districts.py."
+land_area_sq_mi = 9.9
+map = "2022"
+shares_note = "population_share values split each municipality's population by land area, so they are approximate where a municipality spans districts."
+
+[facts]
+median_home_value = 221051
+median_household_income = 79148
+owner_burdened_pct = 23.6
+rent_burdened_pct = 55.1
+
+[municipal_class_shares]
+borough = 0.6096
+first_class_township = 0.3904
+
+[[overlapping_districts]]
+chamber = "senate"
+district = "26"
+share_of_house_district = 0.626
+share_of_senate_district = 0.1196
+
+[[overlapping_districts]]
+chamber = "senate"
+district = "8"
+share_of_house_district = 0.374
+share_of_senate_district = 0.1385
+
+[[top_counties]]
+geoid = "42045"
+name = "Delaware"
+population_share = 1.0
+
+[[top_municipalities]]
+class = "first_class_township"
+name = "Ridley"
+population_share = 0.3076
+
+[[top_municipalities]]
+class = "borough"
+name = "Ridley Park"
+population_share = 0.1091
+
+[[top_municipalities]]
+class = "borough"
+name = "Glenolden"
+population_share = 0.1085
+
+[[top_municipalities]]
+class = "borough"
+name = "Folcroft"
+population_share = 0.1016
+
+[[top_municipalities]]
+class = "borough"
+name = "Prospect Park"
+population_share = 0.0964

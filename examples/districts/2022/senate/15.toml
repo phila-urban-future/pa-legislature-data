@@ -1,0 +1,78 @@
+chamber = "senate"
+district = "15"
+facts_source = "ACS 2023 5-year, census tracts weighted into the district. Built 2026-05-18 by PA Housing Votes build_districts.py."
+land_area_sq_mi = 278.1
+map = "2022"
+shares_note = "population_share values split each municipality's population by land area, so they are approximate where a municipality spans districts."
+
+[facts]
+median_home_value = 224070
+median_household_income = 80176
+owner_burdened_pct = 18.5
+rent_burdened_pct = 41.4
+
+[municipal_class_shares]
+borough = 0.1149
+first_class_township = 0.247
+second_class_township = 0.4456
+third_class_city = 0.1925
+
+[[overlapping_districts]]
+chamber = "house"
+district = "106"
+share_of_house_district = 1.0
+share_of_senate_district = 0.4553
+
+[[overlapping_districts]]
+chamber = "house"
+district = "125"
+share_of_house_district = 0.2729
+share_of_senate_district = 0.327
+
+[[overlapping_districts]]
+chamber = "house"
+district = "105"
+share_of_house_district = 1.0
+share_of_senate_district = 0.0975
+
+[[overlapping_districts]]
+chamber = "house"
+district = "104"
+share_of_house_district = 1.0
+share_of_senate_district = 0.09
+
+[[overlapping_districts]]
+chamber = "house"
+district = "103"
+share_of_house_district = 0.3681
+share_of_senate_district = 0.0302
+
+[[top_counties]]
+geoid = "42043"
+name = "Dauphin"
+population_share = 1.0
+
+[[top_municipalities]]
+class = "second_class_township"
+name = "Lower Paxton"
+population_share = 0.2078
+
+[[top_municipalities]]
+class = "third_class_city"
+name = "Harrisburg"
+population_share = 0.1925
+
+[[top_municipalities]]
+class = "first_class_township"
+name = "Swatara"
+population_share = 0.1067
+
+[[top_municipalities]]
+class = "first_class_township"
+name = "Susquehanna"
+population_share = 0.1032
+
+[[top_municipalities]]
+class = "second_class_township"
+name = "Derry"
+population_share = 0.0955

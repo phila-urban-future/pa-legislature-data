@@ -1,0 +1,54 @@
+chamber = "house"
+district = "11"
+facts_source = "ACS 2023 5-year, census tracts weighted into the district. Built 2026-05-18 by PA Housing Votes build_districts.py."
+land_area_sq_mi = 214.3
+map = "2022"
+shares_note = "population_share values split each municipality's population by land area, so they are approximate where a municipality spans districts."
+
+[facts]
+median_home_value = 211508
+median_household_income = 72219
+owner_burdened_pct = 17.1
+rent_burdened_pct = 41.0
+
+[municipal_class_shares]
+borough = 0.0491
+first_class_township = 0.2642
+second_class_township = 0.48
+third_class_city = 0.2067
+
+[[overlapping_districts]]
+chamber = "senate"
+district = "21"
+share_of_house_district = 1.0
+share_of_senate_district = 0.0641
+
+[[top_counties]]
+geoid = "42019"
+name = "Butler"
+population_share = 1.0
+
+[[top_municipalities]]
+class = "first_class_township"
+name = "Butler"
+population_share = 0.2642
+
+[[top_municipalities]]
+class = "third_class_city"
+name = "Butler"
+population_share = 0.2067
+
+[[top_municipalities]]
+class = "second_class_township"
+name = "Buffalo"
+population_share = 0.1241
+
+[[top_municipalities]]
+class = "second_class_township"
+name = "Jefferson"
+population_share = 0.08
+
+[[top_municipalities]]
+class = "second_class_township"
+name = "Summit"
+population_share = 0.0692
