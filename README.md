@@ -1,47 +1,93 @@
 # Pennsylvania General Assembly legislative record
 
-> **Status: under construction.** Nothing has been harvested yet. This
-> README describes what the repository will hold. Before you add anything,
-> read [`docs/ORGANIZATION.md`](docs/ORGANIZATION.md), which explains how to
-> build it. To see real records in the proposed shape, look in
-> [`examples/`](examples).
+Bills and resolutions in the Pennsylvania House and Senate, with:
 
-Every bill and resolution in the Pennsylvania House and Senate, with:
+- sponsors;
+- printer's numbers;
+- action histories;
+- amendments;
+- floor and committee roll calls with each member's vote.
 
-- sponsors
-- printer's numbers
-- action histories
-- floor and committee roll calls
-- amendments
-
-Each record is a plain-text file that you can read, diff and cite.
+The record also covers the legislators involved and every House and Senate
+district. Each record is a plain-text file you can read, diff and cite.
 
 Published by the **Center for Philadelphia's Urban Future** as the companion
 to [`phl-council-data`](https://github.com/phila-urban-future/phl-council-data)
-(Philadelphia City Council). The two repositories share a layout, field names
-and CSV shapes, so one analysis can read either jurisdiction.
+(Philadelphia City Council). The two repositories share a layout, field
+names and conventions. The data comes from
+[palegis.us](https://www.palegis.us/data).
 
-The data comes from [palegis.us](https://www.palegis.us/data): the
-per-session Bill History export, the chamber RSS feeds, roll-call pages and
-member directories.
+> **Growing.** The store holds 41 bills for now, from the 2023–24 and
+> 2025–26 sessions. The harvester that will load every bill in a session
+> is in progress; see [`docs/ORGANIZATION.md`](docs/ORGANIZATION.md).
 
-## Planned layout
+## What's here
 
-| Folder | One file per |
-|---|---|
-| `bills/<session>/<bill>.toml` | bill or resolution, with its sponsors, printer's numbers, actions and roll calls |
-| `members/<member_id>.toml` | legislator, with each House or Senate term |
-| `committees/<chamber>/<code>.toml` | standing committee |
-| `districts/<map>/<chamber>/<district>.toml` | House or Senate district under a given map, with its counties, municipalities and Census facts; shapes as GeoJSON |
-| `harvester/` | the code that collects and loads all of the above |
+| Folder | One file per | Count |
+|---|---|---:|
+| [`bills/`](bills) `<session_year>/<bill_id>.toml` | bill or resolution, with its sponsors, printer's numbers, actions, amendments and roll calls | 41 |
+| [`members/`](members) `<member_id>.toml` | legislator who sponsored or voted on one of those bills, with their seats | 263 |
+| [`districts/`](districts) `<map>/<district_id>.toml` | House or Senate district under the 2022 map, with population, counties, municipalities and Census facts | 253 |
+| [`district_shapes/`](district_shapes) `<map>/<chamber>.geojson` | district boundaries, one file per chamber | 2 |
 
-The records will form a [gitsheets](https://github.com/JarvusInnovations/gitsheets)
-store, the same as `phl-council-data`. Each folder is a sheet declared in
-`.gitsheets/`, with a JSON Schema that every write is validated against.
+The records are a [gitsheets](https://github.com/JarvusInnovations/gitsheets)
+store. Each folder is a *sheet* declared in [`.gitsheets/`](.gitsheets),
+with a JSON Schema that every write is validated against. So
+`git log bills/2025/hb2186.toml` is that bill's history.
+
+Bill IDs follow palegis's URLs: `bills/2025/hb2186.toml` is
+[palegis.us/legislation/bills/2025/hb2186](https://www.palegis.us/legislation/bills/2025/hb2186).
+`2025` is the year the 2025–26 session began.
+
+### Member IDs
+
+- Every sponsor and vote refers to a stable `member_id` from `members/`,
+  not to a name.
+- palegis prints sponsors by surname (`M. MACKENZIE`) and roll calls by
+  full name. Two senators are named Ward (`ward_judy` and `ward_kim`).
+- Joining on display names silently merges or splits people.
+- Each member's `terms` give the chamber and district held in each session.
+  `(map, chamber, district)` joins to `districts/`.
+
+## Querying
+
+```bash
+npx -y gitsheets-axi read bills 2025/hb2186
+npx -y gitsheets-axi query bills --filter session_year=2025 --filter outcome=passed
+npx -y gitsheets-axi read districts 2022/house-182
+```
+
+Read [`docs/DATA_NOTES.md`](docs/DATA_NOTES.md) before drawing conclusions.
+It says what is and isn't covered yet.
+
+## How it's built
+
+[`scripts/import_palegis.py`](scripts/import_palegis.py) reads the palegis
+Bill History export and writes one JSON record per bill, member and
+district. Its other inputs are:
+
+- `scripts/bill_list.csv`, which lists the bills to load;
+- roll calls and districts collected earlier by
+  [PA Housing Votes](https://github.com/jongeeting/pa-housing-votes) and
+  [Transit Forward Philly](https://github.com/transit-forward-philly/data).
+
+[`scripts/load.sh`](scripts/load.sh) loads the records with `gitsheets-axi
+upsert`, one partition at a time. A load stops before writing anything if
+a sheet would lose more than 25 records. CI runs
+[`scripts/check.sh`](scripts/check.sh) on every push, which checks that
+every record validates and is in canonical form.
 
 ## License
 
-When data lands here, it will use the same licenses as `phl-council-data`:
+- **Data** (`bills/`, `members/`, `districts/`, `district_shapes/`) is
+  licensed under [Creative Commons Attribution 4.0](LICENSE-DATA) (CC BY
+  4.0). Credit *"Center for Philadelphia's Urban Future, Pennsylvania
+  General Assembly legislative record"* and link to this repository.
+- **Code** (`scripts/`, `.gitsheets/`) is licensed under the
+  [Apache License 2.0](LICENSE).
 
-- **Data:** CC BY 4.0.
-- **Code:** Apache 2.0.
+The license covers what this project adds: the compilation, cleaning,
+record structure, member identifiers and district facts. It doesn't claim
+the underlying public records. The text of legislation and the official
+record of the General Assembly's actions are government records, which you
+may use however the law allows.

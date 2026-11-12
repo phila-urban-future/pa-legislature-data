@@ -1,0 +1,86 @@
+# Data notes
+
+Caveats that travel with the data. Read these before drawing conclusions.
+
+## Coverage
+
+- **Bills.** The store holds only the bills listed in
+  `scripts/bill_list.csv`, not whole sessions:
+  - 41 bills from 2023–24 and 2025–26, seeded from bills that PA Housing
+    Votes and Transit Forward Philly already followed.
+  - Counts across the store say nothing about the legislature as a whole
+    until the full-session harvest lands.
+- **Roll calls.** 43 roll calls, for 15 of the 41 bills, collected earlier
+  by those two projects. Other votes on these bills exist on palegis but
+  aren't in the store yet.
+- **Members.** Only legislators who sponsored or voted on a bill in the
+  store are included.
+
+## Members
+
+- Names were matched to a single roster snapshot, Transit Forward Philly's
+  2025–26 legislators. The order:
+  1. palegis bio ID;
+  2. chamber and district, if the surname agreed;
+  3. chamber and surname, if that was unique.
+- **Twelve people aren't in that snapshot,** because they left before it
+  was taken. Examples are Siegel, DiSanto, Grove and Ecker. They're kept by
+  the name palegis printed, and each record has a `note` saying so. One has
+  no `palegis_bio_id`.
+- Terms list the sessions a member was seen in, not start and end dates.
+
+## Bills
+
+- `status` is the last action's text, without its date. It doesn't say
+  which chamber the bill is in. Read `actions` for that.
+- `outcome`:
+  - `passed` means the bill was approved by the Governor or became an Act,
+    or a resolution was adopted.
+  - `vetoed` means a veto appears in the actions.
+  - `died` means a 2023–24 bill that didn't pass.
+  - `pending` means anything else in 2025–26. Every 2025–26 bill that
+    hasn't passed by 2026-11-30 dies with the session.
+- Actions by the Governor ("Approved by the Governor", "Act No.") have
+  `chamber = "governor"`. palegis marks them `E`.
+
+## Roll calls
+
+- **Committee roll calls have no date.** palegis doesn't show one inline on
+  the roll-call page. They're identified by palegis's numeric
+  `committee_code` and `rc_number`. Committee names aren't in the store yet.
+- **Vote values.**
+  - Yea and Nay are stored as `Ayes` and `Nays`, Philly's words.
+  - palegis's "not voting" is stored as `Not voting`. Philly has no
+    equivalent.
+- One SB 121 roll call left a senator's vote blank on palegis. That vote is
+  skipped, with a `note` on the roll call.
+- The `motion` text on five floor votes comes from Transit Forward Philly's
+  transcription of the palegis roll call.
+
+## Districts
+
+- **Population.**
+  - Each municipality's ACS 2023 5-year population is split among its
+    districts by 2020 Census block population. House districts run from
+    60,214 to 67,970 people.
+  - An earlier build split by land area, which put Philadelphia's House
+    districts between 18k and 168k. Don't use district files from before
+    2026-11-12.
+- **Population change** exists only at the municipality level, so every
+  district inside one city shows that city's rate.
+- **Permits:**
+  - Census Building Permits Survey for most of the state.
+  - Philadelphia and Pittsburgh use their own permits, placed by address.
+  - Other cities that span districts split their totals by population.
+- **Income, home value and cost burden** come from census tracts, weighted
+  into each district.
+- **Shapes** are simplified for web maps. Use the Census TIGER files for
+  precise spatial joins.
+
+## palegis Bill History export
+
+- The 2023–24 export spells the sponsor attribute `distictNumber`, where
+  2025–26 uses `districtNumber`. The import accepts both. Expect other
+  quirks in older sessions.
+- The export has roll-call tallies only, not member votes.
+- A few actions have no date.

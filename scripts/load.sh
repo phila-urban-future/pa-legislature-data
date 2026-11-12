@@ -35,7 +35,9 @@ for sheet in $sheets; do
   for batch in "$plan/$sheet"/*.ndjson; do
     part=$(basename "$batch" .ndjson)
     label=$sheet; [ "$part" = all ] || label="$sheet $part"
-    out=$($axi upsert "$sheet" --message "$label: $msg" < "$batch")
+    # `|| true`: an invalid record makes axi exit non-zero, and set -e would
+    # then stop the load without printing why.
+    out=$($axi upsert "$sheet" --message "$label: $msg" < "$batch" 2>&1) || true
     if ! grep -qE '^result: (committed|no-op)' <<<"$out"; then
       echo "$out" | head -30; echo "$label: upsert failed, stopping" >&2; exit 1
     fi
