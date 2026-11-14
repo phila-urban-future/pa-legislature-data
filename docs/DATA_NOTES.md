@@ -14,6 +14,9 @@ Caveats that travel with the data. Read these before drawing conclusions.
   aren't in the store yet.
 - **Members.** Only legislators who sponsored or voted on a bill in the
   store are included.
+- **Committees.** Every committee palegis lists for 2023-24 and
+  2025-26, in both chambers: 56 committees. Committee membership isn't in
+  the store yet.
 
 ## Members
 
@@ -46,7 +49,9 @@ Caveats that travel with the data. Read these before drawing conclusions.
 
 - **Committee roll calls have no date.** palegis doesn't show one inline on
   the roll-call page. They're identified by palegis's numeric
-  `committee_code` and `rc_number`. Committee names aren't in the store yet.
+  `committee_code` and `rc_number`. To name the committee, join
+  `(chamber, committee_code)` to `committees/<chamber>/<code>.toml` and
+  take the name from the session that matches the bill's `session_year`.
 - **Vote values.**
   - Yea and Nay are stored as `Ayes` and `Nays`, Philly's words.
   - palegis's "not voting" is stored as `Not voting`. Philly has no
@@ -55,6 +60,31 @@ Caveats that travel with the data. Read these before drawing conclusions.
   skipped, with a `note` on the roll call.
 - The `motion` text on five floor votes comes from Transit Forward Philly's
   transcription of the palegis roll call.
+
+## Committees
+
+- Records come from palegis's committee list pages,
+  `/{house|senate}/committees/committee-list?sessyr=<year>`, one per
+  chamber and session.
+- **A code belongs to one chamber.** Join on `chamber` and `code`
+  together, never on `code` alone.
+- **Codes held steady from 2023-24 to 2025-26; names did not always.**
+  The name is stored per session, in `sessions[]`. Changes between the
+  two sessions:
+  - House 65 was renamed, from "Tourism & Economic & Recreational
+    Development" to "Tourism, Recreation & Economic Development".
+  - House 8 (Environmental Resources & Energy) and House 59 (The
+    Committee To Provide Justice To Otherwise Barred Victims Of
+    Childhood Sexual Abuse) appear only in 2023-24.
+  - House 68 to 71 and Senate 72 appear only in 2025-26.
+  - palegis doesn't say whether House 69 (Energy) and House 70
+    (Environmental & Natural Resource Protection) replaced House 8.
+    Don't assume they did.
+- Subcommittees aren't included. The list pages don't show them.
+- A committee that is dropped keeps its record. It just has no entry
+  for later sessions.
+- palegis has committee lists back to at least 2001-02. Whether codes
+  stayed the same that far back hasn't been checked.
 
 ## Districts
 
