@@ -32,7 +32,7 @@ const rcCount = bill.roll_calls?.length ?? 0;
   {last && <p class="card__last small muted">{fmtDate(last.date)}: {last.full_action.replace(/,\s*[A-Z][a-z]+\.? \d{1,2}, \d{4}.*$/, "")}</p>}
 </article>
 <style>
-  .card { border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; background: #fff; display: flex; flex-direction: column; gap: 4px; }
+  .card { border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; background: var(--card); display: flex; flex-direction: column; gap: 4px; }
   .card__top { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
   .card__label { font-weight: 700; font-size: 1.05rem; margin-right: auto; }
   .card__title { margin: 0; font-size: 0.9rem; display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }

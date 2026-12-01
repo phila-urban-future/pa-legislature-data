@@ -37,7 +37,7 @@ for (const g of groups) for (const r of g.rows) {
   </p>
   {rc.note && <p class="note small">{rc.note}</p>}
   <DistrictMap spec={spec} height={rc.chamber === "senate" ? 320 : 380}
-    legend={[{ color: VOTE_COLORS.Ayes, label: "Aye" }, { color: VOTE_COLORS.Nays, label: "Nay" }, { color: VOTE_COLORS.Excused, label: "Excused / not voting" }, { color: "#e5e7eb", label: rc.kind === "committee" ? "Not on committee" : "No vote recorded" }]} />
+    legend={[{ color: VOTE_COLORS.Ayes, label: "Aye" }, { color: VOTE_COLORS.Nays, label: "Nay" }, { color: VOTE_COLORS.Excused, label: "Excused / not voting" }, { color: "#ddd3c8", label: rc.kind === "committee" ? "Not on committee" : "No vote recorded" }]} />
   <details>
     <summary class="small">Every member&rsquo;s vote</summary>
     <div class="rc__cols">

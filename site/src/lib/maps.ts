@@ -5,7 +5,7 @@ export const VOTE_COLORS = { Ayes: "#1b9e77", Nays: "#d95f02", Excused: "#9ca3af
 export const PARTY_STROKE: Record<string, string> = { D: "#1d4ed8", R: "#b91c1c" };
 export const PRIME_FILL = "#6d28d9";
 export const COSPONSOR_FILL = "#a78bfa";
-export const EMPTY_FILL = "#e5e7eb";
+export const EMPTY_FILL = "#ddd3c8";
 
 export interface MapEntry { fill: string; stroke?: string; label: string; name?: string; party?: string; href?: string }
 export interface MapSpec { chamber: Chamber; map: string; entries: Record<string, MapEntry>; unplaced: string[] }
