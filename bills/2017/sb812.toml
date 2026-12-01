@@ -1,0 +1,41 @@
+bill_id = "sb812"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20170SB0812"
+prime_sponsor = "tartaglione"
+session_year = "2017"
+status = "Referred to FINANCE, June 29, 2017 [Senate]"
+title = "An Act amending the act of March 4, 1971 (P.L.6, No.2), known as the Tax Reform Code of 1971, in corporate net income tax, further providing for definitions, for imposition of tax, for reports and payments of tax and for consolidated reports; and, in general provisions, further providing for underpayment of estimated tax."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2017/sb812"
+
+[[actions]]
+action = "Referred to"
+body = "FINANCE"
+chamber = "senate"
+date = "2017-06-29"
+full_action = "Referred to FINANCE, June 29, 2017 [Senate]"
+pn = "1056"
+seq = 1
+
+[[printers_numbers]]
+pn = "1056"
+seq = 1
+
+[[sponsors]]
+member_id = "tartaglione"
+palegis_name = "TARTAGLIONE"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "costa"
+palegis_name = "COSTA"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "street"
+palegis_name = "STREET"
+role = "co"
+seq = 2

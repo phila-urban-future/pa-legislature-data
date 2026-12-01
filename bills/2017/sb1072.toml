@@ -1,0 +1,141 @@
+bill_id = "sb1072"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20170SB1072"
+prime_sponsor = "greenleaf"
+session_year = "2017"
+status = "Referred to JUDICIARY, April 30, 2018 [House]"
+title = "An Act amending the act of November 24, 1998 (P.L.882, No.111), known as the Crime Victims Act, in preliminary provisions, further providing for definitions; in crime victims, further providing for rights, for responsibilities of victims of crime under basic bill of rights, for responsibilities of State and local law enforcement agencies and for responsibilities of prosecutor's office; in administration, further providing for office, for powers and duties of victim advocate and for powers and duties of Office of Victims' Services; in compensation, further providing for persons eligible for compensation, for filing of claims for compensation, for minimum allowable claim, for determination of claims, for emergency awards, for awards and for confidentiality of records; in services, further providing for eligibility of victims; in financial matters, further providing for costs and for costs for offender supervision programs; and, in enforcement, further providing for subrogation."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2017/sb1072"
+
+[[actions]]
+action = "Referred to"
+body = "JUDICIARY"
+chamber = "senate"
+date = "2018-03-12"
+full_action = "Referred to JUDICIARY, March 12, 2018 [Senate]"
+pn = "1527"
+seq = 1
+
+[[actions]]
+action = "Reported as committed"
+body = "JUDICIARY"
+chamber = "senate"
+date = "2018-03-19"
+full_action = "Reported as committed, March 19, 2018 [Senate]"
+pn = "1527"
+seq = 2
+
+[[actions]]
+action = "First consideration"
+chamber = "senate"
+date = "2018-03-19"
+full_action = "First consideration, March 19, 2018 [Senate]"
+pn = "1527"
+seq = 3
+
+[[actions]]
+action = "Second consideration, with amendments"
+chamber = "senate"
+date = "2018-03-26"
+full_action = "Second consideration, with amendments, March 26, 2018 [Senate]"
+pn = "1586"
+seq = 4
+
+[[actions]]
+action = "Re-referred to"
+body = "APPROPRIATIONS"
+chamber = "senate"
+date = "2018-03-26"
+full_action = "Re-referred to APPROPRIATIONS, March 26, 2018 [Senate]"
+pn = "1586"
+seq = 5
+
+[[actions]]
+action = "Re-reported as amended"
+body = "APPROPRIATIONS"
+chamber = "senate"
+date = "2018-04-16"
+full_action = "Re-reported as amended, April 16, 2018 [Senate]"
+pn = "1650"
+seq = 6
+
+[[actions]]
+action = "Third consideration and final passage"
+chamber = "senate"
+date = "2018-04-25"
+full_action = "Third consideration and final passage, April 25, 2018 (49-0) [Senate]"
+pn = "1650"
+seq = 7
+tally = "49-0"
+
+[[actions]]
+action = "In the House"
+chamber = "house"
+full_action = "In the House [House]"
+pn = "1650"
+seq = 8
+
+[[actions]]
+action = "Referred to"
+body = "JUDICIARY"
+chamber = "house"
+date = "2018-04-30"
+full_action = "Referred to JUDICIARY, April 30, 2018 [House]"
+pn = "1650"
+seq = 9
+
+[[printers_numbers]]
+pn = "1650"
+seq = 1
+
+[[printers_numbers]]
+pn = "1586"
+seq = 2
+
+[[printers_numbers]]
+pn = "1527"
+seq = 3
+
+[[sponsors]]
+member_id = "greenleaf"
+palegis_name = "GREENLEAF"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "leach"
+palegis_name = "LEACH"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "hughes"
+palegis_name = "HUGHES"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "schwank"
+palegis_name = "SCHWANK"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "yudichak"
+palegis_name = "YUDICHAK"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "browne"
+palegis_name = "BROWNE"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "street"
+palegis_name = "STREET"
+role = "co"
+seq = 6

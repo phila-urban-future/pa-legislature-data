@@ -1,0 +1,41 @@
+bill_id = "hb1906"
+chamber = "house"
+outcome = "died"
+palegis_id = "20170HB1906"
+prime_sponsor = "diamond"
+session_year = "2017"
+status = "Referred to FINANCE, Nov. 6, 2017 [House]"
+title = "An Act amending the act of July 28, 1953 (P.L.723, No.230), known as the Second Class County Code, in Allegheny Regional Asset District, further providing for imposition of sales and use tax."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2017/hb1906"
+
+[[actions]]
+action = "Referred to"
+body = "FINANCE"
+chamber = "house"
+date = "2017-11-06"
+full_action = "Referred to FINANCE, Nov. 6, 2017 [House]"
+pn = "2684"
+seq = 1
+
+[[printers_numbers]]
+pn = "2684"
+seq = 1
+
+[[sponsors]]
+member_id = "diamond"
+palegis_name = "DIAMOND"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "cox"
+palegis_name = "COX"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "dush_h66"
+palegis_name = "DUSH"
+role = "co"
+seq = 2

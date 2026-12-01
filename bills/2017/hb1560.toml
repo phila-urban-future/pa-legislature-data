@@ -1,0 +1,35 @@
+bill_id = "hb1560"
+chamber = "house"
+outcome = "died"
+palegis_id = "20170HB1560"
+prime_sponsor = "petrarca"
+session_year = "2017"
+status = "Referred to APPROPRIATIONS, June 16, 2017 [House]"
+title = "An Act amending the act of April 9, 1929 (P.L.177, No.175), known as The Administrative Code of 1929, in Commonwealth budget procedures, providing for general appropriation bill compensation suspension."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2017/hb1560"
+
+[[actions]]
+action = "Referred to"
+body = "APPROPRIATIONS"
+chamber = "house"
+date = "2017-06-16"
+full_action = "Referred to APPROPRIATIONS, June 16, 2017 [House]"
+pn = "2040"
+seq = 1
+
+[[printers_numbers]]
+pn = "2040"
+seq = 1
+
+[[sponsors]]
+member_id = "petrarca"
+palegis_name = "PETRARCA"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "burns"
+palegis_name = "BURNS"
+role = "co"
+seq = 1

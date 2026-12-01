@@ -1,0 +1,65 @@
+bill_id = "hb1440"
+chamber = "house"
+outcome = "died"
+palegis_id = "20170HB1440"
+prime_sponsor = "caltagirone"
+session_year = "2017"
+status = "Referred to EDUCATION, May 24, 2017 [House]"
+title = "An Act providing for notation on transcripts of students suspended or expelled from institutions of higher education."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2017/hb1440"
+
+[[actions]]
+action = "Referred to"
+body = "EDUCATION"
+chamber = "house"
+date = "2017-05-24"
+full_action = "Referred to EDUCATION, May 24, 2017 [House]"
+pn = "1832"
+seq = 1
+
+[[printers_numbers]]
+pn = "1832"
+seq = 1
+
+[[sponsors]]
+member_id = "caltagirone"
+palegis_name = "CALTAGIRONE"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "donatucci"
+palegis_name = "DONATUCCI"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "deluca"
+palegis_name = "DeLUCA"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "millard"
+palegis_name = "MILLARD"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "conklin"
+palegis_name = "CONKLIN"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "mcneill"
+palegis_name = "McNEILL"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "rothman_h87"
+palegis_name = "ROTHMAN"
+role = "co"
+seq = 6

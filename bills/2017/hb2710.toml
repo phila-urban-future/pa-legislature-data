@@ -1,0 +1,59 @@
+bill_id = "hb2710"
+chamber = "house"
+outcome = "died"
+palegis_id = "20170HB2710"
+prime_sponsor = "rader"
+session_year = "2017"
+status = "Referred to CONSUMER AFFAIRS, Oct. 12, 2018 [House]"
+title = "An Act amending Title 75 (Vehicles) of the Pennsylvania Consolidated Statutes, in financial responsibility, further providing for required financial responsibility."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2017/hb2710"
+
+[[actions]]
+action = "Referred to"
+body = "CONSUMER AFFAIRS"
+chamber = "house"
+date = "2018-10-12"
+full_action = "Referred to CONSUMER AFFAIRS, Oct. 12, 2018 [House]"
+pn = "4227"
+seq = 1
+
+[[printers_numbers]]
+pn = "4227"
+seq = 1
+
+[[sponsors]]
+member_id = "rader"
+palegis_name = "RADER"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "pickett"
+palegis_name = "PICKETT"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "youngblood"
+palegis_name = "YOUNGBLOOD"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "kaufer"
+palegis_name = "KAUFER"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "cox"
+palegis_name = "COX"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "ward_h80"
+palegis_name = "WARD"
+role = "co"
+seq = 5

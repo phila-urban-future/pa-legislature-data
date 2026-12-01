@@ -1,0 +1,101 @@
+bill_id = "hb1702"
+chamber = "house"
+outcome = "died"
+palegis_id = "20170HB1702"
+prime_sponsor = "harper"
+session_year = "2017"
+status = "Re-referred to LOCAL GOVERNMENT, Sept. 26, 2017 [House]"
+title = "An Act amending the act of February 9, 1984 (P.L.3, No.2), known as the Sheriff and Deputy Sheriff Education and Training Act, further providing for sheriff training requirements."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2017/hb1702"
+
+[[actions]]
+action = "Referred to"
+body = "JUDICIARY"
+chamber = "house"
+date = "2017-08-16"
+full_action = "Referred to JUDICIARY, Aug. 16, 2017 [House]"
+pn = "2288"
+seq = 1
+
+[[actions]]
+action = "Reported with request to re-refer to"
+body = "LOCAL GOVERNMENT"
+chamber = "house"
+date = "2017-09-26"
+full_action = "Reported with request to re-refer to LOCAL GOVERNMENT, Sept. 26, 2017 [House]"
+pn = "2288"
+seq = 2
+
+[[actions]]
+action = "Re-referred to"
+body = "LOCAL GOVERNMENT"
+chamber = "house"
+date = "2017-09-26"
+full_action = "Re-referred to LOCAL GOVERNMENT, Sept. 26, 2017 [House]"
+pn = "2288"
+seq = 3
+
+[[printers_numbers]]
+pn = "2288"
+seq = 1
+
+[[sponsors]]
+member_id = "harper"
+palegis_name = "HARPER"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "freeman"
+palegis_name = "FREEMAN"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "murt"
+palegis_name = "MURT"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "dean"
+palegis_name = "DEAN"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "briggs"
+palegis_name = "BRIGGS"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "godshall"
+palegis_name = "GODSHALL"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "jozwiak"
+palegis_name = "JOZWIAK"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "costa_h21"
+palegis_name = "D. COSTA"
+role = "co"
+seq = 7
+
+[[sponsors]]
+member_id = "davis"
+palegis_name = "DAVIS"
+role = "co"
+seq = 8
+
+[[sponsors]]
+member_id = "wheeland"
+palegis_name = "WHEELAND"
+role = "co"
+seq = 9

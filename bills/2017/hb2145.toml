@@ -1,0 +1,35 @@
+bill_id = "hb2145"
+chamber = "house"
+outcome = "died"
+palegis_id = "20170HB2145"
+prime_sponsor = "thomas"
+session_year = "2017"
+status = "Referred to COMMERCE, April 4, 2018 [House]"
+title = "An Act amending Title 18 (Crimes and Offenses) of the Pennsylvania Consolidated Statutes, in firearms and other dangerous articles, providing for large capacity firearm magazines prohibited."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2017/hb2145"
+
+[[actions]]
+action = "Referred to"
+body = "COMMERCE"
+chamber = "house"
+date = "2018-04-04"
+full_action = "Referred to COMMERCE, April 4, 2018 [House]"
+pn = "3249"
+seq = 1
+
+[[printers_numbers]]
+pn = "3249"
+seq = 1
+
+[[sponsors]]
+member_id = "thomas"
+palegis_name = "THOMAS"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "tai"
+palegis_name = "TAI"
+role = "co"
+seq = 1

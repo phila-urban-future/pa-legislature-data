@@ -1,0 +1,85 @@
+bill_id = "sb900"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20170SB0900"
+prime_sponsor = "boscola"
+session_year = "2017"
+status = "Referred to STATE GOVERNMENT, Oct. 25, 2017 [House]"
+title = "An Act authorizing the transfer of title for certain Project 70 lands owned by Lehigh County to Whitehall Township, Lehigh County."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2017/sb900"
+
+[[actions]]
+action = "Referred to"
+body = "STATE GOVERNMENT"
+chamber = "senate"
+date = "2017-09-25"
+full_action = "Referred to STATE GOVERNMENT, Sept. 25, 2017 [Senate]"
+pn = "1201"
+seq = 1
+
+[[actions]]
+action = "Reported as committed"
+body = "STATE GOVERNMENT"
+chamber = "senate"
+date = "2017-10-17"
+full_action = "Reported as committed, Oct. 17, 2017 [Senate]"
+pn = "1201"
+seq = 2
+
+[[actions]]
+action = "First consideration"
+chamber = "senate"
+date = "2017-10-17"
+full_action = "First consideration, Oct. 17, 2017 [Senate]"
+pn = "1201"
+seq = 3
+
+[[actions]]
+action = "Second consideration"
+chamber = "senate"
+date = "2017-10-23"
+full_action = "Second consideration, Oct. 23, 2017 [Senate]"
+pn = "1201"
+seq = 4
+
+[[actions]]
+action = "Third consideration and final passage"
+chamber = "senate"
+date = "2017-10-24"
+full_action = "Third consideration and final passage, Oct. 24, 2017 (50-0) [Senate]"
+pn = "1201"
+seq = 5
+tally = "50-0"
+
+[[actions]]
+action = "In the House"
+chamber = "house"
+full_action = "In the House [House]"
+pn = "1201"
+seq = 6
+
+[[actions]]
+action = "Referred to"
+body = "STATE GOVERNMENT"
+chamber = "house"
+date = "2017-10-25"
+full_action = "Referred to STATE GOVERNMENT, Oct. 25, 2017 [House]"
+pn = "1201"
+seq = 7
+
+[[printers_numbers]]
+pn = "1201"
+seq = 1
+
+[[sponsors]]
+member_id = "boscola"
+palegis_name = "BOSCOLA"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "browne"
+palegis_name = "BROWNE"
+role = "co"
+seq = 1

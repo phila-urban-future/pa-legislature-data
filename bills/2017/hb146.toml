@@ -1,0 +1,53 @@
+bill_id = "hb146"
+chamber = "house"
+outcome = "died"
+palegis_id = "20170HB0146"
+prime_sponsor = "moul"
+session_year = "2017"
+status = "Referred to ENVIRONMENTAL RESOURCES AND ENERGY, Jan. 23, 2017 [House]"
+title = 'An Act amending the act of May 29, 1945 (P.L.1134, No.405), entitled "An act to create a commission to act jointly with commissions appointed for like purpose by the States of West Virginia and Maryland, the Commonwealth of Virginia and the District of Columbia, which, together with three members to be appointed by the President of the United States, shall constitute the Interstate Commission on the Potomac River Basin, with power to cooperate in the abatement of the existing pollution, and in the control of future pollution of the waters of the drainage basin of the Potomac River within the States of Maryland and West Virginia, the Commonwealth of Virginia and the District of Columbia; to authorize the Governor of the State to execute on behalf of this State a compact with representatives of other states for the purpose of forming the above-mentioned commission; and creating a Potomac Valley Conservancy District; providing for the appointment of the Pennsylvania members of said commission for the Commonwealth of Pennsylvania, and their terms of office; and providing an appropriation," further providing for membership of commission and for appointments.'
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2017/hb146"
+
+[[actions]]
+action = "Referred to"
+body = "ENVIRONMENTAL RESOURCES AND ENERGY"
+chamber = "house"
+date = "2017-01-23"
+full_action = "Referred to ENVIRONMENTAL RESOURCES AND ENERGY, Jan. 23, 2017 [House]"
+pn = "0110"
+seq = 1
+
+[[printers_numbers]]
+pn = "0110"
+seq = 1
+
+[[sponsors]]
+member_id = "moul"
+palegis_name = "MOUL"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "driscoll"
+palegis_name = "DRISCOLL"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "saylor"
+palegis_name = "SAYLOR"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "everett"
+palegis_name = "EVERETT"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "gabler"
+palegis_name = "GABLER"
+role = "co"
+seq = 4

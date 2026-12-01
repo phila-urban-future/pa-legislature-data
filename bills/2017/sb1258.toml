@@ -1,0 +1,115 @@
+bill_id = "sb1258"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20170SB1258"
+prime_sponsor = "white_s41"
+session_year = "2017"
+status = "Re-referred to APPROPRIATIONS, Oct. 15, 2018 [Senate]"
+title = "An Act amending the act of March 4, 1971 (P.L.6, No.2), known as the Tax Reform Code of 1971, in sales and use tax, further providing for definitions and for exclusions from tax."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2017/sb1258"
+
+[[actions]]
+action = "Referred to"
+body = "FINANCE"
+chamber = "senate"
+date = "2018-09-21"
+full_action = "Referred to FINANCE, Sept. 21, 2018 [Senate]"
+pn = "1988"
+seq = 1
+
+[[actions]]
+action = "Reported as committed"
+body = "FINANCE"
+chamber = "senate"
+date = "2018-10-03"
+full_action = "Reported as committed, Oct. 3, 2018 [Senate]"
+pn = "1988"
+seq = 2
+
+[[actions]]
+action = "First consideration"
+chamber = "senate"
+date = "2018-10-03"
+full_action = "First consideration, Oct. 3, 2018 [Senate]"
+pn = "1988"
+seq = 3
+
+[[actions]]
+action = "Re-referred to"
+body = "APPROPRIATIONS"
+chamber = "senate"
+date = "2018-10-15"
+full_action = "Re-referred to APPROPRIATIONS, Oct. 15, 2018 [Senate]"
+pn = "1988"
+seq = 4
+
+[[printers_numbers]]
+pn = "1988"
+seq = 1
+
+[[sponsors]]
+member_id = "white_s41"
+palegis_name = "WHITE"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "hutchinson"
+palegis_name = "HUTCHINSON"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "stefano"
+palegis_name = "STEFANO"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "reschenthaler"
+palegis_name = "RESCHENTHALER"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "mensch"
+palegis_name = "MENSCH"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "folmer"
+palegis_name = "FOLMER"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "bartolotta"
+palegis_name = "BARTOLOTTA"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "browne"
+palegis_name = "BROWNE"
+role = "co"
+seq = 7
+
+[[sponsors]]
+member_id = "alloway"
+palegis_name = "ALLOWAY"
+role = "co"
+seq = 8
+
+[[sponsors]]
+member_id = "regan"
+palegis_name = "REGAN"
+role = "co"
+seq = 9
+
+[[sponsors]]
+member_id = "blake"
+palegis_name = "BLAKE"
+role = "co"
+seq = 10

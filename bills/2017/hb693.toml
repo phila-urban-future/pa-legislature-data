@@ -1,0 +1,71 @@
+bill_id = "hb693"
+chamber = "house"
+outcome = "died"
+palegis_id = "20170HB0693"
+prime_sponsor = "cruz"
+session_year = "2017"
+status = "Referred to HEALTH, March 3, 2017 [House]"
+title = "An Act amending the act of June 13, 1967 (P.L.31, No.21), known as the Human Services Code, in departmental powers and duties as to licensing, further providing for definitions and providing for food allergy guidelines."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2017/hb693"
+
+[[actions]]
+action = "Referred to"
+body = "HEALTH"
+chamber = "house"
+date = "2017-03-03"
+full_action = "Referred to HEALTH, March 3, 2017 [House]"
+pn = "0744"
+seq = 1
+
+[[printers_numbers]]
+pn = "0744"
+seq = 1
+
+[[sponsors]]
+member_id = "cruz"
+palegis_name = "CRUZ"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "brown_h190"
+palegis_name = "V. BROWN"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "donatucci"
+palegis_name = "DONATUCCI"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "murt"
+palegis_name = "MURT"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "driscoll"
+palegis_name = "DRISCOLL"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "mcneill"
+palegis_name = "McNEILL"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "readshaw"
+palegis_name = "READSHAW"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "warner"
+palegis_name = "WARNER"
+role = "co"
+seq = 7

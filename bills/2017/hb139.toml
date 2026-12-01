@@ -1,0 +1,71 @@
+bill_id = "hb139"
+chamber = "house"
+outcome = "died"
+palegis_id = "20170HB0139"
+prime_sponsor = "moul"
+session_year = "2017"
+status = "Referred to JUDICIARY, Jan. 23, 2017 [House]"
+title = "An Act amending Title 23 (Domestic Relations) of the Pennsylvania Consolidated Statutes, in support matters generally, providing for indirect criminal contempt for violation of support order."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2017/hb139"
+
+[[actions]]
+action = "Referred to"
+body = "JUDICIARY"
+chamber = "house"
+date = "2017-01-23"
+full_action = "Referred to JUDICIARY, Jan. 23, 2017 [House]"
+pn = "0103"
+seq = 1
+
+[[printers_numbers]]
+pn = "0103"
+seq = 1
+
+[[sponsors]]
+member_id = "moul"
+palegis_name = "MOUL"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "millard"
+palegis_name = "MILLARD"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "watson"
+palegis_name = "WATSON"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "tallman"
+palegis_name = "TALLMAN"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "ward_h80"
+palegis_name = "WARD"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "costa_h21"
+palegis_name = "D. COSTA"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "harris_h82"
+palegis_name = "A. HARRIS"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "toepel"
+palegis_name = "TOEPEL"
+role = "co"
+seq = 7

@@ -1,0 +1,65 @@
+bill_id = "hb802"
+chamber = "house"
+outcome = "died"
+palegis_id = "20170HB0802"
+prime_sponsor = "murt"
+session_year = "2017"
+status = "Referred to HEALTH, March 10, 2017 [House]"
+title = "An Act amending the act of June 13, 1967 (P.L.31, No.21), known as the Human Services Code, in public assistance, further providing for other medical assistance payments and providing for payments to providers for cognitive rehabilitation therapy."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2017/hb802"
+
+[[actions]]
+action = "Referred to"
+body = "HEALTH"
+chamber = "house"
+date = "2017-03-10"
+full_action = "Referred to HEALTH, March 10, 2017 [House]"
+pn = "0881"
+seq = 1
+
+[[printers_numbers]]
+pn = "0881"
+seq = 1
+
+[[sponsors]]
+member_id = "murt"
+palegis_name = "MURT"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "brown_h190"
+palegis_name = "V. BROWN"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "caltagirone"
+palegis_name = "CALTAGIRONE"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "freeman"
+palegis_name = "FREEMAN"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "rozzi"
+palegis_name = "ROZZI"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "sturla"
+palegis_name = "STURLA"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "watson"
+palegis_name = "WATSON"
+role = "co"
+seq = 6

@@ -1,0 +1,23 @@
+actions = []
+bill_id = "hr888"
+chamber = "house"
+outcome = "died"
+palegis_id = "20170HR0888"
+prime_sponsor = "cruz"
+printers_numbers = []
+session_year = "2017"
+title = "A Resolution condemning the decision by the Trump Administration to end the Deferred Action for Childhood Arrivals (DACA) Program and urging the Congress of the United States to act by passing the Dream Act of 2017."
+type = "House Resolution"
+url = "https://www.palegis.us/legislation/bills/2017/hr888"
+
+[[sponsors]]
+member_id = "cruz"
+palegis_name = "CRUZ"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "roebuck"
+palegis_name = "ROEBUCK"
+role = "co"
+seq = 1

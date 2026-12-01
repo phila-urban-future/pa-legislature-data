@@ -1,0 +1,47 @@
+bill_id = "hb1746"
+chamber = "house"
+outcome = "died"
+palegis_id = "20170HB1746"
+prime_sponsor = "delozier"
+session_year = "2017"
+status = "Referred to LIQUOR CONTROL, Aug. 24, 2017 [House]"
+title = "An Act amending the act of April 12, 1951 (P.L.90, No.21), known as the Liquor Code, in liquor, alcohol and malt and brewed beverage licenses and regulations, further providing for unlawful acts relative to liquor, malt and brewed beverages and licensees."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2017/hb1746"
+
+[[actions]]
+action = "Referred to"
+body = "LIQUOR CONTROL"
+chamber = "house"
+date = "2017-08-24"
+full_action = "Referred to LIQUOR CONTROL, Aug. 24, 2017 [House]"
+pn = "2343"
+seq = 1
+
+[[printers_numbers]]
+pn = "2343"
+seq = 1
+
+[[sponsors]]
+member_id = "delozier"
+palegis_name = "DELOZIER"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "keller_h86"
+palegis_name = "M. K. KELLER"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "rothman_h87"
+palegis_name = "ROTHMAN"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "ward_h80"
+palegis_name = "WARD"
+role = "co"
+seq = 3

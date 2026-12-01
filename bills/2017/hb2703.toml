@@ -1,0 +1,71 @@
+bill_id = "hb2703"
+chamber = "house"
+outcome = "died"
+palegis_id = "20170HB2703"
+prime_sponsor = "rabb"
+session_year = "2017"
+status = "Referred to STATE GOVERNMENT, Oct. 12, 2018 [House]"
+title = 'An Act amending the act of August 13, 1963 (P.L.660, No.345), entitled "An act providing for the observance of October 12 of each year as Columbus Day," amending the title of the act; further providing for the issuance of a proclamation regarding Columbus Day; and making editorial changes.'
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2017/hb2703"
+
+[[actions]]
+action = "Referred to"
+body = "STATE GOVERNMENT"
+chamber = "house"
+date = "2018-10-12"
+full_action = "Referred to STATE GOVERNMENT, Oct. 12, 2018 [House]"
+pn = "4221"
+seq = 1
+
+[[printers_numbers]]
+pn = "4221"
+seq = 1
+
+[[sponsors]]
+member_id = "rabb"
+palegis_name = "RABB"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "neilson"
+palegis_name = "NEILSON"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "o_brien"
+palegis_name = "O'BRIEN"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "youngblood"
+palegis_name = "YOUNGBLOOD"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "harris_jordan"
+palegis_name = "J. HARRIS"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "briggs"
+palegis_name = "BRIGGS"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "murt"
+palegis_name = "MURT"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "rozzi"
+palegis_name = "ROZZI"
+role = "co"
+seq = 7

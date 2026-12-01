@@ -1,0 +1,71 @@
+bill_id = "sb1261"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20170SB1261"
+prime_sponsor = "farnese"
+session_year = "2017"
+status = "Referred to STATE GOVERNMENT, Sept. 21, 2018 [Senate]"
+title = "An Act amending Title 25 (Elections) of the Pennsylvania Consolidated Statutes, in preliminary provisions relating to voter registration, further providing for definitions; in registration system, further providing for SURE system; in voter registration, further providing for qualifications to register, for government agencies, for time and for preparation and distribution of applications; and, in changes in records, further providing for death of registrant."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2017/sb1261"
+
+[[actions]]
+action = "Referred to"
+body = "STATE GOVERNMENT"
+chamber = "senate"
+date = "2018-09-21"
+full_action = "Referred to STATE GOVERNMENT, Sept. 21, 2018 [Senate]"
+pn = "1991"
+seq = 1
+
+[[printers_numbers]]
+pn = "1991"
+seq = 1
+
+[[sponsors]]
+member_id = "farnese"
+palegis_name = "FARNESE"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "street"
+palegis_name = "STREET"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "tartaglione"
+palegis_name = "TARTAGLIONE"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "schwank"
+palegis_name = "SCHWANK"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "costa"
+palegis_name = "COSTA"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "dinniman"
+palegis_name = "DINNIMAN"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "hughes"
+palegis_name = "HUGHES"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "brewster"
+palegis_name = "BREWSTER"
+role = "co"
+seq = 7

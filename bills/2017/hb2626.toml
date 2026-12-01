@@ -1,0 +1,77 @@
+bill_id = "hb2626"
+chamber = "house"
+outcome = "died"
+palegis_id = "20170HB2626"
+prime_sponsor = "snyder"
+session_year = "2017"
+status = "Referred to FINANCE, Sept. 10, 2018 [House]"
+title = "An Act amending the act of March 4, 1971 (P.L.6, No.2), known as the Tax Reform Code of 1971, providing for depressed area tax credit."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2017/hb2626"
+
+[[actions]]
+action = "Referred to"
+body = "FINANCE"
+chamber = "house"
+date = "2018-09-10"
+full_action = "Referred to FINANCE, Sept. 10, 2018 [House]"
+pn = "3964"
+seq = 1
+
+[[printers_numbers]]
+pn = "3964"
+seq = 1
+
+[[sponsors]]
+member_id = "snyder"
+palegis_name = "SNYDER"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "schlossberg"
+palegis_name = "SCHLOSSBERG"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "davis"
+palegis_name = "DAVIS"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "davis_h35"
+palegis_name = "A. DAVIS"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "readshaw"
+palegis_name = "READSHAW"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "thomas"
+palegis_name = "THOMAS"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "driscoll"
+palegis_name = "DRISCOLL"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "neilson"
+palegis_name = "NEILSON"
+role = "co"
+seq = 7
+
+[[sponsors]]
+member_id = "goodman"
+palegis_name = "GOODMAN"
+role = "co"
+seq = 8

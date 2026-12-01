@@ -1,0 +1,29 @@
+bill_id = "hb1063"
+chamber = "house"
+outcome = "died"
+palegis_id = "20170HB1063"
+prime_sponsor = "thomas"
+session_year = "2017"
+status = "Referred to COMMERCE, April 3, 2017 [House]"
+title = "An Act providing guidelines for preauthorized electronic funds transfers for financial institutions."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2017/hb1063"
+
+[[actions]]
+action = "Referred to"
+body = "COMMERCE"
+chamber = "house"
+date = "2017-04-03"
+full_action = "Referred to COMMERCE, April 3, 2017 [House]"
+pn = "1233"
+seq = 1
+
+[[printers_numbers]]
+pn = "1233"
+seq = 1
+
+[[sponsors]]
+member_id = "thomas"
+palegis_name = "THOMAS"
+role = "prime"
+seq = 0

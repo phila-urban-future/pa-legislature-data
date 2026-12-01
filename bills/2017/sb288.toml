@@ -1,0 +1,284 @@
+act_number = 20
+bill_id = "sb288"
+chamber = "senate"
+outcome = "passed"
+palegis_id = "20170SB0288"
+prime_sponsor = "rafferty"
+session_year = "2017"
+status = "Act No. 20"
+title = "An Act amending Title 75 (Vehicles) of the Pennsylvania Consolidated Statutes, in rules of the road in general, further providing for duty of driver in emergency response areas."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2017/sb288"
+
+[[actions]]
+action = "Referred to"
+body = "TRANSPORTATION"
+chamber = "senate"
+date = "2017-01-31"
+full_action = "Referred to TRANSPORTATION, Jan. 31, 2017 [Senate]"
+pn = "0274"
+seq = 1
+
+[[actions]]
+action = "Reported as committed"
+body = "TRANSPORTATION"
+chamber = "senate"
+date = "2017-02-08"
+full_action = "Reported as committed, Feb. 8, 2017 [Senate]"
+pn = "0274"
+seq = 2
+
+[[actions]]
+action = "First consideration"
+chamber = "senate"
+date = "2017-02-08"
+full_action = "First consideration, Feb. 8, 2017 [Senate]"
+pn = "0274"
+seq = 3
+
+[[actions]]
+action = "Second consideration"
+chamber = "senate"
+date = "2017-03-22"
+full_action = "Second consideration, March 22, 2017 [Senate]"
+pn = "0274"
+seq = 4
+
+[[actions]]
+action = "Laid on the table"
+chamber = "senate"
+date = "2017-04-25"
+full_action = "Laid on the table, April 25, 2017 [Senate]"
+pn = "0274"
+seq = 5
+
+[[actions]]
+action = "Removed from table"
+chamber = "senate"
+date = "2017-04-25"
+full_action = "Removed from table, April 25, 2017 [Senate]"
+pn = "0274"
+seq = 6
+
+[[actions]]
+action = "Third consideration and final passage"
+chamber = "senate"
+date = "2017-05-22"
+full_action = "Third consideration and final passage, May 22, 2017 (50-0) [Senate]"
+pn = "0274"
+seq = 7
+tally = "50-0"
+
+[[actions]]
+action = "(Remarks see Senate Journal Page"
+chamber = "senate"
+date = "2017-05-22"
+full_action = "(Remarks see Senate Journal Page 504), May 22, 2017 [Senate]"
+pn = "0274"
+seq = 8
+
+[[actions]]
+action = "In the House"
+chamber = "house"
+full_action = "In the House [House]"
+pn = "0274"
+seq = 9
+
+[[actions]]
+action = "Referred to"
+body = "TRANSPORTATION"
+chamber = "house"
+date = "2017-05-24"
+full_action = "Referred to TRANSPORTATION, May 24, 2017 [House]"
+pn = "0274"
+seq = 10
+
+[[actions]]
+action = "Reported as committed"
+body = "TRANSPORTATION"
+chamber = "house"
+date = "2017-06-14"
+full_action = "Reported as committed, June 14, 2017 [House]"
+pn = "0274"
+seq = 11
+
+[[actions]]
+action = "First consideration"
+chamber = "house"
+date = "2017-06-14"
+full_action = "First consideration, June 14, 2017 [House]"
+pn = "0274"
+seq = 12
+
+[[actions]]
+action = "Laid on the table"
+chamber = "house"
+date = "2017-06-14"
+full_action = "Laid on the table, June 14, 2017 [House]"
+pn = "0274"
+seq = 13
+
+[[actions]]
+action = "Removed from table"
+chamber = "house"
+date = "2017-06-22"
+full_action = "Removed from table, June 22, 2017 [House]"
+pn = "0274"
+seq = 14
+
+[[actions]]
+action = "Second consideration"
+chamber = "house"
+date = "2017-06-26"
+full_action = "Second consideration, June 26, 2017 [House]"
+pn = "0274"
+seq = 15
+
+[[actions]]
+action = "Re-referred to"
+body = "APPROPRIATIONS"
+chamber = "house"
+date = "2017-06-26"
+full_action = "Re-referred to APPROPRIATIONS, June 26, 2017 [House]"
+pn = "0274"
+seq = 16
+
+[[actions]]
+action = "Re-reported as committed"
+body = "APPROPRIATIONS"
+chamber = "house"
+date = "2017-06-27"
+full_action = "Re-reported as committed, June 27, 2017 [House]"
+pn = "0274"
+seq = 17
+
+[[actions]]
+action = "Third consideration and final passage"
+chamber = "house"
+date = "2017-06-27"
+full_action = "Third consideration and final passage, June 27, 2017 (197-0) [House]"
+pn = "0274"
+seq = 18
+tally = "197-0"
+
+[[actions]]
+action = "Signed in Senate"
+chamber = "senate"
+date = "2017-06-27"
+full_action = "Signed in Senate, June 27, 2017 [Senate]"
+pn = "0274"
+seq = 19
+
+[[actions]]
+action = "Signed in House"
+chamber = "house"
+date = "2017-06-28"
+full_action = "Signed in House, June 28, 2017 [House]"
+pn = "0274"
+seq = 20
+
+[[actions]]
+action = "Presented to the Governor"
+chamber = "governor"
+date = "2017-06-28"
+full_action = "Presented to the Governor, June 28, 2017"
+pn = "0274"
+seq = 21
+
+[[actions]]
+action = "Approved by the Governor"
+chamber = "governor"
+date = "2017-07-07"
+full_action = "Approved by the Governor, July 7, 2017"
+pn = "0274"
+seq = 22
+
+[[actions]]
+action = "Act No."
+chamber = "governor"
+date = "2017-07-07"
+full_action = "Act No. 20"
+pn = "0274"
+seq = 23
+
+[[printers_numbers]]
+pn = "0274"
+seq = 1
+
+[[sponsors]]
+member_id = "rafferty"
+palegis_name = "RAFFERTY"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "mcgarrigle"
+palegis_name = "McGARRIGLE"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "brewster"
+palegis_name = "BREWSTER"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "yudichak"
+palegis_name = "YUDICHAK"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "vulakovich"
+palegis_name = "VULAKOVICH"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "costa"
+palegis_name = "COSTA"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "martin"
+palegis_name = "MARTIN"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "schwank"
+palegis_name = "SCHWANK"
+role = "co"
+seq = 7
+
+[[sponsors]]
+member_id = "ward_kim"
+palegis_name = "WARD"
+role = "co"
+seq = 8
+
+[[sponsors]]
+member_id = "killion_s9"
+palegis_name = "KILLION"
+role = "co"
+seq = 9
+
+[[sponsors]]
+member_id = "stefano"
+palegis_name = "STEFANO"
+role = "co"
+seq = 10
+
+[[sponsors]]
+member_id = "browne"
+palegis_name = "BROWNE"
+role = "co"
+seq = 11
+
+[[sponsors]]
+member_id = "dinniman"
+palegis_name = "DINNIMAN"
+role = "co"
+seq = 12

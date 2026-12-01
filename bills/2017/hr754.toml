@@ -1,0 +1,61 @@
+bill_id = "hr754"
+chamber = "house"
+outcome = "passed"
+palegis_id = "20170HR0754"
+prime_sponsor = "benninghoff"
+session_year = "2017"
+status = "(Remarks see House Journal Page 314-315), April 10, 2018 [House]"
+title = "A Resolution directing the Joint State Government Commission to study the long-term workforce and workforce training needs of the Commonwealth's health care sector."
+type = "House Resolution"
+url = "https://www.palegis.us/legislation/bills/2017/hr754"
+
+[[actions]]
+action = "Referred to"
+body = "LABOR AND INDUSTRY"
+chamber = "house"
+date = "2018-03-13"
+full_action = "Referred to LABOR AND INDUSTRY, March 13, 2018 [House]"
+pn = "3134"
+seq = 1
+
+[[actions]]
+action = "Reported as committed"
+body = "LABOR AND INDUSTRY"
+chamber = "house"
+date = "2018-03-14"
+full_action = "Reported as committed, March 14, 2018 [House]"
+pn = "3134"
+seq = 2
+
+[[actions]]
+action = "Adopted"
+chamber = "house"
+date = "2018-04-10"
+full_action = "Adopted, April 10, 2018 (189-1) [House]"
+pn = "3134"
+seq = 3
+tally = "189-1"
+
+[[actions]]
+action = "(Remarks see House Journal Page"
+chamber = "house"
+date = "2018-04-10"
+full_action = "(Remarks see House Journal Page 314-315), April 10, 2018 [House]"
+pn = "3134"
+seq = 4
+
+[[printers_numbers]]
+pn = "3134"
+seq = 1
+
+[[sponsors]]
+member_id = "benninghoff"
+palegis_name = "BENNINGHOFF"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "barbin"
+palegis_name = "BARBIN"
+role = "co"
+seq = 1

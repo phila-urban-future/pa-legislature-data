@@ -1,0 +1,29 @@
+bill_id = "sb349"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20170SB0349"
+prime_sponsor = "greenleaf"
+session_year = "2017"
+status = "Referred to JUDICIARY, Feb. 15, 2017 [Senate]"
+title = "An Act amending Title 18 (Crimes and Offenses) of the Pennsylvania Consolidated Statutes, in falsification and intimidation, prohibiting the simulation of legal process and related acts and the use of unofficial license plates; and imposing penalties."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2017/sb349"
+
+[[actions]]
+action = "Referred to"
+body = "JUDICIARY"
+chamber = "senate"
+date = "2017-02-15"
+full_action = "Referred to JUDICIARY, Feb. 15, 2017 [Senate]"
+pn = "0345"
+seq = 1
+
+[[printers_numbers]]
+pn = "0345"
+seq = 1
+
+[[sponsors]]
+member_id = "greenleaf"
+palegis_name = "GREENLEAF"
+role = "prime"
+seq = 0

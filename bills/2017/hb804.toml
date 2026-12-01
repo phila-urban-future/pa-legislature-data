@@ -1,0 +1,59 @@
+bill_id = "hb804"
+chamber = "house"
+outcome = "died"
+palegis_id = "20170HB0804"
+prime_sponsor = "murt"
+session_year = "2017"
+status = "Referred to GAMING OVERSIGHT, March 10, 2017 [House]"
+title = "An Act amending Title 4 (Amusements) of the Pennsylvania Consolidated Statutes, in Pennsylvania Gaming Control Board, further providing for regulatory authority of board."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2017/hb804"
+
+[[actions]]
+action = "Referred to"
+body = "GAMING OVERSIGHT"
+chamber = "house"
+date = "2017-03-10"
+full_action = "Referred to GAMING OVERSIGHT, March 10, 2017 [House]"
+pn = "0883"
+seq = 1
+
+[[printers_numbers]]
+pn = "0883"
+seq = 1
+
+[[sponsors]]
+member_id = "murt"
+palegis_name = "MURT"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "baker_h68"
+palegis_name = "BAKER"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "cox"
+palegis_name = "COX"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "freeman"
+palegis_name = "FREEMAN"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "lawrence"
+palegis_name = "LAWRENCE"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "tallman"
+palegis_name = "TALLMAN"
+role = "co"
+seq = 5

@@ -1,0 +1,35 @@
+bill_id = "sr8"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20170SR0008"
+prime_sponsor = "aument"
+session_year = "2017"
+status = "Referred to RULES AND EXECUTIVE NOMINATIONS, Jan. 24, 2017 [Senate]"
+title = "A Resolution establishing a Special Committee on Senate Address to pursue possible address under section 7 of Article VI of the Constitution of Pennsylvania relating to Lancaster County Sheriff Mark S. Reese."
+type = "Senate Resolution"
+url = "https://www.palegis.us/legislation/bills/2017/sr8"
+
+[[actions]]
+action = "Referred to"
+body = "RULES AND EXECUTIVE NOMINATIONS"
+chamber = "senate"
+date = "2017-01-24"
+full_action = "Referred to RULES AND EXECUTIVE NOMINATIONS, Jan. 24, 2017 [Senate]"
+pn = "0157"
+seq = 1
+
+[[printers_numbers]]
+pn = "0157"
+seq = 1
+
+[[sponsors]]
+member_id = "aument"
+palegis_name = "AUMENT"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "martin"
+palegis_name = "MARTIN"
+role = "co"
+seq = 1

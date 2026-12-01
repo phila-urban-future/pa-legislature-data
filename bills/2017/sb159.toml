@@ -1,0 +1,53 @@
+bill_id = "sb159"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20170SB0159"
+prime_sponsor = "tartaglione"
+session_year = "2017"
+status = "Referred to CONSUMER PROTECTION AND PROFESSIONAL LICENSURE, Jan. 20, 2017 [Senate]"
+title = "An Act amending the act of October 17, 2008 (P.L.1645, No.132), known as the Home Improvement Consumer Protection Act, further providing for procedures for registration as a contractor."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2017/sb159"
+
+[[actions]]
+action = "Referred to"
+body = "CONSUMER PROTECTION AND PROFESSIONAL LICENSURE"
+chamber = "senate"
+date = "2017-01-20"
+full_action = "Referred to CONSUMER PROTECTION AND PROFESSIONAL LICENSURE, Jan. 20, 2017 [Senate]"
+pn = "0132"
+seq = 1
+
+[[printers_numbers]]
+pn = "0132"
+seq = 1
+
+[[sponsors]]
+member_id = "tartaglione"
+palegis_name = "TARTAGLIONE"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "fontana"
+palegis_name = "FONTANA"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "costa"
+palegis_name = "COSTA"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "yudichak"
+palegis_name = "YUDICHAK"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "browne"
+palegis_name = "BROWNE"
+role = "co"
+seq = 4

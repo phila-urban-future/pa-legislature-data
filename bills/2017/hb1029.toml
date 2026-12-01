@@ -1,0 +1,65 @@
+bill_id = "hb1029"
+chamber = "house"
+outcome = "died"
+palegis_id = "20170HB1029"
+prime_sponsor = "moul"
+session_year = "2017"
+status = "Referred to TRANSPORTATION, March 30, 2017 [House]"
+title = "An Act amending Title 75 (Vehicles) of the Pennsylvania Consolidated Statutes, in registration of vehicles, providing for education registration plate; and, in fees, further providing for payments to special funds and establishing the Technology in Education Fund."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2017/hb1029"
+
+[[actions]]
+action = "Referred to"
+body = "TRANSPORTATION"
+chamber = "house"
+date = "2017-03-30"
+full_action = "Referred to TRANSPORTATION, March 30, 2017 [House]"
+pn = "1188"
+seq = 1
+
+[[printers_numbers]]
+pn = "1188"
+seq = 1
+
+[[sponsors]]
+member_id = "moul"
+palegis_name = "MOUL"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "o_brien"
+palegis_name = "O'BRIEN"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "mcneill"
+palegis_name = "McNEILL"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "readshaw"
+palegis_name = "READSHAW"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "ward_h80"
+palegis_name = "WARD"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "caltagirone"
+palegis_name = "CALTAGIRONE"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "phillips_hill_h93"
+palegis_name = "PHILLIPS-HILL"
+role = "co"
+seq = 6

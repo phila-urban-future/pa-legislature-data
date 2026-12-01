@@ -1,0 +1,53 @@
+bill_id = "hb2704"
+chamber = "house"
+outcome = "died"
+palegis_id = "20170HB2704"
+prime_sponsor = "quinn_h168"
+session_year = "2017"
+status = "Referred to EDUCATION, Oct. 10, 2018 [House]"
+title = "An Act amending the act of March 10, 1949 (P.L.30, No.14), known as the Public School Code of 1949, establishing the Digital Protection School Safety Account; and providing for duties of school entities and the department."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2017/hb2704"
+
+[[actions]]
+action = "Referred to"
+body = "EDUCATION"
+chamber = "house"
+date = "2018-10-10"
+full_action = "Referred to EDUCATION, Oct. 10, 2018 [House]"
+pn = "4209"
+seq = 1
+
+[[printers_numbers]]
+pn = "4209"
+seq = 1
+
+[[sponsors]]
+member_id = "quinn_h168"
+palegis_name = "C. QUINN"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "barrar"
+palegis_name = "BARRAR"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "santora"
+palegis_name = "SANTORA"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "mentzer"
+palegis_name = "MENTZER"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "youngblood"
+palegis_name = "YOUNGBLOOD"
+role = "co"
+seq = 4

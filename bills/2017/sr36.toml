@@ -1,0 +1,131 @@
+bill_id = "sr36"
+chamber = "senate"
+outcome = "passed"
+palegis_id = "20170SR0036"
+prime_sponsor = "folmer"
+session_year = "2017"
+status = "Transmitted as directed, March 30, 2017 [Senate]"
+title = "A Resolution urging the Congress of the United States to reauthorize the Rohrabacher-Farr amendment to prevent the United States Department of Justice from spending funds to interfere with the implementation of state medical marijuana laws."
+type = "Senate Resolution"
+url = "https://www.palegis.us/legislation/bills/2017/sr36"
+
+[[actions]]
+action = "Referred to"
+body = "STATE GOVERNMENT"
+chamber = "senate"
+date = "2017-03-16"
+full_action = "Referred to STATE GOVERNMENT, March 16, 2017 [Senate]"
+pn = "0508"
+seq = 1
+
+[[actions]]
+action = "Reported as amended"
+body = "STATE GOVERNMENT"
+chamber = "senate"
+date = "2017-03-21"
+full_action = "Reported as amended, March 21, 2017 [Senate]"
+pn = "0552"
+seq = 2
+
+[[actions]]
+action = "Adopted"
+chamber = "senate"
+date = "2017-03-27"
+full_action = "Adopted, March 27, 2017 (47-2) [Senate]"
+pn = "0552"
+seq = 3
+tally = "47-2"
+
+[[actions]]
+action = "Transmitted as directed"
+chamber = "senate"
+date = "2017-03-30"
+full_action = "Transmitted as directed, March 30, 2017 [Senate]"
+pn = "0552"
+seq = 4
+
+[[printers_numbers]]
+pn = "0552"
+seq = 1
+
+[[printers_numbers]]
+pn = "0508"
+seq = 2
+
+[[sponsors]]
+member_id = "folmer"
+palegis_name = "FOLMER"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "scarnati"
+palegis_name = "SCARNATI"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "leach"
+palegis_name = "LEACH"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "white_s41"
+palegis_name = "WHITE"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "fontana"
+palegis_name = "FONTANA"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "tartaglione"
+palegis_name = "TARTAGLIONE"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "schwank"
+palegis_name = "SCHWANK"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "vogel"
+palegis_name = "VOGEL"
+role = "co"
+seq = 7
+
+[[sponsors]]
+member_id = "mcilhinney"
+palegis_name = "McILHINNEY"
+role = "co"
+seq = 8
+
+[[sponsors]]
+member_id = "argall"
+palegis_name = "ARGALL"
+role = "co"
+seq = 9
+
+[[sponsors]]
+member_id = "reschenthaler"
+palegis_name = "RESCHENTHALER"
+role = "co"
+seq = 10
+
+[[sponsors]]
+member_id = "bartolotta"
+palegis_name = "BARTOLOTTA"
+role = "co"
+seq = 11
+
+[[sponsors]]
+member_id = "wagner"
+palegis_name = "WAGNER"
+role = "co"
+seq = 12

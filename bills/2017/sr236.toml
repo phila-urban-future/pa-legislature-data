@@ -1,0 +1,41 @@
+bill_id = "sr236"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20170SR0236"
+prime_sponsor = "stefano"
+session_year = "2017"
+status = "Referred to ENVIRONMENTAL RESOURCES AND ENERGY, Nov. 28, 2017 [Senate]"
+title = "A Resolution urging the Congress of the United States to pass H.R. 545, the United States Commission on the Organization of Petroleum Exporting Countries Act, and requesting that President Donald J. Trump sign H.R. 545 into law."
+type = "Senate Resolution"
+url = "https://www.palegis.us/legislation/bills/2017/sr236"
+
+[[actions]]
+action = "Referred to"
+body = "ENVIRONMENTAL RESOURCES AND ENERGY"
+chamber = "senate"
+date = "2017-11-28"
+full_action = "Referred to ENVIRONMENTAL RESOURCES AND ENERGY, Nov. 28, 2017 [Senate]"
+pn = "1345"
+seq = 1
+
+[[printers_numbers]]
+pn = "1345"
+seq = 1
+
+[[sponsors]]
+member_id = "stefano"
+palegis_name = "STEFANO"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "reschenthaler"
+palegis_name = "RESCHENTHALER"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "vulakovich"
+palegis_name = "VULAKOVICH"
+role = "co"
+seq = 2

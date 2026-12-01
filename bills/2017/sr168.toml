@@ -1,0 +1,78 @@
+bill_id = "sr168"
+chamber = "senate"
+outcome = "passed"
+palegis_id = "20170SR0168"
+prime_sponsor = "langerholc"
+session_year = "2017"
+status = "Transmitted as directed, Oct. 25, 2017 [Senate]"
+title = "A Resolution directing the Joint State Government Commission to establish an advisory committee to conduct a thorough and comprehensive analysis of the potential impact of removing certain counties from the emissions testing program and report findings and recommendations to the Senate."
+type = "Senate Resolution"
+url = "https://www.palegis.us/legislation/bills/2017/sr168"
+
+[[actions]]
+action = "Referred to"
+body = "ENVIRONMENTAL RESOURCES AND ENERGY"
+chamber = "senate"
+date = "2017-07-14"
+full_action = "Referred to ENVIRONMENTAL RESOURCES AND ENERGY, July 14, 2017 [Senate]"
+pn = "1091"
+seq = 1
+
+[[actions]]
+action = "Reported as amended"
+body = "ENVIRONMENTAL RESOURCES AND ENERGY"
+chamber = "senate"
+date = "2017-10-17"
+full_action = "Reported as amended, Oct. 17, 2017 [Senate]"
+pn = "1260"
+seq = 2
+
+[[actions]]
+action = "Adopted"
+chamber = "senate"
+date = "2017-10-24"
+full_action = "Adopted, Oct. 24, 2017 [Senate]"
+pn = "1260"
+seq = 3
+
+[[actions]]
+action = "(Remarks see Senate Journal Page"
+chamber = "senate"
+date = "2017-10-24"
+full_action = "(Remarks see Senate Journal Page 1055), Oct. 24, 2017 [Senate]"
+pn = "1260"
+seq = 4
+
+[[actions]]
+action = "Transmitted as directed"
+chamber = "senate"
+date = "2017-10-25"
+full_action = "Transmitted as directed, Oct. 25, 2017 [Senate]"
+pn = "1260"
+seq = 5
+
+[[printers_numbers]]
+pn = "1260"
+seq = 1
+
+[[printers_numbers]]
+pn = "1091"
+seq = 2
+
+[[sponsors]]
+member_id = "langerholc"
+palegis_name = "LANGERHOLC"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "vogel"
+palegis_name = "VOGEL"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "brooks"
+palegis_name = "BROOKS"
+role = "co"
+seq = 2

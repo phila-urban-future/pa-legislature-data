@@ -1,0 +1,71 @@
+bill_id = "sb587"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20170SB0587"
+prime_sponsor = "baker"
+session_year = "2017"
+status = "Referred to LABOR AND INDUSTRY, April 7, 2017 [Senate]"
+title = "An Act providing for statutory construction of Pennsylvania wage and hour laws."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2017/sb587"
+
+[[actions]]
+action = "Referred to"
+body = "LABOR AND INDUSTRY"
+chamber = "senate"
+date = "2017-04-07"
+full_action = "Referred to LABOR AND INDUSTRY, April 7, 2017 [Senate]"
+pn = "0662"
+seq = 1
+
+[[printers_numbers]]
+pn = "0662"
+seq = 1
+
+[[sponsors]]
+member_id = "baker"
+palegis_name = "BAKER"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "martin"
+palegis_name = "MARTIN"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "gordner"
+palegis_name = "GORDNER"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "folmer"
+palegis_name = "FOLMER"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "rafferty"
+palegis_name = "RAFFERTY"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "mensch"
+palegis_name = "MENSCH"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "browne"
+palegis_name = "BROWNE"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "scavello"
+palegis_name = "SCAVELLO"
+role = "co"
+seq = 7

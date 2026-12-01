@@ -1,0 +1,71 @@
+bill_id = "sb387"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20170SB0387"
+prime_sponsor = "farnese"
+session_year = "2017"
+status = "Referred to STATE GOVERNMENT, Feb. 16, 2017 [Senate]"
+title = "An Act amending Title 62 (Procurement) of the Pennsylvania Consolidated Statutes, in source selection and contract formation, providing for limitations on political contributions by contractors."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2017/sb387"
+
+[[actions]]
+action = "Referred to"
+body = "STATE GOVERNMENT"
+chamber = "senate"
+date = "2017-02-16"
+full_action = "Referred to STATE GOVERNMENT, Feb. 16, 2017 [Senate]"
+pn = "0387"
+seq = 1
+
+[[printers_numbers]]
+pn = "0387"
+seq = 1
+
+[[sponsors]]
+member_id = "farnese"
+palegis_name = "FARNESE"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "greenleaf"
+palegis_name = "GREENLEAF"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "blake"
+palegis_name = "BLAKE"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "folmer"
+palegis_name = "FOLMER"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "yudichak"
+palegis_name = "YUDICHAK"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "costa"
+palegis_name = "COSTA"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "haywood"
+palegis_name = "HAYWOOD"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "brewster"
+palegis_name = "BREWSTER"
+role = "co"
+seq = 7

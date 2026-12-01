@@ -1,0 +1,83 @@
+bill_id = "hb2141"
+chamber = "house"
+outcome = "died"
+palegis_id = "20170HB2141"
+prime_sponsor = "roe"
+session_year = "2017"
+status = "Referred to INSURANCE, March 15, 2018 [House]"
+title = "An Act amending the act of May 17, 1921 (P.L.789, No.285), known as The Insurance Department Act of 1921, in preliminary provisions, further providing for application of act."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2017/hb2141"
+
+[[actions]]
+action = "Referred to"
+body = "INSURANCE"
+chamber = "house"
+date = "2018-03-15"
+full_action = "Referred to INSURANCE, March 15, 2018 [House]"
+pn = "3179"
+seq = 1
+
+[[printers_numbers]]
+pn = "3179"
+seq = 1
+
+[[sponsors]]
+member_id = "roe"
+palegis_name = "ROE"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "baker_h68"
+palegis_name = "BAKER"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "cutler"
+palegis_name = "CUTLER"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "millard"
+palegis_name = "MILLARD"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "zimmerman"
+palegis_name = "ZIMMERMAN"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "kauffman"
+palegis_name = "KAUFFMAN"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "hennessey"
+palegis_name = "HENNESSEY"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "keefer_h92"
+palegis_name = "KEEFER"
+role = "co"
+seq = 7
+
+[[sponsors]]
+member_id = "bernstine_h10"
+palegis_name = "BERNSTINE"
+role = "co"
+seq = 8
+
+[[sponsors]]
+member_id = "everett"
+palegis_name = "EVERETT"
+role = "co"
+seq = 9

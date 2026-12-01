@@ -1,0 +1,53 @@
+bill_id = "sr62"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20170SR0062"
+prime_sponsor = "folmer"
+session_year = "2017"
+status = "Referred to STATE GOVERNMENT, April 6, 2017 [Senate]"
+title = "A Resolution directing the Joint State Government Commission to establish an advisory committee to conduct a comprehensive study of the costs and efficiencies of the requirements under Pennsylvania's public construction laws."
+type = "Senate Resolution"
+url = "https://www.palegis.us/legislation/bills/2017/sr62"
+
+[[actions]]
+action = "Referred to"
+body = "STATE GOVERNMENT"
+chamber = "senate"
+date = "2017-04-06"
+full_action = "Referred to STATE GOVERNMENT, April 6, 2017 [Senate]"
+pn = "0657"
+seq = 1
+
+[[printers_numbers]]
+pn = "0657"
+seq = 1
+
+[[sponsors]]
+member_id = "folmer"
+palegis_name = "FOLMER"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "eichelberger"
+palegis_name = "EICHELBERGER"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "bartolotta"
+palegis_name = "BARTOLOTTA"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "white_s41"
+palegis_name = "WHITE"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "stefano"
+palegis_name = "STEFANO"
+role = "co"
+seq = 4

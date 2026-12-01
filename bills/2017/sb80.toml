@@ -1,0 +1,59 @@
+bill_id = "sb80"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20170SB0080"
+prime_sponsor = "greenleaf"
+session_year = "2017"
+status = "Referred to EDUCATION, Jan. 31, 2017 [Senate]"
+title = "An Act establishing a Statewide program to support and guide public and private schools in this Commonwealth in the establishment of extended school day child-care programs for school-age children; defining eligibility; and providing for the powers and duties of the Department of Human Services."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2017/sb80"
+
+[[actions]]
+action = "Referred to"
+body = "EDUCATION"
+chamber = "senate"
+date = "2017-01-31"
+full_action = "Referred to EDUCATION, Jan. 31, 2017 [Senate]"
+pn = "0260"
+seq = 1
+
+[[printers_numbers]]
+pn = "0260"
+seq = 1
+
+[[sponsors]]
+member_id = "greenleaf"
+palegis_name = "GREENLEAF"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "haywood"
+palegis_name = "HAYWOOD"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "schwank"
+palegis_name = "SCHWANK"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "brewster"
+palegis_name = "BREWSTER"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "williams_anthony"
+palegis_name = "WILLIAMS"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "browne"
+palegis_name = "BROWNE"
+role = "co"
+seq = 5

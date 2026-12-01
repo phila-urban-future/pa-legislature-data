@@ -1,0 +1,53 @@
+bill_id = "hb768"
+chamber = "house"
+outcome = "died"
+palegis_id = "20170HB0768"
+prime_sponsor = "murt"
+session_year = "2017"
+status = "Referred to LOCAL GOVERNMENT, March 9, 2017 [House]"
+title = "An Act amending the act of May 29, 1956 (1955 P.L.1804, No.600), referred to as the Municipal Police Pension Law, providing for part-time service credit."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2017/hb768"
+
+[[actions]]
+action = "Referred to"
+body = "LOCAL GOVERNMENT"
+chamber = "house"
+date = "2017-03-09"
+full_action = "Referred to LOCAL GOVERNMENT, March 9, 2017 [House]"
+pn = "0845"
+seq = 1
+
+[[printers_numbers]]
+pn = "0845"
+seq = 1
+
+[[sponsors]]
+member_id = "murt"
+palegis_name = "MURT"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "costa_h21"
+palegis_name = "D. COSTA"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "driscoll"
+palegis_name = "DRISCOLL"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "rozzi"
+palegis_name = "ROZZI"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "cox"
+palegis_name = "COX"
+role = "co"
+seq = 4

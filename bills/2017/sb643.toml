@@ -1,0 +1,41 @@
+bill_id = "sb643"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20170SB0643"
+prime_sponsor = "rafferty"
+session_year = "2017"
+status = "Referred to JUDICIARY, April 20, 2017 [Senate]"
+title = "An Act amending Title 42 (Judiciary and Judicial Procedure) of the Pennsylvania Consolidated Statutes, in limitation of time, further providing for infancy, insanity or imprisonment."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2017/sb643"
+
+[[actions]]
+action = "Referred to"
+body = "JUDICIARY"
+chamber = "senate"
+date = "2017-04-20"
+full_action = "Referred to JUDICIARY, April 20, 2017 [Senate]"
+pn = "0731"
+seq = 1
+
+[[printers_numbers]]
+pn = "0731"
+seq = 1
+
+[[sponsors]]
+member_id = "rafferty"
+palegis_name = "RAFFERTY"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "fontana"
+palegis_name = "FONTANA"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "brewster"
+palegis_name = "BREWSTER"
+role = "co"
+seq = 2

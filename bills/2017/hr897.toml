@@ -1,0 +1,51 @@
+bill_id = "hr897"
+chamber = "house"
+outcome = "passed"
+palegis_id = "20170HR0897"
+prime_sponsor = "lawrence"
+session_year = "2017"
+status = "(Remarks see House Journal Page 625), May 2, 2018 [House]"
+title = 'A Resolution designating May 4, 2018, as "Octoraro Hotel and Tavern Day" in Pennsylvania.'
+type = "House Resolution"
+url = "https://www.palegis.us/legislation/bills/2017/hr897"
+
+[[actions]]
+action = "INTRODUCED AS NONCONTROVERSIAL RESOLUTION UNDER RULE 35"
+chamber = "house"
+date = "2018-05-01"
+full_action = "INTRODUCED AS NONCONTROVERSIAL RESOLUTION UNDER RULE 35, May 1, 2018 [House]"
+pn = "3475"
+seq = 1
+
+[[actions]]
+action = "Adopted"
+chamber = "house"
+date = "2018-05-02"
+full_action = "Adopted, May 2, 2018 (191-0) [House]"
+pn = "3475"
+seq = 2
+tally = "191-0"
+
+[[actions]]
+action = "(Remarks see House Journal Page"
+chamber = "house"
+date = "2018-05-02"
+full_action = "(Remarks see House Journal Page 625), May 2, 2018 [House]"
+pn = "3475"
+seq = 3
+
+[[printers_numbers]]
+pn = "3475"
+seq = 1
+
+[[sponsors]]
+member_id = "lawrence"
+palegis_name = "LAWRENCE"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "cutler"
+palegis_name = "CUTLER"
+role = "co"
+seq = 1

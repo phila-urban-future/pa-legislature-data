@@ -1,0 +1,29 @@
+bill_id = "hr1180"
+chamber = "house"
+outcome = "died"
+palegis_id = "20170HR1180"
+prime_sponsor = "roae"
+session_year = "2017"
+status = "Referred to RULES, Nov. 2, 2018 [House]"
+title = "A Resolution amending the Rules of the House of Representatives, further providing for members and employees' expenses."
+type = "House Resolution"
+url = "https://www.palegis.us/legislation/bills/2017/hr1180"
+
+[[actions]]
+action = "Referred to"
+body = "RULES"
+chamber = "house"
+date = "2018-11-02"
+full_action = "Referred to RULES, Nov. 2, 2018 [House]"
+pn = "4318"
+seq = 1
+
+[[printers_numbers]]
+pn = "4318"
+seq = 1
+
+[[sponsors]]
+member_id = "roae"
+palegis_name = "ROAE"
+role = "prime"
+seq = 0

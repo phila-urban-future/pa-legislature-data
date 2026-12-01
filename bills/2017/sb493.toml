@@ -1,0 +1,65 @@
+bill_id = "sb493"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20170SB0493"
+prime_sponsor = "eichelberger"
+session_year = "2017"
+status = "Referred to LOCAL GOVERNMENT, March 10, 2017 [Senate]"
+title = "An Act amending the act of December 20, 1967 (P.L.869, No.385), known as the Public Works Contractors' Bond Law of 1967, further providing for duty of prime contractor to provide financial security in certain contracts involving public works and public improvements."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2017/sb493"
+
+[[actions]]
+action = "Referred to"
+body = "LOCAL GOVERNMENT"
+chamber = "senate"
+date = "2017-03-10"
+full_action = "Referred to LOCAL GOVERNMENT, March 10, 2017 [Senate]"
+pn = "0493"
+seq = 1
+
+[[printers_numbers]]
+pn = "0493"
+seq = 1
+
+[[sponsors]]
+member_id = "eichelberger"
+palegis_name = "EICHELBERGER"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "folmer"
+palegis_name = "FOLMER"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "blake"
+palegis_name = "BLAKE"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "boscola"
+palegis_name = "BOSCOLA"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "costa"
+palegis_name = "COSTA"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "browne"
+palegis_name = "BROWNE"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "vulakovich"
+palegis_name = "VULAKOVICH"
+role = "co"
+seq = 6

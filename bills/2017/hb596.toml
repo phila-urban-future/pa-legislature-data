@@ -1,0 +1,53 @@
+bill_id = "hb596"
+chamber = "house"
+outcome = "died"
+palegis_id = "20170HB0596"
+prime_sponsor = "harper"
+session_year = "2017"
+status = "Referred to ENVIRONMENTAL RESOURCES AND ENERGY, Feb. 23, 2017 [House]"
+title = "An Act amending Title 27 (Environmental Resources) of the Pennsylvania Consolidated Statutes, in conservation and natural resources, providing for water well construction standards."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2017/hb596"
+
+[[actions]]
+action = "Referred to"
+body = "ENVIRONMENTAL RESOURCES AND ENERGY"
+chamber = "house"
+date = "2017-02-23"
+full_action = "Referred to ENVIRONMENTAL RESOURCES AND ENERGY, Feb. 23, 2017 [House]"
+pn = "0628"
+seq = 1
+
+[[printers_numbers]]
+pn = "0628"
+seq = 1
+
+[[sponsors]]
+member_id = "harper"
+palegis_name = "HARPER"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "murt"
+palegis_name = "MURT"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "marshall"
+palegis_name = "MARSHALL"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "schweyer_h22"
+palegis_name = "SCHWEYER"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "stephens"
+palegis_name = "STEPHENS"
+role = "co"
+seq = 4

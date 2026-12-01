@@ -1,0 +1,37 @@
+bill_id = "hr1133"
+chamber = "house"
+outcome = "passed"
+palegis_id = "20170HR1133"
+prime_sponsor = "harris_jordan"
+session_year = "2017"
+status = "Adopted, Oct. 9, 2018 (191-0) [House]"
+title = 'A Resolution designating October 9, 2018, as "Charles W. Bowser Day" in Pennsylvania.'
+type = "House Resolution"
+url = "https://www.palegis.us/legislation/bills/2017/hr1133"
+
+[[actions]]
+action = "INTRODUCED AS NONCONTROVERSIAL RESOLUTION UNDER RULE 35"
+chamber = "house"
+date = "2018-10-09"
+full_action = "INTRODUCED AS NONCONTROVERSIAL RESOLUTION UNDER RULE 35, Oct. 9, 2018 [House]"
+pn = "4178"
+seq = 1
+
+[[actions]]
+action = "Adopted"
+chamber = "house"
+date = "2018-10-09"
+full_action = "Adopted, Oct. 9, 2018 (191-0) [House]"
+pn = "4178"
+seq = 2
+tally = "191-0"
+
+[[printers_numbers]]
+pn = "4178"
+seq = 1
+
+[[sponsors]]
+member_id = "harris_jordan"
+palegis_name = "J. HARRIS"
+role = "prime"
+seq = 0

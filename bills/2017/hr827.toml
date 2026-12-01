@@ -1,0 +1,45 @@
+bill_id = "hr827"
+chamber = "house"
+outcome = "passed"
+palegis_id = "20170HR0827"
+prime_sponsor = "markosek"
+session_year = "2017"
+status = "(Remarks see House Journal Page 486-487), April 30, 2018 [House]"
+title = "A Resolution congratulating the Notre Dame women's basketball team on winning the 2018 NCAA Division I women's basketball title."
+type = "House Resolution"
+url = "https://www.palegis.us/legislation/bills/2017/hr827"
+
+[[actions]]
+action = "INTRODUCED AS NONCONTROVERSIAL RESOLUTION UNDER RULE 35"
+chamber = "house"
+date = "2018-04-16"
+full_action = "INTRODUCED AS NONCONTROVERSIAL RESOLUTION UNDER RULE 35, April 16, 2018 [House]"
+pn = "3336"
+seq = 1
+
+[[actions]]
+action = "Adopted"
+chamber = "house"
+date = "2018-04-30"
+full_action = "Adopted, April 30, 2018 (193-0) [House]"
+pn = "3336"
+seq = 2
+tally = "193-0"
+
+[[actions]]
+action = "(Remarks see House Journal Page"
+chamber = "house"
+date = "2018-04-30"
+full_action = "(Remarks see House Journal Page 486-487), April 30, 2018 [House]"
+pn = "3336"
+seq = 3
+
+[[printers_numbers]]
+pn = "3336"
+seq = 1
+
+[[sponsors]]
+member_id = "markosek"
+palegis_name = "MARKOSEK"
+role = "prime"
+seq = 0

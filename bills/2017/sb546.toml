@@ -1,0 +1,53 @@
+bill_id = "sb546"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20170SB0546"
+prime_sponsor = "mcilhinney"
+session_year = "2017"
+status = "Referred to EDUCATION, March 24, 2017 [Senate]"
+title = "An Act amending the act of March 10, 1949 (P.L.30, No.14), known as the Public School Code of 1949, in terms and courses of study, providing for film approval by parent or guardian and imposing a penalty."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2017/sb546"
+
+[[actions]]
+action = "Referred to"
+body = "EDUCATION"
+chamber = "senate"
+date = "2017-03-24"
+full_action = "Referred to EDUCATION, March 24, 2017 [Senate]"
+pn = "0584"
+seq = 1
+
+[[printers_numbers]]
+pn = "0584"
+seq = 1
+
+[[sponsors]]
+member_id = "mcilhinney"
+palegis_name = "McILHINNEY"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "rafferty"
+palegis_name = "RAFFERTY"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "mensch"
+palegis_name = "MENSCH"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "disanto"
+palegis_name = "DiSANTO"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "browne"
+palegis_name = "BROWNE"
+role = "co"
+seq = 4

@@ -1,0 +1,59 @@
+bill_id = "hb1059"
+chamber = "house"
+outcome = "died"
+palegis_id = "20170HB1059"
+prime_sponsor = "sturla"
+session_year = "2017"
+status = "Referred to LOCAL GOVERNMENT, April 12, 2017 [House]"
+title = "An Act authorizing counties to impose sales, use and occupancy taxes; providing for the levying, assessment and collection of taxes and for the powers and duties of the Department of Community and Economic Development, the Department of Revenue and the State Treasurer; and establishing the County Sales, Use and Occupancy Tax Fund."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2017/hb1059"
+
+[[actions]]
+action = "Referred to"
+body = "LOCAL GOVERNMENT"
+chamber = "house"
+date = "2017-04-12"
+full_action = "Referred to LOCAL GOVERNMENT, April 12, 2017 [House]"
+pn = "1352"
+seq = 1
+
+[[printers_numbers]]
+pn = "1352"
+seq = 1
+
+[[sponsors]]
+member_id = "sturla"
+palegis_name = "STURLA"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "mcneill"
+palegis_name = "McNEILL"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "neilson"
+palegis_name = "NEILSON"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "thomas"
+palegis_name = "THOMAS"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "donatucci"
+palegis_name = "DONATUCCI"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "madden"
+palegis_name = "MADDEN"
+role = "co"
+seq = 5

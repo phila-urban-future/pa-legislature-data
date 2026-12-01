@@ -1,0 +1,47 @@
+bill_id = "hb2056"
+chamber = "house"
+outcome = "died"
+palegis_id = "20170HB2056"
+prime_sponsor = "boback"
+session_year = "2017"
+status = "Referred to JUDICIARY, Feb. 5, 2018 [House]"
+title = "An Act amending Title 42 (Judiciary and Judicial Procedure) of the Pennsylvania Consolidated Statutes, in particular rights and immunities, further providing for volunteer-in-public-service negligence standard."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2017/hb2056"
+
+[[actions]]
+action = "Referred to"
+body = "JUDICIARY"
+chamber = "house"
+date = "2018-02-05"
+full_action = "Referred to JUDICIARY, Feb. 5, 2018 [House]"
+pn = "2987"
+seq = 1
+
+[[printers_numbers]]
+pn = "2987"
+seq = 1
+
+[[sponsors]]
+member_id = "boback"
+palegis_name = "BOBACK"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "millard"
+palegis_name = "MILLARD"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "gillen"
+palegis_name = "GILLEN"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "rozzi"
+palegis_name = "ROZZI"
+role = "co"
+seq = 3

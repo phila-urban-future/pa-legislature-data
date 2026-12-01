@@ -1,0 +1,59 @@
+bill_id = "sb783"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20170SB0783"
+prime_sponsor = "ward_kim"
+session_year = "2017"
+status = "Referred to TRANSPORTATION, June 19, 2017 [Senate]"
+title = "An Act amending Title 75 (Vehicles) of the Pennsylvania Consolidated Statutes, in licensing of drivers, further providing for reports on mental and physical disabilities or disorders and for determination of incompetency."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2017/sb783"
+
+[[actions]]
+action = "Referred to"
+body = "TRANSPORTATION"
+chamber = "senate"
+date = "2017-06-19"
+full_action = "Referred to TRANSPORTATION, June 19, 2017 [Senate]"
+pn = "0979"
+seq = 1
+
+[[printers_numbers]]
+pn = "0979"
+seq = 1
+
+[[sponsors]]
+member_id = "ward_kim"
+palegis_name = "WARD"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "martin"
+palegis_name = "MARTIN"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "bartolotta"
+palegis_name = "BARTOLOTTA"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "mensch"
+palegis_name = "MENSCH"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "browne"
+palegis_name = "BROWNE"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "tartaglione"
+palegis_name = "TARTAGLIONE"
+role = "co"
+seq = 5

@@ -1,0 +1,123 @@
+bill_id = "sb622"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20170SB0622"
+prime_sponsor = "rafferty"
+session_year = "2017"
+status = "Re-referred to APPROPRIATIONS, June 21, 2017 [Senate]"
+title = "An Act amending the act of April 9, 1929 (P.L.177, No.175), known as The Administrative Code of 1929, in powers and duties in general, providing for contact information."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2017/sb622"
+
+[[actions]]
+action = "Referred to"
+body = "STATE GOVERNMENT"
+chamber = "senate"
+date = "2017-04-13"
+full_action = "Referred to STATE GOVERNMENT, April 13, 2017 [Senate]"
+pn = "0696"
+seq = 1
+
+[[actions]]
+action = "Reported as committed"
+body = "STATE GOVERNMENT"
+chamber = "senate"
+date = "2017-06-19"
+full_action = "Reported as committed, June 19, 2017 [Senate]"
+pn = "0696"
+seq = 2
+
+[[actions]]
+action = "First consideration"
+chamber = "senate"
+date = "2017-06-19"
+full_action = "First consideration, June 19, 2017 [Senate]"
+pn = "0696"
+seq = 3
+
+[[actions]]
+action = "Second consideration"
+chamber = "senate"
+date = "2017-06-21"
+full_action = "Second consideration, June 21, 2017 [Senate]"
+pn = "0696"
+seq = 4
+
+[[actions]]
+action = "Re-referred to"
+body = "APPROPRIATIONS"
+chamber = "senate"
+date = "2017-06-21"
+full_action = "Re-referred to APPROPRIATIONS, June 21, 2017 [Senate]"
+pn = "0696"
+seq = 5
+
+[[printers_numbers]]
+pn = "0696"
+seq = 1
+
+[[sponsors]]
+member_id = "rafferty"
+palegis_name = "RAFFERTY"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "martin"
+palegis_name = "MARTIN"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "fontana"
+palegis_name = "FONTANA"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "brewster"
+palegis_name = "BREWSTER"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "costa"
+palegis_name = "COSTA"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "folmer"
+palegis_name = "FOLMER"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "vogel"
+palegis_name = "VOGEL"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "vulakovich"
+palegis_name = "VULAKOVICH"
+role = "co"
+seq = 7
+
+[[sponsors]]
+member_id = "scarnati"
+palegis_name = "SCARNATI"
+role = "co"
+seq = 8
+
+[[sponsors]]
+member_id = "schwank"
+palegis_name = "SCHWANK"
+role = "co"
+seq = 9
+
+[[sponsors]]
+member_id = "stefano"
+palegis_name = "STEFANO"
+role = "co"
+seq = 10

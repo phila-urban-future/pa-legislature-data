@@ -1,0 +1,45 @@
+bill_id = "hr74"
+chamber = "house"
+outcome = "passed"
+palegis_id = "20170HR0074"
+prime_sponsor = "tobash"
+session_year = "2017"
+status = "(Remarks see House Journal Page 207-208), March 13, 2017 [House]"
+title = "A Resolution recognizing the 40th anniversary of the Porter Tunnel Mine Disaster on March 1, 2017."
+type = "House Resolution"
+url = "https://www.palegis.us/legislation/bills/2017/hr74"
+
+[[actions]]
+action = "INTRODUCED AS NONCONTROVERSIAL RESOLUTION UNDER RULE 35"
+chamber = "house"
+date = "2017-02-08"
+full_action = "INTRODUCED AS NONCONTROVERSIAL RESOLUTION UNDER RULE 35, Feb. 8, 2017 [House]"
+pn = "0402"
+seq = 1
+
+[[actions]]
+action = "Adopted"
+chamber = "house"
+date = "2017-03-13"
+full_action = "Adopted, March 13, 2017 (194-0) [House]"
+pn = "0402"
+seq = 2
+tally = "194-0"
+
+[[actions]]
+action = "(Remarks see House Journal Page"
+chamber = "house"
+date = "2017-03-13"
+full_action = "(Remarks see House Journal Page 207-208), March 13, 2017 [House]"
+pn = "0402"
+seq = 3
+
+[[printers_numbers]]
+pn = "0402"
+seq = 1
+
+[[sponsors]]
+member_id = "tobash"
+palegis_name = "TOBASH"
+role = "prime"
+seq = 0

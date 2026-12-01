@@ -1,0 +1,47 @@
+bill_id = "hb2446"
+chamber = "house"
+outcome = "died"
+palegis_id = "20170HB2446"
+prime_sponsor = "stephens"
+session_year = "2017"
+status = "Referred to COMMERCE, May 30, 2018 [House]"
+title = "An Act defining the employment relationship between franchisors and franchisees."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2017/hb2446"
+
+[[actions]]
+action = "Referred to"
+body = "COMMERCE"
+chamber = "house"
+date = "2018-05-30"
+full_action = "Referred to COMMERCE, May 30, 2018 [House]"
+pn = "3582"
+seq = 1
+
+[[printers_numbers]]
+pn = "3582"
+seq = 1
+
+[[sponsors]]
+member_id = "stephens"
+palegis_name = "STEPHENS"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "millard"
+palegis_name = "MILLARD"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "godshall"
+palegis_name = "GODSHALL"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "topper"
+palegis_name = "TOPPER"
+role = "co"
+seq = 3

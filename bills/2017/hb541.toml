@@ -1,0 +1,53 @@
+bill_id = "hb541"
+chamber = "house"
+outcome = "died"
+palegis_id = "20170HB0541"
+prime_sponsor = "thomas"
+session_year = "2017"
+status = "Referred to JUDICIARY, Feb. 17, 2017 [House]"
+title = "An Act amending Title 42 (Judiciary and Judicial Procedure) of the Pennsylvania Consolidated Statutes, in general provisions, further providing for definitions; in community and municipal courts, further providing for Philadelphia Municipal Court; and, in traffic courts, further providing for jurisdiction and venue and repealing provisions regarding Traffic Court of Philadelphia."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2017/hb541"
+
+[[actions]]
+action = "Referred to"
+body = "JUDICIARY"
+chamber = "house"
+date = "2017-02-17"
+full_action = "Referred to JUDICIARY, Feb. 17, 2017 [House]"
+pn = "0567"
+seq = 1
+
+[[printers_numbers]]
+pn = "0567"
+seq = 1
+
+[[sponsors]]
+member_id = "thomas"
+palegis_name = "THOMAS"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "kinsey"
+palegis_name = "KINSEY"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "fitzgerald"
+palegis_name = "FITZGERALD"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "brown_h190"
+palegis_name = "V. BROWN"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "pashinski"
+palegis_name = "PASHINSKI"
+role = "co"
+seq = 4

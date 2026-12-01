@@ -1,0 +1,59 @@
+bill_id = "hb1173"
+chamber = "house"
+outcome = "died"
+palegis_id = "20170HB1173"
+prime_sponsor = "caltagirone"
+session_year = "2017"
+status = "Referred to STATE GOVERNMENT, April 12, 2017 [House]"
+title = "An Act amending Title 62 (Procurement) of the Pennsylvania Consolidated Statutes, in procurement organization, further providing for powers and duties of Department of General Services."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2017/hb1173"
+
+[[actions]]
+action = "Referred to"
+body = "STATE GOVERNMENT"
+chamber = "house"
+date = "2017-04-12"
+full_action = "Referred to STATE GOVERNMENT, April 12, 2017 [House]"
+pn = "1396"
+seq = 1
+
+[[printers_numbers]]
+pn = "1396"
+seq = 1
+
+[[sponsors]]
+member_id = "caltagirone"
+palegis_name = "CALTAGIRONE"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "deluca"
+palegis_name = "DeLUCA"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "rozzi"
+palegis_name = "ROZZI"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "burns"
+palegis_name = "BURNS"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "conklin"
+palegis_name = "CONKLIN"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "gillen"
+palegis_name = "GILLEN"
+role = "co"
+seq = 5

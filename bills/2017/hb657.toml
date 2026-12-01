@@ -1,0 +1,53 @@
+bill_id = "hb657"
+chamber = "house"
+outcome = "died"
+palegis_id = "20170HB0657"
+prime_sponsor = "cruz"
+session_year = "2017"
+status = "Referred to JUDICIARY, Feb. 28, 2017 [House]"
+title = "An Act amending Title 18 (Crimes and Offenses) of the Pennsylvania Consolidated Statutes, in firearms and other dangerous articles, providing for firearm rental at shooting ranges."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2017/hb657"
+
+[[actions]]
+action = "Referred to"
+body = "JUDICIARY"
+chamber = "house"
+date = "2017-02-28"
+full_action = "Referred to JUDICIARY, Feb. 28, 2017 [House]"
+pn = "0696"
+seq = 1
+
+[[printers_numbers]]
+pn = "0696"
+seq = 1
+
+[[sponsors]]
+member_id = "cruz"
+palegis_name = "CRUZ"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "fitzgerald"
+palegis_name = "FITZGERALD"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "madden"
+palegis_name = "MADDEN"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "daley"
+palegis_name = "DALEY"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "thomas"
+palegis_name = "THOMAS"
+role = "co"
+seq = 4

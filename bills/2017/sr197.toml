@@ -1,0 +1,36 @@
+bill_id = "sr197"
+chamber = "senate"
+outcome = "passed"
+palegis_id = "20170SR0197"
+prime_sponsor = "hughes"
+session_year = "2017"
+status = "(Remarks see Senate Journal Page 958), Sept. 20, 2017 [Senate]"
+title = 'A Resolution recognizing September 26, 2017, as "National Voter Registration Day" in Pennsylvania and encouraging Pennsylvanians to register and vote.'
+type = "Senate Resolution"
+url = "https://www.palegis.us/legislation/bills/2017/sr197"
+
+[[actions]]
+action = "Introduced and adopted"
+chamber = "senate"
+date = "2017-09-20"
+full_action = "Introduced and adopted, Sept. 20, 2017 [Senate]"
+pn = "1183"
+seq = 1
+
+[[actions]]
+action = "(Remarks see Senate Journal Page"
+chamber = "senate"
+date = "2017-09-20"
+full_action = "(Remarks see Senate Journal Page 958), Sept. 20, 2017 [Senate]"
+pn = "1183"
+seq = 2
+
+[[printers_numbers]]
+pn = "1183"
+seq = 1
+
+[[sponsors]]
+member_id = "hughes"
+palegis_name = "HUGHES"
+role = "prime"
+seq = 0

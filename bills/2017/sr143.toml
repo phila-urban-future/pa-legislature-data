@@ -1,0 +1,72 @@
+bill_id = "sr143"
+chamber = "senate"
+outcome = "passed"
+palegis_id = "20170SR0143"
+prime_sponsor = "street"
+session_year = "2017"
+status = "(Remarks see Senate Journal Page 659), June 14, 2017 [Senate]"
+title = 'A Resolution observing June 25, 2017, as "Eid al-Fitr Day" in Pennsylvania.'
+type = "Senate Resolution"
+url = "https://www.palegis.us/legislation/bills/2017/sr143"
+
+[[actions]]
+action = "Introduced and adopted"
+chamber = "senate"
+date = "2017-06-14"
+full_action = "Introduced and adopted, June 14, 2017 [Senate]"
+pn = "0961"
+seq = 1
+
+[[actions]]
+action = "(Remarks see Senate Journal Page"
+chamber = "senate"
+date = "2017-06-14"
+full_action = "(Remarks see Senate Journal Page 659), June 14, 2017 [Senate]"
+pn = "0961"
+seq = 2
+
+[[printers_numbers]]
+pn = "0961"
+seq = 1
+
+[[sponsors]]
+member_id = "street"
+palegis_name = "STREET"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "dinniman"
+palegis_name = "DINNIMAN"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "fontana"
+palegis_name = "FONTANA"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "schwank"
+palegis_name = "SCHWANK"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "costa"
+palegis_name = "COSTA"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "hughes"
+palegis_name = "HUGHES"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "tartaglione"
+palegis_name = "TARTAGLIONE"
+role = "co"
+seq = 6

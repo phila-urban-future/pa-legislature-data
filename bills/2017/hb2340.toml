@@ -1,0 +1,17 @@
+actions = []
+bill_id = "hb2340"
+chamber = "house"
+outcome = "died"
+palegis_id = "20170HB2340"
+prime_sponsor = "freeman"
+printers_numbers = []
+session_year = "2017"
+title = "A Joint Resolution proposing an amendment to the Constitution of the Commonwealth of Pennsylvania, providing for audit of accounts of the General Assembly."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2017/hb2340"
+
+[[sponsors]]
+member_id = "freeman"
+palegis_name = "FREEMAN"
+role = "prime"
+seq = 0

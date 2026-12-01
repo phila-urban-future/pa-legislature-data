@@ -1,0 +1,66 @@
+bill_id = "sb610"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20170SB0610"
+prime_sponsor = "killion_s9"
+session_year = "2017"
+status = "Laid on the table (Pursuant to Senate Rule 9), July 9, 2017 [Senate]"
+title = "An Act designating quartz as the official State mineral of the Commonwealth of Pennsylvania."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2017/sb610"
+
+[[actions]]
+action = "Referred to"
+body = "STATE GOVERNMENT"
+chamber = "senate"
+date = "2017-04-13"
+full_action = "Referred to STATE GOVERNMENT, April 13, 2017 [Senate]"
+pn = "0686"
+seq = 1
+
+[[actions]]
+action = "Reported as committed"
+body = "STATE GOVERNMENT"
+chamber = "senate"
+date = "2017-06-14"
+full_action = "Reported as committed, June 14, 2017 [Senate]"
+pn = "0686"
+seq = 2
+
+[[actions]]
+action = "First consideration"
+chamber = "senate"
+date = "2017-06-14"
+full_action = "First consideration, June 14, 2017 [Senate]"
+pn = "0686"
+seq = 3
+
+[[actions]]
+action = "Laid on the table (Pursuant to Senate Rule 9)"
+chamber = "senate"
+date = "2017-07-09"
+full_action = "Laid on the table (Pursuant to Senate Rule 9), July 9, 2017 [Senate]"
+pn = "0686"
+seq = 4
+
+[[printers_numbers]]
+pn = "0686"
+seq = 1
+
+[[sponsors]]
+member_id = "killion_s9"
+palegis_name = "KILLION"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "dinniman"
+palegis_name = "DINNIMAN"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "mcgarrigle"
+palegis_name = "McGARRIGLE"
+role = "co"
+seq = 2

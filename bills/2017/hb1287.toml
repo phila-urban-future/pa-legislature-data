@@ -1,0 +1,200 @@
+act_number = 47
+bill_id = "hb1287"
+chamber = "house"
+outcome = "passed"
+palegis_id = "20170HB1287"
+prime_sponsor = "culver_schlegel"
+session_year = "2017"
+status = "Act No. 47"
+title = "An Act authorizing the Department of General Services, with the approval of the Pennsylvania Historical and Museum Commission and the Governor, to grant and convey to the Warrior Run-Fort Freeland Heritage Society certain lands situate in Delaware Township, Northumberland County."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2017/hb1287"
+
+[[actions]]
+action = "Referred to"
+body = "STATE GOVERNMENT"
+chamber = "house"
+date = "2017-04-25"
+full_action = "Referred to STATE GOVERNMENT, April 25, 2017 [House]"
+pn = "1562"
+seq = 1
+
+[[actions]]
+action = "Reported as committed"
+body = "STATE GOVERNMENT"
+chamber = "house"
+date = "2017-05-23"
+full_action = "Reported as committed, May 23, 2017 [House]"
+pn = "1562"
+seq = 2
+
+[[actions]]
+action = "First consideration"
+chamber = "house"
+date = "2017-05-23"
+full_action = "First consideration, May 23, 2017 [House]"
+pn = "1562"
+seq = 3
+
+[[actions]]
+action = "Laid on the table"
+chamber = "house"
+date = "2017-05-23"
+full_action = "Laid on the table, May 23, 2017 [House]"
+pn = "1562"
+seq = 4
+
+[[actions]]
+action = "Removed from table"
+chamber = "house"
+date = "2017-06-05"
+full_action = "Removed from table, June 5, 2017 [House]"
+pn = "1562"
+seq = 5
+
+[[actions]]
+action = "Second consideration"
+chamber = "house"
+date = "2017-06-06"
+full_action = "Second consideration, June 6, 2017 [House]"
+pn = "1562"
+seq = 6
+
+[[actions]]
+action = "Re-committed to"
+body = "APPROPRIATIONS"
+chamber = "house"
+date = "2017-06-06"
+full_action = "Re-committed to APPROPRIATIONS, June 6, 2017 [House]"
+pn = "1562"
+seq = 7
+
+[[actions]]
+action = "Re-reported as committed"
+body = "APPROPRIATIONS"
+chamber = "house"
+date = "2017-06-07"
+full_action = "Re-reported as committed, June 7, 2017 [House]"
+pn = "1562"
+seq = 8
+
+[[actions]]
+action = "Third consideration and final passage"
+chamber = "house"
+date = "2017-06-07"
+full_action = "Third consideration and final passage, June 7, 2017 (194-0) [House]"
+pn = "1562"
+seq = 9
+tally = "194-0"
+
+[[actions]]
+action = "In the Senate"
+chamber = "senate"
+full_action = "In the Senate [Senate]"
+pn = "1562"
+seq = 10
+
+[[actions]]
+action = "Referred to"
+body = "STATE GOVERNMENT"
+chamber = "senate"
+date = "2017-06-12"
+full_action = "Referred to STATE GOVERNMENT, June 12, 2017 [Senate]"
+pn = "1562"
+seq = 11
+
+[[actions]]
+action = "Reported as committed"
+body = "STATE GOVERNMENT"
+chamber = "senate"
+date = "2017-09-19"
+full_action = "Reported as committed, Sept. 19, 2017 [Senate]"
+pn = "1562"
+seq = 12
+
+[[actions]]
+action = "First consideration"
+chamber = "senate"
+date = "2017-09-19"
+full_action = "First consideration, Sept. 19, 2017 [Senate]"
+pn = "1562"
+seq = 13
+
+[[actions]]
+action = "Second consideration"
+chamber = "senate"
+date = "2017-10-02"
+full_action = "Second consideration, Oct. 2, 2017 [Senate]"
+pn = "1562"
+seq = 14
+
+[[actions]]
+action = "Third consideration and final passage"
+chamber = "senate"
+date = "2017-10-18"
+full_action = "Third consideration and final passage, Oct. 18, 2017 (49-0) [Senate]"
+pn = "1562"
+seq = 15
+tally = "49-0"
+
+[[actions]]
+action = "Signed in House"
+chamber = "house"
+date = "2017-10-18"
+full_action = "Signed in House, Oct. 18, 2017 [House]"
+pn = "1562"
+seq = 16
+
+[[actions]]
+action = "Signed in Senate"
+chamber = "senate"
+date = "2017-10-23"
+full_action = "Signed in Senate, Oct. 23, 2017 [Senate]"
+pn = "1562"
+seq = 17
+
+[[actions]]
+action = "Presented to the Governor"
+chamber = "governor"
+date = "2017-10-24"
+full_action = "Presented to the Governor, Oct. 24, 2017"
+pn = "1562"
+seq = 18
+
+[[actions]]
+action = "Approved by the Governor"
+chamber = "governor"
+date = "2017-10-30"
+full_action = "Approved by the Governor, Oct. 30, 2017"
+pn = "1562"
+seq = 19
+
+[[actions]]
+action = "Act No."
+chamber = "governor"
+date = "2017-10-30"
+full_action = "Act No. 47"
+pn = "1562"
+seq = 20
+
+[[printers_numbers]]
+pn = "1562"
+seq = 1
+
+[[sponsors]]
+member_id = "culver_schlegel"
+palegis_name = "SCHLEGEL CULVER"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "barbin"
+palegis_name = "BARBIN"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "miccarelli"
+palegis_name = "MICCARELLI"
+role = "co"
+seq = 2

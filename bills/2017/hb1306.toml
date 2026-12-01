@@ -1,0 +1,53 @@
+bill_id = "hb1306"
+chamber = "house"
+outcome = "died"
+palegis_id = "20170HB1306"
+prime_sponsor = "harkins"
+session_year = "2017"
+status = "Referred to ENVIRONMENTAL RESOURCES AND ENERGY, May 1, 2017 [House]"
+title = "An Act amending the act of July 10, 2008 (P.L.1009, No.78), known as the Biofuel Development and In-State Production Incentive Act, further providing for definitions; providing for biodiesel content in heating oil fuel sold; and further providing for blending, registration and other requirements, for department authority and responsibility and for infrastructure reports."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2017/hb1306"
+
+[[actions]]
+action = "Referred to"
+body = "ENVIRONMENTAL RESOURCES AND ENERGY"
+chamber = "house"
+date = "2017-05-01"
+full_action = "Referred to ENVIRONMENTAL RESOURCES AND ENERGY, May 1, 2017 [House]"
+pn = "1613"
+seq = 1
+
+[[printers_numbers]]
+pn = "1613"
+seq = 1
+
+[[sponsors]]
+member_id = "harkins"
+palegis_name = "HARKINS"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "mcneill"
+palegis_name = "McNEILL"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "conklin"
+palegis_name = "CONKLIN"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "costa_h21"
+palegis_name = "D. COSTA"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "pashinski"
+palegis_name = "PASHINSKI"
+role = "co"
+seq = 4

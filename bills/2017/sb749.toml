@@ -1,0 +1,59 @@
+bill_id = "sb749"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20170SB0749"
+prime_sponsor = "killion_s9"
+session_year = "2017"
+status = "Referred to JUDICIARY, June 8, 2017 [Senate]"
+title = "An Act amending Title 18 (Crimes and Offenses) of the Pennsylvania Consolidated Statutes, in assault, further providing for the offense of ethnic intimidation."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2017/sb749"
+
+[[actions]]
+action = "Referred to"
+body = "JUDICIARY"
+chamber = "senate"
+date = "2017-06-08"
+full_action = "Referred to JUDICIARY, June 8, 2017 [Senate]"
+pn = "0926"
+seq = 1
+
+[[printers_numbers]]
+pn = "0926"
+seq = 1
+
+[[sponsors]]
+member_id = "killion_s9"
+palegis_name = "KILLION"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "mcgarrigle"
+palegis_name = "McGARRIGLE"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "dinniman"
+palegis_name = "DINNIMAN"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "folmer"
+palegis_name = "FOLMER"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "browne"
+palegis_name = "BROWNE"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "rafferty"
+palegis_name = "RAFFERTY"
+role = "co"
+seq = 5

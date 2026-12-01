@@ -1,0 +1,82 @@
+bill_id = "hb1781"
+chamber = "house"
+outcome = "died"
+palegis_id = "20170HB1781"
+prime_sponsor = "keller_h85"
+session_year = "2017"
+status = "Laid on the table, Oct. 1, 2018 [House]"
+title = "An Act amending the act of June 2, 1915 (P.L.736, No.338), known as the Workers' Compensation Act, in liability and compensation, providing for registration of status as independent contractor."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2017/hb1781"
+
+[[actions]]
+action = "Referred to"
+body = "LABOR AND INDUSTRY"
+chamber = "house"
+date = "2017-09-12"
+full_action = "Referred to LABOR AND INDUSTRY, Sept. 12, 2017 [House]"
+pn = "2408"
+seq = 1
+
+[[actions]]
+action = "Reported as amended"
+body = "LABOR AND INDUSTRY"
+chamber = "house"
+date = "2018-10-01"
+full_action = "Reported as amended, Oct. 1, 2018 [House]"
+pn = "4130"
+seq = 2
+
+[[actions]]
+action = "First consideration"
+chamber = "house"
+date = "2018-10-01"
+full_action = "First consideration, Oct. 1, 2018 [House]"
+pn = "4130"
+seq = 3
+
+[[actions]]
+action = "Laid on the table"
+chamber = "house"
+date = "2018-10-01"
+full_action = "Laid on the table, Oct. 1, 2018 [House]"
+pn = "4130"
+seq = 4
+
+[[printers_numbers]]
+pn = "4130"
+seq = 1
+
+[[printers_numbers]]
+pn = "2408"
+seq = 2
+
+[[sponsors]]
+member_id = "keller_h85"
+palegis_name = "F. KELLER"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "cox"
+palegis_name = "COX"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "grove"
+palegis_name = "GROVE"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "mcginnis"
+palegis_name = "McGINNIS"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "milne"
+palegis_name = "MILNE"
+role = "co"
+seq = 4

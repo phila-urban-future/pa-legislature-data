@@ -1,0 +1,59 @@
+bill_id = "sr139"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20170SR0139"
+prime_sponsor = "mcilhinney"
+session_year = "2017"
+status = "Referred to STATE GOVERNMENT, June 12, 2017 [Senate]"
+title = "A Concurrent Resolution urging Congress to normalize relations with the Cuban government and lift the current embargo and other trade barriers with the Republic of Cuba."
+type = "Senate Resolution"
+url = "https://www.palegis.us/legislation/bills/2017/sr139"
+
+[[actions]]
+action = "Referred to"
+body = "STATE GOVERNMENT"
+chamber = "senate"
+date = "2017-06-12"
+full_action = "Referred to STATE GOVERNMENT, June 12, 2017 [Senate]"
+pn = "0934"
+seq = 1
+
+[[printers_numbers]]
+pn = "0934"
+seq = 1
+
+[[sponsors]]
+member_id = "mcilhinney"
+palegis_name = "McILHINNEY"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "brewster"
+palegis_name = "BREWSTER"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "reschenthaler"
+palegis_name = "RESCHENTHALER"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "mensch"
+palegis_name = "MENSCH"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "scarnati"
+palegis_name = "SCARNATI"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "tartaglione"
+palegis_name = "TARTAGLIONE"
+role = "co"
+seq = 5

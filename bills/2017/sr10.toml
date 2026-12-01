@@ -1,0 +1,28 @@
+bill_id = "sr10"
+chamber = "senate"
+outcome = "passed"
+palegis_id = "20170SR0010"
+prime_sponsor = "argall"
+session_year = "2017"
+status = "Introduced and adopted, Jan. 23, 2017 [Senate]"
+title = 'A Resolution designating January 19, 2017, as "Frontier Girls Day" in Pennsylvania.'
+type = "Senate Resolution"
+url = "https://www.palegis.us/legislation/bills/2017/sr10"
+
+[[actions]]
+action = "Introduced and adopted"
+chamber = "senate"
+date = "2017-01-23"
+full_action = "Introduced and adopted, Jan. 23, 2017 [Senate]"
+pn = "0151"
+seq = 1
+
+[[printers_numbers]]
+pn = "0151"
+seq = 1
+
+[[sponsors]]
+member_id = "argall"
+palegis_name = "ARGALL"
+role = "prime"
+seq = 0

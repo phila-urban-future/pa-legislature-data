@@ -1,0 +1,65 @@
+bill_id = "sb596"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20170SB0596"
+prime_sponsor = "stefano"
+session_year = "2017"
+status = "Referred to STATE GOVERNMENT, April 13, 2017 [Senate]"
+title = "An Act amending Title 65 (Public Officers) of the Pennsylvania Consolidated Statutes, in ethics standards and financial disclosure, further providing for restricted activities."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2017/sb596"
+
+[[actions]]
+action = "Referred to"
+body = "STATE GOVERNMENT"
+chamber = "senate"
+date = "2017-04-13"
+full_action = "Referred to STATE GOVERNMENT, April 13, 2017 [Senate]"
+pn = "0673"
+seq = 1
+
+[[printers_numbers]]
+pn = "0673"
+seq = 1
+
+[[sponsors]]
+member_id = "stefano"
+palegis_name = "STEFANO"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "folmer"
+palegis_name = "FOLMER"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "mensch"
+palegis_name = "MENSCH"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "vogel"
+palegis_name = "VOGEL"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "wagner"
+palegis_name = "WAGNER"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "aument"
+palegis_name = "AUMENT"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "langerholc"
+palegis_name = "LANGERHOLC"
+role = "co"
+seq = 6

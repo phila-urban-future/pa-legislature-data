@@ -1,0 +1,47 @@
+bill_id = "hb2616"
+chamber = "house"
+outcome = "died"
+palegis_id = "20170HB2616"
+prime_sponsor = "quinn_h168"
+session_year = "2017"
+status = "Referred to TRANSPORTATION, Sept. 5, 2018 [House]"
+title = "An Act amending Title 75 (Vehicles) of the Pennsylvania Consolidated Statutes, in inspection of vehicles, further providing for requirement for periodic inspection of vehicles."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2017/hb2616"
+
+[[actions]]
+action = "Referred to"
+body = "TRANSPORTATION"
+chamber = "house"
+date = "2018-09-05"
+full_action = "Referred to TRANSPORTATION, Sept. 5, 2018 [House]"
+pn = "3944"
+seq = 1
+
+[[printers_numbers]]
+pn = "3944"
+seq = 1
+
+[[sponsors]]
+member_id = "quinn_h168"
+palegis_name = "C. QUINN"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "readshaw"
+palegis_name = "READSHAW"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "wheeland"
+palegis_name = "WHEELAND"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "quinn"
+palegis_name = "M. QUINN"
+role = "co"
+seq = 3

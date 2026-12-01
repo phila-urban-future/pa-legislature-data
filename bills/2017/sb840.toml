@@ -1,0 +1,41 @@
+bill_id = "sb840"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20170SB0840"
+prime_sponsor = "tomlinson_s6"
+session_year = "2017"
+status = "Referred to FINANCE, Aug. 29, 2017 [Senate]"
+title = "An Act amending the act of August 5, 1932 (Sp.Sess., P.L.45, No.45), referred to as the Sterling Act, providing for remittance by a city of the first class to a nonresident's resident municipality and school district."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2017/sb840"
+
+[[actions]]
+action = "Referred to"
+body = "FINANCE"
+chamber = "senate"
+date = "2017-08-29"
+full_action = "Referred to FINANCE, Aug. 29, 2017 [Senate]"
+pn = "1109"
+seq = 1
+
+[[printers_numbers]]
+pn = "1109"
+seq = 1
+
+[[sponsors]]
+member_id = "tomlinson_s6"
+palegis_name = "TOMLINSON"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "mcilhinney"
+palegis_name = "McILHINNEY"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "rafferty"
+palegis_name = "RAFFERTY"
+role = "co"
+seq = 2

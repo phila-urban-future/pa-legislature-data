@@ -1,0 +1,41 @@
+bill_id = "sb481"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20170SB0481"
+prime_sponsor = "folmer"
+session_year = "2017"
+status = "Referred to FINANCE, March 2, 2017 [Senate]"
+title = "An Act amending the act of December 31, 1965 (P.L.1257, No.511), known as The Local Tax Enabling Act, in consolidated collection of local income taxes, further providing for declaration and payment of income taxes."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2017/sb481"
+
+[[actions]]
+action = "Referred to"
+body = "FINANCE"
+chamber = "senate"
+date = "2017-03-02"
+full_action = "Referred to FINANCE, March 2, 2017 [Senate]"
+pn = "0478"
+seq = 1
+
+[[printers_numbers]]
+pn = "0478"
+seq = 1
+
+[[sponsors]]
+member_id = "folmer"
+palegis_name = "FOLMER"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "wagner"
+palegis_name = "WAGNER"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "boscola"
+palegis_name = "BOSCOLA"
+role = "co"
+seq = 2

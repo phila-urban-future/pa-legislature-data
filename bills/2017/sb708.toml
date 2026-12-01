@@ -1,0 +1,71 @@
+bill_id = "sb708"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20170SB0708"
+prime_sponsor = "street"
+session_year = "2017"
+status = "Referred to STATE GOVERNMENT, May 12, 2017 [Senate]"
+title = "An Act amending the act of June 3, 1937 (P.L.1333, No.320), known as the Pennsylvania Election Code, in county boards of elections, further providing for county boards of elections and membership."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2017/sb708"
+
+[[actions]]
+action = "Referred to"
+body = "STATE GOVERNMENT"
+chamber = "senate"
+date = "2017-05-12"
+full_action = "Referred to STATE GOVERNMENT, May 12, 2017 [Senate]"
+pn = "0837"
+seq = 1
+
+[[printers_numbers]]
+pn = "0837"
+seq = 1
+
+[[sponsors]]
+member_id = "street"
+palegis_name = "STREET"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "farnese"
+palegis_name = "FARNESE"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "tartaglione"
+palegis_name = "TARTAGLIONE"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "haywood"
+palegis_name = "HAYWOOD"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "hughes"
+palegis_name = "HUGHES"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "sabatina_s5"
+palegis_name = "SABATINA"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "costa"
+palegis_name = "COSTA"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "martin"
+palegis_name = "MARTIN"
+role = "co"
+seq = 7

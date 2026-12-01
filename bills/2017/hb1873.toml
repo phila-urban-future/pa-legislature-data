@@ -1,0 +1,71 @@
+bill_id = "hb1873"
+chamber = "house"
+outcome = "died"
+palegis_id = "20170HB1873"
+prime_sponsor = "harkins"
+session_year = "2017"
+status = "Referred to FINANCE, Oct. 19, 2017 [House]"
+title = "An Act amending the act of March 4, 1971 (P.L.6, No.2), known as the Tax Reform Code of 1971, providing for stillbirth tax credit."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2017/hb1873"
+
+[[actions]]
+action = "Referred to"
+body = "FINANCE"
+chamber = "house"
+date = "2017-10-19"
+full_action = "Referred to FINANCE, Oct. 19, 2017 [House]"
+pn = "2616"
+seq = 1
+
+[[printers_numbers]]
+pn = "2616"
+seq = 1
+
+[[sponsors]]
+member_id = "harkins"
+palegis_name = "HARKINS"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "rapp"
+palegis_name = "RAPP"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "thomas"
+palegis_name = "THOMAS"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "costa_h21"
+palegis_name = "D. COSTA"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "gillen"
+palegis_name = "GILLEN"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "conklin"
+palegis_name = "CONKLIN"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "briggs"
+palegis_name = "BRIGGS"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "bizzarro"
+palegis_name = "BIZZARRO"
+role = "co"
+seq = 7

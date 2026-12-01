@@ -1,0 +1,36 @@
+bill_id = "sr110"
+chamber = "senate"
+outcome = "passed"
+palegis_id = "20170SR0110"
+prime_sponsor = "yaw"
+session_year = "2017"
+status = "Transmitted as directed, May 23, 2017 [Senate]"
+title = "A Resolution recognizing the 50th anniversary of the Chesapeake Bay Foundation and commending the foundation for five decades of outstanding public service to the Chesapeake Bay and the surrounding region."
+type = "Senate Resolution"
+url = "https://www.palegis.us/legislation/bills/2017/sr110"
+
+[[actions]]
+action = "Introduced and adopted"
+chamber = "senate"
+date = "2017-05-09"
+full_action = "Introduced and adopted, May 9, 2017 [Senate]"
+pn = "0819"
+seq = 1
+
+[[actions]]
+action = "Transmitted as directed"
+chamber = "senate"
+date = "2017-05-23"
+full_action = "Transmitted as directed, May 23, 2017 [Senate]"
+pn = "0819"
+seq = 2
+
+[[printers_numbers]]
+pn = "0819"
+seq = 1
+
+[[sponsors]]
+member_id = "yaw"
+palegis_name = "YAW"
+role = "prime"
+seq = 0

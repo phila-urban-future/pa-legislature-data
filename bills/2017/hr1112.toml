@@ -1,0 +1,68 @@
+bill_id = "hr1112"
+chamber = "house"
+outcome = "died"
+palegis_id = "20170HR1112"
+prime_sponsor = "barrar"
+session_year = "2017"
+status = "Reported as committed, Oct. 11, 2018 [House]"
+title = "A Resolution calling upon the Federal Government to prioritize and consider the need for resilient infrastructure to reduce risks and meet the country's economic, environmental and social needs."
+type = "House Resolution"
+url = "https://www.palegis.us/legislation/bills/2017/hr1112"
+
+[[actions]]
+action = "Referred to"
+body = "VETERANS AFFAIRS AND EMERGENCY PREPAREDNESS"
+chamber = "house"
+date = "2018-10-01"
+full_action = "Referred to VETERANS AFFAIRS AND EMERGENCY PREPAREDNESS, Oct. 1, 2018 [House]"
+pn = "4122"
+seq = 1
+
+[[actions]]
+action = "Reported as committed"
+body = "VETERANS AFFAIRS AND EMERGENCY PREPAREDNESS"
+chamber = "house"
+date = "2018-10-11"
+full_action = "Reported as committed, Oct. 11, 2018 [House]"
+pn = "4122"
+seq = 2
+
+[[printers_numbers]]
+pn = "4122"
+seq = 1
+
+[[sponsors]]
+member_id = "barrar"
+palegis_name = "BARRAR"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "boback"
+palegis_name = "BOBACK"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "james"
+palegis_name = "JAMES"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "neilson"
+palegis_name = "NEILSON"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "readshaw"
+palegis_name = "READSHAW"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "schlossberg"
+palegis_name = "SCHLOSSBERG"
+role = "co"
+seq = 5

@@ -1,0 +1,189 @@
+bill_id = "sb1087"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20170SB1087"
+prime_sponsor = "baker"
+session_year = "2017"
+status = "Referred to HEALTH, June 18, 2018 [House]"
+title = "An Act establishing a joint legislative, executive and judicial commission on the child-welfare system."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2017/sb1087"
+
+[[actions]]
+action = "Referred to"
+body = "HEALTH AND HUMAN SERVICES"
+chamber = "senate"
+date = "2018-03-15"
+full_action = "Referred to HEALTH AND HUMAN SERVICES, March 15, 2018 [Senate]"
+pn = "1544"
+seq = 1
+
+[[actions]]
+action = "Reported as committed"
+body = "HEALTH AND HUMAN SERVICES"
+chamber = "senate"
+date = "2018-03-20"
+full_action = "Reported as committed, March 20, 2018 [Senate]"
+pn = "1544"
+seq = 2
+
+[[actions]]
+action = "First consideration"
+chamber = "senate"
+date = "2018-03-20"
+full_action = "First consideration, March 20, 2018 [Senate]"
+pn = "1544"
+seq = 3
+
+[[actions]]
+action = "Second consideration"
+chamber = "senate"
+date = "2018-05-21"
+full_action = "Second consideration, May 21, 2018 [Senate]"
+pn = "1544"
+seq = 4
+
+[[actions]]
+action = "Re-referred to"
+body = "APPROPRIATIONS"
+chamber = "senate"
+date = "2018-05-21"
+full_action = "Re-referred to APPROPRIATIONS, May 21, 2018 [Senate]"
+pn = "1544"
+seq = 5
+
+[[actions]]
+action = "Re-reported as committed"
+body = "APPROPRIATIONS"
+chamber = "senate"
+date = "2018-06-11"
+full_action = "Re-reported as committed, June 11, 2018 [Senate]"
+pn = "1544"
+seq = 6
+
+[[actions]]
+action = "Amended on third consideration"
+chamber = "senate"
+date = "2018-06-12"
+full_action = "Amended on third consideration, June 12, 2018 [Senate]"
+pn = "1867"
+seq = 7
+
+[[actions]]
+action = "Third consideration and final passage"
+chamber = "senate"
+date = "2018-06-13"
+full_action = "Third consideration and final passage, June 13, 2018 (49-0) [Senate]"
+pn = "1867"
+seq = 8
+tally = "49-0"
+
+[[actions]]
+action = "(Remarks see Senate Journal Page"
+chamber = "senate"
+date = "2018-06-13"
+full_action = "(Remarks see Senate Journal Page 628), June 13, 2018 [Senate]"
+pn = "1867"
+seq = 9
+
+[[actions]]
+action = "In the House"
+chamber = "house"
+full_action = "In the House [House]"
+pn = "1867"
+seq = 10
+
+[[actions]]
+action = "Referred to"
+body = "HEALTH"
+chamber = "house"
+date = "2018-06-18"
+full_action = "Referred to HEALTH, June 18, 2018 [House]"
+pn = "1867"
+seq = 11
+
+[[printers_numbers]]
+pn = "1867"
+seq = 1
+
+[[printers_numbers]]
+pn = "1544"
+seq = 2
+
+[[sponsors]]
+member_id = "baker"
+palegis_name = "BAKER"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "schwank"
+palegis_name = "SCHWANK"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "rafferty"
+palegis_name = "RAFFERTY"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "vogel"
+palegis_name = "VOGEL"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "ward_kim"
+palegis_name = "WARD"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "farnese"
+palegis_name = "FARNESE"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "mensch"
+palegis_name = "MENSCH"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "costa"
+palegis_name = "COSTA"
+role = "co"
+seq = 7
+
+[[sponsors]]
+member_id = "vulakovich"
+palegis_name = "VULAKOVICH"
+role = "co"
+seq = 8
+
+[[sponsors]]
+member_id = "browne"
+palegis_name = "BROWNE"
+role = "co"
+seq = 9
+
+[[sponsors]]
+member_id = "yudichak"
+palegis_name = "YUDICHAK"
+role = "co"
+seq = 10
+
+[[sponsors]]
+member_id = "bartolotta"
+palegis_name = "BARTOLOTTA"
+role = "co"
+seq = 11
+
+[[sponsors]]
+member_id = "wagner"
+palegis_name = "WAGNER"
+role = "co"
+seq = 12

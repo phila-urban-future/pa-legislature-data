@@ -1,0 +1,53 @@
+bill_id = "hb1824"
+chamber = "house"
+outcome = "died"
+palegis_id = "20170HB1824"
+prime_sponsor = "masser"
+session_year = "2017"
+status = "Referred to STATE GOVERNMENT, Sept. 26, 2017 [House]"
+title = "An Act amending Title 71 (State Government) of the Pennsylvania Consolidated Statutes, establishing a plain writing requirement for executive agencies."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2017/hb1824"
+
+[[actions]]
+action = "Referred to"
+body = "STATE GOVERNMENT"
+chamber = "house"
+date = "2017-09-26"
+full_action = "Referred to STATE GOVERNMENT, Sept. 26, 2017 [House]"
+pn = "2481"
+seq = 1
+
+[[printers_numbers]]
+pn = "2481"
+seq = 1
+
+[[sponsors]]
+member_id = "masser"
+palegis_name = "MASSER"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "o_neill"
+palegis_name = "B. O'NEILL"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "millard"
+palegis_name = "MILLARD"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "wheeland"
+palegis_name = "WHEELAND"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "heffley"
+palegis_name = "HEFFLEY"
+role = "co"
+seq = 4

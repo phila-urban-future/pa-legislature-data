@@ -1,0 +1,36 @@
+bill_id = "sr233"
+chamber = "senate"
+outcome = "passed"
+palegis_id = "20170SR0233"
+prime_sponsor = "dinniman"
+session_year = "2017"
+status = "(Remarks see Senate Journal Page 1080), Oct. 25, 2017 [Senate]"
+title = 'A Resolution designating the month of October 2017 as "Sudden Cardiac Arrest Awareness Month" in Pennsylvania to increase awareness and prompt treatment of sudden cardiac arrest.'
+type = "Senate Resolution"
+url = "https://www.palegis.us/legislation/bills/2017/sr233"
+
+[[actions]]
+action = "Introduced and adopted"
+chamber = "senate"
+date = "2017-10-25"
+full_action = "Introduced and adopted, Oct. 25, 2017 [Senate]"
+pn = "1297"
+seq = 1
+
+[[actions]]
+action = "(Remarks see Senate Journal Page"
+chamber = "senate"
+date = "2017-10-25"
+full_action = "(Remarks see Senate Journal Page 1080), Oct. 25, 2017 [Senate]"
+pn = "1297"
+seq = 2
+
+[[printers_numbers]]
+pn = "1297"
+seq = 1
+
+[[sponsors]]
+member_id = "dinniman"
+palegis_name = "DINNIMAN"
+role = "prime"
+seq = 0

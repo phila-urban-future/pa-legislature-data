@@ -1,0 +1,47 @@
+bill_id = "hb2515"
+chamber = "house"
+outcome = "died"
+palegis_id = "20170HB2515"
+prime_sponsor = "farry_h142"
+session_year = "2017"
+status = "Referred to EDUCATION, June 19, 2018 [House]"
+title = "An Act establishing the Safe2Say Program; and providing methods of anonymous reporting concerning unsafe activities in schools."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2017/hb2515"
+
+[[actions]]
+action = "Referred to"
+body = "EDUCATION"
+chamber = "house"
+date = "2018-06-19"
+full_action = "Referred to EDUCATION, June 19, 2018 [House]"
+pn = "3739"
+seq = 1
+
+[[printers_numbers]]
+pn = "3739"
+seq = 1
+
+[[sponsors]]
+member_id = "farry_h142"
+palegis_name = "FARRY"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "schlossberg"
+palegis_name = "SCHLOSSBERG"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "charlton"
+palegis_name = "CHARLTON"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "saylor"
+palegis_name = "SAYLOR"
+role = "co"
+seq = 3

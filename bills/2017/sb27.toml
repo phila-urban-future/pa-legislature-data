@@ -1,0 +1,35 @@
+bill_id = "sb27"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20170SB0027"
+prime_sponsor = "farnese"
+session_year = "2017"
+status = "Referred to JUDICIARY, Jan. 12, 2017 [Senate]"
+title = "An Act amending Title 18 (Crimes and Offenses) of the Pennsylvania Consolidated Statutes, in firearms and other dangerous articles, further providing for the offense of firearms not to be carried without a license."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2017/sb27"
+
+[[actions]]
+action = "Referred to"
+body = "JUDICIARY"
+chamber = "senate"
+date = "2017-01-12"
+full_action = "Referred to JUDICIARY, Jan. 12, 2017 [Senate]"
+pn = "0008"
+seq = 1
+
+[[printers_numbers]]
+pn = "0008"
+seq = 1
+
+[[sponsors]]
+member_id = "farnese"
+palegis_name = "FARNESE"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "hughes"
+palegis_name = "HUGHES"
+role = "co"
+seq = 1

@@ -1,0 +1,84 @@
+bill_id = "hb2696"
+chamber = "house"
+outcome = "died"
+palegis_id = "20170HB2696"
+prime_sponsor = "o_neal"
+session_year = "2017"
+status = "Laid on the table, Oct. 11, 2018 [House]"
+title = "An Act amending Title 51 (Military Affairs) of the Pennsylvania Consolidated Statutes, in military educational programs, further providing for definitions, for eligibility, for amount of grants and for limitations."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2017/hb2696"
+
+[[actions]]
+action = "Referred to"
+body = "VETERANS AFFAIRS AND EMERGENCY PREPAREDNESS"
+chamber = "house"
+date = "2018-10-09"
+full_action = "Referred to VETERANS AFFAIRS AND EMERGENCY PREPAREDNESS, Oct. 9, 2018 [House]"
+pn = "4195"
+seq = 1
+
+[[actions]]
+action = "Reported as committed"
+body = "VETERANS AFFAIRS AND EMERGENCY PREPAREDNESS"
+chamber = "house"
+date = "2018-10-11"
+full_action = "Reported as committed, Oct. 11, 2018 [House]"
+pn = "4195"
+seq = 2
+
+[[actions]]
+action = "First consideration"
+chamber = "house"
+date = "2018-10-11"
+full_action = "First consideration, Oct. 11, 2018 [House]"
+pn = "4195"
+seq = 3
+
+[[actions]]
+action = "Laid on the table"
+chamber = "house"
+date = "2018-10-11"
+full_action = "Laid on the table, Oct. 11, 2018 [House]"
+pn = "4195"
+seq = 4
+
+[[printers_numbers]]
+pn = "4195"
+seq = 1
+
+[[sponsors]]
+member_id = "o_neal"
+palegis_name = "T. O'NEAL"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "barrar"
+palegis_name = "BARRAR"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "bernstine_h10"
+palegis_name = "BERNSTINE"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "youngblood"
+palegis_name = "YOUNGBLOOD"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "dunbar"
+palegis_name = "DUNBAR"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "ward_h80"
+palegis_name = "WARD"
+role = "co"
+seq = 5

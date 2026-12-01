@@ -1,0 +1,47 @@
+bill_id = "sb78"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20170SB0078"
+prime_sponsor = "greenleaf"
+session_year = "2017"
+status = "Referred to TRANSPORTATION, Jan. 13, 2017 [Senate]"
+title = "An Act amending Title 75 (Vehicles) of the Pennsylvania Consolidated Statutes, in other required equipment, further providing for general requirements for school buses."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2017/sb78"
+
+[[actions]]
+action = "Referred to"
+body = "TRANSPORTATION"
+chamber = "senate"
+date = "2017-01-13"
+full_action = "Referred to TRANSPORTATION, Jan. 13, 2017 [Senate]"
+pn = "0058"
+seq = 1
+
+[[printers_numbers]]
+pn = "0058"
+seq = 1
+
+[[sponsors]]
+member_id = "greenleaf"
+palegis_name = "GREENLEAF"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "brewster"
+palegis_name = "BREWSTER"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "browne"
+palegis_name = "BROWNE"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "ward_kim"
+palegis_name = "WARD"
+role = "co"
+seq = 3

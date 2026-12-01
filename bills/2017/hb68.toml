@@ -1,0 +1,47 @@
+bill_id = "hb68"
+chamber = "house"
+outcome = "died"
+palegis_id = "20170HB0068"
+prime_sponsor = "burns"
+session_year = "2017"
+status = "Referred to STATE GOVERNMENT, Jan. 23, 2017 [House]"
+title = "An Act amending Title 65 (Public Officers) of the Pennsylvania Consolidated Statutes, in ethics standards and financial disclosure, further providing for restricted activities."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2017/hb68"
+
+[[actions]]
+action = "Referred to"
+body = "STATE GOVERNMENT"
+chamber = "house"
+date = "2017-01-23"
+full_action = "Referred to STATE GOVERNMENT, Jan. 23, 2017 [House]"
+pn = "0063"
+seq = 1
+
+[[printers_numbers]]
+pn = "0063"
+seq = 1
+
+[[sponsors]]
+member_id = "burns"
+palegis_name = "BURNS"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "deasy"
+palegis_name = "DEASY"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "deluca"
+palegis_name = "DeLUCA"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "tai"
+palegis_name = "TAI"
+role = "co"
+seq = 3

@@ -1,0 +1,17 @@
+actions = []
+bill_id = "hb2348"
+chamber = "house"
+outcome = "died"
+palegis_id = "20170HB2348"
+prime_sponsor = "rabb"
+printers_numbers = []
+session_year = "2017"
+title = "An Act amending the act of June 3, 1937 (P.L.1333, No.320), known as the Pennsylvania Election Code, in dates of elections and primaries and special elections, further providing for nominations for special election for Representative in Congress, Senator and Representative in the General Assembly and member of council or legislative body of cities, boroughs, towns and townships, providing for special election for Senator or Representative in General Assembly, creating the Special Election Fund and imposing duties on the Department of State."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2017/hb2348"
+
+[[sponsors]]
+member_id = "rabb"
+palegis_name = "RABB"
+role = "prime"
+seq = 0

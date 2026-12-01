@@ -1,0 +1,47 @@
+bill_id = "hb881"
+chamber = "house"
+outcome = "died"
+palegis_id = "20170HB0881"
+prime_sponsor = "evankovich"
+session_year = "2017"
+status = "Referred to HEALTH, March 16, 2017 [House]"
+title = "An Act amending the act of April 9, 1929 (P.L.343, No.176), known as The Fiscal Code, in general budget implementation, further providing for Department of Human Services."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2017/hb881"
+
+[[actions]]
+action = "Referred to"
+body = "HEALTH"
+chamber = "house"
+date = "2017-03-16"
+full_action = "Referred to HEALTH, March 16, 2017 [House]"
+pn = "0983"
+seq = 1
+
+[[printers_numbers]]
+pn = "0983"
+seq = 1
+
+[[sponsors]]
+member_id = "evankovich"
+palegis_name = "EVANKOVICH"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "rapp"
+palegis_name = "RAPP"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "millard"
+palegis_name = "MILLARD"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "ward_h80"
+palegis_name = "WARD"
+role = "co"
+seq = 3

@@ -1,0 +1,83 @@
+bill_id = "sr293"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20170SR0293"
+prime_sponsor = "martin"
+session_year = "2017"
+status = "Re-committed to EDUCATION, June 22, 2018 [Senate]"
+title = "A Resolution directing the Joint State Government Commission to conduct a comprehensive review of school safety in this Commonwealth and report its findings to the Senate."
+type = "Senate Resolution"
+url = "https://www.palegis.us/legislation/bills/2017/sr293"
+
+[[actions]]
+action = "Referred to"
+body = "EDUCATION"
+chamber = "senate"
+date = "2018-03-28"
+full_action = "Referred to EDUCATION, March 28, 2018 [Senate]"
+pn = "1616"
+seq = 1
+
+[[actions]]
+action = "Reported as committed"
+body = "EDUCATION"
+chamber = "senate"
+date = "2018-06-13"
+full_action = "Reported as committed, June 13, 2018 [Senate]"
+pn = "1616"
+seq = 2
+
+[[actions]]
+action = "Re-committed to"
+body = "EDUCATION"
+chamber = "senate"
+date = "2018-06-22"
+full_action = "Re-committed to EDUCATION, June 22, 2018 [Senate]"
+pn = "1616"
+seq = 3
+
+[[printers_numbers]]
+pn = "1616"
+seq = 1
+
+[[sponsors]]
+member_id = "martin"
+palegis_name = "MARTIN"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "mensch"
+palegis_name = "MENSCH"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "scarnati"
+palegis_name = "SCARNATI"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "eichelberger"
+palegis_name = "EICHELBERGER"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "regan"
+palegis_name = "REGAN"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "aument"
+palegis_name = "AUMENT"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "wagner"
+palegis_name = "WAGNER"
+role = "co"
+seq = 6

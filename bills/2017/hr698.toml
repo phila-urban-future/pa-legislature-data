@@ -1,0 +1,51 @@
+bill_id = "hr698"
+chamber = "house"
+outcome = "passed"
+palegis_id = "20170HR0698"
+prime_sponsor = "pashinski"
+session_year = "2017"
+status = "(Remarks see House Journal Page 228), March 14, 2018 [House]"
+title = 'A Resolution designating the month of March 2018 as "Music in Our Schools Month" in Pennsylvania.'
+type = "House Resolution"
+url = "https://www.palegis.us/legislation/bills/2017/hr698"
+
+[[actions]]
+action = "INTRODUCED AS NONCONTROVERSIAL RESOLUTION UNDER RULE 35"
+chamber = "house"
+date = "2018-02-26"
+full_action = "INTRODUCED AS NONCONTROVERSIAL RESOLUTION UNDER RULE 35, Feb. 26, 2018 [House]"
+pn = "3032"
+seq = 1
+
+[[actions]]
+action = "Adopted"
+chamber = "house"
+date = "2018-03-14"
+full_action = "Adopted, March 14, 2018 (188-0) [House]"
+pn = "3032"
+seq = 2
+tally = "188-0"
+
+[[actions]]
+action = "(Remarks see House Journal Page"
+chamber = "house"
+date = "2018-03-14"
+full_action = "(Remarks see House Journal Page 228), March 14, 2018 [House]"
+pn = "3032"
+seq = 3
+
+[[printers_numbers]]
+pn = "3032"
+seq = 1
+
+[[sponsors]]
+member_id = "pashinski"
+palegis_name = "PASHINSKI"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "kirkland"
+palegis_name = "KIRKLAND"
+role = "co"
+seq = 1

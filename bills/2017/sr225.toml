@@ -1,0 +1,44 @@
+bill_id = "sr225"
+chamber = "senate"
+outcome = "passed"
+palegis_id = "20170SR0225"
+prime_sponsor = "street"
+session_year = "2017"
+status = "Transmitted as directed, Dec. 1, 2017 [Senate]"
+title = "A Resolution encouraging Amazon to choose a location in Pennsylvania as the future home of HQ2."
+type = "Senate Resolution"
+url = "https://www.palegis.us/legislation/bills/2017/sr225"
+
+[[actions]]
+action = "Introduced and adopted"
+chamber = "senate"
+date = "2017-10-18"
+full_action = "Introduced and adopted, Oct. 18, 2017 [Senate]"
+pn = "1273"
+seq = 1
+
+[[actions]]
+action = "(Remarks see Senate Journal Page"
+chamber = "senate"
+date = "2017-10-18"
+full_action = "(Remarks see Senate Journal Page 1028), Oct. 18, 2017 [Senate]"
+pn = "1273"
+seq = 2
+
+[[actions]]
+action = "Transmitted as directed"
+chamber = "senate"
+date = "2017-12-01"
+full_action = "Transmitted as directed, Dec. 1, 2017 [Senate]"
+pn = "1273"
+seq = 3
+
+[[printers_numbers]]
+pn = "1273"
+seq = 1
+
+[[sponsors]]
+member_id = "street"
+palegis_name = "STREET"
+role = "prime"
+seq = 0
