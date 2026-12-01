@@ -1,0 +1,99 @@
+bill_id = "sr375"
+chamber = "senate"
+outcome = "passed"
+palegis_id = "20170SR0375"
+prime_sponsor = "bartolotta"
+session_year = "2017"
+status = "Transmitted as directed, July 3, 2018 [Senate]"
+title = "A Resolution urging the President and Congress of the United States to enact legislation that advances the development of an Appalachian storage hub for petrochemical feedstock."
+type = "Senate Resolution"
+url = "https://www.palegis.us/legislation/bills/2017/sr375"
+
+[[actions]]
+action = "Referred to"
+body = "ENVIRONMENTAL RESOURCES AND ENERGY"
+chamber = "senate"
+date = "2018-06-04"
+full_action = "Referred to ENVIRONMENTAL RESOURCES AND ENERGY, June 4, 2018 [Senate]"
+pn = "1813"
+seq = 1
+
+[[actions]]
+action = "Reported as committed"
+body = "ENVIRONMENTAL RESOURCES AND ENERGY"
+chamber = "senate"
+date = "2018-06-12"
+full_action = "Reported as committed, June 12, 2018 [Senate]"
+pn = "1813"
+seq = 2
+
+[[actions]]
+action = "Adopted"
+chamber = "senate"
+date = "2018-06-20"
+full_action = "Adopted, June 20, 2018 (49-0) [Senate]"
+pn = "1813"
+seq = 3
+tally = "49-0"
+
+[[actions]]
+action = "(Remarks see Senate Journal Page"
+chamber = "senate"
+date = "2018-06-20"
+full_action = "(Remarks see Senate Journal Page 696), June 20, 2018 [Senate]"
+pn = "1813"
+seq = 4
+
+[[actions]]
+action = "Transmitted as directed"
+chamber = "senate"
+date = "2018-07-03"
+full_action = "Transmitted as directed, July 3, 2018 [Senate]"
+pn = "1813"
+seq = 5
+
+[[printers_numbers]]
+pn = "1813"
+seq = 1
+
+[[sponsors]]
+member_id = "bartolotta"
+palegis_name = "BARTOLOTTA"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "white_s41"
+palegis_name = "WHITE"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "schwank"
+palegis_name = "SCHWANK"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "vulakovich"
+palegis_name = "VULAKOVICH"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "brewster"
+palegis_name = "BREWSTER"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "reschenthaler"
+palegis_name = "RESCHENTHALER"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "ward_kim"
+palegis_name = "WARD"
+role = "co"
+seq = 6

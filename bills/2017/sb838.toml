@@ -1,0 +1,59 @@
+bill_id = "sb838"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20170SB0838"
+prime_sponsor = "rafferty"
+session_year = "2017"
+status = "Referred to JUDICIARY, July 31, 2017 [Senate]"
+title = "An Act amending Title 18 (Crimes and Offenses) of the Pennsylvania Consolidated Statutes, in obstructing governmental operations, providing for the offense of evading arrest or detention on foot."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2017/sb838"
+
+[[actions]]
+action = "Referred to"
+body = "JUDICIARY"
+chamber = "senate"
+date = "2017-07-31"
+full_action = "Referred to JUDICIARY, July 31, 2017 [Senate]"
+pn = "1100"
+seq = 1
+
+[[printers_numbers]]
+pn = "1100"
+seq = 1
+
+[[sponsors]]
+member_id = "rafferty"
+palegis_name = "RAFFERTY"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "baker"
+palegis_name = "BAKER"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "vulakovich"
+palegis_name = "VULAKOVICH"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "martin"
+palegis_name = "MARTIN"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "blake"
+palegis_name = "BLAKE"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "browne"
+palegis_name = "BROWNE"
+role = "co"
+seq = 5

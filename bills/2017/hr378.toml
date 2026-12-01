@@ -1,0 +1,59 @@
+bill_id = "hr378"
+chamber = "house"
+outcome = "died"
+palegis_id = "20170HR0378"
+prime_sponsor = "brown_h190"
+session_year = "2017"
+status = "Referred to HEALTH, June 6, 2017 [House]"
+title = "A Resolution declaring youth violence as a public health epidemic and supporting the establishment of Statewide trauma-informed education."
+type = "House Resolution"
+url = "https://www.palegis.us/legislation/bills/2017/hr378"
+
+[[actions]]
+action = "Referred to"
+body = "HEALTH"
+chamber = "house"
+date = "2017-06-06"
+full_action = "Referred to HEALTH, June 6, 2017 [House]"
+pn = "1914"
+seq = 1
+
+[[printers_numbers]]
+pn = "1914"
+seq = 1
+
+[[sponsors]]
+member_id = "brown_h190"
+palegis_name = "V. BROWN"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "frankel"
+palegis_name = "FRANKEL"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "readshaw"
+palegis_name = "READSHAW"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "thomas"
+palegis_name = "THOMAS"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "vazquez"
+palegis_name = "VAZQUEZ"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "youngblood"
+palegis_name = "YOUNGBLOOD"
+role = "co"
+seq = 5

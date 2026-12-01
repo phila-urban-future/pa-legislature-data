@@ -1,0 +1,41 @@
+bill_id = "hb786"
+chamber = "house"
+outcome = "died"
+palegis_id = "20170HB0786"
+prime_sponsor = "christiana"
+session_year = "2017"
+status = "Referred to FINANCE, March 10, 2017 [House]"
+title = "An Act prohibiting a county, city or school district from levying, assessing or collecting a tax on real property; and repealing provisions relating to taxes on real property."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2017/hb786"
+
+[[actions]]
+action = "Referred to"
+body = "FINANCE"
+chamber = "house"
+date = "2017-03-10"
+full_action = "Referred to FINANCE, March 10, 2017 [House]"
+pn = "0865"
+seq = 1
+
+[[printers_numbers]]
+pn = "0865"
+seq = 1
+
+[[sponsors]]
+member_id = "christiana"
+palegis_name = "CHRISTIANA"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "cox"
+palegis_name = "COX"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "millard"
+palegis_name = "MILLARD"
+role = "co"
+seq = 2

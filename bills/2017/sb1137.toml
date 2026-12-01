@@ -1,0 +1,53 @@
+bill_id = "sb1137"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20170SB1137"
+prime_sponsor = "scavello"
+session_year = "2017"
+status = "Referred to FINANCE, April 23, 2018 [Senate]"
+title = "An Act providing for the imposition of a Statewide personal income tax; authorizing the imposition of a personal income tax or an earned income tax by a school district subject to voter approval; providing for school property tax exclusion; and making repeals."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2017/sb1137"
+
+[[actions]]
+action = "Referred to"
+body = "FINANCE"
+chamber = "senate"
+date = "2018-04-23"
+full_action = "Referred to FINANCE, April 23, 2018 [Senate]"
+pn = "1681"
+seq = 1
+
+[[printers_numbers]]
+pn = "1681"
+seq = 1
+
+[[sponsors]]
+member_id = "scavello"
+palegis_name = "SCAVELLO"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "yudichak"
+palegis_name = "YUDICHAK"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "brewster"
+palegis_name = "BREWSTER"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "mensch"
+palegis_name = "MENSCH"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "boscola"
+palegis_name = "BOSCOLA"
+role = "co"
+seq = 4

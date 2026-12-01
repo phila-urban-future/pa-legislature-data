@@ -1,0 +1,157 @@
+bill_id = "sb522"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20170SB0522"
+prime_sponsor = "greenleaf"
+session_year = "2017"
+status = "Referred to JUDICIARY, May 25, 2017 [House]"
+title = "An Act amending Titles 42 (Judiciary and Judicial Procedure) and 61 (Prisons and Parole) of the Pennsylvania Consolidated Statutes, in judicial boards and commissions, further providing for definitions and for publication of guidelines; in juvenile matters, further providing for inspection of court files and records; in particular rights and immunities, further providing for immunity of State parole officers and for immunity of program administrators and supervisors; in sentencing, further providing for dispositions of persons found guilty but mentally ill, for sentencing proceeding and place of confinement, for information required upon commitment and subsequent disposition, for transfer of inmates in need of medical treatment, for applicability, for registry, for initial registration, for duty to inform, for assessments, for administration, for global positioning system technology, for immunity for good faith conduct, for Pennsylvania State Police, for duties of probation and parole officials, for board and for annual performance audit; in preliminary provisions, further providing for definitions; in general administration, providing for powers of peace officers; in community corrections centers and community corrections facilities, further providing for definitions, for department, for offenders who may be housed, for authority of Commonwealth employees, for authority of chairman and for escape; providing for certain offenders residing in group-based homes and for reporting; further providing for probation and parole; in Pennsylvania Board of Probation and Parole, further providing for definitions, for administration, for Pennsylvania Board of Probation and Parole, for board chairperson, for board action, for meetings, for offices, for district directors, for district office employees, for disciplinary action, for political activities, for advisory committee, for certain offenders residing in group-based homes, for general powers of board, for specific powers of board, for probation services, for sentencing court, for general criteria for parole, for right of access to inmates, for parole power, for violation of terms of parole, for parole procedure, for victim statements, for general rules and special regulations, for early parole of inmates, for definitions, for status as peace officers and for supervisory relationship; providing for supervision of offenders and for agents; in county probation officers' firearm education and training, further providing for definitions, for County Probation Officers' Firearm Education and Training Commission, for commission membership, for powers and duties of commission, for training mandatory, for requirements for program participation and for the County Probation Officers' Firearm Education and Training Fund; in Interstate Compacts, further providing for Interstate Compacts, for deputization and for supervisions of persons paroled by other states; conferring powers and imposing duties on the Department of Corrections; providing for the transfer of functions, powers and duties; and providing for appropriations for the Office of Victim Advocate."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2017/sb522"
+
+[[actions]]
+action = "Referred to"
+body = "JUDICIARY"
+chamber = "senate"
+date = "2017-03-16"
+full_action = "Referred to JUDICIARY, March 16, 2017 [Senate]"
+pn = "0534"
+seq = 1
+
+[[actions]]
+action = "Reported as committed"
+body = "JUDICIARY"
+chamber = "senate"
+date = "2017-03-21"
+full_action = "Reported as committed, March 21, 2017 [Senate]"
+pn = "0534"
+seq = 2
+
+[[actions]]
+action = "First consideration"
+chamber = "senate"
+date = "2017-03-21"
+full_action = "First consideration, March 21, 2017 [Senate]"
+pn = "0534"
+seq = 3
+
+[[actions]]
+action = "Second consideration"
+chamber = "senate"
+date = "2017-04-18"
+full_action = "Second consideration, April 18, 2017 [Senate]"
+pn = "0534"
+seq = 4
+
+[[actions]]
+action = "Re-referred to"
+body = "APPROPRIATIONS"
+chamber = "senate"
+date = "2017-04-18"
+full_action = "Re-referred to APPROPRIATIONS, April 18, 2017 [Senate]"
+pn = "0534"
+seq = 5
+
+[[actions]]
+action = "Re-reported as amended"
+body = "APPROPRIATIONS"
+chamber = "senate"
+date = "2017-05-08"
+full_action = "Re-reported as amended, May 8, 2017 [Senate]"
+pn = "0812"
+seq = 6
+
+[[actions]]
+action = "Amended on third consideration"
+chamber = "senate"
+date = "2017-05-23"
+full_action = "Amended on third consideration, May 23, 2017 [Senate]"
+pn = "0875"
+seq = 7
+
+[[actions]]
+action = "(Remarks see Senate Journal Page"
+chamber = "senate"
+date = "2017-05-23"
+full_action = "(Remarks see Senate Journal Page 531), May 23, 2017 [Senate]"
+pn = "0875"
+seq = 8
+
+[[actions]]
+action = "Third consideration and final passage"
+chamber = "senate"
+date = "2017-05-24"
+full_action = "Third consideration and final passage, May 24, 2017 (38-12) [Senate]"
+pn = "0875"
+seq = 9
+tally = "38-12"
+
+[[actions]]
+action = "In the House"
+chamber = "house"
+full_action = "In the House [House]"
+pn = "0875"
+seq = 10
+
+[[actions]]
+action = "Referred to"
+body = "JUDICIARY"
+chamber = "house"
+date = "2017-05-25"
+full_action = "Referred to JUDICIARY, May 25, 2017 [House]"
+pn = "0875"
+seq = 11
+
+[[printers_numbers]]
+pn = "0875"
+seq = 1
+
+[[printers_numbers]]
+pn = "0812"
+seq = 2
+
+[[printers_numbers]]
+pn = "0534"
+seq = 3
+
+[[sponsors]]
+member_id = "greenleaf"
+palegis_name = "GREENLEAF"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "argall"
+palegis_name = "ARGALL"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "reschenthaler"
+palegis_name = "RESCHENTHALER"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "mensch"
+palegis_name = "MENSCH"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "yudichak"
+palegis_name = "YUDICHAK"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "folmer"
+palegis_name = "FOLMER"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "browne"
+palegis_name = "BROWNE"
+role = "co"
+seq = 6

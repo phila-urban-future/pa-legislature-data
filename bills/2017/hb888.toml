@@ -1,0 +1,53 @@
+bill_id = "hb888"
+chamber = "house"
+outcome = "died"
+palegis_id = "20170HB0888"
+prime_sponsor = "murt"
+session_year = "2017"
+status = "Referred to ENVIRONMENTAL RESOURCES AND ENERGY, March 17, 2017 [House]"
+title = "An Act amending the act of June 13, 2008 (P.L.182, No.27), known as the Clean Indoor Air Act, further providing for definitions, for prohibition and for enforcement."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2017/hb888"
+
+[[actions]]
+action = "Referred to"
+body = "ENVIRONMENTAL RESOURCES AND ENERGY"
+chamber = "house"
+date = "2017-03-17"
+full_action = "Referred to ENVIRONMENTAL RESOURCES AND ENERGY, March 17, 2017 [House]"
+pn = "0996"
+seq = 1
+
+[[printers_numbers]]
+pn = "0996"
+seq = 1
+
+[[sponsors]]
+member_id = "murt"
+palegis_name = "MURT"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "frankel"
+palegis_name = "FRANKEL"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "freeman"
+palegis_name = "FREEMAN"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "madden"
+palegis_name = "MADDEN"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "rabb"
+palegis_name = "RABB"
+role = "co"
+seq = 4

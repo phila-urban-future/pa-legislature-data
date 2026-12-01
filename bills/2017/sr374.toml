@@ -1,0 +1,35 @@
+bill_id = "sr374"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20170SR0374"
+prime_sponsor = "farnese"
+session_year = "2017"
+status = "Referred to COMMUNITY, ECONOMIC AND RECREATIONAL DEVELOPMENT, May 30, 2018 [Senate]"
+title = "A Concurrent Resolution urging the Pennsylvania Gaming Control Board to study loot boxes and report to the Community, Economic and Recreational Development Committee of the Senate and the Gaming Oversight Committee of the House of Representatives its findings."
+type = "Senate Resolution"
+url = "https://www.palegis.us/legislation/bills/2017/sr374"
+
+[[actions]]
+action = "Referred to"
+body = "COMMUNITY, ECONOMIC AND RECREATIONAL DEVELOPMENT"
+chamber = "senate"
+date = "2018-05-30"
+full_action = "Referred to COMMUNITY, ECONOMIC AND RECREATIONAL DEVELOPMENT, May 30, 2018 [Senate]"
+pn = "1801"
+seq = 1
+
+[[printers_numbers]]
+pn = "1801"
+seq = 1
+
+[[sponsors]]
+member_id = "farnese"
+palegis_name = "FARNESE"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "brewster"
+palegis_name = "BREWSTER"
+role = "co"
+seq = 1

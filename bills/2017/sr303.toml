@@ -1,0 +1,36 @@
+bill_id = "sr303"
+chamber = "senate"
+outcome = "passed"
+palegis_id = "20170SR0303"
+prime_sponsor = "tomlinson_s6"
+session_year = "2017"
+status = "(Remarks see Senate Journal Page 256-257), March 27, 2018 [Senate]"
+title = 'A Resolution recognizing the month of March 2018 as "National Athletic Training Month" in Pennsylvania.'
+type = "Senate Resolution"
+url = "https://www.palegis.us/legislation/bills/2017/sr303"
+
+[[actions]]
+action = "Introduced and adopted"
+chamber = "senate"
+date = "2018-03-27"
+full_action = "Introduced and adopted, March 27, 2018 [Senate]"
+pn = "1601"
+seq = 1
+
+[[actions]]
+action = "(Remarks see Senate Journal Page"
+chamber = "senate"
+date = "2018-03-27"
+full_action = "(Remarks see Senate Journal Page 256-257), March 27, 2018 [Senate]"
+pn = "1601"
+seq = 2
+
+[[printers_numbers]]
+pn = "1601"
+seq = 1
+
+[[sponsors]]
+member_id = "tomlinson_s6"
+palegis_name = "TOMLINSON"
+role = "prime"
+seq = 0

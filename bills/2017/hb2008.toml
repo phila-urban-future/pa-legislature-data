@@ -1,0 +1,29 @@
+bill_id = "hb2008"
+chamber = "house"
+outcome = "died"
+palegis_id = "20170HB2008"
+prime_sponsor = "petrarca"
+session_year = "2017"
+status = "Referred to JUDICIARY, Jan. 11, 2018 [House]"
+title = "A Joint Resolution proposing an amendment to the Constitution of the Commonwealth of Pennsylvania, providing for rights of crime victims."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2017/hb2008"
+
+[[actions]]
+action = "Referred to"
+body = "JUDICIARY"
+chamber = "house"
+date = "2018-01-11"
+full_action = "Referred to JUDICIARY, Jan. 11, 2018 [House]"
+pn = "2878"
+seq = 1
+
+[[printers_numbers]]
+pn = "2878"
+seq = 1
+
+[[sponsors]]
+member_id = "petrarca"
+palegis_name = "PETRARCA"
+role = "prime"
+seq = 0

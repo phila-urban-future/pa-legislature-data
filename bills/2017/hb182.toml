@@ -1,0 +1,23 @@
+actions = []
+bill_id = "hb182"
+chamber = "house"
+outcome = "died"
+palegis_id = "20170HB0182"
+prime_sponsor = "saylor"
+printers_numbers = []
+session_year = "2017"
+title = "An Act amending the act of February 9, 1999 (P.L.1, No.1), known as the Capital Facilities Debt Enabling Act, in capital facilities, further providing for bonds, issue of bonds and notes, maturity, interest, for appropriation for and limitation on redevelopment assistance capital projects and for administration of redevelopment assistance capital projects; and providing for capital budgets."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2017/hb182"
+
+[[sponsors]]
+member_id = "saylor"
+palegis_name = "SAYLOR"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "everett"
+palegis_name = "EVERETT"
+role = "co"
+seq = 1

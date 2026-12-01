@@ -1,0 +1,17 @@
+actions = []
+bill_id = "hb2347"
+chamber = "house"
+outcome = "died"
+palegis_id = "20170HB2347"
+prime_sponsor = "rabb"
+printers_numbers = []
+session_year = "2017"
+title = "An Act amending Title 25 (Elections) of the Pennsylvania Consolidated Statutes, in preliminary provisions, further providing for definitions; in registration system, further providing for departmental responsibilities and for SURE system; in voter registration, further providing for qualifications to register, for methods of voter registration, for application with driver's license application and for government agencies, providing for same day voter registration and for Commonwealth agencies and other entities and further providing for time, for preparation and distribution of applications and for approval of registration applications; in changes in records, further providing for removal notices and providing for effect of inmates being released from correctional facilities; in voting procedures, further providing for application for absentee ballots and providing for early voting; and adding provisions relating to voter education."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2017/hb2347"
+
+[[sponsors]]
+member_id = "rabb"
+palegis_name = "RABB"
+role = "prime"
+seq = 0

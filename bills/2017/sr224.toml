@@ -1,0 +1,36 @@
+bill_id = "sr224"
+chamber = "senate"
+outcome = "passed"
+palegis_id = "20170SR0224"
+prime_sponsor = "tomlinson_s6"
+session_year = "2017"
+status = "(Remarks see Senate Journal Page 1028), Oct. 18, 2017 [Senate]"
+title = 'A Resolution designating the month of October 2017 as "Dysautonomia Awareness Month" in Pennsylvania.'
+type = "Senate Resolution"
+url = "https://www.palegis.us/legislation/bills/2017/sr224"
+
+[[actions]]
+action = "Introduced and adopted"
+chamber = "senate"
+date = "2017-10-18"
+full_action = "Introduced and adopted, Oct. 18, 2017 [Senate]"
+pn = "1272"
+seq = 1
+
+[[actions]]
+action = "(Remarks see Senate Journal Page"
+chamber = "senate"
+date = "2017-10-18"
+full_action = "(Remarks see Senate Journal Page 1028), Oct. 18, 2017 [Senate]"
+pn = "1272"
+seq = 2
+
+[[printers_numbers]]
+pn = "1272"
+seq = 1
+
+[[sponsors]]
+member_id = "tomlinson_s6"
+palegis_name = "TOMLINSON"
+role = "prime"
+seq = 0

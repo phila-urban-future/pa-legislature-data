@@ -1,0 +1,29 @@
+bill_id = "sb993"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20170SB0993"
+prime_sponsor = "hughes"
+session_year = "2017"
+status = "Referred to APPROPRIATIONS, Feb. 22, 2018 [Senate]"
+title = "An Act making appropriations from the State Employees' Retirement Fund and from the SERS Defined Contribution Fund to provide for expenses of the State Employees' Retirement Board for the fiscal year July 1, 2018, to June 30, 2019, and for the payment of bills incurred and remaining unpaid at the close of the fiscal year ending June 30, 2018."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2017/sb993"
+
+[[actions]]
+action = "Referred to"
+body = "APPROPRIATIONS"
+chamber = "senate"
+date = "2018-02-22"
+full_action = "Referred to APPROPRIATIONS, Feb. 22, 2018 [Senate]"
+pn = "1503"
+seq = 1
+
+[[printers_numbers]]
+pn = "1503"
+seq = 1
+
+[[sponsors]]
+member_id = "hughes"
+palegis_name = "HUGHES"
+role = "prime"
+seq = 0

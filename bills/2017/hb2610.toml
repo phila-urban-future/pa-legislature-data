@@ -1,0 +1,65 @@
+bill_id = "hb2610"
+chamber = "house"
+outcome = "died"
+palegis_id = "20170HB2610"
+prime_sponsor = "grove"
+session_year = "2017"
+status = "Referred to STATE GOVERNMENT, Sept. 11, 2018 [House]"
+title = "An Act amending Title 71 (State Government) of the Pennsylvania Consolidated Statutes, providing for general provisions relating to business operations and for contractor verification."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2017/hb2610"
+
+[[actions]]
+action = "Referred to"
+body = "STATE GOVERNMENT"
+chamber = "house"
+date = "2018-09-11"
+full_action = "Referred to STATE GOVERNMENT, Sept. 11, 2018 [House]"
+pn = "3975"
+seq = 1
+
+[[printers_numbers]]
+pn = "3975"
+seq = 1
+
+[[sponsors]]
+member_id = "grove"
+palegis_name = "GROVE"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "phillips_hill_h93"
+palegis_name = "PHILLIPS-HILL"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "ortitay"
+palegis_name = "ORTITAY"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "millard"
+palegis_name = "MILLARD"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "cox"
+palegis_name = "COX"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "cutler"
+palegis_name = "CUTLER"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "zimmerman"
+palegis_name = "ZIMMERMAN"
+role = "co"
+seq = 6

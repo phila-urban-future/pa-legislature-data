@@ -1,0 +1,41 @@
+bill_id = "sb1262"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20170SB1262"
+prime_sponsor = "fontana"
+session_year = "2017"
+status = "Referred to LOCAL GOVERNMENT, Oct. 4, 2018 [Senate]"
+title = "An Act amending Title 53 (Municipalities Generally) of the Pennsylvania Consolidated Statutes, in general provisions relating to government and administration, providing for law enforcement review boards."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2017/sb1262"
+
+[[actions]]
+action = "Referred to"
+body = "LOCAL GOVERNMENT"
+chamber = "senate"
+date = "2018-10-04"
+full_action = "Referred to LOCAL GOVERNMENT, Oct. 4, 2018 [Senate]"
+pn = "2081"
+seq = 1
+
+[[printers_numbers]]
+pn = "2081"
+seq = 1
+
+[[sponsors]]
+member_id = "fontana"
+palegis_name = "FONTANA"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "costa"
+palegis_name = "COSTA"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "hughes"
+palegis_name = "HUGHES"
+role = "co"
+seq = 2

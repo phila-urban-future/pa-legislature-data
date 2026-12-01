@@ -1,0 +1,41 @@
+bill_id = "sb784"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20170SB0784"
+prime_sponsor = "ward_kim"
+session_year = "2017"
+status = "Referred to LOCAL GOVERNMENT, June 22, 2017 [Senate]"
+title = "An Act amending the act of July 6, 1984 (P.L.614, No.127), known as the Sheriff Fee Act, further providing for counties of the second class."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2017/sb784"
+
+[[actions]]
+action = "Referred to"
+body = "LOCAL GOVERNMENT"
+chamber = "senate"
+date = "2017-06-22"
+full_action = "Referred to LOCAL GOVERNMENT, June 22, 2017 [Senate]"
+pn = "1007"
+seq = 1
+
+[[printers_numbers]]
+pn = "1007"
+seq = 1
+
+[[sponsors]]
+member_id = "ward_kim"
+palegis_name = "WARD"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "mensch"
+palegis_name = "MENSCH"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "vulakovich"
+palegis_name = "VULAKOVICH"
+role = "co"
+seq = 2

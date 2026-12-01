@@ -1,0 +1,71 @@
+bill_id = "hb2533"
+chamber = "house"
+outcome = "died"
+palegis_id = "20170HB2533"
+prime_sponsor = "davis"
+session_year = "2017"
+status = "Referred to LOCAL GOVERNMENT, June 27, 2018 [House]"
+title = "An Act amending Title 53 (Municipalities Generally) of the Pennsylvania Consolidated Statutes, establishing the Municipal Water and Wastewater Authority Oversight Commission and providing for its powers and duties; establishing the Municipal Water and Wastewater Authority Oversight Fund; and imposing a fee."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2017/hb2533"
+
+[[actions]]
+action = "Referred to"
+body = "LOCAL GOVERNMENT"
+chamber = "house"
+date = "2018-06-27"
+full_action = "Referred to LOCAL GOVERNMENT, June 27, 2018 [House]"
+pn = "3831"
+seq = 1
+
+[[printers_numbers]]
+pn = "3831"
+seq = 1
+
+[[sponsors]]
+member_id = "davis"
+palegis_name = "DAVIS"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "dean"
+palegis_name = "DEAN"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "thomas"
+palegis_name = "THOMAS"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "davis_h35"
+palegis_name = "A. DAVIS"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "hill_evans"
+palegis_name = "HILL-EVANS"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "driscoll"
+palegis_name = "DRISCOLL"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "daley"
+palegis_name = "DALEY"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "schweyer_h22"
+palegis_name = "SCHWEYER"
+role = "co"
+seq = 7

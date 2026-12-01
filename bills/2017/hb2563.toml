@@ -1,0 +1,53 @@
+bill_id = "hb2563"
+chamber = "house"
+outcome = "died"
+palegis_id = "20170HB2563"
+prime_sponsor = "boback"
+session_year = "2017"
+status = "Referred to EDUCATION, July 17, 2018 [House]"
+title = "An Act authorizing a school district to establish a program to permit retired law enforcement officers to volunteer to provide security services within the school district in exchange for a real property tax credit."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2017/hb2563"
+
+[[actions]]
+action = "Referred to"
+body = "EDUCATION"
+chamber = "house"
+date = "2018-07-17"
+full_action = "Referred to EDUCATION, July 17, 2018 [House]"
+pn = "3869"
+seq = 1
+
+[[printers_numbers]]
+pn = "3869"
+seq = 1
+
+[[sponsors]]
+member_id = "boback"
+palegis_name = "BOBACK"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "brown_h190"
+palegis_name = "V. BROWN"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "neilson"
+palegis_name = "NEILSON"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "murt"
+palegis_name = "MURT"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "barrar"
+palegis_name = "BARRAR"
+role = "co"
+seq = 4

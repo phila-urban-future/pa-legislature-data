@@ -1,0 +1,41 @@
+bill_id = "sb142"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20170SB0142"
+prime_sponsor = "yaw"
+session_year = "2017"
+status = "Referred to ENVIRONMENTAL RESOURCES AND ENERGY, Jan. 20, 2017 [Senate]"
+title = "An Act amending Title 58 (Oil and Gas) of the Pennsylvania Consolidated Statutes, in utilization, providing for unconventional oil and gas conservation by consolidating the Oil and Gas Conservation Law with modifications relating to definitions, standard unit order, process, administration, standard of review, hearings and appeals, establishment of units, integration of various interests, lease extension and scope, providing for gas and hazardous liquids pipelines; and making a related repeal."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2017/sb142"
+
+[[actions]]
+action = "Referred to"
+body = "ENVIRONMENTAL RESOURCES AND ENERGY"
+chamber = "senate"
+date = "2017-01-20"
+full_action = "Referred to ENVIRONMENTAL RESOURCES AND ENERGY, Jan. 20, 2017 [Senate]"
+pn = "0119"
+seq = 1
+
+[[printers_numbers]]
+pn = "0119"
+seq = 1
+
+[[sponsors]]
+member_id = "yaw"
+palegis_name = "YAW"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "vulakovich"
+palegis_name = "VULAKOVICH"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "bartolotta"
+palegis_name = "BARTOLOTTA"
+role = "co"
+seq = 2

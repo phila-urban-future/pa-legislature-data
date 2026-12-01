@@ -1,0 +1,65 @@
+bill_id = "hb2683"
+chamber = "house"
+outcome = "died"
+palegis_id = "20170HB2683"
+prime_sponsor = "metcalfe"
+session_year = "2017"
+status = "Referred to HEALTH, Oct. 1, 2018 [House]"
+title = "An Act providing for informed consent for vaccinations and for penalties."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2017/hb2683"
+
+[[actions]]
+action = "Referred to"
+body = "HEALTH"
+chamber = "house"
+date = "2018-10-01"
+full_action = "Referred to HEALTH, Oct. 1, 2018 [House]"
+pn = "4127"
+seq = 1
+
+[[printers_numbers]]
+pn = "4127"
+seq = 1
+
+[[sponsors]]
+member_id = "metcalfe"
+palegis_name = "METCALFE"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "millard"
+palegis_name = "MILLARD"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "diamond"
+palegis_name = "DIAMOND"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "ryan"
+palegis_name = "RYAN"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "keefer_h92"
+palegis_name = "KEEFER"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "helm"
+palegis_name = "HELM"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "barrar"
+palegis_name = "BARRAR"
+role = "co"
+seq = 6

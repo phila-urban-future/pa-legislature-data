@@ -1,0 +1,67 @@
+bill_id = "sb1067"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20170SB1067"
+prime_sponsor = "williams_anthony"
+session_year = "2017"
+status = "(Remarks see Senate Journal Page 369), April 24, 2018 [Senate]"
+title = "An Act amending Title 42 (Judiciary and Judicial Procedure) of the Pennsylvania Consolidated Statutes, in judicial boards and commissions, providing for adoption of guidelines for administrative probation violations; and, in sentencing, further providing for sentencing generally, for order of probation, for modification or revocation of order of probation, for court-imposed sanctions for offenders violating probation and providing for resentencing of certain offenders incarcerated due to revocation of probation."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2017/sb1067"
+
+[[actions]]
+action = "Referred to"
+body = "JUDICIARY"
+chamber = "senate"
+date = "2018-03-07"
+full_action = "Referred to JUDICIARY, March 7, 2018 [Senate]"
+pn = "1520"
+seq = 1
+
+[[actions]]
+action = "(Remarks see Senate Journal Page"
+chamber = "senate"
+date = "2018-04-24"
+full_action = "(Remarks see Senate Journal Page 369), April 24, 2018 [Senate]"
+pn = "1520"
+seq = 2
+
+[[printers_numbers]]
+pn = "1520"
+seq = 1
+
+[[sponsors]]
+member_id = "williams_anthony"
+palegis_name = "WILLIAMS"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "street"
+palegis_name = "STREET"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "hughes"
+palegis_name = "HUGHES"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "wagner"
+palegis_name = "WAGNER"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "mcgarrigle"
+palegis_name = "McGARRIGLE"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "haywood"
+palegis_name = "HAYWOOD"
+role = "co"
+seq = 5

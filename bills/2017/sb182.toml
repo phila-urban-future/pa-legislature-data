@@ -1,0 +1,59 @@
+bill_id = "sb182"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20170SB0182"
+prime_sponsor = "mcgarrigle"
+session_year = "2017"
+status = "Referred to FINANCE, Jan. 25, 2017 [Senate]"
+title = 'An Act amending the act of March 4, 1971 (P.L.6, No.2), known as the Tax Reform Code of 1971, in city revitalization and improvement zones, further providing for the definition of "city."'
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2017/sb182"
+
+[[actions]]
+action = "Referred to"
+body = "FINANCE"
+chamber = "senate"
+date = "2017-01-25"
+full_action = "Referred to FINANCE, Jan. 25, 2017 [Senate]"
+pn = "0172"
+seq = 1
+
+[[printers_numbers]]
+pn = "0172"
+seq = 1
+
+[[sponsors]]
+member_id = "mcgarrigle"
+palegis_name = "McGARRIGLE"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "rafferty"
+palegis_name = "RAFFERTY"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "brewster"
+palegis_name = "BREWSTER"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "browne"
+palegis_name = "BROWNE"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "mensch"
+palegis_name = "MENSCH"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "reschenthaler"
+palegis_name = "RESCHENTHALER"
+role = "co"
+seq = 5

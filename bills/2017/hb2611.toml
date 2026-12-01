@@ -1,0 +1,29 @@
+bill_id = "hb2611"
+chamber = "house"
+outcome = "died"
+palegis_id = "20170HB2611"
+prime_sponsor = "stephens"
+session_year = "2017"
+status = "Referred to JUDICIARY, Sept. 5, 2018 [House]"
+title = "An Act amending Title 18 (Crimes and Offenses) of the Pennsylvania Consolidated Statutes, in firearms and other dangerous articles, further providing for limitation on the regulation of firearms and ammunition."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2017/hb2611"
+
+[[actions]]
+action = "Referred to"
+body = "JUDICIARY"
+chamber = "house"
+date = "2018-09-05"
+full_action = "Referred to JUDICIARY, Sept. 5, 2018 [House]"
+pn = "3940"
+seq = 1
+
+[[printers_numbers]]
+pn = "3940"
+seq = 1
+
+[[sponsors]]
+member_id = "stephens"
+palegis_name = "STEPHENS"
+role = "prime"
+seq = 0

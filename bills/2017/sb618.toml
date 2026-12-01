@@ -1,0 +1,59 @@
+bill_id = "sb618"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20170SB0618"
+prime_sponsor = "rafferty"
+session_year = "2017"
+status = "Referred to BANKING AND INSURANCE, April 13, 2017 [Senate]"
+title = "An Act amending the act of March 20, 2002 (P.L.154, No.13), known as the Medical Care Availability and Reduction of Error (Mcare) Act, in miscellaneous provisions, establishing the Mcare Commission."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2017/sb618"
+
+[[actions]]
+action = "Referred to"
+body = "BANKING AND INSURANCE"
+chamber = "senate"
+date = "2017-04-13"
+full_action = "Referred to BANKING AND INSURANCE, April 13, 2017 [Senate]"
+pn = "0692"
+seq = 1
+
+[[printers_numbers]]
+pn = "0692"
+seq = 1
+
+[[sponsors]]
+member_id = "rafferty"
+palegis_name = "RAFFERTY"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "greenleaf"
+palegis_name = "GREENLEAF"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "yudichak"
+palegis_name = "YUDICHAK"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "vulakovich"
+palegis_name = "VULAKOVICH"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "yaw"
+palegis_name = "YAW"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "browne"
+palegis_name = "BROWNE"
+role = "co"
+seq = 5

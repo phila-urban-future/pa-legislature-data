@@ -1,0 +1,45 @@
+bill_id = "hr699"
+chamber = "house"
+outcome = "passed"
+palegis_id = "20170HR0699"
+prime_sponsor = "pashinski"
+session_year = "2017"
+status = "(Remarks see House Journal Page 359), April 11, 2018 [House]"
+title = """A Resolution designating April 28, 2018, as "Workers' Memorial Day" in Pennsylvania in memory of workers killed, injured and disabled in the workplace and in recognition of the efforts of the Greater Wilkes-Barre Labor Council."""
+type = "House Resolution"
+url = "https://www.palegis.us/legislation/bills/2017/hr699"
+
+[[actions]]
+action = "INTRODUCED AS NONCONTROVERSIAL RESOLUTION UNDER RULE 35"
+chamber = "house"
+date = "2018-02-26"
+full_action = "INTRODUCED AS NONCONTROVERSIAL RESOLUTION UNDER RULE 35, Feb. 26, 2018 [House]"
+pn = "3033"
+seq = 1
+
+[[actions]]
+action = "Adopted"
+chamber = "house"
+date = "2018-04-11"
+full_action = "Adopted, April 11, 2018 (193-0) [House]"
+pn = "3033"
+seq = 2
+tally = "193-0"
+
+[[actions]]
+action = "(Remarks see House Journal Page"
+chamber = "house"
+date = "2018-04-11"
+full_action = "(Remarks see House Journal Page 359), April 11, 2018 [House]"
+pn = "3033"
+seq = 3
+
+[[printers_numbers]]
+pn = "3033"
+seq = 1
+
+[[sponsors]]
+member_id = "pashinski"
+palegis_name = "PASHINSKI"
+role = "prime"
+seq = 0

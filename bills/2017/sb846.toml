@@ -1,0 +1,47 @@
+bill_id = "sb846"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20170SB0846"
+prime_sponsor = "greenleaf"
+session_year = "2017"
+status = "Referred to JUDICIARY, Aug. 29, 2017 [Senate]"
+title = "An Act amending Title 18 (Crimes and Offenses) of the Pennsylvania Consolidated Statutes, in obstructing governmental operations, further providing for the offenses of weapons or implements for escape and for contraband; and making a conforming amendment."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2017/sb846"
+
+[[actions]]
+action = "Referred to"
+body = "JUDICIARY"
+chamber = "senate"
+date = "2017-08-29"
+full_action = "Referred to JUDICIARY, Aug. 29, 2017 [Senate]"
+pn = "1111"
+seq = 1
+
+[[printers_numbers]]
+pn = "1111"
+seq = 1
+
+[[sponsors]]
+member_id = "greenleaf"
+palegis_name = "GREENLEAF"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "rafferty"
+palegis_name = "RAFFERTY"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "boscola"
+palegis_name = "BOSCOLA"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "yudichak"
+palegis_name = "YUDICHAK"
+role = "co"
+seq = 3

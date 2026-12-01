@@ -1,0 +1,53 @@
+bill_id = "hb1731"
+chamber = "house"
+outcome = "died"
+palegis_id = "20170HB1731"
+prime_sponsor = "conklin"
+session_year = "2017"
+status = "Referred to TRANSPORTATION, Aug. 18, 2017 [House]"
+title = "An Act amending Title 75 (Vehicles) of the Pennsylvania Consolidated Statutes, in size, weight and load, further providing for maximum gross weight of vehicles."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2017/hb1731"
+
+[[actions]]
+action = "Referred to"
+body = "TRANSPORTATION"
+chamber = "house"
+date = "2017-08-18"
+full_action = "Referred to TRANSPORTATION, Aug. 18, 2017 [House]"
+pn = "2316"
+seq = 1
+
+[[printers_numbers]]
+pn = "2316"
+seq = 1
+
+[[sponsors]]
+member_id = "conklin"
+palegis_name = "CONKLIN"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "gillen"
+palegis_name = "GILLEN"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "neilson"
+palegis_name = "NEILSON"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "thomas"
+palegis_name = "THOMAS"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "zimmerman"
+palegis_name = "ZIMMERMAN"
+role = "co"
+seq = 4

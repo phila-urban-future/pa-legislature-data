@@ -1,0 +1,65 @@
+bill_id = "hr596"
+chamber = "house"
+outcome = "died"
+palegis_id = "20170HR0596"
+prime_sponsor = "diamond"
+session_year = "2017"
+status = "Referred to RULES, Nov. 6, 2017 [House]"
+title = "A Resolution amending the Rules of the House of Representatives to provide for budget-related legislation."
+type = "House Resolution"
+url = "https://www.palegis.us/legislation/bills/2017/hr596"
+
+[[actions]]
+action = "Referred to"
+body = "RULES"
+chamber = "house"
+date = "2017-11-06"
+full_action = "Referred to RULES, Nov. 6, 2017 [House]"
+pn = "2680"
+seq = 1
+
+[[printers_numbers]]
+pn = "2680"
+seq = 1
+
+[[sponsors]]
+member_id = "diamond"
+palegis_name = "DIAMOND"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "gillespie"
+palegis_name = "GILLESPIE"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "harris_h82"
+palegis_name = "A. HARRIS"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "miller_brett"
+palegis_name = "B. MILLER"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "thomas"
+palegis_name = "THOMAS"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "neilson"
+palegis_name = "NEILSON"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "watson"
+palegis_name = "WATSON"
+role = "co"
+seq = 6

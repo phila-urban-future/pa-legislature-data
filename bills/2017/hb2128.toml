@@ -1,0 +1,41 @@
+bill_id = "hb2128"
+chamber = "house"
+outcome = "died"
+palegis_id = "20170HB2128"
+prime_sponsor = "christiana"
+session_year = "2017"
+status = "Referred to HEALTH, March 9, 2018 [House]"
+title = "An Act amending the act of July 19, 1979 (P.L.130, No.48), known as the Health Care Facilities Act, in licensing of health care facilities, further providing for definitions, for licensure and for issuance of license; and, in general provisions, repeals and effective date, providing for confidentiality."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2017/hb2128"
+
+[[actions]]
+action = "Referred to"
+body = "HEALTH"
+chamber = "house"
+date = "2018-03-09"
+full_action = "Referred to HEALTH, March 9, 2018 [House]"
+pn = "3103"
+seq = 1
+
+[[printers_numbers]]
+pn = "3103"
+seq = 1
+
+[[sponsors]]
+member_id = "christiana"
+palegis_name = "CHRISTIANA"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "millard"
+palegis_name = "MILLARD"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "ward_h80"
+palegis_name = "WARD"
+role = "co"
+seq = 2

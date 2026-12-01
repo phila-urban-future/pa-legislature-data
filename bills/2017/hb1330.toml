@@ -1,0 +1,53 @@
+bill_id = "hb1330"
+chamber = "house"
+outcome = "died"
+palegis_id = "20170HB1330"
+prime_sponsor = "hanna"
+session_year = "2017"
+status = "Referred to CONSUMER AFFAIRS, May 2, 2017 [House]"
+title = "An Act establishing the Plastic Bag Recycling Advisory Board and providing for a study and report."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2017/hb1330"
+
+[[actions]]
+action = "Referred to"
+body = "CONSUMER AFFAIRS"
+chamber = "house"
+date = "2017-05-02"
+full_action = "Referred to CONSUMER AFFAIRS, May 2, 2017 [House]"
+pn = "1633"
+seq = 1
+
+[[printers_numbers]]
+pn = "1633"
+seq = 1
+
+[[sponsors]]
+member_id = "hanna"
+palegis_name = "HANNA"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "haggerty"
+palegis_name = "HAGGERTY"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "millard"
+palegis_name = "MILLARD"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "brown_h190"
+palegis_name = "V. BROWN"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "farry_h142"
+palegis_name = "FARRY"
+role = "co"
+seq = 4

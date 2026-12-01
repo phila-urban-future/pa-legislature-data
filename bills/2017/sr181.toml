@@ -1,0 +1,42 @@
+bill_id = "sr181"
+chamber = "senate"
+outcome = "passed"
+palegis_id = "20170SR0181"
+prime_sponsor = "argall"
+session_year = "2017"
+status = "(Remarks see Senate Journal Page 930), Sept. 19, 2017 [Senate]"
+title = 'A Resolution commemorating the 283rd anniversary of "Schwenkfelder Thanksgiving Day" on September 24, 2017, in Pennsylvania.'
+type = "Senate Resolution"
+url = "https://www.palegis.us/legislation/bills/2017/sr181"
+
+[[actions]]
+action = "Introduced and adopted"
+chamber = "senate"
+date = "2017-09-19"
+full_action = "Introduced and adopted, Sept. 19, 2017 [Senate]"
+pn = "1165"
+seq = 1
+
+[[actions]]
+action = "(Remarks see Senate Journal Page"
+chamber = "senate"
+date = "2017-09-19"
+full_action = "(Remarks see Senate Journal Page 930), Sept. 19, 2017 [Senate]"
+pn = "1165"
+seq = 2
+
+[[printers_numbers]]
+pn = "1165"
+seq = 1
+
+[[sponsors]]
+member_id = "argall"
+palegis_name = "ARGALL"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "mensch"
+palegis_name = "MENSCH"
+role = "co"
+seq = 1

@@ -1,0 +1,77 @@
+bill_id = "hb264"
+chamber = "house"
+outcome = "died"
+palegis_id = "20170HB0264"
+prime_sponsor = "diamond"
+session_year = "2017"
+status = "Referred to TRANSPORTATION, Jan. 31, 2017 [House]"
+title = "An Act amending Title 75 (Vehicles) of the Pennsylvania Consolidated Statutes, in registration of vehicles, further providing for registration and certificate of title required; in licensing of drivers, further providing for carrying and exhibiting driver's license on demand; and, in inspection of vehicles, further providing for operation of vehicle without official certificate of inspection."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2017/hb264"
+
+[[actions]]
+action = "Referred to"
+body = "TRANSPORTATION"
+chamber = "house"
+date = "2017-01-31"
+full_action = "Referred to TRANSPORTATION, Jan. 31, 2017 [House]"
+pn = "0223"
+seq = 1
+
+[[printers_numbers]]
+pn = "0223"
+seq = 1
+
+[[sponsors]]
+member_id = "diamond"
+palegis_name = "DIAMOND"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "brown_h190"
+palegis_name = "V. BROWN"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "costa_h21"
+palegis_name = "D. COSTA"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "deluca"
+palegis_name = "DeLUCA"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "gabler"
+palegis_name = "GABLER"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "phillips_hill_h93"
+palegis_name = "PHILLIPS-HILL"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "neilson"
+palegis_name = "NEILSON"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "readshaw"
+palegis_name = "READSHAW"
+role = "co"
+seq = 7
+
+[[sponsors]]
+member_id = "zimmerman"
+palegis_name = "ZIMMERMAN"
+role = "co"
+seq = 8

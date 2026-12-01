@@ -1,0 +1,56 @@
+bill_id = "sr248"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20170SR0248"
+prime_sponsor = "eichelberger"
+session_year = "2017"
+status = "Laid on the table (Pursuant to Senate Rule 9), March 19, 2018 [Senate]"
+title = "A Resolution opposing the use of the Keystone Exams as a sole requirement for graduation and calling on the Department of Education of the Commonwealth to authorize alternative requirements for graduation."
+type = "Senate Resolution"
+url = "https://www.palegis.us/legislation/bills/2017/sr248"
+
+[[actions]]
+action = "Referred to"
+body = "EDUCATION"
+chamber = "senate"
+date = "2017-12-07"
+full_action = "Referred to EDUCATION, Dec. 7, 2017 [Senate]"
+pn = "1370"
+seq = 1
+
+[[actions]]
+action = "Reported as amended"
+body = "EDUCATION"
+chamber = "senate"
+date = "2017-12-12"
+full_action = "Reported as amended, Dec. 12, 2017 [Senate]"
+pn = "1381"
+seq = 2
+
+[[actions]]
+action = "Laid on the table (Pursuant to Senate Rule 9)"
+chamber = "senate"
+date = "2018-03-19"
+full_action = "Laid on the table (Pursuant to Senate Rule 9), March 19, 2018 [Senate]"
+pn = "1381"
+seq = 3
+
+[[printers_numbers]]
+pn = "1381"
+seq = 1
+
+[[printers_numbers]]
+pn = "1370"
+seq = 2
+
+[[sponsors]]
+member_id = "eichelberger"
+palegis_name = "EICHELBERGER"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "dinniman"
+palegis_name = "DINNIMAN"
+role = "co"
+seq = 1

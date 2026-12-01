@@ -1,0 +1,29 @@
+bill_id = "hb1088"
+chamber = "house"
+outcome = "died"
+palegis_id = "20170HB1088"
+prime_sponsor = "thomas"
+session_year = "2017"
+status = "Referred to COMMERCE, April 7, 2017 [House]"
+title = 'An Act amending Title 64 (Public Authorities and Quasi-Public Corporations) of the Pennsylvania Consolidated Statutes, in Commonwealth Financing Authority, providing for the definition of "small business" and further providing for indebtedness and for Second Stage Loan Program.'
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2017/hb1088"
+
+[[actions]]
+action = "Referred to"
+body = "COMMERCE"
+chamber = "house"
+date = "2017-04-07"
+full_action = "Referred to COMMERCE, April 7, 2017 [House]"
+pn = "1284"
+seq = 1
+
+[[printers_numbers]]
+pn = "1284"
+seq = 1
+
+[[sponsors]]
+member_id = "thomas"
+palegis_name = "THOMAS"
+role = "prime"
+seq = 0

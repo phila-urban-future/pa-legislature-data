@@ -1,0 +1,47 @@
+bill_id = "hb628"
+chamber = "house"
+outcome = "died"
+palegis_id = "20170HB0628"
+prime_sponsor = "murt"
+session_year = "2017"
+status = "Referred to GAMING OVERSIGHT, Feb. 24, 2017 [House]"
+title = "An Act amending Title 4 (Amusements) of the Pennsylvania Consolidated Statutes, in Pennsylvania Gaming Control Board, further providing for collection of fees and fines; in revenues, further providing for slot machine licensee deposits; and providing for Intellectual Disabilities and Autism Waiting List Account."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2017/hb628"
+
+[[actions]]
+action = "Referred to"
+body = "GAMING OVERSIGHT"
+chamber = "house"
+date = "2017-02-24"
+full_action = "Referred to GAMING OVERSIGHT, Feb. 24, 2017 [House]"
+pn = "0665"
+seq = 1
+
+[[printers_numbers]]
+pn = "0665"
+seq = 1
+
+[[sponsors]]
+member_id = "murt"
+palegis_name = "MURT"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "day"
+palegis_name = "DAY"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "dean"
+palegis_name = "DEAN"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "driscoll"
+palegis_name = "DRISCOLL"
+role = "co"
+seq = 3

@@ -1,0 +1,59 @@
+bill_id = "hb226"
+chamber = "house"
+outcome = "died"
+palegis_id = "20170HB0226"
+prime_sponsor = "sonney"
+session_year = "2017"
+status = "Referred to FINANCE, Jan. 31, 2017 [House]"
+title = "An Act amending the act of December 31, 1965 (P.L.1257, No.511), known as The Local Tax Enabling Act, in local taxes, further providing for limitations on rates of specific taxes."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2017/hb226"
+
+[[actions]]
+action = "Referred to"
+body = "FINANCE"
+chamber = "house"
+date = "2017-01-31"
+full_action = "Referred to FINANCE, Jan. 31, 2017 [House]"
+pn = "0195"
+seq = 1
+
+[[printers_numbers]]
+pn = "0195"
+seq = 1
+
+[[sponsors]]
+member_id = "sonney"
+palegis_name = "SONNEY"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "deluca"
+palegis_name = "DeLUCA"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "farry_h142"
+palegis_name = "FARRY"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "murt"
+palegis_name = "MURT"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "zimmerman"
+palegis_name = "ZIMMERMAN"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "watson"
+palegis_name = "WATSON"
+role = "co"
+seq = 5

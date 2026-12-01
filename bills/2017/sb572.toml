@@ -1,0 +1,59 @@
+bill_id = "sb572"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20170SB0572"
+prime_sponsor = "dinniman"
+session_year = "2017"
+status = "Referred to HEALTH AND HUMAN SERVICES, April 6, 2017 [Senate]"
+title = "An Act providing for the use of investigational drugs, biological products and devices by terminally ill patients under 18 years of age."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2017/sb572"
+
+[[actions]]
+action = "Referred to"
+body = "HEALTH AND HUMAN SERVICES"
+chamber = "senate"
+date = "2017-04-06"
+full_action = "Referred to HEALTH AND HUMAN SERVICES, April 6, 2017 [Senate]"
+pn = "0659"
+seq = 1
+
+[[printers_numbers]]
+pn = "0659"
+seq = 1
+
+[[sponsors]]
+member_id = "dinniman"
+palegis_name = "DINNIMAN"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "fontana"
+palegis_name = "FONTANA"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "vulakovich"
+palegis_name = "VULAKOVICH"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "mensch"
+palegis_name = "MENSCH"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "rafferty"
+palegis_name = "RAFFERTY"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "ward_kim"
+palegis_name = "WARD"
+role = "co"
+seq = 5

@@ -1,0 +1,35 @@
+bill_id = "sb583"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20170SB0583"
+prime_sponsor = "vulakovich"
+session_year = "2017"
+status = "Referred to COMMUNITY, ECONOMIC AND RECREATIONAL DEVELOPMENT, April 17, 2017 [Senate]"
+title = "An Act authorizing a tourism promotion fee for counties of the second class; providing for Second Class County Tourism Promotion Fund and for distribution of money from the Second Class County Tourism Promotion Fund; and establishing the Sports Commission in a county of the second class."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2017/sb583"
+
+[[actions]]
+action = "Referred to"
+body = "COMMUNITY, ECONOMIC AND RECREATIONAL DEVELOPMENT"
+chamber = "senate"
+date = "2017-04-17"
+full_action = "Referred to COMMUNITY, ECONOMIC AND RECREATIONAL DEVELOPMENT, April 17, 2017 [Senate]"
+pn = "0701"
+seq = 1
+
+[[printers_numbers]]
+pn = "0701"
+seq = 1
+
+[[sponsors]]
+member_id = "vulakovich"
+palegis_name = "VULAKOVICH"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "reschenthaler"
+palegis_name = "RESCHENTHALER"
+role = "co"
+seq = 1

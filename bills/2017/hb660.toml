@@ -1,0 +1,65 @@
+bill_id = "hb660"
+chamber = "house"
+outcome = "died"
+palegis_id = "20170HB0660"
+prime_sponsor = "cruz"
+session_year = "2017"
+status = "Referred to TRANSPORTATION, Feb. 28, 2017 [House]"
+title = "An Act amending Title 75 (Vehicles) of the Pennsylvania Consolidated Statutes, in licensing of drivers, further providing for application for driver's license or learner's permit, providing for issuance of driver's license or learner's permit to undocumented resident; establishing the Undocumented Resident Driver's License Services Administration Fund; and imposing penalties."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2017/hb660"
+
+[[actions]]
+action = "Referred to"
+body = "TRANSPORTATION"
+chamber = "house"
+date = "2017-02-28"
+full_action = "Referred to TRANSPORTATION, Feb. 28, 2017 [House]"
+pn = "0698"
+seq = 1
+
+[[printers_numbers]]
+pn = "0698"
+seq = 1
+
+[[sponsors]]
+member_id = "cruz"
+palegis_name = "CRUZ"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "youngblood"
+palegis_name = "YOUNGBLOOD"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "schweyer_h22"
+palegis_name = "SCHWEYER"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "caltagirone"
+palegis_name = "CALTAGIRONE"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "schlossberg"
+palegis_name = "SCHLOSSBERG"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "brown_h190"
+palegis_name = "V. BROWN"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "thomas"
+palegis_name = "THOMAS"
+role = "co"
+seq = 6

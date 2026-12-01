@@ -1,0 +1,167 @@
+bill_id = "hb1773"
+chamber = "house"
+outcome = "died"
+palegis_id = "20170HB1773"
+prime_sponsor = "gabler"
+session_year = "2017"
+status = "Referred to TRANSPORTATION, Jan. 26, 2018 [Senate]"
+title = 'An Act repealing in part the act of June 13, 1836 (P.L.551, No.169), entitled "An act relating to roads, highways and bridges."'
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2017/hb1773"
+
+[[actions]]
+action = "Referred to"
+body = "STATE GOVERNMENT"
+chamber = "house"
+date = "2017-09-12"
+full_action = "Referred to STATE GOVERNMENT, Sept. 12, 2017 [House]"
+pn = "2401"
+seq = 1
+
+[[actions]]
+action = "Reported as amended"
+body = "STATE GOVERNMENT"
+chamber = "house"
+date = "2017-12-12"
+full_action = "Reported as amended, Dec. 12, 2017 [House]"
+pn = "2816"
+seq = 2
+
+[[actions]]
+action = "First consideration"
+chamber = "house"
+date = "2017-12-12"
+full_action = "First consideration, Dec. 12, 2017 [House]"
+pn = "2816"
+seq = 3
+
+[[actions]]
+action = "Laid on the table"
+chamber = "house"
+date = "2017-12-12"
+full_action = "Laid on the table, Dec. 12, 2017 [House]"
+pn = "2816"
+seq = 4
+
+[[actions]]
+action = "Removed from table"
+chamber = "house"
+date = "2018-01-22"
+full_action = "Removed from table, Jan. 22, 2018 [House]"
+pn = "2816"
+seq = 5
+
+[[actions]]
+action = "Second consideration"
+chamber = "house"
+date = "2018-01-23"
+full_action = "Second consideration, Jan. 23, 2018 [House]"
+pn = "2816"
+seq = 6
+
+[[actions]]
+action = "Re-committed to"
+body = "APPROPRIATIONS"
+chamber = "house"
+date = "2018-01-23"
+full_action = "Re-committed to APPROPRIATIONS, Jan. 23, 2018 [House]"
+pn = "2816"
+seq = 7
+
+[[actions]]
+action = "Re-reported as committed"
+body = "APPROPRIATIONS"
+chamber = "house"
+date = "2018-01-24"
+full_action = "Re-reported as committed, Jan. 24, 2018 [House]"
+pn = "2816"
+seq = 8
+
+[[actions]]
+action = "Third consideration and final passage"
+chamber = "house"
+date = "2018-01-24"
+full_action = "Third consideration and final passage, Jan. 24, 2018 (156-31) [House]"
+pn = "2816"
+seq = 9
+tally = "156-31"
+
+[[actions]]
+action = "(Remarks see House Journal Page"
+chamber = "house"
+date = "2018-01-24"
+full_action = "(Remarks see House Journal Page 57-58), Jan. 24, 2018 [House]"
+pn = "2816"
+seq = 10
+
+[[actions]]
+action = "In the Senate"
+chamber = "senate"
+full_action = "In the Senate [Senate]"
+pn = "2816"
+seq = 11
+
+[[actions]]
+action = "Referred to"
+body = "TRANSPORTATION"
+chamber = "senate"
+date = "2018-01-26"
+full_action = "Referred to TRANSPORTATION, Jan. 26, 2018 [Senate]"
+pn = "2816"
+seq = 12
+
+[[printers_numbers]]
+pn = "2816"
+seq = 1
+
+[[printers_numbers]]
+pn = "2401"
+seq = 2
+
+[[sponsors]]
+member_id = "gabler"
+palegis_name = "GABLER"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "james"
+palegis_name = "JAMES"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "neilson"
+palegis_name = "NEILSON"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "ward_h80"
+palegis_name = "WARD"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "wheeland"
+palegis_name = "WHEELAND"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "zimmerman"
+palegis_name = "ZIMMERMAN"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "ryan"
+palegis_name = "RYAN"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "sankey"
+palegis_name = "SANKEY"
+role = "co"
+seq = 7

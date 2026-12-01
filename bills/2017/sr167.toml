@@ -1,0 +1,36 @@
+bill_id = "sr167"
+chamber = "senate"
+outcome = "passed"
+palegis_id = "20170SR0167"
+prime_sponsor = "hughes"
+session_year = "2017"
+status = "Transmitted as directed, July 24, 2017 [Senate]"
+title = 'A Resolution urging Amtrak to comply with H.R. 4838 and immediately rename the 30th Street Station as the "William H. Gray III 30th Street Station."'
+type = "Senate Resolution"
+url = "https://www.palegis.us/legislation/bills/2017/sr167"
+
+[[actions]]
+action = "Introduced and adopted"
+chamber = "senate"
+date = "2017-07-08"
+full_action = "Introduced and adopted, July 8, 2017 [Senate]"
+pn = "1084"
+seq = 1
+
+[[actions]]
+action = "Transmitted as directed"
+chamber = "senate"
+date = "2017-07-24"
+full_action = "Transmitted as directed, July 24, 2017 [Senate]"
+pn = "1084"
+seq = 2
+
+[[printers_numbers]]
+pn = "1084"
+seq = 1
+
+[[sponsors]]
+member_id = "hughes"
+palegis_name = "HUGHES"
+role = "prime"
+seq = 0

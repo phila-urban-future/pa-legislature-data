@@ -1,0 +1,35 @@
+bill_id = "sb971"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20170SB0971"
+prime_sponsor = "mcgarrigle"
+session_year = "2017"
+status = "Referred to CONSUMER PROTECTION AND PROFESSIONAL LICENSURE, Dec. 6, 2017 [Senate]"
+title = "An Act amending Title 66 (Public Utilities) of the Pennsylvania Consolidated Statutes, in service and facilities, further providing for duty of owners of rental property and for waiver of subchapter prohibited."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2017/sb971"
+
+[[actions]]
+action = "Referred to"
+body = "CONSUMER PROTECTION AND PROFESSIONAL LICENSURE"
+chamber = "senate"
+date = "2017-12-06"
+full_action = "Referred to CONSUMER PROTECTION AND PROFESSIONAL LICENSURE, Dec. 6, 2017 [Senate]"
+pn = "1365"
+seq = 1
+
+[[printers_numbers]]
+pn = "1365"
+seq = 1
+
+[[sponsors]]
+member_id = "mcgarrigle"
+palegis_name = "McGARRIGLE"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "eichelberger"
+palegis_name = "EICHELBERGER"
+role = "co"
+seq = 1

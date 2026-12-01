@@ -1,0 +1,83 @@
+bill_id = "sb603"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20170SB0603"
+prime_sponsor = "rafferty"
+session_year = "2017"
+status = "Referred to HEALTH AND HUMAN SERVICES, April 13, 2017 [Senate]"
+title = "An Act providing for remediation of real property contaminated by methamphetamine production, for decontamination guidelines to be developed by Department of Health and for restitution; prohibiting certain activity relating to certain property; providing for enforcement; establishing immunity for real estate professionals under certain circumstances; and authorizing fees."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2017/sb603"
+
+[[actions]]
+action = "Referred to"
+body = "HEALTH AND HUMAN SERVICES"
+chamber = "senate"
+date = "2017-04-13"
+full_action = "Referred to HEALTH AND HUMAN SERVICES, April 13, 2017 [Senate]"
+pn = "0680"
+seq = 1
+
+[[printers_numbers]]
+pn = "0680"
+seq = 1
+
+[[sponsors]]
+member_id = "rafferty"
+palegis_name = "RAFFERTY"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "yaw"
+palegis_name = "YAW"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "yudichak"
+palegis_name = "YUDICHAK"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "brewster"
+palegis_name = "BREWSTER"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "costa"
+palegis_name = "COSTA"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "tartaglione"
+palegis_name = "TARTAGLIONE"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "boscola"
+palegis_name = "BOSCOLA"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "browne"
+palegis_name = "BROWNE"
+role = "co"
+seq = 7
+
+[[sponsors]]
+member_id = "mensch"
+palegis_name = "MENSCH"
+role = "co"
+seq = 8
+
+[[sponsors]]
+member_id = "scarnati"
+palegis_name = "SCARNATI"
+role = "co"
+seq = 9

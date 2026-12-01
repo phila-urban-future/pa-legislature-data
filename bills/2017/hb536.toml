@@ -1,0 +1,53 @@
+bill_id = "hb536"
+chamber = "house"
+outcome = "died"
+palegis_id = "20170HB0536"
+prime_sponsor = "thomas"
+session_year = "2017"
+status = "Referred to ENVIRONMENTAL RESOURCES AND ENERGY, Feb. 17, 2017 [House]"
+title = "An Act amending the act of April 9, 1929 (P.L.177, No.175), known as The Administrative Code of 1929, in powers and duties of Department of Environmental Protection, further providing for cooperation with municipalities."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2017/hb536"
+
+[[actions]]
+action = "Referred to"
+body = "ENVIRONMENTAL RESOURCES AND ENERGY"
+chamber = "house"
+date = "2017-02-17"
+full_action = "Referred to ENVIRONMENTAL RESOURCES AND ENERGY, Feb. 17, 2017 [House]"
+pn = "0562"
+seq = 1
+
+[[printers_numbers]]
+pn = "0562"
+seq = 1
+
+[[sponsors]]
+member_id = "thomas"
+palegis_name = "THOMAS"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "bullock"
+palegis_name = "BULLOCK"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "brown_h190"
+palegis_name = "V. BROWN"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "solomon"
+palegis_name = "SOLOMON"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "costa_h21"
+palegis_name = "D. COSTA"
+role = "co"
+seq = 4

@@ -1,0 +1,47 @@
+bill_id = "sb150"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20170SB0150"
+prime_sponsor = "leach"
+session_year = "2017"
+status = "Referred to LABOR AND INDUSTRY, Sept. 6, 2017 [Senate]"
+title = "An Act amending the act of January 17, 1968 (P.L.11, No.5), known as The Minimum Wage Act of 1968, further providing for definitions, for minimum wages and for civil actions."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2017/sb150"
+
+[[actions]]
+action = "Referred to"
+body = "LABOR AND INDUSTRY"
+chamber = "senate"
+date = "2017-09-06"
+full_action = "Referred to LABOR AND INDUSTRY, Sept. 6, 2017 [Senate]"
+pn = "1132"
+seq = 1
+
+[[printers_numbers]]
+pn = "1132"
+seq = 1
+
+[[sponsors]]
+member_id = "leach"
+palegis_name = "LEACH"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "fontana"
+palegis_name = "FONTANA"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "costa"
+palegis_name = "COSTA"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "hughes"
+palegis_name = "HUGHES"
+role = "co"
+seq = 3

@@ -1,0 +1,41 @@
+bill_id = "hb2464"
+chamber = "house"
+outcome = "died"
+palegis_id = "20170HB2464"
+prime_sponsor = "briggs"
+session_year = "2017"
+status = "Referred to FINANCE, June 5, 2018 [House]"
+title = "An Act amending the act of March 4, 1971 (P.L.6, No.2), known as the Tax Reform Code of 1971, in entertainment production tax credit, further providing for the definition of postproduction expense."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2017/hb2464"
+
+[[actions]]
+action = "Referred to"
+body = "FINANCE"
+chamber = "house"
+date = "2018-06-05"
+full_action = "Referred to FINANCE, June 5, 2018 [House]"
+pn = "3606"
+seq = 1
+
+[[printers_numbers]]
+pn = "3606"
+seq = 1
+
+[[sponsors]]
+member_id = "briggs"
+palegis_name = "BRIGGS"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "murt"
+palegis_name = "MURT"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "daley"
+palegis_name = "DALEY"
+role = "co"
+seq = 2

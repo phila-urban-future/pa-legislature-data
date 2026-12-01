@@ -1,0 +1,71 @@
+bill_id = "hr361"
+chamber = "house"
+outcome = "died"
+palegis_id = "20170HR0361"
+prime_sponsor = "rapp"
+session_year = "2017"
+status = "Referred to EDUCATION, June 1, 2017 [House]"
+title = "A Resolution directing the Joint State Government Commission to establish an advisory committee to conduct a study on alternative education programs in this Commonwealth and to report its findings and recommendations to the House of Representatives."
+type = "House Resolution"
+url = "https://www.palegis.us/legislation/bills/2017/hr361"
+
+[[actions]]
+action = "Referred to"
+body = "EDUCATION"
+chamber = "house"
+date = "2017-06-01"
+full_action = "Referred to EDUCATION, June 1, 2017 [House]"
+pn = "1881"
+seq = 1
+
+[[printers_numbers]]
+pn = "1881"
+seq = 1
+
+[[sponsors]]
+member_id = "rapp"
+palegis_name = "RAPP"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "saylor"
+palegis_name = "SAYLOR"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "ward_h80"
+palegis_name = "WARD"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "pickett"
+palegis_name = "PICKETT"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "kinsey"
+palegis_name = "KINSEY"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "millard"
+palegis_name = "MILLARD"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "rozzi"
+palegis_name = "ROZZI"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "zimmerman"
+palegis_name = "ZIMMERMAN"
+role = "co"
+seq = 7

@@ -1,0 +1,17 @@
+actions = []
+bill_id = "hb2335"
+chamber = "house"
+outcome = "died"
+palegis_id = "20170HB2335"
+prime_sponsor = "bizzarro"
+printers_numbers = []
+session_year = "2017"
+title = "An Act amending Title 25 (Elections) of the Pennsylvania Consolidated Statutes, in voter registration, further providing for methods of voter registration, providing for same-day voter registration and further providing for time and for preparation and distribution of applications."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2017/hb2335"
+
+[[sponsors]]
+member_id = "bizzarro"
+palegis_name = "BIZZARRO"
+role = "prime"
+seq = 0

@@ -1,0 +1,59 @@
+bill_id = "sb1035"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20170SB1035"
+prime_sponsor = "hutchinson"
+session_year = "2017"
+status = "Referred to TRANSPORTATION, March 22, 2018 [Senate]"
+title = "An Act amending the act of June 1, 1945 (P.L.1242, No.428), known as the State Highway Law, in rural State highway system and State highways in cities, boroughs and towns, further providing for improvement, reconstruction and maintenance."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2017/sb1035"
+
+[[actions]]
+action = "Referred to"
+body = "TRANSPORTATION"
+chamber = "senate"
+date = "2018-03-22"
+full_action = "Referred to TRANSPORTATION, March 22, 2018 [Senate]"
+pn = "1575"
+seq = 1
+
+[[printers_numbers]]
+pn = "1575"
+seq = 1
+
+[[sponsors]]
+member_id = "hutchinson"
+palegis_name = "HUTCHINSON"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "baker"
+palegis_name = "BAKER"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "argall"
+palegis_name = "ARGALL"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "schwank"
+palegis_name = "SCHWANK"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "ward_kim"
+palegis_name = "WARD"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "stefano"
+palegis_name = "STEFANO"
+role = "co"
+seq = 5

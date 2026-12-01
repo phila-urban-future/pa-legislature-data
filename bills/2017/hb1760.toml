@@ -1,0 +1,29 @@
+bill_id = "hb1760"
+chamber = "house"
+outcome = "died"
+palegis_id = "20170HB1760"
+prime_sponsor = "thomas"
+session_year = "2017"
+status = "Referred to COMMERCE, Sept. 5, 2017 [House]"
+title = "An Act amending Title 12 (Commerce and Trade) of the Pennsylvania Consolidated Statutes, providing for diverse business participation in Redevelopment Assistance Capital Program."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2017/hb1760"
+
+[[actions]]
+action = "Referred to"
+body = "COMMERCE"
+chamber = "house"
+date = "2017-09-05"
+full_action = "Referred to COMMERCE, Sept. 5, 2017 [House]"
+pn = "2360"
+seq = 1
+
+[[printers_numbers]]
+pn = "2360"
+seq = 1
+
+[[sponsors]]
+member_id = "thomas"
+palegis_name = "THOMAS"
+role = "prime"
+seq = 0

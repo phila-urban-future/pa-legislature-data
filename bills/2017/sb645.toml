@@ -1,0 +1,53 @@
+bill_id = "sb645"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20170SB0645"
+prime_sponsor = "rafferty"
+session_year = "2017"
+status = "Referred to ENVIRONMENTAL RESOURCES AND ENERGY, April 20, 2017 [Senate]"
+title = "An Act amending the act of July 7, 1980 (P.L.380, No.97), known as the Solid Waste Management Act, in enforcement and remedies, further providing for criminal penalties."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2017/sb645"
+
+[[actions]]
+action = "Referred to"
+body = "ENVIRONMENTAL RESOURCES AND ENERGY"
+chamber = "senate"
+date = "2017-04-20"
+full_action = "Referred to ENVIRONMENTAL RESOURCES AND ENERGY, April 20, 2017 [Senate]"
+pn = "0733"
+seq = 1
+
+[[printers_numbers]]
+pn = "0733"
+seq = 1
+
+[[sponsors]]
+member_id = "rafferty"
+palegis_name = "RAFFERTY"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "brewster"
+palegis_name = "BREWSTER"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "schwank"
+palegis_name = "SCHWANK"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "costa"
+palegis_name = "COSTA"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "yudichak"
+palegis_name = "YUDICHAK"
+role = "co"
+seq = 4

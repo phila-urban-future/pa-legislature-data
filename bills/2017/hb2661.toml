@@ -1,0 +1,41 @@
+bill_id = "hb2661"
+chamber = "house"
+outcome = "died"
+palegis_id = "20170HB2661"
+prime_sponsor = "quinn_h168"
+session_year = "2017"
+status = "Referred to STATE GOVERNMENT, Sept. 24, 2018 [House]"
+title = "An Act amending the act of June 3, 1937 (P.L.1333, No.320), known as the Pennsylvania Election Code, in preliminary provisions, further providing for definitions; in qualifications of electors, further providing for qualifications of electors at primaries; in party organization, further providing for only enrolled electors to vote at primaries or hold party offices; in nomination of candidates, further providing for candidates to be nominated and party officers to be elected at primaries and providing for procedure for unenrolled electors to cast primary ballots; and, in preparation for and conduct of primaries and elections, further providing for manner of applying to vote, persons entitled to vote, voter's certificates, entries to be made in district register, numbered lists of voters and challenges."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2017/hb2661"
+
+[[actions]]
+action = "Referred to"
+body = "STATE GOVERNMENT"
+chamber = "house"
+date = "2018-09-24"
+full_action = "Referred to STATE GOVERNMENT, Sept. 24, 2018 [House]"
+pn = "4043"
+seq = 1
+
+[[printers_numbers]]
+pn = "4043"
+seq = 1
+
+[[sponsors]]
+member_id = "quinn_h168"
+palegis_name = "C. QUINN"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "solomon"
+palegis_name = "SOLOMON"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "farry_h142"
+palegis_name = "FARRY"
+role = "co"
+seq = 2

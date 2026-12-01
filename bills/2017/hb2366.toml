@@ -1,0 +1,23 @@
+actions = []
+bill_id = "hb2366"
+chamber = "house"
+outcome = "died"
+palegis_id = "20170HB2366"
+prime_sponsor = "costa_h21"
+printers_numbers = []
+session_year = "2017"
+title = "An Act amending the act of February 14, 2008 (P.L.6, No.3), known as the Right-to-Know Law, in procedure, further providing for exceptions for public records."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2017/hb2366"
+
+[[sponsors]]
+member_id = "costa_h21"
+palegis_name = "D. COSTA"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "roebuck"
+palegis_name = "ROEBUCK"
+role = "co"
+seq = 1

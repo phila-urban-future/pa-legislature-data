@@ -1,0 +1,237 @@
+bill_id = "sb625"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20170SB0625"
+prime_sponsor = "brooks"
+session_year = "2017"
+status = "Referred to STATE GOVERNMENT, Oct. 26, 2017 [House]"
+title = 'An Act amending the act of March 4, 1970 (P.L.128, No.49), entitled "An act granting to the Governor of the Commonwealth the sole authority for regulating the display of the flag of the United States from any public ground or building and from any ground or building of certain other institutions," further providing for display of flag.'
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2017/sb625"
+
+[[actions]]
+action = "Referred to"
+body = "STATE GOVERNMENT"
+chamber = "senate"
+date = "2017-04-17"
+full_action = "Referred to STATE GOVERNMENT, April 17, 2017 [Senate]"
+pn = "0702"
+seq = 1
+
+[[actions]]
+action = "Reported as committed"
+body = "STATE GOVERNMENT"
+chamber = "senate"
+date = "2017-09-19"
+full_action = "Reported as committed, Sept. 19, 2017 [Senate]"
+pn = "0702"
+seq = 2
+
+[[actions]]
+action = "First consideration"
+chamber = "senate"
+date = "2017-09-19"
+full_action = "First consideration, Sept. 19, 2017 [Senate]"
+pn = "0702"
+seq = 3
+
+[[actions]]
+action = "Second consideration"
+chamber = "senate"
+date = "2017-10-03"
+full_action = "Second consideration, Oct. 3, 2017 [Senate]"
+pn = "0702"
+seq = 4
+
+[[actions]]
+action = "Re-referred to"
+body = "APPROPRIATIONS"
+chamber = "senate"
+date = "2017-10-03"
+full_action = "Re-referred to APPROPRIATIONS, Oct. 3, 2017 [Senate]"
+pn = "0702"
+seq = 5
+
+[[actions]]
+action = "Re-reported as committed"
+body = "APPROPRIATIONS"
+chamber = "senate"
+date = "2017-10-23"
+full_action = "Re-reported as committed, Oct. 23, 2017 [Senate]"
+pn = "0702"
+seq = 6
+
+[[actions]]
+action = "Amended on third consideration"
+chamber = "senate"
+date = "2017-10-24"
+full_action = "Amended on third consideration, Oct. 24, 2017 [Senate]"
+pn = "1288"
+seq = 7
+
+[[actions]]
+action = "Third consideration and final passage"
+chamber = "senate"
+date = "2017-10-25"
+full_action = "Third consideration and final passage, Oct. 25, 2017 (50-0) [Senate]"
+pn = "1288"
+seq = 8
+tally = "50-0"
+
+[[actions]]
+action = "(Remarks see Senate Journal Page"
+chamber = "senate"
+date = "2017-10-25"
+full_action = "(Remarks see Senate Journal Page 1067), Oct. 25, 2017 [Senate]"
+pn = "1288"
+seq = 9
+
+[[actions]]
+action = "In the House"
+chamber = "house"
+full_action = "In the House [House]"
+pn = "1288"
+seq = 10
+
+[[actions]]
+action = "Referred to"
+body = "STATE GOVERNMENT"
+chamber = "house"
+date = "2017-10-26"
+full_action = "Referred to STATE GOVERNMENT, Oct. 26, 2017 [House]"
+pn = "1288"
+seq = 11
+
+[[printers_numbers]]
+pn = "1288"
+seq = 1
+
+[[printers_numbers]]
+pn = "0702"
+seq = 2
+
+[[sponsors]]
+member_id = "brooks"
+palegis_name = "BROOKS"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "langerholc"
+palegis_name = "LANGERHOLC"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "rafferty"
+palegis_name = "RAFFERTY"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "greenleaf"
+palegis_name = "GREENLEAF"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "white_s41"
+palegis_name = "WHITE"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "brewster"
+palegis_name = "BREWSTER"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "costa"
+palegis_name = "COSTA"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "killion_s9"
+palegis_name = "KILLION"
+role = "co"
+seq = 7
+
+[[sponsors]]
+member_id = "tartaglione"
+palegis_name = "TARTAGLIONE"
+role = "co"
+seq = 8
+
+[[sponsors]]
+member_id = "folmer"
+palegis_name = "FOLMER"
+role = "co"
+seq = 9
+
+[[sponsors]]
+member_id = "ward_kim"
+palegis_name = "WARD"
+role = "co"
+seq = 10
+
+[[sponsors]]
+member_id = "scarnati"
+palegis_name = "SCARNATI"
+role = "co"
+seq = 11
+
+[[sponsors]]
+member_id = "mcgarrigle"
+palegis_name = "McGARRIGLE"
+role = "co"
+seq = 12
+
+[[sponsors]]
+member_id = "argall"
+palegis_name = "ARGALL"
+role = "co"
+seq = 13
+
+[[sponsors]]
+member_id = "yaw"
+palegis_name = "YAW"
+role = "co"
+seq = 14
+
+[[sponsors]]
+member_id = "reschenthaler"
+palegis_name = "RESCHENTHALER"
+role = "co"
+seq = 15
+
+[[sponsors]]
+member_id = "hutchinson"
+palegis_name = "HUTCHINSON"
+role = "co"
+seq = 16
+
+[[sponsors]]
+member_id = "regan"
+palegis_name = "REGAN"
+role = "co"
+seq = 17
+
+[[sponsors]]
+member_id = "aument"
+palegis_name = "AUMENT"
+role = "co"
+seq = 18
+
+[[sponsors]]
+member_id = "mensch"
+palegis_name = "MENSCH"
+role = "co"
+seq = 19
+
+[[sponsors]]
+member_id = "browne"
+palegis_name = "BROWNE"
+role = "co"
+seq = 20

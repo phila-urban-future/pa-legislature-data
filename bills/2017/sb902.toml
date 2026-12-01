@@ -1,0 +1,71 @@
+bill_id = "sb902"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20170SB0902"
+prime_sponsor = "folmer"
+session_year = "2017"
+status = "Referred to BANKING AND INSURANCE, Sept. 26, 2017 [Senate]"
+title = "An Act authorizing employees of the Commonwealth and political subdivisions to establish health savings accounts; and providing for the requirements of health savings accounts and for tax exemption under certain circumstances."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2017/sb902"
+
+[[actions]]
+action = "Referred to"
+body = "BANKING AND INSURANCE"
+chamber = "senate"
+date = "2017-09-26"
+full_action = "Referred to BANKING AND INSURANCE, Sept. 26, 2017 [Senate]"
+pn = "1207"
+seq = 1
+
+[[printers_numbers]]
+pn = "1207"
+seq = 1
+
+[[sponsors]]
+member_id = "folmer"
+palegis_name = "FOLMER"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "mensch"
+palegis_name = "MENSCH"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "vulakovich"
+palegis_name = "VULAKOVICH"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "martin"
+palegis_name = "MARTIN"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "disanto"
+palegis_name = "DiSANTO"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "stefano"
+palegis_name = "STEFANO"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "browne"
+palegis_name = "BROWNE"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "aument"
+palegis_name = "AUMENT"
+role = "co"
+seq = 7

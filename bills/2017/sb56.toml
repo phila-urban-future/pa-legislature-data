@@ -1,0 +1,72 @@
+bill_id = "sb56"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20170SB0056"
+prime_sponsor = "greenleaf"
+session_year = "2017"
+status = "Laid on the table (Pursuant to Senate Rule 9), July 17, 2017 [Senate]"
+title = "An Act amending Title 75 (Vehicles) of the Pennsylvania Consolidated Statutes, in safety and anti-pollution equipment, further providing for windshield obstructions and wipers."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2017/sb56"
+
+[[actions]]
+action = "Referred to"
+body = "TRANSPORTATION"
+chamber = "senate"
+date = "2017-01-12"
+full_action = "Referred to TRANSPORTATION, Jan. 12, 2017 [Senate]"
+pn = "0037"
+seq = 1
+
+[[actions]]
+action = "Reported as committed"
+body = "TRANSPORTATION"
+chamber = "senate"
+date = "2017-06-21"
+full_action = "Reported as committed, June 21, 2017 [Senate]"
+pn = "0037"
+seq = 2
+
+[[actions]]
+action = "First consideration"
+chamber = "senate"
+date = "2017-06-21"
+full_action = "First consideration, June 21, 2017 [Senate]"
+pn = "0037"
+seq = 3
+
+[[actions]]
+action = "Laid on the table (Pursuant to Senate Rule 9)"
+chamber = "senate"
+date = "2017-07-17"
+full_action = "Laid on the table (Pursuant to Senate Rule 9), July 17, 2017 [Senate]"
+pn = "0037"
+seq = 4
+
+[[printers_numbers]]
+pn = "0037"
+seq = 1
+
+[[sponsors]]
+member_id = "greenleaf"
+palegis_name = "GREENLEAF"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "vulakovich"
+palegis_name = "VULAKOVICH"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "rafferty"
+palegis_name = "RAFFERTY"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "brewster"
+palegis_name = "BREWSTER"
+role = "co"
+seq = 3

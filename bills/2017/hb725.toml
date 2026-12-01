@@ -1,0 +1,29 @@
+bill_id = "hb725"
+chamber = "house"
+outcome = "died"
+palegis_id = "20170HB0725"
+prime_sponsor = "hanna"
+session_year = "2017"
+status = "Referred to TRANSPORTATION, March 7, 2017 [House]"
+title = "An Act amending Title 75 (Vehicles) of the Pennsylvania Consolidated Statutes, in fees, further providing for certificate of title and for security interest."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2017/hb725"
+
+[[actions]]
+action = "Referred to"
+body = "TRANSPORTATION"
+chamber = "house"
+date = "2017-03-07"
+full_action = "Referred to TRANSPORTATION, March 7, 2017 [House]"
+pn = "0791"
+seq = 1
+
+[[printers_numbers]]
+pn = "0791"
+seq = 1
+
+[[sponsors]]
+member_id = "hanna"
+palegis_name = "HANNA"
+role = "prime"
+seq = 0

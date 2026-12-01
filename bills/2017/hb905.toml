@@ -1,0 +1,41 @@
+bill_id = "hb905"
+chamber = "house"
+outcome = "died"
+palegis_id = "20170HB0905"
+prime_sponsor = "murt"
+session_year = "2017"
+status = "Referred to STATE GOVERNMENT, March 20, 2017 [House]"
+title = "An Act amending Title 71 (State Government) of the Pennsylvania Consolidated Statutes, in retirement for State employees and officers, further providing for creditable nonstate service and for contributions for the purchase of credit for creditable nonstate service."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2017/hb905"
+
+[[actions]]
+action = "Referred to"
+body = "STATE GOVERNMENT"
+chamber = "house"
+date = "2017-03-20"
+full_action = "Referred to STATE GOVERNMENT, March 20, 2017 [House]"
+pn = "1026"
+seq = 1
+
+[[printers_numbers]]
+pn = "1026"
+seq = 1
+
+[[sponsors]]
+member_id = "murt"
+palegis_name = "MURT"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "driscoll"
+palegis_name = "DRISCOLL"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "pashinski"
+palegis_name = "PASHINSKI"
+role = "co"
+seq = 2

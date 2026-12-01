@@ -1,0 +1,65 @@
+bill_id = "hb1572"
+chamber = "house"
+outcome = "died"
+palegis_id = "20170HB1572"
+prime_sponsor = "rabb"
+session_year = "2017"
+status = "Referred to STATE GOVERNMENT, June 16, 2017 [House]"
+title = "An Act amending the act of June 3, 1937 (P.L.1333, No.320), known as the Pennsylvania Election Code, in dates of elections and primaries and special elections, providing for fines imposed for certain resignations and establishing the Special Election Fund."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2017/hb1572"
+
+[[actions]]
+action = "Referred to"
+body = "STATE GOVERNMENT"
+chamber = "house"
+date = "2017-06-16"
+full_action = "Referred to STATE GOVERNMENT, June 16, 2017 [House]"
+pn = "2049"
+seq = 1
+
+[[printers_numbers]]
+pn = "2049"
+seq = 1
+
+[[sponsors]]
+member_id = "rabb"
+palegis_name = "RABB"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "diamond"
+palegis_name = "DIAMOND"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "irvin"
+palegis_name = "IRVIN"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "rothman_h87"
+palegis_name = "ROTHMAN"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "solomon"
+palegis_name = "SOLOMON"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "mcclinton"
+palegis_name = "McCLINTON"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "phillips_hill_h93"
+palegis_name = "PHILLIPS-HILL"
+role = "co"
+seq = 6

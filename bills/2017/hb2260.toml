@@ -1,0 +1,47 @@
+bill_id = "hb2260"
+chamber = "house"
+outcome = "died"
+palegis_id = "20170HB2260"
+prime_sponsor = "snyder"
+session_year = "2017"
+status = "Referred to HEALTH, April 16, 2018 [House]"
+title = "An Act amending the act of July 19, 1979 (P.L.130, No.48), known as the Health Care Facilities Act, in licensing of health care facilities, further providing for photo identification tag regulations."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2017/hb2260"
+
+[[actions]]
+action = "Referred to"
+body = "HEALTH"
+chamber = "house"
+date = "2018-04-16"
+full_action = "Referred to HEALTH, April 16, 2018 [House]"
+pn = "3346"
+seq = 1
+
+[[printers_numbers]]
+pn = "3346"
+seq = 1
+
+[[sponsors]]
+member_id = "snyder"
+palegis_name = "SNYDER"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "readshaw"
+palegis_name = "READSHAW"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "watson"
+palegis_name = "WATSON"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "rozzi"
+palegis_name = "ROZZI"
+role = "co"
+seq = 3

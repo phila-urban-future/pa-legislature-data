@@ -1,0 +1,41 @@
+bill_id = "hb2740"
+chamber = "house"
+outcome = "died"
+palegis_id = "20170HB2740"
+prime_sponsor = "mehaffie"
+session_year = "2017"
+status = "Referred to EDUCATION, Oct. 18, 2018 [House]"
+title = "An Act amending the act of March 10, 1949 (P.L.30, No.14), known as the Public School Code of 1949, in school directors, further providing for school director training programs."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2017/hb2740"
+
+[[actions]]
+action = "Referred to"
+body = "EDUCATION"
+chamber = "house"
+date = "2018-10-18"
+full_action = "Referred to EDUCATION, Oct. 18, 2018 [House]"
+pn = "4306"
+seq = 1
+
+[[printers_numbers]]
+pn = "4306"
+seq = 1
+
+[[sponsors]]
+member_id = "mehaffie"
+palegis_name = "MEHAFFIE"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "kaufer"
+palegis_name = "KAUFER"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "hill_evans"
+palegis_name = "HILL-EVANS"
+role = "co"
+seq = 2

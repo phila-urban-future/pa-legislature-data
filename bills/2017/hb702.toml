@@ -1,0 +1,41 @@
+bill_id = "hb702"
+chamber = "house"
+outcome = "died"
+palegis_id = "20170HB0702"
+prime_sponsor = "murt"
+session_year = "2017"
+status = "Referred to ENVIRONMENTAL RESOURCES AND ENERGY, March 3, 2017 [House]"
+title = "An Act amending Title 27 (Environmental Resources) of the Pennsylvania Consolidated Statutes, in disposal fee, further providing for disposal fee for municipal waste landfills and for deposit of disposal fee; repealing provisions relating to allocation for Environmental Stewardship Fund; and establishing the Intellectual Disabilities and Autism Waiting List Account."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2017/hb702"
+
+[[actions]]
+action = "Referred to"
+body = "ENVIRONMENTAL RESOURCES AND ENERGY"
+chamber = "house"
+date = "2017-03-03"
+full_action = "Referred to ENVIRONMENTAL RESOURCES AND ENERGY, March 3, 2017 [House]"
+pn = "0752"
+seq = 1
+
+[[printers_numbers]]
+pn = "0752"
+seq = 1
+
+[[sponsors]]
+member_id = "murt"
+palegis_name = "MURT"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "caltagirone"
+palegis_name = "CALTAGIRONE"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "klunk"
+palegis_name = "KLUNK"
+role = "co"
+seq = 2

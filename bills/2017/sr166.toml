@@ -1,0 +1,59 @@
+bill_id = "sr166"
+chamber = "senate"
+outcome = "passed"
+palegis_id = "20170SR0166"
+prime_sponsor = "scarnati"
+session_year = "2017"
+status = "Adopted, July 9, 2017 (49-0) [Senate]"
+title = "A Resolution amending the Financial Operating Rules of the Senate, further providing for personnel, for travel allowances and reimbursements, for equipment and furnishing control and inventory, for district office expenses, for Capitol office expenses and for official expenses."
+type = "Senate Resolution"
+url = "https://www.palegis.us/legislation/bills/2017/sr166"
+
+[[actions]]
+action = "Referred to"
+body = "RULES AND EXECUTIVE NOMINATIONS"
+chamber = "senate"
+date = "2017-07-07"
+full_action = "Referred to RULES AND EXECUTIVE NOMINATIONS, July 7, 2017 [Senate]"
+pn = "1080"
+seq = 1
+
+[[actions]]
+action = "Reported as committed"
+body = "RULES AND EXECUTIVE NOMINATIONS"
+chamber = "senate"
+date = "2017-07-08"
+full_action = "Reported as committed, July 8, 2017 [Senate]"
+pn = "1080"
+seq = 2
+
+[[actions]]
+action = "Adopted"
+chamber = "senate"
+date = "2017-07-09"
+full_action = "Adopted, July 9, 2017 (49-0) [Senate]"
+pn = "1080"
+seq = 3
+tally = "49-0"
+
+[[printers_numbers]]
+pn = "1080"
+seq = 1
+
+[[sponsors]]
+member_id = "scarnati"
+palegis_name = "SCARNATI"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "corman"
+palegis_name = "CORMAN"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "costa"
+palegis_name = "COSTA"
+role = "co"
+seq = 2

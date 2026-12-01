@@ -1,0 +1,59 @@
+bill_id = "hb535"
+chamber = "house"
+outcome = "died"
+palegis_id = "20170HB0535"
+prime_sponsor = "thomas"
+session_year = "2017"
+status = "Referred to JUDICIARY, Feb. 17, 2017 [House]"
+title = "An Act amending the act of April 9, 1929 (P.L.177, No.175), known as The Administrative Code of 1929, in powers and duties of the Department of Justice and its departmental administrative boards, further providing for board of pardons."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2017/hb535"
+
+[[actions]]
+action = "Referred to"
+body = "JUDICIARY"
+chamber = "house"
+date = "2017-02-17"
+full_action = "Referred to JUDICIARY, Feb. 17, 2017 [House]"
+pn = "0561"
+seq = 1
+
+[[printers_numbers]]
+pn = "0561"
+seq = 1
+
+[[sponsors]]
+member_id = "thomas"
+palegis_name = "THOMAS"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "brown_h190"
+palegis_name = "V. BROWN"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "rozzi"
+palegis_name = "ROZZI"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "harris_jordan"
+palegis_name = "J. HARRIS"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "bullock"
+palegis_name = "BULLOCK"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "kinsey"
+palegis_name = "KINSEY"
+role = "co"
+seq = 5

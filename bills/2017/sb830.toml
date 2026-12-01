@@ -1,0 +1,35 @@
+bill_id = "sb830"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20170SB0830"
+prime_sponsor = "dinniman"
+session_year = "2017"
+status = "Referred to APPROPRIATIONS, July 6, 2017 [Senate]"
+title = "An Act amending the act of April 9, 1929 (P.L.177, No.175), known as The Administrative Code of 1929, in Commonwealth budget procedures, providing for General Assembly general appropriation procedure and further providing for revenue estimates."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2017/sb830"
+
+[[actions]]
+action = "Referred to"
+body = "APPROPRIATIONS"
+chamber = "senate"
+date = "2017-07-06"
+full_action = "Referred to APPROPRIATIONS, July 6, 2017 [Senate]"
+pn = "1075"
+seq = 1
+
+[[printers_numbers]]
+pn = "1075"
+seq = 1
+
+[[sponsors]]
+member_id = "dinniman"
+palegis_name = "DINNIMAN"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "ward_kim"
+palegis_name = "WARD"
+role = "co"
+seq = 1

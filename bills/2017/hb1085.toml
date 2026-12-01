@@ -1,0 +1,29 @@
+bill_id = "hb1085"
+chamber = "house"
+outcome = "died"
+palegis_id = "20170HB1085"
+prime_sponsor = "thomas"
+session_year = "2017"
+status = "Referred to JUDICIARY, April 7, 2017 [House]"
+title = "An Act amending Title 61 (Prisons and Parole) of the Pennsylvania Consolidated Statutes, in miscellaneous provisions, establishing the Pennsylvania Interagency Council on Inmate Reentry."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2017/hb1085"
+
+[[actions]]
+action = "Referred to"
+body = "JUDICIARY"
+chamber = "house"
+date = "2017-04-07"
+full_action = "Referred to JUDICIARY, April 7, 2017 [House]"
+pn = "1281"
+seq = 1
+
+[[printers_numbers]]
+pn = "1281"
+seq = 1
+
+[[sponsors]]
+member_id = "thomas"
+palegis_name = "THOMAS"
+role = "prime"
+seq = 0

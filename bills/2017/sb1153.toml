@@ -1,0 +1,81 @@
+bill_id = "sb1153"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20170SB1153"
+prime_sponsor = "corman"
+session_year = "2017"
+status = "Re-referred to APPROPRIATIONS, Oct. 1, 2018 [Senate]"
+title = "An Act amending Title 34 (Game) of the Pennsylvania Consolidated Statutes, in hunting and furtaking, further providing for unlawful devices and methods; and abrogating a regulation."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2017/sb1153"
+
+[[actions]]
+action = "Referred to"
+body = "GAME AND FISHERIES"
+chamber = "senate"
+date = "2018-04-30"
+full_action = "Referred to GAME AND FISHERIES, April 30, 2018 [Senate]"
+pn = "1733"
+seq = 1
+
+[[actions]]
+action = "Reported as committed"
+body = "GAME AND FISHERIES"
+chamber = "senate"
+date = "2018-09-25"
+full_action = "Reported as committed, Sept. 25, 2018 [Senate]"
+pn = "1733"
+seq = 2
+
+[[actions]]
+action = "First consideration"
+chamber = "senate"
+date = "2018-09-25"
+full_action = "First consideration, Sept. 25, 2018 [Senate]"
+pn = "1733"
+seq = 3
+
+[[actions]]
+action = "Second consideration"
+chamber = "senate"
+date = "2018-10-01"
+full_action = "Second consideration, Oct. 1, 2018 [Senate]"
+pn = "1733"
+seq = 4
+
+[[actions]]
+action = "Re-referred to"
+body = "APPROPRIATIONS"
+chamber = "senate"
+date = "2018-10-01"
+full_action = "Re-referred to APPROPRIATIONS, Oct. 1, 2018 [Senate]"
+pn = "1733"
+seq = 5
+
+[[printers_numbers]]
+pn = "1733"
+seq = 1
+
+[[sponsors]]
+member_id = "corman"
+palegis_name = "CORMAN"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "regan"
+palegis_name = "REGAN"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "reschenthaler"
+palegis_name = "RESCHENTHALER"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "bartolotta"
+palegis_name = "BARTOLOTTA"
+role = "co"
+seq = 3

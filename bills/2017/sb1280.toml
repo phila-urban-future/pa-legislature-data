@@ -1,0 +1,29 @@
+bill_id = "sb1280"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20170SB1280"
+prime_sponsor = "vulakovich"
+session_year = "2017"
+status = "Referred to FINANCE, Nov. 13, 2018 [Senate]"
+title = "An Act amending the act of March 4, 1971 (P.L.6, No.2), known as the Tax Reform Code of 1971, providing for National Guard service tax credit."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2017/sb1280"
+
+[[actions]]
+action = "Referred to"
+body = "FINANCE"
+chamber = "senate"
+date = "2018-11-13"
+full_action = "Referred to FINANCE, Nov. 13, 2018 [Senate]"
+pn = "2138"
+seq = 1
+
+[[printers_numbers]]
+pn = "2138"
+seq = 1
+
+[[sponsors]]
+member_id = "vulakovich"
+palegis_name = "VULAKOVICH"
+role = "prime"
+seq = 0

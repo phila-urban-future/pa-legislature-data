@@ -1,0 +1,66 @@
+bill_id = "sb724"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20170SB0724"
+prime_sponsor = "rafferty"
+session_year = "2017"
+status = "Laid on the table (Pursuant to Senate Rule 9), June 26, 2017 [Senate]"
+title = "An Act amending Title 75 (Vehicles) of the Pennsylvania Consolidated Statutes, in motor carrier safety, repealing findings and declaration of policy and further providing for definitions and for Motor Carrier Safety Advisory Committee."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2017/sb724"
+
+[[actions]]
+action = "Referred to"
+body = "TRANSPORTATION"
+chamber = "senate"
+date = "2017-05-19"
+full_action = "Referred to TRANSPORTATION, May 19, 2017 [Senate]"
+pn = "0858"
+seq = 1
+
+[[actions]]
+action = "Reported as committed"
+body = "TRANSPORTATION"
+chamber = "senate"
+date = "2017-05-23"
+full_action = "Reported as committed, May 23, 2017 [Senate]"
+pn = "0858"
+seq = 2
+
+[[actions]]
+action = "First consideration"
+chamber = "senate"
+date = "2017-05-23"
+full_action = "First consideration, May 23, 2017 [Senate]"
+pn = "0858"
+seq = 3
+
+[[actions]]
+action = "Laid on the table (Pursuant to Senate Rule 9)"
+chamber = "senate"
+date = "2017-06-26"
+full_action = "Laid on the table (Pursuant to Senate Rule 9), June 26, 2017 [Senate]"
+pn = "0858"
+seq = 4
+
+[[printers_numbers]]
+pn = "0858"
+seq = 1
+
+[[sponsors]]
+member_id = "rafferty"
+palegis_name = "RAFFERTY"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "sabatina_s5"
+palegis_name = "SABATINA"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "langerholc"
+palegis_name = "LANGERHOLC"
+role = "co"
+seq = 2

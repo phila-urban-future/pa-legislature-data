@@ -1,0 +1,47 @@
+bill_id = "sb423"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20170SB0423"
+prime_sponsor = "argall"
+session_year = "2017"
+status = "Referred to FINANCE, Feb. 27, 2017 [Senate]"
+title = "An Act amending the act of June 20, 1919 (P.L.521, No.258), referred to as the Transfer Inheritance Tax Law, changing the rate of commission."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2017/sb423"
+
+[[actions]]
+action = "Referred to"
+body = "FINANCE"
+chamber = "senate"
+date = "2017-02-27"
+full_action = "Referred to FINANCE, Feb. 27, 2017 [Senate]"
+pn = "0417"
+seq = 1
+
+[[printers_numbers]]
+pn = "0417"
+seq = 1
+
+[[sponsors]]
+member_id = "argall"
+palegis_name = "ARGALL"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "vulakovich"
+palegis_name = "VULAKOVICH"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "costa"
+palegis_name = "COSTA"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "brewster"
+palegis_name = "BREWSTER"
+role = "co"
+seq = 3

@@ -1,0 +1,47 @@
+bill_id = "hb2645"
+chamber = "house"
+outcome = "died"
+palegis_id = "20170HB2645"
+prime_sponsor = "conklin"
+session_year = "2017"
+status = "Referred to JUDICIARY, Sept. 17, 2018 [House]"
+title = "An Act amending Title 18 (Crimes and Offenses) of the Pennsylvania Consolidated Statutes, in sexual offenses, further providing for the offense of institutional sexual assault."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2017/hb2645"
+
+[[actions]]
+action = "Referred to"
+body = "JUDICIARY"
+chamber = "house"
+date = "2018-09-17"
+full_action = "Referred to JUDICIARY, Sept. 17, 2018 [House]"
+pn = "4006"
+seq = 1
+
+[[printers_numbers]]
+pn = "4006"
+seq = 1
+
+[[sponsors]]
+member_id = "conklin"
+palegis_name = "CONKLIN"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "murt"
+palegis_name = "MURT"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "burns"
+palegis_name = "BURNS"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "harkins"
+palegis_name = "HARKINS"
+role = "co"
+seq = 3

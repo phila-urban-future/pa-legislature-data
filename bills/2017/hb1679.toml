@@ -1,0 +1,71 @@
+bill_id = "hb1679"
+chamber = "house"
+outcome = "died"
+palegis_id = "20170HB1679"
+prime_sponsor = "evankovich"
+session_year = "2017"
+status = "Referred to HEALTH, July 22, 2017 [House]"
+title = "An Act amending the act of October 27, 2014 (P.L.2911, No.191), known as the Achieving Better Care by Monitoring All Prescriptions Program (ABC-MAP) Act, further providing for powers and duties of board."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2017/hb1679"
+
+[[actions]]
+action = "Referred to"
+body = "HEALTH"
+chamber = "house"
+date = "2017-07-22"
+full_action = "Referred to HEALTH, July 22, 2017 [House]"
+pn = "2248"
+seq = 1
+
+[[printers_numbers]]
+pn = "2248"
+seq = 1
+
+[[sponsors]]
+member_id = "evankovich"
+palegis_name = "EVANKOVICH"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "millard"
+palegis_name = "MILLARD"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "rothman_h87"
+palegis_name = "ROTHMAN"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "phillips_hill_h93"
+palegis_name = "PHILLIPS-HILL"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "klunk"
+palegis_name = "KLUNK"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "taylor"
+palegis_name = "TAYLOR"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "nelson_eric"
+palegis_name = "NELSON"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "gabler"
+palegis_name = "GABLER"
+role = "co"
+seq = 7

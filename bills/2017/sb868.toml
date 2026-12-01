@@ -1,0 +1,47 @@
+bill_id = "sb868"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20170SB0868"
+prime_sponsor = "farnese"
+session_year = "2017"
+status = "Referred to STATE GOVERNMENT, Sept. 11, 2017 [Senate]"
+title = "An Act amending Title 65 (Public Officers) of the Pennsylvania Consolidated Statutes, in ethics standards and financial disclosure, further providing for statement of financial interests."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2017/sb868"
+
+[[actions]]
+action = "Referred to"
+body = "STATE GOVERNMENT"
+chamber = "senate"
+date = "2017-09-11"
+full_action = "Referred to STATE GOVERNMENT, Sept. 11, 2017 [Senate]"
+pn = "1143"
+seq = 1
+
+[[printers_numbers]]
+pn = "1143"
+seq = 1
+
+[[sponsors]]
+member_id = "farnese"
+palegis_name = "FARNESE"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "schwank"
+palegis_name = "SCHWANK"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "haywood"
+palegis_name = "HAYWOOD"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "costa"
+palegis_name = "COSTA"
+role = "co"
+seq = 3

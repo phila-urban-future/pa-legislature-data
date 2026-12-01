@@ -1,0 +1,45 @@
+bill_id = "hr1184"
+chamber = "house"
+outcome = "passed"
+palegis_id = "20170HR1184"
+prime_sponsor = "markosek"
+session_year = "2017"
+status = "(Remarks see House Journal Page 1483-1484), Nov. 13, 2018 [House]"
+title = "A Resolution remembering the life and service of Kevin L. Keller and extending condolences to his family and friends."
+type = "House Resolution"
+url = "https://www.palegis.us/legislation/bills/2017/hr1184"
+
+[[actions]]
+action = "INTRODUCED AS NONCONTROVERSIAL RESOLUTION UNDER RULE 35"
+chamber = "house"
+date = "2018-11-13"
+full_action = "INTRODUCED AS NONCONTROVERSIAL RESOLUTION UNDER RULE 35, Nov. 13, 2018 [House]"
+pn = "4323"
+seq = 1
+
+[[actions]]
+action = "Adopted"
+chamber = "house"
+date = "2018-11-13"
+full_action = "Adopted, Nov. 13, 2018 (189-0) [House]"
+pn = "4323"
+seq = 2
+tally = "189-0"
+
+[[actions]]
+action = "(Remarks see House Journal Page"
+chamber = "house"
+date = "2018-11-13"
+full_action = "(Remarks see House Journal Page 1483-1484), Nov. 13, 2018 [House]"
+pn = "4323"
+seq = 3
+
+[[printers_numbers]]
+pn = "4323"
+seq = 1
+
+[[sponsors]]
+member_id = "markosek"
+palegis_name = "MARKOSEK"
+role = "prime"
+seq = 0

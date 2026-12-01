@@ -1,0 +1,77 @@
+bill_id = "hb605"
+chamber = "house"
+outcome = "died"
+palegis_id = "20170HB0605"
+prime_sponsor = "costa_h21"
+session_year = "2017"
+status = "Referred to TRANSPORTATION, Feb. 24, 2017 [House]"
+title = "An Act amending Title 75 (Vehicles) of the Pennsylvania Consolidated Statutes, in offenses in general, further providing for the offense of depositing waste and other material on highway, property or waters."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2017/hb605"
+
+[[actions]]
+action = "Referred to"
+body = "TRANSPORTATION"
+chamber = "house"
+date = "2017-02-24"
+full_action = "Referred to TRANSPORTATION, Feb. 24, 2017 [House]"
+pn = "0643"
+seq = 1
+
+[[printers_numbers]]
+pn = "0643"
+seq = 1
+
+[[sponsors]]
+member_id = "costa_h21"
+palegis_name = "D. COSTA"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "brown_h189"
+palegis_name = "R. BROWN"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "millard"
+palegis_name = "MILLARD"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "kinsey"
+palegis_name = "KINSEY"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "mackenzie_h134"
+palegis_name = "MACKENZIE"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "deluca"
+palegis_name = "DeLUCA"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "mcneill"
+palegis_name = "McNEILL"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "dush_h66"
+palegis_name = "DUSH"
+role = "co"
+seq = 7
+
+[[sponsors]]
+member_id = "english"
+palegis_name = "ENGLISH"
+role = "co"
+seq = 8

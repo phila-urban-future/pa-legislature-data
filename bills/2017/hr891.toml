@@ -1,0 +1,23 @@
+actions = []
+bill_id = "hr891"
+chamber = "house"
+outcome = "died"
+palegis_id = "20170HR0891"
+prime_sponsor = "frankel"
+printers_numbers = []
+session_year = "2017"
+title = "A Resolution requesting that Congress pass the Secure Elections Act, S. 2261 (2017-2018)."
+type = "House Resolution"
+url = "https://www.palegis.us/legislation/bills/2017/hr891"
+
+[[sponsors]]
+member_id = "frankel"
+palegis_name = "FRANKEL"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "roebuck"
+palegis_name = "ROEBUCK"
+role = "co"
+seq = 1

@@ -1,0 +1,65 @@
+bill_id = "hb1536"
+chamber = "house"
+outcome = "died"
+palegis_id = "20170HB1536"
+prime_sponsor = "zimmerman"
+session_year = "2017"
+status = "Referred to TRANSPORTATION, June 13, 2017 [House]"
+title = 'An Act amending Title 75 (Vehicles) of the Pennsylvania Consolidated Statutes, in general provisions, further providing for the definition of "emergency vehicle"; and, in other required equipment, further providing for visual signals on authorized vehicles.'
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2017/hb1536"
+
+[[actions]]
+action = "Referred to"
+body = "TRANSPORTATION"
+chamber = "house"
+date = "2017-06-13"
+full_action = "Referred to TRANSPORTATION, June 13, 2017 [House]"
+pn = "1993"
+seq = 1
+
+[[printers_numbers]]
+pn = "1993"
+seq = 1
+
+[[sponsors]]
+member_id = "zimmerman"
+palegis_name = "ZIMMERMAN"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "james"
+palegis_name = "JAMES"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "ward_h80"
+palegis_name = "WARD"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "tallman"
+palegis_name = "TALLMAN"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "saylor"
+palegis_name = "SAYLOR"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "gillen"
+palegis_name = "GILLEN"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "phillips_hill_h93"
+palegis_name = "PHILLIPS-HILL"
+role = "co"
+seq = 6

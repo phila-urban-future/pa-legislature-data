@@ -1,0 +1,29 @@
+bill_id = "hr1189"
+chamber = "house"
+outcome = "died"
+palegis_id = "20170HR1189"
+prime_sponsor = "cox"
+session_year = "2017"
+status = "Referred to RULES, Nov. 13, 2018 [House]"
+title = "A Resolution expelling a member."
+type = "House Resolution"
+url = "https://www.palegis.us/legislation/bills/2017/hr1189"
+
+[[actions]]
+action = "Referred to"
+body = "RULES"
+chamber = "house"
+date = "2018-11-13"
+full_action = "Referred to RULES, Nov. 13, 2018 [House]"
+pn = "4328"
+seq = 1
+
+[[printers_numbers]]
+pn = "4328"
+seq = 1
+
+[[sponsors]]
+member_id = "cox"
+palegis_name = "COX"
+role = "prime"
+seq = 0

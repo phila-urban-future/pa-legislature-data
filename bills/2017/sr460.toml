@@ -1,0 +1,53 @@
+bill_id = "sr460"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20170SR0460"
+prime_sponsor = "hughes"
+session_year = "2017"
+status = "Referred to ENVIRONMENTAL RESOURCES AND ENERGY, Oct. 9, 2018 [Senate]"
+title = "A Resolution requesting the United States Environmental Protection Agency and the Pennsylvania Environmental Quality Board to adopt maximum contaminant levels for perfluorooctanoic acid and perfluorooctane sulfonate in accordance with the Safe Drinking Water Act and the Pennsylvania Safe Drinking Water Act."
+type = "Senate Resolution"
+url = "https://www.palegis.us/legislation/bills/2017/sr460"
+
+[[actions]]
+action = "Referred to"
+body = "ENVIRONMENTAL RESOURCES AND ENERGY"
+chamber = "senate"
+date = "2018-10-09"
+full_action = "Referred to ENVIRONMENTAL RESOURCES AND ENERGY, Oct. 9, 2018 [Senate]"
+pn = "2092"
+seq = 1
+
+[[printers_numbers]]
+pn = "2092"
+seq = 1
+
+[[sponsors]]
+member_id = "hughes"
+palegis_name = "HUGHES"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "greenleaf"
+palegis_name = "GREENLEAF"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "farnese"
+palegis_name = "FARNESE"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "costa"
+palegis_name = "COSTA"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "schwank"
+palegis_name = "SCHWANK"
+role = "co"
+seq = 4

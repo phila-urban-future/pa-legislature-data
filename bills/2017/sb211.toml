@@ -1,0 +1,209 @@
+bill_id = "sb211"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20170SB0211"
+prime_sponsor = "browne"
+session_year = "2017"
+status = "Referred to HEALTH, July 21, 2017 [House]"
+title = "An Act providing for a grant program for a Statewide 2-1-1 system; and imposing duties on the Department of Human Services."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2017/sb211"
+
+[[actions]]
+action = "Referred to"
+body = "HEALTH AND HUMAN SERVICES"
+chamber = "senate"
+date = "2017-03-24"
+full_action = "Referred to HEALTH AND HUMAN SERVICES, March 24, 2017 [Senate]"
+pn = "0570"
+seq = 1
+
+[[actions]]
+action = "Reported as amended"
+body = "HEALTH AND HUMAN SERVICES"
+chamber = "senate"
+date = "2017-06-13"
+full_action = "Reported as amended, June 13, 2017 [Senate]"
+pn = "0943"
+seq = 2
+
+[[actions]]
+action = "First consideration"
+chamber = "senate"
+date = "2017-06-13"
+full_action = "First consideration, June 13, 2017 [Senate]"
+pn = "0943"
+seq = 3
+
+[[actions]]
+action = "Second consideration"
+chamber = "senate"
+date = "2017-06-19"
+full_action = "Second consideration, June 19, 2017 [Senate]"
+pn = "0943"
+seq = 4
+
+[[actions]]
+action = "Re-referred to"
+body = "APPROPRIATIONS"
+chamber = "senate"
+date = "2017-06-19"
+full_action = "Re-referred to APPROPRIATIONS, June 19, 2017 [Senate]"
+pn = "0943"
+seq = 5
+
+[[actions]]
+action = "Re-reported as committed"
+body = "APPROPRIATIONS"
+chamber = "senate"
+date = "2017-06-20"
+full_action = "Re-reported as committed, June 20, 2017 [Senate]"
+pn = "0943"
+seq = 6
+
+[[actions]]
+action = "Laid on the table (Pursuant to Senate Rule 9)"
+chamber = "senate"
+date = "2017-07-11"
+full_action = "Laid on the table (Pursuant to Senate Rule 9), July 11, 2017 [Senate]"
+pn = "0943"
+seq = 7
+
+[[actions]]
+action = "Removed from table"
+chamber = "senate"
+date = "2017-07-17"
+full_action = "Removed from table, July 17, 2017 [Senate]"
+pn = "0943"
+seq = 8
+
+[[actions]]
+action = "Third consideration and final passage"
+chamber = "senate"
+date = "2017-07-18"
+full_action = "Third consideration and final passage, July 18, 2017 (48-0) [Senate]"
+pn = "0943"
+seq = 9
+tally = "48-0"
+
+[[actions]]
+action = "(Remarks see Senate Journal Page"
+chamber = "senate"
+date = "2017-07-18"
+full_action = "(Remarks see Senate Journal Page 867), July 18, 2017 [Senate]"
+pn = "0943"
+seq = 10
+
+[[actions]]
+action = "In the House"
+chamber = "house"
+full_action = "In the House [House]"
+pn = "0943"
+seq = 11
+
+[[actions]]
+action = "Referred to"
+body = "HEALTH"
+chamber = "house"
+date = "2017-07-21"
+full_action = "Referred to HEALTH, July 21, 2017 [House]"
+pn = "0943"
+seq = 12
+
+[[printers_numbers]]
+pn = "0943"
+seq = 1
+
+[[printers_numbers]]
+pn = "0570"
+seq = 2
+
+[[sponsors]]
+member_id = "browne"
+palegis_name = "BROWNE"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "baker"
+palegis_name = "BAKER"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "schwank"
+palegis_name = "SCHWANK"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "costa"
+palegis_name = "COSTA"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "aument"
+palegis_name = "AUMENT"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "hutchinson"
+palegis_name = "HUTCHINSON"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "mensch"
+palegis_name = "MENSCH"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "haywood"
+palegis_name = "HAYWOOD"
+role = "co"
+seq = 7
+
+[[sponsors]]
+member_id = "reschenthaler"
+palegis_name = "RESCHENTHALER"
+role = "co"
+seq = 8
+
+[[sponsors]]
+member_id = "scavello"
+palegis_name = "SCAVELLO"
+role = "co"
+seq = 9
+
+[[sponsors]]
+member_id = "ward_kim"
+palegis_name = "WARD"
+role = "co"
+seq = 10
+
+[[sponsors]]
+member_id = "fontana"
+palegis_name = "FONTANA"
+role = "co"
+seq = 11
+
+[[sponsors]]
+member_id = "killion_s9"
+palegis_name = "KILLION"
+role = "co"
+seq = 12
+
+[[sponsors]]
+member_id = "blake"
+palegis_name = "BLAKE"
+role = "co"
+seq = 13
+
+[[sponsors]]
+member_id = "argall"
+palegis_name = "ARGALL"
+role = "co"
+seq = 14
