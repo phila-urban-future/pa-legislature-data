@@ -1,10 +1,16 @@
-// Compact index of every bill, fetched by the bills page for filtering.
-import { billLabel, getStore, lastAction } from "../../lib/data";
-import { stageOf } from "../../lib/stage";
+// Compact index of one session's bills, fetched by the bills page for filtering.
+// One file per session keeps the download small as sessions are added.
+import type { APIRoute } from "astro";
+import { billLabel, getStore, lastAction } from "../../../lib/data";
+import { stageOf } from "../../../lib/stage";
 
-export function GET() {
+export function getStaticPaths() {
+  return getStore().sessions.map((session) => ({ params: { session } }));
+}
+
+export const GET: APIRoute = ({ params }) => {
   const { bills, members } = getStore();
-  const rows = bills.map((b) => {
+  const rows = bills.filter((b) => b.session_year === params.session).map((b) => {
     const s = stageOf(b);
     return [
       b.session_year, b.bill_id, billLabel(b.bill_id), b.title, b.chamber, b.type, b.outcome,
@@ -17,4 +23,4 @@ export function GET() {
     fields: ["session", "id", "label", "title", "chamber", "type", "outcome", "stage", "tone", "step", "prime", "sponsors", "rollCalls", "lastDate"],
     rows,
   }), { headers: { "content-type": "application/json" } });
-}
+};
