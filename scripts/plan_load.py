@@ -37,7 +37,11 @@ def committed_paths(root: str, ext: str) -> set[str]:
 
 
 def main(src: str, out: str):
+    done = []
     for sheet, (root, ext, key) in SHEETS.items():
+        if not os.path.exists(os.path.join(src, f"{sheet}.ndjson")):
+            print(f"{sheet:20s} no input file, left as committed", file=sys.stderr)
+            continue
         parts, seen = collections.defaultdict(list), set()
         with open(os.path.join(src, f"{sheet}.ndjson"), encoding="utf-8") as fh:
             for line in fh:
@@ -58,6 +62,10 @@ def main(src: str, out: str):
             fh.writelines(p + "\n" for p in stale)
         print(f"{sheet:20s} {len(seen):>6,} records in {len(parts):>2} batches, "
               f"{len(stale):>4} to delete", file=sys.stderr)
+        done.append(sheet)
+    # Which sheets this plan covers. A stale plan directory from an earlier run must never be loaded.
+    with open(os.path.join(out, "sheets.txt"), "w", encoding="utf-8") as fh:
+        fh.write(" ".join(done) + "\n")
 
 
 if __name__ == "__main__":

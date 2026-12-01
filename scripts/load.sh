@@ -22,11 +22,14 @@ plan=build/plan
 sheets="members bills districts"
 
 python3 "$(dirname "$0")/plan_load.py" "$src" "$plan"
+sheets=$(cat "$plan/sheets.txt")   # only the sheets this import produced; the rest stay as committed
 for sheet in $sheets; do
   n=$(wc -l < "$plan/$sheet.delete" | tr -d ' ')
-  if [ "$n" -gt "$max" ]; then
+  lim=$max
+  [ "$sheet" = members ] && lim=0   # a member_id is permanent: a member record is never deleted by a load
+  if [ "$n" -gt "$lim" ]; then
     head -30 "$plan/$sheet.delete"
-    echo "$sheet: would delete $n records (> $max), stopping before any write" >&2
+    echo "$sheet: would delete $n records (> $lim), stopping before any write" >&2
     exit 1
   fi
 done
