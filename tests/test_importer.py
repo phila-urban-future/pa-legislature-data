@@ -132,6 +132,23 @@ class PlanLoad(unittest.TestCase):
             self.assertFalse(Path(out, "districts.delete").exists())
 
 
+class ScopedPlan(unittest.TestCase):
+    def test_loading_one_session_neither_writes_nor_deletes_the_others(self):
+        recs = [{"bill_id": "hb1", "session_year": "2025"}, {"bill_id": "hb1", "session_year": "2023"}]
+        with tempfile.TemporaryDirectory() as src, tempfile.TemporaryDirectory() as out:
+            Path(src, "bills.ndjson").write_text("".join(json.dumps(r) + "\n" for r in recs))
+            Path(src, "members.ndjson").write_text("")
+            cwd = os.getcwd()
+            os.chdir(ROOT)
+            try:
+                P.main(src, out, "2025")
+            finally:
+                os.chdir(cwd)
+            self.assertEqual(sorted(p.name for p in Path(out, "bills").iterdir()), ["2025.ndjson"])
+            stale = Path(out, "bills.delete").read_text().split()
+            self.assertEqual([x for x in stale if not x.startswith("2025/")], [])
+
+
 class LoaderShell(unittest.TestCase):
     """load.sh writes to the store, so it is not run here. These read it for the two rules a load depends on."""
 
@@ -139,6 +156,7 @@ class LoaderShell(unittest.TestCase):
         text = (ROOT / "scripts" / "load.sh").read_text()
         self.assertIn('[ "$sheet" = members ] && lim=0', text)
         self.assertIn('sheets=$(cat "$plan/sheets.txt")', text)
+        self.assertIn('"${PARTITIONS:-}"', text)
 
     def test_roll_calls_are_read_before_the_bill_files(self):
         text = (ROOT / "scripts" / "import_palegis.py").read_text()

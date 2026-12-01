@@ -36,7 +36,10 @@ def committed_paths(root: str, ext: str) -> set[str]:
     return {p[len(root) + 1:-len(ext) - 1] for p in out.split() if p.endswith("." + ext)}
 
 
-def main(src: str, out: str):
+def main(src: str, out: str, partitions: str = ""):
+    """`partitions` (comma-separated, e.g. "2025") scopes the plan to those bill partitions: other sessions'
+    records are neither loaded nor treated as deletions. It does not apply to sheets with one partition."""
+    only = {x for x in partitions.split(",") if x}
     done = []
     for sheet, (root, ext, key) in SHEETS.items():
         if not os.path.exists(os.path.join(src, f"{sheet}.ndjson")):
@@ -45,7 +48,10 @@ def main(src: str, out: str):
         parts, seen = collections.defaultdict(list), set()
         with open(os.path.join(src, f"{sheet}.ndjson"), encoding="utf-8") as fh:
             for line in fh:
-                part, path = key(json.loads(line))
+                rec = json.loads(line)
+                part, path = key(rec)
+                if only and sheet == "bills" and part not in only:
+                    continue
                 if path in seen:
                     sys.exit(f"{sheet}: two input records render to {path}")
                 seen.add(path)
@@ -57,7 +63,10 @@ def main(src: str, out: str):
         for part, lines in parts.items():
             with open(os.path.join(d, f"{part}.ndjson"), "w", encoding="utf-8") as fh:
                 fh.writelines(lines)
-        stale = sorted(committed_paths(root, ext) - seen)
+        committed = committed_paths(root, ext)
+        if only and sheet == "bills":
+            committed = {c for c in committed if c.split("/")[0] in only}
+        stale = sorted(committed - seen)
         with open(os.path.join(out, f"{sheet}.delete"), "w", encoding="utf-8") as fh:
             fh.writelines(p + "\n" for p in stale)
         print(f"{sheet:20s} {len(seen):>6,} records in {len(parts):>2} batches, "
@@ -69,4 +78,4 @@ def main(src: str, out: str):
 
 
 if __name__ == "__main__":
-    main(*sys.argv[1:3])
+    main(*sys.argv[1:4])

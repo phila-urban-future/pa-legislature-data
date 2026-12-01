@@ -21,7 +21,8 @@ axi="npx -y gitsheets-axi@2.11.0"
 plan=build/plan
 sheets="members bills districts"
 
-python3 "$(dirname "$0")/plan_load.py" "$src" "$plan"
+# PARTITIONS="2025" loads only that session's bills (and leaves the others, and their deletes, alone).
+python3 "$(dirname "$0")/plan_load.py" "$src" "$plan" "${PARTITIONS:-}"
 sheets=$(cat "$plan/sheets.txt")   # only the sheets this import produced; the rest stay as committed
 for sheet in $sheets; do
   n=$(wc -l < "$plan/$sheet.delete" | tr -d ' ')
