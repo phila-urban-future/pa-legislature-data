@@ -40,7 +40,7 @@ const payload = JSON.stringify({ c: colors, l: labels, e, h: highlight });
 
 <style>
   .dmap { margin: 8px 0 16px; }
-  .dmap__map { width: 100%; border: 1px solid var(--line); border-radius: 8px; background: #f8fafc; position: relative; }
+  .dmap__map { width: 100%; border: 1px solid var(--line); border-radius: 8px; background: var(--panel); position: relative; }
   .dmap__legend { display: flex; flex-wrap: wrap; gap: 4px 14px; margin-top: 6px; }
   .key { display: inline-flex; align-items: center; gap: 5px; }
   .key i { width: 12px; height: 12px; border-radius: 3px; display: inline-block; }
@@ -71,7 +71,7 @@ const payload = JSON.stringify({ c: colors, l: labels, e, h: highlight });
       ...gj,
       features: gj.features.map((f: any) => {
         const e = entries[f.properties.district];
-        return { ...f, properties: { ...f.properties, fill: e?.fill ?? (highlight === f.properties.district ? "#1e3a5f" : "#e5e7eb"), stroke: e?.stroke ?? "#ffffff" } };
+        return { ...f, properties: { ...f.properties, fill: e?.fill ?? (highlight === f.properties.district ? "#6a1a49" : "#ddd3c8"), stroke: e?.stroke ?? "#ffffff" } };
       }),
     };
     const bounds = new maplibregl.LngLatBounds();
@@ -82,7 +82,7 @@ const payload = JSON.stringify({ c: colors, l: labels, e, h: highlight });
     }
     const map = new maplibregl.Map({
       container: el,
-      style: { version: 8, sources: {}, layers: [{ id: "bg", type: "background", paint: { "background-color": "#f8fafc" } }] },
+      style: { version: 8, sources: {}, layers: [{ id: "bg", type: "background", paint: { "background-color": "#efe8e0" } }] },
       bounds, fitBoundsOptions: { padding: highlight ? 60 : 12 },
       attributionControl: false, dragRotate: false, pitchWithRotate: false, cooperativeGestures: true,
     });
@@ -90,7 +90,7 @@ const payload = JSON.stringify({ c: colors, l: labels, e, h: highlight });
     map.on("load", () => {
       map.addSource("d", { type: "geojson", data });
       map.addLayer({ id: "fill", type: "fill", source: "d", paint: { "fill-color": ["get", "fill"], "fill-opacity": 0.85 } });
-      map.addLayer({ id: "line", type: "line", source: "d", paint: { "line-color": "#ffffff", "line-width": 0.6 } });
+      map.addLayer({ id: "line", type: "line", source: "d", paint: { "line-color": "#f7f2ec", "line-width": 0.6 } });
       map.addLayer({ id: "party", type: "line", source: "d", filter: ["!=", ["get", "stroke"], "#ffffff"],
         paint: { "line-color": ["get", "stroke"], "line-width": 1, "line-opacity": 0.8 } });
       const popup = new maplibregl.Popup({ closeButton: false, closeOnClick: false, offset: 8 });
