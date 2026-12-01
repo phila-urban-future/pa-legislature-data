@@ -4,9 +4,11 @@ Caveats that travel with the data. Read these before drawing conclusions.
 
 ## Coverage
 
-- **Bills.** The whole 2025-26 regular session is loaded: 5,290 bills and resolutions, from the General
-  Assembly's Bill History file as it stood on 2026-11-30. It is a snapshot; the hourly refresh is not built yet.
-  - Five bills from 2023-24 are also in the store, seeded earlier. Other sessions are not loaded yet.
+- **Bills.** Every regular session from 2015-16 through 2025-26 is loaded (about 31,500 bills and resolutions),
+  plus the 2023-24 special session on Victims of Sexual Abuse. Sessions before 2015-16 are not loaded.
+  - The 2025-26 session is a snapshot of the General Assembly's Bill History file as of 2026-11-30; the hourly
+    refresh is not built yet. The earlier sessions are closed and final.
+  - Bills are filed under the year their session began: `bills/2023/` holds 2023 and 2024.
   - The Bill History file also lists a few administrative documents each session (discharge and regulatory-review
     resolutions and similar). They have no title and are left out; the loader prints how many it skipped.
 - **Roll calls.** 43 roll calls, for 15 of the 41 bills, collected earlier
