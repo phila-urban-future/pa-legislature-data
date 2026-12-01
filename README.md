@@ -31,6 +31,8 @@ names and conventions. The data comes from
 | [`districts/`](districts) `<map>/<district_id>.toml` | House or Senate district under the 2022 map, with population, counties, municipalities and Census facts | 253 |
 | [`district_shapes/`](district_shapes) `<map>/<chamber>.geojson` | district boundaries, one file per chamber | 2 |
 | [`committees/`](committees) `<chamber>/<code>.toml` | House or Senate committee, with its name and palegis page in each session, 2023-24 and 2025-26 | 56 |
+| [`memos/`](memos) `<session_year>/<memo_id>.toml` | co-sponsorship memo, with its text, when it circulated, its sponsors and the bill it became | 395 |
+| [`leadership/`](leadership) `<session_year>/<chamber>/<post_id>.toml` | caucus leadership post for a session, with its holder, status and source | 34 |
 
 The records are a [gitsheets](https://github.com/JarvusInnovations/gitsheets)
 store. Each folder is a *sheet* declared in [`.gitsheets/`](.gitsheets),
@@ -82,6 +84,18 @@ district. Its other inputs are:
 [`scripts/import_committees.py`](scripts/import_committees.py) reads
 palegis's House and Senate committee list pages for the sessions it is
 given and writes one JSON record per committee.
+
+Three more scripts feed the newer sheets:
+
+- [`harvester/memos.py`](harvester/memos.py) fetches each chamber's
+  co-sponsorship memos from palegis and writes the `memos` records.
+- [`harvester/roster.py`](harvester/roster.py) fetches a session's seated
+  members from palegis, with their bio IDs. `import_palegis.py --seated`
+  takes it, so new members get a term before they sponsor anything.
+- [`scripts/import_leadership.py`](scripts/import_leadership.py) builds
+  `leadership` from Transit Forward Philly's compilation of announced
+  caucus posts. palegis's officer pages don't change for a new session
+  until the January organizing votes.
 
 [`scripts/load.sh`](scripts/load.sh) loads the records with `gitsheets-axi
 upsert`, one partition at a time. A load stops before writing anything if
