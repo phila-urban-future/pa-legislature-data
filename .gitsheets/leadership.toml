@@ -35,7 +35,7 @@ type = 'string'
 pattern = '^(house|senate)-[a-z0-9-]+$'
 
 [gitsheet.schema.properties.caucus]
-description = 'As the source names it, with the party''s majority or minority status for the session.'
+description = "As the source names it, with the party's majority or minority status for the session."
 type = 'string'
 minLength = 1
 
