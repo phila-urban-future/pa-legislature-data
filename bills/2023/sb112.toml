@@ -1,0 +1,47 @@
+bill_id = "sb112"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20230SB0112"
+prime_sponsor = "langerholc"
+session_year = "2023"
+status = "Referred to LOCAL GOVERNMENT, Jan. 12, 2023 [Senate]"
+title = "An Act amending the act of August 9, 1955 (P.L.323, No.130), known as The County Code, in public health, further providing for provision for burial of dependents and other persons."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2023/sb112"
+
+[[actions]]
+action = "Referred to"
+body = "LOCAL GOVERNMENT"
+chamber = "senate"
+date = "2023-01-12"
+full_action = "Referred to LOCAL GOVERNMENT, Jan. 12, 2023 [Senate]"
+pn = "0039"
+seq = 1
+
+[[printers_numbers]]
+pn = "0039"
+seq = 1
+
+[[sponsors]]
+member_id = "langerholc"
+palegis_name = "LANGERHOLC"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "pennycuick"
+palegis_name = "PENNYCUICK"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "hutchinson"
+palegis_name = "HUTCHINSON"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "costa"
+palegis_name = "COSTA"
+role = "co"
+seq = 3

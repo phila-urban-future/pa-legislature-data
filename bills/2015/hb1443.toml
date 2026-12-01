@@ -1,0 +1,65 @@
+bill_id = "hb1443"
+chamber = "house"
+outcome = "died"
+palegis_id = "20150HB1443"
+prime_sponsor = "caltagirone"
+session_year = "2015"
+status = "Referred to EDUCATION, July 9, 2015 [House]"
+title = "An Act amending the act of July 5, 1947 (P.L.1217, No.498), known as the State Public School Building Authority Act, further providing for purposes and general powers of the authority."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2015/hb1443"
+
+[[actions]]
+action = "Referred to"
+body = "EDUCATION"
+chamber = "house"
+date = "2015-07-09"
+full_action = "Referred to EDUCATION, July 9, 2015 [House]"
+pn = "2031"
+seq = 1
+
+[[printers_numbers]]
+pn = "2031"
+seq = 1
+
+[[sponsors]]
+member_id = "caltagirone"
+palegis_name = "CALTAGIRONE"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "murt"
+palegis_name = "MURT"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "thomas"
+palegis_name = "THOMAS"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "mcneill"
+palegis_name = "McNEILL"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "cohen"
+palegis_name = "COHEN"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "gillen"
+palegis_name = "GILLEN"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "zimmerman"
+palegis_name = "ZIMMERMAN"
+role = "co"
+seq = 6

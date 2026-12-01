@@ -1,0 +1,71 @@
+bill_id = "hb205"
+chamber = "house"
+outcome = "died"
+palegis_id = "20230HB0205"
+prime_sponsor = "gleim"
+session_year = "2023"
+status = "Referred to FINANCE, March 8, 2023 [House]"
+title = "An Act amending the act of April 9, 1929 (P.L.177, No.175), known as The Administrative Code of 1929, in Independent Fiscal Office, further providing for definitions and for duties of office."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2023/hb205"
+
+[[actions]]
+action = "Referred to"
+body = "FINANCE"
+chamber = "house"
+date = "2023-03-08"
+full_action = "Referred to FINANCE, March 8, 2023 [House]"
+pn = "0165"
+seq = 1
+
+[[printers_numbers]]
+pn = "0165"
+seq = 1
+
+[[sponsors]]
+member_id = "gleim"
+palegis_name = "GLEIM"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "rossi"
+palegis_name = "ROSSI"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "hamm"
+palegis_name = "HAMM"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "kauffman"
+palegis_name = "KAUFFMAN"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "rowe"
+palegis_name = "ROWE"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "keefer_h92"
+palegis_name = "KEEFER"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "moul"
+palegis_name = "MOUL"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "gillen"
+palegis_name = "GILLEN"
+role = "co"
+seq = 7

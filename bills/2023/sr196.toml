@@ -1,0 +1,103 @@
+bill_id = "sr196"
+chamber = "senate"
+outcome = "passed"
+palegis_id = "20230SR0196"
+prime_sponsor = "coleman"
+session_year = "2023"
+status = "Transmitted as directed, June 17, 2024 [Senate]"
+title = "A Resolution directing the Pennsylvania Commission on Sentencing to conduct a thorough and comprehensive study on the effects that post-traumatic stress disorder or injury, military sexual trauma and traumatic brain injury have on service members, veterans and their families who are directly or indirectly involved or implicated in any portion or component of the criminal justice system."
+type = "Senate Resolution"
+url = "https://www.palegis.us/legislation/bills/2023/sr196"
+
+[[actions]]
+action = "Referred to"
+body = "JUDICIARY"
+chamber = "senate"
+date = "2023-11-09"
+full_action = "Referred to JUDICIARY, Nov. 9, 2023 [Senate]"
+pn = "1217"
+seq = 1
+
+[[actions]]
+action = "Reported as amended"
+body = "JUDICIARY"
+chamber = "senate"
+date = "2024-06-04"
+full_action = "Reported as amended, June 4, 2024 [Senate]"
+pn = "1680"
+seq = 2
+
+[[actions]]
+action = "Adopted"
+chamber = "senate"
+date = "2024-06-12"
+full_action = "Adopted, June 12, 2024 (48-0) [Senate]"
+pn = "1680"
+seq = 3
+tally = "48-0"
+
+[[actions]]
+action = "(Remarks see Senate Journal Page"
+chamber = "senate"
+date = "2024-06-12"
+full_action = "(Remarks see Senate Journal Page 485-486), June 12, 2024 [Senate]"
+pn = "1680"
+seq = 4
+
+[[actions]]
+action = "Transmitted as directed"
+chamber = "senate"
+date = "2024-06-17"
+full_action = "Transmitted as directed, June 17, 2024 [Senate]"
+pn = "1680"
+seq = 5
+
+[[printers_numbers]]
+pn = "1680"
+seq = 1
+
+[[printers_numbers]]
+pn = "1217"
+seq = 2
+
+[[sponsors]]
+member_id = "coleman"
+palegis_name = "COLEMAN"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "tartaglione"
+palegis_name = "TARTAGLIONE"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "argall"
+palegis_name = "ARGALL"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "langerholc"
+palegis_name = "LANGERHOLC"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "mastriano"
+palegis_name = "MASTRIANO"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "dush"
+palegis_name = "DUSH"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "culver"
+palegis_name = "CULVER"
+role = "co"
+seq = 6

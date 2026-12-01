@@ -1,0 +1,53 @@
+bill_id = "sb271"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20190SB0271"
+prime_sponsor = "ward_judy"
+session_year = "2019"
+status = "Referred to HEALTH AND HUMAN SERVICES, March 13, 2019 [Senate]"
+title = "An Act amending the act of April 9, 1929 (P.L.343, No.176), known as The Fiscal Code, in general budget implementation, further providing for Department of Human Services."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2019/sb271"
+
+[[actions]]
+action = "Referred to"
+body = "HEALTH AND HUMAN SERVICES"
+chamber = "senate"
+date = "2019-03-13"
+full_action = "Referred to HEALTH AND HUMAN SERVICES, March 13, 2019 [Senate]"
+pn = "0409"
+seq = 1
+
+[[printers_numbers]]
+pn = "0409"
+seq = 1
+
+[[sponsors]]
+member_id = "ward_judy"
+palegis_name = "J. WARD"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "scarnati"
+palegis_name = "SCARNATI"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "folmer"
+palegis_name = "FOLMER"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "martin"
+palegis_name = "MARTIN"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "phillips_hill"
+palegis_name = "PHILLIPS-HILL"
+role = "co"
+seq = 4

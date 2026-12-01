@@ -1,0 +1,44 @@
+bill_id = "sb658"
+chamber = "senate"
+cosponsorship_memo_title = "Run for One"
+cosponsorship_memo_url = "https://www.palegis.us/senate/co-sponsorship/memo?memoID=44943&document=SB658"
+outcome = "pending"
+palegis_id = "20250SB0658"
+prime_sponsor = "baker"
+session_year = "2025"
+status = "Referred to STATE GOVERNMENT"
+title = "An Act amending the act of June 3, 1937 (P.L.1333, No.320), known as the Pennsylvania Election Code, in dates of elections and primaries and special elections, further providing for affidavits of candidates; and, in nomination of candidates, further providing for affidavits of candidates, for nominations by political bodies, for limitations on eligibility of candidates and for affidavits of candidates."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2025/sb658"
+
+[[actions]]
+action = "Referred to"
+body = "STATE GOVERNMENT"
+chamber = "senate"
+date = "2025-04-28"
+full_action = "Referred to STATE GOVERNMENT, April 28, 2025"
+pn = "0697"
+seq = 1
+
+[[printers_numbers]]
+pdf_url = "https://www.palegis.us/legislation/bills/text/PDF/2025/0/SB0658/PN0697"
+pn = "0697"
+seq = 1
+
+[[sponsors]]
+member_id = "baker"
+palegis_name = "BAKER"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "dush"
+palegis_name = "DUSH"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "brown_rosemary"
+palegis_name = "BROWN"
+role = "co"
+seq = 2

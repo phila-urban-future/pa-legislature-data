@@ -1,0 +1,35 @@
+bill_id = "hb1006"
+chamber = "house"
+outcome = "died"
+palegis_id = "20170HB1006"
+prime_sponsor = "murt"
+session_year = "2017"
+status = "Referred to URBAN AFFAIRS, March 28, 2017 [House]"
+title = "An Act amending Title 68 (Real and Personal Property) of the Pennsylvania Consolidated Statutes, in seller disclosures, further providing for disclosure form."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2017/hb1006"
+
+[[actions]]
+action = "Referred to"
+body = "URBAN AFFAIRS"
+chamber = "house"
+date = "2017-03-28"
+full_action = "Referred to URBAN AFFAIRS, March 28, 2017 [House]"
+pn = "1165"
+seq = 1
+
+[[printers_numbers]]
+pn = "1165"
+seq = 1
+
+[[sponsors]]
+member_id = "murt"
+palegis_name = "MURT"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "baker_h68"
+palegis_name = "BAKER"
+role = "co"
+seq = 1

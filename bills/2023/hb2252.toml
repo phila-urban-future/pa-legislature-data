@@ -1,0 +1,77 @@
+bill_id = "hb2252"
+chamber = "house"
+outcome = "died"
+palegis_id = "20230HB2252"
+prime_sponsor = "davanzo"
+session_year = "2023"
+status = "Referred to STATE GOVERNMENT, April 30, 2024 [House]"
+title = "An Act providing for the English language as the official language of the Commonwealth; and imposing a certain restriction on use of appropriated funds."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2023/hb2252"
+
+[[actions]]
+action = "Referred to"
+body = "STATE GOVERNMENT"
+chamber = "house"
+date = "2024-04-30"
+full_action = "Referred to STATE GOVERNMENT, April 30, 2024 [House]"
+pn = "3024"
+seq = 1
+
+[[printers_numbers]]
+pn = "3024"
+seq = 1
+
+[[sponsors]]
+member_id = "davanzo"
+palegis_name = "DAVANZO"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "warner"
+palegis_name = "WARNER"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "stambaugh"
+palegis_name = "STAMBAUGH"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "smith"
+palegis_name = "SMITH"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "hamm"
+palegis_name = "HAMM"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "bernstine"
+palegis_name = "BERNSTINE"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "keefer_h92"
+palegis_name = "KEEFER"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "mackenzie_h187"
+palegis_name = "R. MACKENZIE"
+role = "co"
+seq = 7
+
+[[sponsors]]
+member_id = "zimmerman"
+palegis_name = "ZIMMERMAN"
+role = "co"
+seq = 8

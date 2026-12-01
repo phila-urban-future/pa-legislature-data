@@ -1,0 +1,53 @@
+bill_id = "hb936"
+chamber = "house"
+outcome = "died"
+palegis_id = "20150HB0936"
+prime_sponsor = "sims"
+session_year = "2015"
+status = "Referred to JUDICIARY, April 8, 2015 [House]"
+title = "An Act amending the act of October 15, 1980 (P.L.950, No.164), known as the Commonwealth Attorneys Act, in general provisions, further providing for definitions; and, in Office of Attorney General, further providing for criminal prosecutions."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2015/hb936"
+
+[[actions]]
+action = "Referred to"
+body = "JUDICIARY"
+chamber = "house"
+date = "2015-04-08"
+full_action = "Referred to JUDICIARY, April 8, 2015 [House]"
+pn = "1133"
+seq = 1
+
+[[printers_numbers]]
+pn = "1133"
+seq = 1
+
+[[sponsors]]
+member_id = "sims"
+palegis_name = "SIMS"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "brown_h190"
+palegis_name = "V. BROWN"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "brownlee"
+palegis_name = "BROWNLEE"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "mcneill"
+palegis_name = "McNEILL"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "kinsey"
+palegis_name = "KINSEY"
+role = "co"
+seq = 4

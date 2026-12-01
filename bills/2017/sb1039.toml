@@ -1,0 +1,47 @@
+bill_id = "sb1039"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20170SB1039"
+prime_sponsor = "dinniman"
+session_year = "2017"
+status = "Referred to URBAN AFFAIRS AND HOUSING, Feb. 9, 2018 [Senate]"
+title = "An Act amending Title 68 (Real and Personal Property) of the Pennsylvania Consolidated Statutes, in general provisions, further providing for definitions; and, in management of the condominium, further providing for powers of unit owners' association."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2017/sb1039"
+
+[[actions]]
+action = "Referred to"
+body = "URBAN AFFAIRS AND HOUSING"
+chamber = "senate"
+date = "2018-02-09"
+full_action = "Referred to URBAN AFFAIRS AND HOUSING, Feb. 9, 2018 [Senate]"
+pn = "1475"
+seq = 1
+
+[[printers_numbers]]
+pn = "1475"
+seq = 1
+
+[[sponsors]]
+member_id = "dinniman"
+palegis_name = "DINNIMAN"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "yudichak"
+palegis_name = "YUDICHAK"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "rafferty"
+palegis_name = "RAFFERTY"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "tartaglione"
+palegis_name = "TARTAGLIONE"
+role = "co"
+seq = 3

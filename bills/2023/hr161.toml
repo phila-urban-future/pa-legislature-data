@@ -1,0 +1,101 @@
+bill_id = "hr161"
+chamber = "house"
+outcome = "passed"
+palegis_id = "20230HR0161"
+prime_sponsor = "hill_evans"
+session_year = "2023"
+status = "Adopted, Nov. 15, 2023 (201-2) [House]"
+title = 'A Resolution designating November 15, 2023, as "Articles of Confederation Day" in Pennsylvania; and recognizing the City of York, York County, for its important contribution to the forging of our nation.'
+type = "House Resolution"
+url = "https://www.palegis.us/legislation/bills/2023/hr161"
+
+[[actions]]
+action = "Referred to"
+body = "STATE GOVERNMENT"
+chamber = "house"
+date = "2023-06-26"
+full_action = "Referred to STATE GOVERNMENT, June 26, 2023 [House]"
+pn = "1737"
+seq = 1
+
+[[actions]]
+action = "Reported as committed"
+body = "STATE GOVERNMENT"
+chamber = "house"
+date = "2023-11-14"
+full_action = "Reported as committed, Nov. 14, 2023 [House]"
+pn = "1737"
+seq = 2
+
+[[actions]]
+action = "Adopted"
+chamber = "house"
+date = "2023-11-15"
+full_action = "Adopted, Nov. 15, 2023 (201-2) [House]"
+pn = "1737"
+seq = 3
+tally = "201-2"
+
+[[printers_numbers]]
+pn = "1737"
+seq = 1
+
+[[sponsors]]
+member_id = "hill_evans"
+palegis_name = "HILL-EVANS"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "guenst"
+palegis_name = "GUENST"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "jones_mike"
+palegis_name = "M. JONES"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "howard"
+palegis_name = "HOWARD"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "rabb"
+palegis_name = "RABB"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "brennan"
+palegis_name = "BRENNAN"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "madden"
+palegis_name = "MADDEN"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "samuelson"
+palegis_name = "SAMUELSON"
+role = "co"
+seq = 7
+
+[[sponsors]]
+member_id = "green"
+palegis_name = "GREEN"
+role = "co"
+seq = 8
+
+[[sponsors]]
+member_id = "gillen"
+palegis_name = "GILLEN"
+role = "co"
+seq = 9

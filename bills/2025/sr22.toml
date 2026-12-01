@@ -1,0 +1,50 @@
+bill_id = "sr22"
+chamber = "senate"
+cosponsorship_memo_title = "Committee Consideration of Legislation&#160;"
+cosponsorship_memo_url = "https://www.palegis.us/senate/co-sponsorship/memo?memoID=44769&document=SR22"
+outcome = "pending"
+palegis_id = "20250SR0022"
+prime_sponsor = "fontana"
+session_year = "2025"
+status = "Referred to RULES AND EXECUTIVE NOMINATIONS"
+title = "A Resolution amending Senate Rule 14, further providing for committees."
+type = "Senate Resolution"
+url = "https://www.palegis.us/legislation/bills/2025/sr22"
+
+[[actions]]
+action = "Referred to"
+body = "RULES AND EXECUTIVE NOMINATIONS"
+chamber = "senate"
+date = "2025-02-20"
+full_action = "Referred to RULES AND EXECUTIVE NOMINATIONS, Feb. 20, 2025"
+pn = "0219"
+seq = 1
+
+[[printers_numbers]]
+pdf_url = "https://www.palegis.us/legislation/bills/text/PDF/2025/0/SR0022/PN0219"
+pn = "0219"
+seq = 1
+
+[[sponsors]]
+member_id = "fontana"
+palegis_name = "FONTANA"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "costa"
+palegis_name = "COSTA"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "tartaglione"
+palegis_name = "TARTAGLIONE"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "saval"
+palegis_name = "SAVAL"
+role = "co"
+seq = 3

@@ -1,0 +1,53 @@
+bill_id = "hb1468"
+chamber = "house"
+outcome = "died"
+palegis_id = "20190HB1468"
+prime_sponsor = "everett"
+session_year = "2019"
+status = "Referred to GAME AND FISHERIES, May 14, 2019 [House]"
+title = "An Act amending Title 34 (Game) of the Pennsylvania Consolidated Statutes, in hunting and furtaking, further providing for hunting on Sunday prohibited; and abrogating regulations."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2019/hb1468"
+
+[[actions]]
+action = "Referred to"
+body = "GAME AND FISHERIES"
+chamber = "house"
+date = "2019-05-14"
+full_action = "Referred to GAME AND FISHERIES, May 14, 2019 [House]"
+pn = "1833"
+seq = 1
+
+[[printers_numbers]]
+pn = "1833"
+seq = 1
+
+[[sponsors]]
+member_id = "everett"
+palegis_name = "EVERETT"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "murt"
+palegis_name = "MURT"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "ryan"
+palegis_name = "RYAN"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "jozwiak"
+palegis_name = "JOZWIAK"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "moul"
+palegis_name = "MOUL"
+role = "co"
+seq = 4

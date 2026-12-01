@@ -1,0 +1,44 @@
+bill_id = "hb625"
+chamber = "house"
+cosponsorship_memo_title = "Expanding the property tax relief for longtime owner-occupants"
+cosponsorship_memo_url = "https://www.palegis.us/house/co-sponsorship/memo?memoID=44073&document=HB625"
+outcome = "pending"
+palegis_id = "20250HB0625"
+prime_sponsor = "heffley"
+session_year = "2025"
+status = "Referred to FINANCE"
+title = "A Joint Resolution proposing an amendment to the Constitution of the Commonwealth of Pennsylvania, further providing for special provisions for local taxing authorities."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2025/hb625"
+
+[[actions]]
+action = "Referred to"
+body = "FINANCE"
+chamber = "house"
+date = "2025-02-20"
+full_action = "Referred to FINANCE, Feb. 20, 2025"
+pn = "0636"
+seq = 1
+
+[[printers_numbers]]
+pdf_url = "https://www.palegis.us/legislation/bills/text/PDF/2025/0/HB0625/PN0636"
+pn = "0636"
+seq = 1
+
+[[sponsors]]
+member_id = "heffley"
+palegis_name = "HEFFLEY"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "stambaugh"
+palegis_name = "STAMBAUGH"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "gillen"
+palegis_name = "GILLEN"
+role = "co"
+seq = 2

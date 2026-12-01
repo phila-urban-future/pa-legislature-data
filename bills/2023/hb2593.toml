@@ -1,0 +1,47 @@
+bill_id = "hb2593"
+chamber = "house"
+outcome = "died"
+palegis_id = "20230HB2593"
+prime_sponsor = "mackenzie_h187"
+session_year = "2023"
+status = "Referred to HEALTH, Sept. 27, 2024 [House]"
+title = "An Act providing for the reporting of workplace violence in health facilities."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2023/hb2593"
+
+[[actions]]
+action = "Referred to"
+body = "HEALTH"
+chamber = "house"
+date = "2024-09-27"
+full_action = "Referred to HEALTH, Sept. 27, 2024 [House]"
+pn = "3649"
+seq = 1
+
+[[printers_numbers]]
+pn = "3649"
+seq = 1
+
+[[sponsors]]
+member_id = "mackenzie_h187"
+palegis_name = "R. MACKENZIE"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "gaydos"
+palegis_name = "GAYDOS"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "mackenzie"
+palegis_name = "M. MACKENZIE"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "stender"
+palegis_name = "STENDER"
+role = "co"
+seq = 3

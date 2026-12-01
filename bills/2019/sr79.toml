@@ -1,0 +1,36 @@
+bill_id = "sr79"
+chamber = "senate"
+outcome = "passed"
+palegis_id = "20190SR0079"
+prime_sponsor = "costa"
+session_year = "2019"
+status = "(Remarks see Senate Journal Page 288), April 9, 2019 [Senate]"
+title = 'A Resolution recognizing April 17, 2019, as "World Hemophilia Day" in Pennsylvania.'
+type = "Senate Resolution"
+url = "https://www.palegis.us/legislation/bills/2019/sr79"
+
+[[actions]]
+action = "Introduced and adopted"
+chamber = "senate"
+date = "2019-04-09"
+full_action = "Introduced and adopted, April 9, 2019 [Senate]"
+pn = "0595"
+seq = 1
+
+[[actions]]
+action = "(Remarks see Senate Journal Page"
+chamber = "senate"
+date = "2019-04-09"
+full_action = "(Remarks see Senate Journal Page 288), April 9, 2019 [Senate]"
+pn = "0595"
+seq = 2
+
+[[printers_numbers]]
+pn = "0595"
+seq = 1
+
+[[sponsors]]
+member_id = "costa"
+palegis_name = "COSTA"
+role = "prime"
+seq = 0

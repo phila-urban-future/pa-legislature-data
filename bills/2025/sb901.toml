@@ -1,0 +1,56 @@
+bill_id = "sb901"
+chamber = "senate"
+cosponsorship_memo_title = "Recovery Package: Bi-Annual Insurance Notices for Recovery Treatment"
+cosponsorship_memo_url = "https://www.palegis.us/senate/co-sponsorship/memo?memoID=46586&document=SB901"
+outcome = "pending"
+palegis_id = "20250SB0901"
+prime_sponsor = "kane"
+session_year = "2025"
+status = "Referred to BANKING AND INSURANCE"
+title = "An Act amending Title 40 (Insurance) of the Pennsylvania Consolidated Statutes, in regulation of insurers and related persons generally, providing for disclosure of addiction treatment coverage and for administrative penalties."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2025/sb901"
+
+[[actions]]
+action = "Referred to"
+body = "BANKING AND INSURANCE"
+chamber = "senate"
+date = "2025-07-08"
+full_action = "Referred to BANKING AND INSURANCE, July 8, 2025"
+pn = "1041"
+seq = 1
+
+[[printers_numbers]]
+pdf_url = "https://www.palegis.us/legislation/bills/text/PDF/2025/0/SB0901/PN1041"
+pn = "1041"
+seq = 1
+
+[[sponsors]]
+member_id = "kane"
+palegis_name = "KANE"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "tartaglione"
+palegis_name = "TARTAGLIONE"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "cappelletti"
+palegis_name = "CAPPELLETTI"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "costa"
+palegis_name = "COSTA"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "santarsiero"
+palegis_name = "SANTARSIERO"
+role = "co"
+seq = 4

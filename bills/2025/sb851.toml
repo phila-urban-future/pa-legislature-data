@@ -1,0 +1,38 @@
+bill_id = "sb851"
+chamber = "senate"
+cosponsorship_memo_title = "PA Supreme Court Justices: Re-Election Every Four Years rather than Retention Every 10 Years"
+cosponsorship_memo_url = "https://www.palegis.us/senate/co-sponsorship/memo?memoID=44854&document=SB851"
+outcome = "pending"
+palegis_id = "20250SB0851"
+prime_sponsor = "brooks"
+session_year = "2025"
+status = "Referred to STATE GOVERNMENT"
+title = "A Joint Resolution proposing integrated amendments to the Constitution of the Commonwealth of Pennsylvania, further providing for election of justices, judges and justices of the peace and vacancies and for tenure of justices, judges and justices of the peace."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2025/sb851"
+
+[[actions]]
+action = "Referred to"
+body = "STATE GOVERNMENT"
+chamber = "senate"
+date = "2025-06-18"
+full_action = "Referred to STATE GOVERNMENT, June 18, 2025"
+pn = "0950"
+seq = 1
+
+[[printers_numbers]]
+pdf_url = "https://www.palegis.us/legislation/bills/text/PDF/2025/0/SB0851/PN0950"
+pn = "0950"
+seq = 1
+
+[[sponsors]]
+member_id = "brooks"
+palegis_name = "BROOKS"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "mastriano"
+palegis_name = "MASTRIANO"
+role = "co"
+seq = 1

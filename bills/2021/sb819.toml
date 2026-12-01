@@ -1,0 +1,47 @@
+bill_id = "sb819"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20210SB0819"
+prime_sponsor = "mastriano"
+session_year = "2021"
+status = "Referred to STATE GOVERNMENT, Aug. 11, 2021 [Senate]"
+title = "An Act amending the act of June 3, 1937 (P.L.1333, No.320), known as the Pennsylvania Election Code, establishing the Election Commission; removing the Secretary of the Commonwealth and the Department of State from the election process and from campaign finance oversight, except for constitutionally mandated functions."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2021/sb819"
+
+[[actions]]
+action = "Referred to"
+body = "STATE GOVERNMENT"
+chamber = "senate"
+date = "2021-08-11"
+full_action = "Referred to STATE GOVERNMENT, Aug. 11, 2021 [Senate]"
+pn = "1022"
+seq = 1
+
+[[printers_numbers]]
+pn = "1022"
+seq = 1
+
+[[sponsors]]
+member_id = "mastriano"
+palegis_name = "MASTRIANO"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "pittman"
+palegis_name = "PITTMAN"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "hutchinson"
+palegis_name = "HUTCHINSON"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "gordner"
+palegis_name = "GORDNER"
+role = "co"
+seq = 3

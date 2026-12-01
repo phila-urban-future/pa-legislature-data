@@ -1,0 +1,86 @@
+bill_id = "sb1080"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20170SB1080"
+prime_sponsor = "dinniman"
+session_year = "2017"
+status = "Laid on the table, June 13, 2018 [Senate]"
+title = "An Act designating a portion of Pennsylvania Route 41 (Gap Newport Pike) between Pennsylvania Route 926 (Street Road) and U.S. Route 1 located in London Grove Township and Londonderry Township, Chester County, as the Trooper Kenton Iwaniec Memorial Highway."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2017/sb1080"
+
+[[actions]]
+action = "Referred to"
+body = "TRANSPORTATION"
+chamber = "senate"
+date = "2018-03-15"
+full_action = "Referred to TRANSPORTATION, March 15, 2018 [Senate]"
+pn = "1540"
+seq = 1
+
+[[actions]]
+action = "Reported as amended"
+body = "TRANSPORTATION"
+chamber = "senate"
+date = "2018-03-26"
+full_action = "Reported as amended, March 26, 2018 [Senate]"
+pn = "1589"
+seq = 2
+
+[[actions]]
+action = "First consideration"
+chamber = "senate"
+date = "2018-03-26"
+full_action = "First consideration, March 26, 2018 [Senate]"
+pn = "1589"
+seq = 3
+
+[[actions]]
+action = "Laid on the table"
+chamber = "senate"
+date = "2018-05-23"
+full_action = "Laid on the table, May 23, 2018 [Senate]"
+pn = "1589"
+seq = 4
+
+[[actions]]
+action = "Removed from table"
+chamber = "senate"
+date = "2018-05-23"
+full_action = "Removed from table, May 23, 2018 [Senate]"
+pn = "1589"
+seq = 5
+
+[[actions]]
+action = "Laid on the table"
+chamber = "senate"
+date = "2018-06-13"
+full_action = "Laid on the table, June 13, 2018 [Senate]"
+pn = "1589"
+seq = 6
+
+[[printers_numbers]]
+pn = "1589"
+seq = 1
+
+[[printers_numbers]]
+pn = "1540"
+seq = 2
+
+[[sponsors]]
+member_id = "dinniman"
+palegis_name = "DINNIMAN"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "rafferty"
+palegis_name = "RAFFERTY"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "ward_kim"
+palegis_name = "WARD"
+role = "co"
+seq = 2

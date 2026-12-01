@@ -1,0 +1,119 @@
+---
+import Layout from "../../../layouts/Layout.astro";
+import StageBar from "../../../components/StageBar.astro";
+import RollCall from "../../../components/RollCall.astro";
+import DistrictMap from "../../../components/DistrictMap.astro";
+import { type Bill, billLabel, cap, fmtDate, getStore, rollCallId, rollCallLabel, sessionLabel, termFor } from "../../../lib/data";
+import { stageOf } from "../../../lib/stage";
+import { COSPONSOR_FILL, PRIME_FILL, sponsorMap } from "../../../lib/maps";
+
+export function getStaticPaths() {
+  return getStore().bills.map((bill) => ({ params: { session: bill.session_year, bill: bill.bill_id }, props: { bill } }));
+}
+interface Props { bill: Bill }
+const { bill } = Astro.props;
+const base = import.meta.env.BASE_URL.replace(/\/$/, "");
+const { members } = getStore();
+const stage = stageOf(bill);
+const label = billLabel(bill.bill_id);
+
+const sponsors = (bill.sponsors ?? []).map((s) => {
+  const m = members.get(s.member_id);
+  const t = termFor(m, bill.session_year, bill.chamber);
+  return { ...s, name: m?.full_name ?? s.palegis_name ?? s.member_id, party: t?.party, district: t?.district };
+});
+const party = sponsors.reduce<Record<string, number>>((acc, s) => ((acc[s.party ?? "?"] = (acc[s.party ?? "?"] ?? 0) + 1), acc), {});
+
+// Floor votes first, newest first; then committee votes.
+const rollCalls = [...(bill.roll_calls ?? [])].sort((a, b) =>
+  (a.kind === b.kind ? 0 : a.kind === "floor" ? -1 : 1) || (b.date ?? "").localeCompare(a.date ?? ""));
+const actions = [...(bill.actions ?? [])].sort((a, b) => a.seq - b.seq);
+const pns = [...(bill.printers_numbers ?? [])].sort((a, b) => a.seq - b.seq);
+// seq is palegis order, which lists the newest printing first; the highest number is the latest.
+const latestPn = [...pns].sort((a, b) => Number(a.pn) - Number(b.pn)).at(-1);
+---
+<Layout title={`${label}, ${sessionLabel(bill.session_year)}`} description={bill.title}>
+  <p class="small muted"><a href={`${base}/bills/`}>Bills</a> › {sessionLabel(bill.session_year)} session</p>
+  <div class="bill-head">
+    <h1>{label}</h1>
+    <span class={`chip tone-${stage.tone}`}>{stage.label}</span>
+  </div>
+  <p class="bill-title">{bill.title}</p>
+  <StageBar bill={bill} />
+  <dl class="facts small">
+    <dt>Type</dt><dd>{bill.type}, {sessionLabel(bill.session_year)} session{bill.special_session ? `, Special Session ${bill.special_session}` : ""}</dd>
+    <dt>Last action</dt><dd>{bill.status ?? "—"}</dd>
+    {bill.act_number && <><dt>Act</dt><dd>Act {bill.act_number}</dd></>}
+    {latestPn && <><dt>Text</dt><dd>{latestPn.pdf_url ? <a href={latestPn.pdf_url}>Printer&rsquo;s No. {latestPn.pn} (PDF)</a> : `Printer's No. ${latestPn.pn}`}{pns.length > 1 && <span class="muted"> · {pns.length} printings</span>}</dd></>}
+    {bill.cosponsorship_memo_url && <><dt>Co-sponsorship memo</dt><dd><a href={bill.cosponsorship_memo_url}>{bill.cosponsorship_memo_title ?? "Memo"}</a></dd></>}
+    <dt>Official record</dt><dd><a href={bill.url}>palegis.us/{bill.url.split("/legislation/")[1] ?? ""}</a></dd>
+  </dl>
+
+  {rollCalls.length > 0 && (
+    <nav class="jump small">
+      <strong>Roll calls:</strong>
+      {rollCalls.map((rc) => <a href={`#${rollCallId(rc)}`}>{rollCallLabel(bill, rc)} ({rc.tally.split(",")[0]})</a>)}
+    </nav>
+  )}
+
+  <h2>Sponsors</h2>
+  {sponsors.length === 0 ? <p class="muted">No sponsors on record.</p> : <>
+    <p class="small muted">
+      {sponsors.length} sponsor{sponsors.length === 1 ? "" : "s"}:
+      {Object.entries(party).map(([p, n]) => <span> <b class={`party-${p}`}>{n} {p}</b></span>)}
+    </p>
+    <DistrictMap spec={sponsorMap(bill)} height={bill.chamber === "senate" ? 300 : 340}
+      legend={[{ color: PRIME_FILL, label: "Prime sponsor" }, { color: COSPONSOR_FILL, label: "Co-sponsor" }]} />
+    <ul class="sponsors small">
+      {sponsors.map((s) => (
+        <li>
+          <a href={`${base}/members/${s.member_id}/`}>{s.name}</a>
+          <span class={`party-${s.party}`}>{s.party}{s.district ? `-${s.district}` : ""}</span>
+          {s.role === "prime" && <span class="chip">Prime</span>}
+        </li>
+      ))}
+    </ul>
+  </>}
+
+  <h2>Roll calls</h2>
+  {rollCalls.length === 0
+    ? <p class="muted small">No roll calls for this bill are in the record yet. The action history below may show tallies; per-member votes are added as they&rsquo;re collected.</p>
+    : rollCalls.map((rc) => <RollCall bill={bill} rc={rc} />)}
+
+  <h2>Actions</h2>
+  <div class="table-scroll">
+    <table class="list">
+      <thead><tr><th>Date</th><th>Chamber</th><th>Action</th><th>PN</th></tr></thead>
+      <tbody>
+        {actions.map((a) => (
+          <tr>
+            <td style="white-space:nowrap">{fmtDate(a.date)}</td>
+            <td>{a.chamber ? cap(a.chamber) : ""}</td>
+            <td>{a.full_action}{a.tally && <b> {a.tally}</b>}</td>
+            <td>{a.pn}</td>
+          </tr>
+        ))}
+      </tbody>
+    </table>
+  </div>
+
+  {(bill.amendments?.length ?? 0) > 0 && <>
+    <h2>Amendments</h2>
+    <ul class="small">
+      {bill.amendments!.map((a) => <li>{a.url ? <a href={a.url}>{a.number}</a> : a.number}{a.chamber && ` · ${cap(a.chamber)}`}{a.date && ` · ${fmtDate(a.date)}`}{a.amends_pn && ` · amends PN ${a.amends_pn}`}</li>)}
+    </ul>
+  </>}
+
+  <p class="small muted" style="margin-top:32px">
+    Record: <a href={`https://github.com/phila-urban-future/pa-legislature-data/blob/main/bills/${bill.session_year}/${bill.bill_id}.toml`}>bills/{bill.session_year}/{bill.bill_id}.toml</a>
+    · <a href={`https://github.com/phila-urban-future/pa-legislature-data/commits/main/bills/${bill.session_year}/${bill.bill_id}.toml`}>history</a>
+  </p>
+</Layout>
+<style>
+  .bill-head { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; }
+  .bill-title { font-size: 1.05rem; margin: 4px 0 0; max-width: 820px; }
+  .jump { display: flex; flex-wrap: wrap; gap: 4px 14px; margin-top: 16px; }
+  .sponsors { columns: 3 220px; padding-left: 18px; }
+  .sponsors li { break-inside: avoid; }
+  .sponsors .chip { margin-left: 4px; }
+</style>

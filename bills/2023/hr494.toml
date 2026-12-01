@@ -1,0 +1,62 @@
+bill_id = "hr494"
+chamber = "house"
+outcome = "died"
+palegis_id = "20230HR0494"
+prime_sponsor = "cooper"
+session_year = "2023"
+status = "Reported as committed, Sept. 30, 2024 [House]"
+title = 'A Resolution recognizing October 18, 2024, as "Willie Thrower Day" in Pennsylvania.'
+type = "House Resolution"
+url = "https://www.palegis.us/legislation/bills/2023/hr494"
+
+[[actions]]
+action = "Referred to"
+body = "TOURISM AND ECONOMIC AND RECREATIONAL DEVELOPMENT"
+chamber = "house"
+date = "2024-07-02"
+full_action = "Referred to TOURISM AND ECONOMIC AND RECREATIONAL DEVELOPMENT, July 2, 2024 [House]"
+pn = "3477"
+seq = 1
+
+[[actions]]
+action = "Reported as committed"
+body = "TOURISM AND ECONOMIC AND RECREATIONAL DEVELOPMENT"
+chamber = "house"
+date = "2024-09-30"
+full_action = "Reported as committed, Sept. 30, 2024 [House]"
+pn = "3477"
+seq = 2
+
+[[printers_numbers]]
+pn = "3477"
+seq = 1
+
+[[sponsors]]
+member_id = "cooper"
+palegis_name = "COOPER"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "jozwiak"
+palegis_name = "JOZWIAK"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "kinsey"
+palegis_name = "KINSEY"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "gallagher"
+palegis_name = "GALLAGHER"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "rowe"
+palegis_name = "ROWE"
+role = "co"
+seq = 4

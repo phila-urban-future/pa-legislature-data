@@ -1,0 +1,116 @@
+bill_id = "hb40"
+chamber = "house"
+outcome = "died"
+palegis_id = "20210HB0040"
+prime_sponsor = "grove"
+session_year = "2021"
+status = "Laid on the table, April 7, 2021 [House]"
+title = "An Act amending Title 71 (State Government) of the Pennsylvania Consolidated Statutes, in boards and offices, providing for information technology; establishing the Office of Information Technology and the Information Technology Fund; providing for administrative and procurement procedures and for the Joint Cybersecurity Oversight Committee; imposing duties on the Office of Information Technology; providing for administration of Pennsylvania Statewide Radio Network and imposing penalties."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2021/hb40"
+
+[[actions]]
+action = "Referred to"
+body = "STATE GOVERNMENT"
+chamber = "house"
+date = "2021-01-11"
+full_action = "Referred to STATE GOVERNMENT, Jan. 11, 2021 [House]"
+pn = "0019"
+seq = 1
+
+[[actions]]
+action = "Reported as amended"
+body = "STATE GOVERNMENT"
+chamber = "house"
+date = "2021-01-27"
+full_action = "Reported as amended, Jan. 27, 2021 [House]"
+pn = "0280"
+seq = 2
+
+[[actions]]
+action = "First consideration"
+chamber = "house"
+date = "2021-01-27"
+full_action = "First consideration, Jan. 27, 2021 [House]"
+pn = "0280"
+seq = 3
+
+[[actions]]
+action = "Laid on the table"
+chamber = "house"
+date = "2021-01-27"
+full_action = "Laid on the table, Jan. 27, 2021 [House]"
+pn = "0280"
+seq = 4
+
+[[actions]]
+action = "Removed from table"
+chamber = "house"
+date = "2021-04-07"
+full_action = "Removed from table, April 7, 2021 [House]"
+pn = "0280"
+seq = 5
+
+[[actions]]
+action = "Laid on the table"
+chamber = "house"
+date = "2021-04-07"
+full_action = "Laid on the table, April 7, 2021 [House]"
+pn = "0280"
+seq = 6
+
+[[printers_numbers]]
+pn = "0280"
+seq = 1
+
+[[printers_numbers]]
+pn = "0019"
+seq = 2
+
+[[sponsors]]
+member_id = "grove"
+palegis_name = "GROVE"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "ryan"
+palegis_name = "RYAN"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "thomas_h178"
+palegis_name = "THOMAS"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "saylor"
+palegis_name = "SAYLOR"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "moul"
+palegis_name = "MOUL"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "gaydos"
+palegis_name = "GAYDOS"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "gleim"
+palegis_name = "GLEIM"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "wheeland"
+palegis_name = "WHEELAND"
+role = "co"
+seq = 7

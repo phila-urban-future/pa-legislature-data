@@ -1,0 +1,59 @@
+bill_id = "hr53"
+chamber = "house"
+outcome = "died"
+palegis_id = "20230HR0053"
+prime_sponsor = "burgos"
+session_year = "2023"
+status = "Referred to HEALTH, March 30, 2023 [House]"
+title = "A Resolution urging the Department of Health to investigate each entity in this Commonwealth with a permit to open and operate a medical cannabis business to determine whether the entity has financial ties to Russian businesses and, if so, take steps to revoke the permit."
+type = "House Resolution"
+url = "https://www.palegis.us/legislation/bills/2023/hr53"
+
+[[actions]]
+action = "Referred to"
+body = "HEALTH"
+chamber = "house"
+date = "2023-03-30"
+full_action = "Referred to HEALTH, March 30, 2023 [House]"
+pn = "0743"
+seq = 1
+
+[[printers_numbers]]
+pn = "0743"
+seq = 1
+
+[[sponsors]]
+member_id = "burgos"
+palegis_name = "BURGOS"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "madden"
+palegis_name = "MADDEN"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "sanchez"
+palegis_name = "SANCHEZ"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "delloso"
+palegis_name = "DELLOSO"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "neilson"
+palegis_name = "NEILSON"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "freeman"
+palegis_name = "FREEMAN"
+role = "co"
+seq = 5

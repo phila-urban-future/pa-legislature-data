@@ -1,0 +1,85 @@
+bill_id = "sb1099"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20170SB1099"
+prime_sponsor = "martin"
+session_year = "2017"
+status = "Re-referred to APPROPRIATIONS, Sept. 24, 2018 [Senate]"
+title = "An Act amending the act of May 25, 1945 (P.L.1050, No.394), known as the Local Tax Collection Law, further providing for definitions; providing for county option to collect real property taxes, for optional alternative tax collection agreements and for collection of school taxes by school districts; and further providing for bonds of tax collectors."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2017/sb1099"
+
+[[actions]]
+action = "Referred to"
+body = "LOCAL GOVERNMENT"
+chamber = "senate"
+date = "2018-04-11"
+full_action = "Referred to LOCAL GOVERNMENT, April 11, 2018 [Senate]"
+pn = "1642"
+seq = 1
+
+[[actions]]
+action = "Reported as amended"
+body = "LOCAL GOVERNMENT"
+chamber = "senate"
+date = "2018-06-22"
+full_action = "Reported as amended, June 22, 2018 [Senate]"
+pn = "1931"
+seq = 2
+
+[[actions]]
+action = "First consideration"
+chamber = "senate"
+date = "2018-06-22"
+full_action = "First consideration, June 22, 2018 [Senate]"
+pn = "1931"
+seq = 3
+
+[[actions]]
+action = "Second consideration"
+chamber = "senate"
+date = "2018-09-24"
+full_action = "Second consideration, Sept. 24, 2018 [Senate]"
+pn = "1931"
+seq = 4
+
+[[actions]]
+action = "Re-referred to"
+body = "APPROPRIATIONS"
+chamber = "senate"
+date = "2018-09-24"
+full_action = "Re-referred to APPROPRIATIONS, Sept. 24, 2018 [Senate]"
+pn = "1931"
+seq = 5
+
+[[printers_numbers]]
+pn = "1931"
+seq = 1
+
+[[printers_numbers]]
+pn = "1642"
+seq = 2
+
+[[sponsors]]
+member_id = "martin"
+palegis_name = "MARTIN"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "reschenthaler"
+palegis_name = "RESCHENTHALER"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "aument"
+palegis_name = "AUMENT"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "wagner"
+palegis_name = "WAGNER"
+role = "co"
+seq = 3

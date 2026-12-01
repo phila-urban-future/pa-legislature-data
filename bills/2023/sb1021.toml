@@ -1,0 +1,100 @@
+bill_id = "sb1021"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20230SB1021"
+prime_sponsor = "dillon"
+session_year = "2023"
+status = "Laid on the table (Pursuant to Senate Rule 9), May 8, 2024 [Senate]"
+title = "An Act amending Title 18 (Crimes and Offenses) of the Pennsylvania Consolidated Statutes, in burglary and other criminal intrusion, further providing for the offense of criminal trespass; and, in offenses against the family, further providing for the offense of endangering welfare of children."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2023/sb1021"
+
+[[actions]]
+action = "Referred to"
+body = "JUDICIARY"
+chamber = "senate"
+date = "2024-01-10"
+full_action = "Referred to JUDICIARY, Jan. 10, 2024 [Senate]"
+pn = "1319"
+seq = 1
+
+[[actions]]
+action = "Reported as amended"
+body = "JUDICIARY"
+chamber = "senate"
+date = "2024-03-19"
+full_action = "Reported as amended, March 19, 2024 [Senate]"
+pn = "1431"
+seq = 2
+
+[[actions]]
+action = "First consideration"
+chamber = "senate"
+date = "2024-03-19"
+full_action = "First consideration, March 19, 2024 [Senate]"
+pn = "1431"
+seq = 3
+
+[[actions]]
+action = "Laid on the table (Pursuant to Senate Rule 9)"
+chamber = "senate"
+date = "2024-05-08"
+full_action = "Laid on the table (Pursuant to Senate Rule 9), May 8, 2024 [Senate]"
+pn = "1431"
+seq = 4
+
+[[printers_numbers]]
+pn = "1431"
+seq = 1
+
+[[printers_numbers]]
+pn = "1319"
+seq = 2
+
+[[sponsors]]
+member_id = "dillon"
+palegis_name = "DILLON"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "gebhard"
+palegis_name = "GEBHARD"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "tartaglione"
+palegis_name = "TARTAGLIONE"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "fontana"
+palegis_name = "FONTANA"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "dush"
+palegis_name = "DUSH"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "costa"
+palegis_name = "COSTA"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "cappelletti"
+palegis_name = "CAPPELLETTI"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "kearney"
+palegis_name = "KEARNEY"
+role = "co"
+seq = 7

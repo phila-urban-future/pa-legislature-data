@@ -1,0 +1,35 @@
+bill_id = "hr183"
+chamber = "house"
+outcome = "died"
+palegis_id = "20190HR0183"
+prime_sponsor = "deluca"
+session_year = "2019"
+status = "Referred to RULES, April 2, 2019 [House]"
+title = "A Resolution amending House Rule 14, further providing for members' and employees' expenses."
+type = "House Resolution"
+url = "https://www.palegis.us/legislation/bills/2019/hr183"
+
+[[actions]]
+action = "Referred to"
+body = "RULES"
+chamber = "house"
+date = "2019-04-02"
+full_action = "Referred to RULES, April 2, 2019 [House]"
+pn = "1135"
+seq = 1
+
+[[printers_numbers]]
+pn = "1135"
+seq = 1
+
+[[sponsors]]
+member_id = "deluca"
+palegis_name = "DeLUCA"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "hill_evans"
+palegis_name = "HILL-EVANS"
+role = "co"
+seq = 1

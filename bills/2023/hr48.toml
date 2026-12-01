@@ -1,0 +1,41 @@
+bill_id = "hr48"
+chamber = "house"
+outcome = "died"
+palegis_id = "20230HR0048"
+prime_sponsor = "webster"
+session_year = "2023"
+status = "Referred to RULES, March 28, 2023 [House]"
+title = "A Resolution amending the Rules of the House of Representatives to provide for meeting publications."
+type = "House Resolution"
+url = "https://www.palegis.us/legislation/bills/2023/hr48"
+
+[[actions]]
+action = "Referred to"
+body = "RULES"
+chamber = "house"
+date = "2023-03-28"
+full_action = "Referred to RULES, March 28, 2023 [House]"
+pn = "0677"
+seq = 1
+
+[[printers_numbers]]
+pn = "0677"
+seq = 1
+
+[[sponsors]]
+member_id = "webster"
+palegis_name = "WEBSTER"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "madden"
+palegis_name = "MADDEN"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "sanchez"
+palegis_name = "SANCHEZ"
+role = "co"
+seq = 2

@@ -1,0 +1,37 @@
+bill_id = "hr49"
+chamber = "house"
+outcome = "passed"
+palegis_id = "20150HR0049"
+prime_sponsor = "lawrence"
+session_year = "2015"
+status = "Adopted, Jan. 27, 2015 (189-0) [House]"
+title = 'A Resolution recognizing the tremendous work of the Lord through Lighthouse Youth Center in the lives of the youth of the greater Oxford community for the past 27 years and designating January 31, 2015, as "Lighthouse Youth Center Day" in Pennsylvania.'
+type = "House Resolution"
+url = "https://www.palegis.us/legislation/bills/2015/hr49"
+
+[[actions]]
+action = "INTRODUCED AS NONCONTROVERSIAL RESOLUTION UNDER RULE 35"
+chamber = "house"
+date = "2015-01-26"
+full_action = "INTRODUCED AS NONCONTROVERSIAL RESOLUTION UNDER RULE 35, Jan. 26, 2015 [House]"
+pn = "0208"
+seq = 1
+
+[[actions]]
+action = "Adopted"
+chamber = "house"
+date = "2015-01-27"
+full_action = "Adopted, Jan. 27, 2015 (189-0) [House]"
+pn = "0208"
+seq = 2
+tally = "189-0"
+
+[[printers_numbers]]
+pn = "0208"
+seq = 1
+
+[[sponsors]]
+member_id = "lawrence"
+palegis_name = "LAWRENCE"
+role = "prime"
+seq = 0

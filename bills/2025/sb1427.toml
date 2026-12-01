@@ -1,0 +1,44 @@
+bill_id = "sb1427"
+chamber = "senate"
+cosponsorship_memo_title = "Updating the Seat Belt Gag Rule"
+cosponsorship_memo_url = "https://www.palegis.us/senate/co-sponsorship/memo?memoID=48177&document=SB1427"
+outcome = "pending"
+palegis_id = "20250SB1427"
+prime_sponsor = "vogel"
+session_year = "2025"
+status = "Referred to TRANSPORTATION"
+title = "An Act amending Title 75 (Vehicles) of the Pennsylvania Consolidated Statutes, in other required equipment, further providing for restraint systems."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2025/sb1427"
+
+[[actions]]
+action = "Referred to"
+body = "TRANSPORTATION"
+chamber = "senate"
+date = "2026-08-10"
+full_action = "Referred to TRANSPORTATION, Aug. 10, 2026"
+pn = "1897"
+seq = 1
+
+[[printers_numbers]]
+pdf_url = "https://www.palegis.us/legislation/bills/text/PDF/2025/0/SB1427/PN1897"
+pn = "1897"
+seq = 1
+
+[[sponsors]]
+member_id = "vogel"
+palegis_name = "VOGEL"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "coleman"
+palegis_name = "COLEMAN"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "yaw"
+palegis_name = "YAW"
+role = "co"
+seq = 2

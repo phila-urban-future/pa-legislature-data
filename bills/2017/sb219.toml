@@ -1,0 +1,41 @@
+bill_id = "sb219"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20170SB0219"
+prime_sponsor = "leach"
+session_year = "2017"
+status = "Referred to EDUCATION, Jan. 26, 2017 [Senate]"
+title = "An Act establishing a lending program in Commonwealth libraries for electricity meters; creating a grant; and making an appropriation."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2017/sb219"
+
+[[actions]]
+action = "Referred to"
+body = "EDUCATION"
+chamber = "senate"
+date = "2017-01-26"
+full_action = "Referred to EDUCATION, Jan. 26, 2017 [Senate]"
+pn = "0202"
+seq = 1
+
+[[printers_numbers]]
+pn = "0202"
+seq = 1
+
+[[sponsors]]
+member_id = "leach"
+palegis_name = "LEACH"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "farnese"
+palegis_name = "FARNESE"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "haywood"
+palegis_name = "HAYWOOD"
+role = "co"
+seq = 2

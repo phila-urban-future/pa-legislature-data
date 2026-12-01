@@ -1,0 +1,65 @@
+bill_id = "sr146"
+chamber = "senate"
+outcome = "passed"
+palegis_id = "20210SR0146"
+prime_sponsor = "aument"
+session_year = "2021"
+status = "Transmitted as directed, June 29, 2021 [Senate]"
+title = "A Resolution directing the Legislative Budget and Finance Committee to conduct a study of the current limitations on liability under 42 Pa.C.S. &#167;&#167; 8528 and 8553 and issue a report of its findings and recommendations to the Senate."
+type = "Senate Resolution"
+url = "https://www.palegis.us/legislation/bills/2021/sr146"
+
+[[actions]]
+action = "Referred to"
+body = "JUDICIARY"
+chamber = "senate"
+date = "2021-06-22"
+full_action = "Referred to JUDICIARY, June 22, 2021 [Senate]"
+pn = "0939"
+seq = 1
+
+[[actions]]
+action = "Reported as amended"
+body = "JUDICIARY"
+chamber = "senate"
+date = "2021-06-24"
+full_action = "Reported as amended, June 24, 2021 [Senate]"
+pn = "0956"
+seq = 2
+
+[[actions]]
+action = "Adopted"
+chamber = "senate"
+date = "2021-06-25"
+full_action = "Adopted, June 25, 2021 (50-0) [Senate]"
+pn = "0956"
+seq = 3
+tally = "50-0"
+
+[[actions]]
+action = "Transmitted as directed"
+chamber = "senate"
+date = "2021-06-29"
+full_action = "Transmitted as directed, June 29, 2021 [Senate]"
+pn = "0956"
+seq = 4
+
+[[printers_numbers]]
+pn = "0956"
+seq = 1
+
+[[printers_numbers]]
+pn = "0939"
+seq = 2
+
+[[sponsors]]
+member_id = "aument"
+palegis_name = "AUMENT"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "mensch"
+palegis_name = "MENSCH"
+role = "co"
+seq = 1

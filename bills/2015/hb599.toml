@@ -1,0 +1,41 @@
+bill_id = "hb599"
+chamber = "house"
+outcome = "died"
+palegis_id = "20150HB0599"
+prime_sponsor = "gillespie"
+session_year = "2015"
+status = "Referred to FINANCE, March 24, 2015 [House]"
+title = "An Act providing for tax levies and information related to taxes; authorizing the imposition of a personal income tax or an earned income tax by a school district subject to voter approval; providing for education tax and for imposition of and exclusions from a sales and use tax for the elimination of residential property taxes; establishing the Public Transportation Reserve Fund; providing for increase to the personal income tax, for certain licenses, for hotel occupancy tax, for procedure and administration of the tax, for expiration of authority to issue certain debt and for reporting by local government units of debt outstanding; establishing the Residential Property Tax Elimination Fund; providing for disbursements from this fund and for certain rebates and assistance to senior citizens; and repealing certain provisions of The Local Tax Enabling Act, sales tax provisions of the Tax Reform Code of 1971 and earned income tax of the Taxpayer Relief Act."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2015/hb599"
+
+[[actions]]
+action = "Referred to"
+body = "FINANCE"
+chamber = "house"
+date = "2015-03-24"
+full_action = "Referred to FINANCE, March 24, 2015 [House]"
+pn = "0988"
+seq = 1
+
+[[printers_numbers]]
+pn = "0988"
+seq = 1
+
+[[sponsors]]
+member_id = "gillespie"
+palegis_name = "GILLESPIE"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "kauffman"
+palegis_name = "KAUFFMAN"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "barrar"
+palegis_name = "BARRAR"
+role = "co"
+seq = 2

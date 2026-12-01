@@ -1,0 +1,77 @@
+bill_id = "hr568"
+chamber = "house"
+outcome = "died"
+palegis_id = "20230HR0568"
+prime_sponsor = "struzzi"
+session_year = "2023"
+status = "Referred to HUMAN SERVICES, Nov. 6, 2024 [House]"
+title = 'A Resolution designating the month of November 2024 as "Care at Home Month" in Pennsylvania.'
+type = "House Resolution"
+url = "https://www.palegis.us/legislation/bills/2023/hr568"
+
+[[actions]]
+action = "Referred to"
+body = "HUMAN SERVICES"
+chamber = "house"
+date = "2024-11-06"
+full_action = "Referred to HUMAN SERVICES, Nov. 6, 2024 [House]"
+pn = "3813"
+seq = 1
+
+[[printers_numbers]]
+pn = "3813"
+seq = 1
+
+[[sponsors]]
+member_id = "struzzi"
+palegis_name = "STRUZZI"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "mullins"
+palegis_name = "MULLINS"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "mackenzie"
+palegis_name = "M. MACKENZIE"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "khan"
+palegis_name = "KHAN"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "sanchez"
+palegis_name = "SANCHEZ"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "merski"
+palegis_name = "MERSKI"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "mentzer"
+palegis_name = "MENTZER"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "gallagher"
+palegis_name = "GALLAGHER"
+role = "co"
+seq = 7
+
+[[sponsors]]
+member_id = "donahue"
+palegis_name = "DONAHUE"
+role = "co"
+seq = 8

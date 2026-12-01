@@ -1,0 +1,65 @@
+bill_id = "hb1846"
+chamber = "house"
+outcome = "died"
+palegis_id = "20230HB1846"
+prime_sponsor = "miller_brett"
+session_year = "2023"
+status = "Referred to GAME AND FISHERIES, Nov. 14, 2023 [House]"
+title = "An Act amending Title 34 (Game) of the Pennsylvania Consolidated Statutes, in enforcement, further providing for revocation, suspension or denial of license, permit or registration; and, in hunting and furtaking licenses, further providing for denial or revocation of licenses and for period of revocation."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2023/hb1846"
+
+[[actions]]
+action = "Referred to"
+body = "GAME AND FISHERIES"
+chamber = "house"
+date = "2023-11-14"
+full_action = "Referred to GAME AND FISHERIES, Nov. 14, 2023 [House]"
+pn = "2298"
+seq = 1
+
+[[printers_numbers]]
+pn = "2298"
+seq = 1
+
+[[sponsors]]
+member_id = "miller_brett"
+palegis_name = "B. MILLER"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "jones_mike"
+palegis_name = "M. JONES"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "kauffman"
+palegis_name = "KAUFFMAN"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "banta"
+palegis_name = "BANTA"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "jones_tom"
+palegis_name = "T. JONES"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "zimmerman"
+palegis_name = "ZIMMERMAN"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "krupa"
+palegis_name = "KRUPA"
+role = "co"
+seq = 6

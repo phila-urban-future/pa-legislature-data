@@ -1,0 +1,35 @@
+bill_id = "sb352"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20170SB0352"
+prime_sponsor = "greenleaf"
+session_year = "2017"
+status = "Referred to JUDICIARY, Feb. 15, 2017 [Senate]"
+title = "An Act amending Title 2 (Administrative Law and Procedure) of the Pennsylvania Consolidated Statutes, in practice and procedure of Commonwealth agencies, further providing for contents and service of adjudications."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2017/sb352"
+
+[[actions]]
+action = "Referred to"
+body = "JUDICIARY"
+chamber = "senate"
+date = "2017-02-15"
+full_action = "Referred to JUDICIARY, Feb. 15, 2017 [Senate]"
+pn = "0347"
+seq = 1
+
+[[printers_numbers]]
+pn = "0347"
+seq = 1
+
+[[sponsors]]
+member_id = "greenleaf"
+palegis_name = "GREENLEAF"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "boscola"
+palegis_name = "BOSCOLA"
+role = "co"
+seq = 1

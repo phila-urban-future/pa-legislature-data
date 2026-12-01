@@ -1,0 +1,222 @@
+act_number = 123
+bill_id = "hb2079"
+chamber = "house"
+outcome = "passed"
+palegis_id = "20210HB2079"
+prime_sponsor = "delozier"
+session_year = "2021"
+status = "Act No. 123 of 2022"
+title = "An Act amending the act of November 10, 1999 (P.L.491, No.45), known as the Pennsylvania Construction Code Act, in exemptions, applicability and penalties, further providing for exemptions."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2021/hb2079"
+
+[[actions]]
+action = "Referred to"
+body = "LABOR AND INDUSTRY"
+chamber = "house"
+date = "2021-11-12"
+full_action = "Referred to LABOR AND INDUSTRY, Nov. 12, 2021 [House]"
+pn = "2402"
+seq = 1
+
+[[actions]]
+action = "Reported as amended"
+body = "LABOR AND INDUSTRY"
+chamber = "house"
+date = "2022-05-23"
+full_action = "Reported as amended, May 23, 2022 [House]"
+pn = "3127"
+seq = 2
+
+[[actions]]
+action = "First consideration"
+chamber = "house"
+date = "2022-05-23"
+full_action = "First consideration, May 23, 2022 [House]"
+pn = "3127"
+seq = 3
+
+[[actions]]
+action = "Laid on the table"
+chamber = "house"
+date = "2022-05-23"
+full_action = "Laid on the table, May 23, 2022 [House]"
+pn = "3127"
+seq = 4
+
+[[actions]]
+action = "Removed from table"
+chamber = "house"
+date = "2022-06-13"
+full_action = "Removed from table, June 13, 2022 [House]"
+pn = "3127"
+seq = 5
+
+[[actions]]
+action = "Second consideration"
+chamber = "house"
+date = "2022-06-14"
+full_action = "Second consideration, June 14, 2022 [House]"
+pn = "3127"
+seq = 6
+
+[[actions]]
+action = "Re-committed to"
+body = "APPROPRIATIONS"
+chamber = "house"
+date = "2022-06-14"
+full_action = "Re-committed to APPROPRIATIONS, June 14, 2022 [House]"
+pn = "3127"
+seq = 7
+
+[[actions]]
+action = "Re-reported as committed"
+body = "APPROPRIATIONS"
+chamber = "house"
+date = "2022-06-15"
+full_action = "Re-reported as committed, June 15, 2022 [House]"
+pn = "3127"
+seq = 8
+
+[[actions]]
+action = "Third consideration and final passage"
+chamber = "house"
+date = "2022-06-15"
+full_action = "Third consideration and final passage, June 15, 2022 (200-0) [House]"
+pn = "3127"
+seq = 9
+tally = "200-0"
+
+[[actions]]
+action = "In the Senate"
+chamber = "senate"
+full_action = "In the Senate [Senate]"
+pn = "3127"
+seq = 10
+
+[[actions]]
+action = "Referred to"
+body = "LABOR AND INDUSTRY"
+chamber = "senate"
+date = "2022-06-15"
+full_action = "Referred to LABOR AND INDUSTRY, June 15, 2022 [Senate]"
+pn = "3127"
+seq = 11
+
+[[actions]]
+action = "Reported as committed"
+body = "LABOR AND INDUSTRY"
+chamber = "senate"
+date = "2022-09-21"
+full_action = "Reported as committed, Sept. 21, 2022 [Senate]"
+pn = "3127"
+seq = 12
+
+[[actions]]
+action = "First consideration"
+chamber = "senate"
+date = "2022-09-21"
+full_action = "First consideration, Sept. 21, 2022 [Senate]"
+pn = "3127"
+seq = 13
+
+[[actions]]
+action = "Second consideration"
+chamber = "senate"
+date = "2022-10-18"
+full_action = "Second consideration, Oct. 18, 2022 [Senate]"
+pn = "3127"
+seq = 14
+
+[[actions]]
+action = "Re-referred to"
+body = "APPROPRIATIONS"
+chamber = "senate"
+date = "2022-10-18"
+full_action = "Re-referred to APPROPRIATIONS, Oct. 18, 2022 [Senate]"
+pn = "3127"
+seq = 15
+
+[[actions]]
+action = "Re-reported as committed"
+body = "APPROPRIATIONS"
+chamber = "senate"
+date = "2022-10-25"
+full_action = "Re-reported as committed, Oct. 25, 2022 [Senate]"
+pn = "3127"
+seq = 16
+
+[[actions]]
+action = "Third consideration and final passage"
+chamber = "senate"
+date = "2022-10-25"
+full_action = "Third consideration and final passage, Oct. 25, 2022 (49-0) [Senate]"
+pn = "3127"
+seq = 17
+tally = "49-0"
+
+[[actions]]
+action = "Signed in House"
+chamber = "house"
+date = "2022-10-26"
+full_action = "Signed in House, Oct. 26, 2022 [House]"
+pn = "3127"
+seq = 18
+
+[[actions]]
+action = "Signed in Senate"
+chamber = "senate"
+date = "2022-10-26"
+full_action = "Signed in Senate, Oct. 26, 2022 [Senate]"
+pn = "3127"
+seq = 19
+
+[[actions]]
+action = "Presented to the Governor"
+chamber = "governor"
+date = "2022-10-27"
+full_action = "Presented to the Governor, Oct. 27, 2022"
+pn = "3127"
+seq = 20
+
+[[actions]]
+action = "Approved by the Governor"
+chamber = "governor"
+date = "2022-11-03"
+full_action = "Approved by the Governor, Nov. 3, 2022"
+pn = "3127"
+seq = 21
+
+[[actions]]
+action = "Act No."
+chamber = "governor"
+date = "2022-11-03"
+full_action = "Act No. 123 of 2022, Nov. 3, 2022"
+pn = "3127"
+seq = 22
+
+[[printers_numbers]]
+pn = "3127"
+seq = 1
+
+[[printers_numbers]]
+pn = "2402"
+seq = 2
+
+[[sponsors]]
+member_id = "delozier"
+palegis_name = "DELOZIER"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "james"
+palegis_name = "JAMES"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "millard"
+palegis_name = "MILLARD"
+role = "co"
+seq = 2

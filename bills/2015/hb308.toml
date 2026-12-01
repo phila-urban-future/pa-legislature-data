@@ -1,0 +1,203 @@
+bill_id = "hb308"
+chamber = "house"
+outcome = "died"
+palegis_id = "20150HB0308"
+prime_sponsor = "caltagirone"
+session_year = "2015"
+status = "Referred to JUDICIARY, June 18, 2015 [Senate]"
+title = "An Act amending Title 23 (Domestic Relations) of the Pennsylvania Consolidated Statutes, in marriage ceremony, further providing for persons qualified to solemnize marriages."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2015/hb308"
+
+[[actions]]
+action = "Referred to"
+body = "JUDICIARY"
+chamber = "house"
+date = "2015-02-02"
+full_action = "Referred to JUDICIARY, Feb. 2, 2015 [House]"
+pn = "0304"
+seq = 1
+
+[[actions]]
+action = "Reported as amended"
+body = "JUDICIARY"
+chamber = "house"
+date = "2015-06-09"
+full_action = "Reported as amended, June 9, 2015 [House]"
+pn = "1751"
+seq = 2
+
+[[actions]]
+action = "First consideration"
+chamber = "house"
+date = "2015-06-09"
+full_action = "First consideration, June 9, 2015 [House]"
+pn = "1751"
+seq = 3
+
+[[actions]]
+action = "Re-committed to"
+body = "RULES"
+chamber = "house"
+date = "2015-06-09"
+full_action = "Re-committed to RULES, June 9, 2015 [House]"
+pn = "1751"
+seq = 4
+
+[[actions]]
+action = "Re-reported as committed"
+body = "RULES"
+chamber = "house"
+date = "2015-06-16"
+full_action = "Re-reported as committed, June 16, 2015 [House]"
+pn = "1751"
+seq = 5
+
+[[actions]]
+action = "Second consideration, with amendments"
+chamber = "house"
+date = "2015-06-16"
+full_action = "Second consideration, with amendments, June 16, 2015 [House]"
+pn = "1829"
+seq = 6
+
+[[actions]]
+action = "Re-committed to"
+body = "APPROPRIATIONS"
+chamber = "house"
+date = "2015-06-16"
+full_action = "Re-committed to APPROPRIATIONS, June 16, 2015 [House]"
+pn = "1829"
+seq = 7
+
+[[actions]]
+action = "(Remarks see House Journal Page"
+chamber = "house"
+date = "2015-06-16"
+full_action = "(Remarks see House Journal Page 1037-1038), June 16, 2015 [House]"
+pn = "1829"
+seq = 8
+
+[[actions]]
+action = "Re-reported as committed"
+body = "APPROPRIATIONS"
+chamber = "house"
+date = "2015-06-17"
+full_action = "Re-reported as committed, June 17, 2015 [House]"
+pn = "1829"
+seq = 9
+
+[[actions]]
+action = "Third consideration and final passage"
+chamber = "house"
+date = "2015-06-17"
+full_action = "Third consideration and final passage, June 17, 2015 (189-0) [House]"
+pn = "1829"
+seq = 10
+tally = "189-0"
+
+[[actions]]
+action = "In the Senate"
+chamber = "senate"
+full_action = "In the Senate [Senate]"
+pn = "1829"
+seq = 11
+
+[[actions]]
+action = "Referred to"
+body = "JUDICIARY"
+chamber = "senate"
+date = "2015-06-18"
+full_action = "Referred to JUDICIARY, June 18, 2015 [Senate]"
+pn = "1829"
+seq = 12
+
+[[printers_numbers]]
+pn = "1829"
+seq = 1
+
+[[printers_numbers]]
+pn = "1751"
+seq = 2
+
+[[printers_numbers]]
+pn = "0304"
+seq = 3
+
+[[sponsors]]
+member_id = "caltagirone"
+palegis_name = "CALTAGIRONE"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "thomas"
+palegis_name = "THOMAS"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "harris_jordan"
+palegis_name = "J. HARRIS"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "cohen"
+palegis_name = "COHEN"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "kotik"
+palegis_name = "KOTIK"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "freeman"
+palegis_name = "FREEMAN"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "petrarca"
+palegis_name = "PETRARCA"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "youngblood"
+palegis_name = "YOUNGBLOOD"
+role = "co"
+seq = 7
+
+[[sponsors]]
+member_id = "harkins"
+palegis_name = "HARKINS"
+role = "co"
+seq = 8
+
+[[sponsors]]
+member_id = "gillen"
+palegis_name = "GILLEN"
+role = "co"
+seq = 9
+
+[[sponsors]]
+member_id = "jozwiak"
+palegis_name = "JOZWIAK"
+role = "co"
+seq = 10
+
+[[sponsors]]
+member_id = "kortz"
+palegis_name = "KORTZ"
+role = "co"
+seq = 11
+
+[[sponsors]]
+member_id = "readshaw"
+palegis_name = "READSHAW"
+role = "co"
+seq = 12

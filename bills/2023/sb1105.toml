@@ -1,0 +1,67 @@
+bill_id = "sb1105"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20230SB1105"
+prime_sponsor = "laughlin"
+session_year = "2023"
+status = "(Remarks see Senate Journal Page ....), Nov. 13, 2024 [Senate]"
+title = "An Act amending Title 23 (Domestic Relations) of the Pennsylvania Consolidated Statutes, in protection from abuse, further providing for relief, for emergency relief by minor judiciary and for arrest for violation of order."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2023/sb1105"
+
+[[actions]]
+action = "Referred to"
+body = "JUDICIARY"
+chamber = "senate"
+date = "2024-03-22"
+full_action = "Referred to JUDICIARY, March 22, 2024 [Senate]"
+pn = "1441"
+seq = 1
+
+[[actions]]
+action = "(Remarks see Senate Journal Page"
+chamber = "senate"
+date = "2024-11-13"
+full_action = "(Remarks see Senate Journal Page ....), Nov. 13, 2024 [Senate]"
+pn = "1441"
+seq = 2
+
+[[printers_numbers]]
+pn = "1441"
+seq = 1
+
+[[sponsors]]
+member_id = "laughlin"
+palegis_name = "LAUGHLIN"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "santarsiero"
+palegis_name = "SANTARSIERO"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "tartaglione"
+palegis_name = "TARTAGLIONE"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "costa"
+palegis_name = "COSTA"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "phillips_hill"
+palegis_name = "PHILLIPS-HILL"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "kane"
+palegis_name = "KANE"
+role = "co"
+seq = 5

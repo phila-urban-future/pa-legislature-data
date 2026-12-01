@@ -1,0 +1,25 @@
+---
+import Layout from "../../layouts/Layout.astro";
+import { getStore, termFor } from "../../lib/data";
+const base = import.meta.env.BASE_URL.replace(/\/$/, "");
+const { districts, members, sessions } = getStore();
+const current = sessions[0];
+const holder = new Map<string, { name: string; id: string; party?: string }>();
+for (const m of members.values()) for (const c of ["house", "senate"] as const) {
+  const t = termFor(m, current, c);
+  if (t?.district) holder.set(`${c}-${t.district}`, { name: m.full_name, id: m.member_id, party: t.party });
+}
+const list = (c: string) => [...districts.values()].filter((d) => d.chamber === c).sort((a, b) => Number(a.district) - Number(b.district));
+---
+<Layout title="Districts">
+  <h1>Districts</h1>
+  <p class="muted">Every House and Senate district under the 2022 map, with the member holding it in the record&rsquo;s latest session.</p>
+  {["senate", "house"].map((c) => <>
+    <h2>{c === "senate" ? "Senate" : "House"} ({list(c).length})</h2>
+    <ul class="dlist small">
+      {list(c).map((d) => { const h = holder.get(d.district_id); return (
+        <li><a href={`${base}/districts/${d.map}/${d.district_id}/`}>{d.district}</a> {h && <span class={`party-${h.party}`}>{h.name}</span>} <span class="muted">{d.top_counties?.[0]?.name}</span></li>); })}
+    </ul>
+  </>)}
+</Layout>
+<style>.dlist { columns: 3 240px; padding-left: 0; list-style: none; } .dlist li { break-inside: avoid; }</style>

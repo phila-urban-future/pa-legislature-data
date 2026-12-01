@@ -1,0 +1,65 @@
+bill_id = "hb2748"
+chamber = "house"
+outcome = "died"
+palegis_id = "20210HB2748"
+prime_sponsor = "pisciottano_h38"
+session_year = "2021"
+status = "Referred to JUDICIARY, July 13, 2022 [House]"
+title = "An Act amending Title 42 (Judiciary and Judicial Procedure) of the Pennsylvania Consolidated Statutes, in matters affecting government units, further providing for exceptions to governmental immunity."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2021/hb2748"
+
+[[actions]]
+action = "Referred to"
+body = "JUDICIARY"
+chamber = "house"
+date = "2022-07-13"
+full_action = "Referred to JUDICIARY, July 13, 2022 [House]"
+pn = "3386"
+seq = 1
+
+[[printers_numbers]]
+pn = "3386"
+seq = 1
+
+[[sponsors]]
+member_id = "pisciottano_h38"
+palegis_name = "PISCIOTTANO"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "covington"
+palegis_name = "COVINGTON"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "madden"
+palegis_name = "MADDEN"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "hohenstein"
+palegis_name = "HOHENSTEIN"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "mcneill"
+palegis_name = "McNEILL"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "sanchez"
+palegis_name = "SANCHEZ"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "deasy"
+palegis_name = "DEASY"
+role = "co"
+seq = 6

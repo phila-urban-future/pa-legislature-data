@@ -1,0 +1,36 @@
+bill_id = "sr321"
+chamber = "senate"
+outcome = "passed"
+palegis_id = "20170SR0321"
+prime_sponsor = "laughlin"
+session_year = "2017"
+status = "(Remarks see Senate Journal Page 317), April 17, 2018 [Senate]"
+title = 'A Resolution recognizing the week of April 15 through 21, 2018, as "Osteopathic Medicine Week" in Pennsylvania.'
+type = "Senate Resolution"
+url = "https://www.palegis.us/legislation/bills/2017/sr321"
+
+[[actions]]
+action = "Introduced and adopted"
+chamber = "senate"
+date = "2018-04-17"
+full_action = "Introduced and adopted, April 17, 2018 [Senate]"
+pn = "1667"
+seq = 1
+
+[[actions]]
+action = "(Remarks see Senate Journal Page"
+chamber = "senate"
+date = "2018-04-17"
+full_action = "(Remarks see Senate Journal Page 317), April 17, 2018 [Senate]"
+pn = "1667"
+seq = 2
+
+[[printers_numbers]]
+pn = "1667"
+seq = 1
+
+[[sponsors]]
+member_id = "laughlin"
+palegis_name = "LAUGHLIN"
+role = "prime"
+seq = 0

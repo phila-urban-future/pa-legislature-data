@@ -1,0 +1,78 @@
+bill_id = "sr140"
+chamber = "senate"
+outcome = "passed"
+palegis_id = "20190SR0140"
+prime_sponsor = "disanto"
+session_year = "2019"
+status = "Transmitted as directed, July 25, 2019 [Senate]"
+title = "A Resolution urging the Congress of the United States to ensure the United States Department of Veterans Affairs sufficiently implements the letter and spirit of the VA Maintaining Internal Systems and Strengthening Integrated Outside Networks (MISSION) Act of 2018 and provide veterans in this Commonwealth with the care they have earned for their military service."
+type = "Senate Resolution"
+url = "https://www.palegis.us/legislation/bills/2019/sr140"
+
+[[actions]]
+action = "Referred to"
+body = "VETERANS AFFAIRS AND EMERGENCY PREPAREDNESS"
+chamber = "senate"
+date = "2019-05-31"
+full_action = "Referred to VETERANS AFFAIRS AND EMERGENCY PREPAREDNESS, May 31, 2019 [Senate]"
+pn = "0844"
+seq = 1
+
+[[actions]]
+action = "Reported as committed"
+body = "VETERANS AFFAIRS AND EMERGENCY PREPAREDNESS"
+chamber = "senate"
+date = "2019-06-11"
+full_action = "Reported as committed, June 11, 2019 [Senate]"
+pn = "0844"
+seq = 2
+
+[[actions]]
+action = "Adopted"
+chamber = "senate"
+date = "2019-06-24"
+full_action = "Adopted, June 24, 2019 [Senate]"
+pn = "0844"
+seq = 3
+
+[[actions]]
+action = "Transmitted as directed"
+chamber = "senate"
+date = "2019-07-25"
+full_action = "Transmitted as directed, July 25, 2019 [Senate]"
+pn = "0844"
+seq = 4
+
+[[printers_numbers]]
+pn = "0844"
+seq = 1
+
+[[sponsors]]
+member_id = "disanto"
+palegis_name = "DiSANTO"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "browne"
+palegis_name = "BROWNE"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "folmer"
+palegis_name = "FOLMER"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "martin"
+palegis_name = "MARTIN"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "phillips_hill"
+palegis_name = "PHILLIPS-HILL"
+role = "co"
+seq = 4

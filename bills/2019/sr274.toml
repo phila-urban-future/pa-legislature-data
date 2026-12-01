@@ -1,0 +1,42 @@
+bill_id = "sr274"
+chamber = "senate"
+outcome = "passed"
+palegis_id = "20190SR0274"
+prime_sponsor = "stefano"
+session_year = "2019"
+status = "(Remarks see Senate Journal Page 1056), Nov. 18, 2019 [Senate]"
+title = 'A Resolution designating the month of January 2020 as "Learn to Ski and Snowboard Month" in Pennsylvania.'
+type = "Senate Resolution"
+url = "https://www.palegis.us/legislation/bills/2019/sr274"
+
+[[actions]]
+action = "Introduced and adopted"
+chamber = "senate"
+date = "2019-11-18"
+full_action = "Introduced and adopted, Nov. 18, 2019 [Senate]"
+pn = "1394"
+seq = 1
+
+[[actions]]
+action = "(Remarks see Senate Journal Page"
+chamber = "senate"
+date = "2019-11-18"
+full_action = "(Remarks see Senate Journal Page 1056), Nov. 18, 2019 [Senate]"
+pn = "1394"
+seq = 2
+
+[[printers_numbers]]
+pn = "1394"
+seq = 1
+
+[[sponsors]]
+member_id = "stefano"
+palegis_name = "STEFANO"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "yudichak"
+palegis_name = "YUDICHAK"
+role = "co"
+seq = 1

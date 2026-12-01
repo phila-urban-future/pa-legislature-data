@@ -1,0 +1,65 @@
+bill_id = "sb1230"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20190SB1230"
+prime_sponsor = "ward_judy"
+session_year = "2019"
+status = "Referred to EDUCATION, July 13, 2020 [Senate]"
+title = "An Act amending the act of March 10, 1949 (P.L.30, No.14), known as the Public School Code of 1949, establishing the Back on Track Education Scholarship Account Program; and imposing duties on the Department of Education and the State Treasurer."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2019/sb1230"
+
+[[actions]]
+action = "Referred to"
+body = "EDUCATION"
+chamber = "senate"
+date = "2020-07-13"
+full_action = "Referred to EDUCATION, July 13, 2020 [Senate]"
+pn = "1848"
+seq = 1
+
+[[printers_numbers]]
+pn = "1848"
+seq = 1
+
+[[sponsors]]
+member_id = "ward_judy"
+palegis_name = "J. WARD"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "aument"
+palegis_name = "AUMENT"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "phillips_hill"
+palegis_name = "PHILLIPS-HILL"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "martin"
+palegis_name = "MARTIN"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "stefano"
+palegis_name = "STEFANO"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "bartolotta"
+palegis_name = "BARTOLOTTA"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "argall"
+palegis_name = "ARGALL"
+role = "co"
+seq = 6

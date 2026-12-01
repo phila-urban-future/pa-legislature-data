@@ -1,0 +1,59 @@
+bill_id = "sb1168"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20190SB1168"
+prime_sponsor = "killion_s9"
+session_year = "2019"
+status = "Referred to COMMUNITY, ECONOMIC AND RECREATIONAL DEVELOPMENT, June 4, 2020 [Senate]"
+title = "An Act amending Title 35 (Health and Safety) of the Pennsylvania Consolidated Statutes, in COVID-19 disaster emergency, providing for COVID-19 Emergency Rental Assistance Program; and imposing duties on the Pennsylvania Housing Finance Agency."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2019/sb1168"
+
+[[actions]]
+action = "Referred to"
+body = "COMMUNITY, ECONOMIC AND RECREATIONAL DEVELOPMENT"
+chamber = "senate"
+date = "2020-06-04"
+full_action = "Referred to COMMUNITY, ECONOMIC AND RECREATIONAL DEVELOPMENT, June 4, 2020 [Senate]"
+pn = "1733"
+seq = 1
+
+[[printers_numbers]]
+pn = "1733"
+seq = 1
+
+[[sponsors]]
+member_id = "killion_s9"
+palegis_name = "KILLION"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "argall"
+palegis_name = "ARGALL"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "scavello"
+palegis_name = "SCAVELLO"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "yaw"
+palegis_name = "YAW"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "farnese"
+palegis_name = "FARNESE"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "schwank"
+palegis_name = "SCHWANK"
+role = "co"
+seq = 5

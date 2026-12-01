@@ -1,0 +1,47 @@
+bill_id = "hb1951"
+chamber = "house"
+outcome = "died"
+palegis_id = "20230HB1951"
+prime_sponsor = "banta"
+session_year = "2023"
+status = "Referred to STATE GOVERNMENT, Jan. 9, 2024 [House]"
+title = "An Act designating June 2 of each year as Pennsylvania Indigenous Peoples' Day in this Commonwealth."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2023/hb1951"
+
+[[actions]]
+action = "Referred to"
+body = "STATE GOVERNMENT"
+chamber = "house"
+date = "2024-01-09"
+full_action = "Referred to STATE GOVERNMENT, Jan. 9, 2024 [House]"
+pn = "2485"
+seq = 1
+
+[[printers_numbers]]
+pn = "2485"
+seq = 1
+
+[[sponsors]]
+member_id = "banta"
+palegis_name = "BANTA"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "jozwiak"
+palegis_name = "JOZWIAK"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "marshall"
+palegis_name = "MARSHALL"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "zimmerman"
+palegis_name = "ZIMMERMAN"
+role = "co"
+seq = 3

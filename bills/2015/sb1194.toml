@@ -1,0 +1,234 @@
+act_number = 81
+bill_id = "sb1194"
+chamber = "senate"
+outcome = "passed"
+palegis_id = "20150SB1194"
+prime_sponsor = "mensch"
+session_year = "2015"
+status = "Act No. 81"
+title = "An Act amending the act of April 12, 2012 (P.L.232, No.29), known as the State Military College Legislative Appointment Initiative Program Act, repealing provisions relating to expiration."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2015/sb1194"
+
+[[actions]]
+action = "Referred to"
+body = "EDUCATION"
+chamber = "senate"
+date = "2016-04-19"
+full_action = "Referred to EDUCATION, April 19, 2016 [Senate]"
+pn = "1719"
+seq = 1
+
+[[actions]]
+action = "Reported as amended"
+body = "EDUCATION"
+chamber = "senate"
+date = "2016-05-11"
+full_action = "Reported as amended, May 11, 2016 [Senate]"
+pn = "1785"
+seq = 2
+
+[[actions]]
+action = "First consideration"
+chamber = "senate"
+date = "2016-05-11"
+full_action = "First consideration, May 11, 2016 [Senate]"
+pn = "1785"
+seq = 3
+
+[[actions]]
+action = "Second consideration"
+chamber = "senate"
+date = "2016-05-16"
+full_action = "Second consideration, May 16, 2016 [Senate]"
+pn = "1785"
+seq = 4
+
+[[actions]]
+action = "Third consideration and final passage"
+chamber = "senate"
+date = "2016-05-18"
+full_action = "Third consideration and final passage, May 18, 2016 (50-0) [Senate]"
+pn = "1785"
+seq = 5
+tally = "50-0"
+
+[[actions]]
+action = "In the House"
+chamber = "house"
+full_action = "In the House [House]"
+pn = "1785"
+seq = 6
+
+[[actions]]
+action = "Referred to"
+body = "EDUCATION"
+chamber = "house"
+date = "2016-05-19"
+full_action = "Referred to EDUCATION, May 19, 2016 [House]"
+pn = "1785"
+seq = 7
+
+[[actions]]
+action = "Reported as committed"
+body = "EDUCATION"
+chamber = "house"
+date = "2016-06-13"
+full_action = "Reported as committed, June 13, 2016 [House]"
+pn = "1785"
+seq = 8
+
+[[actions]]
+action = "First consideration"
+chamber = "house"
+date = "2016-06-13"
+full_action = "First consideration, June 13, 2016 [House]"
+pn = "1785"
+seq = 9
+
+[[actions]]
+action = "Laid on the table"
+chamber = "house"
+date = "2016-06-13"
+full_action = "Laid on the table, June 13, 2016 [House]"
+pn = "1785"
+seq = 10
+
+[[actions]]
+action = "Removed from table"
+chamber = "house"
+date = "2016-06-14"
+full_action = "Removed from table, June 14, 2016 [House]"
+pn = "1785"
+seq = 11
+
+[[actions]]
+action = "Second consideration"
+chamber = "house"
+date = "2016-06-15"
+full_action = "Second consideration, June 15, 2016 [House]"
+pn = "1785"
+seq = 12
+
+[[actions]]
+action = "Re-referred to"
+body = "APPROPRIATIONS"
+chamber = "house"
+date = "2016-06-15"
+full_action = "Re-referred to APPROPRIATIONS, June 15, 2016 [House]"
+pn = "1785"
+seq = 13
+
+[[actions]]
+action = "Re-reported as committed"
+body = "APPROPRIATIONS"
+chamber = "house"
+date = "2016-06-20"
+full_action = "Re-reported as committed, June 20, 2016 [House]"
+pn = "1785"
+seq = 14
+
+[[actions]]
+action = "Third consideration and final passage"
+chamber = "house"
+date = "2016-06-28"
+full_action = "Third consideration and final passage, June 28, 2016 (185-13) [House]"
+pn = "1785"
+seq = 15
+tally = "185-13"
+
+[[actions]]
+action = "Signed in Senate"
+chamber = "senate"
+date = "2016-06-29"
+full_action = "Signed in Senate, June 29, 2016 [Senate]"
+pn = "1785"
+seq = 16
+
+[[actions]]
+action = "Signed in House"
+chamber = "house"
+date = "2016-06-29"
+full_action = "Signed in House, June 29, 2016 [House]"
+pn = "1785"
+seq = 17
+
+[[actions]]
+action = "Presented to the Governor"
+chamber = "governor"
+date = "2016-06-30"
+full_action = "Presented to the Governor, June 30, 2016"
+pn = "1785"
+seq = 18
+
+[[actions]]
+action = "Approved by the Governor"
+chamber = "governor"
+date = "2016-07-08"
+full_action = "Approved by the Governor, July 8, 2016"
+pn = "1785"
+seq = 19
+
+[[actions]]
+action = "Act No."
+chamber = "governor"
+date = "2016-07-08"
+full_action = "Act No. 81"
+pn = "1785"
+seq = 20
+
+[[printers_numbers]]
+pn = "1785"
+seq = 1
+
+[[printers_numbers]]
+pn = "1719"
+seq = 2
+
+[[sponsors]]
+member_id = "mensch"
+palegis_name = "MENSCH"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "teplitz"
+palegis_name = "TEPLITZ"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "yudichak"
+palegis_name = "YUDICHAK"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "mcilhinney"
+palegis_name = "McILHINNEY"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "costa"
+palegis_name = "COSTA"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "rafferty"
+palegis_name = "RAFFERTY"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "aument"
+palegis_name = "AUMENT"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "alloway"
+palegis_name = "ALLOWAY"
+role = "co"
+seq = 7

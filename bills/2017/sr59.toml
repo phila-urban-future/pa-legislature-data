@@ -1,0 +1,28 @@
+bill_id = "sr59"
+chamber = "senate"
+outcome = "passed"
+palegis_id = "20170SR0059"
+prime_sponsor = "tomlinson_s6"
+session_year = "2017"
+status = "Introduced and adopted, March 27, 2017 [Senate]"
+title = 'A Resolution recognizing the month of March 2017 as "National Athletic Training Month" in Pennsylvania.'
+type = "Senate Resolution"
+url = "https://www.palegis.us/legislation/bills/2017/sr59"
+
+[[actions]]
+action = "Introduced and adopted"
+chamber = "senate"
+date = "2017-03-27"
+full_action = "Introduced and adopted, March 27, 2017 [Senate]"
+pn = "0600"
+seq = 1
+
+[[printers_numbers]]
+pn = "0600"
+seq = 1
+
+[[sponsors]]
+member_id = "tomlinson_s6"
+palegis_name = "TOMLINSON"
+role = "prime"
+seq = 0

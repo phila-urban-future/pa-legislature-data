@@ -1,0 +1,35 @@
+bill_id = "hb2154"
+chamber = "house"
+outcome = "died"
+palegis_id = "20210HB2154"
+prime_sponsor = "boback"
+session_year = "2021"
+status = "Referred to TRANSPORTATION, Dec. 10, 2021 [House]"
+title = "An Act amending Title 75 (Vehicles) of the Pennsylvania Consolidated Statutes, in special vehicles and pedestrians, further providing for right-of-way of pedestrians in crosswalks and for pedestrians crossing at other than crosswalks."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2021/hb2154"
+
+[[actions]]
+action = "Referred to"
+body = "TRANSPORTATION"
+chamber = "house"
+date = "2021-12-10"
+full_action = "Referred to TRANSPORTATION, Dec. 10, 2021 [House]"
+pn = "2501"
+seq = 1
+
+[[printers_numbers]]
+pn = "2501"
+seq = 1
+
+[[sponsors]]
+member_id = "boback"
+palegis_name = "BOBACK"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "helm"
+palegis_name = "HELM"
+role = "co"
+seq = 1

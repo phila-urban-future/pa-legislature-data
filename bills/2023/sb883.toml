@@ -1,0 +1,35 @@
+bill_id = "sb883"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20230SB0883"
+prime_sponsor = "mastriano"
+session_year = "2023"
+status = "Referred to AGRICULTURE AND RURAL AFFAIRS, Aug. 16, 2023 [Senate]"
+title = "An Act amending Title 35 (Health and Safety) of the Pennsylvania Consolidated Statutes, providing for prohibition of and disclosures for certain products."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2023/sb883"
+
+[[actions]]
+action = "Referred to"
+body = "AGRICULTURE AND RURAL AFFAIRS"
+chamber = "senate"
+date = "2023-08-16"
+full_action = "Referred to AGRICULTURE AND RURAL AFFAIRS, Aug. 16, 2023 [Senate]"
+pn = "1044"
+seq = 1
+
+[[printers_numbers]]
+pn = "1044"
+seq = 1
+
+[[sponsors]]
+member_id = "mastriano"
+palegis_name = "MASTRIANO"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "hutchinson"
+palegis_name = "HUTCHINSON"
+role = "co"
+seq = 1

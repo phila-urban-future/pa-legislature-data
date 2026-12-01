@@ -1,0 +1,53 @@
+bill_id = "hb507"
+chamber = "house"
+outcome = "died"
+palegis_id = "20150HB0507"
+prime_sponsor = "gabler"
+session_year = "2015"
+status = "Referred to ENVIRONMENTAL RESOURCES AND ENERGY, Feb. 17, 2015 [House]"
+title = "An Act providing for restrictions on disposal well locations; and providing for enforcement by the Department of Environmental Protection."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2015/hb507"
+
+[[actions]]
+action = "Referred to"
+body = "ENVIRONMENTAL RESOURCES AND ENERGY"
+chamber = "house"
+date = "2015-02-17"
+full_action = "Referred to ENVIRONMENTAL RESOURCES AND ENERGY, Feb. 17, 2015 [House]"
+pn = "0564"
+seq = 1
+
+[[printers_numbers]]
+pn = "0564"
+seq = 1
+
+[[sponsors]]
+member_id = "gabler"
+palegis_name = "GABLER"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "cohen"
+palegis_name = "COHEN"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "millard"
+palegis_name = "MILLARD"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "petri"
+palegis_name = "PETRI"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "pickett"
+palegis_name = "PICKETT"
+role = "co"
+seq = 4

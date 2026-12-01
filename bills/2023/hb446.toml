@@ -1,0 +1,47 @@
+bill_id = "hb446"
+chamber = "house"
+outcome = "died"
+palegis_id = "20230HB0446"
+prime_sponsor = "gaydos"
+session_year = "2023"
+status = "Referred to EDUCATION, March 16, 2023 [House]"
+title = "An Act amending the act of March 10, 1949 (P.L.30, No.14), known as the Public School Code of 1949, in duties and powers of boards of school directors, repealing provisions relating to third-party services; and, in terms and courses of study, further providing for pandemic of 2020."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2023/hb446"
+
+[[actions]]
+action = "Referred to"
+body = "EDUCATION"
+chamber = "house"
+date = "2023-03-16"
+full_action = "Referred to EDUCATION, March 16, 2023 [House]"
+pn = "0414"
+seq = 1
+
+[[printers_numbers]]
+pn = "0414"
+seq = 1
+
+[[sponsors]]
+member_id = "gaydos"
+palegis_name = "GAYDOS"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "zimmerman"
+palegis_name = "ZIMMERMAN"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "keefer_h92"
+palegis_name = "KEEFER"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "jones_mike"
+palegis_name = "M. JONES"
+role = "co"
+seq = 3

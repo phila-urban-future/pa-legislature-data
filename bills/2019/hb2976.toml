@@ -1,0 +1,53 @@
+bill_id = "hb2976"
+chamber = "house"
+outcome = "died"
+palegis_id = "20190HB2976"
+prime_sponsor = "readshaw"
+session_year = "2019"
+status = "Referred to PROFESSIONAL LICENSURE, Nov. 30, 2020 [House]"
+title = "An Act amending the act of December 20, 1985 (P.L.457, No.112), known as the Medical Practice Act of 1985, further providing for definitions; and providing for anesthesiologist assistants."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2019/hb2976"
+
+[[actions]]
+action = "Referred to"
+body = "PROFESSIONAL LICENSURE"
+chamber = "house"
+date = "2020-11-30"
+full_action = "Referred to PROFESSIONAL LICENSURE, Nov. 30, 2020 [House]"
+pn = "4627"
+seq = 1
+
+[[printers_numbers]]
+pn = "4627"
+seq = 1
+
+[[sponsors]]
+member_id = "readshaw"
+palegis_name = "READSHAW"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "kulik"
+palegis_name = "KULIK"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "green"
+palegis_name = "GREEN"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "harkins"
+palegis_name = "HARKINS"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "kortz"
+palegis_name = "KORTZ"
+role = "co"
+seq = 4

@@ -1,0 +1,35 @@
+bill_id = "sr3"
+chamber = "senate"
+outcome = "passed"
+palegis_id = "20230SR0003"
+prime_sponsor = "pittman"
+session_year = "2023"
+status = "Introduced and adopted, Jan. 3, 2023 (43-5) [Senate]"
+title = "A Resolution adopting the Rules of the Senate for the 207th and 208th Regular Session."
+type = "Senate Resolution"
+url = "https://www.palegis.us/legislation/bills/2023/sr3"
+
+[[actions]]
+action = "Introduced and adopted"
+chamber = "senate"
+date = "2023-01-03"
+full_action = "Introduced and adopted, Jan. 3, 2023 (43-5) [Senate]"
+pn = "0003"
+seq = 1
+tally = "43-5"
+
+[[printers_numbers]]
+pn = "0003"
+seq = 1
+
+[[sponsors]]
+member_id = "pittman"
+palegis_name = "PITTMAN"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "costa"
+palegis_name = "COSTA"
+role = "co"
+seq = 1

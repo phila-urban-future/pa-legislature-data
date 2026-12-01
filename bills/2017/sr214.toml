@@ -1,0 +1,50 @@
+bill_id = "sr214"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20170SR0214"
+prime_sponsor = "greenleaf"
+session_year = "2017"
+status = "Reported as committed, Sept. 25, 2018 [Senate]"
+title = "A Resolution urging Pennsylvania natural gas producers to export natural gas to European countries in an effort to curtail the natural gas monopoly that Russia has on the region."
+type = "Senate Resolution"
+url = "https://www.palegis.us/legislation/bills/2017/sr214"
+
+[[actions]]
+action = "Referred to"
+body = "ENVIRONMENTAL RESOURCES AND ENERGY"
+chamber = "senate"
+date = "2017-10-17"
+full_action = "Referred to ENVIRONMENTAL RESOURCES AND ENERGY, Oct. 17, 2017 [Senate]"
+pn = "1255"
+seq = 1
+
+[[actions]]
+action = "Reported as committed"
+body = "ENVIRONMENTAL RESOURCES AND ENERGY"
+chamber = "senate"
+date = "2018-09-25"
+full_action = "Reported as committed, Sept. 25, 2018 [Senate]"
+pn = "1255"
+seq = 2
+
+[[printers_numbers]]
+pn = "1255"
+seq = 1
+
+[[sponsors]]
+member_id = "greenleaf"
+palegis_name = "GREENLEAF"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "reschenthaler"
+palegis_name = "RESCHENTHALER"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "vulakovich"
+palegis_name = "VULAKOVICH"
+role = "co"
+seq = 2

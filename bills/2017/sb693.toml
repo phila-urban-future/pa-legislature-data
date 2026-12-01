@@ -1,0 +1,78 @@
+bill_id = "sb693"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20170SB0693"
+prime_sponsor = "schwank"
+session_year = "2017"
+status = "Laid on the table (Pursuant to Senate Rule 9), June 29, 2017 [Senate]"
+title = 'An Act amending the act of October 27, 1979 (P.L.241, No.78), entitled "An act authorizing political subdivisions, municipality authorities and transportation authorities to enter into contracts for the purchase of goods and the sale of real and personal property where no bids are received," further providing for title of the act; adding a short title; and providing for contracts for services.'
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2017/sb693"
+
+[[actions]]
+action = "Referred to"
+body = "LOCAL GOVERNMENT"
+chamber = "senate"
+date = "2017-05-15"
+full_action = "Referred to LOCAL GOVERNMENT, May 15, 2017 [Senate]"
+pn = "0851"
+seq = 1
+
+[[actions]]
+action = "Reported as committed"
+body = "LOCAL GOVERNMENT"
+chamber = "senate"
+date = "2017-06-06"
+full_action = "Reported as committed, June 6, 2017 [Senate]"
+pn = "0851"
+seq = 2
+
+[[actions]]
+action = "First consideration"
+chamber = "senate"
+date = "2017-06-06"
+full_action = "First consideration, June 6, 2017 [Senate]"
+pn = "0851"
+seq = 3
+
+[[actions]]
+action = "Laid on the table (Pursuant to Senate Rule 9)"
+chamber = "senate"
+date = "2017-06-29"
+full_action = "Laid on the table (Pursuant to Senate Rule 9), June 29, 2017 [Senate]"
+pn = "0851"
+seq = 4
+
+[[printers_numbers]]
+pn = "0851"
+seq = 1
+
+[[sponsors]]
+member_id = "schwank"
+palegis_name = "SCHWANK"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "eichelberger"
+palegis_name = "EICHELBERGER"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "mcgarrigle"
+palegis_name = "McGARRIGLE"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "hutchinson"
+palegis_name = "HUTCHINSON"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "blake"
+palegis_name = "BLAKE"
+role = "co"
+seq = 4

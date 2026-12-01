@@ -1,0 +1,119 @@
+bill_id = "hb675"
+chamber = "house"
+outcome = "died"
+palegis_id = "20170HB0675"
+prime_sponsor = "barbin"
+session_year = "2017"
+status = "Referred to GAME AND FISHERIES, April 6, 2017 [Senate]"
+title = "An Act amending Title 30 (Fish) of the Pennsylvania Consolidated Statutes, in fishing licenses, further providing for exemptions from license requirements."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2017/hb675"
+
+[[actions]]
+action = "Referred to"
+body = "GAME AND FISHERIES"
+chamber = "house"
+date = "2017-03-02"
+full_action = "Referred to GAME AND FISHERIES, March 2, 2017 [House]"
+pn = "0721"
+seq = 1
+
+[[actions]]
+action = "Reported as committed"
+body = "GAME AND FISHERIES"
+chamber = "house"
+date = "2017-03-21"
+full_action = "Reported as committed, March 21, 2017 [House]"
+pn = "0721"
+seq = 2
+
+[[actions]]
+action = "First consideration"
+chamber = "house"
+date = "2017-03-21"
+full_action = "First consideration, March 21, 2017 [House]"
+pn = "0721"
+seq = 3
+
+[[actions]]
+action = "Laid on the table"
+chamber = "house"
+date = "2017-03-21"
+full_action = "Laid on the table, March 21, 2017 [House]"
+pn = "0721"
+seq = 4
+
+[[actions]]
+action = "Removed from table"
+chamber = "house"
+date = "2017-04-03"
+full_action = "Removed from table, April 3, 2017 [House]"
+pn = "0721"
+seq = 5
+
+[[actions]]
+action = "Second consideration"
+chamber = "house"
+date = "2017-04-04"
+full_action = "Second consideration, April 4, 2017 [House]"
+pn = "0721"
+seq = 6
+
+[[actions]]
+action = "Re-committed to"
+body = "APPROPRIATIONS"
+chamber = "house"
+date = "2017-04-04"
+full_action = "Re-committed to APPROPRIATIONS, April 4, 2017 [House]"
+pn = "0721"
+seq = 7
+
+[[actions]]
+action = "Re-reported as committed"
+body = "APPROPRIATIONS"
+chamber = "house"
+date = "2017-04-05"
+full_action = "Re-reported as committed, April 5, 2017 [House]"
+pn = "0721"
+seq = 8
+
+[[actions]]
+action = "Third consideration and final passage"
+chamber = "house"
+date = "2017-04-05"
+full_action = "Third consideration and final passage, April 5, 2017 (191-0) [House]"
+pn = "0721"
+seq = 9
+tally = "191-0"
+
+[[actions]]
+action = "In the Senate"
+chamber = "senate"
+full_action = "In the Senate [Senate]"
+pn = "0721"
+seq = 10
+
+[[actions]]
+action = "Referred to"
+body = "GAME AND FISHERIES"
+chamber = "senate"
+date = "2017-04-06"
+full_action = "Referred to GAME AND FISHERIES, April 6, 2017 [Senate]"
+pn = "0721"
+seq = 11
+
+[[printers_numbers]]
+pn = "0721"
+seq = 1
+
+[[sponsors]]
+member_id = "barbin"
+palegis_name = "BARBIN"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "gillespie"
+palegis_name = "GILLESPIE"
+role = "co"
+seq = 1

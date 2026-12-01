@@ -1,0 +1,89 @@
+bill_id = "sb262"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20170SB0262"
+prime_sponsor = "baker"
+session_year = "2017"
+status = "Referred to TRANSPORTATION, Jan. 30, 2017 [Senate]"
+title = "An Act amending Title 75 (Vehicles) of the Pennsylvania Consolidated Statutes, in general provisions, further providing for definitions."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2017/sb262"
+
+[[actions]]
+action = "Referred to"
+body = "TRANSPORTATION"
+chamber = "senate"
+date = "2017-01-30"
+full_action = "Referred to TRANSPORTATION, Jan. 30, 2017 [Senate]"
+pn = "0244"
+seq = 1
+
+[[printers_numbers]]
+pn = "0244"
+seq = 1
+
+[[sponsors]]
+member_id = "baker"
+palegis_name = "BAKER"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "scavello"
+palegis_name = "SCAVELLO"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "eichelberger"
+palegis_name = "EICHELBERGER"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "vulakovich"
+palegis_name = "VULAKOVICH"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "brewster"
+palegis_name = "BREWSTER"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "scarnati"
+palegis_name = "SCARNATI"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "costa"
+palegis_name = "COSTA"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "killion_s9"
+palegis_name = "KILLION"
+role = "co"
+seq = 7
+
+[[sponsors]]
+member_id = "rafferty"
+palegis_name = "RAFFERTY"
+role = "co"
+seq = 8
+
+[[sponsors]]
+member_id = "stefano"
+palegis_name = "STEFANO"
+role = "co"
+seq = 9
+
+[[sponsors]]
+member_id = "martin"
+palegis_name = "MARTIN"
+role = "co"
+seq = 10

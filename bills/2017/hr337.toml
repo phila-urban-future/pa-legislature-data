@@ -1,0 +1,47 @@
+bill_id = "hr337"
+chamber = "house"
+outcome = "passed"
+palegis_id = "20170HR0337"
+prime_sponsor = "pickett"
+session_year = "2017"
+status = "Adopted, June 7, 2017 (193-0) [House]"
+title = "A Resolution urging the Congress of the United States to enact legislation that would allow states to regulate air ambulance billing and pricing practices."
+type = "House Resolution"
+url = "https://www.palegis.us/legislation/bills/2017/hr337"
+
+[[actions]]
+action = "Referred to"
+body = "INSURANCE"
+chamber = "house"
+date = "2017-05-18"
+full_action = "Referred to INSURANCE, May 18, 2017 [House]"
+pn = "1735"
+seq = 1
+
+[[actions]]
+action = "Reported as committed"
+body = "INSURANCE"
+chamber = "house"
+date = "2017-05-22"
+full_action = "Reported as committed, May 22, 2017 [House]"
+pn = "1735"
+seq = 2
+
+[[actions]]
+action = "Adopted"
+chamber = "house"
+date = "2017-06-07"
+full_action = "Adopted, June 7, 2017 (193-0) [House]"
+pn = "1735"
+seq = 3
+tally = "193-0"
+
+[[printers_numbers]]
+pn = "1735"
+seq = 1
+
+[[sponsors]]
+member_id = "pickett"
+palegis_name = "PICKETT"
+role = "prime"
+seq = 0

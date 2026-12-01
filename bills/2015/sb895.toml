@@ -1,0 +1,59 @@
+bill_id = "sb895"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20150SB0895"
+prime_sponsor = "tomlinson_s6"
+session_year = "2015"
+status = "Referred to JUDICIARY, July 16, 2015 [Senate]"
+title = "An Act amending Title 75 (Vehicles) of the Pennsylvania Consolidated Statutes, in accidents and accident reports, further providing for accidents involving death or personal injury while not properly licensed."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2015/sb895"
+
+[[actions]]
+action = "Referred to"
+body = "JUDICIARY"
+chamber = "senate"
+date = "2015-07-16"
+full_action = "Referred to JUDICIARY, July 16, 2015 [Senate]"
+pn = "1181"
+seq = 1
+
+[[printers_numbers]]
+pn = "1181"
+seq = 1
+
+[[sponsors]]
+member_id = "tomlinson_s6"
+palegis_name = "TOMLINSON"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "rafferty"
+palegis_name = "RAFFERTY"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "fontana"
+palegis_name = "FONTANA"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "baker"
+palegis_name = "BAKER"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "dinniman"
+palegis_name = "DINNIMAN"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "mensch"
+palegis_name = "MENSCH"
+role = "co"
+seq = 5

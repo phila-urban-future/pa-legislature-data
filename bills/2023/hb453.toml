@@ -1,0 +1,35 @@
+bill_id = "hb453"
+chamber = "house"
+outcome = "died"
+palegis_id = "20230HB0453"
+prime_sponsor = "stambaugh"
+session_year = "2023"
+status = "Referred to TRANSPORTATION, March 16, 2023 [House]"
+title = "An Act amending the act of June 30, 1981 (P.L.128, No.43), known as the Agricultural Area Security Law, further providing for limitation on certain governmental actions."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2023/hb453"
+
+[[actions]]
+action = "Referred to"
+body = "TRANSPORTATION"
+chamber = "house"
+date = "2023-03-16"
+full_action = "Referred to TRANSPORTATION, March 16, 2023 [House]"
+pn = "0421"
+seq = 1
+
+[[printers_numbers]]
+pn = "0421"
+seq = 1
+
+[[sponsors]]
+member_id = "stambaugh"
+palegis_name = "STAMBAUGH"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "zimmerman"
+palegis_name = "ZIMMERMAN"
+role = "co"
+seq = 1

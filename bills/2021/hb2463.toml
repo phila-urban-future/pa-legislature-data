@@ -1,0 +1,71 @@
+bill_id = "hb2463"
+chamber = "house"
+outcome = "died"
+palegis_id = "20210HB2463"
+prime_sponsor = "owlett"
+session_year = "2021"
+status = "Referred to JUDICIARY, March 29, 2022 [House]"
+title = "An Act amending Title 61 (Prisons and Parole) of the Pennsylvania Consolidated Statutes, in general administration, further providing for powers and duties of department."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2021/hb2463"
+
+[[actions]]
+action = "Referred to"
+body = "JUDICIARY"
+chamber = "house"
+date = "2022-03-29"
+full_action = "Referred to JUDICIARY, March 29, 2022 [House]"
+pn = "2888"
+seq = 1
+
+[[printers_numbers]]
+pn = "2888"
+seq = 1
+
+[[sponsors]]
+member_id = "owlett"
+palegis_name = "OWLETT"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "topper"
+palegis_name = "TOPPER"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "hennessey"
+palegis_name = "HENNESSEY"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "neilson"
+palegis_name = "NEILSON"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "brooks_h54"
+palegis_name = "BROOKS"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "mackenzie"
+palegis_name = "M. MACKENZIE"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "welby"
+palegis_name = "WELBY"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "lawrence"
+palegis_name = "LAWRENCE"
+role = "co"
+seq = 7

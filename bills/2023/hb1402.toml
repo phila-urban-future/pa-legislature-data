@@ -1,0 +1,83 @@
+bill_id = "hb1402"
+chamber = "house"
+outcome = "died"
+palegis_id = "20230HB1402"
+prime_sponsor = "waxman"
+session_year = "2023"
+status = "Referred to COMMERCE, June 13, 2023 [House]"
+title = "An Act amending the act of December 5, 1972 (P.L.1280, No.284), known as the Pennsylvania Securities Act of 1972, providing for digital assets and blockchain technology business advertisements; and imposing penalties."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2023/hb1402"
+
+[[actions]]
+action = "Referred to"
+body = "COMMERCE"
+chamber = "house"
+date = "2023-06-13"
+full_action = "Referred to COMMERCE, June 13, 2023 [House]"
+pn = "1570"
+seq = 1
+
+[[printers_numbers]]
+pn = "1570"
+seq = 1
+
+[[sponsors]]
+member_id = "waxman"
+palegis_name = "WAXMAN"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "kenyatta"
+palegis_name = "KENYATTA"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "madden"
+palegis_name = "MADDEN"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "hill_evans"
+palegis_name = "HILL-EVANS"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "sanchez"
+palegis_name = "SANCHEZ"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "khan"
+palegis_name = "KHAN"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "neilson"
+palegis_name = "NEILSON"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "cerrato"
+palegis_name = "CERRATO"
+role = "co"
+seq = 7
+
+[[sponsors]]
+member_id = "vitali"
+palegis_name = "VITALI"
+role = "co"
+seq = 8
+
+[[sponsors]]
+member_id = "green"
+palegis_name = "GREEN"
+role = "co"
+seq = 9

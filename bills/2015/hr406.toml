@@ -1,0 +1,37 @@
+bill_id = "hr406"
+chamber = "house"
+outcome = "passed"
+palegis_id = "20150HR0406"
+prime_sponsor = "matzie"
+session_year = "2015"
+status = "Adopted, June 24, 2015 (194-0) [House]"
+title = "A Resolution commemorating the 175th anniversary of the incorporation of the Borough of Monaca, Beaver County."
+type = "House Resolution"
+url = "https://www.palegis.us/legislation/bills/2015/hr406"
+
+[[actions]]
+action = "INTRODUCED AS NONCONTROVERSIAL RESOLUTION UNDER RULE 35"
+chamber = "house"
+date = "2015-06-23"
+full_action = "INTRODUCED AS NONCONTROVERSIAL RESOLUTION UNDER RULE 35, June 23, 2015 [House]"
+pn = "1869"
+seq = 1
+
+[[actions]]
+action = "Adopted"
+chamber = "house"
+date = "2015-06-24"
+full_action = "Adopted, June 24, 2015 (194-0) [House]"
+pn = "1869"
+seq = 2
+tally = "194-0"
+
+[[printers_numbers]]
+pn = "1869"
+seq = 1
+
+[[sponsors]]
+member_id = "matzie"
+palegis_name = "MATZIE"
+role = "prime"
+seq = 0

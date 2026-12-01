@@ -1,0 +1,71 @@
+bill_id = "hb1026"
+chamber = "house"
+outcome = "died"
+palegis_id = "20190HB1026"
+prime_sponsor = "topper"
+session_year = "2019"
+status = "Referred to JUDICIARY, April 2, 2019 [House]"
+title = "An Act providing for transparency of claims made against asbestos-related bankruptcy trusts, for compensation and allocation of responsibility, for preservation of resources and for imposition of liabilities."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2019/hb1026"
+
+[[actions]]
+action = "Referred to"
+body = "JUDICIARY"
+chamber = "house"
+date = "2019-04-02"
+full_action = "Referred to JUDICIARY, April 2, 2019 [House]"
+pn = "1174"
+seq = 1
+
+[[printers_numbers]]
+pn = "1174"
+seq = 1
+
+[[sponsors]]
+member_id = "topper"
+palegis_name = "TOPPER"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "irvin"
+palegis_name = "IRVIN"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "kauffman"
+palegis_name = "KAUFFMAN"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "millard"
+palegis_name = "MILLARD"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "saylor"
+palegis_name = "SAYLOR"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "schemel"
+palegis_name = "SCHEMEL"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "wheeland"
+palegis_name = "WHEELAND"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "zimmerman"
+palegis_name = "ZIMMERMAN"
+role = "co"
+seq = 7

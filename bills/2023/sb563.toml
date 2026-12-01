@@ -1,0 +1,76 @@
+bill_id = "sb563"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20230SB0563"
+prime_sponsor = "phillips_hill"
+session_year = "2023"
+status = "Laid on the table (Pursuant to Senate Rule 9), Nov. 15, 2023 [Senate]"
+title = "An Act amending Title 18 (Crimes and Offenses) of the Pennsylvania Consolidated Statutes, in computer offenses, providing for the offense of ransomware; and imposing duties on the Office of Administration."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2023/sb563"
+
+[[actions]]
+action = "Referred to"
+body = "JUDICIARY"
+chamber = "senate"
+date = "2023-03-28"
+full_action = "Referred to JUDICIARY, March 28, 2023 [Senate]"
+pn = "0571"
+seq = 1
+
+[[actions]]
+action = "Reported as amended"
+body = "JUDICIARY"
+chamber = "senate"
+date = "2023-10-03"
+full_action = "Reported as amended, Oct. 3, 2023 [Senate]"
+pn = "1145"
+seq = 2
+
+[[actions]]
+action = "First consideration"
+chamber = "senate"
+date = "2023-10-03"
+full_action = "First consideration, Oct. 3, 2023 [Senate]"
+pn = "1145"
+seq = 3
+
+[[actions]]
+action = "Laid on the table (Pursuant to Senate Rule 9)"
+chamber = "senate"
+date = "2023-11-15"
+full_action = "Laid on the table (Pursuant to Senate Rule 9), Nov. 15, 2023 [Senate]"
+pn = "1145"
+seq = 4
+
+[[printers_numbers]]
+pn = "1145"
+seq = 1
+
+[[printers_numbers]]
+pn = "0571"
+seq = 2
+
+[[sponsors]]
+member_id = "phillips_hill"
+palegis_name = "PHILLIPS-HILL"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "stefano"
+palegis_name = "STEFANO"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "laughlin"
+palegis_name = "LAUGHLIN"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "vogel"
+palegis_name = "VOGEL"
+role = "co"
+seq = 3

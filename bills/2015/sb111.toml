@@ -1,0 +1,77 @@
+bill_id = "sb111"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20150SB0111"
+prime_sponsor = "farnese"
+session_year = "2015"
+status = "Referred to EDUCATION, Feb. 12, 2015 [Senate]"
+title = "An Act providing for Pennsylvania Pathways to College Act, for grant program, for grant application, for use of funds, for technical assistance, for reporting requirements, for reporting of data, for evaluations by grantees and for report; imposing duties on the Department of Education; and making an appropriation."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2015/sb111"
+
+[[actions]]
+action = "Referred to"
+body = "EDUCATION"
+chamber = "senate"
+date = "2015-02-12"
+full_action = "Referred to EDUCATION, Feb. 12, 2015 [Senate]"
+pn = "0375"
+seq = 1
+
+[[printers_numbers]]
+pn = "0375"
+seq = 1
+
+[[sponsors]]
+member_id = "farnese"
+palegis_name = "FARNESE"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "fontana"
+palegis_name = "FONTANA"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "brewster"
+palegis_name = "BREWSTER"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "costa"
+palegis_name = "COSTA"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "smith_s37"
+palegis_name = "SMITH"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "hughes"
+palegis_name = "HUGHES"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "yudichak"
+palegis_name = "YUDICHAK"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "williams_anthony"
+palegis_name = "WILLIAMS"
+role = "co"
+seq = 7
+
+[[sponsors]]
+member_id = "blake"
+palegis_name = "BLAKE"
+role = "co"
+seq = 8

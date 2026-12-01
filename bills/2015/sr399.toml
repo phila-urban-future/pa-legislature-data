@@ -1,0 +1,42 @@
+bill_id = "sr399"
+chamber = "senate"
+outcome = "passed"
+palegis_id = "20150SR0399"
+prime_sponsor = "schwank"
+session_year = "2015"
+status = "(Remarks see Senate Journal Page 622), June 23, 2016 [Senate]"
+title = "A Resolution recognizing the 100th anniversary of the establishment of the Farm Credit System and commending the farmer-owners and the employees of the Farm Credit System, including AgChoice Farm Credit and MidAtlantic Farm Credit, for their continuing service in meeting the credit, financial services and educational programming needs of rural communities and agriculture in this Commonwealth."
+type = "Senate Resolution"
+url = "https://www.palegis.us/legislation/bills/2015/sr399"
+
+[[actions]]
+action = "Introduced and adopted"
+chamber = "senate"
+date = "2016-06-23"
+full_action = "Introduced and adopted, June 23, 2016 [Senate]"
+pn = "1975"
+seq = 1
+
+[[actions]]
+action = "(Remarks see Senate Journal Page"
+chamber = "senate"
+date = "2016-06-23"
+full_action = "(Remarks see Senate Journal Page 622), June 23, 2016 [Senate]"
+pn = "1975"
+seq = 2
+
+[[printers_numbers]]
+pn = "1975"
+seq = 1
+
+[[sponsors]]
+member_id = "schwank"
+palegis_name = "SCHWANK"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "vogel"
+palegis_name = "VOGEL"
+role = "co"
+seq = 1

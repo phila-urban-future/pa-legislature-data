@@ -1,0 +1,29 @@
+bill_id = "hr616"
+chamber = "house"
+outcome = "died"
+palegis_id = "20170HR0616"
+prime_sponsor = "deluca"
+session_year = "2017"
+status = "Referred to FINANCE, Nov. 27, 2017 [House]"
+title = "A Resolution memorializing the Congress of the United States to keep the Federal estate tax intact and to not have it repealed."
+type = "House Resolution"
+url = "https://www.palegis.us/legislation/bills/2017/hr616"
+
+[[actions]]
+action = "Referred to"
+body = "FINANCE"
+chamber = "house"
+date = "2017-11-27"
+full_action = "Referred to FINANCE, Nov. 27, 2017 [House]"
+pn = "2747"
+seq = 1
+
+[[printers_numbers]]
+pn = "2747"
+seq = 1
+
+[[sponsors]]
+member_id = "deluca"
+palegis_name = "DeLUCA"
+role = "prime"
+seq = 0

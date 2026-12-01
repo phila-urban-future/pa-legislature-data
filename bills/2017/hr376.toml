@@ -1,0 +1,37 @@
+bill_id = "hr376"
+chamber = "house"
+outcome = "passed"
+palegis_id = "20170HR0376"
+prime_sponsor = "kaufer"
+session_year = "2017"
+status = "Adopted, June 7, 2017 (198-0) [House]"
+title = "A Resolution commemorating the 50th anniversary of the Reunification of the City of Jerusalem."
+type = "House Resolution"
+url = "https://www.palegis.us/legislation/bills/2017/hr376"
+
+[[actions]]
+action = "INTRODUCED AS NONCONTROVERSIAL RESOLUTION UNDER RULE 35"
+chamber = "house"
+date = "2017-06-06"
+full_action = "INTRODUCED AS NONCONTROVERSIAL RESOLUTION UNDER RULE 35, June 6, 2017 [House]"
+pn = "1912"
+seq = 1
+
+[[actions]]
+action = "Adopted"
+chamber = "house"
+date = "2017-06-07"
+full_action = "Adopted, June 7, 2017 (198-0) [House]"
+pn = "1912"
+seq = 2
+tally = "198-0"
+
+[[printers_numbers]]
+pn = "1912"
+seq = 1
+
+[[sponsors]]
+member_id = "kaufer"
+palegis_name = "KAUFER"
+role = "prime"
+seq = 0

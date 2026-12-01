@@ -1,0 +1,162 @@
+bill_id = "sb1121"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20230SB1121"
+prime_sponsor = "robinson"
+session_year = "2023"
+status = "Referred to COMMERCE, June 26, 2024 [House]"
+title = "An Act amending Title 12 (Commerce and Trade) of the Pennsylvania Consolidated Statutes, establishing the Pennsylvania-Ireland Trade Commission and the Pennsylvania-Ireland Trade Commission Account; imposing duties on the Department of Community and Economic Development; and making an editorial change."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2023/sb1121"
+
+[[actions]]
+action = "Referred to"
+body = "COMMUNITY, ECONOMIC AND RECREATIONAL DEVELOPMENT"
+chamber = "senate"
+date = "2024-04-05"
+full_action = "Referred to COMMUNITY, ECONOMIC AND RECREATIONAL DEVELOPMENT, April 5, 2024 [Senate]"
+pn = "1482"
+seq = 1
+
+[[actions]]
+action = "Reported as amended"
+body = "COMMUNITY, ECONOMIC AND RECREATIONAL DEVELOPMENT"
+chamber = "senate"
+date = "2024-06-11"
+full_action = "Reported as amended, June 11, 2024 [Senate]"
+pn = "1723"
+seq = 2
+
+[[actions]]
+action = "First consideration"
+chamber = "senate"
+date = "2024-06-11"
+full_action = "First consideration, June 11, 2024 [Senate]"
+pn = "1723"
+seq = 3
+
+[[actions]]
+action = "Second consideration"
+chamber = "senate"
+date = "2024-06-12"
+full_action = "Second consideration, June 12, 2024 [Senate]"
+pn = "1723"
+seq = 4
+
+[[actions]]
+action = "Re-referred to"
+body = "APPROPRIATIONS"
+chamber = "senate"
+date = "2024-06-12"
+full_action = "Re-referred to APPROPRIATIONS, June 12, 2024 [Senate]"
+pn = "1723"
+seq = 5
+
+[[actions]]
+action = "Re-reported as committed"
+body = "APPROPRIATIONS"
+chamber = "senate"
+date = "2024-06-24"
+full_action = "Re-reported as committed, June 24, 2024 [Senate]"
+pn = "1723"
+seq = 6
+
+[[actions]]
+action = "Third consideration and final passage"
+chamber = "senate"
+date = "2024-06-25"
+full_action = "Third consideration and final passage, June 25, 2024 (50-0) [Senate]"
+pn = "1723"
+seq = 7
+tally = "50-0"
+
+[[actions]]
+action = "Vote on final passage reconsidered"
+chamber = "senate"
+date = "2024-06-25"
+full_action = "Vote on final passage reconsidered, June 25, 2024 [Senate]"
+pn = "1723"
+seq = 8
+
+[[actions]]
+action = "Final passage"
+chamber = "senate"
+date = "2024-06-25"
+full_action = "Final passage, June 25, 2024 (49-1) [Senate]"
+pn = "1723"
+seq = 9
+tally = "49-1"
+
+[[actions]]
+action = "(Remarks see Senate Journal Page"
+chamber = "senate"
+date = "2024-06-25"
+full_action = "(Remarks see Senate Journal Page 520), June 25, 2024 [Senate]"
+pn = "1723"
+seq = 10
+
+[[actions]]
+action = "In the House"
+chamber = "house"
+full_action = "In the House [House]"
+pn = "1723"
+seq = 11
+
+[[actions]]
+action = "Referred to"
+body = "COMMERCE"
+chamber = "house"
+date = "2024-06-26"
+full_action = "Referred to COMMERCE, June 26, 2024 [House]"
+pn = "1723"
+seq = 12
+
+[[printers_numbers]]
+pn = "1723"
+seq = 1
+
+[[printers_numbers]]
+pn = "1482"
+seq = 2
+
+[[sponsors]]
+member_id = "robinson"
+palegis_name = "ROBINSON"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "kearney"
+palegis_name = "KEARNEY"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "flynn"
+palegis_name = "FLYNN"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "kane"
+palegis_name = "KANE"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "pennycuick"
+palegis_name = "PENNYCUICK"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "laughlin"
+palegis_name = "LAUGHLIN"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "costa"
+palegis_name = "COSTA"
+role = "co"
+seq = 6

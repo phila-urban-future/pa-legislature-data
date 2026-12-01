@@ -1,0 +1,41 @@
+bill_id = "sb627"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20230SB0627"
+prime_sponsor = "brewster"
+session_year = "2023"
+status = "Referred to JUDICIARY, April 28, 2023 [Senate]"
+title = "An Act amending Titles 3 (Agriculture), 18 (Crimes and Offenses), 42 (Judiciary and Judicial Procedure) and 61 (Prisons and Parole) of the Pennsylvania Consolidated Statutes, in other offenses, further providing for drug trafficking sentencing and penalties; and making conforming amendments."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2023/sb627"
+
+[[actions]]
+action = "Referred to"
+body = "JUDICIARY"
+chamber = "senate"
+date = "2023-04-28"
+full_action = "Referred to JUDICIARY, April 28, 2023 [Senate]"
+pn = "0666"
+seq = 1
+
+[[printers_numbers]]
+pn = "0666"
+seq = 1
+
+[[sponsors]]
+member_id = "brewster"
+palegis_name = "BREWSTER"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "fontana"
+palegis_name = "FONTANA"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "costa"
+palegis_name = "COSTA"
+role = "co"
+seq = 2

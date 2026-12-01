@@ -1,0 +1,47 @@
+bill_id = "hb2750"
+chamber = "house"
+outcome = "died"
+palegis_id = "20190HB2750"
+prime_sponsor = "masser"
+session_year = "2019"
+status = "Referred to LIQUOR CONTROL, Aug. 6, 2020 [House]"
+title = "An Act amending Title 35 (Health and Safety) of the Pennsylvania Consolidated Statutes, in COVID-19 disaster emergency, providing for social distancing and public health measures."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2019/hb2750"
+
+[[actions]]
+action = "Referred to"
+body = "LIQUOR CONTROL"
+chamber = "house"
+date = "2020-08-06"
+full_action = "Referred to LIQUOR CONTROL, Aug. 6, 2020 [House]"
+pn = "4205"
+seq = 1
+
+[[printers_numbers]]
+pn = "4205"
+seq = 1
+
+[[sponsors]]
+member_id = "masser"
+palegis_name = "MASSER"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "barrar"
+palegis_name = "BARRAR"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "culver_schlegel"
+palegis_name = "SCHLEGEL CULVER"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "gaydos"
+palegis_name = "GAYDOS"
+role = "co"
+seq = 3

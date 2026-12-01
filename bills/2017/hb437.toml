@@ -1,0 +1,65 @@
+bill_id = "hb437"
+chamber = "house"
+outcome = "died"
+palegis_id = "20170HB0437"
+prime_sponsor = "tallman"
+session_year = "2017"
+status = "Referred to HUMAN SERVICES, Feb. 10, 2017 [House]"
+title = "An Act amending the act of June 13, 1967 (P.L.31, No.21), known as the Human Services Code, in human services block grant program, further providing for allocation."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2017/hb437"
+
+[[actions]]
+action = "Referred to"
+body = "HUMAN SERVICES"
+chamber = "house"
+date = "2017-02-10"
+full_action = "Referred to HUMAN SERVICES, Feb. 10, 2017 [House]"
+pn = "0453"
+seq = 1
+
+[[printers_numbers]]
+pn = "0453"
+seq = 1
+
+[[sponsors]]
+member_id = "tallman"
+palegis_name = "TALLMAN"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "kauffman"
+palegis_name = "KAUFFMAN"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "milne"
+palegis_name = "MILNE"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "grove"
+palegis_name = "GROVE"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "hennessey"
+palegis_name = "HENNESSEY"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "moul"
+palegis_name = "MOUL"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "keefer_h92"
+palegis_name = "KEEFER"
+role = "co"
+seq = 6

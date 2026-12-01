@@ -1,0 +1,82 @@
+bill_id = "hb1837"
+chamber = "house"
+outcome = "died"
+palegis_id = "20190HB1837"
+prime_sponsor = "mihalek"
+session_year = "2019"
+status = "Laid on the table, Dec. 17, 2019 [House]"
+title = "An Act amending Title 18 (Crimes and Offenses) of the Pennsylvania Consolidated Statutes, in firearms and other dangerous articles, further providing for persons not to possess, use, manufacture, control, sell or transfer firearms."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2019/hb1837"
+
+[[actions]]
+action = "Referred to"
+body = "JUDICIARY"
+chamber = "house"
+date = "2019-09-18"
+full_action = "Referred to JUDICIARY, Sept. 18, 2019 [House]"
+pn = "2511"
+seq = 1
+
+[[actions]]
+action = "Reported as committed"
+body = "JUDICIARY"
+chamber = "house"
+date = "2019-09-24"
+full_action = "Reported as committed, Sept. 24, 2019 [House]"
+pn = "2511"
+seq = 2
+
+[[actions]]
+action = "First consideration"
+chamber = "house"
+date = "2019-09-24"
+full_action = "First consideration, Sept. 24, 2019 [House]"
+pn = "2511"
+seq = 3
+
+[[actions]]
+action = "Laid on the table"
+chamber = "house"
+date = "2019-09-24"
+full_action = "Laid on the table, Sept. 24, 2019 [House]"
+pn = "2511"
+seq = 4
+
+[[actions]]
+action = "Removed from table"
+chamber = "house"
+date = "2019-12-17"
+full_action = "Removed from table, Dec. 17, 2019 [House]"
+pn = "2511"
+seq = 5
+
+[[actions]]
+action = "Laid on the table"
+chamber = "house"
+date = "2019-12-17"
+full_action = "Laid on the table, Dec. 17, 2019 [House]"
+pn = "2511"
+seq = 6
+
+[[printers_numbers]]
+pn = "2511"
+seq = 1
+
+[[sponsors]]
+member_id = "mihalek"
+palegis_name = "MIHALEK"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "malagari"
+palegis_name = "MALAGARI"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "kortz"
+palegis_name = "KORTZ"
+role = "co"
+seq = 2

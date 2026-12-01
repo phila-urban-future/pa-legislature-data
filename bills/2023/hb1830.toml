@@ -1,0 +1,65 @@
+bill_id = "hb1830"
+chamber = "house"
+outcome = "died"
+palegis_id = "20230HB1830"
+prime_sponsor = "rabb"
+session_year = "2023"
+status = "Referred to STATE GOVERNMENT, Nov. 8, 2023 [House]"
+title = "An Act amending the act of June 3, 1937 (P.L.1333, No.320), known as the Pennsylvania Election Code, in election districts and polling places, further providing for equipment and arrangement of polling places, guard rail and number of voting compartments or voting machines; in nomination of candidates, further providing for casting of lots for position of names upon the primary ballots or ballot labels and notice to candidates; and, in ballots, further providing for form of official primary ballot."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2023/hb1830"
+
+[[actions]]
+action = "Referred to"
+body = "STATE GOVERNMENT"
+chamber = "house"
+date = "2023-11-08"
+full_action = "Referred to STATE GOVERNMENT, Nov. 8, 2023 [House]"
+pn = "2266"
+seq = 1
+
+[[printers_numbers]]
+pn = "2266"
+seq = 1
+
+[[sponsors]]
+member_id = "rabb"
+palegis_name = "RABB"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "madden"
+palegis_name = "MADDEN"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "hill_evans"
+palegis_name = "HILL-EVANS"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "waxman"
+palegis_name = "WAXMAN"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "kazeem"
+palegis_name = "KAZEEM"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "cerrato"
+palegis_name = "CERRATO"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "rozzi"
+palegis_name = "ROZZI"
+role = "co"
+seq = 6

@@ -1,0 +1,59 @@
+bill_id = "sb605"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20210SB0605"
+prime_sponsor = "aument"
+session_year = "2021"
+status = "Referred to EDUCATION, April 27, 2021 [Senate]"
+title = "An Act amending the act of March 10, 1949 (P.L.30, No.14), known as the Public School Code of 1949, providing for supplemental online course initiative; and establishing the Online Course Clearinghouse Restricted Account."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2021/sb605"
+
+[[actions]]
+action = "Referred to"
+body = "EDUCATION"
+chamber = "senate"
+date = "2021-04-27"
+full_action = "Referred to EDUCATION, April 27, 2021 [Senate]"
+pn = "0678"
+seq = 1
+
+[[printers_numbers]]
+pn = "0678"
+seq = 1
+
+[[sponsors]]
+member_id = "aument"
+palegis_name = "AUMENT"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "argall"
+palegis_name = "ARGALL"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "schwank"
+palegis_name = "SCHWANK"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "browne"
+palegis_name = "BROWNE"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "phillips_hill"
+palegis_name = "PHILLIPS-HILL"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "pittman"
+palegis_name = "PITTMAN"
+role = "co"
+seq = 5

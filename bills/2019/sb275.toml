@@ -1,0 +1,246 @@
+act_number = 32
+bill_id = "sb275"
+chamber = "senate"
+outcome = "passed"
+palegis_id = "20190SB0275"
+prime_sponsor = "ward_judy"
+session_year = "2019"
+status = "Act No. 32"
+title = "An Act amending Titles 18 (Crimes and Offenses), 23 (Domestic Relations) and 42 (Judiciary and Judicial Procedure) of the Pennsylvania Consolidated Statutes, in assault, further providing for the offense of stalking; in wiretapping and electronic surveillance, further providing for definitions; in child custody, further providing for consideration of criminal conviction; in domestic and sexual violence victim address confidentiality, further providing for penalties; and, in sentencing, further providing for sentences for second and subsequent offenses."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2019/sb275"
+
+[[actions]]
+action = "Referred to"
+body = "JUDICIARY"
+chamber = "senate"
+date = "2019-02-07"
+full_action = "Referred to JUDICIARY, Feb. 7, 2019 [Senate]"
+pn = "0226"
+seq = 1
+
+[[actions]]
+action = "Reported as amended"
+body = "JUDICIARY"
+chamber = "senate"
+date = "2019-05-01"
+full_action = "Reported as amended, May 1, 2019 [Senate]"
+pn = "0694"
+seq = 2
+
+[[actions]]
+action = "First consideration"
+chamber = "senate"
+date = "2019-05-01"
+full_action = "First consideration, May 1, 2019 [Senate]"
+pn = "0694"
+seq = 3
+
+[[actions]]
+action = "Second consideration"
+chamber = "senate"
+date = "2019-05-07"
+full_action = "Second consideration, May 7, 2019 [Senate]"
+pn = "0694"
+seq = 4
+
+[[actions]]
+action = "Third consideration and final passage"
+chamber = "senate"
+date = "2019-06-03"
+full_action = "Third consideration and final passage, June 3, 2019 (48-0) [Senate]"
+pn = "0694"
+seq = 5
+tally = "48-0"
+
+[[actions]]
+action = "In the House"
+chamber = "house"
+full_action = "In the House [House]"
+pn = "0694"
+seq = 6
+
+[[actions]]
+action = "Referred to"
+body = "JUDICIARY"
+chamber = "house"
+date = "2019-06-04"
+full_action = "Referred to JUDICIARY, June 4, 2019 [House]"
+pn = "0694"
+seq = 7
+
+[[actions]]
+action = "Reported as committed"
+body = "JUDICIARY"
+chamber = "house"
+date = "2020-05-04"
+full_action = "Reported as committed, May 4, 2020 [House]"
+pn = "0694"
+seq = 8
+
+[[actions]]
+action = "First consideration"
+chamber = "house"
+date = "2020-05-04"
+full_action = "First consideration, May 4, 2020 [House]"
+pn = "0694"
+seq = 9
+
+[[actions]]
+action = "Laid on the table"
+chamber = "house"
+date = "2020-05-04"
+full_action = "Laid on the table, May 4, 2020 [House]"
+pn = "0694"
+seq = 10
+
+[[actions]]
+action = "Removed from table"
+chamber = "house"
+date = "2020-05-05"
+full_action = "Removed from table, May 5, 2020 [House]"
+pn = "0694"
+seq = 11
+
+[[actions]]
+action = "Second consideration"
+chamber = "house"
+date = "2020-05-14"
+full_action = "Second consideration, May 14, 2020 [House]"
+pn = "0694"
+seq = 12
+
+[[actions]]
+action = "Re-referred to"
+body = "APPROPRIATIONS"
+chamber = "house"
+date = "2020-05-14"
+full_action = "Re-referred to APPROPRIATIONS, May 14, 2020 [House]"
+pn = "0694"
+seq = 13
+
+[[actions]]
+action = "Re-reported as committed"
+body = "APPROPRIATIONS"
+chamber = "house"
+date = "2020-05-18"
+full_action = "Re-reported as committed, May 18, 2020 [House]"
+pn = "0694"
+seq = 14
+
+[[actions]]
+action = "Third consideration and final passage"
+chamber = "house"
+date = "2020-05-18"
+full_action = "Third consideration and final passage, May 18, 2020 (202-0) [House]"
+pn = "0694"
+seq = 15
+tally = "202-0"
+
+[[actions]]
+action = "Signed in Senate"
+chamber = "senate"
+date = "2020-05-27"
+full_action = "Signed in Senate, May 27, 2020 [Senate]"
+pn = "0694"
+seq = 16
+
+[[actions]]
+action = "Signed in House"
+chamber = "house"
+date = "2020-05-27"
+full_action = "Signed in House, May 27, 2020 [House]"
+pn = "0694"
+seq = 17
+
+[[actions]]
+action = "Presented to the Governor"
+chamber = "governor"
+date = "2020-05-28"
+full_action = "Presented to the Governor, May 28, 2020"
+pn = "0694"
+seq = 18
+
+[[actions]]
+action = "Approved by the Governor"
+chamber = "governor"
+date = "2020-06-05"
+full_action = "Approved by the Governor, June 5, 2020"
+pn = "0694"
+seq = 19
+
+[[actions]]
+action = "Act No."
+chamber = "governor"
+date = "2020-06-05"
+full_action = "Act No. 32"
+pn = "0694"
+seq = 20
+
+[[printers_numbers]]
+pn = "0694"
+seq = 1
+
+[[printers_numbers]]
+pn = "0226"
+seq = 2
+
+[[sponsors]]
+member_id = "ward_judy"
+palegis_name = "J. WARD"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "phillips_hill"
+palegis_name = "PHILLIPS-HILL"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "brewster"
+palegis_name = "BREWSTER"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "martin"
+palegis_name = "MARTIN"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "hughes"
+palegis_name = "HUGHES"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "santarsiero"
+palegis_name = "SANTARSIERO"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "bartolotta"
+palegis_name = "BARTOLOTTA"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "schwank"
+palegis_name = "SCHWANK"
+role = "co"
+seq = 7
+
+[[sponsors]]
+member_id = "browne"
+palegis_name = "BROWNE"
+role = "co"
+seq = 8
+
+[[sponsors]]
+member_id = "muth"
+palegis_name = "MUTH"
+role = "co"
+seq = 9

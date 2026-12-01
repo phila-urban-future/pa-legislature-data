@@ -1,0 +1,29 @@
+bill_id = "hb2114"
+chamber = "house"
+outcome = "died"
+palegis_id = "20170HB2114"
+prime_sponsor = "wheatley"
+session_year = "2017"
+status = "Referred to STATE GOVERNMENT, Feb. 28, 2018 [House]"
+title = "An Act amending the act of June 3, 1937 (P.L.1333, No.320), known as the Pennsylvania Election Code, in election districts and polling places, providing for population of congressional and State legislative districts."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2017/hb2114"
+
+[[actions]]
+action = "Referred to"
+body = "STATE GOVERNMENT"
+chamber = "house"
+date = "2018-02-28"
+full_action = "Referred to STATE GOVERNMENT, Feb. 28, 2018 [House]"
+pn = "3055"
+seq = 1
+
+[[printers_numbers]]
+pn = "3055"
+seq = 1
+
+[[sponsors]]
+member_id = "wheatley"
+palegis_name = "WHEATLEY"
+role = "prime"
+seq = 0

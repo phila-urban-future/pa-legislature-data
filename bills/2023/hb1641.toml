@@ -1,0 +1,96 @@
+bill_id = "hb1641"
+chamber = "house"
+outcome = "died"
+palegis_id = "20230HB1641"
+prime_sponsor = "moul"
+session_year = "2023"
+status = "Laid on the table, Dec. 13, 2023 [House]"
+title = "An Act amending Title 9 (Burial Grounds) of the Pennsylvania Consolidated Statutes, in regulation of cemetery companies, further providing for initial deposits by newly-organized cemetery companies and for registration and filing affidavit of compliance."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2023/hb1641"
+
+[[actions]]
+action = "Referred to"
+body = "LOCAL GOVERNMENT"
+chamber = "house"
+date = "2023-08-29"
+full_action = "Referred to LOCAL GOVERNMENT, Aug. 29, 2023 [House]"
+pn = "1925"
+seq = 1
+
+[[actions]]
+action = "Reported as committed"
+body = "LOCAL GOVERNMENT"
+chamber = "house"
+date = "2023-12-13"
+full_action = "Reported as committed, Dec. 13, 2023 [House]"
+pn = "1925"
+seq = 2
+
+[[actions]]
+action = "First consideration"
+chamber = "house"
+date = "2023-12-13"
+full_action = "First consideration, Dec. 13, 2023 [House]"
+pn = "1925"
+seq = 3
+
+[[actions]]
+action = "Laid on the table"
+chamber = "house"
+date = "2023-12-13"
+full_action = "Laid on the table, Dec. 13, 2023 [House]"
+pn = "1925"
+seq = 4
+
+[[printers_numbers]]
+pn = "1925"
+seq = 1
+
+[[sponsors]]
+member_id = "moul"
+palegis_name = "MOUL"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "freeman"
+palegis_name = "FREEMAN"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "sappey"
+palegis_name = "SAPPEY"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "smith_wade_el"
+palegis_name = "SMITH-WADE-EL"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "james"
+palegis_name = "JAMES"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "brennan"
+palegis_name = "BRENNAN"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "marcell"
+palegis_name = "MARCELL"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "labs"
+palegis_name = "LABS"
+role = "co"
+seq = 7

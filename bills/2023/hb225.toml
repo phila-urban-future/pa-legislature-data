@@ -1,0 +1,59 @@
+bill_id = "hb225"
+chamber = "house"
+outcome = "died"
+palegis_id = "20230HB0225"
+prime_sponsor = "james"
+session_year = "2023"
+status = "Referred to COMMERCE, March 10, 2023 [House]"
+title = "An Act amending Title 64 (Public Authorities and Quasi-Public Corporations) of the Pennsylvania Consolidated Statutes, in Pennsylvania Industrial Development Authority, further providing for certification of economic development organizations and providing for annual report."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2023/hb225"
+
+[[actions]]
+action = "Referred to"
+body = "COMMERCE"
+chamber = "house"
+date = "2023-03-10"
+full_action = "Referred to COMMERCE, March 10, 2023 [House]"
+pn = "0187"
+seq = 1
+
+[[printers_numbers]]
+pn = "0187"
+seq = 1
+
+[[sponsors]]
+member_id = "james"
+palegis_name = "JAMES"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "armanini"
+palegis_name = "ARMANINI"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "fee"
+palegis_name = "FEE"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "gillen"
+palegis_name = "GILLEN"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "mentzer"
+palegis_name = "MENTZER"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "zimmerman"
+palegis_name = "ZIMMERMAN"
+role = "co"
+seq = 5

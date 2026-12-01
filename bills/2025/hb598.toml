@@ -1,0 +1,50 @@
+bill_id = "hb598"
+chamber = "house"
+cosponsorship_memo_title = "Improving our Business Climate - DOGE Style"
+cosponsorship_memo_url = "https://www.palegis.us/house/co-sponsorship/memo?memoID=44265&document=HB598"
+outcome = "pending"
+palegis_id = "20250HB0598"
+prime_sponsor = "grove"
+session_year = "2025"
+status = "Referred to GAMING OVERSIGHT"
+title = "An Act amending Title 4 (Amusements) of the Pennsylvania Consolidated Statutes, in general provisions relating to video gaming, further providing for definitions."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2025/hb598"
+
+[[actions]]
+action = "Referred to"
+body = "GAMING OVERSIGHT"
+chamber = "house"
+date = "2025-02-12"
+full_action = "Referred to GAMING OVERSIGHT, Feb. 12, 2025"
+pn = "0606"
+seq = 1
+
+[[printers_numbers]]
+pdf_url = "https://www.palegis.us/legislation/bills/text/PDF/2025/0/HB0598/PN0606"
+pn = "0606"
+seq = 1
+
+[[sponsors]]
+member_id = "grove"
+palegis_name = "GROVE"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "kauffman"
+palegis_name = "KAUFFMAN"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "hamm"
+palegis_name = "HAMM"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "james"
+palegis_name = "JAMES"
+role = "co"
+seq = 3

@@ -1,0 +1,47 @@
+bill_id = "hb83"
+chamber = "house"
+outcome = "died"
+palegis_id = "20230HB0083"
+prime_sponsor = "oberlander"
+session_year = "2023"
+status = "Referred to JUDICIARY, March 7, 2023 [House]"
+title = """An Act amending the act of February 2, 1966 (1965 P.L.1860, No.586), entitled "An act encouraging landowners to make land and water areas available to the public for recreational purposes by limiting liability in connection therewith, and repealing certain acts," further providing for definitions; and providing for recreational user's claim for property rights and for the substitution of the Department of Conservation and Natural Resources for a party in litigation."""
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2023/hb83"
+
+[[actions]]
+action = "Referred to"
+body = "JUDICIARY"
+chamber = "house"
+date = "2023-03-07"
+full_action = "Referred to JUDICIARY, March 7, 2023 [House]"
+pn = "0072"
+seq = 1
+
+[[printers_numbers]]
+pn = "0072"
+seq = 1
+
+[[sponsors]]
+member_id = "oberlander"
+palegis_name = "OBERLANDER"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "james"
+palegis_name = "JAMES"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "zimmerman"
+palegis_name = "ZIMMERMAN"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "moul"
+palegis_name = "MOUL"
+role = "co"
+seq = 3

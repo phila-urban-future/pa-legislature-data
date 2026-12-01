@@ -1,0 +1,59 @@
+bill_id = "hb2340"
+chamber = "house"
+outcome = "died"
+palegis_id = "20230HB2340"
+prime_sponsor = "flick"
+session_year = "2023"
+status = "Referred to JUDICIARY, May 28, 2024 [House]"
+title = "An Act amending Title 42 (Judiciary and Judicial Procedure) of the Pennsylvania Consolidated Statutes, in general structure and powers, further providing for Chief Justice and president judges."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2023/hb2340"
+
+[[actions]]
+action = "Referred to"
+body = "JUDICIARY"
+chamber = "house"
+date = "2024-05-28"
+full_action = "Referred to JUDICIARY, May 28, 2024 [House]"
+pn = "3173"
+seq = 1
+
+[[printers_numbers]]
+pn = "3173"
+seq = 1
+
+[[sponsors]]
+member_id = "flick"
+palegis_name = "FLICK"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "khan"
+palegis_name = "KHAN"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "hamm"
+palegis_name = "HAMM"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "jozwiak"
+palegis_name = "JOZWIAK"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "cabell"
+palegis_name = "CABELL"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "gillen"
+palegis_name = "GILLEN"
+role = "co"
+seq = 5

@@ -1,0 +1,71 @@
+bill_id = "hb407"
+chamber = "house"
+outcome = "died"
+palegis_id = "20230HB0407"
+prime_sponsor = "galloway"
+session_year = "2023"
+status = "Referred to COMMERCE, March 14, 2023 [House]"
+title = "An Act establishing a task force on digital currency and the impact on widespread use of cryptocurrency and other forms of digital currencies in this Commonwealth."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2023/hb407"
+
+[[actions]]
+action = "Referred to"
+body = "COMMERCE"
+chamber = "house"
+date = "2023-03-14"
+full_action = "Referred to COMMERCE, March 14, 2023 [House]"
+pn = "0375"
+seq = 1
+
+[[printers_numbers]]
+pn = "0375"
+seq = 1
+
+[[sponsors]]
+member_id = "galloway"
+palegis_name = "GALLOWAY"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "schlossberg"
+palegis_name = "SCHLOSSBERG"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "mackenzie_h187"
+palegis_name = "R. MACKENZIE"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "pisciottano_h38"
+palegis_name = "PISCIOTTANO"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "sanchez"
+palegis_name = "SANCHEZ"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "burgos"
+palegis_name = "BURGOS"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "warren"
+palegis_name = "WARREN"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "nelson_napoleon"
+palegis_name = "N. NELSON"
+role = "co"
+seq = 7

@@ -1,0 +1,250 @@
+act_number = 25
+bill_id = "hb1494"
+chamber = "house"
+outcome = "passed"
+palegis_id = "20170HB1494"
+prime_sponsor = "rapp"
+session_year = "2017"
+status = "Act No. 25"
+title = "An Act amending the act of June 28, 1995 (P.L.89, No.18), known as the Conservation and Natural Resources Act, in Department of Conservation and Natural Resources, further providing for contracts and agreements."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2017/hb1494"
+
+[[actions]]
+action = "Referred to"
+body = "AGRICULTURE AND RURAL AFFAIRS"
+chamber = "house"
+date = "2017-06-05"
+full_action = "Referred to AGRICULTURE AND RURAL AFFAIRS, June 5, 2017 [House]"
+pn = "1904"
+seq = 1
+
+[[actions]]
+action = "Reported as committed"
+body = "AGRICULTURE AND RURAL AFFAIRS"
+chamber = "house"
+date = "2017-06-12"
+full_action = "Reported as committed, June 12, 2017 [House]"
+pn = "1904"
+seq = 2
+
+[[actions]]
+action = "First consideration"
+chamber = "house"
+date = "2017-06-12"
+full_action = "First consideration, June 12, 2017 [House]"
+pn = "1904"
+seq = 3
+
+[[actions]]
+action = "Re-committed to"
+body = "RULES"
+chamber = "house"
+date = "2017-06-12"
+full_action = "Re-committed to RULES, June 12, 2017 [House]"
+pn = "1904"
+seq = 4
+
+[[actions]]
+action = "Re-reported as committed"
+body = "RULES"
+chamber = "house"
+date = "2017-06-14"
+full_action = "Re-reported as committed, June 14, 2017 [House]"
+pn = "1904"
+seq = 5
+
+[[actions]]
+action = "Second consideration"
+chamber = "house"
+date = "2017-06-14"
+full_action = "Second consideration, June 14, 2017 [House]"
+pn = "1904"
+seq = 6
+
+[[actions]]
+action = "Re-committed to"
+body = "APPROPRIATIONS"
+chamber = "house"
+date = "2017-06-14"
+full_action = "Re-committed to APPROPRIATIONS, June 14, 2017 [House]"
+pn = "1904"
+seq = 7
+
+[[actions]]
+action = "Re-reported as committed"
+body = "APPROPRIATIONS"
+chamber = "house"
+date = "2017-06-19"
+full_action = "Re-reported as committed, June 19, 2017 [House]"
+pn = "1904"
+seq = 8
+
+[[actions]]
+action = "Third consideration and final passage"
+chamber = "house"
+date = "2017-06-19"
+full_action = "Third consideration and final passage, June 19, 2017 (191-0) [House]"
+pn = "1904"
+seq = 9
+tally = "191-0"
+
+[[actions]]
+action = "In the Senate"
+chamber = "senate"
+full_action = "In the Senate [Senate]"
+pn = "1904"
+seq = 10
+
+[[actions]]
+action = "Referred to"
+body = "AGRICULTURE AND RURAL AFFAIRS"
+chamber = "senate"
+date = "2017-06-23"
+full_action = "Referred to AGRICULTURE AND RURAL AFFAIRS, June 23, 2017 [Senate]"
+pn = "1904"
+seq = 11
+
+[[actions]]
+action = "Reported as committed"
+body = "AGRICULTURE AND RURAL AFFAIRS"
+chamber = "senate"
+date = "2017-06-28"
+full_action = "Reported as committed, June 28, 2017 [Senate]"
+pn = "1904"
+seq = 12
+
+[[actions]]
+action = "First consideration"
+chamber = "senate"
+date = "2017-06-28"
+full_action = "First consideration, June 28, 2017 [Senate]"
+pn = "1904"
+seq = 13
+
+[[actions]]
+action = "Second consideration"
+chamber = "senate"
+date = "2017-06-29"
+full_action = "Second consideration, June 29, 2017 [Senate]"
+pn = "1904"
+seq = 14
+
+[[actions]]
+action = "Re-referred to"
+body = "APPROPRIATIONS"
+chamber = "senate"
+date = "2017-06-29"
+full_action = "Re-referred to APPROPRIATIONS, June 29, 2017 [Senate]"
+pn = "1904"
+seq = 15
+
+[[actions]]
+action = "Re-reported as committed"
+body = "APPROPRIATIONS"
+chamber = "senate"
+date = "2017-07-08"
+full_action = "Re-reported as committed, July 8, 2017 [Senate]"
+pn = "1904"
+seq = 16
+
+[[actions]]
+action = "Third consideration and final passage"
+chamber = "senate"
+date = "2017-07-09"
+full_action = "Third consideration and final passage, July 9, 2017 (49-0) [Senate]"
+pn = "1904"
+seq = 17
+tally = "49-0"
+
+[[actions]]
+action = "Signed in House"
+chamber = "house"
+date = "2017-07-10"
+full_action = "Signed in House, July 10, 2017 [House]"
+pn = "1904"
+seq = 18
+
+[[actions]]
+action = "Signed in Senate"
+chamber = "senate"
+date = "2017-07-10"
+full_action = "Signed in Senate, July 10, 2017 [Senate]"
+pn = "1904"
+seq = 19
+
+[[actions]]
+action = "Presented to the Governor"
+chamber = "governor"
+date = "2017-07-10"
+full_action = "Presented to the Governor, July 10, 2017"
+pn = "1904"
+seq = 20
+
+[[actions]]
+action = "Approved by the Governor"
+chamber = "governor"
+date = "2017-07-20"
+full_action = "Approved by the Governor, July 20, 2017"
+pn = "1904"
+seq = 21
+
+[[actions]]
+action = "Act No."
+chamber = "governor"
+date = "2017-07-20"
+full_action = "Act No. 25"
+pn = "1904"
+seq = 22
+
+[[printers_numbers]]
+pn = "1904"
+seq = 1
+
+[[sponsors]]
+member_id = "rapp"
+palegis_name = "RAPP"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "causer"
+palegis_name = "CAUSER"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "oberlander"
+palegis_name = "OBERLANDER"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "gabler"
+palegis_name = "GABLER"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "pashinski"
+palegis_name = "PASHINSKI"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "miccarelli"
+palegis_name = "MICCARELLI"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "dush_h66"
+palegis_name = "DUSH"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "barbin"
+palegis_name = "BARBIN"
+role = "co"
+seq = 7

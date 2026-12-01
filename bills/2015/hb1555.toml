@@ -1,0 +1,53 @@
+bill_id = "hb1555"
+chamber = "house"
+outcome = "died"
+palegis_id = "20150HB1555"
+prime_sponsor = "truitt"
+session_year = "2015"
+status = "Referred to LOCAL GOVERNMENT, Sept. 29, 2015 [House]"
+title = "An Act amending the act of July 31, 1968 (P.L.805, No.247), known as the Pennsylvania Municipalities Planning Code, in subdivision and land development, further providing for approval of plats."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2015/hb1555"
+
+[[actions]]
+action = "Referred to"
+body = "LOCAL GOVERNMENT"
+chamber = "house"
+date = "2015-09-29"
+full_action = "Referred to LOCAL GOVERNMENT, Sept. 29, 2015 [House]"
+pn = "2236"
+seq = 1
+
+[[printers_numbers]]
+pn = "2236"
+seq = 1
+
+[[sponsors]]
+member_id = "truitt"
+palegis_name = "TRUITT"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "dush_h66"
+palegis_name = "DUSH"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "cohen"
+palegis_name = "COHEN"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "murt"
+palegis_name = "MURT"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "watson"
+palegis_name = "WATSON"
+role = "co"
+seq = 4

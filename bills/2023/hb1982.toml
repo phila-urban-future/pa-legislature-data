@@ -1,0 +1,77 @@
+bill_id = "hb1982"
+chamber = "house"
+outcome = "died"
+palegis_id = "20230HB1982"
+prime_sponsor = "conklin"
+session_year = "2023"
+status = "Referred to JUDICIARY, Jan. 31, 2024 [House]"
+title = "An Act amending Title 23 (Domestic Relations) of the Pennsylvania Consolidated Statutes, in protection from abuse, further providing for relief."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2023/hb1982"
+
+[[actions]]
+action = "Referred to"
+body = "JUDICIARY"
+chamber = "house"
+date = "2024-01-31"
+full_action = "Referred to JUDICIARY, Jan. 31, 2024 [House]"
+pn = "2517"
+seq = 1
+
+[[printers_numbers]]
+pn = "2517"
+seq = 1
+
+[[sponsors]]
+member_id = "conklin"
+palegis_name = "CONKLIN"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "madden"
+palegis_name = "MADDEN"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "burgos"
+palegis_name = "BURGOS"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "sanchez"
+palegis_name = "SANCHEZ"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "ciresi"
+palegis_name = "CIRESI"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "freeman"
+palegis_name = "FREEMAN"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "hill_evans"
+palegis_name = "HILL-EVANS"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "deasy"
+palegis_name = "DEASY"
+role = "co"
+seq = 7
+
+[[sponsors]]
+member_id = "isaacson"
+palegis_name = "ISAACSON"
+role = "co"
+seq = 8

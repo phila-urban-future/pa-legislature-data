@@ -1,0 +1,29 @@
+bill_id = "hr184"
+chamber = "house"
+outcome = "died"
+palegis_id = "20190HR0184"
+prime_sponsor = "boyle"
+session_year = "2019"
+status = "Referred to RULES, April 2, 2019 [House]"
+title = "A Resolution urging members of the House of Representatives who have the opportunity to offer a prayer in the course of a legislative session to craft a prayer respectful of all religious beliefs."
+type = "House Resolution"
+url = "https://www.palegis.us/legislation/bills/2019/hr184"
+
+[[actions]]
+action = "Referred to"
+body = "RULES"
+chamber = "house"
+date = "2019-04-02"
+full_action = "Referred to RULES, April 2, 2019 [House]"
+pn = "1136"
+seq = 1
+
+[[printers_numbers]]
+pn = "1136"
+seq = 1
+
+[[sponsors]]
+member_id = "boyle"
+palegis_name = "BOYLE"
+role = "prime"
+seq = 0

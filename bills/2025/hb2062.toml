@@ -1,0 +1,62 @@
+bill_id = "hb2062"
+chamber = "house"
+cosponsorship_memo_title = "Law Enforcement Legislation"
+cosponsorship_memo_url = "https://www.palegis.us/house/co-sponsorship/memo?memoID=47546&document=HB2062"
+outcome = "pending"
+palegis_id = "20250HB2062"
+prime_sponsor = "grove"
+session_year = "2025"
+status = "Referred to JUDICIARY"
+title = "An Act amending Title 44 (Law and Justice) of the Pennsylvania Consolidated Statutes, in Pennsylvania State Police, providing for special emergency response teams."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2025/hb2062"
+
+[[actions]]
+action = "Referred to"
+body = "JUDICIARY"
+chamber = "house"
+date = "2025-12-03"
+full_action = "Referred to JUDICIARY, Dec. 3, 2025"
+pn = "2646"
+seq = 1
+
+[[printers_numbers]]
+pdf_url = "https://www.palegis.us/legislation/bills/text/PDF/2025/0/HB2062/PN2646"
+pn = "2646"
+seq = 1
+
+[[sponsors]]
+member_id = "grove"
+palegis_name = "GROVE"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "james"
+palegis_name = "JAMES"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "pickett"
+palegis_name = "PICKETT"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "anderson"
+palegis_name = "ANDERSON"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "bernstine"
+palegis_name = "BERNSTINE"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "watro"
+palegis_name = "WATRO"
+role = "co"
+seq = 5

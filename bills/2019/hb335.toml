@@ -1,0 +1,77 @@
+bill_id = "hb335"
+chamber = "house"
+outcome = "died"
+palegis_id = "20190HB0335"
+prime_sponsor = "grove"
+session_year = "2019"
+status = "Referred to HEALTH, Feb. 1, 2019 [House]"
+title = "An Act amending the act of June 13, 1967 (P.L.31, No.21), known as the Human Services Code, in public assistance, providing for behavioral health and physical health services integration."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2019/hb335"
+
+[[actions]]
+action = "Referred to"
+body = "HEALTH"
+chamber = "house"
+date = "2019-02-01"
+full_action = "Referred to HEALTH, Feb. 1, 2019 [House]"
+pn = "0312"
+seq = 1
+
+[[printers_numbers]]
+pn = "0312"
+seq = 1
+
+[[sponsors]]
+member_id = "grove"
+palegis_name = "GROVE"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "ryan"
+palegis_name = "RYAN"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "kauffman"
+palegis_name = "KAUFFMAN"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "irvin"
+palegis_name = "IRVIN"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "saylor"
+palegis_name = "SAYLOR"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "simmons"
+palegis_name = "SIMMONS"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "schemel"
+palegis_name = "SCHEMEL"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "toohil"
+palegis_name = "TOOHIL"
+role = "co"
+seq = 7
+
+[[sponsors]]
+member_id = "lewis_h105"
+palegis_name = "LEWIS"
+role = "co"
+seq = 8

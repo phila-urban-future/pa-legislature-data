@@ -1,0 +1,47 @@
+bill_id = "sr37"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20170SR0037"
+prime_sponsor = "hughes"
+session_year = "2017"
+status = "Referred to LAW AND JUSTICE, March 21, 2017 [Senate]"
+title = "A Resolution establishing a task force on law enforcement practices and procedures used in response to large scale demonstrations, protests and other acts of civil disobedience."
+type = "Senate Resolution"
+url = "https://www.palegis.us/legislation/bills/2017/sr37"
+
+[[actions]]
+action = "Referred to"
+body = "LAW AND JUSTICE"
+chamber = "senate"
+date = "2017-03-21"
+full_action = "Referred to LAW AND JUSTICE, March 21, 2017 [Senate]"
+pn = "0548"
+seq = 1
+
+[[printers_numbers]]
+pn = "0548"
+seq = 1
+
+[[sponsors]]
+member_id = "hughes"
+palegis_name = "HUGHES"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "haywood"
+palegis_name = "HAYWOOD"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "boscola"
+palegis_name = "BOSCOLA"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "street"
+palegis_name = "STREET"
+role = "co"
+seq = 3

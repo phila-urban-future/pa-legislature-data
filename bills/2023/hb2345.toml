@@ -1,0 +1,65 @@
+bill_id = "hb2345"
+chamber = "house"
+outcome = "died"
+palegis_id = "20230HB2345"
+prime_sponsor = "metzgar"
+session_year = "2023"
+status = "Referred to CONSUMER PROTECTION, TECHNOLOGY AND UTILITIES, May 29, 2024 [House]"
+title = "An Act amending Title 66 (Public Utilities) of the Pennsylvania Consolidated Statutes, providing for consumer choice billing; imposing penalties; and making repeals."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2023/hb2345"
+
+[[actions]]
+action = "Referred to"
+body = "CONSUMER PROTECTION, TECHNOLOGY AND UTILITIES"
+chamber = "house"
+date = "2024-05-29"
+full_action = "Referred to CONSUMER PROTECTION, TECHNOLOGY AND UTILITIES, May 29, 2024 [House]"
+pn = "3179"
+seq = 1
+
+[[printers_numbers]]
+pn = "3179"
+seq = 1
+
+[[sponsors]]
+member_id = "metzgar"
+palegis_name = "METZGAR"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "zimmerman"
+palegis_name = "ZIMMERMAN"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "mehaffie"
+palegis_name = "MEHAFFIE"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "kuzma"
+palegis_name = "KUZMA"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "watro"
+palegis_name = "WATRO"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "james"
+palegis_name = "JAMES"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "fritz"
+palegis_name = "FRITZ"
+role = "co"
+seq = 6

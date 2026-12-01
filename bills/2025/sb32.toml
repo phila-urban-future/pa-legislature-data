@@ -1,0 +1,50 @@
+bill_id = "sb32"
+chamber = "senate"
+cosponsorship_memo_title = "10 Year Statute of Limitations of Parking Violations in Cities of the First Class"
+cosponsorship_memo_url = "https://www.palegis.us/senate/co-sponsorship/memo?memoID=43323&document=SB32"
+outcome = "pending"
+palegis_id = "20250SB0032"
+prime_sponsor = "street"
+session_year = "2025"
+status = "Referred to TRANSPORTATION"
+title = "An Act amending Title 75 (Vehicles) of the Pennsylvania Consolidated Statutes, in general provisions relating to operation of vehicles, providing for certain limitations in first class cities."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2025/sb32"
+
+[[actions]]
+action = "Referred to"
+body = "TRANSPORTATION"
+chamber = "senate"
+date = "2025-01-22"
+full_action = "Referred to TRANSPORTATION, Jan. 22, 2025"
+pn = "0012"
+seq = 1
+
+[[printers_numbers]]
+pdf_url = "https://www.palegis.us/legislation/bills/text/PDF/2025/0/SB0032/PN0012"
+pn = "0012"
+seq = 1
+
+[[sponsors]]
+member_id = "street"
+palegis_name = "STREET"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "tartaglione"
+palegis_name = "TARTAGLIONE"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "costa"
+palegis_name = "COSTA"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "haywood"
+palegis_name = "HAYWOOD"
+role = "co"
+seq = 3

@@ -1,0 +1,83 @@
+bill_id = "hb262"
+chamber = "house"
+outcome = "died"
+palegis_id = "20170HB0262"
+prime_sponsor = "diamond"
+session_year = "2017"
+status = "Referred to FINANCE, Feb. 1, 2017 [House]"
+title = "A Joint Resolution proposing an amendment to the Constitution of the Commonwealth of Pennsylvania, prohibiting the taxation of real property."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2017/hb262"
+
+[[actions]]
+action = "Referred to"
+body = "FINANCE"
+chamber = "house"
+date = "2017-02-01"
+full_action = "Referred to FINANCE, Feb. 1, 2017 [House]"
+pn = "0266"
+seq = 1
+
+[[printers_numbers]]
+pn = "0266"
+seq = 1
+
+[[sponsors]]
+member_id = "diamond"
+palegis_name = "DIAMOND"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "barrar"
+palegis_name = "BARRAR"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "helm"
+palegis_name = "HELM"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "kortz"
+palegis_name = "KORTZ"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "metcalfe"
+palegis_name = "METCALFE"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "ortitay"
+palegis_name = "ORTITAY"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "rader"
+palegis_name = "RADER"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "rothman_h87"
+palegis_name = "ROTHMAN"
+role = "co"
+seq = 7
+
+[[sponsors]]
+member_id = "tallman"
+palegis_name = "TALLMAN"
+role = "co"
+seq = 8
+
+[[sponsors]]
+member_id = "gillen"
+palegis_name = "GILLEN"
+role = "co"
+seq = 9

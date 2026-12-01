@@ -1,0 +1,29 @@
+bill_id = "hb2188"
+chamber = "house"
+outcome = "died"
+palegis_id = "20210HB2188"
+prime_sponsor = "cruz"
+session_year = "2021"
+status = "Referred to TRANSPORTATION, Dec. 22, 2021 [House]"
+title = "An Act amending Title 75 (Vehicles) of the Pennsylvania Consolidated Statutes, in rules of the road in general, providing for limitation on use of parking lots and gas stations for turning."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2021/hb2188"
+
+[[actions]]
+action = "Referred to"
+body = "TRANSPORTATION"
+chamber = "house"
+date = "2021-12-22"
+full_action = "Referred to TRANSPORTATION, Dec. 22, 2021 [House]"
+pn = "2554"
+seq = 1
+
+[[printers_numbers]]
+pn = "2554"
+seq = 1
+
+[[sponsors]]
+member_id = "cruz"
+palegis_name = "CRUZ"
+role = "prime"
+seq = 0

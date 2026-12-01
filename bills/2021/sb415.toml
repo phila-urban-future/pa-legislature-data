@@ -1,0 +1,47 @@
+bill_id = "sb415"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20210SB0415"
+prime_sponsor = "gordner"
+session_year = "2021"
+status = "Referred to ENVIRONMENTAL RESOURCES AND ENERGY, March 12, 2021 [Senate]"
+title = "An Act amending the act of November 23, 2010 (P.L.1083, No.108), known as the Covered Device Recycling Act, in preliminary provisions, further providing for definitions; in duties of manufacturers and retailers, further providing for registration and for manufacturer plan and reporting, providing for manufacturer collection and further providing for retailer responsibility; and, in administration, further providing for duties of Department of Environmental Protection."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2021/sb415"
+
+[[actions]]
+action = "Referred to"
+body = "ENVIRONMENTAL RESOURCES AND ENERGY"
+chamber = "senate"
+date = "2021-03-12"
+full_action = "Referred to ENVIRONMENTAL RESOURCES AND ENERGY, March 12, 2021 [Senate]"
+pn = "0412"
+seq = 1
+
+[[printers_numbers]]
+pn = "0412"
+seq = 1
+
+[[sponsors]]
+member_id = "gordner"
+palegis_name = "GORDNER"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "argall"
+palegis_name = "ARGALL"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "tartaglione"
+palegis_name = "TARTAGLIONE"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "stefano"
+palegis_name = "STEFANO"
+role = "co"
+seq = 3

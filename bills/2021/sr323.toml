@@ -1,0 +1,29 @@
+bill_id = "sr323"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20210SR0323"
+prime_sponsor = "ward_judy"
+session_year = "2021"
+status = "Referred to RULES AND EXECUTIVE NOMINATIONS, July 21, 2022 [Senate]"
+title = 'A Resolution recognizing the Pennsylvania Dental Association and the Dental Lifeline Network for their "Donated Dental Services Program."'
+type = "Senate Resolution"
+url = "https://www.palegis.us/legislation/bills/2021/sr323"
+
+[[actions]]
+action = "Referred to"
+body = "RULES AND EXECUTIVE NOMINATIONS"
+chamber = "senate"
+date = "2022-07-21"
+full_action = "Referred to RULES AND EXECUTIVE NOMINATIONS, July 21, 2022 [Senate]"
+pn = "1866"
+seq = 1
+
+[[printers_numbers]]
+pn = "1866"
+seq = 1
+
+[[sponsors]]
+member_id = "ward_judy"
+palegis_name = "J. WARD"
+role = "prime"
+seq = 0

@@ -1,0 +1,65 @@
+bill_id = "hb2422"
+chamber = "house"
+outcome = "died"
+palegis_id = "20230HB2422"
+prime_sponsor = "dunbar"
+session_year = "2023"
+status = "Referred to FINANCE, June 20, 2024 [House]"
+title = "An Act amending the act of March 4, 1971 (P.L.6, No.2), known as the Tax Reform Code of 1971, in corporate net income tax, further providing for definitions."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2023/hb2422"
+
+[[actions]]
+action = "Referred to"
+body = "FINANCE"
+chamber = "house"
+date = "2024-06-20"
+full_action = "Referred to FINANCE, June 20, 2024 [House]"
+pn = "3338"
+seq = 1
+
+[[printers_numbers]]
+pn = "3338"
+seq = 1
+
+[[sponsors]]
+member_id = "dunbar"
+palegis_name = "DUNBAR"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "pisciottano_h38"
+palegis_name = "PISCIOTTANO"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "greiner"
+palegis_name = "GREINER"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "sanchez"
+palegis_name = "SANCHEZ"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "jozwiak"
+palegis_name = "JOZWIAK"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "kuzma"
+palegis_name = "KUZMA"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "gillen"
+palegis_name = "GILLEN"
+role = "co"
+seq = 6

@@ -1,0 +1,71 @@
+bill_id = "hb936"
+chamber = "house"
+outcome = "died"
+palegis_id = "20230HB0936"
+prime_sponsor = "pickett"
+session_year = "2023"
+status = "Referred to HEALTH, April 17, 2023 [House]"
+title = "An Act amending the act of June 13, 1967 (P.L.31, No.21), known as the Human Services Code, in public assistance, providing for payments for burial services; and abrogating a regulation."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2023/hb936"
+
+[[actions]]
+action = "Referred to"
+body = "HEALTH"
+chamber = "house"
+date = "2023-04-17"
+full_action = "Referred to HEALTH, April 17, 2023 [House]"
+pn = "0923"
+seq = 1
+
+[[printers_numbers]]
+pn = "0923"
+seq = 1
+
+[[sponsors]]
+member_id = "pickett"
+palegis_name = "PICKETT"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "burgos"
+palegis_name = "BURGOS"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "ciresi"
+palegis_name = "CIRESI"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "freeman"
+palegis_name = "FREEMAN"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "guenst"
+palegis_name = "GUENST"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "james"
+palegis_name = "JAMES"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "samuelson"
+palegis_name = "SAMUELSON"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "fleming"
+palegis_name = "FLEMING"
+role = "co"
+seq = 7

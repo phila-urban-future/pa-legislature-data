@@ -1,0 +1,47 @@
+bill_id = "hb911"
+chamber = "house"
+outcome = "died"
+palegis_id = "20190HB0911"
+prime_sponsor = "longietti"
+session_year = "2019"
+status = "Referred to TRANSPORTATION, March 20, 2019 [House]"
+title = "An Act amending Title 75 (Vehicles) of the Pennsylvania Consolidated Statutes, in size, weight and load, further providing for restrictions on use of highways and bridges."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2019/hb911"
+
+[[actions]]
+action = "Referred to"
+body = "TRANSPORTATION"
+chamber = "house"
+date = "2019-03-20"
+full_action = "Referred to TRANSPORTATION, March 20, 2019 [House]"
+pn = "1032"
+seq = 1
+
+[[printers_numbers]]
+pn = "1032"
+seq = 1
+
+[[sponsors]]
+member_id = "longietti"
+palegis_name = "LONGIETTI"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "freeman"
+palegis_name = "FREEMAN"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "neilson"
+palegis_name = "NEILSON"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "sainato"
+palegis_name = "SAINATO"
+role = "co"
+seq = 3

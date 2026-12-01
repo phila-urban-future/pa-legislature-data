@@ -1,0 +1,79 @@
+bill_id = "hr216"
+chamber = "house"
+outcome = "passed"
+palegis_id = "20210HR0216"
+prime_sponsor = "kail"
+session_year = "2021"
+status = "(Remarks see House Journal Page 785-798), June 29, 2022 [House]"
+title = "A Resolution establishing, authorizing and empowering the Select Committee on Restoring Law and Order to investigate, review and make findings and recommendations concerning rising rates of crime, law enforcement and the enforcement of crime victim rights."
+type = "House Resolution"
+url = "https://www.palegis.us/legislation/bills/2021/hr216"
+
+[[actions]]
+action = "Referred to"
+body = "JUDICIARY"
+chamber = "house"
+date = "2022-06-27"
+full_action = "Referred to JUDICIARY, June 27, 2022 [House]"
+pn = "3313"
+seq = 1
+
+[[actions]]
+action = "Reported as committed"
+body = "JUDICIARY"
+chamber = "house"
+date = "2022-06-28"
+full_action = "Reported as committed, June 28, 2022 [House]"
+pn = "3313"
+seq = 2
+
+[[actions]]
+action = "Adopted"
+chamber = "house"
+date = "2022-06-29"
+full_action = "Adopted, June 29, 2022 (114-86) [House]"
+pn = "3313"
+seq = 3
+tally = "114-86"
+
+[[actions]]
+action = "(Remarks see House Journal Page"
+chamber = "house"
+date = "2022-06-29"
+full_action = "(Remarks see House Journal Page 785-798), June 29, 2022 [House]"
+pn = "3313"
+seq = 4
+
+[[printers_numbers]]
+pn = "3313"
+seq = 1
+
+[[sponsors]]
+member_id = "kail"
+palegis_name = "KAIL"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "klunk"
+palegis_name = "KLUNK"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "ecker"
+palegis_name = "ECKER"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "o_neal"
+palegis_name = "O'NEAL"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "lawrence"
+palegis_name = "LAWRENCE"
+role = "co"
+seq = 4

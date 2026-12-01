@@ -1,0 +1,78 @@
+bill_id = "hb1907"
+chamber = "house"
+outcome = "died"
+palegis_id = "20230HB1907"
+prime_sponsor = "d_orsie"
+session_year = "2023"
+status = "Laid on the table, March 26, 2024 [House]"
+title = "An Act amending the act of June 22, 1931 (P.L.594, No.203), referred to as the Township State Highway Law, adding a route in York County."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2023/hb1907"
+
+[[actions]]
+action = "Referred to"
+body = "TRANSPORTATION"
+chamber = "house"
+date = "2023-12-11"
+full_action = "Referred to TRANSPORTATION, Dec. 11, 2023 [House]"
+pn = "2407"
+seq = 1
+
+[[actions]]
+action = "Reported as committed"
+body = "TRANSPORTATION"
+chamber = "house"
+date = "2024-03-26"
+full_action = "Reported as committed, March 26, 2024 [House]"
+pn = "2407"
+seq = 2
+
+[[actions]]
+action = "First consideration"
+chamber = "house"
+date = "2024-03-26"
+full_action = "First consideration, March 26, 2024 [House]"
+pn = "2407"
+seq = 3
+
+[[actions]]
+action = "Laid on the table"
+chamber = "house"
+date = "2024-03-26"
+full_action = "Laid on the table, March 26, 2024 [House]"
+pn = "2407"
+seq = 4
+
+[[printers_numbers]]
+pn = "2407"
+seq = 1
+
+[[sponsors]]
+member_id = "d_orsie"
+palegis_name = "D'ORSIE"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "grove"
+palegis_name = "GROVE"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "jones_mike"
+palegis_name = "M. JONES"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "jozwiak"
+palegis_name = "JOZWIAK"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "rowe"
+palegis_name = "ROWE"
+role = "co"
+seq = 4

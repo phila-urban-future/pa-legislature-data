@@ -1,0 +1,47 @@
+bill_id = "hb557"
+chamber = "house"
+outcome = "died"
+palegis_id = "20210HB0557"
+prime_sponsor = "deluca"
+session_year = "2021"
+status = "Referred to FINANCE, Feb. 22, 2021 [House]"
+title = "An Act amending the act of March 4, 1971 (P.L.6, No.2), known as the Tax Reform Code of 1971, in sales and use tax, providing for taxable portion of purchase price."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2021/hb557"
+
+[[actions]]
+action = "Referred to"
+body = "FINANCE"
+chamber = "house"
+date = "2021-02-22"
+full_action = "Referred to FINANCE, Feb. 22, 2021 [House]"
+pn = "0521"
+seq = 1
+
+[[printers_numbers]]
+pn = "0521"
+seq = 1
+
+[[sponsors]]
+member_id = "deluca"
+palegis_name = "DeLUCA"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "mcneill"
+palegis_name = "McNEILL"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "freeman"
+palegis_name = "FREEMAN"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "warren"
+palegis_name = "WARREN"
+role = "co"
+seq = 3

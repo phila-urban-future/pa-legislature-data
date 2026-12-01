@@ -1,0 +1,112 @@
+bill_id = "hb2590"
+chamber = "house"
+outcome = "died"
+palegis_id = "20170HB2590"
+prime_sponsor = "kampf"
+session_year = "2017"
+status = "Laid on the table, Sept. 24, 2018 [House]"
+title = "An Act establishing the Stucco Remediation Assistance Fund; establishing the Eligible Homeowner Grant Program; establishing the Low-Interest Loan Program; and making an appropriation."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2017/hb2590"
+
+[[actions]]
+action = "Referred to"
+body = "COMMERCE"
+chamber = "house"
+date = "2018-08-07"
+full_action = "Referred to COMMERCE, Aug. 7, 2018 [House]"
+pn = "3902"
+seq = 1
+
+[[actions]]
+action = "Reported as amended"
+body = "COMMERCE"
+chamber = "house"
+date = "2018-09-24"
+full_action = "Reported as amended, Sept. 24, 2018 [House]"
+pn = "4046"
+seq = 2
+
+[[actions]]
+action = "First consideration"
+chamber = "house"
+date = "2018-09-24"
+full_action = "First consideration, Sept. 24, 2018 [House]"
+pn = "4046"
+seq = 3
+
+[[actions]]
+action = "Laid on the table"
+chamber = "house"
+date = "2018-09-24"
+full_action = "Laid on the table, Sept. 24, 2018 [House]"
+pn = "4046"
+seq = 4
+
+[[printers_numbers]]
+pn = "4046"
+seq = 1
+
+[[printers_numbers]]
+pn = "3902"
+seq = 2
+
+[[sponsors]]
+member_id = "kampf"
+palegis_name = "KAMPF"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "barrar"
+palegis_name = "BARRAR"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "godshall"
+palegis_name = "GODSHALL"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "o_neill"
+palegis_name = "B. O'NEILL"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "roe"
+palegis_name = "ROE"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "stephens"
+palegis_name = "STEPHENS"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "quinn_h168"
+palegis_name = "C. QUINN"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "quinn"
+palegis_name = "M. QUINN"
+role = "co"
+seq = 7
+
+[[sponsors]]
+member_id = "watson"
+palegis_name = "WATSON"
+role = "co"
+seq = 8
+
+[[sponsors]]
+member_id = "cox"
+palegis_name = "COX"
+role = "co"
+seq = 9

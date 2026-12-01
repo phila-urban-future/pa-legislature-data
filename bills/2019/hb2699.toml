@@ -1,0 +1,53 @@
+bill_id = "hb2699"
+chamber = "house"
+outcome = "died"
+palegis_id = "20190HB2699"
+prime_sponsor = "schroeder"
+session_year = "2019"
+status = "Referred to TRANSPORTATION, July 20, 2020 [House]"
+title = "An Act amending Title 75 (Vehicles) of the Pennsylvania Consolidated Statutes, in general provisions, further providing for definitions; and, in highly automated vehicles, further providing for Highly Automated Vehicle Advisory Committee and providing for personal delivery devices."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2019/hb2699"
+
+[[actions]]
+action = "Referred to"
+body = "TRANSPORTATION"
+chamber = "house"
+date = "2020-07-20"
+full_action = "Referred to TRANSPORTATION, July 20, 2020 [House]"
+pn = "4150"
+seq = 1
+
+[[printers_numbers]]
+pn = "4150"
+seq = 1
+
+[[sponsors]]
+member_id = "schroeder"
+palegis_name = "SCHROEDER"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "mihalek"
+palegis_name = "MIHALEK"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "rozzi"
+palegis_name = "ROZZI"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "tomlinson"
+palegis_name = "TOMLINSON"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "topper"
+palegis_name = "TOPPER"
+role = "co"
+seq = 4

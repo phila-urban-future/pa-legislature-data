@@ -1,0 +1,71 @@
+bill_id = "hb2241"
+chamber = "house"
+outcome = "died"
+palegis_id = "20210HB2241"
+prime_sponsor = "neilson"
+session_year = "2021"
+status = "Referred to GAME AND FISHERIES, Jan. 11, 2022 [House]"
+title = "An Act amending Title 34 (Game) of the Pennsylvania Consolidated Statutes, in Pennsylvania Game Commission, further providing for organization of commission and for meetings of commission."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2021/hb2241"
+
+[[actions]]
+action = "Referred to"
+body = "GAME AND FISHERIES"
+chamber = "house"
+date = "2022-01-11"
+full_action = "Referred to GAME AND FISHERIES, Jan. 11, 2022 [House]"
+pn = "2596"
+seq = 1
+
+[[printers_numbers]]
+pn = "2596"
+seq = 1
+
+[[sponsors]]
+member_id = "neilson"
+palegis_name = "NEILSON"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "delloso"
+palegis_name = "DELLOSO"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "nelson_napoleon"
+palegis_name = "N. NELSON"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "guenst"
+palegis_name = "GUENST"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "malagari"
+palegis_name = "MALAGARI"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "mcneill"
+palegis_name = "McNEILL"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "jozwiak"
+palegis_name = "JOZWIAK"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "warren"
+palegis_name = "WARREN"
+role = "co"
+seq = 7

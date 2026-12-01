@@ -1,0 +1,44 @@
+bill_id = "sb1023"
+chamber = "senate"
+cosponsorship_memo_title = "Baiting Deer for Individuals with Extreme Physical Disabilities"
+cosponsorship_memo_url = "https://www.palegis.us/senate/co-sponsorship/memo?memoID=46595&document=SB1023"
+outcome = "pending"
+palegis_id = "20250SB1023"
+prime_sponsor = "laughlin"
+session_year = "2025"
+status = "Referred to GAME AND FISHERIES"
+title = "An Act amending Title 34 (Game) of the Pennsylvania Consolidated Statutes, in game or wildlife protection, further providing for unlawful activities; in hunting and furtaking, further providing for unlawful devices and methods; and, in special licenses and permits, further providing for disabled person permits."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2025/sb1023"
+
+[[actions]]
+action = "Referred to"
+body = "GAME AND FISHERIES"
+chamber = "senate"
+date = "2025-10-03"
+full_action = "Referred to GAME AND FISHERIES, Oct. 3, 2025"
+pn = "1188"
+seq = 1
+
+[[printers_numbers]]
+pdf_url = "https://www.palegis.us/legislation/bills/text/PDF/2025/0/SB1023/PN1188"
+pn = "1188"
+seq = 1
+
+[[sponsors]]
+member_id = "laughlin"
+palegis_name = "LAUGHLIN"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "tartaglione"
+palegis_name = "TARTAGLIONE"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "stefano"
+palegis_name = "STEFANO"
+role = "co"
+seq = 2

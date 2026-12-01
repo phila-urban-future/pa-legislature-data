@@ -1,0 +1,35 @@
+bill_id = "hr638"
+chamber = "house"
+outcome = "died"
+palegis_id = "20190HR0638"
+prime_sponsor = "cruz"
+session_year = "2019"
+status = "Referred to LIQUOR CONTROL, Dec. 16, 2019 [House]"
+title = "A Resolution urging municipalities throughout this Commonwealth to enact ordinances prohibiting the sale of alcohol on Election Day."
+type = "House Resolution"
+url = "https://www.palegis.us/legislation/bills/2019/hr638"
+
+[[actions]]
+action = "Referred to"
+body = "LIQUOR CONTROL"
+chamber = "house"
+date = "2019-12-16"
+full_action = "Referred to LIQUOR CONTROL, Dec. 16, 2019 [House]"
+pn = "3020"
+seq = 1
+
+[[printers_numbers]]
+pn = "3020"
+seq = 1
+
+[[sponsors]]
+member_id = "cruz"
+palegis_name = "CRUZ"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "youngblood"
+palegis_name = "YOUNGBLOOD"
+role = "co"
+seq = 1

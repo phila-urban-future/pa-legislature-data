@@ -1,0 +1,65 @@
+bill_id = "hb1288"
+chamber = "house"
+outcome = "died"
+palegis_id = "20230HB1288"
+prime_sponsor = "grove"
+session_year = "2023"
+status = "Referred to HUMAN SERVICES, June 1, 2023 [House]"
+title = "An Act amending the act of April 9, 1929 (P.L.343, No.176), known as The Fiscal Code, in emergency COVID-19 response, providing for Federal maintenance of effort restrictions and for ending maintenance of effort restrictions related to COVID-19 public health emergency."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2023/hb1288"
+
+[[actions]]
+action = "Referred to"
+body = "HUMAN SERVICES"
+chamber = "house"
+date = "2023-06-01"
+full_action = "Referred to HUMAN SERVICES, June 1, 2023 [House]"
+pn = "1406"
+seq = 1
+
+[[printers_numbers]]
+pn = "1406"
+seq = 1
+
+[[sponsors]]
+member_id = "grove"
+palegis_name = "GROVE"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "hamm"
+palegis_name = "HAMM"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "kauffman"
+palegis_name = "KAUFFMAN"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "james"
+palegis_name = "JAMES"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "flick"
+palegis_name = "FLICK"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "rowe"
+palegis_name = "ROWE"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "keefer_h92"
+palegis_name = "KEEFER"
+role = "co"
+seq = 6

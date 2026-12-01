@@ -1,0 +1,53 @@
+bill_id = "sr398"
+chamber = "senate"
+outcome = "passed"
+palegis_id = "20150SR0398"
+prime_sponsor = "browne"
+session_year = "2015"
+status = "Adopted, June 28, 2016 (50-0) [Senate]"
+title = "A Resolution adopting a temporary rule of the Senate relating solely to amendments to the General Appropriation Bill and other appropriation bills for the fiscal year beginning July 1, 2016, including any amendments offered to or for supplemental appropriations for prior fiscal years."
+type = "Senate Resolution"
+url = "https://www.palegis.us/legislation/bills/2015/sr398"
+
+[[actions]]
+action = "Referred to"
+body = "RULES AND EXECUTIVE NOMINATIONS"
+chamber = "senate"
+date = "2016-06-23"
+full_action = "Referred to RULES AND EXECUTIVE NOMINATIONS, June 23, 2016 [Senate]"
+pn = "1972"
+seq = 1
+
+[[actions]]
+action = "Reported as committed"
+body = "RULES AND EXECUTIVE NOMINATIONS"
+chamber = "senate"
+date = "2016-06-27"
+full_action = "Reported as committed, June 27, 2016 [Senate]"
+pn = "1972"
+seq = 2
+
+[[actions]]
+action = "Adopted"
+chamber = "senate"
+date = "2016-06-28"
+full_action = "Adopted, June 28, 2016 (50-0) [Senate]"
+pn = "1972"
+seq = 3
+tally = "50-0"
+
+[[printers_numbers]]
+pn = "1972"
+seq = 1
+
+[[sponsors]]
+member_id = "browne"
+palegis_name = "BROWNE"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "corman"
+palegis_name = "CORMAN"
+role = "co"
+seq = 1

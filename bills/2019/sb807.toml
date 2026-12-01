@@ -1,0 +1,35 @@
+bill_id = "sb807"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20190SB0807"
+prime_sponsor = "leach"
+session_year = "2019"
+status = "Referred to BANKING AND INSURANCE, Aug. 7, 2019 [Senate]"
+title = "An Act amending the act of November 29, 2006 (P.L.1463, No.163), known as the Credit Reporting Agency Act, further providing for security freeze."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2019/sb807"
+
+[[actions]]
+action = "Referred to"
+body = "BANKING AND INSURANCE"
+chamber = "senate"
+date = "2019-08-07"
+full_action = "Referred to BANKING AND INSURANCE, Aug. 7, 2019 [Senate]"
+pn = "1114"
+seq = 1
+
+[[printers_numbers]]
+pn = "1114"
+seq = 1
+
+[[sponsors]]
+member_id = "leach"
+palegis_name = "LEACH"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "yudichak"
+palegis_name = "YUDICHAK"
+role = "co"
+seq = 1

@@ -1,0 +1,71 @@
+bill_id = "hb1013"
+chamber = "house"
+outcome = "died"
+palegis_id = "20150HB1013"
+prime_sponsor = "murt"
+session_year = "2015"
+status = "Referred to GAMING OVERSIGHT, April 20, 2015 [House]"
+title = "An Act amending Titles 4 (Amusements) and 18 (Crimes and Offenses) of the Pennsylvania Consolidated Statutes, in Pennsylvania Gaming Control Board, further providing for general and specific powers and, in riot, disorderly conduct and related offenses, further providing for gambling devices, gambling, etc."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2015/hb1013"
+
+[[actions]]
+action = "Referred to"
+body = "GAMING OVERSIGHT"
+chamber = "house"
+date = "2015-04-20"
+full_action = "Referred to GAMING OVERSIGHT, April 20, 2015 [House]"
+pn = "1294"
+seq = 1
+
+[[printers_numbers]]
+pn = "1294"
+seq = 1
+
+[[sponsors]]
+member_id = "murt"
+palegis_name = "MURT"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "baker_h68"
+palegis_name = "BAKER"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "day"
+palegis_name = "DAY"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "kauffman"
+palegis_name = "KAUFFMAN"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "lawrence"
+palegis_name = "LAWRENCE"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "mccarter"
+palegis_name = "McCARTER"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "tallman"
+palegis_name = "TALLMAN"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "zimmerman"
+palegis_name = "ZIMMERMAN"
+role = "co"
+seq = 7

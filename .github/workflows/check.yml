@@ -21,5 +21,7 @@ jobs:
           python-version: "3.12"
       - name: Records are valid and canonical
         run: scripts/check.sh "$RUNNER_TEMP/check"
-      - name: Taxonomy rules and bill_areas.csv
-        run: python -m unittest discover -s tests
+      - name: Unit tests
+        run: |
+          pip install -r requirements.txt
+          python -m unittest discover -s tests

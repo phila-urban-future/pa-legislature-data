@@ -1,0 +1,35 @@
+bill_id = "sb645"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20190SB0645"
+prime_sponsor = "brewster"
+session_year = "2019"
+status = "Referred to STATE GOVERNMENT, May 13, 2019 [Senate]"
+title = "An Act prohibiting the lease or conveyance of motor vehicles by the General Assembly."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2019/sb645"
+
+[[actions]]
+action = "Referred to"
+body = "STATE GOVERNMENT"
+chamber = "senate"
+date = "2019-05-13"
+full_action = "Referred to STATE GOVERNMENT, May 13, 2019 [Senate]"
+pn = "0786"
+seq = 1
+
+[[printers_numbers]]
+pn = "0786"
+seq = 1
+
+[[sponsors]]
+member_id = "brewster"
+palegis_name = "BREWSTER"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "folmer"
+palegis_name = "FOLMER"
+role = "co"
+seq = 1

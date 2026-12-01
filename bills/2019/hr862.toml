@@ -1,0 +1,35 @@
+bill_id = "hr862"
+chamber = "house"
+outcome = "died"
+palegis_id = "20190HR0862"
+prime_sponsor = "kauffman"
+session_year = "2019"
+status = "Referred to RULES, May 4, 2020 [House]"
+title = "A Resolution adopting a temporary Rule of the House of Representatives relating to powers and duties of standing committees to issues subpoenas."
+type = "House Resolution"
+url = "https://www.palegis.us/legislation/bills/2019/hr862"
+
+[[actions]]
+action = "Referred to"
+body = "RULES"
+chamber = "house"
+date = "2020-05-04"
+full_action = "Referred to RULES, May 4, 2020 [House]"
+pn = "3711"
+seq = 1
+
+[[printers_numbers]]
+pn = "3711"
+seq = 1
+
+[[sponsors]]
+member_id = "kauffman"
+palegis_name = "KAUFFMAN"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "gaydos"
+palegis_name = "GAYDOS"
+role = "co"
+seq = 1

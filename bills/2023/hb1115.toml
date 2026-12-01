@@ -1,0 +1,77 @@
+bill_id = "hb1115"
+chamber = "house"
+outcome = "died"
+palegis_id = "20230HB1115"
+prime_sponsor = "shusterman"
+session_year = "2023"
+status = "Referred to STATE GOVERNMENT, May 5, 2023 [House]"
+title = "An Act amending Title 65 (Public Officers) of the Pennsylvania Consolidated Statutes, in lobbying disclosure, further providing for definitions, for reporting and for penalties."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2023/hb1115"
+
+[[actions]]
+action = "Referred to"
+body = "STATE GOVERNMENT"
+chamber = "house"
+date = "2023-05-05"
+full_action = "Referred to STATE GOVERNMENT, May 5, 2023 [House]"
+pn = "1170"
+seq = 1
+
+[[printers_numbers]]
+pn = "1170"
+seq = 1
+
+[[sponsors]]
+member_id = "shusterman"
+palegis_name = "SHUSTERMAN"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "ciresi"
+palegis_name = "CIRESI"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "sanchez"
+palegis_name = "SANCHEZ"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "williams_dan"
+palegis_name = "D. WILLIAMS"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "conklin"
+palegis_name = "CONKLIN"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "borowski"
+palegis_name = "BOROWSKI"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "frankel"
+palegis_name = "FRANKEL"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "khan"
+palegis_name = "KHAN"
+role = "co"
+seq = 7
+
+[[sponsors]]
+member_id = "green"
+palegis_name = "GREEN"
+role = "co"
+seq = 8

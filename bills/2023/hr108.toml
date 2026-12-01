@@ -1,0 +1,149 @@
+bill_id = "hr108"
+chamber = "house"
+outcome = "passed"
+palegis_id = "20230HR0108"
+prime_sponsor = "sappey"
+session_year = "2023"
+status = "Adopted, May 24, 2023 201-0 [House]"
+title = 'A Resolution recognizing the days of May 12 through 21, 2023, as "Go Public Gardens Days" in Pennsylvania.'
+type = "House Resolution"
+url = "https://www.palegis.us/legislation/bills/2023/hr108"
+
+[[actions]]
+action = "Referred to"
+body = "TOURISM AND ECONOMIC AND RECREATIONAL DEVELOPMENT"
+chamber = "house"
+date = "2023-05-17"
+full_action = "Referred to TOURISM AND ECONOMIC AND RECREATIONAL DEVELOPMENT, May 17, 2023 [House]"
+pn = "1214"
+seq = 1
+
+[[actions]]
+action = "Reported as committed"
+body = "TOURISM AND ECONOMIC AND RECREATIONAL DEVELOPMENT"
+chamber = "house"
+date = "2023-05-23"
+full_action = "Reported as committed, May 23, 2023 [House]"
+pn = "1214"
+seq = 2
+
+[[actions]]
+action = "Adopted"
+chamber = "house"
+date = "2023-05-24"
+full_action = "Adopted, May 24, 2023 201-0 [House]"
+pn = "1214"
+seq = 3
+tally = "201-0"
+
+[[printers_numbers]]
+pn = "1214"
+seq = 1
+
+[[sponsors]]
+member_id = "sappey"
+palegis_name = "SAPPEY"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "hill_evans"
+palegis_name = "HILL-EVANS"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "khan"
+palegis_name = "KHAN"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "madden"
+palegis_name = "MADDEN"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "davis"
+palegis_name = "T. DAVIS"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "haddock"
+palegis_name = "HADDOCK"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "sanchez"
+palegis_name = "SANCHEZ"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "ciresi"
+palegis_name = "CIRESI"
+role = "co"
+seq = 7
+
+[[sponsors]]
+member_id = "howard"
+palegis_name = "HOWARD"
+role = "co"
+seq = 8
+
+[[sponsors]]
+member_id = "cerrato"
+palegis_name = "CERRATO"
+role = "co"
+seq = 9
+
+[[sponsors]]
+member_id = "fleming"
+palegis_name = "FLEMING"
+role = "co"
+seq = 10
+
+[[sponsors]]
+member_id = "struzzi"
+palegis_name = "STRUZZI"
+role = "co"
+seq = 11
+
+[[sponsors]]
+member_id = "gaydos"
+palegis_name = "GAYDOS"
+role = "co"
+seq = 12
+
+[[sponsors]]
+member_id = "mehaffie"
+palegis_name = "MEHAFFIE"
+role = "co"
+seq = 13
+
+[[sponsors]]
+member_id = "o_mara"
+palegis_name = "O'MARA"
+role = "co"
+seq = 14
+
+[[sponsors]]
+member_id = "innamorato"
+palegis_name = "INNAMORATO"
+role = "co"
+seq = 15
+
+[[sponsors]]
+member_id = "green"
+palegis_name = "GREEN"
+role = "co"
+seq = 16
+
+[[sponsors]]
+member_id = "frankel"
+palegis_name = "FRANKEL"
+role = "co"
+seq = 17

@@ -1,0 +1,58 @@
+bill_id = "hr359"
+chamber = "house"
+outcome = "passed"
+palegis_id = "20250HR0359"
+prime_sponsor = "brennan"
+session_year = "2025"
+status = "(Remarks see House Journal Page 1493-1494)"
+title = "A Resolution expressing condolences on the death of the Honorable Edward J. Lucyk of Barnesville, Schuylkill County, former 11-term Member from the 123rd District of the House of Representatives."
+type = "House Resolution"
+url = "https://www.palegis.us/legislation/bills/2025/hr359"
+
+[[actions]]
+action = "INTRODUCED AS NONCONTROVERSIAL RESOLUTION UNDER RULE 35"
+chamber = "house"
+date = "2026-02-19"
+full_action = "INTRODUCED AS NONCONTROVERSIAL RESOLUTION UNDER RULE 35, Oct. 27, 2025"
+pn = "2528"
+seq = 1
+
+[[actions]]
+action = "Adopted"
+chamber = "house"
+date = "2025-10-28"
+full_action = "Adopted, Oct. 28, 2025 (203-0)"
+pn = "2528"
+seq = 2
+tally = "203-0"
+
+[[actions]]
+action = "(Remarks see House Journal Page"
+chamber = "house"
+date = "2026-06-05"
+full_action = "(Remarks see House Journal Page 1493-1494), Oct. 28, 2025"
+pn = "2528"
+seq = 3
+
+[[printers_numbers]]
+pdf_url = "https://www.palegis.us/legislation/bills/text/PDF/2025/0/HR0359/PN2528"
+pn = "2528"
+seq = 1
+
+[[sponsors]]
+member_id = "brennan"
+palegis_name = "BRENNAN"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "barton"
+palegis_name = "BARTON"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "twardzik"
+palegis_name = "TWARDZIK"
+role = "co"
+seq = 2

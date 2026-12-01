@@ -1,0 +1,28 @@
+bill_id = "sr4"
+chamber = "senate"
+outcome = "passed"
+palegis_id = "20230SR0004"
+prime_sponsor = "martin"
+session_year = "2023"
+status = "Introduced and adopted, Jan. 3, 2023 [Senate]"
+title = "A Concurrent Resolution providing for committees for inauguration of the Governor-elect."
+type = "Senate Resolution"
+url = "https://www.palegis.us/legislation/bills/2023/sr4"
+
+[[actions]]
+action = "Introduced and adopted"
+chamber = "senate"
+date = "2023-01-03"
+full_action = "Introduced and adopted, Jan. 3, 2023 [Senate]"
+pn = "0004"
+seq = 1
+
+[[printers_numbers]]
+pn = "0004"
+seq = 1
+
+[[sponsors]]
+member_id = "martin"
+palegis_name = "MARTIN"
+role = "prime"
+seq = 0

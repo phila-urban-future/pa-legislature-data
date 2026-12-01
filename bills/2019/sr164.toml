@@ -1,0 +1,42 @@
+bill_id = "sr164"
+chamber = "senate"
+outcome = "passed"
+palegis_id = "20190SR0164"
+prime_sponsor = "pittman"
+session_year = "2019"
+status = "(Remarks see Senate Journal Page 603-604), June 12, 2019 [Senate]"
+title = "A Resolution honoring the life and achievements of Brian Henry Swatt and expressing condolences on his passing."
+type = "Senate Resolution"
+url = "https://www.palegis.us/legislation/bills/2019/sr164"
+
+[[actions]]
+action = "Introduced and adopted"
+chamber = "senate"
+date = "2019-06-12"
+full_action = "Introduced and adopted, June 12, 2019 [Senate]"
+pn = "0966"
+seq = 1
+
+[[actions]]
+action = "(Remarks see Senate Journal Page"
+chamber = "senate"
+date = "2019-06-12"
+full_action = "(Remarks see Senate Journal Page 603-604), June 12, 2019 [Senate]"
+pn = "0966"
+seq = 2
+
+[[printers_numbers]]
+pn = "0966"
+seq = 1
+
+[[sponsors]]
+member_id = "pittman"
+palegis_name = "PITTMAN"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "blake"
+palegis_name = "BLAKE"
+role = "co"
+seq = 1

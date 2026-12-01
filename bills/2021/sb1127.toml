@@ -1,0 +1,91 @@
+bill_id = "sb1127"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20210SB1127"
+prime_sponsor = "yaw"
+session_year = "2021"
+status = "Re-referred to APPROPRIATIONS, June 28, 2022 [Senate]"
+title = "A Joint Resolution proposing an amendment to the Constitution of the Commonwealth of Pennsylvania, further providing for judicial administration."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2021/sb1127"
+
+[[actions]]
+action = "Referred to"
+body = "STATE GOVERNMENT"
+chamber = "senate"
+date = "2022-03-17"
+full_action = "Referred to STATE GOVERNMENT, March 17, 2022 [Senate]"
+pn = "1491"
+seq = 1
+
+[[actions]]
+action = "Reported as amended"
+body = "STATE GOVERNMENT"
+chamber = "senate"
+date = "2022-05-25"
+full_action = "Reported as amended, May 25, 2022 [Senate]"
+pn = "1684"
+seq = 2
+
+[[actions]]
+action = "First consideration"
+chamber = "senate"
+date = "2022-05-25"
+full_action = "First consideration, May 25, 2022 [Senate]"
+pn = "1684"
+seq = 3
+
+[[actions]]
+action = "Second consideration"
+chamber = "senate"
+date = "2022-06-28"
+full_action = "Second consideration, June 28, 2022 [Senate]"
+pn = "1684"
+seq = 4
+
+[[actions]]
+action = "Re-referred to"
+body = "APPROPRIATIONS"
+chamber = "senate"
+date = "2022-06-28"
+full_action = "Re-referred to APPROPRIATIONS, June 28, 2022 [Senate]"
+pn = "1684"
+seq = 5
+
+[[printers_numbers]]
+pn = "1684"
+seq = 1
+
+[[printers_numbers]]
+pn = "1491"
+seq = 2
+
+[[sponsors]]
+member_id = "yaw"
+palegis_name = "YAW"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "argall"
+palegis_name = "ARGALL"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "ward_judy"
+palegis_name = "J. WARD"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "stefano"
+palegis_name = "STEFANO"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "mastriano"
+palegis_name = "MASTRIANO"
+role = "co"
+seq = 4

@@ -1,0 +1,59 @@
+bill_id = "hb1069"
+chamber = "house"
+outcome = "died"
+palegis_id = "20150HB1069"
+prime_sponsor = "brown_h189"
+session_year = "2015"
+status = "Referred to COMMERCE, April 27, 2015 [House]"
+title = "An Act amending the act of April 9, 1929 (P.L.177, No.175), known as The Administrative Code of 1929, in powers and duties in general, further providing for departmental reports."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2015/hb1069"
+
+[[actions]]
+action = "Referred to"
+body = "COMMERCE"
+chamber = "house"
+date = "2015-04-27"
+full_action = "Referred to COMMERCE, April 27, 2015 [House]"
+pn = "1380"
+seq = 1
+
+[[printers_numbers]]
+pn = "1380"
+seq = 1
+
+[[sponsors]]
+member_id = "brown_h189"
+palegis_name = "R. BROWN"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "costa_h21"
+palegis_name = "D. COSTA"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "heffley"
+palegis_name = "HEFFLEY"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "masser"
+palegis_name = "MASSER"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "murt"
+palegis_name = "MURT"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "topper"
+palegis_name = "TOPPER"
+role = "co"
+seq = 5

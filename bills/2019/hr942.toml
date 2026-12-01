@@ -1,0 +1,53 @@
+bill_id = "hr942"
+chamber = "house"
+outcome = "died"
+palegis_id = "20190HR0942"
+prime_sponsor = "murt"
+session_year = "2019"
+status = "Referred to HEALTH, July 14, 2020 [House]"
+title = "A Resolution directing the Legislative Budget and Finance Committee to conduct a study of the availability and accessibility of obstetrical services in this Commonwealth."
+type = "House Resolution"
+url = "https://www.palegis.us/legislation/bills/2019/hr942"
+
+[[actions]]
+action = "Referred to"
+body = "HEALTH"
+chamber = "house"
+date = "2020-07-14"
+full_action = "Referred to HEALTH, July 14, 2020 [House]"
+pn = "4138"
+seq = 1
+
+[[printers_numbers]]
+pn = "4138"
+seq = 1
+
+[[sponsors]]
+member_id = "murt"
+palegis_name = "MURT"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "schlossberg"
+palegis_name = "SCHLOSSBERG"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "readshaw"
+palegis_name = "READSHAW"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "burns"
+palegis_name = "BURNS"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "youngblood"
+palegis_name = "YOUNGBLOOD"
+role = "co"
+seq = 4

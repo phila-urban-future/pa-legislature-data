@@ -1,0 +1,121 @@
+bill_id = "hr918"
+chamber = "house"
+outcome = "passed"
+palegis_id = "20190HR0918"
+prime_sponsor = "hennessey"
+session_year = "2019"
+status = "(Remarks see House Journal Page 1059-1060), July 8, 2020 [House]"
+title = 'A Resolution requesting the United States Department of Transportation relinquish to the Commonwealth of Pennsylvania the ownership of the Philadelphia to Harrisburg railroad line, the former Pennsylvania Railroad Main Line now known as the "Harrisburg Line," currently utilized by the National Railroad Passenger Corporation (Amtrak) and the Southeastern Pennsylvania Transportation Authority (SEPTA) for passenger rail operations.'
+type = "House Resolution"
+url = "https://www.palegis.us/legislation/bills/2019/hr918"
+
+[[actions]]
+action = "Referred to"
+body = "TRANSPORTATION"
+chamber = "house"
+date = "2020-06-23"
+full_action = "Referred to TRANSPORTATION, June 23, 2020 [House]"
+pn = "4002"
+seq = 1
+
+[[actions]]
+action = "Reported as committed"
+body = "TRANSPORTATION"
+chamber = "house"
+date = "2020-06-24"
+full_action = "Reported as committed, June 24, 2020 [House]"
+pn = "4002"
+seq = 2
+
+[[actions]]
+action = "Adopted"
+chamber = "house"
+date = "2020-07-08"
+full_action = "Adopted, July 8, 2020 (201-0) [House]"
+pn = "4002"
+seq = 3
+tally = "201-0"
+
+[[actions]]
+action = "(Remarks see House Journal Page"
+chamber = "house"
+date = "2020-07-08"
+full_action = "(Remarks see House Journal Page 1059-1060), July 8, 2020 [House]"
+pn = "4002"
+seq = 4
+
+[[printers_numbers]]
+pn = "4002"
+seq = 1
+
+[[sponsors]]
+member_id = "hennessey"
+palegis_name = "HENNESSEY"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "lawrence"
+palegis_name = "LAWRENCE"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "schmitt"
+palegis_name = "SCHMITT"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "stephens"
+palegis_name = "STEPHENS"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "jones_mike"
+palegis_name = "JONES"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "mentzer"
+palegis_name = "MENTZER"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "pyle"
+palegis_name = "PYLE"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "ciresi"
+palegis_name = "CIRESI"
+role = "co"
+seq = 7
+
+[[sponsors]]
+member_id = "kortz"
+palegis_name = "KORTZ"
+role = "co"
+seq = 8
+
+[[sponsors]]
+member_id = "delloso"
+palegis_name = "DELLOSO"
+role = "co"
+seq = 9
+
+[[sponsors]]
+member_id = "jozwiak"
+palegis_name = "JOZWIAK"
+role = "co"
+seq = 10
+
+[[sponsors]]
+member_id = "neilson"
+palegis_name = "NEILSON"
+role = "co"
+seq = 11

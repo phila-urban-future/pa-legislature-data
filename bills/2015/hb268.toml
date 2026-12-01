@@ -1,0 +1,65 @@
+bill_id = "hb268"
+chamber = "house"
+outcome = "died"
+palegis_id = "20150HB0268"
+prime_sponsor = "lawrence"
+session_year = "2015"
+status = "Referred to EDUCATION, Feb. 4, 2015 [House]"
+title = "An Act amending the act of March 10, 1949 (P.L.30, No.14), known as the Public School Code of 1949, in high schools, further providing for high school certificates."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2015/hb268"
+
+[[actions]]
+action = "Referred to"
+body = "EDUCATION"
+chamber = "house"
+date = "2015-02-04"
+full_action = "Referred to EDUCATION, Feb. 4, 2015 [House]"
+pn = "0334"
+seq = 1
+
+[[printers_numbers]]
+pn = "0334"
+seq = 1
+
+[[sponsors]]
+member_id = "lawrence"
+palegis_name = "LAWRENCE"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "barrar"
+palegis_name = "BARRAR"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "brown_h190"
+palegis_name = "V. BROWN"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "cohen"
+palegis_name = "COHEN"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "kauffman"
+palegis_name = "KAUFFMAN"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "tallman"
+palegis_name = "TALLMAN"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "truitt"
+palegis_name = "TRUITT"
+role = "co"
+seq = 6

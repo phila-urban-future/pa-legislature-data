@@ -1,0 +1,77 @@
+bill_id = "hb1327"
+chamber = "house"
+outcome = "died"
+palegis_id = "20170HB1327"
+prime_sponsor = "hanna"
+session_year = "2017"
+status = "Referred to TRANSPORTATION, May 2, 2017 [House]"
+title = "An Act amending Title 75 (Vehicles) of the Pennsylvania Consolidated Statutes, in rules of the road in general, further providing for vehicles required to stop at railroad crossings."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2017/hb1327"
+
+[[actions]]
+action = "Referred to"
+body = "TRANSPORTATION"
+chamber = "house"
+date = "2017-05-02"
+full_action = "Referred to TRANSPORTATION, May 2, 2017 [House]"
+pn = "1630"
+seq = 1
+
+[[printers_numbers]]
+pn = "1630"
+seq = 1
+
+[[sponsors]]
+member_id = "hanna"
+palegis_name = "HANNA"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "millard"
+palegis_name = "MILLARD"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "brown_h190"
+palegis_name = "V. BROWN"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "davidson_h164"
+palegis_name = "DAVIDSON"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "kinsey"
+palegis_name = "KINSEY"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "driscoll"
+palegis_name = "DRISCOLL"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "kirkland"
+palegis_name = "KIRKLAND"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "roebuck"
+palegis_name = "ROEBUCK"
+role = "co"
+seq = 7
+
+[[sponsors]]
+member_id = "warren"
+palegis_name = "WARREN"
+role = "co"
+seq = 8

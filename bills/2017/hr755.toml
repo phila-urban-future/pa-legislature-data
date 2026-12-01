@@ -1,0 +1,37 @@
+bill_id = "hr755"
+chamber = "house"
+outcome = "passed"
+palegis_id = "20170HR0755"
+prime_sponsor = "benninghoff"
+session_year = "2017"
+status = "Adopted, April 10, 2018 (196-0) [House]"
+title = 'A Resolution designating the month of April 2018 as "Professional Counselor Awareness Month" in Pennsylvania.'
+type = "House Resolution"
+url = "https://www.palegis.us/legislation/bills/2017/hr755"
+
+[[actions]]
+action = "INTRODUCED AS NONCONTROVERSIAL RESOLUTION UNDER RULE 35"
+chamber = "house"
+date = "2018-03-13"
+full_action = "INTRODUCED AS NONCONTROVERSIAL RESOLUTION UNDER RULE 35, March 13, 2018 [House]"
+pn = "3135"
+seq = 1
+
+[[actions]]
+action = "Adopted"
+chamber = "house"
+date = "2018-04-10"
+full_action = "Adopted, April 10, 2018 (196-0) [House]"
+pn = "3135"
+seq = 2
+tally = "196-0"
+
+[[printers_numbers]]
+pn = "3135"
+seq = 1
+
+[[sponsors]]
+member_id = "benninghoff"
+palegis_name = "BENNINGHOFF"
+role = "prime"
+seq = 0

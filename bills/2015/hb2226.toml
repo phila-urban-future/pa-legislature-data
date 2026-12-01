@@ -1,0 +1,53 @@
+bill_id = "hb2226"
+chamber = "house"
+outcome = "died"
+palegis_id = "20150HB2226"
+prime_sponsor = "harris_jordan"
+session_year = "2015"
+status = "Referred to LIQUOR CONTROL, June 28, 2016 [House]"
+title = "An Act amending the act of April 9, 1929 (P.L.177, No.175), known as The Administrative Code of 1929, in Commonwealth agency fees, further providing for Liquor Control Board."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2015/hb2226"
+
+[[actions]]
+action = "Referred to"
+body = "LIQUOR CONTROL"
+chamber = "house"
+date = "2016-06-28"
+full_action = "Referred to LIQUOR CONTROL, June 28, 2016 [House]"
+pn = "3654"
+seq = 1
+
+[[printers_numbers]]
+pn = "3654"
+seq = 1
+
+[[sponsors]]
+member_id = "harris_jordan"
+palegis_name = "J. HARRIS"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "sims"
+palegis_name = "SIMS"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "harhart"
+palegis_name = "HARHART"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "cohen"
+palegis_name = "COHEN"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "schweyer_h22"
+palegis_name = "SCHWEYER"
+role = "co"
+seq = 4

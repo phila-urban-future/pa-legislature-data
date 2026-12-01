@@ -1,0 +1,384 @@
+bill_id = "hb1500"
+chamber = "house"
+outcome = "died"
+palegis_id = "20230HB1500"
+prime_sponsor = "dawkins"
+session_year = "2023"
+status = "Referred to LABOR AND INDUSTRY, July 5, 2023 [Senate]"
+title = "An Act amending the act of January 17, 1968 (P.L.11, No.5), known as The Minimum Wage Act of 1968, further providing for definitions, for minimum wages and for exemptions."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2023/hb1500"
+
+[[actions]]
+action = "Referred to"
+body = "LABOR AND INDUSTRY"
+chamber = "house"
+date = "2023-06-12"
+full_action = "Referred to LABOR AND INDUSTRY, June 12, 2023 [House]"
+pn = "1534"
+seq = 1
+
+[[actions]]
+action = "Reported as committed"
+body = "LABOR AND INDUSTRY"
+chamber = "house"
+date = "2023-06-13"
+full_action = "Reported as committed, June 13, 2023 [House]"
+pn = "1534"
+seq = 2
+
+[[actions]]
+action = "First consideration"
+chamber = "house"
+date = "2023-06-13"
+full_action = "First consideration, June 13, 2023 [House]"
+pn = "1534"
+seq = 3
+
+[[actions]]
+action = "Re-committed to"
+body = "RULES"
+chamber = "house"
+date = "2023-06-13"
+full_action = "Re-committed to RULES, June 13, 2023 [House]"
+pn = "1534"
+seq = 4
+
+[[actions]]
+action = "Re-reported as committed"
+body = "RULES"
+chamber = "house"
+date = "2023-06-14"
+full_action = "Re-reported as committed, June 14, 2023 [House]"
+pn = "1534"
+seq = 5
+
+[[actions]]
+action = "Second consideration"
+chamber = "house"
+date = "2023-06-14"
+full_action = "Second consideration, June 14, 2023 [House]"
+pn = "1534"
+seq = 6
+
+[[actions]]
+action = "Re-committed to"
+body = "APPROPRIATIONS"
+chamber = "house"
+date = "2023-06-14"
+full_action = "Re-committed to APPROPRIATIONS, June 14, 2023 [House]"
+pn = "1534"
+seq = 7
+
+[[actions]]
+action = "(Remarks see House Journal Page"
+chamber = "house"
+date = "2023-06-14"
+full_action = "(Remarks see House Journal Page 685-700), June 14, 2023 [House]"
+pn = "1534"
+seq = 8
+
+[[actions]]
+action = "Amended in House Committee on"
+body = "APPROPRIATIONS"
+chamber = "house"
+date = "2023-06-20"
+full_action = "Amended in House Committee on APPROPRIATIONS, June 20, 2023 [House]"
+pn = "1615"
+seq = 9
+
+[[actions]]
+action = "Re-reported as amended"
+body = "APPROPRIATIONS"
+chamber = "house"
+date = "2023-06-20"
+full_action = "Re-reported as amended, June 20, 2023 [House]"
+pn = "1615"
+seq = 10
+
+[[actions]]
+action = "Third consideration and final passage"
+chamber = "house"
+date = "2023-06-20"
+full_action = "Third consideration and final passage, June 20, 2023 (103-100) [House]"
+pn = "1615"
+seq = 11
+tally = "103-100"
+
+[[actions]]
+action = "(Remarks see House Journal Page"
+chamber = "house"
+date = "2023-06-20"
+full_action = "(Remarks see House Journal Page 726-739), June 20, 2023 [House]"
+pn = "1615"
+seq = 12
+
+[[actions]]
+action = "In the Senate"
+chamber = "senate"
+full_action = "In the Senate [Senate]"
+pn = "1615"
+seq = 13
+
+[[actions]]
+action = "Referred to"
+body = "LABOR AND INDUSTRY"
+chamber = "senate"
+date = "2023-07-05"
+full_action = "Referred to LABOR AND INDUSTRY, July 5, 2023 [Senate]"
+pn = "1615"
+seq = 14
+
+[[printers_numbers]]
+pn = "1615"
+seq = 1
+
+[[printers_numbers]]
+pn = "1534"
+seq = 2
+
+[[sponsors]]
+member_id = "dawkins"
+palegis_name = "DAWKINS"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "kim_h103"
+palegis_name = "KIM"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "mcneill"
+palegis_name = "McNEILL"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "probst"
+palegis_name = "PROBST"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "venkat"
+palegis_name = "VENKAT"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "hill_evans"
+palegis_name = "HILL-EVANS"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "krueger"
+palegis_name = "KRUEGER"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "schlossberg"
+palegis_name = "SCHLOSSBERG"
+role = "co"
+seq = 7
+
+[[sponsors]]
+member_id = "delloso"
+palegis_name = "DELLOSO"
+role = "co"
+seq = 8
+
+[[sponsors]]
+member_id = "kenyatta"
+palegis_name = "KENYATTA"
+role = "co"
+seq = 9
+
+[[sponsors]]
+member_id = "gallagher"
+palegis_name = "GALLAGHER"
+role = "co"
+seq = 10
+
+[[sponsors]]
+member_id = "madden"
+palegis_name = "MADDEN"
+role = "co"
+seq = 11
+
+[[sponsors]]
+member_id = "giral"
+palegis_name = "GIRAL"
+role = "co"
+seq = 12
+
+[[sponsors]]
+member_id = "nelson_napoleon"
+palegis_name = "N. NELSON"
+role = "co"
+seq = 13
+
+[[sponsors]]
+member_id = "solomon"
+palegis_name = "SOLOMON"
+role = "co"
+seq = 14
+
+[[sponsors]]
+member_id = "haddock"
+palegis_name = "HADDOCK"
+role = "co"
+seq = 15
+
+[[sponsors]]
+member_id = "sanchez"
+palegis_name = "SANCHEZ"
+role = "co"
+seq = 16
+
+[[sponsors]]
+member_id = "guenst"
+palegis_name = "GUENST"
+role = "co"
+seq = 17
+
+[[sponsors]]
+member_id = "neilson"
+palegis_name = "NEILSON"
+role = "co"
+seq = 18
+
+[[sponsors]]
+member_id = "scott"
+palegis_name = "SCOTT"
+role = "co"
+seq = 19
+
+[[sponsors]]
+member_id = "borowski"
+palegis_name = "BOROWSKI"
+role = "co"
+seq = 20
+
+[[sponsors]]
+member_id = "sturla"
+palegis_name = "STURLA"
+role = "co"
+seq = 21
+
+[[sponsors]]
+member_id = "kinsey"
+palegis_name = "KINSEY"
+role = "co"
+seq = 22
+
+[[sponsors]]
+member_id = "cerrato"
+palegis_name = "CERRATO"
+role = "co"
+seq = 23
+
+[[sponsors]]
+member_id = "boyle"
+palegis_name = "BOYLE"
+role = "co"
+seq = 24
+
+[[sponsors]]
+member_id = "waxman"
+palegis_name = "WAXMAN"
+role = "co"
+seq = 25
+
+[[sponsors]]
+member_id = "warren"
+palegis_name = "WARREN"
+role = "co"
+seq = 26
+
+[[sponsors]]
+member_id = "pisciottano_h38"
+palegis_name = "PISCIOTTANO"
+role = "co"
+seq = 27
+
+[[sponsors]]
+member_id = "o_mara"
+palegis_name = "O'MARA"
+role = "co"
+seq = 28
+
+[[sponsors]]
+member_id = "donahue"
+palegis_name = "DONAHUE"
+role = "co"
+seq = 29
+
+[[sponsors]]
+member_id = "guzman"
+palegis_name = "GUZMAN"
+role = "co"
+seq = 30
+
+[[sponsors]]
+member_id = "curry"
+palegis_name = "CURRY"
+role = "co"
+seq = 31
+
+[[sponsors]]
+member_id = "freeman"
+palegis_name = "FREEMAN"
+role = "co"
+seq = 32
+
+[[sponsors]]
+member_id = "howard"
+palegis_name = "HOWARD"
+role = "co"
+seq = 33
+
+[[sponsors]]
+member_id = "pielli"
+palegis_name = "PIELLI"
+role = "co"
+seq = 34
+
+[[sponsors]]
+member_id = "webster"
+palegis_name = "WEBSTER"
+role = "co"
+seq = 35
+
+[[sponsors]]
+member_id = "young"
+palegis_name = "YOUNG"
+role = "co"
+seq = 36
+
+[[sponsors]]
+member_id = "davis"
+palegis_name = "T. DAVIS"
+role = "co"
+seq = 37
+
+[[sponsors]]
+member_id = "ciresi"
+palegis_name = "CIRESI"
+role = "co"
+seq = 38
+
+[[sponsors]]
+member_id = "malagari"
+palegis_name = "MALAGARI"
+role = "co"
+seq = 39
+
+[[sponsors]]
+member_id = "khan"
+palegis_name = "KHAN"
+role = "co"
+seq = 40

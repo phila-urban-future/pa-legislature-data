@@ -1,0 +1,59 @@
+bill_id = "hb2196"
+chamber = "house"
+outcome = "died"
+palegis_id = "20190HB2196"
+prime_sponsor = "dush_h66"
+session_year = "2019"
+status = "Referred to JUDICIARY, Jan. 10, 2020 [House]"
+title = "An Act amending Title 1 (General Provisions) of the Pennsylvania Consolidated Statutes, in rules of construction, further providing for legislative intent controls."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2019/hb2196"
+
+[[actions]]
+action = "Referred to"
+body = "JUDICIARY"
+chamber = "house"
+date = "2020-01-10"
+full_action = "Referred to JUDICIARY, Jan. 10, 2020 [House]"
+pn = "3104"
+seq = 1
+
+[[printers_numbers]]
+pn = "3104"
+seq = 1
+
+[[sponsors]]
+member_id = "dush_h66"
+palegis_name = "DUSH"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "james"
+palegis_name = "JAMES"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "zimmerman"
+palegis_name = "ZIMMERMAN"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "keefer_h92"
+palegis_name = "KEEFER"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "moul"
+palegis_name = "MOUL"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "klunk"
+palegis_name = "KLUNK"
+role = "co"
+seq = 5

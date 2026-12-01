@@ -1,0 +1,109 @@
+bill_id = "sb199"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20150SB0199"
+prime_sponsor = "tartaglione"
+session_year = "2015"
+status = "Re-referred to APPROPRIATIONS, July 11, 2016 [Senate]"
+title = "An Act amending the act of January 17, 1968 (P.L.11, No.5), known as The Minimum Wage Act of 1968, further providing for definitions."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2015/sb199"
+
+[[actions]]
+action = "Referred to"
+body = "AGING AND YOUTH"
+chamber = "senate"
+date = "2015-01-28"
+full_action = "Referred to AGING AND YOUTH, Jan. 28, 2015 [Senate]"
+pn = "0246"
+seq = 1
+
+[[actions]]
+action = "Motion to Re-refer to"
+body = "LABOR AND INDUSTRY"
+chamber = "senate"
+date = "2015-02-02"
+full_action = "Motion to Re-refer to LABOR AND INDUSTRY, Feb. 2, 2015 [Senate]"
+pn = "0246"
+seq = 2
+
+[[actions]]
+action = "Referred to"
+body = "LABOR AND INDUSTRY"
+chamber = "senate"
+date = "2015-02-02"
+full_action = "Referred to LABOR AND INDUSTRY, Feb. 2, 2015 [Senate]"
+pn = "0246"
+seq = 3
+
+[[actions]]
+action = "Reported as committed"
+body = "LABOR AND INDUSTRY"
+chamber = "senate"
+date = "2016-06-23"
+full_action = "Reported as committed, June 23, 2016 [Senate]"
+pn = "0246"
+seq = 4
+
+[[actions]]
+action = "First consideration"
+chamber = "senate"
+date = "2016-06-23"
+full_action = "First consideration, June 23, 2016 [Senate]"
+pn = "0246"
+seq = 5
+
+[[actions]]
+action = "Re-referred to"
+body = "APPROPRIATIONS"
+chamber = "senate"
+date = "2016-07-11"
+full_action = "Re-referred to APPROPRIATIONS, July 11, 2016 [Senate]"
+pn = "0246"
+seq = 6
+
+[[printers_numbers]]
+pn = "0246"
+seq = 1
+
+[[sponsors]]
+member_id = "tartaglione"
+palegis_name = "TARTAGLIONE"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "fontana"
+palegis_name = "FONTANA"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "hughes"
+palegis_name = "HUGHES"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "costa"
+palegis_name = "COSTA"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "schwank"
+palegis_name = "SCHWANK"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "rafferty"
+palegis_name = "RAFFERTY"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "yudichak"
+palegis_name = "YUDICHAK"
+role = "co"
+seq = 6

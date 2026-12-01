@@ -1,0 +1,59 @@
+bill_id = "hb1630"
+chamber = "house"
+outcome = "died"
+palegis_id = "20170HB1630"
+prime_sponsor = "freeman"
+session_year = "2017"
+status = "Referred to JUDICIARY, June 28, 2017 [House]"
+title = "An Act amending Title 42 (Judiciary and Judicial Procedure) of the Pennsylvania Consolidated Statutes, in general provisions relating to civil actions and proceedings, further providing for comparative negligence."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2017/hb1630"
+
+[[actions]]
+action = "Referred to"
+body = "JUDICIARY"
+chamber = "house"
+date = "2017-06-28"
+full_action = "Referred to JUDICIARY, June 28, 2017 [House]"
+pn = "2176"
+seq = 1
+
+[[printers_numbers]]
+pn = "2176"
+seq = 1
+
+[[sponsors]]
+member_id = "freeman"
+palegis_name = "FREEMAN"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "caltagirone"
+palegis_name = "CALTAGIRONE"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "mullery"
+palegis_name = "MULLERY"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "brown_h190"
+palegis_name = "V. BROWN"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "solomon"
+palegis_name = "SOLOMON"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "rozzi"
+palegis_name = "ROZZI"
+role = "co"
+seq = 5

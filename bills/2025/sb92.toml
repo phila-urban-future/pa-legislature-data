@@ -1,0 +1,133 @@
+bill_id = "sb92"
+chamber = "senate"
+cosponsorship_memo_title = "Tyler's Law: Imposing Tougher Penalties on Fentanyl Dealers"
+cosponsorship_memo_url = "https://www.palegis.us/senate/co-sponsorship/memo?memoID=44781&document=SB92"
+outcome = "pending"
+palegis_id = "20250SB0092"
+prime_sponsor = "mastriano"
+session_year = "2025"
+status = "Referred to JUDICIARY"
+title = "An Act amending Title 18 (Crimes and Offenses) of the Pennsylvania Consolidated Statutes, in criminal homicide, further providing for the offense of drug delivery resulting in death; and imposing a penalty."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2025/sb92"
+
+[[actions]]
+action = "Referred to"
+body = "JUDICIARY"
+chamber = "senate"
+date = "2025-01-22"
+full_action = "Referred to JUDICIARY, Jan. 22, 2025"
+pn = "0047"
+seq = 1
+
+[[actions]]
+action = "Reported as amended"
+body = "JUDICIARY"
+chamber = "senate"
+date = "2025-03-25"
+full_action = "Reported as amended, March 25, 2025"
+pn = "0472"
+seq = 2
+
+[[actions]]
+action = "First consideration"
+chamber = "senate"
+date = "2025-03-25"
+full_action = "First consideration, March 25, 2025"
+pn = "0472"
+seq = 3
+
+[[actions]]
+action = "Second consideration"
+chamber = "senate"
+date = "2025-03-26"
+full_action = "Second consideration, March 26, 2025"
+pn = "0472"
+seq = 4
+
+[[actions]]
+action = "Third consideration and final passage"
+chamber = "senate"
+date = "2025-04-01"
+full_action = "Third consideration and final passage, April 1, 2025 (33-16)"
+pn = "0472"
+seq = 5
+tally = "33-16"
+
+[[actions]]
+action = "(Remarks see Senate Journal Page"
+chamber = "senate"
+date = "2025-07-18"
+full_action = "(Remarks see Senate Journal Page 258-259), April 1, 2025"
+pn = "0472"
+seq = 6
+
+[[actions]]
+action = "In the House"
+chamber = "house"
+date = "2025-04-03"
+full_action = "In the House"
+pn = "0472"
+seq = 7
+
+[[actions]]
+action = "Referred to"
+body = "JUDICIARY"
+chamber = "house"
+date = "2025-04-03"
+full_action = "Referred to JUDICIARY, April 3, 2025"
+pn = "0472"
+seq = 8
+
+[[amendments]]
+amends_pn = "0047"
+chamber = "senate"
+date = "2025-03-25"
+number = "A00177"
+url = "https://www.palegis.us/legislation/amendments/text/2025/0/A00177"
+
+[[printers_numbers]]
+pdf_url = "https://www.palegis.us/legislation/bills/text/PDF/2025/0/SB0092/PN0472"
+pn = "0472"
+seq = 1
+
+[[printers_numbers]]
+pdf_url = "https://www.palegis.us/legislation/bills/text/PDF/2025/0/SB0092/PN0047"
+pn = "0047"
+seq = 2
+
+[[sponsors]]
+member_id = "mastriano"
+palegis_name = "MASTRIANO"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "brooks"
+palegis_name = "BROOKS"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "langerholc"
+palegis_name = "LANGERHOLC"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "vogel"
+palegis_name = "VOGEL"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "dush"
+palegis_name = "DUSH"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "pennycuick"
+palegis_name = "PENNYCUICK"
+role = "co"
+seq = 5

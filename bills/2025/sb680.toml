@@ -1,0 +1,44 @@
+bill_id = "sb680"
+chamber = "senate"
+cosponsorship_memo_title = "Freedom to Work -- Protecting Therapists from Non-Compete Covenants"
+cosponsorship_memo_url = "https://www.palegis.us/senate/co-sponsorship/memo?memoID=46381&document=SB680"
+outcome = "pending"
+palegis_id = "20250SB0680"
+prime_sponsor = "mastriano"
+session_year = "2025"
+status = "Referred to HEALTH AND HUMAN SERVICES"
+title = "An Act amending the act of July 17, 2024 (P.L.846, No.74), known as the Fair Contracting for Health Care Practitioners Act, further providing for definitions."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2025/sb680"
+
+[[actions]]
+action = "Referred to"
+body = "HEALTH AND HUMAN SERVICES"
+chamber = "senate"
+date = "2025-05-13"
+full_action = "Referred to HEALTH AND HUMAN SERVICES, May 13, 2025"
+pn = "0806"
+seq = 1
+
+[[printers_numbers]]
+pdf_url = "https://www.palegis.us/legislation/bills/text/PDF/2025/0/SB0680/PN0806"
+pn = "0806"
+seq = 1
+
+[[sponsors]]
+member_id = "mastriano"
+palegis_name = "MASTRIANO"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "stefano"
+palegis_name = "STEFANO"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "miller_nick"
+palegis_name = "MILLER"
+role = "co"
+seq = 2

@@ -1,0 +1,28 @@
+bill_id = "sr443"
+chamber = "senate"
+outcome = "passed"
+palegis_id = "20150SR0443"
+prime_sponsor = "leach"
+session_year = "2015"
+status = "Introduced and adopted, Sept. 28, 2016 [Senate]"
+title = 'A Resolution designating the week of September 26 through October 2, 2016, as "Diaper Need Awareness Week" in Pennsylvania.'
+type = "Senate Resolution"
+url = "https://www.palegis.us/legislation/bills/2015/sr443"
+
+[[actions]]
+action = "Introduced and adopted"
+chamber = "senate"
+date = "2016-09-28"
+full_action = "Introduced and adopted, Sept. 28, 2016 [Senate]"
+pn = "2115"
+seq = 1
+
+[[printers_numbers]]
+pn = "2115"
+seq = 1
+
+[[sponsors]]
+member_id = "leach"
+palegis_name = "LEACH"
+role = "prime"
+seq = 0

@@ -1,0 +1,59 @@
+bill_id = "hr265"
+chamber = "house"
+outcome = "died"
+palegis_id = "20230HR0265"
+prime_sponsor = "nelson_napoleon"
+session_year = "2023"
+status = "Referred to COMMERCE, Nov. 13, 2023 [House]"
+title = "A Resolution urging the Congress of the United States to establish a regulatory framework for cryptocurrency at the Federal level."
+type = "House Resolution"
+url = "https://www.palegis.us/legislation/bills/2023/hr265"
+
+[[actions]]
+action = "Referred to"
+body = "COMMERCE"
+chamber = "house"
+date = "2023-11-13"
+full_action = "Referred to COMMERCE, Nov. 13, 2023 [House]"
+pn = "2297"
+seq = 1
+
+[[printers_numbers]]
+pn = "2297"
+seq = 1
+
+[[sponsors]]
+member_id = "nelson_napoleon"
+palegis_name = "N. NELSON"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "hanbidge"
+palegis_name = "HANBIDGE"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "sanchez"
+palegis_name = "SANCHEZ"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "curry"
+palegis_name = "CURRY"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "daley"
+palegis_name = "DALEY"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "green"
+palegis_name = "GREEN"
+role = "co"
+seq = 5

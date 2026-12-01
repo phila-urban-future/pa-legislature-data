@@ -1,0 +1,65 @@
+bill_id = "hb2720"
+chamber = "house"
+outcome = "died"
+palegis_id = "20170HB2720"
+prime_sponsor = "comitta_h156"
+session_year = "2017"
+status = "Referred to JUDICIARY, Oct. 17, 2018 [House]"
+title = "An Act amending Title 18 (Crimes and Offenses) of the Pennsylvania Consolidated Statutes, in minors, further providing for purchase, consumption, possession or transportation of liquor or malt or brewed beverages."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2017/hb2720"
+
+[[actions]]
+action = "Referred to"
+body = "JUDICIARY"
+chamber = "house"
+date = "2018-10-17"
+full_action = "Referred to JUDICIARY, Oct. 17, 2018 [House]"
+pn = "4281"
+seq = 1
+
+[[printers_numbers]]
+pn = "4281"
+seq = 1
+
+[[sponsors]]
+member_id = "comitta_h156"
+palegis_name = "COMITTA"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "daley"
+palegis_name = "DALEY"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "schlossberg"
+palegis_name = "SCHLOSSBERG"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "mcneill"
+palegis_name = "J. McNEILL"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "youngblood"
+palegis_name = "YOUNGBLOOD"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "hill_evans"
+palegis_name = "HILL-EVANS"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "rozzi"
+palegis_name = "ROZZI"
+role = "co"
+seq = 6

@@ -1,0 +1,67 @@
+bill_id = "sb942"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20170SB0942"
+prime_sponsor = "street"
+session_year = "2017"
+status = "(Remarks see Senate Journal Page 369), April 24, 2018 [Senate]"
+title = "An Act amending Titles 18 (Crimes and Offenses), 42 (Judiciary and Judicial Procedure) and 61 (Prisons and Parole) of the Pennsylvania Consolidated Statutes, in authorized disposition of offenders, further providing for sentence of persons under the age of 18 for murder, murder of an unborn child and murder of a law enforcement officer; in sentencing, further providing for sentences for second and subsequent offenses; and, in probation and parole, further providing for parole power."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2017/sb942"
+
+[[actions]]
+action = "Referred to"
+body = "JUDICIARY"
+chamber = "senate"
+date = "2017-10-31"
+full_action = "Referred to JUDICIARY, Oct. 31, 2017 [Senate]"
+pn = "1304"
+seq = 1
+
+[[actions]]
+action = "(Remarks see Senate Journal Page"
+chamber = "senate"
+date = "2018-04-24"
+full_action = "(Remarks see Senate Journal Page 369), April 24, 2018 [Senate]"
+pn = "1304"
+seq = 2
+
+[[printers_numbers]]
+pn = "1304"
+seq = 1
+
+[[sponsors]]
+member_id = "street"
+palegis_name = "STREET"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "leach"
+palegis_name = "LEACH"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "haywood"
+palegis_name = "HAYWOOD"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "blake"
+palegis_name = "BLAKE"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "farnese"
+palegis_name = "FARNESE"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "schwank"
+palegis_name = "SCHWANK"
+role = "co"
+seq = 5

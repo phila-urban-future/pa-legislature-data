@@ -1,0 +1,83 @@
+bill_id = "hb645"
+chamber = "house"
+outcome = "died"
+palegis_id = "20210HB0645"
+prime_sponsor = "merski"
+session_year = "2021"
+status = "Referred to FINANCE, Feb. 24, 2021 [House]"
+title = "An Act amending the act of March 4, 1971 (P.L.6, No.2), known as the Tax Reform Code of 1971, in personal income tax, further providing for classes of income."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2021/hb645"
+
+[[actions]]
+action = "Referred to"
+body = "FINANCE"
+chamber = "house"
+date = "2021-02-24"
+full_action = "Referred to FINANCE, Feb. 24, 2021 [House]"
+pn = "0601"
+seq = 1
+
+[[printers_numbers]]
+pn = "0601"
+seq = 1
+
+[[sponsors]]
+member_id = "merski"
+palegis_name = "MERSKI"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "markosek"
+palegis_name = "MARKOSEK"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "sanchez"
+palegis_name = "SANCHEZ"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "freeman"
+palegis_name = "FREEMAN"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "burgos"
+palegis_name = "BURGOS"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "webster"
+palegis_name = "WEBSTER"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "o_mara"
+palegis_name = "O'MARA"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "madden"
+palegis_name = "MADDEN"
+role = "co"
+seq = 7
+
+[[sponsors]]
+member_id = "kulik"
+palegis_name = "KULIK"
+role = "co"
+seq = 8
+
+[[sponsors]]
+member_id = "davidson_h164"
+palegis_name = "DAVIDSON"
+role = "co"
+seq = 9

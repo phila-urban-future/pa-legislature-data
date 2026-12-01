@@ -1,0 +1,47 @@
+bill_id = "sb903"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20210SB0903"
+prime_sponsor = "muth"
+session_year = "2021"
+status = "Referred to HEALTH AND HUMAN SERVICES, Oct. 27, 2021 [Senate]"
+title = "An Act amending the act of July 19, 1979 (P.L.130, No.48), known as the Health Care Facilities Act, in licensing of health care facilities, providing for surgical smoke evacuation systems."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2021/sb903"
+
+[[actions]]
+action = "Referred to"
+body = "HEALTH AND HUMAN SERVICES"
+chamber = "senate"
+date = "2021-10-27"
+full_action = "Referred to HEALTH AND HUMAN SERVICES, Oct. 27, 2021 [Senate]"
+pn = "1186"
+seq = 1
+
+[[printers_numbers]]
+pn = "1186"
+seq = 1
+
+[[sponsors]]
+member_id = "muth"
+palegis_name = "MUTH"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "collett"
+palegis_name = "COLLETT"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "cappelletti"
+palegis_name = "CAPPELLETTI"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "comitta"
+palegis_name = "COMITTA"
+role = "co"
+seq = 3

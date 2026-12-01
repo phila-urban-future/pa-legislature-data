@@ -1,0 +1,281 @@
+bill_id = "hb937"
+chamber = "house"
+outcome = "died"
+palegis_id = "20190HB0937"
+prime_sponsor = "goodman"
+session_year = "2019"
+status = "Referred to TRANSPORTATION, May 24, 2019 [Senate]"
+title = "An Act designating the bridge, identified as Bridge Key 52896, on that portion of Pennsylvania Route 924 over the Shenandoah Creek in the Borough of Shenandoah, Schuylkill County, as the Edward Kleha Memorial Bridge."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2019/hb937"
+
+[[actions]]
+action = "Referred to"
+body = "TRANSPORTATION"
+chamber = "house"
+date = "2019-03-25"
+full_action = "Referred to TRANSPORTATION, March 25, 2019 [House]"
+pn = "1068"
+seq = 1
+
+[[actions]]
+action = "Reported as committed"
+body = "TRANSPORTATION"
+chamber = "house"
+date = "2019-04-30"
+full_action = "Reported as committed, April 30, 2019 [House]"
+pn = "1068"
+seq = 2
+
+[[actions]]
+action = "First consideration"
+chamber = "house"
+date = "2019-04-30"
+full_action = "First consideration, April 30, 2019 [House]"
+pn = "1068"
+seq = 3
+
+[[actions]]
+action = "Laid on the table"
+chamber = "house"
+date = "2019-04-30"
+full_action = "Laid on the table, April 30, 2019 [House]"
+pn = "1068"
+seq = 4
+
+[[actions]]
+action = "Removed from table"
+chamber = "house"
+date = "2019-05-06"
+full_action = "Removed from table, May 6, 2019 [House]"
+pn = "1068"
+seq = 5
+
+[[actions]]
+action = "Second consideration"
+chamber = "house"
+date = "2019-05-08"
+full_action = "Second consideration, May 8, 2019 [House]"
+pn = "1068"
+seq = 6
+
+[[actions]]
+action = "Re-committed to"
+body = "APPROPRIATIONS"
+chamber = "house"
+date = "2019-05-08"
+full_action = "Re-committed to APPROPRIATIONS, May 8, 2019 [House]"
+pn = "1068"
+seq = 7
+
+[[actions]]
+action = "Re-reported as committed"
+body = "APPROPRIATIONS"
+chamber = "house"
+date = "2019-05-13"
+full_action = "Re-reported as committed, May 13, 2019 [House]"
+pn = "1068"
+seq = 8
+
+[[actions]]
+action = "Third consideration and final passage"
+chamber = "house"
+date = "2019-05-13"
+full_action = "Third consideration and final passage, May 13, 2019 (199-0) [House]"
+pn = "1068"
+seq = 9
+tally = "199-0"
+
+[[actions]]
+action = "In the Senate"
+chamber = "senate"
+full_action = "In the Senate [Senate]"
+pn = "1068"
+seq = 10
+
+[[actions]]
+action = "Referred to"
+body = "TRANSPORTATION"
+chamber = "senate"
+date = "2019-05-24"
+full_action = "Referred to TRANSPORTATION, May 24, 2019 [Senate]"
+pn = "1068"
+seq = 11
+
+[[printers_numbers]]
+pn = "1068"
+seq = 1
+
+[[sponsors]]
+member_id = "goodman"
+palegis_name = "GOODMAN"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "knowles"
+palegis_name = "KNOWLES"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "tobash"
+palegis_name = "TOBASH"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "burns"
+palegis_name = "BURNS"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "caltagirone"
+palegis_name = "CALTAGIRONE"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "digirolamo"
+palegis_name = "DiGIROLAMO"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "freeman"
+palegis_name = "FREEMAN"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "hennessey"
+palegis_name = "HENNESSEY"
+role = "co"
+seq = 7
+
+[[sponsors]]
+member_id = "hill_evans"
+palegis_name = "HILL-EVANS"
+role = "co"
+seq = 8
+
+[[sponsors]]
+member_id = "irvin"
+palegis_name = "IRVIN"
+role = "co"
+seq = 9
+
+[[sponsors]]
+member_id = "kinsey"
+palegis_name = "KINSEY"
+role = "co"
+seq = 10
+
+[[sponsors]]
+member_id = "kortz"
+palegis_name = "KORTZ"
+role = "co"
+seq = 11
+
+[[sponsors]]
+member_id = "longietti"
+palegis_name = "LONGIETTI"
+role = "co"
+seq = 12
+
+[[sponsors]]
+member_id = "mcclinton"
+palegis_name = "McCLINTON"
+role = "co"
+seq = 13
+
+[[sponsors]]
+member_id = "millard"
+palegis_name = "MILLARD"
+role = "co"
+seq = 14
+
+[[sponsors]]
+member_id = "mullins"
+palegis_name = "MULLINS"
+role = "co"
+seq = 15
+
+[[sponsors]]
+member_id = "neilson"
+palegis_name = "NEILSON"
+role = "co"
+seq = 16
+
+[[sponsors]]
+member_id = "pyle"
+palegis_name = "PYLE"
+role = "co"
+seq = 17
+
+[[sponsors]]
+member_id = "readshaw"
+palegis_name = "READSHAW"
+role = "co"
+seq = 18
+
+[[sponsors]]
+member_id = "sanchez"
+palegis_name = "SANCHEZ"
+role = "co"
+seq = 19
+
+[[sponsors]]
+member_id = "schlossberg"
+palegis_name = "SCHLOSSBERG"
+role = "co"
+seq = 20
+
+[[sponsors]]
+member_id = "snyder"
+palegis_name = "SNYDER"
+role = "co"
+seq = 21
+
+[[sponsors]]
+member_id = "solomon"
+palegis_name = "SOLOMON"
+role = "co"
+seq = 22
+
+[[sponsors]]
+member_id = "staats"
+palegis_name = "STAATS"
+role = "co"
+seq = 23
+
+[[sponsors]]
+member_id = "markosek"
+palegis_name = "MARKOSEK"
+role = "co"
+seq = 24
+
+[[sponsors]]
+member_id = "heffley"
+palegis_name = "HEFFLEY"
+role = "co"
+seq = 25
+
+[[sponsors]]
+member_id = "dawkins"
+palegis_name = "DAWKINS"
+role = "co"
+seq = 26
+
+[[sponsors]]
+member_id = "kenyatta"
+palegis_name = "KENYATTA"
+role = "co"
+seq = 27
+
+[[sponsors]]
+member_id = "davis"
+palegis_name = "T. DAVIS"
+role = "co"
+seq = 28

@@ -1,0 +1,133 @@
+bill_id = "sb647"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20190SB0647"
+prime_sponsor = "hutchinson"
+session_year = "2019"
+status = "Referred to JUDICIARY, April 21, 2020 [House]"
+title = "An Act amending Title 42 (Judiciary and Judicial Procedure) of the Pennsylvania Consolidated Statutes, in budget and finance, establishing the Drug Recognition Expert Training Fund."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2019/sb647"
+
+[[actions]]
+action = "Referred to"
+body = "JUDICIARY"
+chamber = "senate"
+date = "2019-05-20"
+full_action = "Referred to JUDICIARY, May 20, 2019 [Senate]"
+pn = "0807"
+seq = 1
+
+[[actions]]
+action = "Reported as committed"
+body = "JUDICIARY"
+chamber = "senate"
+date = "2019-10-29"
+full_action = "Reported as committed, Oct. 29, 2019 [Senate]"
+pn = "0807"
+seq = 2
+
+[[actions]]
+action = "First consideration"
+chamber = "senate"
+date = "2019-10-29"
+full_action = "First consideration, Oct. 29, 2019 [Senate]"
+pn = "0807"
+seq = 3
+
+[[actions]]
+action = "Second consideration"
+chamber = "senate"
+date = "2020-01-27"
+full_action = "Second consideration, Jan. 27, 2020 [Senate]"
+pn = "0807"
+seq = 4
+
+[[actions]]
+action = "Re-referred to"
+body = "APPROPRIATIONS"
+chamber = "senate"
+date = "2020-01-27"
+full_action = "Re-referred to APPROPRIATIONS, Jan. 27, 2020 [Senate]"
+pn = "0807"
+seq = 5
+
+[[actions]]
+action = "Re-reported as committed"
+body = "APPROPRIATIONS"
+chamber = "senate"
+date = "2020-04-21"
+full_action = "Re-reported as committed, April 21, 2020 [Senate]"
+pn = "0807"
+seq = 6
+
+[[actions]]
+action = "Third consideration and final passage"
+chamber = "senate"
+date = "2020-04-21"
+full_action = "Third consideration and final passage, April 21, 2020 (50-0) [Senate]"
+pn = "0807"
+seq = 7
+tally = "50-0"
+
+[[actions]]
+action = "In the House"
+chamber = "house"
+full_action = "In the House [House]"
+pn = "0807"
+seq = 8
+
+[[actions]]
+action = "Referred to"
+body = "JUDICIARY"
+chamber = "house"
+date = "2020-04-21"
+full_action = "Referred to JUDICIARY, April 21, 2020 [House]"
+pn = "0807"
+seq = 9
+
+[[printers_numbers]]
+pn = "0807"
+seq = 1
+
+[[sponsors]]
+member_id = "hutchinson"
+palegis_name = "HUTCHINSON"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "aument"
+palegis_name = "AUMENT"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "mensch"
+palegis_name = "MENSCH"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "martin"
+palegis_name = "MARTIN"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "regan"
+palegis_name = "REGAN"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "stefano"
+palegis_name = "STEFANO"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "yaw"
+palegis_name = "YAW"
+role = "co"
+seq = 6

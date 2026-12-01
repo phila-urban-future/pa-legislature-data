@@ -1,0 +1,47 @@
+bill_id = "hb1525"
+chamber = "house"
+outcome = "died"
+palegis_id = "20170HB1525"
+prime_sponsor = "warren"
+session_year = "2017"
+status = "Referred to LIQUOR CONTROL, June 12, 2017 [House]"
+title = "An Act amending the act of April 12, 1951 (P.L.90, No.21), known as the Liquor Code, in licenses and regulations, liquor, alcohol and malt and brewed beverages, further providing for local option."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2017/hb1525"
+
+[[actions]]
+action = "Referred to"
+body = "LIQUOR CONTROL"
+chamber = "house"
+date = "2017-06-12"
+full_action = "Referred to LIQUOR CONTROL, June 12, 2017 [House]"
+pn = "1973"
+seq = 1
+
+[[printers_numbers]]
+pn = "1973"
+seq = 1
+
+[[sponsors]]
+member_id = "warren"
+palegis_name = "WARREN"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "millard"
+palegis_name = "MILLARD"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "freeman"
+palegis_name = "FREEMAN"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "farry_h142"
+palegis_name = "FARRY"
+role = "co"
+seq = 3

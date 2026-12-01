@@ -1,0 +1,29 @@
+bill_id = "sr168"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20210SR0168"
+prime_sponsor = "schwank"
+session_year = "2021"
+status = "Referred to RULES AND EXECUTIVE NOMINATIONS, Sept. 14, 2021 [Senate]"
+title = 'A Resolution designating September 22, 2021, as "Falls Prevention Awareness Day" in Pennsylvania.'
+type = "Senate Resolution"
+url = "https://www.palegis.us/legislation/bills/2021/sr168"
+
+[[actions]]
+action = "Referred to"
+body = "RULES AND EXECUTIVE NOMINATIONS"
+chamber = "senate"
+date = "2021-09-14"
+full_action = "Referred to RULES AND EXECUTIVE NOMINATIONS, Sept. 14, 2021 [Senate]"
+pn = "1068"
+seq = 1
+
+[[printers_numbers]]
+pn = "1068"
+seq = 1
+
+[[sponsors]]
+member_id = "schwank"
+palegis_name = "SCHWANK"
+role = "prime"
+seq = 0

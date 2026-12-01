@@ -1,0 +1,36 @@
+bill_id = "sr25"
+chamber = "senate"
+outcome = "passed"
+palegis_id = "20190SR0025"
+prime_sponsor = "white_s41"
+session_year = "2019"
+status = "(Remarks see Senate Journal Page 106), Feb. 4, 2019 [Senate]"
+title = 'A Resolution designating the month of February 2019 as "Mutual Insurance Month" in Pennsylvania.'
+type = "Senate Resolution"
+url = "https://www.palegis.us/legislation/bills/2019/sr25"
+
+[[actions]]
+action = "Introduced and adopted"
+chamber = "senate"
+date = "2019-02-04"
+full_action = "Introduced and adopted, Feb. 4, 2019 [Senate]"
+pn = "0173"
+seq = 1
+
+[[actions]]
+action = "(Remarks see Senate Journal Page"
+chamber = "senate"
+date = "2019-02-04"
+full_action = "(Remarks see Senate Journal Page 106), Feb. 4, 2019 [Senate]"
+pn = "0173"
+seq = 2
+
+[[printers_numbers]]
+pn = "0173"
+seq = 1
+
+[[sponsors]]
+member_id = "white_s41"
+palegis_name = "WHITE"
+role = "prime"
+seq = 0

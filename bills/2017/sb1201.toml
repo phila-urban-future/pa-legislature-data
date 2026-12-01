@@ -1,0 +1,59 @@
+bill_id = "sb1201"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20170SB1201"
+prime_sponsor = "schwank"
+session_year = "2017"
+status = "Referred to LABOR AND INDUSTRY, June 14, 2018 [Senate]"
+title = "An Act amending the act of December 17, 1959 (P.L.1913, No.694), known as the Equal Pay Law, further providing for wage rates and for collection of unpaid wages."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2017/sb1201"
+
+[[actions]]
+action = "Referred to"
+body = "LABOR AND INDUSTRY"
+chamber = "senate"
+date = "2018-06-14"
+full_action = "Referred to LABOR AND INDUSTRY, June 14, 2018 [Senate]"
+pn = "1881"
+seq = 1
+
+[[printers_numbers]]
+pn = "1881"
+seq = 1
+
+[[sponsors]]
+member_id = "schwank"
+palegis_name = "SCHWANK"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "farnese"
+palegis_name = "FARNESE"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "tartaglione"
+palegis_name = "TARTAGLIONE"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "yudichak"
+palegis_name = "YUDICHAK"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "hughes"
+palegis_name = "HUGHES"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "brewster"
+palegis_name = "BREWSTER"
+role = "co"
+seq = 5

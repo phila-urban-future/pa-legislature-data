@@ -1,0 +1,59 @@
+bill_id = "hb1196"
+chamber = "house"
+outcome = "died"
+palegis_id = "20230HB1196"
+prime_sponsor = "lawrence"
+session_year = "2023"
+status = "Referred to STATE GOVERNMENT, May 19, 2023 [House]"
+title = "An Act amending the act of June 3, 1937 (P.L.1333, No.320), known as the Pennsylvania Election Code, in preliminary provisions, further providing for definitions; in dates of elections and primaries and special elections, further providing for affidavits of candidates; and, in nomination of candidates, further providing for affidavits of candidates, for nominations by political bodies, for examination of nomination petitions, certificates and papers and return of rejected nomination petitions, certificates and papers and for affidavits of candidates."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2023/hb1196"
+
+[[actions]]
+action = "Referred to"
+body = "STATE GOVERNMENT"
+chamber = "house"
+date = "2023-05-19"
+full_action = "Referred to STATE GOVERNMENT, May 19, 2023 [House]"
+pn = "1267"
+seq = 1
+
+[[printers_numbers]]
+pn = "1267"
+seq = 1
+
+[[sponsors]]
+member_id = "lawrence"
+palegis_name = "LAWRENCE"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "flick"
+palegis_name = "FLICK"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "heffley"
+palegis_name = "HEFFLEY"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "jozwiak"
+palegis_name = "JOZWIAK"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "krupa"
+palegis_name = "KRUPA"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "smith"
+palegis_name = "SMITH"
+role = "co"
+seq = 5

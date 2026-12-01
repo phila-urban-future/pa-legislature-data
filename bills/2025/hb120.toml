@@ -1,0 +1,92 @@
+bill_id = "hb120"
+chamber = "house"
+cosponsorship_memo_title = "Vaccine Consent for Minors"
+cosponsorship_memo_url = "https://www.palegis.us/house/co-sponsorship/memo?memoID=43566&document=HB120"
+outcome = "pending"
+palegis_id = "20250HB0120"
+prime_sponsor = "diamond"
+session_year = "2025"
+status = "Referred to HEALTH"
+title = 'An Act amending the act of February 13, 1970 (P.L.19, No.10), entitled "An act enabling certain minors to consent to medical, dental and health services, declaring consent unnecessary under certain circumstances," providing for consent required for vaccines.'
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2025/hb120"
+
+[[actions]]
+action = "Referred to"
+body = "HEALTH"
+chamber = "house"
+date = "2025-01-16"
+full_action = "Referred to HEALTH, Jan. 16, 2025"
+pn = "0102"
+seq = 1
+
+[[printers_numbers]]
+pdf_url = "https://www.palegis.us/legislation/bills/text/PDF/2025/0/HB0120/PN0102"
+pn = "0102"
+seq = 1
+
+[[sponsors]]
+member_id = "diamond"
+palegis_name = "DIAMOND"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "hamm"
+palegis_name = "HAMM"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "mackenzie"
+palegis_name = "M. MACKENZIE"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "cooper"
+palegis_name = "COOPER"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "rapp"
+palegis_name = "RAPP"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "kauffman"
+palegis_name = "KAUFFMAN"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "scialabba"
+palegis_name = "SCIALABBA"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "zimmerman"
+palegis_name = "ZIMMERMAN"
+role = "co"
+seq = 7
+
+[[sponsors]]
+member_id = "gillen"
+palegis_name = "GILLEN"
+role = "co"
+seq = 8
+
+[[sponsors]]
+member_id = "kozak"
+palegis_name = "KOZAK"
+role = "co"
+seq = 9
+
+[[sponsors]]
+member_id = "krupa"
+palegis_name = "KRUPA"
+role = "co"
+seq = 10

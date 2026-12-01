@@ -1,0 +1,294 @@
+bill_id = "sb10"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20170SB0010"
+prime_sponsor = "reschenthaler"
+session_year = "2017"
+status = "Removed from table, Oct. 11, 2018 [House]"
+title = "An act amending Title 29 (Federal Relations) of the Pennsylvania Consolidated Statutes, providing for immigration preemption and cooperation."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2017/sb10"
+
+[[actions]]
+action = "Referred to"
+body = "LOCAL GOVERNMENT"
+chamber = "senate"
+date = "2017-01-20"
+full_action = "Referred to LOCAL GOVERNMENT, Jan. 20, 2017 [Senate]"
+pn = "0143"
+seq = 1
+
+[[actions]]
+action = "Reported as amended"
+body = "LOCAL GOVERNMENT"
+chamber = "senate"
+date = "2017-01-25"
+full_action = "Reported as amended, Jan. 25, 2017 [Senate]"
+pn = "0162"
+seq = 2
+
+[[actions]]
+action = "First consideration"
+chamber = "senate"
+date = "2017-01-25"
+full_action = "First consideration, Jan. 25, 2017 [Senate]"
+pn = "0162"
+seq = 3
+
+[[actions]]
+action = "Re-referred to"
+body = "APPROPRIATIONS"
+chamber = "senate"
+date = "2017-01-30"
+full_action = "Re-referred to APPROPRIATIONS, Jan. 30, 2017 [Senate]"
+pn = "0162"
+seq = 4
+
+[[actions]]
+action = "Re-reported as committed"
+body = "APPROPRIATIONS"
+chamber = "senate"
+date = "2017-02-06"
+full_action = "Re-reported as committed, Feb. 6, 2017 [Senate]"
+pn = "0162"
+seq = 5
+
+[[actions]]
+action = "Second consideration"
+chamber = "senate"
+date = "2017-02-06"
+full_action = "Second consideration, Feb. 6, 2017 [Senate]"
+pn = "0162"
+seq = 6
+
+[[actions]]
+action = "Re-referred to"
+body = "RULES AND EXECUTIVE NOMINATIONS"
+chamber = "senate"
+date = "2017-02-06"
+full_action = "Re-referred to RULES AND EXECUTIVE NOMINATIONS, Feb. 6, 2017 [Senate]"
+pn = "0162"
+seq = 7
+
+[[actions]]
+action = "Re-reported as amended"
+body = "RULES AND EXECUTIVE NOMINATIONS"
+chamber = "senate"
+date = "2017-02-06"
+full_action = "Re-reported as amended, Feb. 6, 2017 [Senate]"
+pn = "0295"
+seq = 8
+
+[[actions]]
+action = "Third consideration and final passage"
+chamber = "senate"
+date = "2017-02-07"
+full_action = "Third consideration and final passage, Feb. 7, 2017 (37-12) [Senate]"
+pn = "0295"
+seq = 9
+tally = "37-12"
+
+[[actions]]
+action = "(Remarks see Senate Journal Page"
+chamber = "senate"
+date = "2017-02-07"
+full_action = "(Remarks see Senate Journal Page 123), Feb. 7, 2017 [Senate]"
+pn = "0295"
+seq = 10
+
+[[actions]]
+action = "In the House"
+chamber = "house"
+full_action = "In the House [House]"
+pn = "0295"
+seq = 11
+
+[[actions]]
+action = "Referred to"
+body = "JUDICIARY"
+chamber = "house"
+date = "2017-02-10"
+full_action = "Referred to JUDICIARY, Feb. 10, 2017 [House]"
+pn = "0295"
+seq = 12
+
+[[actions]]
+action = "Reported as amended"
+body = "JUDICIARY"
+chamber = "house"
+date = "2018-10-10"
+full_action = "Reported as amended, Oct. 10, 2018 [House]"
+pn = "2096"
+seq = 13
+
+[[actions]]
+action = "First consideration"
+chamber = "house"
+date = "2018-10-10"
+full_action = "First consideration, Oct. 10, 2018 [House]"
+pn = "2096"
+seq = 14
+
+[[actions]]
+action = "Laid on the table"
+chamber = "house"
+date = "2018-10-10"
+full_action = "Laid on the table, Oct. 10, 2018 [House]"
+pn = "2096"
+seq = 15
+
+[[actions]]
+action = "Removed from table"
+chamber = "house"
+date = "2018-10-11"
+full_action = "Removed from table, Oct. 11, 2018 [House]"
+pn = "2096"
+seq = 16
+
+[[printers_numbers]]
+pn = "2096"
+seq = 1
+
+[[printers_numbers]]
+pn = "0295"
+seq = 2
+
+[[printers_numbers]]
+pn = "0162"
+seq = 3
+
+[[printers_numbers]]
+pn = "0143"
+seq = 4
+
+[[sponsors]]
+member_id = "reschenthaler"
+palegis_name = "RESCHENTHALER"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "alloway"
+palegis_name = "ALLOWAY"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "vulakovich"
+palegis_name = "VULAKOVICH"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "folmer"
+palegis_name = "FOLMER"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "regan"
+palegis_name = "REGAN"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "scarnati"
+palegis_name = "SCARNATI"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "argall"
+palegis_name = "ARGALL"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "mcgarrigle"
+palegis_name = "McGARRIGLE"
+role = "co"
+seq = 7
+
+[[sponsors]]
+member_id = "vogel"
+palegis_name = "VOGEL"
+role = "co"
+seq = 8
+
+[[sponsors]]
+member_id = "bartolotta"
+palegis_name = "BARTOLOTTA"
+role = "co"
+seq = 9
+
+[[sponsors]]
+member_id = "eichelberger"
+palegis_name = "EICHELBERGER"
+role = "co"
+seq = 10
+
+[[sponsors]]
+member_id = "aument"
+palegis_name = "AUMENT"
+role = "co"
+seq = 11
+
+[[sponsors]]
+member_id = "ward_kim"
+palegis_name = "WARD"
+role = "co"
+seq = 12
+
+[[sponsors]]
+member_id = "white_s41"
+palegis_name = "WHITE"
+role = "co"
+seq = 13
+
+[[sponsors]]
+member_id = "rafferty"
+palegis_name = "RAFFERTY"
+role = "co"
+seq = 14
+
+[[sponsors]]
+member_id = "martin"
+palegis_name = "MARTIN"
+role = "co"
+seq = 15
+
+[[sponsors]]
+member_id = "wagner"
+palegis_name = "WAGNER"
+role = "co"
+seq = 16
+
+[[sponsors]]
+member_id = "disanto"
+palegis_name = "DiSANTO"
+role = "co"
+seq = 17
+
+[[sponsors]]
+member_id = "hutchinson"
+palegis_name = "HUTCHINSON"
+role = "co"
+seq = 18
+
+[[sponsors]]
+member_id = "corman"
+palegis_name = "CORMAN"
+role = "co"
+seq = 19
+
+[[sponsors]]
+member_id = "stefano"
+palegis_name = "STEFANO"
+role = "co"
+seq = 20
+
+[[sponsors]]
+member_id = "yaw"
+palegis_name = "YAW"
+role = "co"
+seq = 21

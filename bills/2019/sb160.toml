@@ -1,0 +1,29 @@
+bill_id = "sb160"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20190SB0160"
+prime_sponsor = "hughes"
+session_year = "2019"
+status = "Referred to APPROPRIATIONS, Feb. 19, 2019 [Senate]"
+title = "An Act making appropriations from the Philadelphia Taxicab and Limousine Regulatory Fund and the Philadelphia Taxicab Medallion Fund to the Philadelphia Parking Authority for fiscal year July 1, 2019, to June 30, 2020."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2019/sb160"
+
+[[actions]]
+action = "Referred to"
+body = "APPROPRIATIONS"
+chamber = "senate"
+date = "2019-02-19"
+full_action = "Referred to APPROPRIATIONS, Feb. 19, 2019 [Senate]"
+pn = "0274"
+seq = 1
+
+[[printers_numbers]]
+pn = "0274"
+seq = 1
+
+[[sponsors]]
+member_id = "hughes"
+palegis_name = "HUGHES"
+role = "prime"
+seq = 0

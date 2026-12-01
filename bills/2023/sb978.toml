@@ -1,0 +1,121 @@
+bill_id = "sb978"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20230SB0978"
+prime_sponsor = "brown_rosemary"
+session_year = "2023"
+status = "Referred to LOCAL GOVERNMENT, March 19, 2024 [House]"
+title = "An Act amending the act of May 1, 1933 (P.L.103, No.69), known as The Second Class Township Code, in auditors and accountants, further providing for appointment of accountant."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2023/sb978"
+
+[[actions]]
+action = "Referred to"
+body = "LOCAL GOVERNMENT"
+chamber = "senate"
+date = "2023-11-15"
+full_action = "Referred to LOCAL GOVERNMENT, Nov. 15, 2023 [Senate]"
+pn = "1234"
+seq = 1
+
+[[actions]]
+action = "Reported as committed"
+body = "LOCAL GOVERNMENT"
+chamber = "senate"
+date = "2023-12-12"
+full_action = "Reported as committed, Dec. 12, 2023 [Senate]"
+pn = "1234"
+seq = 2
+
+[[actions]]
+action = "First consideration"
+chamber = "senate"
+date = "2023-12-12"
+full_action = "First consideration, Dec. 12, 2023 [Senate]"
+pn = "1234"
+seq = 3
+
+[[actions]]
+action = "Second consideration"
+chamber = "senate"
+date = "2023-12-13"
+full_action = "Second consideration, Dec. 13, 2023 [Senate]"
+pn = "1234"
+seq = 4
+
+[[actions]]
+action = "Re-referred to"
+body = "APPROPRIATIONS"
+chamber = "senate"
+date = "2023-12-13"
+full_action = "Re-referred to APPROPRIATIONS, Dec. 13, 2023 [Senate]"
+pn = "1234"
+seq = 5
+
+[[actions]]
+action = "Re-reported as committed"
+body = "APPROPRIATIONS"
+chamber = "senate"
+date = "2024-03-18"
+full_action = "Re-reported as committed, March 18, 2024 [Senate]"
+pn = "1234"
+seq = 6
+
+[[actions]]
+action = "Third consideration and final passage"
+chamber = "senate"
+date = "2024-03-18"
+full_action = "Third consideration and final passage, March 18, 2024 (48-0) [Senate]"
+pn = "1234"
+seq = 7
+tally = "48-0"
+
+[[actions]]
+action = "In the House"
+chamber = "house"
+full_action = "In the House [House]"
+pn = "1234"
+seq = 8
+
+[[actions]]
+action = "Referred to"
+body = "LOCAL GOVERNMENT"
+chamber = "house"
+date = "2024-03-19"
+full_action = "Referred to LOCAL GOVERNMENT, March 19, 2024 [House]"
+pn = "1234"
+seq = 9
+
+[[printers_numbers]]
+pn = "1234"
+seq = 1
+
+[[sponsors]]
+member_id = "brown_rosemary"
+palegis_name = "BROWN"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "hutchinson"
+palegis_name = "HUTCHINSON"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "dush"
+palegis_name = "DUSH"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "kearney"
+palegis_name = "KEARNEY"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "comitta"
+palegis_name = "COMITTA"
+role = "co"
+seq = 4

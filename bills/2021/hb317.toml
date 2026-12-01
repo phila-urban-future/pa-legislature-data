@@ -1,0 +1,59 @@
+bill_id = "hb317"
+chamber = "house"
+outcome = "died"
+palegis_id = "20210HB0317"
+prime_sponsor = "deluca"
+session_year = "2021"
+status = "Referred to STATE GOVERNMENT, Jan. 28, 2021 [House]"
+title = "An Act amending the act of June 3, 1937 (P.L.1333, No.320), known as the Pennsylvania Election Code, in preparation for and conduct of primaries and elections, further providing for regulations in force at polling places."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2021/hb317"
+
+[[actions]]
+action = "Referred to"
+body = "STATE GOVERNMENT"
+chamber = "house"
+date = "2021-01-28"
+full_action = "Referred to STATE GOVERNMENT, Jan. 28, 2021 [House]"
+pn = "0291"
+seq = 1
+
+[[printers_numbers]]
+pn = "0291"
+seq = 1
+
+[[sponsors]]
+member_id = "deluca"
+palegis_name = "DeLUCA"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "kinsey"
+palegis_name = "KINSEY"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "james"
+palegis_name = "JAMES"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "williams_dan"
+palegis_name = "D. WILLIAMS"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "delloso"
+palegis_name = "DELLOSO"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "webster"
+palegis_name = "WEBSTER"
+role = "co"
+seq = 5

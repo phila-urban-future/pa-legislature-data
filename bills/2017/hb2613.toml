@@ -1,0 +1,35 @@
+bill_id = "hb2613"
+chamber = "house"
+outcome = "died"
+palegis_id = "20170HB2613"
+prime_sponsor = "saccone"
+session_year = "2017"
+status = "Referred to VETERANS AFFAIRS AND EMERGENCY PREPAREDNESS, Sept. 11, 2018 [House]"
+title = "An Act amending Title 35 (Health and Safety) of the Pennsylvania Consolidated Statutes, in emergency medical services system, providing for identifying information and electronic devices."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2017/hb2613"
+
+[[actions]]
+action = "Referred to"
+body = "VETERANS AFFAIRS AND EMERGENCY PREPAREDNESS"
+chamber = "house"
+date = "2018-09-11"
+full_action = "Referred to VETERANS AFFAIRS AND EMERGENCY PREPAREDNESS, Sept. 11, 2018 [House]"
+pn = "3976"
+seq = 1
+
+[[printers_numbers]]
+pn = "3976"
+seq = 1
+
+[[sponsors]]
+member_id = "saccone"
+palegis_name = "SACCONE"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "mcneill"
+palegis_name = "J. McNEILL"
+role = "co"
+seq = 1

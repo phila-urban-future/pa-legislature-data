@@ -1,0 +1,59 @@
+bill_id = "hb1566"
+chamber = "house"
+outcome = "died"
+palegis_id = "20150HB1566"
+prime_sponsor = "lawrence"
+session_year = "2015"
+status = "Referred to TRANSPORTATION, Sept. 29, 2015 [House]"
+title = "An Act amending the act of June 1, 1945 (P.L.1242, No.428), known as the State Highway Law, providing for commemorative designations; and making editorial changes."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2015/hb1566"
+
+[[actions]]
+action = "Referred to"
+body = "TRANSPORTATION"
+chamber = "house"
+date = "2015-09-29"
+full_action = "Referred to TRANSPORTATION, Sept. 29, 2015 [House]"
+pn = "2246"
+seq = 1
+
+[[printers_numbers]]
+pn = "2246"
+seq = 1
+
+[[sponsors]]
+member_id = "lawrence"
+palegis_name = "LAWRENCE"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "costa_h21"
+palegis_name = "D. COSTA"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "diamond"
+palegis_name = "DIAMOND"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "james"
+palegis_name = "JAMES"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "keller_h85"
+palegis_name = "F. KELLER"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "ross"
+palegis_name = "ROSS"
+role = "co"
+seq = 5

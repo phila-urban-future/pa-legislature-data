@@ -1,0 +1,163 @@
+bill_id = "sb340"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20230SB0340"
+prime_sponsor = "mastriano"
+session_year = "2023"
+status = "Referred to EDUCATION, Oct. 25, 2023 [House]"
+title = "An Act amending the act of March 10, 1949 (P.L.30, No.14), known as the Public School Code of 1949, in terms and courses of study, providing for online curriculum availability."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2023/sb340"
+
+[[actions]]
+action = "Referred to"
+body = "EDUCATION"
+chamber = "senate"
+date = "2023-02-10"
+full_action = "Referred to EDUCATION, Feb. 10, 2023 [Senate]"
+pn = "0276"
+seq = 1
+
+[[actions]]
+action = "Reported as amended"
+body = "EDUCATION"
+chamber = "senate"
+date = "2023-09-19"
+full_action = "Reported as amended, Sept. 19, 2023 [Senate]"
+pn = "1101"
+seq = 2
+
+[[actions]]
+action = "First consideration"
+chamber = "senate"
+date = "2023-09-19"
+full_action = "First consideration, Sept. 19, 2023 [Senate]"
+pn = "1101"
+seq = 3
+
+[[actions]]
+action = "Second consideration"
+chamber = "senate"
+date = "2023-10-04"
+full_action = "Second consideration, Oct. 4, 2023 [Senate]"
+pn = "1101"
+seq = 4
+
+[[actions]]
+action = "Re-referred to"
+body = "APPROPRIATIONS"
+chamber = "senate"
+date = "2023-10-04"
+full_action = "Re-referred to APPROPRIATIONS, Oct. 4, 2023 [Senate]"
+pn = "1101"
+seq = 5
+
+[[actions]]
+action = "Re-reported as committed"
+body = "APPROPRIATIONS"
+chamber = "senate"
+date = "2023-10-24"
+full_action = "Re-reported as committed, Oct. 24, 2023 [Senate]"
+pn = "1101"
+seq = 6
+
+[[actions]]
+action = "Third consideration and final passage"
+chamber = "senate"
+date = "2023-10-24"
+full_action = "Third consideration and final passage, Oct. 24, 2023 (28-22) [Senate]"
+pn = "1101"
+seq = 7
+tally = "28-22"
+
+[[actions]]
+action = "(Remarks see Senate Journal Page"
+chamber = "senate"
+date = "2023-10-24"
+full_action = "(Remarks see Senate Journal Page 962-964), Oct. 24, 2023 [Senate]"
+pn = "1101"
+seq = 8
+
+[[actions]]
+action = "In the House"
+chamber = "house"
+full_action = "In the House [House]"
+pn = "1101"
+seq = 9
+
+[[actions]]
+action = "Referred to"
+body = "EDUCATION"
+chamber = "house"
+date = "2023-10-25"
+full_action = "Referred to EDUCATION, Oct. 25, 2023 [House]"
+pn = "1101"
+seq = 10
+
+[[printers_numbers]]
+pn = "1101"
+seq = 1
+
+[[printers_numbers]]
+pn = "0276"
+seq = 2
+
+[[sponsors]]
+member_id = "mastriano"
+palegis_name = "MASTRIANO"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "dush"
+palegis_name = "DUSH"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "ward_judy"
+palegis_name = "J. WARD"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "hutchinson"
+palegis_name = "HUTCHINSON"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "argall"
+palegis_name = "ARGALL"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "stefano"
+palegis_name = "STEFANO"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "brooks"
+palegis_name = "BROOKS"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "aument"
+palegis_name = "AUMENT"
+role = "co"
+seq = 7
+
+[[sponsors]]
+member_id = "gebhard"
+palegis_name = "GEBHARD"
+role = "co"
+seq = 8
+
+[[sponsors]]
+member_id = "phillips_hill"
+palegis_name = "PHILLIPS-HILL"
+role = "co"
+seq = 9

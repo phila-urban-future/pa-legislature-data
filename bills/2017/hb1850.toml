@@ -1,0 +1,89 @@
+bill_id = "hb1850"
+chamber = "house"
+outcome = "died"
+palegis_id = "20170HB1850"
+prime_sponsor = "cruz"
+session_year = "2017"
+status = "Re-referred to URBAN AFFAIRS, Dec. 6, 2017 [House]"
+title = 'An Act amending the act of December 1, 2004 (P.L.1766, No.227), entitled "An act authorizing cities of the first class that have adopted a home rule charter to enforce ordinances, rules and regulations prohibiting dumping or disposal of waste, trash or debris," further providing for enforcement of trash laws.'
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2017/hb1850"
+
+[[actions]]
+action = "Referred to"
+body = "LOCAL GOVERNMENT"
+chamber = "house"
+date = "2017-10-10"
+full_action = "Referred to LOCAL GOVERNMENT, Oct. 10, 2017 [House]"
+pn = "2551"
+seq = 1
+
+[[actions]]
+action = "Reported with request to re-refer to"
+body = "URBAN AFFAIRS"
+chamber = "house"
+date = "2017-12-06"
+full_action = "Reported with request to re-refer to URBAN AFFAIRS, Dec. 6, 2017 [House]"
+pn = "2551"
+seq = 2
+
+[[actions]]
+action = "Re-referred to"
+body = "URBAN AFFAIRS"
+chamber = "house"
+date = "2017-12-06"
+full_action = "Re-referred to URBAN AFFAIRS, Dec. 6, 2017 [House]"
+pn = "2551"
+seq = 3
+
+[[printers_numbers]]
+pn = "2551"
+seq = 1
+
+[[sponsors]]
+member_id = "cruz"
+palegis_name = "CRUZ"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "youngblood"
+palegis_name = "YOUNGBLOOD"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "vazquez"
+palegis_name = "VAZQUEZ"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "brown_h190"
+palegis_name = "V. BROWN"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "thomas"
+palegis_name = "THOMAS"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "driscoll"
+palegis_name = "DRISCOLL"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "murt"
+palegis_name = "MURT"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "costa_h21"
+palegis_name = "D. COSTA"
+role = "co"
+seq = 7

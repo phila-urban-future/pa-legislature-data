@@ -1,0 +1,65 @@
+bill_id = "hb2962"
+chamber = "house"
+outcome = "died"
+palegis_id = "20190HB2962"
+prime_sponsor = "comitta_h156"
+session_year = "2019"
+status = "Referred to EDUCATION, Nov. 5, 2020 [House]"
+title = "An Act amending the act of March 10, 1949 (P.L.30, No.14), known as the Public School Code of 1949, in terms and courses of study, further providing for pandemic of 2020."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2019/hb2962"
+
+[[actions]]
+action = "Referred to"
+body = "EDUCATION"
+chamber = "house"
+date = "2020-11-05"
+full_action = "Referred to EDUCATION, Nov. 5, 2020 [House]"
+pn = "4596"
+seq = 1
+
+[[printers_numbers]]
+pn = "4596"
+seq = 1
+
+[[sponsors]]
+member_id = "comitta_h156"
+palegis_name = "COMITTA"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "galloway"
+palegis_name = "GALLOWAY"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "hanbidge"
+palegis_name = "HANBIDGE"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "sanchez"
+palegis_name = "SANCHEZ"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "roebuck"
+palegis_name = "ROEBUCK"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "neilson"
+palegis_name = "NEILSON"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "driscoll"
+palegis_name = "DRISCOLL"
+role = "co"
+seq = 6

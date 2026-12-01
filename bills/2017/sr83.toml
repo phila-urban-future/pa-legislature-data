@@ -1,0 +1,41 @@
+bill_id = "sr83"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20170SR0083"
+prime_sponsor = "folmer"
+session_year = "2017"
+status = "Referred to BANKING AND INSURANCE, April 24, 2017 [Senate]"
+title = "A Resolution urging the Congress of the United States to enact legislation to reinstate the separation of commercial and investment banking functions in effect under the Glass-Steagall Act and support repeal of the Dodd-Frank Wall Street Reform and Consumer Protection Act."
+type = "Senate Resolution"
+url = "https://www.palegis.us/legislation/bills/2017/sr83"
+
+[[actions]]
+action = "Referred to"
+body = "BANKING AND INSURANCE"
+chamber = "senate"
+date = "2017-04-24"
+full_action = "Referred to BANKING AND INSURANCE, April 24, 2017 [Senate]"
+pn = "0739"
+seq = 1
+
+[[printers_numbers]]
+pn = "0739"
+seq = 1
+
+[[sponsors]]
+member_id = "folmer"
+palegis_name = "FOLMER"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "mensch"
+palegis_name = "MENSCH"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "stefano"
+palegis_name = "STEFANO"
+role = "co"
+seq = 2

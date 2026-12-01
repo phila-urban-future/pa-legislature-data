@@ -1,0 +1,101 @@
+bill_id = "hb2214"
+chamber = "house"
+outcome = "died"
+palegis_id = "20190HB2214"
+prime_sponsor = "burgos"
+session_year = "2019"
+status = "Re-referred to URBAN AFFAIRS, Jan. 22, 2020 [House]"
+title = "An Act amending Title 42 (Judiciary and Judicial Procedure) of the Pennsylvania Consolidated Statutes, in matters affecting government units, further providing for definitions and for governmental immunity generally."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2019/hb2214"
+
+[[actions]]
+action = "Referred to"
+body = "LOCAL GOVERNMENT"
+chamber = "house"
+date = "2020-01-14"
+full_action = "Referred to LOCAL GOVERNMENT, Jan. 14, 2020 [House]"
+pn = "3128"
+seq = 1
+
+[[actions]]
+action = "Reported with request to re-refer to"
+body = "URBAN AFFAIRS"
+chamber = "house"
+date = "2020-01-22"
+full_action = "Reported with request to re-refer to URBAN AFFAIRS, Jan. 22, 2020 [House]"
+pn = "3128"
+seq = 2
+
+[[actions]]
+action = "Re-referred to"
+body = "URBAN AFFAIRS"
+chamber = "house"
+date = "2020-01-22"
+full_action = "Re-referred to URBAN AFFAIRS, Jan. 22, 2020 [House]"
+pn = "3128"
+seq = 3
+
+[[printers_numbers]]
+pn = "3128"
+seq = 1
+
+[[sponsors]]
+member_id = "burgos"
+palegis_name = "BURGOS"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "kinsey"
+palegis_name = "KINSEY"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "hohenstein"
+palegis_name = "HOHENSTEIN"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "hill_evans"
+palegis_name = "HILL-EVANS"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "mcclinton"
+palegis_name = "McCLINTON"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "youngblood"
+palegis_name = "YOUNGBLOOD"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "millard"
+palegis_name = "MILLARD"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "deluca"
+palegis_name = "DeLUCA"
+role = "co"
+seq = 7
+
+[[sponsors]]
+member_id = "ciresi"
+palegis_name = "CIRESI"
+role = "co"
+seq = 8
+
+[[sponsors]]
+member_id = "kim_h103"
+palegis_name = "KIM"
+role = "co"
+seq = 9

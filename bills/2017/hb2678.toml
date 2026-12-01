@@ -1,0 +1,66 @@
+bill_id = "hb2678"
+chamber = "house"
+outcome = "died"
+palegis_id = "20170HB2678"
+prime_sponsor = "o_neill"
+session_year = "2017"
+status = "Laid on the table, Oct. 9, 2018 [House]"
+title = "An Act amending the act of April 9, 1929 (P.L.177, No.175), known as The Administrative Code of 1929, in administrative organization, repealing provisions relating to employees with access to Federal tax information and providing for criminal history background checks of employees and contractors with access to Federal tax information."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2017/hb2678"
+
+[[actions]]
+action = "Referred to"
+body = "FINANCE"
+chamber = "house"
+date = "2018-10-01"
+full_action = "Referred to FINANCE, Oct. 1, 2018 [House]"
+pn = "4124"
+seq = 1
+
+[[actions]]
+action = "Reported as committed"
+body = "FINANCE"
+chamber = "house"
+date = "2018-10-09"
+full_action = "Reported as committed, Oct. 9, 2018 [House]"
+pn = "4124"
+seq = 2
+
+[[actions]]
+action = "First consideration"
+chamber = "house"
+date = "2018-10-09"
+full_action = "First consideration, Oct. 9, 2018 [House]"
+pn = "4124"
+seq = 3
+
+[[actions]]
+action = "Laid on the table"
+chamber = "house"
+date = "2018-10-09"
+full_action = "Laid on the table, Oct. 9, 2018 [House]"
+pn = "4124"
+seq = 4
+
+[[printers_numbers]]
+pn = "4124"
+seq = 1
+
+[[sponsors]]
+member_id = "o_neill"
+palegis_name = "B. O'NEILL"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "wheatley"
+palegis_name = "WHEATLEY"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "davidson_h164"
+palegis_name = "DAVIDSON"
+role = "co"
+seq = 2

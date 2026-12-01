@@ -1,0 +1,180 @@
+bill_id = "sb1313"
+chamber = "senate"
+cosponsorship_memo_title = "Coming Home to Hunt"
+cosponsorship_memo_url = "https://www.palegis.us/senate/co-sponsorship/memo?memoID=48553&document=SB1313"
+outcome = "pending"
+palegis_id = "20250SB1313"
+prime_sponsor = "rothman"
+session_year = "2025"
+status = "Laid on the table"
+title = "An Act amending Title 34 (Game) of the Pennsylvania Consolidated Statutes, in hunting and furtaking licenses, providing for Native Pennsylvanian Annual License; and imposing penalties."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2025/sb1313"
+
+[[actions]]
+action = "Referred to"
+body = "GAME AND FISHERIES"
+chamber = "senate"
+date = "2026-04-28"
+full_action = "Referred to GAME AND FISHERIES, April 28, 2026"
+pn = "1651"
+seq = 1
+
+[[actions]]
+action = "Reported as committed"
+body = "GAME AND FISHERIES"
+chamber = "senate"
+date = "2026-05-06"
+full_action = "Reported as committed, May 6, 2026"
+pn = "1651"
+seq = 2
+
+[[actions]]
+action = "First consideration"
+chamber = "senate"
+date = "2026-05-06"
+full_action = "First consideration, May 6, 2026"
+pn = "1651"
+seq = 3
+
+[[actions]]
+action = "Second consideration"
+chamber = "senate"
+date = "2026-06-01"
+full_action = "Second consideration, June 1, 2026"
+pn = "1651"
+seq = 4
+
+[[actions]]
+action = "Re-referred to"
+body = "APPROPRIATIONS"
+chamber = "senate"
+date = "2026-06-01"
+full_action = "Re-referred to APPROPRIATIONS, June 1, 2026"
+pn = "1651"
+seq = 5
+
+[[actions]]
+action = "Re-reported as committed"
+body = "APPROPRIATIONS"
+chamber = "senate"
+date = "2026-06-01"
+full_action = "Re-reported as committed, June 1, 2026"
+pn = "1651"
+seq = 6
+
+[[actions]]
+action = "Amended on third consideration"
+chamber = "senate"
+date = "2026-06-08"
+full_action = "Amended on third consideration, June 8, 2026"
+pn = "1795"
+seq = 7
+
+[[actions]]
+action = "(Remarks see Senate Journal Page"
+chamber = "senate"
+date = "2026-10-09"
+full_action = "(Remarks see Senate Journal Page 380), June 8, 2026"
+pn = "1795"
+seq = 8
+
+[[actions]]
+action = "Third consideration and final passage"
+chamber = "senate"
+date = "2026-06-09"
+full_action = "Third consideration and final passage, June 9, 2026 (48-1)"
+pn = "1795"
+seq = 9
+tally = "48-1"
+
+[[actions]]
+action = "(Remarks see Senate Journal Page"
+chamber = "senate"
+date = "2026-10-09"
+full_action = "(Remarks see Senate Journal Page 400-401), June 9, 2026"
+pn = "1795"
+seq = 10
+
+[[actions]]
+action = "In the House"
+chamber = "house"
+date = "2026-06-10"
+full_action = "In the House"
+pn = "1795"
+seq = 11
+
+[[actions]]
+action = "Referred to"
+body = "GAME AND FISHERIES"
+chamber = "house"
+date = "2026-06-10"
+full_action = "Referred to GAME AND FISHERIES, June 10, 2026"
+pn = "1795"
+seq = 12
+
+[[actions]]
+action = "Reported as amended"
+body = "GAME AND FISHERIES"
+chamber = "house"
+date = "2026-06-24"
+full_action = "Reported as amended, June 24, 2026"
+pn = "1839"
+seq = 13
+
+[[actions]]
+action = "First consideration"
+chamber = "house"
+date = "2026-06-24"
+full_action = "First consideration, June 24, 2026"
+pn = "1839"
+seq = 14
+
+[[actions]]
+action = "Laid on the table"
+chamber = "house"
+date = "2026-06-24"
+full_action = "Laid on the table, June 24, 2026"
+pn = "1839"
+seq = 15
+
+[[amendments]]
+amends_pn = "1651"
+chamber = "senate"
+date = "2026-06-08"
+number = "A03478"
+url = "https://www.palegis.us/legislation/amendments/text/2025/0/A03478"
+
+[[amendments]]
+amends_pn = "1795"
+chamber = "house"
+date = "2026-06-24"
+number = "A03906"
+url = "https://www.palegis.us/legislation/amendments/text/2025/0/A03906"
+
+[[printers_numbers]]
+pdf_url = "https://www.palegis.us/legislation/bills/text/PDF/2025/0/SB1313/PN1839"
+pn = "1839"
+seq = 1
+
+[[printers_numbers]]
+pdf_url = "https://www.palegis.us/legislation/bills/text/PDF/2025/0/SB1313/PN1795"
+pn = "1795"
+seq = 2
+
+[[printers_numbers]]
+pdf_url = "https://www.palegis.us/legislation/bills/text/PDF/2025/0/SB1313/PN1651"
+pn = "1651"
+seq = 3
+
+[[sponsors]]
+member_id = "rothman"
+palegis_name = "ROTHMAN"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "stefano"
+palegis_name = "STEFANO"
+role = "co"
+seq = 1

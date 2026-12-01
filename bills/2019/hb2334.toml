@@ -1,0 +1,65 @@
+bill_id = "hb2334"
+chamber = "house"
+outcome = "died"
+palegis_id = "20190HB2334"
+prime_sponsor = "davis_h35"
+session_year = "2019"
+status = "Referred to LOCAL GOVERNMENT, March 10, 2020 [House]"
+title = "An Act amending Title 53 (Municipalities Generally) of the Pennsylvania Consolidated Statutes, in general provisions relating to home rule and optional plan government, further providing for limitation on municipal powers."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2019/hb2334"
+
+[[actions]]
+action = "Referred to"
+body = "LOCAL GOVERNMENT"
+chamber = "house"
+date = "2020-03-10"
+full_action = "Referred to LOCAL GOVERNMENT, March 10, 2020 [House]"
+pn = "3439"
+seq = 1
+
+[[printers_numbers]]
+pn = "3439"
+seq = 1
+
+[[sponsors]]
+member_id = "davis_h35"
+palegis_name = "A. DAVIS"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "readshaw"
+palegis_name = "READSHAW"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "hill_evans"
+palegis_name = "HILL-EVANS"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "kortz"
+palegis_name = "KORTZ"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "youngblood"
+palegis_name = "YOUNGBLOOD"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "deasy"
+palegis_name = "DEASY"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "lee"
+palegis_name = "LEE"
+role = "co"
+seq = 6

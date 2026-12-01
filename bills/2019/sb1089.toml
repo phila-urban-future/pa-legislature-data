@@ -1,0 +1,96 @@
+bill_id = "sb1089"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20190SB1089"
+prime_sponsor = "ward_judy"
+session_year = "2019"
+status = "Laid on the table (Pursuant to Senate Rule 9), Sept. 21, 2020 [Senate]"
+title = "An Act repealing the act of September 1, 1965 (P.L.420, No.215), known as The Frozen Dessert Law."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2019/sb1089"
+
+[[actions]]
+action = "Referred to"
+body = "AGRICULTURE AND RURAL AFFAIRS"
+chamber = "senate"
+date = "2020-03-11"
+full_action = "Referred to AGRICULTURE AND RURAL AFFAIRS, March 11, 2020 [Senate]"
+pn = "1588"
+seq = 1
+
+[[actions]]
+action = "Reported as committed"
+body = "AGRICULTURE AND RURAL AFFAIRS"
+chamber = "senate"
+date = "2020-06-23"
+full_action = "Reported as committed, June 23, 2020 [Senate]"
+pn = "1588"
+seq = 2
+
+[[actions]]
+action = "First consideration"
+chamber = "senate"
+date = "2020-06-23"
+full_action = "First consideration, June 23, 2020 [Senate]"
+pn = "1588"
+seq = 3
+
+[[actions]]
+action = "Laid on the table (Pursuant to Senate Rule 9)"
+chamber = "senate"
+date = "2020-09-21"
+full_action = "Laid on the table (Pursuant to Senate Rule 9), Sept. 21, 2020 [Senate]"
+pn = "1588"
+seq = 4
+
+[[printers_numbers]]
+pn = "1588"
+seq = 1
+
+[[sponsors]]
+member_id = "ward_judy"
+palegis_name = "J. WARD"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "vogel"
+palegis_name = "VOGEL"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "argall"
+palegis_name = "ARGALL"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "phillips_hill"
+palegis_name = "PHILLIPS-HILL"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "mensch"
+palegis_name = "MENSCH"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "martin"
+palegis_name = "MARTIN"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "blake"
+palegis_name = "BLAKE"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "pittman"
+palegis_name = "PITTMAN"
+role = "co"
+seq = 7

@@ -1,0 +1,74 @@
+bill_id = "hr231"
+chamber = "house"
+outcome = "died"
+palegis_id = "20210HR0231"
+prime_sponsor = "o_neal"
+session_year = "2021"
+status = "Reported as committed, Oct. 24, 2022 [House]"
+title = "A Concurrent Resolution encouraging the Pennsylvania Supreme Court to make the investigation and disciplinary process of lawyers more transparent."
+type = "House Resolution"
+url = "https://www.palegis.us/legislation/bills/2021/hr231"
+
+[[actions]]
+action = "Referred to"
+body = "JUDICIARY"
+chamber = "house"
+date = "2022-09-21"
+full_action = "Referred to JUDICIARY, Sept. 21, 2022 [House]"
+pn = "3516"
+seq = 1
+
+[[actions]]
+action = "Reported as committed"
+body = "JUDICIARY"
+chamber = "house"
+date = "2022-10-24"
+full_action = "Reported as committed, Oct. 24, 2022 [House]"
+pn = "3516"
+seq = 2
+
+[[printers_numbers]]
+pn = "3516"
+seq = 1
+
+[[sponsors]]
+member_id = "o_neal"
+palegis_name = "O'NEAL"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "maloney"
+palegis_name = "MALONEY"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "millard"
+palegis_name = "MILLARD"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "ryan"
+palegis_name = "RYAN"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "owlett"
+palegis_name = "OWLETT"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "gillen"
+palegis_name = "GILLEN"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "zimmerman"
+palegis_name = "ZIMMERMAN"
+role = "co"
+seq = 6

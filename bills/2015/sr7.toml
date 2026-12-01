@@ -1,0 +1,130 @@
+bill_id = "sr7"
+chamber = "senate"
+outcome = "passed"
+palegis_id = "20150SR0007"
+prime_sponsor = "hughes"
+session_year = "2015"
+status = "Transmitted as directed, June 30, 2016 [Senate]"
+title = "A Resolution directing the Joint State Government Commission to study the issue of student suicide in higher education, to establish an advisory committee to conduct a thorough and comprehensive analysis of the underlying causes of student suicide and to report to the Senate with its findings and recommendations."
+type = "Senate Resolution"
+url = "https://www.palegis.us/legislation/bills/2015/sr7"
+
+[[actions]]
+action = "Referred to"
+body = "EDUCATION"
+chamber = "senate"
+date = "2015-01-23"
+full_action = "Referred to EDUCATION, Jan. 23, 2015 [Senate]"
+pn = "0193"
+seq = 1
+
+[[actions]]
+action = "Reported as amended"
+body = "EDUCATION"
+chamber = "senate"
+date = "2016-06-27"
+full_action = "Reported as amended, June 27, 2016 [Senate]"
+pn = "1982"
+seq = 2
+
+[[actions]]
+action = "Adopted"
+chamber = "senate"
+date = "2016-06-28"
+full_action = "Adopted, June 28, 2016 [Senate]"
+pn = "1982"
+seq = 3
+
+[[actions]]
+action = "Transmitted as directed"
+chamber = "senate"
+date = "2016-06-30"
+full_action = "Transmitted as directed, June 30, 2016 [Senate]"
+pn = "1982"
+seq = 4
+
+[[printers_numbers]]
+pn = "1982"
+seq = 1
+
+[[printers_numbers]]
+pn = "0193"
+seq = 2
+
+[[sponsors]]
+member_id = "hughes"
+palegis_name = "HUGHES"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "fontana"
+palegis_name = "FONTANA"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "teplitz"
+palegis_name = "TEPLITZ"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "farnese"
+palegis_name = "FARNESE"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "brewster"
+palegis_name = "BREWSTER"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "tartaglione"
+palegis_name = "TARTAGLIONE"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "leach"
+palegis_name = "LEACH"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "smith_s37"
+palegis_name = "SMITH"
+role = "co"
+seq = 7
+
+[[sponsors]]
+member_id = "yudichak"
+palegis_name = "YUDICHAK"
+role = "co"
+seq = 8
+
+[[sponsors]]
+member_id = "costa"
+palegis_name = "COSTA"
+role = "co"
+seq = 9
+
+[[sponsors]]
+member_id = "vance"
+palegis_name = "VANCE"
+role = "co"
+seq = 10
+
+[[sponsors]]
+member_id = "rafferty"
+palegis_name = "RAFFERTY"
+role = "co"
+seq = 11
+
+[[sponsors]]
+member_id = "browne"
+palegis_name = "BROWNE"
+role = "co"
+seq = 12

@@ -1,0 +1,35 @@
+bill_id = "hb2472"
+chamber = "house"
+outcome = "died"
+palegis_id = "20210HB2472"
+prime_sponsor = "cruz"
+session_year = "2021"
+status = "Referred to CHILDREN AND YOUTH, April 4, 2022 [House]"
+title = "An Act requiring certain facilities and persons that provide child care to install video camera surveillance systems; and conferring powers and duties on the Department of Human Services."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2021/hb2472"
+
+[[actions]]
+action = "Referred to"
+body = "CHILDREN AND YOUTH"
+chamber = "house"
+date = "2022-04-04"
+full_action = "Referred to CHILDREN AND YOUTH, April 4, 2022 [House]"
+pn = "2917"
+seq = 1
+
+[[printers_numbers]]
+pn = "2917"
+seq = 1
+
+[[sponsors]]
+member_id = "cruz"
+palegis_name = "CRUZ"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "neilson"
+palegis_name = "NEILSON"
+role = "co"
+seq = 1

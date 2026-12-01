@@ -1,0 +1,59 @@
+bill_id = "sb1311"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20190SB1311"
+prime_sponsor = "arnold"
+session_year = "2019"
+status = "Referred to FINANCE, Sept. 18, 2020 [Senate]"
+title = "An Act amending the act of July 8, 1978 (P.L.752, No.140), known as the Public Employee Pension Forfeiture Act, further providing for definitions and for disqualification and forfeiture of benefits."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2019/sb1311"
+
+[[actions]]
+action = "Referred to"
+body = "FINANCE"
+chamber = "senate"
+date = "2020-09-18"
+full_action = "Referred to FINANCE, Sept. 18, 2020 [Senate]"
+pn = "1959"
+seq = 1
+
+[[printers_numbers]]
+pn = "1959"
+seq = 1
+
+[[sponsors]]
+member_id = "arnold"
+palegis_name = "ARNOLD"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "mensch"
+palegis_name = "MENSCH"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "phillips_hill"
+palegis_name = "PHILLIPS-HILL"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "pittman"
+palegis_name = "PITTMAN"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "stefano"
+palegis_name = "STEFANO"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "baker"
+palegis_name = "BAKER"
+role = "co"
+seq = 5

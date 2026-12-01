@@ -1,0 +1,50 @@
+bill_id = "hb1876"
+chamber = "house"
+cosponsorship_memo_title = "Filling Vacancies in City and County Offices by Special Election"
+cosponsorship_memo_url = "https://www.palegis.us/house/co-sponsorship/memo?memoID=47373&document=HB1876"
+outcome = "pending"
+palegis_id = "20250HB1876"
+prime_sponsor = "guzman"
+session_year = "2025"
+status = "Referred to LOCAL GOVERNMENT"
+title = "An Act amending Titles 11 (Cities) and 16 (Counties) of the Pennsylvania Consolidated Statutes, further providing for vacancies in elected offices in cities of the first class, cities of the second class, cities of the second class A and cities of the third class; in county commissioners and chief clerks, further providing for election and vacancies; and making repeals."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2025/hb1876"
+
+[[actions]]
+action = "Referred to"
+body = "LOCAL GOVERNMENT"
+chamber = "house"
+date = "2025-09-25"
+full_action = "Referred to LOCAL GOVERNMENT, Sept. 25, 2025"
+pn = "2333"
+seq = 1
+
+[[printers_numbers]]
+pdf_url = "https://www.palegis.us/legislation/bills/text/PDF/2025/0/HB1876/PN2333"
+pn = "2333"
+seq = 1
+
+[[sponsors]]
+member_id = "guzman"
+palegis_name = "GUZMAN"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "hill_evans"
+palegis_name = "HILL-EVANS"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "donahue"
+palegis_name = "DONAHUE"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "abney"
+palegis_name = "ABNEY"
+role = "co"
+seq = 3

@@ -1,0 +1,77 @@
+bill_id = "sb522"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20190SB0522"
+prime_sponsor = "street"
+session_year = "2019"
+status = "Referred to FINANCE, April 4, 2019 [Senate]"
+title = "An Act amending the act of March 4, 1971 (P.L.6, No.2), known as the Tax Reform Code of 1971, in research and development tax credit, further providing for limitation on credits; and providing for Angel Investment Tax Credit."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2019/sb522"
+
+[[actions]]
+action = "Referred to"
+body = "FINANCE"
+chamber = "senate"
+date = "2019-04-04"
+full_action = "Referred to FINANCE, April 4, 2019 [Senate]"
+pn = "0553"
+seq = 1
+
+[[printers_numbers]]
+pn = "0553"
+seq = 1
+
+[[sponsors]]
+member_id = "street"
+palegis_name = "STREET"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "gordner"
+palegis_name = "GORDNER"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "santarsiero"
+palegis_name = "SANTARSIERO"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "farnese"
+palegis_name = "FARNESE"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "dinniman"
+palegis_name = "DINNIMAN"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "schwank"
+palegis_name = "SCHWANK"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "costa"
+palegis_name = "COSTA"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "yudichak"
+palegis_name = "YUDICHAK"
+role = "co"
+seq = 7
+
+[[sponsors]]
+member_id = "blake"
+palegis_name = "BLAKE"
+role = "co"
+seq = 8

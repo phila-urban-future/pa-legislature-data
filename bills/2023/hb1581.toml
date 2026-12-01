@@ -1,0 +1,41 @@
+bill_id = "hb1581"
+chamber = "house"
+outcome = "died"
+palegis_id = "20230HB1581"
+prime_sponsor = "brown_marla"
+session_year = "2023"
+status = "Referred to PROFESSIONAL LICENSURE, July 18, 2023 [House]"
+title = "An Act amending the act of May 3, 1933 (P.L.242, No.86), referred to as the Cosmetology Law, further providing for definitions."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2023/hb1581"
+
+[[actions]]
+action = "Referred to"
+body = "PROFESSIONAL LICENSURE"
+chamber = "house"
+date = "2023-07-18"
+full_action = "Referred to PROFESSIONAL LICENSURE, July 18, 2023 [House]"
+pn = "1856"
+seq = 1
+
+[[printers_numbers]]
+pn = "1856"
+seq = 1
+
+[[sponsors]]
+member_id = "brown_marla"
+palegis_name = "M. BROWN"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "jones_mike"
+palegis_name = "M. JONES"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "keefer_h92"
+palegis_name = "KEEFER"
+role = "co"
+seq = 2

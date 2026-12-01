@@ -1,0 +1,83 @@
+bill_id = "hb2660"
+chamber = "house"
+outcome = "died"
+palegis_id = "20170HB2660"
+prime_sponsor = "roe"
+session_year = "2017"
+status = "Referred to STATE GOVERNMENT, Sept. 24, 2018 [House]"
+title = "An Act amending Title 25 (Elections) of the Pennsylvania Consolidated Statutes, in voting procedures, providing for assistance for certain qualified electors."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2017/hb2660"
+
+[[actions]]
+action = "Referred to"
+body = "STATE GOVERNMENT"
+chamber = "house"
+date = "2018-09-24"
+full_action = "Referred to STATE GOVERNMENT, Sept. 24, 2018 [House]"
+pn = "4042"
+seq = 1
+
+[[printers_numbers]]
+pn = "4042"
+seq = 1
+
+[[sponsors]]
+member_id = "roe"
+palegis_name = "ROE"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "mcneill"
+palegis_name = "J. McNEILL"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "barrar"
+palegis_name = "BARRAR"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "ward_h80"
+palegis_name = "WARD"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "davis"
+palegis_name = "DAVIS"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "charlton"
+palegis_name = "CHARLTON"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "hill_evans"
+palegis_name = "HILL-EVANS"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "deluca"
+palegis_name = "DeLUCA"
+role = "co"
+seq = 7
+
+[[sponsors]]
+member_id = "warren"
+palegis_name = "WARREN"
+role = "co"
+seq = 8
+
+[[sponsors]]
+member_id = "bradford"
+palegis_name = "BRADFORD"
+role = "co"
+seq = 9

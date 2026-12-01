@@ -1,0 +1,151 @@
+bill_id = "hr235"
+chamber = "house"
+outcome = "passed"
+palegis_id = "20230HR0235"
+prime_sponsor = "flood"
+session_year = "2023"
+status = "(Remarks see House Journal Page 1482-1483), Nov. 13, 2023 [House]"
+title = 'A Resolution designating the week of November 12 through 18, 2023, as "Kindness Week" in Pennsylvania.'
+type = "House Resolution"
+url = "https://www.palegis.us/legislation/bills/2023/hr235"
+
+[[actions]]
+action = "Referred to"
+body = "STATE GOVERNMENT"
+chamber = "house"
+date = "2023-10-04"
+full_action = "Referred to STATE GOVERNMENT, Oct. 4, 2023 [House]"
+pn = "2111"
+seq = 1
+
+[[actions]]
+action = "Reported as committed"
+body = "STATE GOVERNMENT"
+chamber = "house"
+date = "2023-10-31"
+full_action = "Reported as committed, Oct. 31, 2023 [House]"
+pn = "2111"
+seq = 2
+
+[[actions]]
+action = "Adopted"
+chamber = "house"
+date = "2023-11-13"
+full_action = "Adopted, Nov. 13, 2023 (201-2) [House]"
+pn = "2111"
+seq = 3
+tally = "201-2"
+
+[[actions]]
+action = "(Remarks see House Journal Page"
+chamber = "house"
+date = "2023-11-13"
+full_action = "(Remarks see House Journal Page 1482-1483), Nov. 13, 2023 [House]"
+pn = "2111"
+seq = 4
+
+[[printers_numbers]]
+pn = "2111"
+seq = 1
+
+[[sponsors]]
+member_id = "flood"
+palegis_name = "FLOOD"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "mackenzie"
+palegis_name = "M. MACKENZIE"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "schlossberg"
+palegis_name = "SCHLOSSBERG"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "pickett"
+palegis_name = "PICKETT"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "kauffman"
+palegis_name = "KAUFFMAN"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "khan"
+palegis_name = "KHAN"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "rowe"
+palegis_name = "ROWE"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "nelson_eric"
+palegis_name = "E. NELSON"
+role = "co"
+seq = 7
+
+[[sponsors]]
+member_id = "rader"
+palegis_name = "RADER"
+role = "co"
+seq = 8
+
+[[sponsors]]
+member_id = "mackenzie_h187"
+palegis_name = "R. MACKENZIE"
+role = "co"
+seq = 9
+
+[[sponsors]]
+member_id = "mako"
+palegis_name = "MAKO"
+role = "co"
+seq = 10
+
+[[sponsors]]
+member_id = "kazeem"
+palegis_name = "KAZEEM"
+role = "co"
+seq = 11
+
+[[sponsors]]
+member_id = "neilson"
+palegis_name = "NEILSON"
+role = "co"
+seq = 12
+
+[[sponsors]]
+member_id = "freeman"
+palegis_name = "FREEMAN"
+role = "co"
+seq = 13
+
+[[sponsors]]
+member_id = "delozier"
+palegis_name = "DELOZIER"
+role = "co"
+seq = 14
+
+[[sponsors]]
+member_id = "mcneill"
+palegis_name = "McNEILL"
+role = "co"
+seq = 15
+
+[[sponsors]]
+member_id = "daley"
+palegis_name = "DALEY"
+role = "co"
+seq = 16

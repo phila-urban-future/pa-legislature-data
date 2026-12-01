@@ -1,0 +1,71 @@
+bill_id = "sb981"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20230SB0981"
+prime_sponsor = "boscola"
+session_year = "2023"
+status = "Referred to JUDICIARY, Nov. 6, 2023 [Senate]"
+title = "An Act amending Title 61 (Prisons and Parole) of the Pennsylvania Consolidated Statutes, establishing the Prison Industry Enhancement Authority; and, in safe community reentry, further providing for Safe Community Reentry Program."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2023/sb981"
+
+[[actions]]
+action = "Referred to"
+body = "JUDICIARY"
+chamber = "senate"
+date = "2023-11-06"
+full_action = "Referred to JUDICIARY, Nov. 6, 2023 [Senate]"
+pn = "1209"
+seq = 1
+
+[[printers_numbers]]
+pn = "1209"
+seq = 1
+
+[[sponsors]]
+member_id = "boscola"
+palegis_name = "BOSCOLA"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "street"
+palegis_name = "STREET"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "fontana"
+palegis_name = "FONTANA"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "kane"
+palegis_name = "KANE"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "dillon"
+palegis_name = "DILLON"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "comitta"
+palegis_name = "COMITTA"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "tartaglione"
+palegis_name = "TARTAGLIONE"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "costa"
+palegis_name = "COSTA"
+role = "co"
+seq = 7

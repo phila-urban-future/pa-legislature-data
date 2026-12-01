@@ -1,0 +1,65 @@
+bill_id = "sb1249"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20150SB1249"
+prime_sponsor = "hughes"
+session_year = "2015"
+status = "Referred to APPROPRIATIONS, June 6, 2016 [Senate]"
+title = "An Act making appropriations from the Philadelphia Taxicab and Limousine Regulatory Fund and the Philadelphia Taxicab Medallion Fund to the Philadelphia Parking Authority for fiscal year July 1, 2016, to June 30, 2017."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2015/sb1249"
+
+[[actions]]
+action = "Referred to"
+body = "APPROPRIATIONS"
+chamber = "senate"
+date = "2016-06-06"
+full_action = "Referred to APPROPRIATIONS, June 6, 2016 [Senate]"
+pn = "1880"
+seq = 1
+
+[[printers_numbers]]
+pn = "1880"
+seq = 1
+
+[[sponsors]]
+member_id = "hughes"
+palegis_name = "HUGHES"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "kitchen"
+palegis_name = "KITCHEN"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "haywood"
+palegis_name = "HAYWOOD"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "williams_anthony"
+palegis_name = "WILLIAMS"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "farnese"
+palegis_name = "FARNESE"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "sabatina_s5"
+palegis_name = "SABATINA"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "tartaglione"
+palegis_name = "TARTAGLIONE"
+role = "co"
+seq = 6

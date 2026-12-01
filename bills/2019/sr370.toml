@@ -1,0 +1,59 @@
+bill_id = "sr370"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20190SR0370"
+prime_sponsor = "dinniman"
+session_year = "2019"
+status = "Referred to HEALTH AND HUMAN SERVICES, Oct. 2, 2020 [Senate]"
+title = "A Resolution raising awareness of the dangers of smoking and vaping during the COVID-19 pandemic."
+type = "Senate Resolution"
+url = "https://www.palegis.us/legislation/bills/2019/sr370"
+
+[[actions]]
+action = "Referred to"
+body = "HEALTH AND HUMAN SERVICES"
+chamber = "senate"
+date = "2020-10-02"
+full_action = "Referred to HEALTH AND HUMAN SERVICES, Oct. 2, 2020 [Senate]"
+pn = "2058"
+seq = 1
+
+[[printers_numbers]]
+pn = "2058"
+seq = 1
+
+[[sponsors]]
+member_id = "dinniman"
+palegis_name = "DINNIMAN"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "farnese"
+palegis_name = "FARNESE"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "collett"
+palegis_name = "COLLETT"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "pittman"
+palegis_name = "PITTMAN"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "costa"
+palegis_name = "COSTA"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "street"
+palegis_name = "STREET"
+role = "co"
+seq = 5

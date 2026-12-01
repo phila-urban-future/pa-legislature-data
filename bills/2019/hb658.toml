@@ -1,0 +1,59 @@
+bill_id = "hb658"
+chamber = "house"
+outcome = "died"
+palegis_id = "20190HB0658"
+prime_sponsor = "murt"
+session_year = "2019"
+status = "Referred to JUDICIARY, March 1, 2019 [House]"
+title = "An Act amending the act of July 9, 1976 (P.L.817, No.143), known as the Mental Health Procedures Act, in involuntary examination and treatment, further providing for persons who may be subject to involuntary emergency examination and treatment."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2019/hb658"
+
+[[actions]]
+action = "Referred to"
+body = "JUDICIARY"
+chamber = "house"
+date = "2019-03-01"
+full_action = "Referred to JUDICIARY, March 1, 2019 [House]"
+pn = "0671"
+seq = 1
+
+[[printers_numbers]]
+pn = "0671"
+seq = 1
+
+[[sponsors]]
+member_id = "murt"
+palegis_name = "MURT"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "hill_evans"
+palegis_name = "HILL-EVANS"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "kinsey"
+palegis_name = "KINSEY"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "isaacson"
+palegis_name = "ISAACSON"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "caltagirone"
+palegis_name = "CALTAGIRONE"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "kirkland"
+palegis_name = "KIRKLAND"
+role = "co"
+seq = 5

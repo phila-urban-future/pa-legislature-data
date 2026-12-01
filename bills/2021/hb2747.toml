@@ -1,0 +1,41 @@
+bill_id = "hb2747"
+chamber = "house"
+outcome = "died"
+palegis_id = "20210HB2747"
+prime_sponsor = "stephens"
+session_year = "2021"
+status = "Referred to TRANSPORTATION, July 13, 2022 [House]"
+title = "An Act amending Title 62 (Procurement) of the Pennsylvania Consolidated Statutes, in source selection and contract formation, further providing for definitions and for methods of source selection and providing for design build best value process and establishing the Design Build Advisory Committee."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2021/hb2747"
+
+[[actions]]
+action = "Referred to"
+body = "TRANSPORTATION"
+chamber = "house"
+date = "2022-07-13"
+full_action = "Referred to TRANSPORTATION, July 13, 2022 [House]"
+pn = "3385"
+seq = 1
+
+[[printers_numbers]]
+pn = "3385"
+seq = 1
+
+[[sponsors]]
+member_id = "stephens"
+palegis_name = "STEPHENS"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "hennessey"
+palegis_name = "HENNESSEY"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "mentzer"
+palegis_name = "MENTZER"
+role = "co"
+seq = 2

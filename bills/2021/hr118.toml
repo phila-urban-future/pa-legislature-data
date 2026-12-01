@@ -1,0 +1,29 @@
+bill_id = "hr118"
+chamber = "house"
+outcome = "died"
+palegis_id = "20210HR0118"
+prime_sponsor = "cutler"
+session_year = "2021"
+status = "Referred to RULES, June 23, 2021 [House]"
+title = "A Resolution amending Rule 14 of the General Operating Rules of the House of Representatives, further providing for members' and employees' expenses."
+type = "House Resolution"
+url = "https://www.palegis.us/legislation/bills/2021/hr118"
+
+[[actions]]
+action = "Referred to"
+body = "RULES"
+chamber = "house"
+date = "2021-06-23"
+full_action = "Referred to RULES, June 23, 2021 [House]"
+pn = "1898"
+seq = 1
+
+[[printers_numbers]]
+pn = "1898"
+seq = 1
+
+[[sponsors]]
+member_id = "cutler"
+palegis_name = "CUTLER"
+role = "prime"
+seq = 0

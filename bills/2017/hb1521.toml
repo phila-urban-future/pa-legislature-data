@@ -1,0 +1,53 @@
+bill_id = "hb1521"
+chamber = "house"
+outcome = "died"
+palegis_id = "20170HB1521"
+prime_sponsor = "christiana"
+session_year = "2017"
+status = "Referred to EDUCATION, June 9, 2017 [House]"
+title = "An Act amending the act of March 10, 1949 (P.L.30, No.14), known as the Public School Code of 1949, in pupils and attendance, further providing for cost of tuition and maintenance of certain exceptional children in approved institutions."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2017/hb1521"
+
+[[actions]]
+action = "Referred to"
+body = "EDUCATION"
+chamber = "house"
+date = "2017-06-09"
+full_action = "Referred to EDUCATION, June 9, 2017 [House]"
+pn = "1956"
+seq = 1
+
+[[printers_numbers]]
+pn = "1956"
+seq = 1
+
+[[sponsors]]
+member_id = "christiana"
+palegis_name = "CHRISTIANA"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "saylor"
+palegis_name = "SAYLOR"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "bernstine_h10"
+palegis_name = "BERNSTINE"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "marshall"
+palegis_name = "MARSHALL"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "deluca"
+palegis_name = "DeLUCA"
+role = "co"
+seq = 4

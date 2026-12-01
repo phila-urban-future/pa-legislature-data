@@ -1,0 +1,71 @@
+bill_id = "hr93"
+chamber = "house"
+outcome = "died"
+palegis_id = "20210HR0093"
+prime_sponsor = "webster"
+session_year = "2021"
+status = "Referred to STATE GOVERNMENT, April 23, 2021 [House]"
+title = "A Resolution directing the Joint State Government Commission to conduct a study on the feasibility of computational redistricting in Pennsylvania."
+type = "House Resolution"
+url = "https://www.palegis.us/legislation/bills/2021/hr93"
+
+[[actions]]
+action = "Referred to"
+body = "STATE GOVERNMENT"
+chamber = "house"
+date = "2021-04-23"
+full_action = "Referred to STATE GOVERNMENT, April 23, 2021 [House]"
+pn = "1361"
+seq = 1
+
+[[printers_numbers]]
+pn = "1361"
+seq = 1
+
+[[sponsors]]
+member_id = "webster"
+palegis_name = "WEBSTER"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "rowe"
+palegis_name = "ROWE"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "sanchez"
+palegis_name = "SANCHEZ"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "hohenstein"
+palegis_name = "HOHENSTEIN"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "kinsey"
+palegis_name = "KINSEY"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "galloway"
+palegis_name = "GALLOWAY"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "hill_evans"
+palegis_name = "HILL-EVANS"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "isaacson"
+palegis_name = "ISAACSON"
+role = "co"
+seq = 7

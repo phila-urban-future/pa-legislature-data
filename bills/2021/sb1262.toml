@@ -1,0 +1,59 @@
+bill_id = "sb1262"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20210SB1262"
+prime_sponsor = "langerholc"
+session_year = "2021"
+status = "Referred to ENVIRONMENTAL RESOURCES AND ENERGY, June 3, 2022 [Senate]"
+title = "An Act amending Title 27 (Environmental Resources) of the Pennsylvania Consolidated Statutes, providing for emerging technologies."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2021/sb1262"
+
+[[actions]]
+action = "Referred to"
+body = "ENVIRONMENTAL RESOURCES AND ENERGY"
+chamber = "senate"
+date = "2022-06-03"
+full_action = "Referred to ENVIRONMENTAL RESOURCES AND ENERGY, June 3, 2022 [Senate]"
+pn = "1709"
+seq = 1
+
+[[printers_numbers]]
+pn = "1709"
+seq = 1
+
+[[sponsors]]
+member_id = "langerholc"
+palegis_name = "LANGERHOLC"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "laughlin"
+palegis_name = "LAUGHLIN"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "pittman"
+palegis_name = "PITTMAN"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "mensch"
+palegis_name = "MENSCH"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "yudichak"
+palegis_name = "YUDICHAK"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "stefano"
+palegis_name = "STEFANO"
+role = "co"
+seq = 5

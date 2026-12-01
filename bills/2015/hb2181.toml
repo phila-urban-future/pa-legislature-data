@@ -1,0 +1,29 @@
+bill_id = "hb2181"
+chamber = "house"
+outcome = "died"
+palegis_id = "20150HB2181"
+prime_sponsor = "markosek"
+session_year = "2015"
+status = "Referred to APPROPRIATIONS, June 20, 2016 [House]"
+title = "An Act providing for the capital budget for the fiscal year 2016-2017."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2015/hb2181"
+
+[[actions]]
+action = "Referred to"
+body = "APPROPRIATIONS"
+chamber = "house"
+date = "2016-06-20"
+full_action = "Referred to APPROPRIATIONS, June 20, 2016 [House]"
+pn = "3556"
+seq = 1
+
+[[printers_numbers]]
+pn = "3556"
+seq = 1
+
+[[sponsors]]
+member_id = "markosek"
+palegis_name = "MARKOSEK"
+role = "prime"
+seq = 0

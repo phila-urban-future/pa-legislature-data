@@ -1,0 +1,41 @@
+bill_id = "sr127"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20210SR0127"
+prime_sponsor = "disanto"
+session_year = "2021"
+status = "Referred to STATE GOVERNMENT, June 9, 2021 [Senate]"
+title = "A Concurrent Resolution calling for an amendment to the Constitution of the United States via a Convention of the States, pursuant to Article V of the Constitution of the United States, establishing term limits for members of Congress."
+type = "Senate Resolution"
+url = "https://www.palegis.us/legislation/bills/2021/sr127"
+
+[[actions]]
+action = "Referred to"
+body = "STATE GOVERNMENT"
+chamber = "senate"
+date = "2021-06-09"
+full_action = "Referred to STATE GOVERNMENT, June 9, 2021 [Senate]"
+pn = "0878"
+seq = 1
+
+[[printers_numbers]]
+pn = "0878"
+seq = 1
+
+[[sponsors]]
+member_id = "disanto"
+palegis_name = "DiSANTO"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "corman"
+palegis_name = "CORMAN"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "martin"
+palegis_name = "MARTIN"
+role = "co"
+seq = 2

@@ -1,0 +1,65 @@
+bill_id = "sb270"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20150SB0270"
+prime_sponsor = "tartaglione"
+session_year = "2015"
+status = "Referred to TRANSPORTATION, Jan. 16, 2015 [Senate]"
+title = 'An Act amending Title 75 (Vehicles) of the Pennsylvania Consolidated Statutes, in general provisions, further defining "emergency vehicle."'
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2015/sb270"
+
+[[actions]]
+action = "Referred to"
+body = "TRANSPORTATION"
+chamber = "senate"
+date = "2015-01-16"
+full_action = "Referred to TRANSPORTATION, Jan. 16, 2015 [Senate]"
+pn = "0150"
+seq = 1
+
+[[printers_numbers]]
+pn = "0150"
+seq = 1
+
+[[sponsors]]
+member_id = "tartaglione"
+palegis_name = "TARTAGLIONE"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "costa"
+palegis_name = "COSTA"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "fontana"
+palegis_name = "FONTANA"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "hughes"
+palegis_name = "HUGHES"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "smith_s37"
+palegis_name = "SMITH"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "rafferty"
+palegis_name = "RAFFERTY"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "browne"
+palegis_name = "BROWNE"
+role = "co"
+seq = 6

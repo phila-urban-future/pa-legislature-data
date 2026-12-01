@@ -1,0 +1,65 @@
+bill_id = "sb586"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20230SB0586"
+prime_sponsor = "santarsiero"
+session_year = "2023"
+status = "Referred to ENVIRONMENTAL RESOURCES AND ENERGY, Jan. 22, 2024 [Senate]"
+title = "An Act amending Title 65 (Public Officers) of the Pennsylvania Consolidated Statutes, in ethics standards and financial disclosure, further providing for restricted activities."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2023/sb586"
+
+[[actions]]
+action = "Referred to"
+body = "ENVIRONMENTAL RESOURCES AND ENERGY"
+chamber = "senate"
+date = "2024-01-22"
+full_action = "Referred to ENVIRONMENTAL RESOURCES AND ENERGY, Jan. 22, 2024 [Senate]"
+pn = "1330"
+seq = 1
+
+[[printers_numbers]]
+pn = "1330"
+seq = 1
+
+[[sponsors]]
+member_id = "santarsiero"
+palegis_name = "SANTARSIERO"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "kearney"
+palegis_name = "KEARNEY"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "hughes"
+palegis_name = "HUGHES"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "fontana"
+palegis_name = "FONTANA"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "costa"
+palegis_name = "COSTA"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "cappelletti"
+palegis_name = "CAPPELLETTI"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "muth"
+palegis_name = "MUTH"
+role = "co"
+seq = 6

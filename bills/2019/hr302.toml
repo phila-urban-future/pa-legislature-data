@@ -1,0 +1,37 @@
+bill_id = "hr302"
+chamber = "house"
+outcome = "passed"
+palegis_id = "20190HR0302"
+prime_sponsor = "matzie"
+session_year = "2019"
+status = "Adopted, May 6, 2019 (193-0) [House]"
+title = 'A Resolution designating the month of April 2019 as "Pennsylvania 8-1-1 Safe Digging Month."'
+type = "House Resolution"
+url = "https://www.palegis.us/legislation/bills/2019/hr302"
+
+[[actions]]
+action = "INTRODUCED AS NONCONTROVERSIAL RESOLUTION UNDER RULE 35"
+chamber = "house"
+date = "2019-05-02"
+full_action = "INTRODUCED AS NONCONTROVERSIAL RESOLUTION UNDER RULE 35, May 2, 2019 [House]"
+pn = "1682"
+seq = 1
+
+[[actions]]
+action = "Adopted"
+chamber = "house"
+date = "2019-05-06"
+full_action = "Adopted, May 6, 2019 (193-0) [House]"
+pn = "1682"
+seq = 2
+tally = "193-0"
+
+[[printers_numbers]]
+pn = "1682"
+seq = 1
+
+[[sponsors]]
+member_id = "matzie"
+palegis_name = "MATZIE"
+role = "prime"
+seq = 0

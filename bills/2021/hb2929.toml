@@ -1,0 +1,53 @@
+bill_id = "hb2929"
+chamber = "house"
+outcome = "died"
+palegis_id = "20210HB2929"
+prime_sponsor = "rabb"
+session_year = "2021"
+status = "Referred to EDUCATION, Nov. 29, 2022 [House]"
+title = "An Act amending the act of March 10, 1949 (P.L.30, No.14), known as the Public School Code of 1949, in terms and courses of study, providing for books and other educational resource materials in public school entities."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2021/hb2929"
+
+[[actions]]
+action = "Referred to"
+body = "EDUCATION"
+chamber = "house"
+date = "2022-11-29"
+full_action = "Referred to EDUCATION, Nov. 29, 2022 [House]"
+pn = "3639"
+seq = 1
+
+[[printers_numbers]]
+pn = "3639"
+seq = 1
+
+[[sponsors]]
+member_id = "rabb"
+palegis_name = "RABB"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "hohenstein"
+palegis_name = "HOHENSTEIN"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "kinkead"
+palegis_name = "KINKEAD"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "guenst"
+palegis_name = "GUENST"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "sanchez"
+palegis_name = "SANCHEZ"
+role = "co"
+seq = 4

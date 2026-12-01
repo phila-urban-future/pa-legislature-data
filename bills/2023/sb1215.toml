@@ -1,0 +1,29 @@
+bill_id = "sb1215"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20230SB1215"
+prime_sponsor = "flynn"
+session_year = "2023"
+status = "Referred to LABOR AND INDUSTRY, May 31, 2024 [Senate]"
+title = "An Act amending the act of August 15, 1961 (P.L.987, No.442), known as the Pennsylvania Prevailing Wage Act, further providing for definitions."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2023/sb1215"
+
+[[actions]]
+action = "Referred to"
+body = "LABOR AND INDUSTRY"
+chamber = "senate"
+date = "2024-05-31"
+full_action = "Referred to LABOR AND INDUSTRY, May 31, 2024 [Senate]"
+pn = "1658"
+seq = 1
+
+[[printers_numbers]]
+pn = "1658"
+seq = 1
+
+[[sponsors]]
+member_id = "flynn"
+palegis_name = "FLYNN"
+role = "prime"
+seq = 0

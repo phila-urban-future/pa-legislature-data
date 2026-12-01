@@ -1,0 +1,53 @@
+bill_id = "hb2275"
+chamber = "house"
+outcome = "died"
+palegis_id = "20150HB2275"
+prime_sponsor = "dush_h66"
+session_year = "2015"
+status = "Referred to ENVIRONMENTAL RESOURCES AND ENERGY, Aug. 5, 2016 [House]"
+title = "An Act amending the act of April 9, 1929 (P.L.177, No.175), known as The Administrative Code of 1929, in organization of departmental administrative boards and commissions and of advisory boards and commissions, further providing for Environmental Quality Board."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2015/hb2275"
+
+[[actions]]
+action = "Referred to"
+body = "ENVIRONMENTAL RESOURCES AND ENERGY"
+chamber = "house"
+date = "2016-08-05"
+full_action = "Referred to ENVIRONMENTAL RESOURCES AND ENERGY, Aug. 5, 2016 [House]"
+pn = "3752"
+seq = 1
+
+[[printers_numbers]]
+pn = "3752"
+seq = 1
+
+[[sponsors]]
+member_id = "dush_h66"
+palegis_name = "DUSH"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "bloom"
+palegis_name = "BLOOM"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "irvin"
+palegis_name = "IRVIN"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "sankey"
+palegis_name = "SANKEY"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "savage"
+palegis_name = "SAVAGE"
+role = "co"
+seq = 4

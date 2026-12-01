@@ -1,0 +1,71 @@
+bill_id = "hb2056"
+chamber = "house"
+outcome = "died"
+palegis_id = "20210HB2056"
+prime_sponsor = "deluca"
+session_year = "2021"
+status = "Referred to HEALTH, Nov. 5, 2021 [House]"
+title = "An Act amending the act of March 20, 2002 (P.L.154, No.13), known as the Medical Care Availability and Reduction of Error (Mcare) Act, in patient safety, further providing for powers and duties, for patient safety plans, for reporting and notification and for medical facility reports and notifications."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2021/hb2056"
+
+[[actions]]
+action = "Referred to"
+body = "HEALTH"
+chamber = "house"
+date = "2021-11-05"
+full_action = "Referred to HEALTH, Nov. 5, 2021 [House]"
+pn = "2363"
+seq = 1
+
+[[printers_numbers]]
+pn = "2363"
+seq = 1
+
+[[sponsors]]
+member_id = "deluca"
+palegis_name = "DeLUCA"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "kinsey"
+palegis_name = "KINSEY"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "mcneill"
+palegis_name = "McNEILL"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "howard"
+palegis_name = "HOWARD"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "mcclinton"
+palegis_name = "McCLINTON"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "kulik"
+palegis_name = "KULIK"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "harkins"
+palegis_name = "HARKINS"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "welby"
+palegis_name = "WELBY"
+role = "co"
+seq = 7

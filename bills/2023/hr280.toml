@@ -1,0 +1,109 @@
+bill_id = "hr280"
+chamber = "house"
+outcome = "passed"
+palegis_id = "20230HR0280"
+prime_sponsor = "malagari"
+session_year = "2023"
+status = "(Remarks see House Journal Page 166-167), March 26, 2024 [House]"
+title = 'A Resolution designating March 26, 2024, as "Bangladesh Day" in Pennsylvania.'
+type = "House Resolution"
+url = "https://www.palegis.us/legislation/bills/2023/hr280"
+
+[[actions]]
+action = "Referred to"
+body = "STATE GOVERNMENT"
+chamber = "house"
+date = "2023-12-11"
+full_action = "Referred to STATE GOVERNMENT, Dec. 11, 2023 [House]"
+pn = "2409"
+seq = 1
+
+[[actions]]
+action = "Reported as committed"
+body = "STATE GOVERNMENT"
+chamber = "house"
+date = "2024-03-19"
+full_action = "Reported as committed, March 19, 2024 [House]"
+pn = "2409"
+seq = 2
+
+[[actions]]
+action = "Adopted"
+chamber = "house"
+date = "2024-03-26"
+full_action = "Adopted, March 26, 2024 (199-2) [House]"
+pn = "2409"
+seq = 3
+tally = "199-2"
+
+[[actions]]
+action = "(Remarks see House Journal Page"
+chamber = "house"
+date = "2024-03-26"
+full_action = "(Remarks see House Journal Page 166-167), March 26, 2024 [House]"
+pn = "2409"
+seq = 4
+
+[[printers_numbers]]
+pn = "2409"
+seq = 1
+
+[[sponsors]]
+member_id = "malagari"
+palegis_name = "MALAGARI"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "freeman"
+palegis_name = "FREEMAN"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "sanchez"
+palegis_name = "SANCHEZ"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "schlossberg"
+palegis_name = "SCHLOSSBERG"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "mcneill"
+palegis_name = "McNEILL"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "hill_evans"
+palegis_name = "HILL-EVANS"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "boyd"
+palegis_name = "BOYD"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "green"
+palegis_name = "GREEN"
+role = "co"
+seq = 7
+
+[[sponsors]]
+member_id = "cerrato"
+palegis_name = "CERRATO"
+role = "co"
+seq = 8
+
+[[sponsors]]
+member_id = "webster"
+palegis_name = "WEBSTER"
+role = "co"
+seq = 9

@@ -1,0 +1,53 @@
+bill_id = "hb543"
+chamber = "house"
+outcome = "died"
+palegis_id = "20150HB0543"
+prime_sponsor = "cruz"
+session_year = "2015"
+status = "Referred to JUDICIARY, Feb. 23, 2015 [House]"
+title = "An Act amending Title 18 (Crimes and Offenses) of the Pennsylvania Consolidated Statutes, in firearms and other dangerous articles, providing for the offense of carrying a firearm in the Capitol."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2015/hb543"
+
+[[actions]]
+action = "Referred to"
+body = "JUDICIARY"
+chamber = "house"
+date = "2015-02-23"
+full_action = "Referred to JUDICIARY, Feb. 23, 2015 [House]"
+pn = "0617"
+seq = 1
+
+[[printers_numbers]]
+pn = "0617"
+seq = 1
+
+[[sponsors]]
+member_id = "cruz"
+palegis_name = "CRUZ"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "youngblood"
+palegis_name = "YOUNGBLOOD"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "cohen"
+palegis_name = "COHEN"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "davidson_h164"
+palegis_name = "DAVIDSON"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "mccarter"
+palegis_name = "McCARTER"
+role = "co"
+seq = 4

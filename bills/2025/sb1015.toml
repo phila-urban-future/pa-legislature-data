@@ -1,0 +1,44 @@
+bill_id = "sb1015"
+chamber = "senate"
+cosponsorship_memo_title = "Consumer Protections for Virtual Currency Kiosks"
+cosponsorship_memo_url = "https://www.palegis.us/senate/co-sponsorship/memo?memoID=46734&document=SB1015"
+outcome = "pending"
+palegis_id = "20250SB1015"
+prime_sponsor = "pennycuick"
+session_year = "2025"
+status = "Referred to COMMUNICATIONS AND TECHNOLOGY"
+title = "An Act providing for regulation and reporting requirements for qualifying virtual currency kiosk operators and for money transmitter license; and imposing duties on the Department of Banking and Securities."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2025/sb1015"
+
+[[actions]]
+action = "Referred to"
+body = "COMMUNICATIONS AND TECHNOLOGY"
+chamber = "senate"
+date = "2025-09-17"
+full_action = "Referred to COMMUNICATIONS AND TECHNOLOGY, Sept. 17, 2025"
+pn = "1172"
+seq = 1
+
+[[printers_numbers]]
+pdf_url = "https://www.palegis.us/legislation/bills/text/PDF/2025/0/SB1015/PN1172"
+pn = "1172"
+seq = 1
+
+[[sponsors]]
+member_id = "pennycuick"
+palegis_name = "PENNYCUICK"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "vogel"
+palegis_name = "VOGEL"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "brown_rosemary"
+palegis_name = "BROWN"
+role = "co"
+seq = 2

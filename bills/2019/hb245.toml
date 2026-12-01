@@ -1,0 +1,29 @@
+bill_id = "hb245"
+chamber = "house"
+outcome = "died"
+palegis_id = "20190HB0245"
+prime_sponsor = "kenyatta"
+session_year = "2019"
+status = "Referred to COMMERCE, Jan. 28, 2019 [House]"
+title = "An Act amending the act of December 22, 2005 (P.L.474, No.94), known as the Breach of Personal Information Notification Act, further providing for definitions; providing for privacy agreements; further providing for notification of breach; and providing for disposal of materials containing personal information."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2019/hb245"
+
+[[actions]]
+action = "Referred to"
+body = "COMMERCE"
+chamber = "house"
+date = "2019-01-28"
+full_action = "Referred to COMMERCE, Jan. 28, 2019 [House]"
+pn = "0214"
+seq = 1
+
+[[printers_numbers]]
+pn = "0214"
+seq = 1
+
+[[sponsors]]
+member_id = "kenyatta"
+palegis_name = "KENYATTA"
+role = "prime"
+seq = 0

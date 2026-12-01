@@ -1,0 +1,125 @@
+bill_id = "hb1257"
+chamber = "house"
+outcome = "died"
+palegis_id = "20210HB1257"
+prime_sponsor = "millard"
+session_year = "2021"
+status = "Re-committed to APPROPRIATIONS, May 26, 2021 [House]"
+title = "An Act establishing the COVID-19 Vaccine Providers Reimbursement Program and the COVID-19 Vaccine Providers Reimbursement Account to reimburse COVID-19 vaccine providers for the costs incurred in storing the COVID-19 vaccine; and making an appropriation."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2021/hb1257"
+
+[[actions]]
+action = "Referred to"
+body = "HEALTH"
+chamber = "house"
+date = "2021-04-21"
+full_action = "Referred to HEALTH, April 21, 2021 [House]"
+pn = "1331"
+seq = 1
+
+[[actions]]
+action = "Reported as amended"
+body = "HEALTH"
+chamber = "house"
+date = "2021-05-05"
+full_action = "Reported as amended, May 5, 2021 [House]"
+pn = "1446"
+seq = 2
+
+[[actions]]
+action = "First consideration"
+chamber = "house"
+date = "2021-05-05"
+full_action = "First consideration, May 5, 2021 [House]"
+pn = "1446"
+seq = 3
+
+[[actions]]
+action = "Laid on the table"
+chamber = "house"
+date = "2021-05-05"
+full_action = "Laid on the table, May 5, 2021 [House]"
+pn = "1446"
+seq = 4
+
+[[actions]]
+action = "Removed from table"
+chamber = "house"
+date = "2021-05-25"
+full_action = "Removed from table, May 25, 2021 [House]"
+pn = "1446"
+seq = 5
+
+[[actions]]
+action = "Second consideration"
+chamber = "house"
+date = "2021-05-26"
+full_action = "Second consideration, May 26, 2021 [House]"
+pn = "1446"
+seq = 6
+
+[[actions]]
+action = "Re-committed to"
+body = "APPROPRIATIONS"
+chamber = "house"
+date = "2021-05-26"
+full_action = "Re-committed to APPROPRIATIONS, May 26, 2021 [House]"
+pn = "1446"
+seq = 7
+
+[[printers_numbers]]
+pn = "1446"
+seq = 1
+
+[[printers_numbers]]
+pn = "1331"
+seq = 2
+
+[[sponsors]]
+member_id = "millard"
+palegis_name = "MILLARD"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "pickett"
+palegis_name = "PICKETT"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "james"
+palegis_name = "JAMES"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "moul"
+palegis_name = "MOUL"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "mentzer"
+palegis_name = "MENTZER"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "webster"
+palegis_name = "WEBSTER"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "wheeland"
+palegis_name = "WHEELAND"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "rowe"
+palegis_name = "ROWE"
+role = "co"
+seq = 7

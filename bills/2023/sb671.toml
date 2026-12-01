@@ -1,0 +1,129 @@
+bill_id = "sb671"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20230SB0671"
+prime_sponsor = "farry"
+session_year = "2023"
+status = "Referred to FINANCE, May 5, 2023 [House]"
+title = "An Act amending the act of December 31, 1965 (P.L.1257, No.511), known as The Local Tax Enabling Act, further providing for title of act; providing for local taxes in cities of the first class, for prohibition of tax on certain individuals and for reimbursement of taxes; and making repeals."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2023/sb671"
+
+[[actions]]
+action = "Referred to"
+body = "FINANCE"
+chamber = "senate"
+date = "2023-04-28"
+full_action = "Referred to FINANCE, April 28, 2023 [Senate]"
+pn = "0671"
+seq = 1
+
+[[actions]]
+action = "Reported as committed"
+body = "FINANCE"
+chamber = "senate"
+date = "2023-05-01"
+full_action = "Reported as committed, May 1, 2023 [Senate]"
+pn = "0671"
+seq = 2
+
+[[actions]]
+action = "First consideration"
+chamber = "senate"
+date = "2023-05-01"
+full_action = "First consideration, May 1, 2023 [Senate]"
+pn = "0671"
+seq = 3
+
+[[actions]]
+action = "Second consideration"
+chamber = "senate"
+date = "2023-05-02"
+full_action = "Second consideration, May 2, 2023 [Senate]"
+pn = "0671"
+seq = 4
+
+[[actions]]
+action = "Re-referred to"
+body = "APPROPRIATIONS"
+chamber = "senate"
+date = "2023-05-02"
+full_action = "Re-referred to APPROPRIATIONS, May 2, 2023 [Senate]"
+pn = "0671"
+seq = 5
+
+[[actions]]
+action = "Re-reported as committed"
+body = "APPROPRIATIONS"
+chamber = "senate"
+date = "2023-05-02"
+full_action = "Re-reported as committed, May 2, 2023 [Senate]"
+pn = "0671"
+seq = 6
+
+[[actions]]
+action = "Third consideration and final passage"
+chamber = "senate"
+date = "2023-05-03"
+full_action = "Third consideration and final passage, May 3, 2023 (28-21) [Senate]"
+pn = "0671"
+seq = 7
+tally = "28-21"
+
+[[actions]]
+action = "(Remarks see Senate Journal Page"
+chamber = "senate"
+date = "2023-05-03"
+full_action = "(Remarks see Senate Journal Page 384-390, 402), May 3, 2023 [Senate]"
+pn = "0671"
+seq = 8
+
+[[actions]]
+action = "In the House"
+chamber = "house"
+full_action = "In the House [House]"
+pn = "0671"
+seq = 9
+
+[[actions]]
+action = "Referred to"
+body = "FINANCE"
+chamber = "house"
+date = "2023-05-05"
+full_action = "Referred to FINANCE, May 5, 2023 [House]"
+pn = "0671"
+seq = 10
+
+[[printers_numbers]]
+pn = "0671"
+seq = 1
+
+[[sponsors]]
+member_id = "farry"
+palegis_name = "FARRY"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "laughlin"
+palegis_name = "LAUGHLIN"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "pennycuick"
+palegis_name = "PENNYCUICK"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "martin"
+palegis_name = "MARTIN"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "rothman"
+palegis_name = "ROTHMAN"
+role = "co"
+seq = 4

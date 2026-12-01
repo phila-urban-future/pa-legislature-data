@@ -1,0 +1,35 @@
+bill_id = "hb2664"
+chamber = "house"
+outcome = "died"
+palegis_id = "20230HB2664"
+prime_sponsor = "cabell"
+session_year = "2023"
+status = "Referred to FINANCE, Nov. 19, 2024 [House]"
+title = "An Act providing for authorization for State Treasurer to invest in Bitcoin or digital assets and for authorization for systems to invest in exchange-traded products."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2023/hb2664"
+
+[[actions]]
+action = "Referred to"
+body = "FINANCE"
+chamber = "house"
+date = "2024-11-19"
+full_action = "Referred to FINANCE, Nov. 19, 2024 [House]"
+pn = "3820"
+seq = 1
+
+[[printers_numbers]]
+pn = "3820"
+seq = 1
+
+[[sponsors]]
+member_id = "cabell"
+palegis_name = "CABELL"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "kaufer"
+palegis_name = "KAUFER"
+role = "co"
+seq = 1

@@ -1,0 +1,46 @@
+bill_id = "hr383"
+chamber = "house"
+outcome = "pending"
+palegis_id = "20250HR0383"
+prime_sponsor = "ecker"
+session_year = "2025"
+status = "Referred to RULES"
+title = "A Resolution honoring the life and extending condolences to the family of Detective Sergeant Cody Michael Becker."
+type = "House Resolution"
+url = "https://www.palegis.us/legislation/bills/2025/hr383"
+
+[[actions]]
+action = "INTRODUCED AS NONCONTROVERSIAL RESOLUTION UNDER RULE 35"
+chamber = "house"
+date = "2026-02-19"
+full_action = "INTRODUCED AS NONCONTROVERSIAL RESOLUTION UNDER RULE 35, Jan. 5, 2026"
+pn = "2732"
+seq = 1
+
+[[actions]]
+action = "Undefined Action"
+chamber = "house"
+date = "2026-02-02"
+full_action = "Removed from Uncontested Calendar, Feb. 2, 2026"
+pn = "2732"
+seq = 2
+
+[[actions]]
+action = "Referred to"
+body = "RULES"
+chamber = "house"
+date = "2026-02-02"
+full_action = "Referred to RULES, Feb. 2, 2026"
+pn = "2732"
+seq = 3
+
+[[printers_numbers]]
+pdf_url = "https://www.palegis.us/legislation/bills/text/PDF/2025/0/HR0383/PN2732"
+pn = "2732"
+seq = 1
+
+[[sponsors]]
+member_id = "ecker"
+palegis_name = "ECKER"
+role = "prime"
+seq = 0

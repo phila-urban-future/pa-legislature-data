@@ -1,0 +1,83 @@
+bill_id = "hb321"
+chamber = "house"
+outcome = "died"
+palegis_id = "20210HB0321"
+prime_sponsor = "puskaric"
+session_year = "2021"
+status = "Referred to INSURANCE, Jan. 28, 2021 [House]"
+title = "An Act providing for pharmaceutical transparency; establishing the Pharmaceutical Transparency Review Board and providing for its powers and duties; and establishing the Pharmaceutical Transparency Review Fund."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2021/hb321"
+
+[[actions]]
+action = "Referred to"
+body = "INSURANCE"
+chamber = "house"
+date = "2021-01-28"
+full_action = "Referred to INSURANCE, Jan. 28, 2021 [House]"
+pn = "0295"
+seq = 1
+
+[[printers_numbers]]
+pn = "0295"
+seq = 1
+
+[[sponsors]]
+member_id = "puskaric"
+palegis_name = "PUSKARIC"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "boback"
+palegis_name = "BOBACK"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "hershey"
+palegis_name = "HERSHEY"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "ciresi"
+palegis_name = "CIRESI"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "struzzi"
+palegis_name = "STRUZZI"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "moul"
+palegis_name = "MOUL"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "bernstine_h10"
+palegis_name = "BERNSTINE"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "gleim"
+palegis_name = "GLEIM"
+role = "co"
+seq = 7
+
+[[sponsors]]
+member_id = "mullins"
+palegis_name = "MULLINS"
+role = "co"
+seq = 8
+
+[[sponsors]]
+member_id = "hamm"
+palegis_name = "HAMM"
+role = "co"
+seq = 9

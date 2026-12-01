@@ -1,0 +1,70 @@
+bill_id = "hb1931"
+chamber = "house"
+outcome = "died"
+palegis_id = "20230HB1931"
+prime_sponsor = "marcell"
+session_year = "2023"
+status = "Laid on the table, March 18, 2024 [House]"
+title = "An Act providing for a long-term care medical director registry; and imposing duties on the Department of Health and the Department of Human Services."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2023/hb1931"
+
+[[actions]]
+action = "Referred to"
+body = "HEALTH"
+chamber = "house"
+date = "2023-12-28"
+full_action = "Referred to HEALTH, Dec. 28, 2023 [House]"
+pn = "2463"
+seq = 1
+
+[[actions]]
+action = "Reported as amended"
+body = "HEALTH"
+chamber = "house"
+date = "2024-03-18"
+full_action = "Reported as amended, March 18, 2024 [House]"
+pn = "2721"
+seq = 2
+
+[[actions]]
+action = "First consideration"
+chamber = "house"
+date = "2024-03-18"
+full_action = "First consideration, March 18, 2024 [House]"
+pn = "2721"
+seq = 3
+
+[[actions]]
+action = "Laid on the table"
+chamber = "house"
+date = "2024-03-18"
+full_action = "Laid on the table, March 18, 2024 [House]"
+pn = "2721"
+seq = 4
+
+[[printers_numbers]]
+pn = "2721"
+seq = 1
+
+[[printers_numbers]]
+pn = "2463"
+seq = 2
+
+[[sponsors]]
+member_id = "marcell"
+palegis_name = "MARCELL"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "labs"
+palegis_name = "LABS"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "mentzer"
+palegis_name = "MENTZER"
+role = "co"
+seq = 2

@@ -1,0 +1,47 @@
+bill_id = "hb241"
+chamber = "house"
+outcome = "died"
+palegis_id = "20150HB0241"
+prime_sponsor = "deluca"
+session_year = "2015"
+status = "Referred to CONSUMER AFFAIRS, Jan. 28, 2015 [House]"
+title = "An Act amending Titles 53 (Municipalities Generally), 66 (Public Utilities) and 75 (Vehicles) of the Pennsylvania Consolidated Statutes, in taxicabs and limousines in first class cities, further providing for definitions; in general provisions, further providing for definitions; in powers and duties, further providing for assessment for regulatory expenses upon public utilities and for power of commission to require insurance; in contract carrier by motor vehicle and broker, further providing for declaration of policy and definitions; providing for transportation network services; in general provisions, further providing for definitions; and, in registration of vehicles, further providing for application for registration."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2015/hb241"
+
+[[actions]]
+action = "Referred to"
+body = "CONSUMER AFFAIRS"
+chamber = "house"
+date = "2015-01-28"
+full_action = "Referred to CONSUMER AFFAIRS, Jan. 28, 2015 [House]"
+pn = "0241"
+seq = 1
+
+[[printers_numbers]]
+pn = "0241"
+seq = 1
+
+[[sponsors]]
+member_id = "deluca"
+palegis_name = "DeLUCA"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "cohen"
+palegis_name = "COHEN"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "readshaw"
+palegis_name = "READSHAW"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "gainey"
+palegis_name = "GAINEY"
+role = "co"
+seq = 3

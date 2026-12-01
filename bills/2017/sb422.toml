@@ -1,0 +1,47 @@
+bill_id = "sb422"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20170SB0422"
+prime_sponsor = "argall"
+session_year = "2017"
+status = "Referred to CONSUMER PROTECTION AND PROFESSIONAL LICENSURE, Feb. 27, 2017 [Senate]"
+title = "An Act amending Title 66 (Public Utilities) of the Pennsylvania Consolidated Statutes, in contract carrier by motor vehicle and broker, further providing for declaration of policy and definitions and for regulation and classification of contract carrier and broker."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2017/sb422"
+
+[[actions]]
+action = "Referred to"
+body = "CONSUMER PROTECTION AND PROFESSIONAL LICENSURE"
+chamber = "senate"
+date = "2017-02-27"
+full_action = "Referred to CONSUMER PROTECTION AND PROFESSIONAL LICENSURE, Feb. 27, 2017 [Senate]"
+pn = "0416"
+seq = 1
+
+[[printers_numbers]]
+pn = "0416"
+seq = 1
+
+[[sponsors]]
+member_id = "argall"
+palegis_name = "ARGALL"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "greenleaf"
+palegis_name = "GREENLEAF"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "vulakovich"
+palegis_name = "VULAKOVICH"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "rafferty"
+palegis_name = "RAFFERTY"
+role = "co"
+seq = 3

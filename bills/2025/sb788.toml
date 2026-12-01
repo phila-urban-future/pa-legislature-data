@@ -1,0 +1,62 @@
+bill_id = "sb788"
+chamber = "senate"
+cosponsorship_memo_title = "Solitary Confinement Ban"
+cosponsorship_memo_url = "https://www.palegis.us/senate/co-sponsorship/memo?memoID=46531&document=SB788"
+outcome = "pending"
+palegis_id = "20250SB0788"
+prime_sponsor = "muth"
+session_year = "2025"
+status = "Referred to JUDICIARY"
+title = "An Act amending Title 61 (Prisons and Parole) of the Pennsylvania Consolidated Statutes, providing for solitary confinement."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2025/sb788"
+
+[[actions]]
+action = "Referred to"
+body = "JUDICIARY"
+chamber = "senate"
+date = "2025-05-27"
+full_action = "Referred to JUDICIARY, May 27, 2025"
+pn = "0840"
+seq = 1
+
+[[printers_numbers]]
+pdf_url = "https://www.palegis.us/legislation/bills/text/PDF/2025/0/SB0788/PN0840"
+pn = "0840"
+seq = 1
+
+[[sponsors]]
+member_id = "muth"
+palegis_name = "MUTH"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "kane"
+palegis_name = "KANE"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "kearney"
+palegis_name = "KEARNEY"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "haywood"
+palegis_name = "HAYWOOD"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "saval"
+palegis_name = "SAVAL"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "cappelletti"
+palegis_name = "CAPPELLETTI"
+role = "co"
+seq = 5

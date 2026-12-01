@@ -1,0 +1,41 @@
+bill_id = "sr190"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20190SR0190"
+prime_sponsor = "leach"
+session_year = "2019"
+status = "Referred to AGRICULTURE AND RURAL AFFAIRS, Aug. 7, 2019 [Senate]"
+title = "A Resolution directing the Joint State Government Commission to establish a bipartisan task force and an advisory committee to study this Commonwealth's food waste problem, analyze potential solutions and report their findings and recommendations to the Senate."
+type = "Senate Resolution"
+url = "https://www.palegis.us/legislation/bills/2019/sr190"
+
+[[actions]]
+action = "Referred to"
+body = "AGRICULTURE AND RURAL AFFAIRS"
+chamber = "senate"
+date = "2019-08-07"
+full_action = "Referred to AGRICULTURE AND RURAL AFFAIRS, Aug. 7, 2019 [Senate]"
+pn = "1129"
+seq = 1
+
+[[printers_numbers]]
+pn = "1129"
+seq = 1
+
+[[sponsors]]
+member_id = "leach"
+palegis_name = "LEACH"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "hughes"
+palegis_name = "HUGHES"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "schwank"
+palegis_name = "SCHWANK"
+role = "co"
+seq = 2

@@ -1,0 +1,29 @@
+bill_id = "hb2139"
+chamber = "house"
+outcome = "died"
+palegis_id = "20170HB2139"
+prime_sponsor = "markosek"
+session_year = "2017"
+status = "Referred to APPROPRIATIONS, March 13, 2018 [House]"
+title = "An Act providing for the capital budget for the fiscal year 2018-2019."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2017/hb2139"
+
+[[actions]]
+action = "Referred to"
+body = "APPROPRIATIONS"
+chamber = "house"
+date = "2018-03-13"
+full_action = "Referred to APPROPRIATIONS, March 13, 2018 [House]"
+pn = "3159"
+seq = 1
+
+[[printers_numbers]]
+pn = "3159"
+seq = 1
+
+[[sponsors]]
+member_id = "markosek"
+palegis_name = "MARKOSEK"
+role = "prime"
+seq = 0

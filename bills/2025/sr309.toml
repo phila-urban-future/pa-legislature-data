@@ -1,0 +1,45 @@
+bill_id = "sr309"
+chamber = "senate"
+outcome = "passed"
+palegis_id = "20250SR0309"
+prime_sponsor = "saval"
+session_year = "2025"
+status = "Transmitted as directed"
+title = "A Resolution recognizing the National Constitution Center in Philadelphia for hosting the Pennsylvania Senate for a ceremonial meeting on May 5, 2026, to celebrate the United States Semiquincentennial."
+type = "Senate Resolution"
+url = "https://www.palegis.us/legislation/bills/2025/sr309"
+
+[[actions]]
+action = "Introduced and adopted"
+chamber = "senate"
+date = "2026-05-04"
+full_action = "Introduced and adopted, May 4, 2026"
+pn = "1688"
+seq = 1
+
+[[actions]]
+action = "(Remarks see Senate Journal Page"
+chamber = "senate"
+date = "2026-07-01"
+full_action = "(Remarks see Senate Journal Page 251), May 5, 2026"
+pn = "1688"
+seq = 2
+
+[[actions]]
+action = "Transmitted as directed"
+chamber = "senate"
+date = "2026-05-13"
+full_action = "Transmitted as directed, May 5, 2026"
+pn = "1688"
+seq = 3
+
+[[printers_numbers]]
+pdf_url = "https://www.palegis.us/legislation/bills/text/PDF/2025/0/SR0309/PN1688"
+pn = "1688"
+seq = 1
+
+[[sponsors]]
+member_id = "saval"
+palegis_name = "SAVAL"
+role = "prime"
+seq = 0

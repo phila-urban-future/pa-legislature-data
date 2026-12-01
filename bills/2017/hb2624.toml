@@ -1,0 +1,35 @@
+bill_id = "hb2624"
+chamber = "house"
+outcome = "died"
+palegis_id = "20170HB2624"
+prime_sponsor = "charlton"
+session_year = "2017"
+status = "Referred to LABOR AND INDUSTRY, Sept. 5, 2018 [House]"
+title = "An Act amending the act of April 9, 1929 (P.L.343, No.176), known as The Fiscal Code, in general budget implementation, providing for prohibited expenditures in general."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2017/hb2624"
+
+[[actions]]
+action = "Referred to"
+body = "LABOR AND INDUSTRY"
+chamber = "house"
+date = "2018-09-05"
+full_action = "Referred to LABOR AND INDUSTRY, Sept. 5, 2018 [House]"
+pn = "3950"
+seq = 1
+
+[[printers_numbers]]
+pn = "3950"
+seq = 1
+
+[[sponsors]]
+member_id = "charlton"
+palegis_name = "CHARLTON"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "phillips_hill_h93"
+palegis_name = "PHILLIPS-HILL"
+role = "co"
+seq = 1

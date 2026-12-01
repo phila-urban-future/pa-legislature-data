@@ -1,0 +1,163 @@
+bill_id = "sb669"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20210SB0669"
+prime_sponsor = "regan"
+session_year = "2021"
+status = "Referred to LOCAL GOVERNMENT, June 16, 2022 [House]"
+title = "An Act amending Title 53 (Municipalities Generally) of the Pennsylvania Consolidated Statutes, in municipal pensions, providing for pension service credit for prior service with police department."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2021/sb669"
+
+[[actions]]
+action = "Referred to"
+body = "LAW AND JUSTICE"
+chamber = "senate"
+date = "2021-05-10"
+full_action = "Referred to LAW AND JUSTICE, May 10, 2021 [Senate]"
+pn = "0733"
+seq = 1
+
+[[actions]]
+action = "Reported as amended"
+body = "LAW AND JUSTICE"
+chamber = "senate"
+date = "2022-05-24"
+full_action = "Reported as amended, May 24, 2022 [Senate]"
+pn = "1674"
+seq = 2
+
+[[actions]]
+action = "First consideration"
+chamber = "senate"
+date = "2022-05-24"
+full_action = "First consideration, May 24, 2022 [Senate]"
+pn = "1674"
+seq = 3
+
+[[actions]]
+action = "Second consideration"
+chamber = "senate"
+date = "2022-05-25"
+full_action = "Second consideration, May 25, 2022 [Senate]"
+pn = "1674"
+seq = 4
+
+[[actions]]
+action = "Re-referred to"
+body = "APPROPRIATIONS"
+chamber = "senate"
+date = "2022-05-25"
+full_action = "Re-referred to APPROPRIATIONS, May 25, 2022 [Senate]"
+pn = "1674"
+seq = 5
+
+[[actions]]
+action = "Re-reported as committed"
+body = "APPROPRIATIONS"
+chamber = "senate"
+date = "2022-06-13"
+full_action = "Re-reported as committed, June 13, 2022 [Senate]"
+pn = "1674"
+seq = 6
+
+[[actions]]
+action = "Third consideration and final passage"
+chamber = "senate"
+date = "2022-06-15"
+full_action = "Third consideration and final passage, June 15, 2022 (48-2) [Senate]"
+pn = "1674"
+seq = 7
+tally = "48-2"
+
+[[actions]]
+action = "(Remarks see Senate Journal Page"
+chamber = "senate"
+date = "2022-06-15"
+full_action = "(Remarks see Senate Journal Page 544), June 15, 2022 [Senate]"
+pn = "1674"
+seq = 8
+
+[[actions]]
+action = "In the House"
+chamber = "house"
+full_action = "In the House [House]"
+pn = "1674"
+seq = 9
+
+[[actions]]
+action = "Referred to"
+body = "LOCAL GOVERNMENT"
+chamber = "house"
+date = "2022-06-16"
+full_action = "Referred to LOCAL GOVERNMENT, June 16, 2022 [House]"
+pn = "1674"
+seq = 10
+
+[[printers_numbers]]
+pn = "1674"
+seq = 1
+
+[[printers_numbers]]
+pn = "0733"
+seq = 2
+
+[[sponsors]]
+member_id = "regan"
+palegis_name = "REGAN"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "bartolotta"
+palegis_name = "BARTOLOTTA"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "yudichak"
+palegis_name = "YUDICHAK"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "pittman"
+palegis_name = "PITTMAN"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "martin"
+palegis_name = "MARTIN"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "argall"
+palegis_name = "ARGALL"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "mastriano"
+palegis_name = "MASTRIANO"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "stefano"
+palegis_name = "STEFANO"
+role = "co"
+seq = 7
+
+[[sponsors]]
+member_id = "hutchinson"
+palegis_name = "HUTCHINSON"
+role = "co"
+seq = 8
+
+[[sponsors]]
+member_id = "tomlinson_s6"
+palegis_name = "TOMLINSON"
+role = "co"
+seq = 9

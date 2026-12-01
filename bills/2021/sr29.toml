@@ -1,0 +1,47 @@
+bill_id = "sr29"
+chamber = "senate"
+outcome = "passed"
+palegis_id = "20210SR0029"
+prime_sponsor = "browne"
+session_year = "2021"
+status = "Adopted, April 21, 2021 (47-0) [Senate]"
+title = "A Resolution adopting a temporary rule of the Senate relating solely to amendments to Supplements to the General Appropriation Bill and other appropriation bills for the fiscal year beginning July 1, 2020, and the General Appropriation Bill and other appropriation bills for the fiscal year beginning July 1, 2021, including any amendments offered to or for supplemental appropriations for prior fiscal years."
+type = "Senate Resolution"
+url = "https://www.palegis.us/legislation/bills/2021/sr29"
+
+[[actions]]
+action = "Referred to"
+body = "RULES AND EXECUTIVE NOMINATIONS"
+chamber = "senate"
+date = "2021-02-22"
+full_action = "Referred to RULES AND EXECUTIVE NOMINATIONS, Feb. 22, 2021 [Senate]"
+pn = "0247"
+seq = 1
+
+[[actions]]
+action = "Reported as committed"
+body = "RULES AND EXECUTIVE NOMINATIONS"
+chamber = "senate"
+date = "2021-04-20"
+full_action = "Reported as committed, April 20, 2021 [Senate]"
+pn = "0247"
+seq = 2
+
+[[actions]]
+action = "Adopted"
+chamber = "senate"
+date = "2021-04-21"
+full_action = "Adopted, April 21, 2021 (47-0) [Senate]"
+pn = "0247"
+seq = 3
+tally = "47-0"
+
+[[printers_numbers]]
+pn = "0247"
+seq = 1
+
+[[sponsors]]
+member_id = "browne"
+palegis_name = "BROWNE"
+role = "prime"
+seq = 0

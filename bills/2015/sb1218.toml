@@ -1,0 +1,117 @@
+bill_id = "sb1218"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20150SB1218"
+prime_sponsor = "vance"
+session_year = "2015"
+status = "Re-referred to APPROPRIATIONS, June 23, 2016 [Senate]"
+title = "An Act amending the act of October 20, 1966 (3rd Sp.Sess., P.L.96, No.6), known as the Mental Health and Intellectual Disability Act of 1966, in responsibilities of the State, further providing for general powers and duties of the Department of Human Services; and, in responsibilities of the counties, further providing for duties of the administrator."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2015/sb1218"
+
+[[actions]]
+action = "Referred to"
+body = "PUBLIC HEALTH AND WELFARE"
+chamber = "senate"
+date = "2016-05-02"
+full_action = "Referred to PUBLIC HEALTH AND WELFARE, May 2, 2016 [Senate]"
+pn = "1745"
+seq = 1
+
+[[actions]]
+action = "Reported as committed"
+body = "PUBLIC HEALTH AND WELFARE"
+chamber = "senate"
+date = "2016-06-22"
+full_action = "Reported as committed, June 22, 2016 [Senate]"
+pn = "1745"
+seq = 2
+
+[[actions]]
+action = "First consideration"
+chamber = "senate"
+date = "2016-06-22"
+full_action = "First consideration, June 22, 2016 [Senate]"
+pn = "1745"
+seq = 3
+
+[[actions]]
+action = "Second consideration"
+chamber = "senate"
+date = "2016-06-23"
+full_action = "Second consideration, June 23, 2016 [Senate]"
+pn = "1745"
+seq = 4
+
+[[actions]]
+action = "Re-referred to"
+body = "APPROPRIATIONS"
+chamber = "senate"
+date = "2016-06-23"
+full_action = "Re-referred to APPROPRIATIONS, June 23, 2016 [Senate]"
+pn = "1745"
+seq = 5
+
+[[printers_numbers]]
+pn = "1745"
+seq = 1
+
+[[sponsors]]
+member_id = "vance"
+palegis_name = "VANCE"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "mensch"
+palegis_name = "MENSCH"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "schwank"
+palegis_name = "SCHWANK"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "dinniman"
+palegis_name = "DINNIMAN"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "bartolotta"
+palegis_name = "BARTOLOTTA"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "teplitz"
+palegis_name = "TEPLITZ"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "rafferty"
+palegis_name = "RAFFERTY"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "costa"
+palegis_name = "COSTA"
+role = "co"
+seq = 7
+
+[[sponsors]]
+member_id = "ward_kim"
+palegis_name = "WARD"
+role = "co"
+seq = 8
+
+[[sponsors]]
+member_id = "baker"
+palegis_name = "BAKER"
+role = "co"
+seq = 9

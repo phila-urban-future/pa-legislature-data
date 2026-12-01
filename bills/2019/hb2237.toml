@@ -1,0 +1,41 @@
+bill_id = "hb2237"
+chamber = "house"
+outcome = "died"
+palegis_id = "20190HB2237"
+prime_sponsor = "grove"
+session_year = "2019"
+status = "Referred to FINANCE, Jan. 21, 2020 [House]"
+title = "An Act amending the act of June 27, 2006 (1st Sp.Sess., P.L.1873, No.1), known as the Taxpayer Relief Act, in taxation by school districts, repealing provisions relating to local tax study commission and adoption of further referendum."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2019/hb2237"
+
+[[actions]]
+action = "Referred to"
+body = "FINANCE"
+chamber = "house"
+date = "2020-01-21"
+full_action = "Referred to FINANCE, Jan. 21, 2020 [House]"
+pn = "3185"
+seq = 1
+
+[[printers_numbers]]
+pn = "3185"
+seq = 1
+
+[[sponsors]]
+member_id = "grove"
+palegis_name = "GROVE"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "saylor"
+palegis_name = "SAYLOR"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "gaydos"
+palegis_name = "GAYDOS"
+role = "co"
+seq = 2

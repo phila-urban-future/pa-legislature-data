@@ -1,0 +1,61 @@
+bill_id = "sb508"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20230SB0508"
+prime_sponsor = "mastriano"
+session_year = "2023"
+status = "Re-referred to RULES AND EXECUTIVE NOMINATIONS, May 3, 2023 [Senate]"
+title = "An Act amending Title 35 (Health and Safety) of the Pennsylvania Consolidated Statutes, establishing the Train Derailment Emergency Grant Program and the Train Derailment Emergency Grant Fund."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2023/sb508"
+
+[[actions]]
+action = "Referred to"
+body = "VETERANS AFFAIRS AND EMERGENCY PREPAREDNESS"
+chamber = "senate"
+date = "2023-03-06"
+full_action = "Referred to VETERANS AFFAIRS AND EMERGENCY PREPAREDNESS, March 6, 2023 [Senate]"
+pn = "0392"
+seq = 1
+
+[[actions]]
+action = "Reported as committed"
+body = "VETERANS AFFAIRS AND EMERGENCY PREPAREDNESS"
+chamber = "senate"
+date = "2023-03-08"
+full_action = "Reported as committed, March 8, 2023 [Senate]"
+pn = "0392"
+seq = 2
+
+[[actions]]
+action = "First consideration"
+chamber = "senate"
+date = "2023-03-08"
+full_action = "First consideration, March 8, 2023 [Senate]"
+pn = "0392"
+seq = 3
+
+[[actions]]
+action = "Re-referred to"
+body = "RULES AND EXECUTIVE NOMINATIONS"
+chamber = "senate"
+date = "2023-05-03"
+full_action = "Re-referred to RULES AND EXECUTIVE NOMINATIONS, May 3, 2023 [Senate]"
+pn = "0392"
+seq = 4
+
+[[printers_numbers]]
+pn = "0392"
+seq = 1
+
+[[sponsors]]
+member_id = "mastriano"
+palegis_name = "MASTRIANO"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "costa"
+palegis_name = "COSTA"
+role = "co"
+seq = 1

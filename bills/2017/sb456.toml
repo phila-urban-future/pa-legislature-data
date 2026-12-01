@@ -1,0 +1,53 @@
+bill_id = "sb456"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20170SB0456"
+prime_sponsor = "brewster"
+session_year = "2017"
+status = "Referred to HEALTH AND HUMAN SERVICES, Feb. 28, 2017 [Senate]"
+title = "An Act establishing the Pennsylvania Low-Income Water and Wastewater Assistance Program and the Pennsylvania Low-Income Water and Wastewater Assistance Fund; and conferring powers and imposing duties on the Department of Human Services and the Auditor General relative to the administration of the program."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2017/sb456"
+
+[[actions]]
+action = "Referred to"
+body = "HEALTH AND HUMAN SERVICES"
+chamber = "senate"
+date = "2017-02-28"
+full_action = "Referred to HEALTH AND HUMAN SERVICES, Feb. 28, 2017 [Senate]"
+pn = "0450"
+seq = 1
+
+[[printers_numbers]]
+pn = "0450"
+seq = 1
+
+[[sponsors]]
+member_id = "brewster"
+palegis_name = "BREWSTER"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "blake"
+palegis_name = "BLAKE"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "haywood"
+palegis_name = "HAYWOOD"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "costa"
+palegis_name = "COSTA"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "hughes"
+palegis_name = "HUGHES"
+role = "co"
+seq = 4

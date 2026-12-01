@@ -1,0 +1,102 @@
+bill_id = "sb750"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20210SB0750"
+prime_sponsor = "fontana"
+session_year = "2021"
+status = "Laid on the table (Pursuant to Senate Rule 9), June 8, 2022 [Senate]"
+title = "An Act amending the act of November 24, 2004 (P.L.1270, No.153), referred to as the Pennsylvania Amber Alert System Law, establishing the Pennsylvania Green Alert System; and further providing for immunity."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2021/sb750"
+
+[[actions]]
+action = "Referred to"
+body = "LAW AND JUSTICE"
+chamber = "senate"
+date = "2021-06-08"
+full_action = "Referred to LAW AND JUSTICE, June 8, 2021 [Senate]"
+pn = "0873"
+seq = 1
+
+[[actions]]
+action = "Reported as committed"
+body = "LAW AND JUSTICE"
+chamber = "senate"
+date = "2022-04-05"
+full_action = "Reported as committed, April 5, 2022 [Senate]"
+pn = "0873"
+seq = 2
+
+[[actions]]
+action = "First consideration"
+chamber = "senate"
+date = "2022-04-05"
+full_action = "First consideration, April 5, 2022 [Senate]"
+pn = "0873"
+seq = 3
+
+[[actions]]
+action = "Laid on the table (Pursuant to Senate Rule 9)"
+chamber = "senate"
+date = "2022-06-08"
+full_action = "Laid on the table (Pursuant to Senate Rule 9), June 8, 2022 [Senate]"
+pn = "0873"
+seq = 4
+
+[[printers_numbers]]
+pn = "0873"
+seq = 1
+
+[[sponsors]]
+member_id = "fontana"
+palegis_name = "FONTANA"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "scavello"
+palegis_name = "SCAVELLO"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "costa"
+palegis_name = "COSTA"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "hughes"
+palegis_name = "HUGHES"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "yudichak"
+palegis_name = "YUDICHAK"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "kearney"
+palegis_name = "KEARNEY"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "vogel"
+palegis_name = "VOGEL"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "schwank"
+palegis_name = "SCHWANK"
+role = "co"
+seq = 7
+
+[[sponsors]]
+member_id = "brewster"
+palegis_name = "BREWSTER"
+role = "co"
+seq = 8

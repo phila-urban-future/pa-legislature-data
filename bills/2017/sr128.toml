@@ -1,0 +1,72 @@
+bill_id = "sr128"
+chamber = "senate"
+outcome = "passed"
+palegis_id = "20170SR0128"
+prime_sponsor = "street"
+session_year = "2017"
+status = "(Remarks see Senate Journal Page 544), May 23, 2017 [Senate]"
+title = "A Resolution recognizing and honoring the members of the Delta Sigma Theta Sorority, Incorporated, for more than a century of commitment to social activism, academic excellence and civic engagement in this Commonwealth on the occasion of Delta Day at the State Capitol."
+type = "Senate Resolution"
+url = "https://www.palegis.us/legislation/bills/2017/sr128"
+
+[[actions]]
+action = "Introduced and adopted"
+chamber = "senate"
+date = "2017-05-23"
+full_action = "Introduced and adopted, May 23, 2017 [Senate]"
+pn = "0880"
+seq = 1
+
+[[actions]]
+action = "(Remarks see Senate Journal Page"
+chamber = "senate"
+date = "2017-05-23"
+full_action = "(Remarks see Senate Journal Page 544), May 23, 2017 [Senate]"
+pn = "0880"
+seq = 2
+
+[[printers_numbers]]
+pn = "0880"
+seq = 1
+
+[[sponsors]]
+member_id = "street"
+palegis_name = "STREET"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "fontana"
+palegis_name = "FONTANA"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "brewster"
+palegis_name = "BREWSTER"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "dinniman"
+palegis_name = "DINNIMAN"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "greenleaf"
+palegis_name = "GREENLEAF"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "costa"
+palegis_name = "COSTA"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "vulakovich"
+palegis_name = "VULAKOVICH"
+role = "co"
+seq = 6

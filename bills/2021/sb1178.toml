@@ -1,0 +1,29 @@
+bill_id = "sb1178"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20210SB1178"
+prime_sponsor = "corman"
+session_year = "2021"
+status = "Referred to STATE GOVERNMENT, March 31, 2022 [Senate]"
+title = "An Act authorizing the Department of General Services, with the approval of the State Fire Commissioner and the Governor, to relocate a permanent easement previously granted to Mifflin County from certain lands of the Commonwealth of Pennsylvania at the State Fire Academy situate in the Borough of Lewistown, Mifflin County, for the benefit of the general public."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2021/sb1178"
+
+[[actions]]
+action = "Referred to"
+body = "STATE GOVERNMENT"
+chamber = "senate"
+date = "2022-03-31"
+full_action = "Referred to STATE GOVERNMENT, March 31, 2022 [Senate]"
+pn = "1529"
+seq = 1
+
+[[printers_numbers]]
+pn = "1529"
+seq = 1
+
+[[sponsors]]
+member_id = "corman"
+palegis_name = "CORMAN"
+role = "prime"
+seq = 0

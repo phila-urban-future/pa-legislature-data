@@ -1,0 +1,141 @@
+bill_id = "hr296"
+chamber = "house"
+outcome = "passed"
+palegis_id = "20230HR0296"
+prime_sponsor = "matzie"
+session_year = "2023"
+status = "Adopted, May 21, 2024 (201-1) [House]"
+title = 'A Resolution designating February 2, 2024, as "Rheumatoid Awareness Day" in Pennsylvania.'
+type = "House Resolution"
+url = "https://www.palegis.us/legislation/bills/2023/hr296"
+
+[[actions]]
+action = "Referred to"
+body = "HEALTH"
+chamber = "house"
+date = "2024-01-31"
+full_action = "Referred to HEALTH, Jan. 31, 2024 [House]"
+pn = "2541"
+seq = 1
+
+[[actions]]
+action = "Reported as committed"
+body = "HEALTH"
+chamber = "house"
+date = "2024-03-18"
+full_action = "Reported as committed, March 18, 2024 [House]"
+pn = "2541"
+seq = 2
+
+[[actions]]
+action = "Laid on the table (Pursuant to House Rule 71)"
+chamber = "house"
+date = "2024-05-06"
+full_action = "Laid on the table (Pursuant to House Rule 71), May 6, 2024 [House]"
+pn = "2541"
+seq = 3
+
+[[actions]]
+action = "Removed from table"
+chamber = "house"
+date = "2024-05-08"
+full_action = "Removed from table, May 8, 2024 [House]"
+pn = "2541"
+seq = 4
+
+[[actions]]
+action = "Adopted"
+chamber = "house"
+date = "2024-05-21"
+full_action = "Adopted, May 21, 2024 (201-1) [House]"
+pn = "2541"
+seq = 5
+tally = "201-1"
+
+[[printers_numbers]]
+pn = "2541"
+seq = 1
+
+[[sponsors]]
+member_id = "matzie"
+palegis_name = "MATZIE"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "pickett"
+palegis_name = "PICKETT"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "sanchez"
+palegis_name = "SANCHEZ"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "gallagher"
+palegis_name = "GALLAGHER"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "hill_evans"
+palegis_name = "HILL-EVANS"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "malagari"
+palegis_name = "MALAGARI"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "hohenstein"
+palegis_name = "HOHENSTEIN"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "khan"
+palegis_name = "KHAN"
+role = "co"
+seq = 7
+
+[[sponsors]]
+member_id = "neilson"
+palegis_name = "NEILSON"
+role = "co"
+seq = 8
+
+[[sponsors]]
+member_id = "daley"
+palegis_name = "DALEY"
+role = "co"
+seq = 9
+
+[[sponsors]]
+member_id = "haddock"
+palegis_name = "HADDOCK"
+role = "co"
+seq = 10
+
+[[sponsors]]
+member_id = "o_mara"
+palegis_name = "O'MARA"
+role = "co"
+seq = 11
+
+[[sponsors]]
+member_id = "cerrato"
+palegis_name = "CERRATO"
+role = "co"
+seq = 12
+
+[[sponsors]]
+member_id = "green"
+palegis_name = "GREEN"
+role = "co"
+seq = 13

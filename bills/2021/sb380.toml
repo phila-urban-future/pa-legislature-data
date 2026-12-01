@@ -1,0 +1,47 @@
+bill_id = "sb380"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20210SB0380"
+prime_sponsor = "fontana"
+session_year = "2021"
+status = "Referred to FINANCE, March 12, 2021 [Senate]"
+title = "An Act amending the act of June 27, 2006 (1st Sp.Sess., P.L.1873, No.1), known as the Taxpayer Relief Act, in taxation by school districts, further providing for definitions."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2021/sb380"
+
+[[actions]]
+action = "Referred to"
+body = "FINANCE"
+chamber = "senate"
+date = "2021-03-12"
+full_action = "Referred to FINANCE, March 12, 2021 [Senate]"
+pn = "0409"
+seq = 1
+
+[[printers_numbers]]
+pn = "0409"
+seq = 1
+
+[[sponsors]]
+member_id = "fontana"
+palegis_name = "FONTANA"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "costa"
+palegis_name = "COSTA"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "schwank"
+palegis_name = "SCHWANK"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "boscola"
+palegis_name = "BOSCOLA"
+role = "co"
+seq = 3

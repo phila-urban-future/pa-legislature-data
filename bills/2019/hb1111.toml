@@ -1,0 +1,71 @@
+bill_id = "hb1111"
+chamber = "house"
+outcome = "died"
+palegis_id = "20190HB1111"
+prime_sponsor = "cox"
+session_year = "2019"
+status = "Referred to STATE GOVERNMENT, April 9, 2019 [House]"
+title = "An Act amending the act of June 3, 1937 (P.L.1333, No.320), known as the Pennsylvania Election Code, in district election officers, further providing for instruction of election officers in voting machine districts and unqualified officers not to serve; in ballots, further providing for number of ballots to be printed and specimen ballots; and, in electronic voting systems, further providing for requirements of electronic voting systems."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2019/hb1111"
+
+[[actions]]
+action = "Referred to"
+body = "STATE GOVERNMENT"
+chamber = "house"
+date = "2019-04-09"
+full_action = "Referred to STATE GOVERNMENT, April 9, 2019 [House]"
+pn = "1342"
+seq = 1
+
+[[printers_numbers]]
+pn = "1342"
+seq = 1
+
+[[sponsors]]
+member_id = "cox"
+palegis_name = "COX"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "barrar"
+palegis_name = "BARRAR"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "deluca"
+palegis_name = "DeLUCA"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "driscoll"
+palegis_name = "DRISCOLL"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "millard"
+palegis_name = "MILLARD"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "rader"
+palegis_name = "RADER"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "ullman"
+palegis_name = "ULLMAN"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "gillen"
+palegis_name = "GILLEN"
+role = "co"
+seq = 7

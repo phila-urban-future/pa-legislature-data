@@ -1,0 +1,66 @@
+bill_id = "sr276"
+chamber = "senate"
+outcome = "passed"
+palegis_id = "20190SR0276"
+prime_sponsor = "bartolotta"
+session_year = "2019"
+status = "(Remarks see Senate Journal Page 1172-1173), Dec. 18, 2019 [Senate]"
+title = 'A Resolution designating the month of November 2019 as "Construction Cares Month" in Pennsylvania.'
+type = "Senate Resolution"
+url = "https://www.palegis.us/legislation/bills/2019/sr276"
+
+[[actions]]
+action = "Introduced and adopted"
+chamber = "senate"
+date = "2019-12-18"
+full_action = "Introduced and adopted, Dec. 18, 2019 [Senate]"
+pn = "1441"
+seq = 1
+
+[[actions]]
+action = "(Remarks see Senate Journal Page"
+chamber = "senate"
+date = "2019-12-18"
+full_action = "(Remarks see Senate Journal Page 1172-1173), Dec. 18, 2019 [Senate]"
+pn = "1441"
+seq = 2
+
+[[printers_numbers]]
+pn = "1441"
+seq = 1
+
+[[sponsors]]
+member_id = "bartolotta"
+palegis_name = "BARTOLOTTA"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "ward_judy"
+palegis_name = "J. WARD"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "martin"
+palegis_name = "MARTIN"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "browne"
+palegis_name = "BROWNE"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "costa"
+palegis_name = "COSTA"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "killion_s9"
+palegis_name = "KILLION"
+role = "co"
+seq = 5

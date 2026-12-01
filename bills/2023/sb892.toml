@@ -1,0 +1,41 @@
+bill_id = "sb892"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20230SB0892"
+prime_sponsor = "laughlin"
+session_year = "2023"
+status = "Referred to CONSUMER PROTECTION AND PROFESSIONAL LICENSURE, Aug. 23, 2023 [Senate]"
+title = "An Act amending the act of July 5, 2012 (P.L.990, No.110), known as the Towing and Towing Storage Facility Standards Act, further providing for standards for tow truck operators and towing storage facilities."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2023/sb892"
+
+[[actions]]
+action = "Referred to"
+body = "CONSUMER PROTECTION AND PROFESSIONAL LICENSURE"
+chamber = "senate"
+date = "2023-08-23"
+full_action = "Referred to CONSUMER PROTECTION AND PROFESSIONAL LICENSURE, Aug. 23, 2023 [Senate]"
+pn = "1054"
+seq = 1
+
+[[printers_numbers]]
+pn = "1054"
+seq = 1
+
+[[sponsors]]
+member_id = "laughlin"
+palegis_name = "LAUGHLIN"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "stefano"
+palegis_name = "STEFANO"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "dush"
+palegis_name = "DUSH"
+role = "co"
+seq = 2

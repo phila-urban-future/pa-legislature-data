@@ -1,0 +1,29 @@
+bill_id = "hb2545"
+chamber = "house"
+outcome = "died"
+palegis_id = "20190HB2545"
+prime_sponsor = "white"
+session_year = "2019"
+status = "Referred to STATE GOVERNMENT, May 26, 2020 [House]"
+title = "An Act amending the act of June 3, 1937 (P.L.1333, No.320), known as the Pennsylvania Election Code, in emergency provisions for 2020 general primary election, further providing for permissible polling place locations."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2019/hb2545"
+
+[[actions]]
+action = "Referred to"
+body = "STATE GOVERNMENT"
+chamber = "house"
+date = "2020-05-26"
+full_action = "Referred to STATE GOVERNMENT, May 26, 2020 [House]"
+pn = "3829"
+seq = 1
+
+[[printers_numbers]]
+pn = "3829"
+seq = 1
+
+[[sponsors]]
+member_id = "white"
+palegis_name = "WHITE"
+role = "prime"
+seq = 0

@@ -1,0 +1,59 @@
+bill_id = "hb2630"
+chamber = "house"
+outcome = "died"
+palegis_id = "20210HB2630"
+prime_sponsor = "rothman_h87"
+session_year = "2021"
+status = "Referred to TRANSPORTATION, May 27, 2022 [House]"
+title = "An Act amending Title 75 (Vehicles) of the Pennsylvania Consolidated Statutes, in registration of vehicles, further providing for issuance and reissuance of registration plates."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2021/hb2630"
+
+[[actions]]
+action = "Referred to"
+body = "TRANSPORTATION"
+chamber = "house"
+date = "2022-05-27"
+full_action = "Referred to TRANSPORTATION, May 27, 2022 [House]"
+pn = "3172"
+seq = 1
+
+[[printers_numbers]]
+pn = "3172"
+seq = 1
+
+[[sponsors]]
+member_id = "rothman_h87"
+palegis_name = "ROTHMAN"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "helm"
+palegis_name = "HELM"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "innamorato"
+palegis_name = "INNAMORATO"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "hennessey"
+palegis_name = "HENNESSEY"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "schmitt"
+palegis_name = "SCHMITT"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "mullins"
+palegis_name = "MULLINS"
+role = "co"
+seq = 5

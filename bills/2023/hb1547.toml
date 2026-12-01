@@ -1,0 +1,29 @@
+bill_id = "hb1547"
+chamber = "house"
+outcome = "died"
+palegis_id = "20230HB1547"
+prime_sponsor = "waxman"
+session_year = "2023"
+status = "Referred to FINANCE, June 29, 2023 [House]"
+title = "An Act amending the act of March 4, 1971 (P.L.6, No.2), known as the Tax Reform Code of 1971, in entertainment production tax credit, further providing for carryover, carryback and assignment of credit, for limitations and for pass-through entity."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2023/hb1547"
+
+[[actions]]
+action = "Referred to"
+body = "FINANCE"
+chamber = "house"
+date = "2023-06-29"
+full_action = "Referred to FINANCE, June 29, 2023 [House]"
+pn = "1806"
+seq = 1
+
+[[printers_numbers]]
+pn = "1806"
+seq = 1
+
+[[sponsors]]
+member_id = "waxman"
+palegis_name = "WAXMAN"
+role = "prime"
+seq = 0

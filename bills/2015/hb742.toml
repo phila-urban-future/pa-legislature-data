@@ -1,0 +1,59 @@
+bill_id = "hb742"
+chamber = "house"
+outcome = "died"
+palegis_id = "20150HB0742"
+prime_sponsor = "hanna"
+session_year = "2015"
+status = "Referred to TRANSPORTATION, March 6, 2015 [House]"
+title = "An Act amending Title 75 (Vehicles) of the Pennsylvania Consolidated Statutes, in snowmobiles and all-terrain vehicles, expanding the scope of the chapter to include modified golf carts."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2015/hb742"
+
+[[actions]]
+action = "Referred to"
+body = "TRANSPORTATION"
+chamber = "house"
+date = "2015-03-06"
+full_action = "Referred to TRANSPORTATION, March 6, 2015 [House]"
+pn = "0876"
+seq = 1
+
+[[printers_numbers]]
+pn = "0876"
+seq = 1
+
+[[sponsors]]
+member_id = "hanna"
+palegis_name = "HANNA"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "thomas"
+palegis_name = "THOMAS"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "mcneill"
+palegis_name = "McNEILL"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "moul"
+palegis_name = "MOUL"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "cohen"
+palegis_name = "COHEN"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "murt"
+palegis_name = "MURT"
+role = "co"
+seq = 5

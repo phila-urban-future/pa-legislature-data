@@ -1,0 +1,116 @@
+bill_id = "sb1040"
+chamber = "senate"
+outcome = "pending"
+palegis_id = "20250SB1040"
+prime_sponsor = "ward_kim"
+session_year = "2025"
+status = "Referred to APPROPRIATIONS"
+title = "An Act authorizing the State Treasurer to waive interest on budgetary impasse investment loans."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2025/sb1040"
+
+[[actions]]
+action = "Referred to"
+body = "APPROPRIATIONS"
+chamber = "senate"
+date = "2025-10-03"
+full_action = "Referred to APPROPRIATIONS, Oct. 3, 2025"
+pn = "1208"
+seq = 1
+
+[[actions]]
+action = "Reported as committed"
+body = "APPROPRIATIONS"
+chamber = "senate"
+date = "2025-10-06"
+full_action = "Reported as committed, Oct. 6, 2025"
+pn = "1208"
+seq = 2
+
+[[actions]]
+action = "First consideration"
+chamber = "senate"
+date = "2025-10-06"
+full_action = "First consideration, Oct. 6, 2025"
+pn = "1208"
+seq = 3
+
+[[actions]]
+action = "Second consideration"
+chamber = "senate"
+date = "2025-10-07"
+full_action = "Second consideration, Oct. 7, 2025 (27-21)"
+pn = "1208"
+seq = 4
+tally = "27-21"
+
+[[actions]]
+action = "(Remarks see Senate Journal Page"
+chamber = "senate"
+date = "2025-11-25"
+full_action = "(Remarks see Senate Journal Page 869), Oct. 7, 2025"
+pn = "1208"
+seq = 5
+
+[[actions]]
+action = "Third consideration and final passage"
+chamber = "senate"
+date = "2025-10-08"
+full_action = "Third consideration and final passage, Oct. 8, 2025 (29-20)"
+pn = "1208"
+seq = 6
+tally = "29-20"
+
+[[actions]]
+action = "(Remarks see Senate Journal Page"
+chamber = "senate"
+date = "2025-12-12"
+full_action = "(Remarks see Senate Journal Page 877-882), Oct. 8, 2025"
+pn = "1208"
+seq = 7
+
+[[actions]]
+action = "In the House"
+chamber = "house"
+date = "2025-10-08"
+full_action = "In the House"
+pn = "1208"
+seq = 8
+
+[[actions]]
+action = "Referred to"
+body = "APPROPRIATIONS"
+chamber = "house"
+date = "2025-10-08"
+full_action = "Referred to APPROPRIATIONS, Oct. 8, 2025"
+pn = "1208"
+seq = 9
+
+[[printers_numbers]]
+pdf_url = "https://www.palegis.us/legislation/bills/text/PDF/2025/0/SB1040/PN1208"
+pn = "1208"
+seq = 1
+
+[[sponsors]]
+member_id = "ward_kim"
+palegis_name = "K. WARD"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "pittman"
+palegis_name = "PITTMAN"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "martin"
+palegis_name = "MARTIN"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "langerholc"
+palegis_name = "LANGERHOLC"
+role = "co"
+seq = 3

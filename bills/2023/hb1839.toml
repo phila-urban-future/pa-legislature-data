@@ -1,0 +1,133 @@
+bill_id = "hb1839"
+chamber = "house"
+outcome = "died"
+palegis_id = "20230HB1839"
+prime_sponsor = "conklin"
+session_year = "2023"
+status = "Referred to STATE GOVERNMENT, June 18, 2024 [Senate]"
+title = "An Act amending Title 71 (State Government) of the Pennsylvania Consolidated Statutes, in merit system employment, further providing for regulations."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2023/hb1839"
+
+[[actions]]
+action = "Referred to"
+body = "STATE GOVERNMENT"
+chamber = "house"
+date = "2023-11-13"
+full_action = "Referred to STATE GOVERNMENT, Nov. 13, 2023 [House]"
+pn = "2280"
+seq = 1
+
+[[actions]]
+action = "Reported as committed"
+body = "STATE GOVERNMENT"
+chamber = "house"
+date = "2023-12-12"
+full_action = "Reported as committed, Dec. 12, 2023 [House]"
+pn = "2280"
+seq = 2
+
+[[actions]]
+action = "First consideration"
+chamber = "house"
+date = "2023-12-12"
+full_action = "First consideration, Dec. 12, 2023 [House]"
+pn = "2280"
+seq = 3
+
+[[actions]]
+action = "Laid on the table"
+chamber = "house"
+date = "2023-12-12"
+full_action = "Laid on the table, Dec. 12, 2023 [House]"
+pn = "2280"
+seq = 4
+
+[[actions]]
+action = "Removed from table"
+chamber = "house"
+date = "2024-06-03"
+full_action = "Removed from table, June 3, 2024 [House]"
+pn = "2280"
+seq = 5
+
+[[actions]]
+action = "Second consideration"
+chamber = "house"
+date = "2024-06-04"
+full_action = "Second consideration, June 4, 2024 [House]"
+pn = "2280"
+seq = 6
+
+[[actions]]
+action = "Re-committed to"
+body = "APPROPRIATIONS"
+chamber = "house"
+date = "2024-06-04"
+full_action = "Re-committed to APPROPRIATIONS, June 4, 2024 [House]"
+pn = "2280"
+seq = 7
+
+[[actions]]
+action = "(Remarks see House Journal Page"
+chamber = "house"
+date = "2024-06-04"
+full_action = "(Remarks see House Journal Page ), June 4, 2024 [House]"
+pn = "2280"
+seq = 8
+
+[[actions]]
+action = "Re-reported as committed"
+body = "APPROPRIATIONS"
+chamber = "house"
+date = "2024-06-05"
+full_action = "Re-reported as committed, June 5, 2024 [House]"
+pn = "2280"
+seq = 9
+
+[[actions]]
+action = "Third consideration and final passage"
+chamber = "house"
+date = "2024-06-05"
+full_action = "Third consideration and final passage, June 5, 2024 (102-100) [House]"
+pn = "2280"
+seq = 10
+tally = "102-100"
+
+[[actions]]
+action = "In the Senate"
+chamber = "senate"
+full_action = "In the Senate [Senate]"
+pn = "2280"
+seq = 11
+
+[[actions]]
+action = "Referred to"
+body = "STATE GOVERNMENT"
+chamber = "senate"
+date = "2024-06-18"
+full_action = "Referred to STATE GOVERNMENT, June 18, 2024 [Senate]"
+pn = "2280"
+seq = 12
+
+[[printers_numbers]]
+pn = "2280"
+seq = 1
+
+[[sponsors]]
+member_id = "conklin"
+palegis_name = "CONKLIN"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "webster"
+palegis_name = "WEBSTER"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "sanchez"
+palegis_name = "SANCHEZ"
+role = "co"
+seq = 2

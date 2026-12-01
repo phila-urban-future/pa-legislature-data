@@ -1,0 +1,65 @@
+bill_id = "sb747"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20170SB0747"
+prime_sponsor = "bartolotta"
+session_year = "2017"
+status = "Referred to TRANSPORTATION, June 7, 2017 [Senate]"
+title = "An Act amending the act of June 1, 1945 (P.L.1242, No.428), known as the State Highway Law, in construction, improvement, maintenance and repair of State highways, further providing for prequalifications of bidders."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2017/sb747"
+
+[[actions]]
+action = "Referred to"
+body = "TRANSPORTATION"
+chamber = "senate"
+date = "2017-06-07"
+full_action = "Referred to TRANSPORTATION, June 7, 2017 [Senate]"
+pn = "0924"
+seq = 1
+
+[[printers_numbers]]
+pn = "0924"
+seq = 1
+
+[[sponsors]]
+member_id = "bartolotta"
+palegis_name = "BARTOLOTTA"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "folmer"
+palegis_name = "FOLMER"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "stefano"
+palegis_name = "STEFANO"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "hutchinson"
+palegis_name = "HUTCHINSON"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "reschenthaler"
+palegis_name = "RESCHENTHALER"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "white_s41"
+palegis_name = "WHITE"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "ward_kim"
+palegis_name = "WARD"
+role = "co"
+seq = 6

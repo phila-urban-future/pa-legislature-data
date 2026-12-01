@@ -1,0 +1,65 @@
+bill_id = "hb2588"
+chamber = "house"
+outcome = "died"
+palegis_id = "20210HB2588"
+prime_sponsor = "dawkins"
+session_year = "2021"
+status = "Referred to JUDICIARY, May 11, 2022 [House]"
+title = "An Act amending Title 42 (Judiciary and Judicial Procedure) of the Pennsylvania Consolidated Statutes, in bonds and recognizances, providing for bail in illegal firearm offenses in city of the first class."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2021/hb2588"
+
+[[actions]]
+action = "Referred to"
+body = "JUDICIARY"
+chamber = "house"
+date = "2022-05-11"
+full_action = "Referred to JUDICIARY, May 11, 2022 [House]"
+pn = "3102"
+seq = 1
+
+[[printers_numbers]]
+pn = "3102"
+seq = 1
+
+[[sponsors]]
+member_id = "dawkins"
+palegis_name = "DAWKINS"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "burgos"
+palegis_name = "BURGOS"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "kinsey"
+palegis_name = "KINSEY"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "parker"
+palegis_name = "PARKER"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "nelson_napoleon"
+palegis_name = "N. NELSON"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "neilson"
+palegis_name = "NEILSON"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "mcclinton"
+palegis_name = "McCLINTON"
+role = "co"
+seq = 6

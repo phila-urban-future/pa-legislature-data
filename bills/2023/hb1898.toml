@@ -1,0 +1,71 @@
+bill_id = "hb1898"
+chamber = "house"
+outcome = "died"
+palegis_id = "20230HB1898"
+prime_sponsor = "labs"
+session_year = "2023"
+status = "Referred to EDUCATION, Dec. 8, 2023 [House]"
+title = "An Act amending the act of March 10, 1949 (P.L.30, No.14), known as the Public School Code of 1949, in safe schools, further providing for Office for Safe Schools; establishing the Safe Schools Fund; and making an interfund transfer."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2023/hb1898"
+
+[[actions]]
+action = "Referred to"
+body = "EDUCATION"
+chamber = "house"
+date = "2023-12-08"
+full_action = "Referred to EDUCATION, Dec. 8, 2023 [House]"
+pn = "2384"
+seq = 1
+
+[[printers_numbers]]
+pn = "2384"
+seq = 1
+
+[[sponsors]]
+member_id = "labs"
+palegis_name = "LABS"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "hogan"
+palegis_name = "HOGAN"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "mackenzie"
+palegis_name = "M. MACKENZIE"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "adams"
+palegis_name = "ADAMS"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "cepeda_freytiz"
+palegis_name = "CEPEDA-FREYTIZ"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "tomlinson"
+palegis_name = "TOMLINSON"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "marcell"
+palegis_name = "MARCELL"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "gillen"
+palegis_name = "GILLEN"
+role = "co"
+seq = 7

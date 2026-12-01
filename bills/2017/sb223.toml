@@ -1,0 +1,53 @@
+bill_id = "sb223"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20170SB0223"
+prime_sponsor = "greenleaf"
+session_year = "2017"
+status = "Referred to JUDICIARY, Jan. 26, 2017 [Senate]"
+title = "An Act amending Title 42 (Judiciary and Judicial Procedure) of the Pennsylvania Consolidated Statutes, in juvenile matters, further providing for short title and purposes of chapter, for definitions, for scope of chapter, for powers and duties of probation officers, for masters, for inspection of court files and records, for law enforcement records, for guardian ad litem for child in court proceedings, for commencement of proceedings, for transfer from criminal proceedings, for informal adjustment, for taking into custody, for release or delivery to court, for place of detention, for release from detention or commencement of proceedings, for petition, for release or holding of hearing, for conduct of hearings, for notice and hearing, for right to counsel for children in dependency and delinquency proceedings, for consent decree, for adjudication, for court-appointed special advocates, for disposition of dependent child, for disposition of delinquent child, for limitation on and change in place of commitment, for transfer to criminal proceedings, for disposition of mentally ill or mentally retarded child and for assessment of delinquent children by the State Sexual Offenders Assessment Board and providing for role of interstate compacts."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2017/sb223"
+
+[[actions]]
+action = "Referred to"
+body = "JUDICIARY"
+chamber = "senate"
+date = "2017-01-26"
+full_action = "Referred to JUDICIARY, Jan. 26, 2017 [Senate]"
+pn = "0206"
+seq = 1
+
+[[printers_numbers]]
+pn = "0206"
+seq = 1
+
+[[sponsors]]
+member_id = "greenleaf"
+palegis_name = "GREENLEAF"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "haywood"
+palegis_name = "HAYWOOD"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "rafferty"
+palegis_name = "RAFFERTY"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "brewster"
+palegis_name = "BREWSTER"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "hughes"
+palegis_name = "HUGHES"
+role = "co"
+seq = 4

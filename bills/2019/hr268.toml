@@ -1,0 +1,113 @@
+bill_id = "hr268"
+chamber = "house"
+outcome = "passed"
+palegis_id = "20190HR0268"
+prime_sponsor = "struzzi"
+session_year = "2019"
+status = "(Remarks see House Journal Page 907-908), June 3, 2019 [House]"
+title = "A Resolution directing the Joint State Government Commission to study the impact of this Commonwealth's current behavioral health needs and behavioral health care system capacity on hospital emergency departments and patient health."
+type = "House Resolution"
+url = "https://www.palegis.us/legislation/bills/2019/hr268"
+
+[[actions]]
+action = "Referred to"
+body = "HEALTH"
+chamber = "house"
+date = "2019-04-29"
+full_action = "Referred to HEALTH, April 29, 2019 [House]"
+pn = "1578"
+seq = 1
+
+[[actions]]
+action = "Reported as amended"
+body = "HEALTH"
+chamber = "house"
+date = "2019-05-14"
+full_action = "Reported as amended, May 14, 2019 [House]"
+pn = "1817"
+seq = 2
+
+[[actions]]
+action = "Adopted"
+chamber = "house"
+date = "2019-06-03"
+full_action = "Adopted, June 3, 2019 (192-0) [House]"
+pn = "1817"
+seq = 3
+tally = "192-0"
+
+[[actions]]
+action = "(Remarks see House Journal Page"
+chamber = "house"
+date = "2019-06-03"
+full_action = "(Remarks see House Journal Page 907-908), June 3, 2019 [House]"
+pn = "1817"
+seq = 4
+
+[[printers_numbers]]
+pn = "1817"
+seq = 1
+
+[[printers_numbers]]
+pn = "1578"
+seq = 2
+
+[[sponsors]]
+member_id = "struzzi"
+palegis_name = "STRUZZI"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "hohenstein"
+palegis_name = "HOHENSTEIN"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "ullman"
+palegis_name = "ULLMAN"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "schlossberg"
+palegis_name = "SCHLOSSBERG"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "merski"
+palegis_name = "MERSKI"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "johnson_harrell"
+palegis_name = "JOHNSON-HARRELL"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "gillen"
+palegis_name = "GILLEN"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "kenyatta"
+palegis_name = "KENYATTA"
+role = "co"
+seq = 7
+
+[[sponsors]]
+member_id = "dush_h66"
+palegis_name = "DUSH"
+role = "co"
+seq = 8
+
+[[sponsors]]
+member_id = "brown_h189"
+palegis_name = "BROWN"
+role = "co"
+seq = 9

@@ -1,0 +1,47 @@
+bill_id = "hb2803"
+chamber = "house"
+outcome = "died"
+palegis_id = "20190HB2803"
+prime_sponsor = "diamond"
+session_year = "2019"
+status = "Referred to FINANCE, Aug. 18, 2020 [House]"
+title = "An Act providing for discounts on real property taxes to resident taxpayers for tuition and school-related fees of dependents during proclamation of disaster emergency."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2019/hb2803"
+
+[[actions]]
+action = "Referred to"
+body = "FINANCE"
+chamber = "house"
+date = "2020-08-18"
+full_action = "Referred to FINANCE, Aug. 18, 2020 [House]"
+pn = "4266"
+seq = 1
+
+[[printers_numbers]]
+pn = "4266"
+seq = 1
+
+[[sponsors]]
+member_id = "diamond"
+palegis_name = "DIAMOND"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "cox"
+palegis_name = "COX"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "davanzo"
+palegis_name = "DAVANZO"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "ryan"
+palegis_name = "RYAN"
+role = "co"
+seq = 3

@@ -1,0 +1,37 @@
+bill_id = "hr289"
+chamber = "house"
+outcome = "passed"
+palegis_id = "20170HR0289"
+prime_sponsor = "petrarca"
+session_year = "2017"
+status = "Adopted, April 26, 2017 (189-0) [House]"
+title = "A Resolution honoring the Pennsylvania Prison Society on its 230th anniversary of advocating for those in prison and their families, commemorating the achievements of the organization and highlighting the continued need for the work of the Pennsylvania Prison Society."
+type = "House Resolution"
+url = "https://www.palegis.us/legislation/bills/2017/hr289"
+
+[[actions]]
+action = "INTRODUCED AS NONCONTROVERSIAL RESOLUTION UNDER RULE 35"
+chamber = "house"
+date = "2017-04-26"
+full_action = "INTRODUCED AS NONCONTROVERSIAL RESOLUTION UNDER RULE 35, April 26, 2017 [House]"
+pn = "1568"
+seq = 1
+
+[[actions]]
+action = "Adopted"
+chamber = "house"
+date = "2017-04-26"
+full_action = "Adopted, April 26, 2017 (189-0) [House]"
+pn = "1568"
+seq = 2
+tally = "189-0"
+
+[[printers_numbers]]
+pn = "1568"
+seq = 1
+
+[[sponsors]]
+member_id = "petrarca"
+palegis_name = "PETRARCA"
+role = "prime"
+seq = 0

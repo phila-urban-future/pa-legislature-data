@@ -1,0 +1,53 @@
+bill_id = "hb19"
+chamber = "house"
+outcome = "died"
+palegis_id = "20230HB0019"
+prime_sponsor = "mehaffie"
+session_year = "2023"
+status = "Referred to PROFESSIONAL LICENSURE, July 5, 2023 [House]"
+title = "An Act amending the act of December 20, 1985 (P.L.457, No.112), known as the Medical Practice Act of 1985, further providing for definitions, for respiratory therapists, for perfusionist, for genetic counselor and for prosthetists, orthotists, pedorthists and orthotic fitters; providing for behavior analysts and assistant behavior analysts; and further providing for licenses and certificates and general qualification."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2023/hb19"
+
+[[actions]]
+action = "Referred to"
+body = "PROFESSIONAL LICENSURE"
+chamber = "house"
+date = "2023-07-05"
+full_action = "Referred to PROFESSIONAL LICENSURE, July 5, 2023 [House]"
+pn = "1816"
+seq = 1
+
+[[printers_numbers]]
+pn = "1816"
+seq = 1
+
+[[sponsors]]
+member_id = "mehaffie"
+palegis_name = "MEHAFFIE"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "schlossberg"
+palegis_name = "SCHLOSSBERG"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "burgos"
+palegis_name = "BURGOS"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "james"
+palegis_name = "JAMES"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "shusterman"
+palegis_name = "SHUSTERMAN"
+role = "co"
+seq = 4

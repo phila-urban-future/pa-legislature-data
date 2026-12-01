@@ -1,0 +1,49 @@
+bill_id = "hr658"
+chamber = "house"
+outcome = "passed"
+palegis_id = "20170HR0658"
+prime_sponsor = "lawrence"
+session_year = "2017"
+status = "Adopted, Jan. 24, 2018 (187-0) [House]"
+title = 'A Resolution recognizing the tremendous work of the Lighthouse Youth Center for its religious efforts in the lives of the youths of the greater Oxford community for the past 30 years and designating January 31, 2018, as "Lighthouse Youth Center Day" in Pennsylvania.'
+type = "House Resolution"
+url = "https://www.palegis.us/legislation/bills/2017/hr658"
+
+[[actions]]
+action = "INTRODUCED AS NONCONTROVERSIAL RESOLUTION UNDER RULE 35"
+chamber = "house"
+date = "2018-01-24"
+full_action = "INTRODUCED AS NONCONTROVERSIAL RESOLUTION UNDER RULE 35, Jan. 24, 2018 [House]"
+pn = "2924"
+seq = 1
+
+[[actions]]
+action = "Adopted"
+chamber = "house"
+date = "2018-01-24"
+full_action = "Adopted, Jan. 24, 2018 (187-0) [House]"
+pn = "2924"
+seq = 2
+tally = "187-0"
+
+[[printers_numbers]]
+pn = "2924"
+seq = 1
+
+[[sponsors]]
+member_id = "lawrence"
+palegis_name = "LAWRENCE"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "cutler"
+palegis_name = "CUTLER"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "roe"
+palegis_name = "ROE"
+role = "co"
+seq = 2

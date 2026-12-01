@@ -1,0 +1,65 @@
+bill_id = "hr1050"
+chamber = "house"
+outcome = "died"
+palegis_id = "20190HR1050"
+prime_sponsor = "shusterman"
+session_year = "2019"
+status = "Referred to STATE GOVERNMENT, Oct. 19, 2020 [House]"
+title = "A Resolution urging the General Assembly not to accept a cost-of-living adjustment during the next three years and when unemployment in this Commonwealth is more than 10%."
+type = "House Resolution"
+url = "https://www.palegis.us/legislation/bills/2019/hr1050"
+
+[[actions]]
+action = "Referred to"
+body = "STATE GOVERNMENT"
+chamber = "house"
+date = "2020-10-19"
+full_action = "Referred to STATE GOVERNMENT, Oct. 19, 2020 [House]"
+pn = "4554"
+seq = 1
+
+[[printers_numbers]]
+pn = "4554"
+seq = 1
+
+[[sponsors]]
+member_id = "shusterman"
+palegis_name = "SHUSTERMAN"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "hanbidge"
+palegis_name = "HANBIDGE"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "hill_evans"
+palegis_name = "HILL-EVANS"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "jones_mike"
+palegis_name = "JONES"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "donatucci"
+palegis_name = "DONATUCCI"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "green"
+palegis_name = "GREEN"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "bernstine_h10"
+palegis_name = "BERNSTINE"
+role = "co"
+seq = 6

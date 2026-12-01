@@ -1,0 +1,35 @@
+bill_id = "hb2254"
+chamber = "house"
+outcome = "died"
+palegis_id = "20190HB2254"
+prime_sponsor = "diamond"
+session_year = "2019"
+status = "Referred to FINANCE, Jan. 30, 2020 [House]"
+title = "An Act amending the act of June 5, 1991 (P.L.9, No.6), known as the Pennsylvania Intergovernmental Cooperation Authority Act for Cities of the First Class, in optional sales and use tax, further providing for imposition of additional tax."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2019/hb2254"
+
+[[actions]]
+action = "Referred to"
+body = "FINANCE"
+chamber = "house"
+date = "2020-01-30"
+full_action = "Referred to FINANCE, Jan. 30, 2020 [House]"
+pn = "3235"
+seq = 1
+
+[[printers_numbers]]
+pn = "3235"
+seq = 1
+
+[[sponsors]]
+member_id = "diamond"
+palegis_name = "DIAMOND"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "rowe"
+palegis_name = "ROWE"
+role = "co"
+seq = 1

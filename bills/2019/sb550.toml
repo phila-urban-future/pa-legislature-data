@@ -1,0 +1,29 @@
+bill_id = "sb550"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20190SB0550"
+prime_sponsor = "schwank"
+session_year = "2019"
+status = "Referred to TRANSPORTATION, April 16, 2019 [Senate]"
+title = "An Act designating the first block of West Main Street, State Route 1010, in Fleetwood Borough, Berks County, as the Alex J. Szoke Highway."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2019/sb550"
+
+[[actions]]
+action = "Referred to"
+body = "TRANSPORTATION"
+chamber = "senate"
+date = "2019-04-16"
+full_action = "Referred to TRANSPORTATION, April 16, 2019 [Senate]"
+pn = "0614"
+seq = 1
+
+[[printers_numbers]]
+pn = "0614"
+seq = 1
+
+[[sponsors]]
+member_id = "schwank"
+palegis_name = "SCHWANK"
+role = "prime"
+seq = 0

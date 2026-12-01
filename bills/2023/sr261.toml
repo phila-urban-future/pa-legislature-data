@@ -1,0 +1,37 @@
+bill_id = "sr261"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20230SR0261"
+prime_sponsor = "stefano"
+session_year = "2023"
+status = "(Remarks see Senate Journal Page 166), April 8, 2024 [Senate]"
+title = 'A Resolution recognizing April 6 through 12, 2024, as the "Week of the Young Child" in Pennsylvania.'
+type = "Senate Resolution"
+url = "https://www.palegis.us/legislation/bills/2023/sr261"
+
+[[actions]]
+action = "Referred to"
+body = "RULES AND EXECUTIVE NOMINATIONS"
+chamber = "senate"
+date = "2024-04-05"
+full_action = "Referred to RULES AND EXECUTIVE NOMINATIONS, April 5, 2024 [Senate]"
+pn = "1487"
+seq = 1
+
+[[actions]]
+action = "(Remarks see Senate Journal Page"
+chamber = "senate"
+date = "2024-04-08"
+full_action = "(Remarks see Senate Journal Page 166), April 8, 2024 [Senate]"
+pn = "1487"
+seq = 2
+
+[[printers_numbers]]
+pn = "1487"
+seq = 1
+
+[[sponsors]]
+member_id = "stefano"
+palegis_name = "STEFANO"
+role = "prime"
+seq = 0

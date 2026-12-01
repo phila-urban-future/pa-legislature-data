@@ -1,0 +1,65 @@
+bill_id = "hb1805"
+chamber = "house"
+outcome = "died"
+palegis_id = "20230HB1805"
+prime_sponsor = "scialabba"
+session_year = "2023"
+status = "Referred to EDUCATION, Oct. 31, 2023 [House]"
+title = "An Act amending the act of March 10, 1949 (P.L.30, No.14), known as the Public School Code of 1949, providing for school counseling services."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2023/hb1805"
+
+[[actions]]
+action = "Referred to"
+body = "EDUCATION"
+chamber = "house"
+date = "2023-10-31"
+full_action = "Referred to EDUCATION, Oct. 31, 2023 [House]"
+pn = "2237"
+seq = 1
+
+[[printers_numbers]]
+pn = "2237"
+seq = 1
+
+[[sponsors]]
+member_id = "scialabba"
+palegis_name = "SCIALABBA"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "diamond"
+palegis_name = "DIAMOND"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "kauffman"
+palegis_name = "KAUFFMAN"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "bernstine"
+palegis_name = "BERNSTINE"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "gillen"
+palegis_name = "GILLEN"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "cabell"
+palegis_name = "CABELL"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "fink"
+palegis_name = "FINK"
+role = "co"
+seq = 6

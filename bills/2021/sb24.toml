@@ -1,0 +1,78 @@
+bill_id = "sb24"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20210SB0024"
+prime_sponsor = "williams_anthony"
+session_year = "2021"
+status = "Laid on the table (Pursuant to Senate Rule 9), June 8, 2022 [Senate]"
+title = "An Act providing for the Jayanna Powell Hit-and-Run Direct Notification System and for definitions; requiring registration of motor vehicle repair facilities; and providing for penalties."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2021/sb24"
+
+[[actions]]
+action = "Referred to"
+body = "LAW AND JUSTICE"
+chamber = "senate"
+date = "2021-01-20"
+full_action = "Referred to LAW AND JUSTICE, Jan. 20, 2021 [Senate]"
+pn = "0008"
+seq = 1
+
+[[actions]]
+action = "Reported as committed"
+body = "LAW AND JUSTICE"
+chamber = "senate"
+date = "2022-04-05"
+full_action = "Reported as committed, April 5, 2022 [Senate]"
+pn = "0008"
+seq = 2
+
+[[actions]]
+action = "First consideration"
+chamber = "senate"
+date = "2022-04-05"
+full_action = "First consideration, April 5, 2022 [Senate]"
+pn = "0008"
+seq = 3
+
+[[actions]]
+action = "Laid on the table (Pursuant to Senate Rule 9)"
+chamber = "senate"
+date = "2022-06-08"
+full_action = "Laid on the table (Pursuant to Senate Rule 9), June 8, 2022 [Senate]"
+pn = "0008"
+seq = 4
+
+[[printers_numbers]]
+pn = "0008"
+seq = 1
+
+[[sponsors]]
+member_id = "williams_anthony"
+palegis_name = "A. WILLIAMS"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "fontana"
+palegis_name = "FONTANA"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "haywood"
+palegis_name = "HAYWOOD"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "cappelletti"
+palegis_name = "CAPPELLETTI"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "laughlin"
+palegis_name = "LAUGHLIN"
+role = "co"
+seq = 4

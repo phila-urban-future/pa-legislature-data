@@ -1,0 +1,53 @@
+bill_id = "hb2174"
+chamber = "house"
+outcome = "died"
+palegis_id = "20150HB2174"
+prime_sponsor = "caltagirone"
+session_year = "2015"
+status = "Referred to STATE GOVERNMENT, June 20, 2016 [House]"
+title = "An Act amending Titles 24 (Education) and 71 (State Government) of the Pennsylvania Consolidated Statutes, in administration and miscellaneous provisions relating to retirement for school employees, further providing for management of fund and accounts; and, in administration, funds, accounts and general provisions relating to retirement for State employees and officers, further providing for management of fund and accounts."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2015/hb2174"
+
+[[actions]]
+action = "Referred to"
+body = "STATE GOVERNMENT"
+chamber = "house"
+date = "2016-06-20"
+full_action = "Referred to STATE GOVERNMENT, June 20, 2016 [House]"
+pn = "3567"
+seq = 1
+
+[[printers_numbers]]
+pn = "3567"
+seq = 1
+
+[[sponsors]]
+member_id = "caltagirone"
+palegis_name = "CALTAGIRONE"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "mcginnis"
+palegis_name = "McGINNIS"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "driscoll"
+palegis_name = "DRISCOLL"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "readshaw"
+palegis_name = "READSHAW"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "savage"
+palegis_name = "SAVAGE"
+role = "co"
+seq = 4

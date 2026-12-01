@@ -1,0 +1,86 @@
+bill_id = "sb1032"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20150SB1032"
+prime_sponsor = "yaw"
+session_year = "2015"
+status = "Laid on the table, July 13, 2016 [Senate]"
+title = "An Act amending Title 75 (Vehicles) of the Pennsylvania Consolidated Statutes, in miscellaneous provisions, providing for protection of children from second-hand smoke in vehicles; and imposing a penalty."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2015/sb1032"
+
+[[actions]]
+action = "Referred to"
+body = "TRANSPORTATION"
+chamber = "senate"
+date = "2015-10-21"
+full_action = "Referred to TRANSPORTATION, Oct. 21, 2015 [Senate]"
+pn = "1341"
+seq = 1
+
+[[actions]]
+action = "Reported as committed"
+body = "TRANSPORTATION"
+chamber = "senate"
+date = "2016-06-28"
+full_action = "Reported as committed, June 28, 2016 [Senate]"
+pn = "1341"
+seq = 2
+
+[[actions]]
+action = "First consideration"
+chamber = "senate"
+date = "2016-06-28"
+full_action = "First consideration, June 28, 2016 [Senate]"
+pn = "1341"
+seq = 3
+
+[[actions]]
+action = "Second consideration"
+chamber = "senate"
+date = "2016-06-30"
+full_action = "Second consideration, June 30, 2016 [Senate]"
+pn = "1341"
+seq = 4
+
+[[actions]]
+action = "Laid on the table"
+chamber = "senate"
+date = "2016-07-13"
+full_action = "Laid on the table, July 13, 2016 [Senate]"
+pn = "1341"
+seq = 5
+
+[[printers_numbers]]
+pn = "1341"
+seq = 1
+
+[[sponsors]]
+member_id = "yaw"
+palegis_name = "YAW"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "rafferty"
+palegis_name = "RAFFERTY"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "haywood"
+palegis_name = "HAYWOOD"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "fontana"
+palegis_name = "FONTANA"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "ward_kim"
+palegis_name = "WARD"
+role = "co"
+seq = 4

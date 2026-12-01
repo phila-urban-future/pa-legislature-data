@@ -1,0 +1,65 @@
+bill_id = "hb1730"
+chamber = "house"
+outcome = "died"
+palegis_id = "20190HB1730"
+prime_sponsor = "grove"
+session_year = "2019"
+status = "Referred to EDUCATION, July 24, 2019 [House]"
+title = "An Act amending the act of March 10, 1949 (P.L.30, No.14), known as the Public School Code of 1949, in professional employees, further providing for rating system; and providing for Student-Centered Assessment Pilot Program."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2019/hb1730"
+
+[[actions]]
+action = "Referred to"
+body = "EDUCATION"
+chamber = "house"
+date = "2019-07-24"
+full_action = "Referred to EDUCATION, July 24, 2019 [House]"
+pn = "2322"
+seq = 1
+
+[[printers_numbers]]
+pn = "2322"
+seq = 1
+
+[[sponsors]]
+member_id = "grove"
+palegis_name = "GROVE"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "polinchock"
+palegis_name = "POLINCHOCK"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "ryan"
+palegis_name = "RYAN"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "millard"
+palegis_name = "MILLARD"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "caltagirone"
+palegis_name = "CALTAGIRONE"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "johnson_harrell"
+palegis_name = "JOHNSON-HARRELL"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "roebuck"
+palegis_name = "ROEBUCK"
+role = "co"
+seq = 6

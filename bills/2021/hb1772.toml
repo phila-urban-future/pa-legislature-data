@@ -1,0 +1,59 @@
+bill_id = "hb1772"
+chamber = "house"
+outcome = "died"
+palegis_id = "20210HB1772"
+prime_sponsor = "rabb"
+session_year = "2021"
+status = "Referred to STATE GOVERNMENT, Aug. 9, 2021 [House]"
+title = "A Joint Resolution proposing integrated amendments to the Constitution of the Commonwealth of Pennsylvania, further providing for duties of Governor, election procedure, tie or contest, for Lieutenant Governor and for election and registration laws and providing for ranked-choice voting."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2021/hb1772"
+
+[[actions]]
+action = "Referred to"
+body = "STATE GOVERNMENT"
+chamber = "house"
+date = "2021-08-09"
+full_action = "Referred to STATE GOVERNMENT, Aug. 9, 2021 [House]"
+pn = "2009"
+seq = 1
+
+[[printers_numbers]]
+pn = "2009"
+seq = 1
+
+[[sponsors]]
+member_id = "rabb"
+palegis_name = "RABB"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "lee"
+palegis_name = "LEE"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "schlossberg"
+palegis_name = "SCHLOSSBERG"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "solomon"
+palegis_name = "SOLOMON"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "webster"
+palegis_name = "WEBSTER"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "kinkead"
+palegis_name = "KINKEAD"
+role = "co"
+seq = 5

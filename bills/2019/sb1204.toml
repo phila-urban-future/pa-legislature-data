@@ -1,0 +1,54 @@
+bill_id = "sb1204"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20190SB1204"
+prime_sponsor = "farnese"
+session_year = "2019"
+status = "Laid on the table (Pursuant to Senate Rule 9), Sept. 22, 2020 [Senate]"
+title = "An Act amending Title 23 (Domestic Relations) of the Pennsylvania Consolidated Statutes, in proceedings prior to petition to adopt, further providing for petition for involuntary termination and providing for special provisions when child conceived as a result of rape or incest."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2019/sb1204"
+
+[[actions]]
+action = "Referred to"
+body = "JUDICIARY"
+chamber = "senate"
+date = "2020-06-21"
+full_action = "Referred to JUDICIARY, June 21, 2020 [Senate]"
+pn = "1785"
+seq = 1
+
+[[actions]]
+action = "Reported as committed"
+body = "JUDICIARY"
+chamber = "senate"
+date = "2020-06-24"
+full_action = "Reported as committed, June 24, 2020 [Senate]"
+pn = "1785"
+seq = 2
+
+[[actions]]
+action = "First consideration"
+chamber = "senate"
+date = "2020-06-24"
+full_action = "First consideration, June 24, 2020 [Senate]"
+pn = "1785"
+seq = 3
+
+[[actions]]
+action = "Laid on the table (Pursuant to Senate Rule 9)"
+chamber = "senate"
+date = "2020-09-22"
+full_action = "Laid on the table (Pursuant to Senate Rule 9), Sept. 22, 2020 [Senate]"
+pn = "1785"
+seq = 4
+
+[[printers_numbers]]
+pn = "1785"
+seq = 1
+
+[[sponsors]]
+member_id = "farnese"
+palegis_name = "FARNESE"
+role = "prime"
+seq = 0

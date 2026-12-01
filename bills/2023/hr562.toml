@@ -1,0 +1,65 @@
+bill_id = "hr562"
+chamber = "house"
+outcome = "died"
+palegis_id = "20230HR0562"
+prime_sponsor = "mercuri"
+session_year = "2023"
+status = "Referred to STATE GOVERNMENT, Oct. 9, 2024 [House]"
+title = "A Resolution urging the President of the United States to approve the sale of United States Steel Corporation to Nippon Steel Corporation."
+type = "House Resolution"
+url = "https://www.palegis.us/legislation/bills/2023/hr562"
+
+[[actions]]
+action = "Referred to"
+body = "STATE GOVERNMENT"
+chamber = "house"
+date = "2024-10-09"
+full_action = "Referred to STATE GOVERNMENT, Oct. 9, 2024 [House]"
+pn = "3763"
+seq = 1
+
+[[printers_numbers]]
+pn = "3763"
+seq = 1
+
+[[sponsors]]
+member_id = "mercuri"
+palegis_name = "MERCURI"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "benninghoff"
+palegis_name = "BENNINGHOFF"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "brown_marla"
+palegis_name = "M. BROWN"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "klunk"
+palegis_name = "KLUNK"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "krupa"
+palegis_name = "KRUPA"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "mihalek"
+palegis_name = "MIHALEK"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "stender"
+palegis_name = "STENDER"
+role = "co"
+seq = 6

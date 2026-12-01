@@ -1,0 +1,41 @@
+bill_id = "sb1109"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20170SB1109"
+prime_sponsor = "brewster"
+session_year = "2017"
+status = "Referred to EDUCATION, June 11, 2018 [Senate]"
+title = "An Act amending the act of March 10, 1949 (P.L.30, No.14), known as the Public School Code of 1949, in grounds and buildings, providing for prohibition on reimbursement."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2017/sb1109"
+
+[[actions]]
+action = "Referred to"
+body = "EDUCATION"
+chamber = "senate"
+date = "2018-06-11"
+full_action = "Referred to EDUCATION, June 11, 2018 [Senate]"
+pn = "1841"
+seq = 1
+
+[[printers_numbers]]
+pn = "1841"
+seq = 1
+
+[[sponsors]]
+member_id = "brewster"
+palegis_name = "BREWSTER"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "yudichak"
+palegis_name = "YUDICHAK"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "mensch"
+palegis_name = "MENSCH"
+role = "co"
+seq = 2

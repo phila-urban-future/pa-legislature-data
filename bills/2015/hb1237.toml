@@ -1,0 +1,59 @@
+bill_id = "hb1237"
+chamber = "house"
+outcome = "died"
+palegis_id = "20150HB1237"
+prime_sponsor = "deasy"
+session_year = "2015"
+status = "Referred to STATE GOVERNMENT, June 5, 2015 [House]"
+title = "An Act amending the act of December 19, 1990 (P.L.1200, No.202), known as the Solicitation of Funds for Charitable Purposes Act, further providing for audit of financial reports."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2015/hb1237"
+
+[[actions]]
+action = "Referred to"
+body = "STATE GOVERNMENT"
+chamber = "house"
+date = "2015-06-05"
+full_action = "Referred to STATE GOVERNMENT, June 5, 2015 [House]"
+pn = "1706"
+seq = 1
+
+[[printers_numbers]]
+pn = "1706"
+seq = 1
+
+[[sponsors]]
+member_id = "deasy"
+palegis_name = "DEASY"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "millard"
+palegis_name = "MILLARD"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "costa_h21"
+palegis_name = "D. COSTA"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "kortz"
+palegis_name = "KORTZ"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "readshaw"
+palegis_name = "READSHAW"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "schemel"
+palegis_name = "SCHEMEL"
+role = "co"
+seq = 5

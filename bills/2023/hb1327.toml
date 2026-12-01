@@ -1,0 +1,71 @@
+bill_id = "hb1327"
+chamber = "house"
+outcome = "died"
+palegis_id = "20230HB1327"
+prime_sponsor = "struzzi"
+session_year = "2023"
+status = "Referred to TRANSPORTATION, June 6, 2023 [House]"
+title = "An Act amending Title 62 (Procurement) of the Pennsylvania Consolidated Statutes, in source selection and contract formation, further providing for definitions and for methods of source selection and providing for design build best value process and establishing the Design Build Advisory Committee."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2023/hb1327"
+
+[[actions]]
+action = "Referred to"
+body = "TRANSPORTATION"
+chamber = "house"
+date = "2023-06-06"
+full_action = "Referred to TRANSPORTATION, June 6, 2023 [House]"
+pn = "1460"
+seq = 1
+
+[[printers_numbers]]
+pn = "1460"
+seq = 1
+
+[[sponsors]]
+member_id = "struzzi"
+palegis_name = "STRUZZI"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "grove"
+palegis_name = "GROVE"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "james"
+palegis_name = "JAMES"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "keefer_h92"
+palegis_name = "KEEFER"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "smith"
+palegis_name = "SMITH"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "kail"
+palegis_name = "KAIL"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "d_orsie"
+palegis_name = "D'ORSIE"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "mentzer"
+palegis_name = "MENTZER"
+role = "co"
+seq = 7

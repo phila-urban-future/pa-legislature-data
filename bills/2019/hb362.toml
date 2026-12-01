@@ -1,0 +1,59 @@
+bill_id = "hb362"
+chamber = "house"
+outcome = "died"
+palegis_id = "20190HB0362"
+prime_sponsor = "pickett"
+session_year = "2019"
+status = "Referred to HEALTH, Feb. 4, 2019 [House]"
+title = "An Act amending the act of June 13, 1967 (P.L.31, No.21), known as the Human Services Code, in public assistance, providing for payments for burial services; and abrogating a regulation."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2019/hb362"
+
+[[actions]]
+action = "Referred to"
+body = "HEALTH"
+chamber = "house"
+date = "2019-02-04"
+full_action = "Referred to HEALTH, Feb. 4, 2019 [House]"
+pn = "0333"
+seq = 1
+
+[[printers_numbers]]
+pn = "0333"
+seq = 1
+
+[[sponsors]]
+member_id = "pickett"
+palegis_name = "PICKETT"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "caltagirone"
+palegis_name = "CALTAGIRONE"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "deluca"
+palegis_name = "DeLUCA"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "freeman"
+palegis_name = "FREEMAN"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "kinsey"
+palegis_name = "KINSEY"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "neilson"
+palegis_name = "NEILSON"
+role = "co"
+seq = 5

@@ -1,0 +1,65 @@
+bill_id = "hb2926"
+chamber = "house"
+outcome = "died"
+palegis_id = "20210HB2926"
+prime_sponsor = "rabb"
+session_year = "2021"
+status = "Referred to AGRICULTURE AND RURAL AFFAIRS, Nov. 21, 2022 [House]"
+title = "An Act establishing the Pennsylvania Agroforestry Program and the Pennsylvania Agroforestry Fund; providing grants to resident farmers and resident small businesses; and imposing duties on Department of Agriculture."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2021/hb2926"
+
+[[actions]]
+action = "Referred to"
+body = "AGRICULTURE AND RURAL AFFAIRS"
+chamber = "house"
+date = "2022-11-21"
+full_action = "Referred to AGRICULTURE AND RURAL AFFAIRS, Nov. 21, 2022 [House]"
+pn = "3636"
+seq = 1
+
+[[printers_numbers]]
+pn = "3636"
+seq = 1
+
+[[sponsors]]
+member_id = "rabb"
+palegis_name = "RABB"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "hill_evans"
+palegis_name = "HILL-EVANS"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "freeman"
+palegis_name = "FREEMAN"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "sanchez"
+palegis_name = "SANCHEZ"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "williams_dan"
+palegis_name = "D. WILLIAMS"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "hohenstein"
+palegis_name = "HOHENSTEIN"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "madden"
+palegis_name = "MADDEN"
+role = "co"
+seq = 6

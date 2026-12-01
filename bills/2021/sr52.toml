@@ -1,0 +1,59 @@
+bill_id = "sr52"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20210SR0052"
+prime_sponsor = "hughes"
+session_year = "2021"
+status = "Referred to LAW AND JUSTICE, March 19, 2021 [Senate]"
+title = "A Resolution establishing a task force on law enforcement policies and procedures used in response to large-scale demonstrations, protests and other acts of civil disobedience."
+type = "Senate Resolution"
+url = "https://www.palegis.us/legislation/bills/2021/sr52"
+
+[[actions]]
+action = "Referred to"
+body = "LAW AND JUSTICE"
+chamber = "senate"
+date = "2021-03-19"
+full_action = "Referred to LAW AND JUSTICE, March 19, 2021 [Senate]"
+pn = "0463"
+seq = 1
+
+[[printers_numbers]]
+pn = "0463"
+seq = 1
+
+[[sponsors]]
+member_id = "hughes"
+palegis_name = "HUGHES"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "fontana"
+palegis_name = "FONTANA"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "kearney"
+palegis_name = "KEARNEY"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "schwank"
+palegis_name = "SCHWANK"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "comitta"
+palegis_name = "COMITTA"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "haywood"
+palegis_name = "HAYWOOD"
+role = "co"
+seq = 5

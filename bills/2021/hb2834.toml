@@ -1,0 +1,65 @@
+bill_id = "hb2834"
+chamber = "house"
+outcome = "died"
+palegis_id = "20210HB2834"
+prime_sponsor = "burns"
+session_year = "2021"
+status = "Referred to STATE GOVERNMENT, Sept. 19, 2022 [House]"
+title = "An Act amending Title 71 (State Government) of the Pennsylvania Consolidated Statutes, providing for miscellaneous provisions relating to searchable database for State job openings."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2021/hb2834"
+
+[[actions]]
+action = "Referred to"
+body = "STATE GOVERNMENT"
+chamber = "house"
+date = "2022-09-19"
+full_action = "Referred to STATE GOVERNMENT, Sept. 19, 2022 [House]"
+pn = "3485"
+seq = 1
+
+[[printers_numbers]]
+pn = "3485"
+seq = 1
+
+[[sponsors]]
+member_id = "burns"
+palegis_name = "BURNS"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "hill_evans"
+palegis_name = "HILL-EVANS"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "kinkead"
+palegis_name = "KINKEAD"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "ciresi"
+palegis_name = "CIRESI"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "conklin"
+palegis_name = "CONKLIN"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "parker"
+palegis_name = "PARKER"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "zimmerman"
+palegis_name = "ZIMMERMAN"
+role = "co"
+seq = 6

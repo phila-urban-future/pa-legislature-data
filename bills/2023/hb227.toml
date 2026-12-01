@@ -1,0 +1,71 @@
+bill_id = "hb227"
+chamber = "house"
+outcome = "died"
+palegis_id = "20230HB0227"
+prime_sponsor = "borowicz"
+session_year = "2023"
+status = "Referred to JUDICIARY, March 10, 2023 [House]"
+title = "An Act amending the act of March 10, 1949 (P.L.30, No.14), known as the Public School Code of 1949, in school security, providing for school armed guards."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2023/hb227"
+
+[[actions]]
+action = "Referred to"
+body = "JUDICIARY"
+chamber = "house"
+date = "2023-03-10"
+full_action = "Referred to JUDICIARY, March 10, 2023 [House]"
+pn = "0202"
+seq = 1
+
+[[printers_numbers]]
+pn = "0202"
+seq = 1
+
+[[sponsors]]
+member_id = "borowicz"
+palegis_name = "BOROWICZ"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "mackenzie"
+palegis_name = "M. MACKENZIE"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "roae"
+palegis_name = "ROAE"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "hamm"
+palegis_name = "HAMM"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "zimmerman"
+palegis_name = "ZIMMERMAN"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "rowe"
+palegis_name = "ROWE"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "leadbeter"
+palegis_name = "LEADBETER"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "watro"
+palegis_name = "WATRO"
+role = "co"
+seq = 7

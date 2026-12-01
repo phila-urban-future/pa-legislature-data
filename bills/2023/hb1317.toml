@@ -1,0 +1,35 @@
+bill_id = "hb1317"
+chamber = "house"
+outcome = "died"
+palegis_id = "20230HB1317"
+prime_sponsor = "struzzi"
+session_year = "2023"
+status = "Referred to STATE GOVERNMENT, June 5, 2023 [House]"
+title = "An Act amending Title 62 (Procurement) of the Pennsylvania Consolidated Statutes, in diverse and disadvantaged businesses, further providing for definitions and for woman-owned business, minority-owned business or veteran-owned business and establishing the HUB Zone Business Procurement Program."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2023/hb1317"
+
+[[actions]]
+action = "Referred to"
+body = "STATE GOVERNMENT"
+chamber = "house"
+date = "2023-06-05"
+full_action = "Referred to STATE GOVERNMENT, June 5, 2023 [House]"
+pn = "1443"
+seq = 1
+
+[[printers_numbers]]
+pn = "1443"
+seq = 1
+
+[[sponsors]]
+member_id = "struzzi"
+palegis_name = "STRUZZI"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "cepeda_freytiz"
+palegis_name = "CEPEDA-FREYTIZ"
+role = "co"
+seq = 1

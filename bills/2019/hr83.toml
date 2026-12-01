@@ -1,0 +1,71 @@
+bill_id = "hr83"
+chamber = "house"
+outcome = "died"
+palegis_id = "20190HR0083"
+prime_sponsor = "davis"
+session_year = "2019"
+status = "Referred to FINANCE, Feb. 11, 2019 [House]"
+title = "A Resolution directing the Legislative Budget and Finance Committee to conduct a study and issue a report on the establishment of charitable funds created and maintained by municipalities, counties or school districts for public projects to which taxpayers may donate in exchange for property tax credits."
+type = "House Resolution"
+url = "https://www.palegis.us/legislation/bills/2019/hr83"
+
+[[actions]]
+action = "Referred to"
+body = "FINANCE"
+chamber = "house"
+date = "2019-02-11"
+full_action = "Referred to FINANCE, Feb. 11, 2019 [House]"
+pn = "0401"
+seq = 1
+
+[[printers_numbers]]
+pn = "0401"
+seq = 1
+
+[[sponsors]]
+member_id = "davis"
+palegis_name = "T. DAVIS"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "readshaw"
+palegis_name = "READSHAW"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "kortz"
+palegis_name = "KORTZ"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "pashinski"
+palegis_name = "PASHINSKI"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "warren"
+palegis_name = "WARREN"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "hill_evans"
+palegis_name = "HILL-EVANS"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "freeman"
+palegis_name = "FREEMAN"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "neilson"
+palegis_name = "NEILSON"
+role = "co"
+seq = 7

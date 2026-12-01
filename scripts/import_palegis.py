@@ -6,9 +6,12 @@
         --rollcalls ~/projects/pa-housing-votes/pipeline/data/rollcalls \
         --tfp-votes ~/projects/tfp-data/datasets/pennsylvania/transportation-votes-2025-26 \
         --boundaries ~/projects/tfp-data/datasets/pennsylvania/boundaries
-    scripts/load.sh build/ndjson "palegis import 2026-11-12"
+    python scripts/load.py build/ndjson --message "palegis import 2026-11-12"
 
-Writes build/ndjson/{bills,members,districts}.ndjson for scripts/load.sh,
+Add --all to take every bill in the history files instead of the bill list, and --no-districts to leave the
+district sheet as committed (then --boundaries is not needed).
+
+Writes build/ndjson/{bills,members,districts}.ndjson for scripts/load.py,
 which loads them into the gitsheets sheets declared in .gitsheets/, and
 writes district shapes straight to district_shapes/.
 
@@ -36,7 +39,7 @@ import re
 import tomllib
 import unicodedata
 import xml.etree.ElementTree as ET
-from collections import defaultdict
+from collections import Counter, defaultdict
 from datetime import datetime
 from pathlib import Path
 
@@ -93,12 +96,17 @@ class Members:
       2. chamber and district, if the surname agrees;
       3. chamber and surname (plus first initial, if printed), if that is unique.
     Anyone else, such as members who left before the roster snapshot, is kept
-    by name and flagged with a note.
+    by name and flagged with a note. That includes a sitting member's earlier
+    terms under the pre-2023 district map: the district number no longer
+    matches, and matching on surname alone merged two different people
+    (found 2026-12-01 with the Mackenzies), so those terms stay a separate
+    identity until a verified bridge to the roster exists.
     """
 
     def __init__(self, roster_dir):
         self.roster = []
         self.outside = []
+        self.conflicts = []  # two districts for one member in one chamber and session: a wrong merge
         self.people = {}     # member_id -> record
         for f in sorted(Path(roster_dir).glob("*/*.toml")):
             r = tomllib.loads(f.read_text())
@@ -149,6 +157,8 @@ class Members:
         t = rec["terms"].setdefault((chamber, session_year), {"chamber": chamber, "session_year": session_year})
         if session_year >= "2023":
             t["map"] = MAP_2022
+        if district and t.get("district") and t["district"] != district:
+            self.conflicts.append((p["member_id"], chamber, session_year, t["district"], district, printed))
         if district or p.get("district"):
             t["district"] = district or p["district"]
         if party or p.get("party"):
@@ -167,6 +177,20 @@ class Members:
              "note": "Not in the 2025-26 roster snapshot. full_name is as palegis printed it."}
         self.outside.append(p)
         return p
+
+    def suspects(self):
+        """Members whose terms show two districts in one chamber under one district map. A person can move,
+        but far more often this is two people merged because they share a surname. Review, do not ignore."""
+        out = []
+        for mid, rec in sorted(self.people.items()):
+            seen = defaultdict(set)
+            for (chamber, year), t in rec["terms"].items():
+                if t.get("district"):
+                    seen[(chamber, MAP_2022 if year >= "2023" else "2011")].add(t["district"])
+            for (chamber, era), ds in seen.items():
+                if len(ds) > 1:
+                    out.append((mid, chamber, era, sorted(ds)))
+        return out
 
     def records(self):
         for mid, rec in sorted(self.people.items()):
@@ -410,6 +434,42 @@ def write_ndjson(path, records):
 
 # --------------------------------------------------------------------------- main
 
+# The store holds bills and resolutions. A Bill History export also lists a few administrative documents per
+# session (discharge resolutions, regulatory-review resolutions, an annex report, a higher-education property
+# request): no title, no actions, and outside the schema. They are skipped, counted and printed, never silent.
+LOADED_TYPES = {"HB", "SB", "HR", "SR"}
+
+
+def load_history(paths, want, members, skipped=None):
+    """{(session_year, bill_id): record} from Bill History exports. `want` is a set of keys, or None for every bill.
+    `skipped`, if given, is a Counter filled with {palegis type description: count} for documents left out.
+
+    Each export names how many documents it holds (`totalDocuments`); a different count means a truncated or
+    partly parsed file, and the load stops. A bill appearing twice stops it too."""
+    bills = {}
+    for path in paths:
+        root = ET.parse(path).getroot()
+        n = 0
+        for b in root.iter("bill"):
+            n += 1
+            if b.findtext("body") + b.find("type").text not in LOADED_TYPES:
+                if skipped is not None:
+                    skipped[b.find("type").get("description")] += 1
+                continue
+            key = (b.findtext("sessionYear"),
+                   bill_key(b.findtext("body") + b.find("type").text, b.findtext("number"),
+                            b.findtext("session")))
+            if want is not None and key not in want:
+                continue
+            if key in bills:
+                raise SystemExit(f"{path}: {key} appears twice")
+            bills[key] = bill_record(b, members)
+        total = root.get("totalDocuments")
+        if total is not None and int(total) != n:
+            raise SystemExit(f"{path}: the file says {total} documents and {n} were read")
+    return bills
+
+
 def wanted(bill_list):
     """{(session_year, bill_id)} from scripts/bill_list.csv."""
     with open(bill_list, newline="") as fh:
@@ -419,26 +479,28 @@ def wanted(bill_list):
 def main():
     root = Path(__file__).resolve().parent.parent
     ap = argparse.ArgumentParser()
-    for a in ("roster", "rollcalls", "tfp-votes", "boundaries"):
+    for a in ("roster", "rollcalls", "tfp-votes"):
         ap.add_argument(f"--{a}", required=True)
+    ap.add_argument("--boundaries", help="needed unless --no-districts")
+    ap.add_argument("--no-districts", action="store_true",
+                    help="write bills and members only; districts are left as committed (loaders skip the sheet)")
     ap.add_argument("--history", nargs="+", required=True)
     ap.add_argument("--bill-list", default=root / "scripts" / "bill_list.csv")
+    ap.add_argument("--all", action="store_true",
+                    help="every bill in the history files; the bill list is ignored")
     ap.add_argument("--out", default=root / "build" / "ndjson")
     args = ap.parse_args()
 
-    want = wanted(args.bill_list)
+    want = None if args.all else wanted(args.bill_list)
     members = Members(args.roster)
-    bills = {}
-    for path in args.history:
-        for b in ET.parse(path).getroot().iter("bill"):
-            key = (b.findtext("sessionYear"),
-                   bill_key(b.findtext("body") + b.find("type").text, b.findtext("number"),
-                            b.findtext("session")))
-            if key in want:
-                bills[key] = bill_record(b, members)
+    # Roll calls print full names and bio ids, sponsor lists print "D. MILLER". A member's id is made from the first
+    # name seen and is permanent, so roll calls go first: Dan Miller must be miller_dan, not miller_h42.
+    rc_sources = (rollcalls_phv(args.rollcalls, members), rollcalls_tfp(args.tfp_votes, members))
+    skipped = Counter()
+    bills = load_history(args.history, want, members, skipped)
 
     seen = set()
-    for source in (rollcalls_phv(args.rollcalls, members), rollcalls_tfp(args.tfp_votes, members)):
+    for source in rc_sources:
         for key, rcs in source.items():
             if key not in bills:
                 continue
@@ -454,19 +516,31 @@ def main():
     write_ndjson(out / "members.ndjson", (rec for _, rec in members.records()))
 
     districts = []
-    for chamber, rec, geo in district_records(args.boundaries):
-        if rec:
-            districts.append(rec)
-        else:
-            p = root / "district_shapes" / MAP_2022 / f"{chamber}.geojson"
-            p.parent.mkdir(parents=True, exist_ok=True)
-            p.write_text(json.dumps(geo, separators=(",", ":")) + "\n")
-    write_ndjson(out / "districts.ndjson", districts)
+    if not args.no_districts:
+        if not args.boundaries:
+            raise SystemExit("--boundaries is required unless --no-districts is given")
+        for chamber, rec, geo in district_records(args.boundaries):
+            if rec:
+                districts.append(rec)
+            else:
+                p = root / "district_shapes" / MAP_2022 / f"{chamber}.geojson"
+                p.parent.mkdir(parents=True, exist_ok=True)
+                p.write_text(json.dumps(geo, separators=(",", ":")) + "\n")
+        write_ndjson(out / "districts.ndjson", districts)
 
-    missing = sorted(want - set(bills))
+    missing = [] if want is None else sorted(want - set(bills))
     print(f"{len(bills)} bills, {len(members.people)} members, "
           f"{sum(len(b.get('roll_calls', [])) for b in bills.values())} roll calls, "
           f"{len(districts)} districts -> {out}")
+    if skipped:
+        print(f"Skipped {sum(skipped.values())} administrative documents outside the schema: {dict(skipped)}")
+    if members.conflicts:
+        print(f"WARNING {len(members.conflicts)} member/session pairs with two districts, first 5: "
+              f"{members.conflicts[:5]}")
+    sus = members.suspects()
+    if sus:
+        print(f"WARNING {len(sus)} members with two districts under one map (possible merged people), "
+              f"first 8: {sus[:8]}")
     if missing:
         raise SystemExit(f"not in the Bill History exports given: {missing}")
 

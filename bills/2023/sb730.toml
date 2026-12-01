@@ -1,0 +1,99 @@
+bill_id = "sb730"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20230SB0730"
+prime_sponsor = "williams_anthony"
+session_year = "2023"
+status = "Re-referred to APPROPRIATIONS, June 22, 2023 [Senate]"
+title = "An Act providing for the Jayanna Powell Hit-and-Run Direct Notification System and for definitions; requiring registration of motor vehicle repair facilities; and imposing penalties."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2023/sb730"
+
+[[actions]]
+action = "Referred to"
+body = "LAW AND JUSTICE"
+chamber = "senate"
+date = "2023-06-02"
+full_action = "Referred to LAW AND JUSTICE, June 2, 2023 [Senate]"
+pn = "0815"
+seq = 1
+
+[[actions]]
+action = "Reported as committed"
+body = "LAW AND JUSTICE"
+chamber = "senate"
+date = "2023-06-21"
+full_action = "Reported as committed, June 21, 2023 [Senate]"
+pn = "0815"
+seq = 2
+
+[[actions]]
+action = "First consideration"
+chamber = "senate"
+date = "2023-06-21"
+full_action = "First consideration, June 21, 2023 [Senate]"
+pn = "0815"
+seq = 3
+
+[[actions]]
+action = "Second consideration"
+chamber = "senate"
+date = "2023-06-22"
+full_action = "Second consideration, June 22, 2023 [Senate]"
+pn = "0815"
+seq = 4
+
+[[actions]]
+action = "Re-referred to"
+body = "APPROPRIATIONS"
+chamber = "senate"
+date = "2023-06-22"
+full_action = "Re-referred to APPROPRIATIONS, June 22, 2023 [Senate]"
+pn = "0815"
+seq = 5
+
+[[printers_numbers]]
+pn = "0815"
+seq = 1
+
+[[sponsors]]
+member_id = "williams_anthony"
+palegis_name = "A. WILLIAMS"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "boscola"
+palegis_name = "BOSCOLA"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "cappelletti"
+palegis_name = "CAPPELLETTI"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "schwank"
+palegis_name = "SCHWANK"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "costa"
+palegis_name = "COSTA"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "dillon"
+palegis_name = "DILLON"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "kane"
+palegis_name = "KANE"
+role = "co"
+seq = 6

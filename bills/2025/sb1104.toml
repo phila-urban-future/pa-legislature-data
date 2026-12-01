@@ -1,0 +1,62 @@
+bill_id = "sb1104"
+chamber = "senate"
+cosponsorship_memo_title = "Strengthening Campaign Finance Reporting Law"
+cosponsorship_memo_url = "https://www.palegis.us/senate/co-sponsorship/memo?memoID=44515&document=SB1104"
+outcome = "pending"
+palegis_id = "20250SB1104"
+prime_sponsor = "boscola"
+session_year = "2025"
+status = "Referred to STATE GOVERNMENT"
+title = "An Act amending the act of June 3, 1937 (P.L.1333, No.320), known as the Pennsylvania Election Code, in primary and election expenses, further providing for reporting by candidate and political committees and other persons and for late filing fee and certificate of filing."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2025/sb1104"
+
+[[actions]]
+action = "Referred to"
+body = "STATE GOVERNMENT"
+chamber = "senate"
+date = "2025-12-04"
+full_action = "Referred to STATE GOVERNMENT, Dec. 4, 2025"
+pn = "1335"
+seq = 1
+
+[[printers_numbers]]
+pdf_url = "https://www.palegis.us/legislation/bills/text/PDF/2025/0/SB1104/PN1335"
+pn = "1335"
+seq = 1
+
+[[sponsors]]
+member_id = "boscola"
+palegis_name = "BOSCOLA"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "robinson"
+palegis_name = "ROBINSON"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "santarsiero"
+palegis_name = "SANTARSIERO"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "costa"
+palegis_name = "COSTA"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "farry"
+palegis_name = "FARRY"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "collett"
+palegis_name = "COLLETT"
+role = "co"
+seq = 5

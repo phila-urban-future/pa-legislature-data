@@ -1,0 +1,57 @@
+bill_id = "hr199"
+chamber = "house"
+outcome = "passed"
+palegis_id = "20190HR0199"
+prime_sponsor = "digirolamo"
+session_year = "2019"
+status = "(Remarks see House Journal Page 543-544), April 16, 2019 [House]"
+title = 'A Resolution designating April 14, 2019, as "Sikh Day" in Pennsylvania.'
+type = "House Resolution"
+url = "https://www.palegis.us/legislation/bills/2019/hr199"
+
+[[actions]]
+action = "INTRODUCED AS NONCONTROVERSIAL RESOLUTION UNDER RULE 35"
+chamber = "house"
+date = "2019-04-08"
+full_action = "INTRODUCED AS NONCONTROVERSIAL RESOLUTION UNDER RULE 35, April 8, 2019 [House]"
+pn = "1245"
+seq = 1
+
+[[actions]]
+action = "Adopted"
+chamber = "house"
+date = "2019-04-16"
+full_action = "Adopted, April 16, 2019 (196-0) [House]"
+pn = "1245"
+seq = 2
+tally = "196-0"
+
+[[actions]]
+action = "(Remarks see House Journal Page"
+chamber = "house"
+date = "2019-04-16"
+full_action = "(Remarks see House Journal Page 543-544), April 16, 2019 [House]"
+pn = "1245"
+seq = 3
+
+[[printers_numbers]]
+pn = "1245"
+seq = 1
+
+[[sponsors]]
+member_id = "digirolamo"
+palegis_name = "DiGIROLAMO"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "quinn_h168"
+palegis_name = "QUINN"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "davidson_h164"
+palegis_name = "DAVIDSON"
+role = "co"
+seq = 2

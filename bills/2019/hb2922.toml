@@ -1,0 +1,83 @@
+bill_id = "hb2922"
+chamber = "house"
+outcome = "died"
+palegis_id = "20190HB2922"
+prime_sponsor = "rabb"
+session_year = "2019"
+status = "Referred to STATE GOVERNMENT, Nov. 30, 2020 [House]"
+title = "An Act authorizing the Commonwealth of Pennsylvania to join the Agreement Among the States to Elect the President by National Popular Vote; and providing for the form of the agreement."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2019/hb2922"
+
+[[actions]]
+action = "Referred to"
+body = "STATE GOVERNMENT"
+chamber = "house"
+date = "2020-11-30"
+full_action = "Referred to STATE GOVERNMENT, Nov. 30, 2020 [House]"
+pn = "4630"
+seq = 1
+
+[[printers_numbers]]
+pn = "4630"
+seq = 1
+
+[[sponsors]]
+member_id = "rabb"
+palegis_name = "RABB"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "hohenstein"
+palegis_name = "HOHENSTEIN"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "longietti"
+palegis_name = "LONGIETTI"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "vitali"
+palegis_name = "VITALI"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "sanchez"
+palegis_name = "SANCHEZ"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "isaacson"
+palegis_name = "ISAACSON"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "kenyatta"
+palegis_name = "KENYATTA"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "burgos"
+palegis_name = "BURGOS"
+role = "co"
+seq = 7
+
+[[sponsors]]
+member_id = "green"
+palegis_name = "GREEN"
+role = "co"
+seq = 8
+
+[[sponsors]]
+member_id = "lee"
+palegis_name = "LEE"
+role = "co"
+seq = 9

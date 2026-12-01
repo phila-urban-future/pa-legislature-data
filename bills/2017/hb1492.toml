@@ -1,0 +1,71 @@
+bill_id = "hb1492"
+chamber = "house"
+outcome = "died"
+palegis_id = "20170HB1492"
+prime_sponsor = "cox"
+session_year = "2017"
+status = "Referred to JUDICIARY, Nov. 1, 2017 [House]"
+title = 'An Act amending the act of December 3, 2002 (P.L.1144, No.141), entitled "An act amending Title 18 (Crimes and Offenses) of the Pennsylvania Consolidated Statutes, further providing for purchase, consumption, possession or transportation of liquor or malt or brewed beverages and for inducement of minors to buy liquor or malt or brewed beverages," repealing the expiration provision.'
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2017/hb1492"
+
+[[actions]]
+action = "Referred to"
+body = "JUDICIARY"
+chamber = "house"
+date = "2017-11-01"
+full_action = "Referred to JUDICIARY, Nov. 1, 2017 [House]"
+pn = "2670"
+seq = 1
+
+[[printers_numbers]]
+pn = "2670"
+seq = 1
+
+[[sponsors]]
+member_id = "cox"
+palegis_name = "COX"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "gillen"
+palegis_name = "GILLEN"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "jozwiak"
+palegis_name = "JOZWIAK"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "millard"
+palegis_name = "MILLARD"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "readshaw"
+palegis_name = "READSHAW"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "watson"
+palegis_name = "WATSON"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "wheeland"
+palegis_name = "WHEELAND"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "benninghoff"
+palegis_name = "BENNINGHOFF"
+role = "co"
+seq = 7

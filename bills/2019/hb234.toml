@@ -1,0 +1,71 @@
+bill_id = "hb234"
+chamber = "house"
+outcome = "died"
+palegis_id = "20190HB0234"
+prime_sponsor = "grove"
+session_year = "2019"
+status = "Referred to JUDICIARY, Jan. 28, 2019 [House]"
+title = "An Act amending Title 18 (Crimes and Offenses) of the Pennsylvania Consolidated Statutes, in other offenses, providing for the offense of duty to assist."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2019/hb234"
+
+[[actions]]
+action = "Referred to"
+body = "JUDICIARY"
+chamber = "house"
+date = "2019-01-28"
+full_action = "Referred to JUDICIARY, Jan. 28, 2019 [House]"
+pn = "0204"
+seq = 1
+
+[[printers_numbers]]
+pn = "0204"
+seq = 1
+
+[[sponsors]]
+member_id = "grove"
+palegis_name = "GROVE"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "staats"
+palegis_name = "STAATS"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "readshaw"
+palegis_name = "READSHAW"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "saylor"
+palegis_name = "SAYLOR"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "simmons"
+palegis_name = "SIMMONS"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "struzzi"
+palegis_name = "STRUZZI"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "kortz"
+palegis_name = "KORTZ"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "fritz"
+palegis_name = "FRITZ"
+role = "co"
+seq = 7

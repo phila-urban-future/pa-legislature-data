@@ -1,0 +1,65 @@
+bill_id = "hr64"
+chamber = "house"
+outcome = "died"
+palegis_id = "20150HR0064"
+prime_sponsor = "thomas"
+session_year = "2015"
+status = "Referred to FINANCE, Feb. 4, 2015 [House]"
+title = "A Resolution directing the Legislative Budget and Finance Committee to conduct a study on the fiscal impact of replacing the single, flat rate personal income tax with a graduated rate tax structure in Pennsylvania."
+type = "House Resolution"
+url = "https://www.palegis.us/legislation/bills/2015/hr64"
+
+[[actions]]
+action = "Referred to"
+body = "FINANCE"
+chamber = "house"
+date = "2015-02-04"
+full_action = "Referred to FINANCE, Feb. 4, 2015 [House]"
+pn = "0329"
+seq = 1
+
+[[printers_numbers]]
+pn = "0329"
+seq = 1
+
+[[sponsors]]
+member_id = "thomas"
+palegis_name = "THOMAS"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "cohen"
+palegis_name = "COHEN"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "wheatley"
+palegis_name = "WHEATLEY"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "brown_h190"
+palegis_name = "V. BROWN"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "kortz"
+palegis_name = "KORTZ"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "daley"
+palegis_name = "M. DALEY"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "mccarter"
+palegis_name = "McCARTER"
+role = "co"
+seq = 6

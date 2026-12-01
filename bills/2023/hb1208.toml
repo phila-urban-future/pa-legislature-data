@@ -1,0 +1,35 @@
+bill_id = "hb1208"
+chamber = "house"
+outcome = "died"
+palegis_id = "20230HB1208"
+prime_sponsor = "twardzik"
+session_year = "2023"
+status = "Referred to HEALTH, May 19, 2023 [House]"
+title = "An Act amending the act of June 22, 2000 (P.L.394, No.54), known as the Tobacco Settlement Agreement Act, further providing for definitions."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2023/hb1208"
+
+[[actions]]
+action = "Referred to"
+body = "HEALTH"
+chamber = "house"
+date = "2023-05-19"
+full_action = "Referred to HEALTH, May 19, 2023 [House]"
+pn = "1278"
+seq = 1
+
+[[printers_numbers]]
+pn = "1278"
+seq = 1
+
+[[sponsors]]
+member_id = "twardzik"
+palegis_name = "TWARDZIK"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "zimmerman"
+palegis_name = "ZIMMERMAN"
+role = "co"
+seq = 1

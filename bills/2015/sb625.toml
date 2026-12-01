@@ -1,0 +1,59 @@
+bill_id = "sb625"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20150SB0625"
+prime_sponsor = "wozniak"
+session_year = "2015"
+status = "Referred to LOCAL GOVERNMENT, March 13, 2015 [Senate]"
+title = "An Act amending Title 53 (Municipalities Generally) of the Pennsylvania Consolidated Statutes, in municipal authorities, further providing for purposes and powers of authorities."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2015/sb625"
+
+[[actions]]
+action = "Referred to"
+body = "LOCAL GOVERNMENT"
+chamber = "senate"
+date = "2015-03-13"
+full_action = "Referred to LOCAL GOVERNMENT, March 13, 2015 [Senate]"
+pn = "0621"
+seq = 1
+
+[[printers_numbers]]
+pn = "0621"
+seq = 1
+
+[[sponsors]]
+member_id = "wozniak"
+palegis_name = "WOZNIAK"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "fontana"
+palegis_name = "FONTANA"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "alloway"
+palegis_name = "ALLOWAY"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "costa"
+palegis_name = "COSTA"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "vulakovich"
+palegis_name = "VULAKOVICH"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "browne"
+palegis_name = "BROWNE"
+role = "co"
+seq = 5

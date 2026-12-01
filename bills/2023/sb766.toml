@@ -1,0 +1,137 @@
+bill_id = "sb766"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20230SB0766"
+prime_sponsor = "comitta"
+session_year = "2023"
+status = "Referred to STATE GOVERNMENT, Oct. 23, 2024 [House]"
+title = "An Act amending the act of April 9, 1929 (P.L.177, No.175), known as The Administrative Code of 1929, in organization of departmental administrative boards and commissions and of advisory boards and commissions, further providing for State Planning Board."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2023/sb766"
+
+[[actions]]
+action = "Referred to"
+body = "STATE GOVERNMENT"
+chamber = "senate"
+date = "2023-06-14"
+full_action = "Referred to STATE GOVERNMENT, June 14, 2023 [Senate]"
+pn = "0867"
+seq = 1
+
+[[actions]]
+action = "Reported as committed"
+body = "STATE GOVERNMENT"
+chamber = "senate"
+date = "2024-06-25"
+full_action = "Reported as committed, June 25, 2024 [Senate]"
+pn = "0867"
+seq = 2
+
+[[actions]]
+action = "First consideration"
+chamber = "senate"
+date = "2024-06-25"
+full_action = "First consideration, June 25, 2024 [Senate]"
+pn = "0867"
+seq = 3
+
+[[actions]]
+action = "Second consideration"
+chamber = "senate"
+date = "2024-06-26"
+full_action = "Second consideration, June 26, 2024 [Senate]"
+pn = "0867"
+seq = 4
+
+[[actions]]
+action = "Re-referred to"
+body = "APPROPRIATIONS"
+chamber = "senate"
+date = "2024-06-26"
+full_action = "Re-referred to APPROPRIATIONS, June 26, 2024 [Senate]"
+pn = "0867"
+seq = 5
+
+[[actions]]
+action = "Re-reported as committed"
+body = "APPROPRIATIONS"
+chamber = "senate"
+date = "2024-06-26"
+full_action = "Re-reported as committed, June 26, 2024 [Senate]"
+pn = "0867"
+seq = 6
+
+[[actions]]
+action = "Laid on the table (Pursuant to Senate Rule 9)"
+chamber = "senate"
+date = "2024-09-17"
+full_action = "Laid on the table (Pursuant to Senate Rule 9), Sept. 17, 2024 [Senate]"
+pn = "0867"
+seq = 7
+
+[[actions]]
+action = "Removed from table"
+chamber = "senate"
+date = "2024-10-21"
+full_action = "Removed from table, Oct. 21, 2024 [Senate]"
+pn = "0867"
+seq = 8
+
+[[actions]]
+action = "Third consideration and final passage"
+chamber = "senate"
+date = "2024-10-22"
+full_action = "Third consideration and final passage, Oct. 22, 2024 (50-0) [Senate]"
+pn = "0867"
+seq = 9
+tally = "50-0"
+
+[[actions]]
+action = "In the House"
+chamber = "house"
+full_action = "In the House [House]"
+pn = "0867"
+seq = 10
+
+[[actions]]
+action = "Referred to"
+body = "STATE GOVERNMENT"
+chamber = "house"
+date = "2024-10-23"
+full_action = "Referred to STATE GOVERNMENT, Oct. 23, 2024 [House]"
+pn = "0867"
+seq = 11
+
+[[printers_numbers]]
+pn = "0867"
+seq = 1
+
+[[sponsors]]
+member_id = "comitta"
+palegis_name = "COMITTA"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "hutchinson"
+palegis_name = "HUTCHINSON"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "dush"
+palegis_name = "DUSH"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "brown_rosemary"
+palegis_name = "BROWN"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "kearney"
+palegis_name = "KEARNEY"
+role = "co"
+seq = 4

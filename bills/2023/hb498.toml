@@ -1,0 +1,71 @@
+bill_id = "hb498"
+chamber = "house"
+outcome = "died"
+palegis_id = "20230HB0498"
+prime_sponsor = "smith"
+session_year = "2023"
+status = "Referred to HUMAN SERVICES, March 17, 2023 [House]"
+title = "An Act amending Title 67 (Public Welfare) of the Pennsylvania Consolidated Statutes, in mental health and intellectual disabilities, providing for autism screening."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2023/hb498"
+
+[[actions]]
+action = "Referred to"
+body = "HUMAN SERVICES"
+chamber = "house"
+date = "2023-03-17"
+full_action = "Referred to HUMAN SERVICES, March 17, 2023 [House]"
+pn = "0467"
+seq = 1
+
+[[printers_numbers]]
+pn = "0467"
+seq = 1
+
+[[sponsors]]
+member_id = "smith"
+palegis_name = "SMITH"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "hanbidge"
+palegis_name = "HANBIDGE"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "armanini"
+palegis_name = "ARMANINI"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "rader"
+palegis_name = "RADER"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "probst"
+palegis_name = "PROBST"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "klunk"
+palegis_name = "KLUNK"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "neilson"
+palegis_name = "NEILSON"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "conklin"
+palegis_name = "CONKLIN"
+role = "co"
+seq = 7

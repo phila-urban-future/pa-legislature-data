@@ -1,0 +1,48 @@
+bill_id = "hb2104"
+chamber = "house"
+outcome = "pending"
+palegis_id = "20250HB2104"
+prime_sponsor = "grove"
+session_year = "2025"
+status = "Referred to COMMUNICATIONS AND TECHNOLOGY"
+title = "An Act amending Title 71 (State Government) of the Pennsylvania Consolidated Statutes, in boards and offices, providing for information technology; establishing the Office of Information Technology and the Information Technology Fund; providing for administrative and procurement procedures and for the Joint Cybersecurity Oversight Committee; imposing duties on the Office of Information Technology; providing for administration of Pennsylvania Statewide Radio Network; and imposing penalties."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2025/hb2104"
+
+[[actions]]
+action = "Referred to"
+body = "COMMUNICATIONS AND TECHNOLOGY"
+chamber = "house"
+date = "2025-12-17"
+full_action = "Referred to COMMUNICATIONS AND TECHNOLOGY, Dec. 17, 2025"
+pn = "2722"
+seq = 1
+
+[[printers_numbers]]
+pdf_url = "https://www.palegis.us/legislation/bills/text/PDF/2025/0/HB2104/PN2722"
+pn = "2722"
+seq = 1
+
+[[sponsors]]
+member_id = "grove"
+palegis_name = "GROVE"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "cutler"
+palegis_name = "CUTLER"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "stender"
+palegis_name = "STENDER"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "gillen"
+palegis_name = "GILLEN"
+role = "co"
+seq = 3

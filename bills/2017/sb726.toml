@@ -1,0 +1,41 @@
+bill_id = "sb726"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20170SB0726"
+prime_sponsor = "greenleaf"
+session_year = "2017"
+status = "Referred to FINANCE, May 19, 2017 [Senate]"
+title = "An Act amending the act of March 4, 1971 (P.L.6, No.2), known as the Tax Reform Code of 1971, in personal income tax, further providing for classes of income relating to employee stock ownership plans."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2017/sb726"
+
+[[actions]]
+action = "Referred to"
+body = "FINANCE"
+chamber = "senate"
+date = "2017-05-19"
+full_action = "Referred to FINANCE, May 19, 2017 [Senate]"
+pn = "0860"
+seq = 1
+
+[[printers_numbers]]
+pn = "0860"
+seq = 1
+
+[[sponsors]]
+member_id = "greenleaf"
+palegis_name = "GREENLEAF"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "mensch"
+palegis_name = "MENSCH"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "browne"
+palegis_name = "BROWNE"
+role = "co"
+seq = 2

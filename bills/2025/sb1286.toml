@@ -1,0 +1,138 @@
+bill_id = "sb1286"
+chamber = "senate"
+cosponsorship_memo_title = "Increasing Penalties for Causing Unintentional Death"
+cosponsorship_memo_url = "https://www.palegis.us/senate/co-sponsorship/memo?memoID=48303&document=SB1286"
+outcome = "pending"
+palegis_id = "20250SB1286"
+prime_sponsor = "ward_judy"
+session_year = "2025"
+status = "Referred to JUDICIARY"
+title = "An Act amending Title 75 (Vehicles) of the Pennsylvania Consolidated Statutes, in licensing of drivers, further providing for suspension of operating privilege; and, in miscellaneous provisions relating to offenses in general, further providing for careless driving."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2025/sb1286"
+
+[[actions]]
+action = "Referred to"
+body = "TRANSPORTATION"
+chamber = "senate"
+date = "2026-04-17"
+full_action = "Referred to TRANSPORTATION, April 17, 2026"
+pn = "1604"
+seq = 1
+
+[[actions]]
+action = "Reported as committed"
+body = "TRANSPORTATION"
+chamber = "senate"
+date = "2026-04-21"
+full_action = "Reported as committed, April 21, 2026"
+pn = "1604"
+seq = 2
+
+[[actions]]
+action = "First consideration"
+chamber = "senate"
+date = "2026-04-21"
+full_action = "First consideration, April 21, 2026"
+pn = "1604"
+seq = 3
+
+[[actions]]
+action = "Second consideration"
+chamber = "senate"
+date = "2026-04-22"
+full_action = "Second consideration, April 22, 2026"
+pn = "1604"
+seq = 4
+
+[[actions]]
+action = "Amended on third consideration"
+chamber = "senate"
+date = "2026-05-04"
+full_action = "Amended on third consideration, May 4, 2026 (31-18)"
+pn = "1681"
+seq = 5
+tally = "31-18"
+
+[[actions]]
+action = "(Remarks see Senate Journal Page"
+chamber = "senate"
+date = "2026-07-01"
+full_action = "(Remarks see Senate Journal Page 235-236), May 4, 2026"
+pn = "1681"
+seq = 6
+
+[[actions]]
+action = "Third consideration and final passage"
+chamber = "senate"
+date = "2026-05-06"
+full_action = "Third consideration and final passage, May 6, 2026 (34-16)"
+pn = "1681"
+seq = 7
+tally = "34-16"
+
+[[actions]]
+action = "(Remarks see Senate Journal Page"
+chamber = "senate"
+date = "2026-07-01"
+full_action = "(Remarks see Senate Journal Page 267-268), May 6, 2026"
+pn = "1681"
+seq = 8
+
+[[actions]]
+action = "In the House"
+chamber = "house"
+date = "2026-05-07"
+full_action = "In the House"
+pn = "1681"
+seq = 9
+
+[[actions]]
+action = "Referred to"
+body = "JUDICIARY"
+chamber = "house"
+date = "2026-05-07"
+full_action = "Referred to JUDICIARY, May 7, 2026"
+pn = "1681"
+seq = 10
+
+[[amendments]]
+amends_pn = "1604"
+chamber = "senate"
+date = "2026-05-04"
+number = "A03192"
+url = "https://www.palegis.us/legislation/amendments/text/2025/0/A03192"
+
+[[printers_numbers]]
+pdf_url = "https://www.palegis.us/legislation/bills/text/PDF/2025/0/SB1286/PN1681"
+pn = "1681"
+seq = 1
+
+[[printers_numbers]]
+pdf_url = "https://www.palegis.us/legislation/bills/text/PDF/2025/0/SB1286/PN1604"
+pn = "1604"
+seq = 2
+
+[[sponsors]]
+member_id = "ward_judy"
+palegis_name = "J. WARD"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "vogel"
+palegis_name = "VOGEL"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "stefano"
+palegis_name = "STEFANO"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "picozzi"
+palegis_name = "PICOZZI"
+role = "co"
+seq = 3

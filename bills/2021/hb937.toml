@@ -1,0 +1,77 @@
+bill_id = "hb937"
+chamber = "house"
+outcome = "died"
+palegis_id = "20210HB0937"
+prime_sponsor = "burns"
+session_year = "2021"
+status = "Corrective Reprint, Printer's No. 1050, March 25, 2021 [House]"
+title = "An Act amending Title 34 (Game) of the Pennsylvania Consolidated Statutes, in hunting and furtaking licenses, further providing for resident license and fee exemptions and for elk hunting licenses."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2021/hb937"
+
+[[actions]]
+action = "Referred to"
+body = "GAME AND FISHERIES"
+chamber = "house"
+date = "2021-03-17"
+full_action = "Referred to GAME AND FISHERIES, March 17, 2021 [House]"
+pn = "0945"
+seq = 1
+
+[[actions]]
+action = "Corrective Reprint, Printer's No."
+chamber = "house"
+date = "2021-03-25"
+full_action = "Corrective Reprint, Printer's No. 1050, March 25, 2021 [House]"
+pn = "1050"
+seq = 2
+
+[[printers_numbers]]
+pn = "1050"
+seq = 1
+
+[[printers_numbers]]
+pn = "0945"
+seq = 2
+
+[[sponsors]]
+member_id = "burns"
+palegis_name = "BURNS"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "guenst"
+palegis_name = "GUENST"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "ryan"
+palegis_name = "RYAN"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "rowe"
+palegis_name = "ROWE"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "delloso"
+palegis_name = "DELLOSO"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "sainato"
+palegis_name = "SAINATO"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "gillen"
+palegis_name = "GILLEN"
+role = "co"
+seq = 6

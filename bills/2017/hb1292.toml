@@ -1,0 +1,53 @@
+bill_id = "hb1292"
+chamber = "house"
+outcome = "died"
+palegis_id = "20170HB1292"
+prime_sponsor = "mullery"
+session_year = "2017"
+status = "Referred to GAME AND FISHERIES, April 26, 2017 [House]"
+title = "An Act amending Title 34 (Game) of the Pennsylvania Consolidated Statutes, in hunting and furtaking, further providing for penalties."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2017/hb1292"
+
+[[actions]]
+action = "Referred to"
+body = "GAME AND FISHERIES"
+chamber = "house"
+date = "2017-04-26"
+full_action = "Referred to GAME AND FISHERIES, April 26, 2017 [House]"
+pn = "1582"
+seq = 1
+
+[[printers_numbers]]
+pn = "1582"
+seq = 1
+
+[[sponsors]]
+member_id = "mullery"
+palegis_name = "MULLERY"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "caltagirone"
+palegis_name = "CALTAGIRONE"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "keller"
+palegis_name = "W. KELLER"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "mcneill"
+palegis_name = "McNEILL"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "costa_h21"
+palegis_name = "D. COSTA"
+role = "co"
+seq = 4

@@ -1,0 +1,264 @@
+act_number = 7
+bill_id = "sb497"
+chamber = "senate"
+outcome = "passed"
+palegis_id = "20170SB0497"
+prime_sponsor = "vogel"
+session_year = "2017"
+status = "Act No. 7"
+title = "An Act amending the act of July 7, 1980 (P.L.380, No.97), known as the Solid Waste Management Act, in general provisions, further providing for definitions."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2017/sb497"
+
+[[actions]]
+action = "Referred to"
+body = "ENVIRONMENTAL RESOURCES AND ENERGY"
+chamber = "senate"
+date = "2017-03-10"
+full_action = "Referred to ENVIRONMENTAL RESOURCES AND ENERGY, March 10, 2017 [Senate]"
+pn = "0497"
+seq = 1
+
+[[actions]]
+action = "Reported as amended"
+body = "ENVIRONMENTAL RESOURCES AND ENERGY"
+chamber = "senate"
+date = "2017-04-25"
+full_action = "Reported as amended, April 25, 2017 [Senate]"
+pn = "0748"
+seq = 2
+
+[[actions]]
+action = "First consideration"
+chamber = "senate"
+date = "2017-04-25"
+full_action = "First consideration, April 25, 2017 [Senate]"
+pn = "0748"
+seq = 3
+
+[[actions]]
+action = "Amended on second consideration"
+chamber = "senate"
+date = "2017-05-23"
+full_action = "Amended on second consideration, May 23, 2017 [Senate]"
+pn = "0876"
+seq = 4
+
+[[actions]]
+action = "Second consideration"
+chamber = "senate"
+date = "2017-05-24"
+full_action = "Second consideration, May 24, 2017 [Senate]"
+pn = "0876"
+seq = 5
+
+[[actions]]
+action = "Third consideration and final passage"
+chamber = "senate"
+date = "2017-06-05"
+full_action = "Third consideration and final passage, June 5, 2017 (49-0) [Senate]"
+pn = "0876"
+seq = 6
+tally = "49-0"
+
+[[actions]]
+action = "In the House"
+chamber = "house"
+full_action = "In the House [House]"
+pn = "0876"
+seq = 7
+
+[[actions]]
+action = "Referred to"
+body = "ENVIRONMENTAL RESOURCES AND ENERGY"
+chamber = "house"
+date = "2017-06-06"
+full_action = "Referred to ENVIRONMENTAL RESOURCES AND ENERGY, June 6, 2017 [House]"
+pn = "0876"
+seq = 8
+
+[[actions]]
+action = "Reported as committed"
+body = "ENVIRONMENTAL RESOURCES AND ENERGY"
+chamber = "house"
+date = "2017-12-12"
+full_action = "Reported as committed, Dec. 12, 2017 [House]"
+pn = "0876"
+seq = 9
+
+[[actions]]
+action = "First consideration"
+chamber = "house"
+date = "2017-12-12"
+full_action = "First consideration, Dec. 12, 2017 [House]"
+pn = "0876"
+seq = 10
+
+[[actions]]
+action = "Laid on the table"
+chamber = "house"
+date = "2017-12-12"
+full_action = "Laid on the table, Dec. 12, 2017 [House]"
+pn = "0876"
+seq = 11
+
+[[actions]]
+action = "Removed from table"
+chamber = "house"
+date = "2018-01-22"
+full_action = "Removed from table, Jan. 22, 2018 [House]"
+pn = "0876"
+seq = 12
+
+[[actions]]
+action = "Second consideration"
+chamber = "house"
+date = "2018-01-23"
+full_action = "Second consideration, Jan. 23, 2018 [House]"
+pn = "0876"
+seq = 13
+
+[[actions]]
+action = "Re-referred to"
+body = "APPROPRIATIONS"
+chamber = "house"
+date = "2018-01-23"
+full_action = "Re-referred to APPROPRIATIONS, Jan. 23, 2018 [House]"
+pn = "0876"
+seq = 14
+
+[[actions]]
+action = "Re-reported as committed"
+body = "APPROPRIATIONS"
+chamber = "house"
+date = "2018-01-24"
+full_action = "Re-reported as committed, Jan. 24, 2018 [House]"
+pn = "0876"
+seq = 15
+
+[[actions]]
+action = "Third consideration and final passage"
+chamber = "house"
+date = "2018-01-24"
+full_action = "Third consideration and final passage, Jan. 24, 2018 (187-0) [House]"
+pn = "0876"
+seq = 16
+tally = "187-0"
+
+[[actions]]
+action = "Signed in Senate"
+chamber = "senate"
+date = "2018-01-24"
+full_action = "Signed in Senate, Jan. 24, 2018 [Senate]"
+pn = "0876"
+seq = 17
+
+[[actions]]
+action = "Signed in House"
+chamber = "house"
+date = "2018-02-05"
+full_action = "Signed in House, Feb. 5, 2018 [House]"
+pn = "0876"
+seq = 18
+
+[[actions]]
+action = "Presented to the Governor"
+chamber = "governor"
+date = "2018-02-05"
+full_action = "Presented to the Governor, Feb. 5, 2018"
+pn = "0876"
+seq = 19
+
+[[actions]]
+action = "Approved by the Governor"
+chamber = "governor"
+date = "2018-02-15"
+full_action = "Approved by the Governor, Feb. 15, 2018"
+pn = "0876"
+seq = 20
+
+[[actions]]
+action = "Act No."
+chamber = "governor"
+date = "2018-02-15"
+full_action = "Act No. 7"
+pn = "0876"
+seq = 21
+
+[[printers_numbers]]
+pn = "0876"
+seq = 1
+
+[[printers_numbers]]
+pn = "0748"
+seq = 2
+
+[[printers_numbers]]
+pn = "0497"
+seq = 3
+
+[[sponsors]]
+member_id = "vogel"
+palegis_name = "VOGEL"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "bartolotta"
+palegis_name = "BARTOLOTTA"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "ward_kim"
+palegis_name = "WARD"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "reschenthaler"
+palegis_name = "RESCHENTHALER"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "vulakovich"
+palegis_name = "VULAKOVICH"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "white_s41"
+palegis_name = "WHITE"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "yaw"
+palegis_name = "YAW"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "scarnati"
+palegis_name = "SCARNATI"
+role = "co"
+seq = 7
+
+[[sponsors]]
+member_id = "hutchinson"
+palegis_name = "HUTCHINSON"
+role = "co"
+seq = 8
+
+[[sponsors]]
+member_id = "mensch"
+palegis_name = "MENSCH"
+role = "co"
+seq = 9
+
+[[sponsors]]
+member_id = "yudichak"
+palegis_name = "YUDICHAK"
+role = "co"
+seq = 10

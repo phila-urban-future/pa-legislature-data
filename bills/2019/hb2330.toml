@@ -1,0 +1,47 @@
+bill_id = "hb2330"
+chamber = "house"
+outcome = "died"
+palegis_id = "20190HB2330"
+prime_sponsor = "mizgorski"
+session_year = "2019"
+status = "Referred to TRANSPORTATION, March 4, 2020 [House]"
+title = "An Act amending Title 74 (Transportation) of the Pennsylvania Consolidated Statutes, providing for Pennsylvania Infrastructure Bank and for Pennsylvania Infrastructure Bank Fund; and making related repeals."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2019/hb2330"
+
+[[actions]]
+action = "Referred to"
+body = "TRANSPORTATION"
+chamber = "house"
+date = "2020-03-04"
+full_action = "Referred to TRANSPORTATION, March 4, 2020 [House]"
+pn = "3424"
+seq = 1
+
+[[printers_numbers]]
+pn = "3424"
+seq = 1
+
+[[sponsors]]
+member_id = "mizgorski"
+palegis_name = "MIZGORSKI"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "kim_h103"
+palegis_name = "KIM"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "ecker"
+palegis_name = "ECKER"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "culver_schlegel"
+palegis_name = "SCHLEGEL CULVER"
+role = "co"
+seq = 3

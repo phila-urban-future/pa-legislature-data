@@ -1,0 +1,65 @@
+bill_id = "hb2273"
+chamber = "house"
+outcome = "died"
+palegis_id = "20150HB2273"
+prime_sponsor = "saccone"
+session_year = "2015"
+status = "Referred to APPROPRIATIONS, July 28, 2016 [House]"
+title = "An Act amending the act of April 9, 1929 (P.L.177, No.175), known as The Administrative Code of 1929, in Commonwealth budget procedures, providing for cost savings realized during fiscal year and establishing a restricted account within the General Fund for deposits of cost savings."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2015/hb2273"
+
+[[actions]]
+action = "Referred to"
+body = "APPROPRIATIONS"
+chamber = "house"
+date = "2016-07-28"
+full_action = "Referred to APPROPRIATIONS, July 28, 2016 [House]"
+pn = "3745"
+seq = 1
+
+[[printers_numbers]]
+pn = "3745"
+seq = 1
+
+[[sponsors]]
+member_id = "saccone"
+palegis_name = "SACCONE"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "grove"
+palegis_name = "GROVE"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "warner"
+palegis_name = "WARNER"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "kauffman"
+palegis_name = "KAUFFMAN"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "phillips_hill_h93"
+palegis_name = "PHILLIPS-HILL"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "klunk"
+palegis_name = "KLUNK"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "lawrence"
+palegis_name = "LAWRENCE"
+role = "co"
+seq = 6

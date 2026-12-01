@@ -1,0 +1,35 @@
+bill_id = "sb248"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20170SB0248"
+prime_sponsor = "leach"
+session_year = "2017"
+status = "Referred to JUDICIARY, Jan. 27, 2017 [Senate]"
+title = "An Act amending Title 18 (Crimes and Offenses) of the Pennsylvania Consolidated Statutes, in riot, disorderly conduct and related offenses, providing for the offense of use of live animals in traveling exhibitions."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2017/sb248"
+
+[[actions]]
+action = "Referred to"
+body = "JUDICIARY"
+chamber = "senate"
+date = "2017-01-27"
+full_action = "Referred to JUDICIARY, Jan. 27, 2017 [Senate]"
+pn = "0230"
+seq = 1
+
+[[printers_numbers]]
+pn = "0230"
+seq = 1
+
+[[sponsors]]
+member_id = "leach"
+palegis_name = "LEACH"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "haywood"
+palegis_name = "HAYWOOD"
+role = "co"
+seq = 1

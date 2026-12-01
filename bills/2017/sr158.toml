@@ -1,0 +1,44 @@
+bill_id = "sr158"
+chamber = "senate"
+outcome = "passed"
+palegis_id = "20170SR0158"
+prime_sponsor = "killion_s9"
+session_year = "2017"
+status = "Transmitted as directed, July 5, 2017 [Senate]"
+title = "A Resolution honoring the life and achievements of Andrew Wyeth, one of America's best-known 20th century artists."
+type = "Senate Resolution"
+url = "https://www.palegis.us/legislation/bills/2017/sr158"
+
+[[actions]]
+action = "Introduced and adopted"
+chamber = "senate"
+date = "2017-06-29"
+full_action = "Introduced and adopted, June 29, 2017 [Senate]"
+pn = "1061"
+seq = 1
+
+[[actions]]
+action = "(Remarks see Senate Journal Page"
+chamber = "senate"
+date = "2017-06-29"
+full_action = "(Remarks see Senate Journal Page 772), June 29, 2017 [Senate]"
+pn = "1061"
+seq = 2
+
+[[actions]]
+action = "Transmitted as directed"
+chamber = "senate"
+date = "2017-07-05"
+full_action = "Transmitted as directed, July 5, 2017 [Senate]"
+pn = "1061"
+seq = 3
+
+[[printers_numbers]]
+pn = "1061"
+seq = 1
+
+[[sponsors]]
+member_id = "killion_s9"
+palegis_name = "KILLION"
+role = "prime"
+seq = 0

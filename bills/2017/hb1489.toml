@@ -1,0 +1,65 @@
+bill_id = "hb1489"
+chamber = "house"
+outcome = "died"
+palegis_id = "20170HB1489"
+prime_sponsor = "pyle"
+session_year = "2017"
+status = "Referred to GAME AND FISHERIES, June 5, 2017 [House]"
+title = 'An Act amending Title 34 (Game) of the Pennsylvania Consolidated Statutes, in special licenses and permits, further providing for the definition of "exotic wildlife."'
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2017/hb1489"
+
+[[actions]]
+action = "Referred to"
+body = "GAME AND FISHERIES"
+chamber = "house"
+date = "2017-06-05"
+full_action = "Referred to GAME AND FISHERIES, June 5, 2017 [House]"
+pn = "1903"
+seq = 1
+
+[[printers_numbers]]
+pn = "1903"
+seq = 1
+
+[[sponsors]]
+member_id = "pyle"
+palegis_name = "PYLE"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "keller"
+palegis_name = "W. KELLER"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "kauffman"
+palegis_name = "KAUFFMAN"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "readshaw"
+palegis_name = "READSHAW"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "millard"
+palegis_name = "MILLARD"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "sankey"
+palegis_name = "SANKEY"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "lawrence"
+palegis_name = "LAWRENCE"
+role = "co"
+seq = 6

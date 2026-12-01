@@ -1,0 +1,47 @@
+bill_id = "sb929"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20230SB0929"
+prime_sponsor = "boscola"
+session_year = "2023"
+status = "Referred to STATE GOVERNMENT, Sept. 14, 2023 [Senate]"
+title = "An Act amending the act of June 3, 1937 (P.L.1333, No.320), known as the Pennsylvania Election Code, in preparation for and conduct of primaries and elections, further providing for manner of applying to vote, persons entitled to vote, voter's certificates, entries to be made in district register, numbered lists of voters and challenges."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2023/sb929"
+
+[[actions]]
+action = "Referred to"
+body = "STATE GOVERNMENT"
+chamber = "senate"
+date = "2023-09-14"
+full_action = "Referred to STATE GOVERNMENT, Sept. 14, 2023 [Senate]"
+pn = "1096"
+seq = 1
+
+[[printers_numbers]]
+pn = "1096"
+seq = 1
+
+[[sponsors]]
+member_id = "boscola"
+palegis_name = "BOSCOLA"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "fontana"
+palegis_name = "FONTANA"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "costa"
+palegis_name = "COSTA"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "kane"
+palegis_name = "KANE"
+role = "co"
+seq = 3

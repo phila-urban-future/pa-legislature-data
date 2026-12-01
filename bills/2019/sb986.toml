@@ -1,0 +1,41 @@
+bill_id = "sb986"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20190SB0986"
+prime_sponsor = "boscola"
+session_year = "2019"
+status = "Referred to AGRICULTURE AND RURAL AFFAIRS, Jan. 17, 2020 [Senate]"
+title = "An Act amending the act of December 22, 1983 (P.L.303, No.83), referred to as the Animal Destruction Method Authorization Law, in methodology, further providing for methods of destruction of animals and exclusive method for small domestic animals."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2019/sb986"
+
+[[actions]]
+action = "Referred to"
+body = "AGRICULTURE AND RURAL AFFAIRS"
+chamber = "senate"
+date = "2020-01-17"
+full_action = "Referred to AGRICULTURE AND RURAL AFFAIRS, Jan. 17, 2020 [Senate]"
+pn = "1454"
+seq = 1
+
+[[printers_numbers]]
+pn = "1454"
+seq = 1
+
+[[sponsors]]
+member_id = "boscola"
+palegis_name = "BOSCOLA"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "farnese"
+palegis_name = "FARNESE"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "scavello"
+palegis_name = "SCAVELLO"
+role = "co"
+seq = 2

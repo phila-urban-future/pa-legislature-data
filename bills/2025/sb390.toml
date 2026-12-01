@@ -1,0 +1,44 @@
+bill_id = "sb390"
+chamber = "senate"
+cosponsorship_memo_title = "Public Transit Funding for Growing Counties"
+cosponsorship_memo_url = "https://www.palegis.us/senate/co-sponsorship/memo?memoID=43537&document=SB390"
+outcome = "pending"
+palegis_id = "20250SB0390"
+prime_sponsor = "boscola"
+session_year = "2025"
+status = "Referred to TRANSPORTATION"
+title = "An Act amending Title 74 (Transportation) of the Pennsylvania Consolidated Statutes, in sustainable mobility options, establishing the Supplemental Public Transportation Operating Assistance Allocation for Growing Counties Grant Program."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2025/sb390"
+
+[[actions]]
+action = "Referred to"
+body = "TRANSPORTATION"
+chamber = "senate"
+date = "2025-03-06"
+full_action = "Referred to TRANSPORTATION, March 6, 2025"
+pn = "0336"
+seq = 1
+
+[[printers_numbers]]
+pdf_url = "https://www.palegis.us/legislation/bills/text/PDF/2025/0/SB0390/PN0336"
+pn = "0336"
+seq = 1
+
+[[sponsors]]
+member_id = "boscola"
+palegis_name = "BOSCOLA"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "miller_nick"
+palegis_name = "MILLER"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "kearney"
+palegis_name = "KEARNEY"
+role = "co"
+seq = 2

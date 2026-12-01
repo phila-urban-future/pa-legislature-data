@@ -1,0 +1,41 @@
+bill_id = "hb703"
+chamber = "house"
+outcome = "died"
+palegis_id = "20170HB0703"
+prime_sponsor = "murt"
+session_year = "2017"
+status = "Referred to CHILDREN AND YOUTH, March 3, 2017 [House]"
+title = "An Act amending the act of June 13, 1967 (P.L.31, No.21), known as the Human Services Code, in children and youth, providing for purchase of service contracts."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2017/hb703"
+
+[[actions]]
+action = "Referred to"
+body = "CHILDREN AND YOUTH"
+chamber = "house"
+date = "2017-03-03"
+full_action = "Referred to CHILDREN AND YOUTH, March 3, 2017 [House]"
+pn = "0753"
+seq = 1
+
+[[printers_numbers]]
+pn = "0753"
+seq = 1
+
+[[sponsors]]
+member_id = "murt"
+palegis_name = "MURT"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "barrar"
+palegis_name = "BARRAR"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "millard"
+palegis_name = "MILLARD"
+role = "co"
+seq = 2

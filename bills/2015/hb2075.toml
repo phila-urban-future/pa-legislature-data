@@ -1,0 +1,29 @@
+bill_id = "hb2075"
+chamber = "house"
+outcome = "died"
+palegis_id = "20150HB2075"
+prime_sponsor = "thomas"
+session_year = "2015"
+status = "Referred to TRANSPORTATION, May 17, 2016 [House]"
+title = "An Act designating a portion of Ridge Avenue, City of Philadelphia, as Samuel Staten, Sr., Avenue."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2015/hb2075"
+
+[[actions]]
+action = "Referred to"
+body = "TRANSPORTATION"
+chamber = "house"
+date = "2016-05-17"
+full_action = "Referred to TRANSPORTATION, May 17, 2016 [House]"
+pn = "3361"
+seq = 1
+
+[[printers_numbers]]
+pn = "3361"
+seq = 1
+
+[[sponsors]]
+member_id = "thomas"
+palegis_name = "THOMAS"
+role = "prime"
+seq = 0

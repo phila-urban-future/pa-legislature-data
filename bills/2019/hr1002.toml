@@ -1,0 +1,37 @@
+bill_id = "hr1002"
+chamber = "house"
+outcome = "passed"
+palegis_id = "20190HR1002"
+prime_sponsor = "matzie"
+session_year = "2019"
+status = "Adopted, Sept. 29, 2020 (202-0) [House]"
+title = 'A Resolution designating the week of September 21 through 27, 2020, as "Rail Safety Week" in Pennsylvania.'
+type = "House Resolution"
+url = "https://www.palegis.us/legislation/bills/2019/hr1002"
+
+[[actions]]
+action = "INTRODUCED AS NONCONTROVERSIAL RESOLUTION UNDER RULE 35"
+chamber = "house"
+date = "2020-09-14"
+full_action = "INTRODUCED AS NONCONTROVERSIAL RESOLUTION UNDER RULE 35, Sept. 14, 2020 [House]"
+pn = "4369"
+seq = 1
+
+[[actions]]
+action = "Adopted"
+chamber = "house"
+date = "2020-09-29"
+full_action = "Adopted, Sept. 29, 2020 (202-0) [House]"
+pn = "4369"
+seq = 2
+tally = "202-0"
+
+[[printers_numbers]]
+pn = "4369"
+seq = 1
+
+[[sponsors]]
+member_id = "matzie"
+palegis_name = "MATZIE"
+role = "prime"
+seq = 0

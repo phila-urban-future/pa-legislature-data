@@ -1,0 +1,69 @@
+bill_id = "sb736"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20230SB0736"
+prime_sponsor = "dush"
+session_year = "2023"
+status = "Re-referred to APPROPRIATIONS, Nov. 14, 2023 [Senate]"
+title = "An Act amending Title 23 (Domestic Relations) of the Pennsylvania Consolidated Statutes, in decrees and records, further providing for definitions and for original birth record."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2023/sb736"
+
+[[actions]]
+action = "Referred to"
+body = "HEALTH AND HUMAN SERVICES"
+chamber = "senate"
+date = "2023-06-06"
+full_action = "Referred to HEALTH AND HUMAN SERVICES, June 6, 2023 [Senate]"
+pn = "0853"
+seq = 1
+
+[[actions]]
+action = "Reported as committed"
+body = "HEALTH AND HUMAN SERVICES"
+chamber = "senate"
+date = "2023-10-24"
+full_action = "Reported as committed, Oct. 24, 2023 [Senate]"
+pn = "0853"
+seq = 2
+
+[[actions]]
+action = "First consideration"
+chamber = "senate"
+date = "2023-10-24"
+full_action = "First consideration, Oct. 24, 2023 [Senate]"
+pn = "0853"
+seq = 3
+
+[[actions]]
+action = "Second consideration"
+chamber = "senate"
+date = "2023-11-14"
+full_action = "Second consideration, Nov. 14, 2023 [Senate]"
+pn = "0853"
+seq = 4
+
+[[actions]]
+action = "Re-referred to"
+body = "APPROPRIATIONS"
+chamber = "senate"
+date = "2023-11-14"
+full_action = "Re-referred to APPROPRIATIONS, Nov. 14, 2023 [Senate]"
+pn = "0853"
+seq = 5
+
+[[printers_numbers]]
+pn = "0853"
+seq = 1
+
+[[sponsors]]
+member_id = "dush"
+palegis_name = "DUSH"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "dillon"
+palegis_name = "DILLON"
+role = "co"
+seq = 1

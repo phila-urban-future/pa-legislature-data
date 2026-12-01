@@ -1,0 +1,41 @@
+bill_id = "hb543"
+chamber = "house"
+outcome = "died"
+palegis_id = "20170HB0543"
+prime_sponsor = "thomas"
+session_year = "2017"
+status = "Referred to ENVIRONMENTAL RESOURCES AND ENERGY, Feb. 17, 2017 [House]"
+title = "An Act amending the act of December 22, 2011 (P.L.586, No.127), known as the Gas and Hazardous Liquids Pipelines Act, in preliminary provisions, further providing for definitions; and, in related activities, providing for recreational use and for storm water runoff."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2017/hb543"
+
+[[actions]]
+action = "Referred to"
+body = "ENVIRONMENTAL RESOURCES AND ENERGY"
+chamber = "house"
+date = "2017-02-17"
+full_action = "Referred to ENVIRONMENTAL RESOURCES AND ENERGY, Feb. 17, 2017 [House]"
+pn = "0569"
+seq = 1
+
+[[printers_numbers]]
+pn = "0569"
+seq = 1
+
+[[sponsors]]
+member_id = "thomas"
+palegis_name = "THOMAS"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "brown_h190"
+palegis_name = "V. BROWN"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "tai"
+palegis_name = "TAI"
+role = "co"
+seq = 2

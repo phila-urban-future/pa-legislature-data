@@ -1,0 +1,53 @@
+bill_id = "hb1391"
+chamber = "house"
+outcome = "died"
+palegis_id = "20190HB1391"
+prime_sponsor = "sturla"
+session_year = "2019"
+status = "Referred to FINANCE, May 6, 2019 [House]"
+title = "An Act authorizing counties to impose sales, use and occupancy taxes; providing for the levying, assessment and collection of taxes and for the powers and duties of the Department of Community and Economic Development, the Department of Revenue and the State Treasurer; and establishing the County Sales, Use and Occupancy Tax Fund."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2019/hb1391"
+
+[[actions]]
+action = "Referred to"
+body = "FINANCE"
+chamber = "house"
+date = "2019-05-06"
+full_action = "Referred to FINANCE, May 6, 2019 [House]"
+pn = "1718"
+seq = 1
+
+[[printers_numbers]]
+pn = "1718"
+seq = 1
+
+[[sponsors]]
+member_id = "sturla"
+palegis_name = "STURLA"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "hill_evans"
+palegis_name = "HILL-EVANS"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "schlossberg"
+palegis_name = "SCHLOSSBERG"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "caltagirone"
+palegis_name = "CALTAGIRONE"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "struzzi"
+palegis_name = "STRUZZI"
+role = "co"
+seq = 4

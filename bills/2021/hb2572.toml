@@ -1,0 +1,65 @@
+bill_id = "hb2572"
+chamber = "house"
+outcome = "died"
+palegis_id = "20210HB2572"
+prime_sponsor = "rowe"
+session_year = "2021"
+status = "Referred to TRANSPORTATION, May 3, 2022 [House]"
+title = "An Act amending Title 75 (Vehicles) of the Pennsylvania Consolidated Statutes, in certificate of title and security interests, further providing for transfer to vehicle salvage dealer and for transfer to scrap metal processor."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2021/hb2572"
+
+[[actions]]
+action = "Referred to"
+body = "TRANSPORTATION"
+chamber = "house"
+date = "2022-05-03"
+full_action = "Referred to TRANSPORTATION, May 3, 2022 [House]"
+pn = "3084"
+seq = 1
+
+[[printers_numbers]]
+pn = "3084"
+seq = 1
+
+[[sponsors]]
+member_id = "rowe"
+palegis_name = "ROWE"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "hamm"
+palegis_name = "HAMM"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "mackenzie_h134"
+palegis_name = "R. MACKENZIE"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "millard"
+palegis_name = "MILLARD"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "pickett"
+palegis_name = "PICKETT"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "smith"
+palegis_name = "SMITH"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "briggs"
+palegis_name = "BRIGGS"
+role = "co"
+seq = 6

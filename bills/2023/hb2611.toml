@@ -1,0 +1,77 @@
+bill_id = "hb2611"
+chamber = "house"
+outcome = "died"
+palegis_id = "20230HB2611"
+prime_sponsor = "twardzik"
+session_year = "2023"
+status = "Referred to HEALTH, Oct. 1, 2024 [House]"
+title = "An Act amending the act of April 17, 2016 (P.L.84, No.16), known as the Medical Marijuana Act, in practitioners, further providing for practitioner registration."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2023/hb2611"
+
+[[actions]]
+action = "Referred to"
+body = "HEALTH"
+chamber = "house"
+date = "2024-10-01"
+full_action = "Referred to HEALTH, Oct. 1, 2024 [House]"
+pn = "3699"
+seq = 1
+
+[[printers_numbers]]
+pn = "3699"
+seq = 1
+
+[[sponsors]]
+member_id = "twardzik"
+palegis_name = "TWARDZIK"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "stehr"
+palegis_name = "STEHR"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "rapp"
+palegis_name = "RAPP"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "barton"
+palegis_name = "BARTON"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "james"
+palegis_name = "JAMES"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "stender"
+palegis_name = "STENDER"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "smith"
+palegis_name = "SMITH"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "gaydos"
+palegis_name = "GAYDOS"
+role = "co"
+seq = 7
+
+[[sponsors]]
+member_id = "zimmerman"
+palegis_name = "ZIMMERMAN"
+role = "co"
+seq = 8

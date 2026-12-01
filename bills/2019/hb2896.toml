@@ -1,0 +1,53 @@
+bill_id = "hb2896"
+chamber = "house"
+outcome = "died"
+palegis_id = "20190HB2896"
+prime_sponsor = "james"
+session_year = "2019"
+status = "Referred to LOCAL GOVERNMENT, Sept. 29, 2020 [House]"
+title = "An Act amending Title 11 (Cities) of the Pennsylvania Consolidated Statutes, in elected officers and elections, further providing for nominations and elections."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2019/hb2896"
+
+[[actions]]
+action = "Referred to"
+body = "LOCAL GOVERNMENT"
+chamber = "house"
+date = "2020-09-29"
+full_action = "Referred to LOCAL GOVERNMENT, Sept. 29, 2020 [House]"
+pn = "4437"
+seq = 1
+
+[[printers_numbers]]
+pn = "4437"
+seq = 1
+
+[[sponsors]]
+member_id = "james"
+palegis_name = "JAMES"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "moul"
+palegis_name = "MOUL"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "everett"
+palegis_name = "EVERETT"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "freeman"
+palegis_name = "FREEMAN"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "sappey"
+palegis_name = "SAPPEY"
+role = "co"
+seq = 4

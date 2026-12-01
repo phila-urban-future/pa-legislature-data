@@ -1,0 +1,107 @@
+bill_id = "hb2149"
+chamber = "house"
+outcome = "died"
+palegis_id = "20170HB2149"
+prime_sponsor = "kortz"
+session_year = "2017"
+status = "Corrective Reprint, Printer's No. 3214, March 29, 2018 [House]"
+title = "An Act amending the act of March 4, 1971 (P.L.6, No.2), known as the Tax Reform Code of 1971, in personal income tax, further providing for imposition of tax."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2017/hb2149"
+
+[[actions]]
+action = "Referred to"
+body = "FINANCE"
+chamber = "house"
+date = "2018-03-27"
+full_action = "Referred to FINANCE, March 27, 2018 [House]"
+pn = "3209"
+seq = 1
+
+[[actions]]
+action = "Corrective Reprint, Printer's No."
+chamber = "house"
+date = "2018-03-29"
+full_action = "Corrective Reprint, Printer's No. 3214, March 29, 2018 [House]"
+pn = "3214"
+seq = 2
+
+[[printers_numbers]]
+pn = "3214"
+seq = 1
+
+[[printers_numbers]]
+pn = "3209"
+seq = 2
+
+[[sponsors]]
+member_id = "kortz"
+palegis_name = "KORTZ"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "snyder"
+palegis_name = "SNYDER"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "dean"
+palegis_name = "DEAN"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "davis_h35"
+palegis_name = "A. DAVIS"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "murt"
+palegis_name = "MURT"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "schlossberg"
+palegis_name = "SCHLOSSBERG"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "thomas"
+palegis_name = "THOMAS"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "frankel"
+palegis_name = "FRANKEL"
+role = "co"
+seq = 7
+
+[[sponsors]]
+member_id = "ravenstahl"
+palegis_name = "RAVENSTAHL"
+role = "co"
+seq = 8
+
+[[sponsors]]
+member_id = "sturla"
+palegis_name = "STURLA"
+role = "co"
+seq = 9
+
+[[sponsors]]
+member_id = "mccarter"
+palegis_name = "McCARTER"
+role = "co"
+seq = 10
+
+[[sponsors]]
+member_id = "mustio"
+palegis_name = "MUSTIO"
+role = "co"
+seq = 11

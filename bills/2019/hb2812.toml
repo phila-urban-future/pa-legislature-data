@@ -1,0 +1,114 @@
+bill_id = "hb2812"
+chamber = "house"
+outcome = "died"
+palegis_id = "20190HB2812"
+prime_sponsor = "daley"
+session_year = "2019"
+status = "Laid on the table, Sept. 30, 2020 [House]"
+title = "An Act authorizing the Department of General Services, with the approval of the Governor and the Pennsylvania Historical and Museum Commission, to grant and convey to the Highlands Historical Society, certain lands situate in Whitemarsh Township, Montgomery County."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2019/hb2812"
+
+[[actions]]
+action = "Referred to"
+body = "STATE GOVERNMENT"
+chamber = "house"
+date = "2020-08-21"
+full_action = "Referred to STATE GOVERNMENT, Aug. 21, 2020 [House]"
+pn = "4275"
+seq = 1
+
+[[actions]]
+action = "Reported as committed"
+body = "STATE GOVERNMENT"
+chamber = "house"
+date = "2020-09-30"
+full_action = "Reported as committed, Sept. 30, 2020 [House]"
+pn = "4275"
+seq = 2
+
+[[actions]]
+action = "First consideration"
+chamber = "house"
+date = "2020-09-30"
+full_action = "First consideration, Sept. 30, 2020 [House]"
+pn = "4275"
+seq = 3
+
+[[actions]]
+action = "Laid on the table"
+chamber = "house"
+date = "2020-09-30"
+full_action = "Laid on the table, Sept. 30, 2020 [House]"
+pn = "4275"
+seq = 4
+
+[[printers_numbers]]
+pn = "4275"
+seq = 1
+
+[[sponsors]]
+member_id = "daley"
+palegis_name = "DALEY"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "youngblood"
+palegis_name = "YOUNGBLOOD"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "davis"
+palegis_name = "T. DAVIS"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "hanbidge"
+palegis_name = "HANBIDGE"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "lee"
+palegis_name = "LEE"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "howard"
+palegis_name = "HOWARD"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "longietti"
+palegis_name = "LONGIETTI"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "sanchez"
+palegis_name = "SANCHEZ"
+role = "co"
+seq = 7
+
+[[sponsors]]
+member_id = "green"
+palegis_name = "GREEN"
+role = "co"
+seq = 8
+
+[[sponsors]]
+member_id = "millard"
+palegis_name = "MILLARD"
+role = "co"
+seq = 9
+
+[[sponsors]]
+member_id = "webster"
+palegis_name = "WEBSTER"
+role = "co"
+seq = 10

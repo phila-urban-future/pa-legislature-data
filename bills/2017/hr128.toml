@@ -1,0 +1,59 @@
+bill_id = "hr128"
+chamber = "house"
+outcome = "died"
+palegis_id = "20170HR0128"
+prime_sponsor = "cruz"
+session_year = "2017"
+status = "Referred to RULES, March 7, 2017 [House]"
+title = "A Resolution recognizing the General Operating Rules of the House of Representatives and providing for the enforcement of the General Operating Rules of the House of Representatives within the conduct of standing committee business and action by the Speaker."
+type = "House Resolution"
+url = "https://www.palegis.us/legislation/bills/2017/hr128"
+
+[[actions]]
+action = "Referred to"
+body = "RULES"
+chamber = "house"
+date = "2017-03-07"
+full_action = "Referred to RULES, March 7, 2017 [House]"
+pn = "0784"
+seq = 1
+
+[[printers_numbers]]
+pn = "0784"
+seq = 1
+
+[[sponsors]]
+member_id = "cruz"
+palegis_name = "CRUZ"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "bullock"
+palegis_name = "BULLOCK"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "donatucci"
+palegis_name = "DONATUCCI"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "cox"
+palegis_name = "COX"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "keller"
+palegis_name = "W. KELLER"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "neilson"
+palegis_name = "NEILSON"
+role = "co"
+seq = 5

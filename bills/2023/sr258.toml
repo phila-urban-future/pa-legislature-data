@@ -1,0 +1,75 @@
+bill_id = "sr258"
+chamber = "senate"
+outcome = "passed"
+palegis_id = "20230SR0258"
+prime_sponsor = "rothman"
+session_year = "2023"
+status = "Transmitted as directed, July 1, 2024 [Senate]"
+title = "A Resolution urging the Congress of the United States to pursue legislative remedies to allow individuals 18, 19 and 20 years of age with a Commercial Driver's License to participate in interstate commerce activities."
+type = "Senate Resolution"
+url = "https://www.palegis.us/legislation/bills/2023/sr258"
+
+[[actions]]
+action = "Referred to"
+body = "TRANSPORTATION"
+chamber = "senate"
+date = "2024-04-05"
+full_action = "Referred to TRANSPORTATION, April 5, 2024 [Senate]"
+pn = "1505"
+seq = 1
+
+[[actions]]
+action = "Reported as committed"
+body = "TRANSPORTATION"
+chamber = "senate"
+date = "2024-06-05"
+full_action = "Reported as committed, June 5, 2024 [Senate]"
+pn = "1505"
+seq = 2
+
+[[actions]]
+action = "Adopted"
+chamber = "senate"
+date = "2024-06-24"
+full_action = "Adopted, June 24, 2024 (31-19) [Senate]"
+pn = "1505"
+seq = 3
+tally = "31-19"
+
+[[actions]]
+action = "(Remarks see Senate Journal Page"
+chamber = "senate"
+date = "2024-06-24"
+full_action = "(Remarks see Senate Journal Page 507), June 24, 2024 [Senate]"
+pn = "1505"
+seq = 4
+
+[[actions]]
+action = "Transmitted as directed"
+chamber = "senate"
+date = "2024-07-01"
+full_action = "Transmitted as directed, July 1, 2024 [Senate]"
+pn = "1505"
+seq = 5
+
+[[printers_numbers]]
+pn = "1505"
+seq = 1
+
+[[sponsors]]
+member_id = "rothman"
+palegis_name = "ROTHMAN"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "ward_judy"
+palegis_name = "J. WARD"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "martin"
+palegis_name = "MARTIN"
+role = "co"
+seq = 2

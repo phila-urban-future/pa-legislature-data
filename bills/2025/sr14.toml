@@ -1,0 +1,55 @@
+bill_id = "sr14"
+chamber = "senate"
+outcome = "passed"
+palegis_id = "20250SR0014"
+prime_sponsor = "pittman"
+session_year = "2025"
+status = "(Remarks see Senate Journal Page 68-69)"
+title = "A Resolution recognizing the distinguished career of Vincent C. DeLiberato, Jr., Esq., and honoring his service to the Commonwealth."
+type = "Senate Resolution"
+url = "https://www.palegis.us/legislation/bills/2025/sr14"
+
+[[actions]]
+action = "Introduced and adopted"
+chamber = "senate"
+date = "2025-01-28"
+full_action = "Introduced and adopted, Jan. 28, 2025"
+pn = "0132"
+seq = 1
+
+[[actions]]
+action = "(Remarks see Senate Journal Page"
+chamber = "senate"
+date = "2025-04-03"
+full_action = "(Remarks see Senate Journal Page 68-69), Jan. 28, 2025"
+pn = "0132"
+seq = 2
+
+[[printers_numbers]]
+pdf_url = "https://www.palegis.us/legislation/bills/text/PDF/2025/0/SR0014/PN0132"
+pn = "0132"
+seq = 1
+
+[[sponsors]]
+member_id = "pittman"
+palegis_name = "PITTMAN"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "ward_kim"
+palegis_name = "K. WARD"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "costa"
+palegis_name = "COSTA"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "kim"
+palegis_name = "KIM"
+role = "co"
+seq = 3

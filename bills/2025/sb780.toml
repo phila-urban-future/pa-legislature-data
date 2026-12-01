@@ -1,0 +1,146 @@
+bill_id = "sb780"
+chamber = "senate"
+cosponsorship_memo_title = "Cleaning Up Unauthorized Encampments"
+cosponsorship_memo_url = "https://www.palegis.us/senate/co-sponsorship/memo?memoID=46454&document=SB780"
+outcome = "pending"
+palegis_id = "20250SB0780"
+prime_sponsor = "picozzi"
+session_year = "2025"
+status = "Referred to LOCAL GOVERNMENT"
+title = "An Act amending Title 68 (Real and Personal Property) of the Pennsylvania Consolidated Statutes, in uses of property, providing for encampments."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2025/sb780"
+
+[[actions]]
+action = "Referred to"
+body = "LOCAL GOVERNMENT"
+chamber = "senate"
+date = "2025-05-27"
+full_action = "Referred to LOCAL GOVERNMENT, May 27, 2025"
+pn = "0837"
+seq = 1
+
+[[actions]]
+action = "Reported as committed"
+body = "LOCAL GOVERNMENT"
+chamber = "senate"
+date = "2025-06-10"
+full_action = "Reported as committed, June 10, 2025"
+pn = "0837"
+seq = 2
+
+[[actions]]
+action = "First consideration"
+chamber = "senate"
+date = "2025-06-10"
+full_action = "First consideration, June 10, 2025"
+pn = "0837"
+seq = 3
+
+[[actions]]
+action = "Second consideration"
+chamber = "senate"
+date = "2025-06-11"
+full_action = "Second consideration, June 11, 2025"
+pn = "0837"
+seq = 4
+
+[[actions]]
+action = "Re-referred to"
+body = "APPROPRIATIONS"
+chamber = "senate"
+date = "2025-06-11"
+full_action = "Re-referred to APPROPRIATIONS, June 11, 2025"
+pn = "0837"
+seq = 5
+
+[[actions]]
+action = "Re-reported as committed"
+body = "APPROPRIATIONS"
+chamber = "senate"
+date = "2025-06-24"
+full_action = "Re-reported as committed, June 24, 2025"
+pn = "0837"
+seq = 6
+
+[[actions]]
+action = "Third consideration and final passage"
+chamber = "senate"
+date = "2025-06-25"
+full_action = "Third consideration and final passage, June 25, 2025 (34-16)"
+pn = "0837"
+seq = 7
+tally = "34-16"
+
+[[actions]]
+action = "(Remarks see Senate Journal Page"
+chamber = "senate"
+date = "2025-10-15"
+full_action = "(Remarks see Senate Journal Page 627-629), June 25, 2025"
+pn = "0837"
+seq = 8
+
+[[actions]]
+action = "In the House"
+chamber = "house"
+date = "2025-06-25"
+full_action = "In the House"
+pn = "0837"
+seq = 9
+
+[[actions]]
+action = "Referred to"
+body = "LOCAL GOVERNMENT"
+chamber = "house"
+date = "2025-06-25"
+full_action = "Referred to LOCAL GOVERNMENT, June 25, 2025"
+pn = "0837"
+seq = 10
+
+[[amendments]]
+amends_pn = "0837"
+chamber = "senate"
+date = "2025-06-25"
+number = "A01351"
+url = "https://www.palegis.us/legislation/amendments/text/2025/0/A01351"
+
+[[printers_numbers]]
+pdf_url = "https://www.palegis.us/legislation/bills/text/PDF/2025/0/SB0780/PN0837"
+pn = "0837"
+seq = 1
+
+[[sponsors]]
+member_id = "picozzi"
+palegis_name = "PICOZZI"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "coleman"
+palegis_name = "COLEMAN"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "mastriano"
+palegis_name = "MASTRIANO"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "argall"
+palegis_name = "ARGALL"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "stefano"
+palegis_name = "STEFANO"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "rothman"
+palegis_name = "ROTHMAN"
+role = "co"
+seq = 5

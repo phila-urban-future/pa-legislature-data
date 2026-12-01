@@ -1,0 +1,41 @@
+bill_id = "hb1908"
+chamber = "house"
+outcome = "died"
+palegis_id = "20170HB1908"
+prime_sponsor = "diamond"
+session_year = "2017"
+status = "Referred to TRANSPORTATION, Nov. 6, 2017 [House]"
+title = "An Act amending Title 74 (Transportation) of the Pennsylvania Consolidated Statutes, in sustainable mobility options, further providing for the Public Transportation Trust Fund."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2017/hb1908"
+
+[[actions]]
+action = "Referred to"
+body = "TRANSPORTATION"
+chamber = "house"
+date = "2017-11-06"
+full_action = "Referred to TRANSPORTATION, Nov. 6, 2017 [House]"
+pn = "2686"
+seq = 1
+
+[[printers_numbers]]
+pn = "2686"
+seq = 1
+
+[[sponsors]]
+member_id = "diamond"
+palegis_name = "DIAMOND"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "cox"
+palegis_name = "COX"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "dush_h66"
+palegis_name = "DUSH"
+role = "co"
+seq = 2

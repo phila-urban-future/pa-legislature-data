@@ -1,0 +1,37 @@
+bill_id = "hr667"
+chamber = "house"
+outcome = "passed"
+palegis_id = "20170HR0667"
+prime_sponsor = "rader"
+session_year = "2017"
+status = "Adopted, March 13, 2018 (190-0) [House]"
+title = 'A Resolution recognizing February 4 through 10, 2018, as "National Future Business Leaders of America-Phi Beta Lambda Week" in Pennsylvania.'
+type = "House Resolution"
+url = "https://www.palegis.us/legislation/bills/2017/hr667"
+
+[[actions]]
+action = "INTRODUCED AS NONCONTROVERSIAL RESOLUTION UNDER RULE 35"
+chamber = "house"
+date = "2018-01-31"
+full_action = "INTRODUCED AS NONCONTROVERSIAL RESOLUTION UNDER RULE 35, Jan. 31, 2018 [House]"
+pn = "2957"
+seq = 1
+
+[[actions]]
+action = "Adopted"
+chamber = "house"
+date = "2018-03-13"
+full_action = "Adopted, March 13, 2018 (190-0) [House]"
+pn = "2957"
+seq = 2
+tally = "190-0"
+
+[[printers_numbers]]
+pn = "2957"
+seq = 1
+
+[[sponsors]]
+member_id = "rader"
+palegis_name = "RADER"
+role = "prime"
+seq = 0

@@ -1,0 +1,35 @@
+bill_id = "hb2706"
+chamber = "house"
+outcome = "died"
+palegis_id = "20210HB2706"
+prime_sponsor = "burns"
+session_year = "2021"
+status = "Referred to STATE GOVERNMENT, June 24, 2022 [House]"
+title = "An Act amending the act of June 3, 1937 (P.L.1333, No.320), known as the Pennsylvania Election Code, in primary and election expenses, further providing for definitions, providing for expenditures by public body and further providing for advertising."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2021/hb2706"
+
+[[actions]]
+action = "Referred to"
+body = "STATE GOVERNMENT"
+chamber = "house"
+date = "2022-06-24"
+full_action = "Referred to STATE GOVERNMENT, June 24, 2022 [House]"
+pn = "3305"
+seq = 1
+
+[[printers_numbers]]
+pn = "3305"
+seq = 1
+
+[[sponsors]]
+member_id = "burns"
+palegis_name = "BURNS"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "neilson"
+palegis_name = "NEILSON"
+role = "co"
+seq = 1

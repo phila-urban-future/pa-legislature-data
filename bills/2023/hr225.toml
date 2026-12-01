@@ -1,0 +1,119 @@
+bill_id = "hr225"
+chamber = "house"
+outcome = "passed"
+palegis_id = "20230HR0225"
+prime_sponsor = "kinsey"
+session_year = "2023"
+status = "Adopted, Oct. 30, 2023 (201-1) [House]"
+title = 'A Resolution designating October 19, 2023, as "Purple Thursday" and as "Domestic Violence Awareness Day" in Pennsylvania.'
+type = "House Resolution"
+url = "https://www.palegis.us/legislation/bills/2023/hr225"
+
+[[actions]]
+action = "Referred to"
+body = "JUDICIARY"
+chamber = "house"
+date = "2023-09-29"
+full_action = "Referred to JUDICIARY, Sept. 29, 2023 [House]"
+pn = "2062"
+seq = 1
+
+[[actions]]
+action = "Reported as committed"
+body = "JUDICIARY"
+chamber = "house"
+date = "2023-10-04"
+full_action = "Reported as committed, Oct. 4, 2023 [House]"
+pn = "2062"
+seq = 2
+
+[[actions]]
+action = "Adopted"
+chamber = "house"
+date = "2023-10-30"
+full_action = "Adopted, Oct. 30, 2023 (201-1) [House]"
+pn = "2062"
+seq = 3
+tally = "201-1"
+
+[[printers_numbers]]
+pn = "2062"
+seq = 1
+
+[[sponsors]]
+member_id = "kinsey"
+palegis_name = "KINSEY"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "hill_evans"
+palegis_name = "HILL-EVANS"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "madden"
+palegis_name = "MADDEN"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "howard"
+palegis_name = "HOWARD"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "cepeda_freytiz"
+palegis_name = "CEPEDA-FREYTIZ"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "khan"
+palegis_name = "KHAN"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "delloso"
+palegis_name = "DELLOSO"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "borowski"
+palegis_name = "BOROWSKI"
+role = "co"
+seq = 7
+
+[[sponsors]]
+member_id = "bellmon"
+palegis_name = "BELLMON"
+role = "co"
+seq = 8
+
+[[sponsors]]
+member_id = "sanchez"
+palegis_name = "SANCHEZ"
+role = "co"
+seq = 9
+
+[[sponsors]]
+member_id = "green"
+palegis_name = "GREEN"
+role = "co"
+seq = 10
+
+[[sponsors]]
+member_id = "neilson"
+palegis_name = "NEILSON"
+role = "co"
+seq = 11
+
+[[sponsors]]
+member_id = "gillen"
+palegis_name = "GILLEN"
+role = "co"
+seq = 12

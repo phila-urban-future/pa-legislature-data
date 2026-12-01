@@ -1,0 +1,106 @@
+bill_id = "hb2581"
+chamber = "house"
+outcome = "died"
+palegis_id = "20230HB2581"
+prime_sponsor = "takac"
+session_year = "2023"
+status = "Laid on the table, Oct. 7, 2024 [House]"
+title = "An Act amending the act of March 10, 1949 (P.L.30, No.14), known as the Public School Code of 1949, in professional employees, further providing for compensation plans for school administrators."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2023/hb2581"
+
+[[actions]]
+action = "Referred to"
+body = "EDUCATION"
+chamber = "house"
+date = "2024-09-24"
+full_action = "Referred to EDUCATION, Sept. 24, 2024 [House]"
+pn = "3641"
+seq = 1
+
+[[actions]]
+action = "Reported as amended"
+body = "EDUCATION"
+chamber = "house"
+date = "2024-10-07"
+full_action = "Reported as amended, Oct. 7, 2024 [House]"
+pn = "3730"
+seq = 2
+
+[[actions]]
+action = "First consideration"
+chamber = "house"
+date = "2024-10-07"
+full_action = "First consideration, Oct. 7, 2024 [House]"
+pn = "3730"
+seq = 3
+
+[[actions]]
+action = "Laid on the table"
+chamber = "house"
+date = "2024-10-07"
+full_action = "Laid on the table, Oct. 7, 2024 [House]"
+pn = "3730"
+seq = 4
+
+[[printers_numbers]]
+pn = "3730"
+seq = 1
+
+[[printers_numbers]]
+pn = "3641"
+seq = 2
+
+[[sponsors]]
+member_id = "takac"
+palegis_name = "TAKAC"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "hill_evans"
+palegis_name = "HILL-EVANS"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "giral"
+palegis_name = "GIRAL"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "gallagher"
+palegis_name = "GALLAGHER"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "sanchez"
+palegis_name = "SANCHEZ"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "kenyatta"
+palegis_name = "KENYATTA"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "guenst"
+palegis_name = "GUENST"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "donahue"
+palegis_name = "DONAHUE"
+role = "co"
+seq = 7
+
+[[sponsors]]
+member_id = "madsen"
+palegis_name = "MADSEN"
+role = "co"
+seq = 8

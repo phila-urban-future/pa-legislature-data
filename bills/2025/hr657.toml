@@ -1,0 +1,70 @@
+bill_id = "hr657"
+chamber = "house"
+cosponsorship_memo_title = 'Designating November 18, 2026, as "Kada Scott Day" in Pennsylvania'
+cosponsorship_memo_url = "https://www.palegis.us/house/co-sponsorship/memo?memoID=49349&document=HR657"
+outcome = "passed"
+palegis_id = "20250HR0657"
+prime_sponsor = "carroll"
+session_year = "2025"
+status = "(Remarks see House Journal Page )"
+title = 'A Resolution designating November 18, 2026, as "Kada Scott Day" in Pennsylvania.'
+type = "House Resolution"
+url = "https://www.palegis.us/legislation/bills/2025/hr657"
+
+[[actions]]
+action = "Referred to"
+body = "APPROPRIATIONS"
+chamber = "house"
+date = "2026-10-14"
+full_action = "Referred to APPROPRIATIONS, Oct. 14, 2026"
+pn = "4041"
+seq = 1
+
+[[actions]]
+action = "Reported as committed"
+body = "APPROPRIATIONS"
+chamber = "house"
+date = "2026-10-19"
+full_action = "Reported as committed, Oct. 19, 2026"
+pn = "4041"
+seq = 2
+
+[[actions]]
+action = "Adopted"
+chamber = "house"
+date = "2026-10-21"
+full_action = "Adopted, Oct. 21, 2026 (202-1)"
+pn = "4041"
+seq = 3
+tally = "202-1"
+
+[[actions]]
+action = "(Remarks see House Journal Page"
+chamber = "house"
+date = "2026-10-21"
+full_action = "(Remarks see House Journal Page ), Oct. 21, 2026"
+pn = "4041"
+seq = 4
+
+[[printers_numbers]]
+pdf_url = "https://www.palegis.us/legislation/bills/text/PDF/2025/0/HR0657/PN4041"
+pn = "4041"
+seq = 1
+
+[[sponsors]]
+member_id = "carroll"
+palegis_name = "CARROLL"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "waxman"
+palegis_name = "WAXMAN"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "sanchez"
+palegis_name = "SANCHEZ"
+role = "co"
+seq = 2

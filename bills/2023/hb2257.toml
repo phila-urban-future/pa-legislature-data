@@ -1,0 +1,47 @@
+bill_id = "hb2257"
+chamber = "house"
+outcome = "died"
+palegis_id = "20230HB2257"
+prime_sponsor = "jozwiak"
+session_year = "2023"
+status = "Referred to LOCAL GOVERNMENT, May 1, 2024 [House]"
+title = "An Act amending the act of June 24, 1931 (P.L.1206, No.331), known as The First Class Township Code, in police, further providing for appointment, compensation and training of police officers."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2023/hb2257"
+
+[[actions]]
+action = "Referred to"
+body = "LOCAL GOVERNMENT"
+chamber = "house"
+date = "2024-05-01"
+full_action = "Referred to LOCAL GOVERNMENT, May 1, 2024 [House]"
+pn = "3032"
+seq = 1
+
+[[printers_numbers]]
+pn = "3032"
+seq = 1
+
+[[sponsors]]
+member_id = "jozwiak"
+palegis_name = "JOZWIAK"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "harkins"
+palegis_name = "HARKINS"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "miller_dan"
+palegis_name = "D. MILLER"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "james"
+palegis_name = "JAMES"
+role = "co"
+seq = 3

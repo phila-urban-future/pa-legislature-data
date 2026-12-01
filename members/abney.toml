@@ -1,7 +1,20 @@
 full_name = "Aerion Abney"
 member_id = "abney"
 palegis_bio_id = "1933"
-palegis_names = ["Aerion Abney"]
+palegis_names = ["ABNEY", "Aerion Abney"]
+
+[[terms]]
+chamber = "house"
+district = "19"
+party = "D"
+session_year = "2021"
+
+[[terms]]
+chamber = "house"
+district = "19"
+map = "2022"
+party = "D"
+session_year = "2023"
 
 [[terms]]
 chamber = "house"

@@ -1,0 +1,65 @@
+bill_id = "hb1337"
+chamber = "house"
+outcome = "died"
+palegis_id = "20190HB1337"
+prime_sponsor = "walsh_h58"
+session_year = "2019"
+status = "Referred to LABOR AND INDUSTRY, April 26, 2019 [House]"
+title = "An Act amending the act of June 27, 1996 (P.L.403, No.58), known as the Community and Economic Development Enhancement Act, in transfers of functions, transferring functions, duties and entities to the Department of Community and Economic Development; in restructuring of certain administrative entities, providing for State Apprenticeship and Training Council; in restructuring of certain memberships and participation, providing for membership on the State Apprenticeship and Training Council; and, in miscellaneous provisions, further providing for recodification of regulations, for implementation and for performance audit; and making related repeals."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2019/hb1337"
+
+[[actions]]
+action = "Referred to"
+body = "LABOR AND INDUSTRY"
+chamber = "house"
+date = "2019-04-26"
+full_action = "Referred to LABOR AND INDUSTRY, April 26, 2019 [House]"
+pn = "1573"
+seq = 1
+
+[[printers_numbers]]
+pn = "1573"
+seq = 1
+
+[[sponsors]]
+member_id = "walsh_h58"
+palegis_name = "WALSH"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "dunbar"
+palegis_name = "DUNBAR"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "ryan"
+palegis_name = "RYAN"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "millard"
+palegis_name = "MILLARD"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "struzzi"
+palegis_name = "STRUZZI"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "johnson_harrell"
+palegis_name = "JOHNSON-HARRELL"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "oberlander"
+palegis_name = "OBERLANDER"
+role = "co"
+seq = 6

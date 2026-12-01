@@ -1,0 +1,41 @@
+bill_id = "hb2231"
+chamber = "house"
+outcome = "died"
+palegis_id = "20150HB2231"
+prime_sponsor = "caltagirone"
+session_year = "2015"
+status = "Referred to PROFESSIONAL LICENSURE, June 29, 2016 [House]"
+title = "An Act amending Title 9 (Burial Grounds) of the Pennsylvania Consolidated Statutes, providing for the restoration of cemeteries and establishing the State Board of Cemetery Relief Directors and the Cemetery Relief Fund."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2015/hb2231"
+
+[[actions]]
+action = "Referred to"
+body = "PROFESSIONAL LICENSURE"
+chamber = "house"
+date = "2016-06-29"
+full_action = "Referred to PROFESSIONAL LICENSURE, June 29, 2016 [House]"
+pn = "3678"
+seq = 1
+
+[[printers_numbers]]
+pn = "3678"
+seq = 1
+
+[[sponsors]]
+member_id = "caltagirone"
+palegis_name = "CALTAGIRONE"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "james"
+palegis_name = "JAMES"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "driscoll"
+palegis_name = "DRISCOLL"
+role = "co"
+seq = 2

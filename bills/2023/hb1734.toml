@@ -1,0 +1,47 @@
+bill_id = "hb1734"
+chamber = "house"
+outcome = "died"
+palegis_id = "20230HB1734"
+prime_sponsor = "scheuren"
+session_year = "2023"
+status = "Referred to LOCAL GOVERNMENT, Oct. 2, 2023 [House]"
+title = 'An Act amending the act of January 19, 1967 (1968 P.L.992, No.442), entitled "An act authorizing the Commonwealth of Pennsylvania and the local government units thereof to preserve, acquire or hold land for open space uses," further providing for acquisition of interests in real property.'
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2023/hb1734"
+
+[[actions]]
+action = "Referred to"
+body = "LOCAL GOVERNMENT"
+chamber = "house"
+date = "2023-10-02"
+full_action = "Referred to LOCAL GOVERNMENT, Oct. 2, 2023 [House]"
+pn = "2077"
+seq = 1
+
+[[printers_numbers]]
+pn = "2077"
+seq = 1
+
+[[sponsors]]
+member_id = "scheuren"
+palegis_name = "SCHEUREN"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "tomlinson"
+palegis_name = "TOMLINSON"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "stehr"
+palegis_name = "STEHR"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "keefer_h92"
+palegis_name = "KEEFER"
+role = "co"
+seq = 3

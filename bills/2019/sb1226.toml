@@ -1,0 +1,100 @@
+bill_id = "sb1226"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20190SB1226"
+prime_sponsor = "tartaglione"
+session_year = "2019"
+status = "Removed from table, Nov. 19, 2020 [Senate]"
+title = 'A Supplement to the act of June 28, 2019 (P.L.839, No.1A), entitled "An act to provide appropriations from the General Fund for the expenses of the Executive, Legislative and Judicial Departments of the Commonwealth, the public debt and the public schools for the fiscal year July 1, 2019, to June 30, 2020, and for the payment of bills incurred and remaining unpaid at the close of the fiscal year ending June 30, 2019; to provide appropriations from special funds and accounts to the Executive and Judicial Departments for the fiscal year July 1, 2019, to June 30, 2020, and for the payment of bills remaining unpaid at the close of the fiscal year ending June 30, 2019; to provide for the appropriation of Federal funds to the Executive and Judicial Departments for the fiscal year July 1, 2019, to June 30, 2020, and for the payment of bills remaining unpaid at the close of the fiscal year ending June 30, 2019; and to provide for the additional appropriation of Federal and State funds to the Executive and Judicial Departments for the fiscal year July 1, 2018, to June 30, 2019, and for the payment of bills incurred and remaining unpaid at the close of the fiscal year ending June 30, 2018," adding Federal appropriations to the Executive Department of the Commonwealth for the fiscal year July 1, 2019, to June 30, 2020.'
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2019/sb1226"
+
+[[actions]]
+action = "Referred to"
+body = "APPROPRIATIONS"
+chamber = "senate"
+date = "2020-07-10"
+full_action = "Referred to APPROPRIATIONS, July 10, 2020 [Senate]"
+pn = "1842"
+seq = 1
+
+[[actions]]
+action = "Reported as committed"
+body = "APPROPRIATIONS"
+chamber = "senate"
+date = "2020-09-09"
+full_action = "Reported as committed, Sept. 9, 2020 [Senate]"
+pn = "1842"
+seq = 2
+
+[[actions]]
+action = "First consideration"
+chamber = "senate"
+date = "2020-09-09"
+full_action = "First consideration, Sept. 9, 2020 [Senate]"
+pn = "1842"
+seq = 3
+
+[[actions]]
+action = "Second consideration"
+chamber = "senate"
+date = "2020-11-18"
+full_action = "Second consideration, Nov. 18, 2020 [Senate]"
+pn = "1842"
+seq = 4
+
+[[actions]]
+action = "Laid on the table"
+chamber = "senate"
+date = "2020-11-19"
+full_action = "Laid on the table, Nov. 19, 2020 [Senate]"
+pn = "1842"
+seq = 5
+
+[[actions]]
+action = "Removed from table"
+chamber = "senate"
+date = "2020-11-19"
+full_action = "Removed from table, Nov. 19, 2020 [Senate]"
+pn = "1842"
+seq = 6
+
+[[printers_numbers]]
+pn = "1842"
+seq = 1
+
+[[sponsors]]
+member_id = "tartaglione"
+palegis_name = "TARTAGLIONE"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "costa"
+palegis_name = "COSTA"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "fontana"
+palegis_name = "FONTANA"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "muth"
+palegis_name = "MUTH"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "santarsiero"
+palegis_name = "SANTARSIERO"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "hughes"
+palegis_name = "HUGHES"
+role = "co"
+seq = 5

@@ -1,0 +1,91 @@
+bill_id = "sb1200"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20230SB1200"
+prime_sponsor = "disanto"
+session_year = "2023"
+status = "Re-referred to APPROPRIATIONS, June 12, 2024 [Senate]"
+title = "An Act amending Title 75 (Vehicles) of the Pennsylvania Consolidated Statutes, in licensing of drivers, providing for private driver education and training schools; imposing a penalty; and making a repeal."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2023/sb1200"
+
+[[actions]]
+action = "Referred to"
+body = "TRANSPORTATION"
+chamber = "senate"
+date = "2024-05-17"
+full_action = "Referred to TRANSPORTATION, May 17, 2024 [Senate]"
+pn = "1629"
+seq = 1
+
+[[actions]]
+action = "Reported as amended"
+body = "TRANSPORTATION"
+chamber = "senate"
+date = "2024-06-11"
+full_action = "Reported as amended, June 11, 2024 [Senate]"
+pn = "1719"
+seq = 2
+
+[[actions]]
+action = "First consideration"
+chamber = "senate"
+date = "2024-06-11"
+full_action = "First consideration, June 11, 2024 [Senate]"
+pn = "1719"
+seq = 3
+
+[[actions]]
+action = "Second consideration"
+chamber = "senate"
+date = "2024-06-12"
+full_action = "Second consideration, June 12, 2024 [Senate]"
+pn = "1719"
+seq = 4
+
+[[actions]]
+action = "Re-referred to"
+body = "APPROPRIATIONS"
+chamber = "senate"
+date = "2024-06-12"
+full_action = "Re-referred to APPROPRIATIONS, June 12, 2024 [Senate]"
+pn = "1719"
+seq = 5
+
+[[printers_numbers]]
+pn = "1719"
+seq = 1
+
+[[printers_numbers]]
+pn = "1629"
+seq = 2
+
+[[sponsors]]
+member_id = "disanto"
+palegis_name = "DiSANTO"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "boscola"
+palegis_name = "BOSCOLA"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "rothman"
+palegis_name = "ROTHMAN"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "vogel"
+palegis_name = "VOGEL"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "baker"
+palegis_name = "BAKER"
+role = "co"
+seq = 4

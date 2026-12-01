@@ -1,0 +1,36 @@
+bill_id = "sr270"
+chamber = "senate"
+outcome = "passed"
+palegis_id = "20150SR0270"
+prime_sponsor = "tomlinson_s6"
+session_year = "2015"
+status = "(Remarks see Senate Journal Page 40), Jan. 26, 2016 [Senate]"
+title = 'A Resolution designating the week of January 31 through February 6, 2016, as "Physician Anesthesiologist Week" in Pennsylvania.'
+type = "Senate Resolution"
+url = "https://www.palegis.us/legislation/bills/2015/sr270"
+
+[[actions]]
+action = "Introduced and adopted"
+chamber = "senate"
+date = "2016-01-26"
+full_action = "Introduced and adopted, Jan. 26, 2016 [Senate]"
+pn = "1522"
+seq = 1
+
+[[actions]]
+action = "(Remarks see Senate Journal Page"
+chamber = "senate"
+date = "2016-01-26"
+full_action = "(Remarks see Senate Journal Page 40), Jan. 26, 2016 [Senate]"
+pn = "1522"
+seq = 2
+
+[[printers_numbers]]
+pn = "1522"
+seq = 1
+
+[[sponsors]]
+member_id = "tomlinson_s6"
+palegis_name = "TOMLINSON"
+role = "prime"
+seq = 0

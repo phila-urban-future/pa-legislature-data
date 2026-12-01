@@ -1,0 +1,41 @@
+bill_id = "hb1370"
+chamber = "house"
+outcome = "died"
+palegis_id = "20170HB1370"
+prime_sponsor = "burns"
+session_year = "2017"
+status = "Referred to TRANSPORTATION, May 11, 2017 [House]"
+title = "An Act designating a bridge on Segment 80 of State Route 2015, along Overbridge Street and over Railroad Street, Lilly Borough, Cambria County, as the Paul E. Sweeney Memorial Bridge."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2017/hb1370"
+
+[[actions]]
+action = "Referred to"
+body = "TRANSPORTATION"
+chamber = "house"
+date = "2017-05-11"
+full_action = "Referred to TRANSPORTATION, May 11, 2017 [House]"
+pn = "1723"
+seq = 1
+
+[[printers_numbers]]
+pn = "1723"
+seq = 1
+
+[[sponsors]]
+member_id = "burns"
+palegis_name = "BURNS"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "gillen"
+palegis_name = "GILLEN"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "benninghoff"
+palegis_name = "BENNINGHOFF"
+role = "co"
+seq = 2

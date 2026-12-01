@@ -1,0 +1,56 @@
+bill_id = "sr347"
+chamber = "senate"
+cosponsorship_memo_title = 'Resolution Designating July 18, 2026, as "Piping Plover Day"'
+cosponsorship_memo_url = "https://www.palegis.us/senate/co-sponsorship/memo?memoID=48900&document=SR347"
+outcome = "pending"
+palegis_id = "20250SR0347"
+prime_sponsor = "laughlin"
+session_year = "2025"
+status = "Referred to RULES AND EXECUTIVE NOMINATIONS"
+title = 'A Resolution designating July 18, 2026, as "Piping Plover Day" in Pennsylvania.'
+type = "Senate Resolution"
+url = "https://www.palegis.us/legislation/bills/2025/sr347"
+
+[[actions]]
+action = "Referred to"
+body = "RULES AND EXECUTIVE NOMINATIONS"
+chamber = "senate"
+date = "2026-06-25"
+full_action = "Referred to RULES AND EXECUTIVE NOMINATIONS, June 25, 2026"
+pn = "1846"
+seq = 1
+
+[[printers_numbers]]
+pdf_url = "https://www.palegis.us/legislation/bills/text/PDF/2025/0/SR0347/PN1846"
+pn = "1846"
+seq = 1
+
+[[sponsors]]
+member_id = "laughlin"
+palegis_name = "LAUGHLIN"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "hughes"
+palegis_name = "HUGHES"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "street"
+palegis_name = "STREET"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "mastriano"
+palegis_name = "MASTRIANO"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "vogel"
+palegis_name = "VOGEL"
+role = "co"
+seq = 4

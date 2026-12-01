@@ -1,0 +1,230 @@
+bill_id = "hb1412"
+chamber = "house"
+cosponsorship_memo_title = "Protecting Children When Custody Orders are Modified"
+cosponsorship_memo_url = "https://www.palegis.us/house/co-sponsorship/memo?memoID=44973&document=HB1412"
+outcome = "pending"
+palegis_id = "20250HB1412"
+prime_sponsor = "shusterman"
+session_year = "2025"
+status = "Referred to JUDICIARY"
+title = "An Act amending Title 23 (Domestic Relations) of the Pennsylvania Consolidated Statutes, in child custody, further providing for modification of existing order."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2025/hb1412"
+
+[[actions]]
+action = "Referred to"
+body = "JUDICIARY"
+chamber = "house"
+date = "2025-05-06"
+full_action = "Referred to JUDICIARY, May 6, 2025"
+pn = "1613"
+seq = 1
+
+[[actions]]
+action = "Reported as committed"
+body = "JUDICIARY"
+chamber = "house"
+date = "2025-06-02"
+full_action = "Reported as committed, June 2, 2025"
+pn = "1613"
+seq = 2
+
+[[actions]]
+action = "First consideration"
+chamber = "house"
+date = "2025-06-02"
+full_action = "First consideration, June 2, 2025"
+pn = "1613"
+seq = 3
+
+[[actions]]
+action = "Laid on the table"
+chamber = "house"
+date = "2025-06-02"
+full_action = "Laid on the table, June 2, 2025"
+pn = "1613"
+seq = 4
+
+[[actions]]
+action = "Removed from table"
+chamber = "house"
+date = "2025-06-11"
+full_action = "Removed from table, June 11, 2025"
+pn = "1613"
+seq = 5
+
+[[actions]]
+action = "Second consideration, with amendments"
+chamber = "house"
+date = "2025-07-01"
+full_action = "Second consideration, with amendments, July 1, 2025"
+pn = "2068"
+seq = 6
+
+[[actions]]
+action = "Re-committed to"
+body = "APPROPRIATIONS"
+chamber = "house"
+date = "2025-07-01"
+full_action = "Re-committed to APPROPRIATIONS, July 1, 2025"
+pn = "2068"
+seq = 7
+
+[[actions]]
+action = "(Remarks see House Journal Page"
+chamber = "house"
+date = "2026-05-13"
+full_action = "(Remarks see House Journal Page 1184-1187), July 1, 2025"
+pn = "2068"
+seq = 8
+
+[[actions]]
+action = "Re-reported as committed"
+body = "APPROPRIATIONS"
+chamber = "house"
+date = "2025-07-07"
+full_action = "Re-reported as committed, July 7, 2025"
+pn = "2068"
+seq = 9
+
+[[actions]]
+action = "Third consideration and final passage"
+chamber = "house"
+date = "2025-07-07"
+full_action = "Third consideration and final passage, July 7, 2025 (102-101)"
+pn = "2068"
+seq = 10
+tally = "102-101"
+
+[[actions]]
+action = "(Remarks see House Journal Page"
+chamber = "house"
+date = "2026-05-13"
+full_action = "(Remarks see House Journal Page 1218-1219), July 7, 2025"
+pn = "2068"
+seq = 11
+
+[[actions]]
+action = "In the Senate"
+chamber = "senate"
+date = "2025-07-14"
+full_action = "In the Senate"
+pn = "2068"
+seq = 12
+
+[[actions]]
+action = "Referred to"
+body = "JUDICIARY"
+chamber = "senate"
+date = "2025-07-14"
+full_action = "Referred to JUDICIARY, July 14, 2025"
+pn = "2068"
+seq = 13
+
+[[amendments]]
+amends_pn = "1613"
+chamber = "house"
+date = "2025-07-01"
+number = "A01074"
+url = "https://www.palegis.us/legislation/amendments/text/2025/0/A01074"
+
+[[amendments]]
+amends_pn = "1613"
+chamber = "house"
+date = "2025-07-01"
+number = "A01326"
+url = "https://www.palegis.us/legislation/amendments/text/2025/0/A01326"
+
+[[printers_numbers]]
+pdf_url = "https://www.palegis.us/legislation/bills/text/PDF/2025/0/HB1412/PN2068"
+pn = "2068"
+seq = 1
+
+[[printers_numbers]]
+pdf_url = "https://www.palegis.us/legislation/bills/text/PDF/2025/0/HB1412/PN1613"
+pn = "1613"
+seq = 2
+
+[[sponsors]]
+member_id = "shusterman"
+palegis_name = "SHUSTERMAN"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "hanbidge"
+palegis_name = "HANBIDGE"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "burgos"
+palegis_name = "BURGOS"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "hill_evans"
+palegis_name = "HILL-EVANS"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "giral"
+palegis_name = "GIRAL"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "sanchez"
+palegis_name = "SANCHEZ"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "deasy"
+palegis_name = "DEASY"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "cerrato"
+palegis_name = "CERRATO"
+role = "co"
+seq = 7
+
+[[sponsors]]
+member_id = "cepeda_freytiz"
+palegis_name = "CEPEDA-FREYTIZ"
+role = "co"
+seq = 8
+
+[[sponsors]]
+member_id = "donahue"
+palegis_name = "DONAHUE"
+role = "co"
+seq = 9
+
+[[sponsors]]
+member_id = "green"
+palegis_name = "GREEN"
+role = "co"
+seq = 10
+
+[[sponsors]]
+member_id = "pashinski"
+palegis_name = "PASHINSKI"
+role = "co"
+seq = 11
+
+[[sponsors]]
+member_id = "webster"
+palegis_name = "WEBSTER"
+role = "co"
+seq = 12
+
+[[sponsors]]
+member_id = "kazeem"
+palegis_name = "KAZEEM"
+role = "co"
+seq = 13

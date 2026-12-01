@@ -1,0 +1,56 @@
+bill_id = "hb566"
+chamber = "house"
+cosponsorship_memo_title = "Constitutional Amendment to Provide for 6-year Judicial Terms"
+cosponsorship_memo_url = "https://www.palegis.us/house/co-sponsorship/memo?memoID=45096&document=HB566"
+outcome = "pending"
+palegis_id = "20250HB0566"
+prime_sponsor = "owlett"
+session_year = "2025"
+status = "Referred to JUDICIARY"
+title = "A Joint Resolution proposing an amendment to the Constitution of the Commonwealth of Pennsylvania, further providing for tenure of justices, judges and justices of the peace."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2025/hb566"
+
+[[actions]]
+action = "Referred to"
+body = "JUDICIARY"
+chamber = "house"
+date = "2025-02-12"
+full_action = "Referred to JUDICIARY, Feb. 12, 2025"
+pn = "0570"
+seq = 1
+
+[[printers_numbers]]
+pdf_url = "https://www.palegis.us/legislation/bills/text/PDF/2025/0/HB0566/PN0570"
+pn = "0570"
+seq = 1
+
+[[sponsors]]
+member_id = "owlett"
+palegis_name = "OWLETT"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "kauffman"
+palegis_name = "KAUFFMAN"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "smith"
+palegis_name = "SMITH"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "hamm"
+palegis_name = "HAMM"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "zimmerman"
+palegis_name = "ZIMMERMAN"
+role = "co"
+seq = 4

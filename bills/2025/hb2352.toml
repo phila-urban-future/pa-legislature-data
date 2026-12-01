@@ -1,0 +1,50 @@
+bill_id = "hb2352"
+chamber = "house"
+cosponsorship_memo_title = "Teacher Certification Bill Package"
+cosponsorship_memo_url = "https://www.palegis.us/house/co-sponsorship/memo?memoID=46004&document=HB2352"
+outcome = "pending"
+palegis_id = "20250HB2352"
+prime_sponsor = "ortitay"
+session_year = "2025"
+status = "Referred to EDUCATION"
+title = "An Act amending the act of March 10, 1949 (P.L.30, No.14), known as the Public School Code of 1949, in Student Teacher Support Grant Program, further providing for program establishment and duties of agency."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2025/hb2352"
+
+[[actions]]
+action = "Referred to"
+body = "EDUCATION"
+chamber = "house"
+date = "2026-03-31"
+full_action = "Referred to EDUCATION, March 31, 2026"
+pn = "3121"
+seq = 1
+
+[[printers_numbers]]
+pdf_url = "https://www.palegis.us/legislation/bills/text/PDF/2025/0/HB2352/PN3121"
+pn = "3121"
+seq = 1
+
+[[sponsors]]
+member_id = "ortitay"
+palegis_name = "ORTITAY"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "mackenzie"
+palegis_name = "M. MACKENZIE"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "pickett"
+palegis_name = "PICKETT"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "harris_keith"
+palegis_name = "K. HARRIS"
+role = "co"
+seq = 3

@@ -1,0 +1,53 @@
+bill_id = "sb1255"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20190SB1255"
+prime_sponsor = "dinniman"
+session_year = "2019"
+status = "Referred to JUDICIARY, Aug. 31, 2020 [Senate]"
+title = "An Act amending Title 18 (Crimes and Offenses) of the Pennsylvania Consolidated Statutes, in firearms and other dangerous articles, providing for firearm safety certificate and establishing the Firearm Safety and Enforcement Fund."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2019/sb1255"
+
+[[actions]]
+action = "Referred to"
+body = "JUDICIARY"
+chamber = "senate"
+date = "2020-08-31"
+full_action = "Referred to JUDICIARY, Aug. 31, 2020 [Senate]"
+pn = "1903"
+seq = 1
+
+[[printers_numbers]]
+pn = "1903"
+seq = 1
+
+[[sponsors]]
+member_id = "dinniman"
+palegis_name = "DINNIMAN"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "street"
+palegis_name = "STREET"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "haywood"
+palegis_name = "HAYWOOD"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "fontana"
+palegis_name = "FONTANA"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "muth"
+palegis_name = "MUTH"
+role = "co"
+seq = 4

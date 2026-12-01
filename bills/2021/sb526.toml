@@ -1,0 +1,59 @@
+bill_id = "sb526"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20210SB0526"
+prime_sponsor = "pittman"
+session_year = "2021"
+status = "Referred to VETERANS AFFAIRS AND EMERGENCY PREPAREDNESS, April 14, 2021 [Senate]"
+title = "An Act amending Title 35 (Health and Safety) of the Pennsylvania Consolidated Statutes, in grants to fire companies and emergency medical services companies, further providing for definitions and for establishment, providing for increased reimbursement to EMS agencies for transportation of Medicaid recipients and further providing for publication and notice, for award of grants, for Emergency Medical Services Company Grant Program, for allocation of appropriated funds; and making editorial changes."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2021/sb526"
+
+[[actions]]
+action = "Referred to"
+body = "VETERANS AFFAIRS AND EMERGENCY PREPAREDNESS"
+chamber = "senate"
+date = "2021-04-14"
+full_action = "Referred to VETERANS AFFAIRS AND EMERGENCY PREPAREDNESS, April 14, 2021 [Senate]"
+pn = "0600"
+seq = 1
+
+[[printers_numbers]]
+pn = "0600"
+seq = 1
+
+[[sponsors]]
+member_id = "pittman"
+palegis_name = "PITTMAN"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "argall"
+palegis_name = "ARGALL"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "phillips_hill"
+palegis_name = "PHILLIPS-HILL"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "martin"
+palegis_name = "MARTIN"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "aument"
+palegis_name = "AUMENT"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "mensch"
+palegis_name = "MENSCH"
+role = "co"
+seq = 5

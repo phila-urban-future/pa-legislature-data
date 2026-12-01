@@ -1,0 +1,35 @@
+bill_id = "hb1315"
+chamber = "house"
+outcome = "died"
+palegis_id = "20150HB1315"
+prime_sponsor = "day"
+session_year = "2015"
+status = "Referred to TOURISM AND RECREATIONAL DEVELOPMENT, June 10, 2015 [House]"
+title = "An Act amending the act of March 4, 1971 (P.L.6, No.2), known as the Tax Reform Code of 1971, in sales and use tax, further providing for definitions."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2015/hb1315"
+
+[[actions]]
+action = "Referred to"
+body = "TOURISM AND RECREATIONAL DEVELOPMENT"
+chamber = "house"
+date = "2015-06-10"
+full_action = "Referred to TOURISM AND RECREATIONAL DEVELOPMENT, June 10, 2015 [House]"
+pn = "1778"
+seq = 1
+
+[[printers_numbers]]
+pn = "1778"
+seq = 1
+
+[[sponsors]]
+member_id = "day"
+palegis_name = "DAY"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "murt"
+palegis_name = "MURT"
+role = "co"
+seq = 1

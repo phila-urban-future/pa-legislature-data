@@ -1,0 +1,41 @@
+bill_id = "hb2255"
+chamber = "house"
+outcome = "died"
+palegis_id = "20230HB2255"
+prime_sponsor = "benninghoff"
+session_year = "2023"
+status = "Referred to CONSUMER PROTECTION, TECHNOLOGY AND UTILITIES, May 1, 2024 [House]"
+title = "An Act amending Title 66 (Public Utilities) of the Pennsylvania Consolidated Statutes, in service and facilities, providing for master meter system and submetering program for landlord ratepayers."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2023/hb2255"
+
+[[actions]]
+action = "Referred to"
+body = "CONSUMER PROTECTION, TECHNOLOGY AND UTILITIES"
+chamber = "house"
+date = "2024-05-01"
+full_action = "Referred to CONSUMER PROTECTION, TECHNOLOGY AND UTILITIES, May 1, 2024 [House]"
+pn = "3030"
+seq = 1
+
+[[printers_numbers]]
+pn = "3030"
+seq = 1
+
+[[sponsors]]
+member_id = "benninghoff"
+palegis_name = "BENNINGHOFF"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "zimmerman"
+palegis_name = "ZIMMERMAN"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "jozwiak"
+palegis_name = "JOZWIAK"
+role = "co"
+seq = 2

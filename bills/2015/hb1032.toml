@@ -1,0 +1,71 @@
+bill_id = "hb1032"
+chamber = "house"
+outcome = "died"
+palegis_id = "20150HB1032"
+prime_sponsor = "murt"
+session_year = "2015"
+status = "Referred to STATE GOVERNMENT, April 20, 2015 [House]"
+title = "An Act amending Title 71 (State Government) of the Pennsylvania Consolidated Statutes, in retirement for State employees and officers, further providing for creditable nonstate service and for contributions for the purchase of credit."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2015/hb1032"
+
+[[actions]]
+action = "Referred to"
+body = "STATE GOVERNMENT"
+chamber = "house"
+date = "2015-04-20"
+full_action = "Referred to STATE GOVERNMENT, April 20, 2015 [House]"
+pn = "1308"
+seq = 1
+
+[[printers_numbers]]
+pn = "1308"
+seq = 1
+
+[[sponsors]]
+member_id = "murt"
+palegis_name = "MURT"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "cohen"
+palegis_name = "COHEN"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "deluca"
+palegis_name = "DeLUCA"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "driscoll"
+palegis_name = "DRISCOLL"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "harhai"
+palegis_name = "HARHAI"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "mahoney"
+palegis_name = "MAHONEY"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "readshaw"
+palegis_name = "READSHAW"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "snyder"
+palegis_name = "SNYDER"
+role = "co"
+seq = 7

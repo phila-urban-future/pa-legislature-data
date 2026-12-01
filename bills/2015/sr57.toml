@@ -1,0 +1,53 @@
+bill_id = "sr57"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20150SR0057"
+prime_sponsor = "dinniman"
+session_year = "2015"
+status = "Referred to AGRICULTURE AND RURAL AFFAIRS, April 23, 2015 [Senate]"
+title = "A Resolution directing the Joint State Government Commission to study the issue of the most efficient and effective manner to provide information to the residents of this Commonwealth that clearly and concisely outlines the animal control responsibilities of State and local agencies and any nonprofit organizations."
+type = "Senate Resolution"
+url = "https://www.palegis.us/legislation/bills/2015/sr57"
+
+[[actions]]
+action = "Referred to"
+body = "AGRICULTURE AND RURAL AFFAIRS"
+chamber = "senate"
+date = "2015-04-23"
+full_action = "Referred to AGRICULTURE AND RURAL AFFAIRS, April 23, 2015 [Senate]"
+pn = "0812"
+seq = 1
+
+[[printers_numbers]]
+pn = "0812"
+seq = 1
+
+[[sponsors]]
+member_id = "dinniman"
+palegis_name = "DINNIMAN"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "fontana"
+palegis_name = "FONTANA"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "rafferty"
+palegis_name = "RAFFERTY"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "costa"
+palegis_name = "COSTA"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "hughes"
+palegis_name = "HUGHES"
+role = "co"
+seq = 4

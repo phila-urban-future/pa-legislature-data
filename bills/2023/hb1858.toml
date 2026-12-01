@@ -1,0 +1,66 @@
+bill_id = "hb1858"
+chamber = "house"
+outcome = "died"
+palegis_id = "20230HB1858"
+prime_sponsor = "delloso"
+session_year = "2023"
+status = "Laid on the table, Oct. 2, 2024 [House]"
+title = "An Act amending Title 30 (Fish) of the Pennsylvania Consolidated Statutes, in Pennsylvania Fish and Boat Commission, further providing for Boating Advisory Board."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2023/hb1858"
+
+[[actions]]
+action = "Referred to"
+body = "GAME AND FISHERIES"
+chamber = "house"
+date = "2023-11-15"
+full_action = "Referred to GAME AND FISHERIES, Nov. 15, 2023 [House]"
+pn = "2330"
+seq = 1
+
+[[actions]]
+action = "Corrective Reprint, Printer's No."
+chamber = "house"
+date = "2023-11-20"
+full_action = "Corrective Reprint, Printer's No. 2334, Nov. 20, 2023 [House]"
+pn = "2334"
+seq = 2
+
+[[actions]]
+action = "Reported as committed"
+body = "GAME AND FISHERIES"
+chamber = "house"
+date = "2024-10-02"
+full_action = "Reported as committed, Oct. 2, 2024 [House]"
+pn = "2334"
+seq = 3
+
+[[actions]]
+action = "First consideration"
+chamber = "house"
+date = "2024-10-02"
+full_action = "First consideration, Oct. 2, 2024 [House]"
+pn = "2334"
+seq = 4
+
+[[actions]]
+action = "Laid on the table"
+chamber = "house"
+date = "2024-10-02"
+full_action = "Laid on the table, Oct. 2, 2024 [House]"
+pn = "2334"
+seq = 5
+
+[[printers_numbers]]
+pn = "2334"
+seq = 1
+
+[[printers_numbers]]
+pn = "2330"
+seq = 2
+
+[[sponsors]]
+member_id = "delloso"
+palegis_name = "DELLOSO"
+role = "prime"
+seq = 0

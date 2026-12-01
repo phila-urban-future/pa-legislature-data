@@ -1,0 +1,47 @@
+bill_id = "sb642"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20170SB0642"
+prime_sponsor = "rafferty"
+session_year = "2017"
+status = "Referred to COMMUNITY, ECONOMIC AND RECREATIONAL DEVELOPMENT, April 20, 2017 [Senate]"
+title = "An Act prohibiting the use of State funds for relocation of licensed facilities."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2017/sb642"
+
+[[actions]]
+action = "Referred to"
+body = "COMMUNITY, ECONOMIC AND RECREATIONAL DEVELOPMENT"
+chamber = "senate"
+date = "2017-04-20"
+full_action = "Referred to COMMUNITY, ECONOMIC AND RECREATIONAL DEVELOPMENT, April 20, 2017 [Senate]"
+pn = "0730"
+seq = 1
+
+[[printers_numbers]]
+pn = "0730"
+seq = 1
+
+[[sponsors]]
+member_id = "rafferty"
+palegis_name = "RAFFERTY"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "eichelberger"
+palegis_name = "EICHELBERGER"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "folmer"
+palegis_name = "FOLMER"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "reschenthaler"
+palegis_name = "RESCHENTHALER"
+role = "co"
+seq = 3

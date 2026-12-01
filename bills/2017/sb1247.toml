@@ -1,0 +1,53 @@
+bill_id = "sb1247"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20170SB1247"
+prime_sponsor = "eichelberger"
+session_year = "2017"
+status = "Referred to EDUCATION, Sept. 10, 2018 [Senate]"
+title = "An Act amending the act of March 10, 1949 (P.L.30, No.14), known as the Public School Code of 1949, in State System of Higher Education, further providing for purposes and general powers and providing for certain contract provisions prohibited."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2017/sb1247"
+
+[[actions]]
+action = "Referred to"
+body = "EDUCATION"
+chamber = "senate"
+date = "2018-09-10"
+full_action = "Referred to EDUCATION, Sept. 10, 2018 [Senate]"
+pn = "1969"
+seq = 1
+
+[[printers_numbers]]
+pn = "1969"
+seq = 1
+
+[[sponsors]]
+member_id = "eichelberger"
+palegis_name = "EICHELBERGER"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "martin"
+palegis_name = "MARTIN"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "folmer"
+palegis_name = "FOLMER"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "alloway"
+palegis_name = "ALLOWAY"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "mensch"
+palegis_name = "MENSCH"
+role = "co"
+seq = 4

@@ -1,0 +1,53 @@
+bill_id = "hb797"
+chamber = "house"
+outcome = "died"
+palegis_id = "20150HB0797"
+prime_sponsor = "day"
+session_year = "2015"
+status = "Referred to HEALTH, March 17, 2015 [House]"
+title = "An Act amending the act of June 13, 1967 (P.L.31, No.21), known as the Public Welfare Code, in public assistance, further providing for responsibilities and obligations of department, applicants and recipients."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2015/hb797"
+
+[[actions]]
+action = "Referred to"
+body = "HEALTH"
+chamber = "house"
+date = "2015-03-17"
+full_action = "Referred to HEALTH, March 17, 2015 [House]"
+pn = "0943"
+seq = 1
+
+[[printers_numbers]]
+pn = "0943"
+seq = 1
+
+[[sponsors]]
+member_id = "day"
+palegis_name = "DAY"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "barrar"
+palegis_name = "BARRAR"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "kinsey"
+palegis_name = "KINSEY"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "costa_h21"
+palegis_name = "D. COSTA"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "murt"
+palegis_name = "MURT"
+role = "co"
+seq = 4

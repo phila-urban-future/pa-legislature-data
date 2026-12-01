@@ -1,0 +1,260 @@
+act_number = 43
+bill_id = "sb1152"
+chamber = "senate"
+outcome = "passed"
+palegis_id = "20150SB1152"
+prime_sponsor = "browne"
+session_year = "2015"
+status = "Act No. 43"
+title = "An Act amending Title 75 (Vehicles) of the Pennsylvania Consolidated Statutes, in other required equipment, further providing for restraint systems; and making an editorial change."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2015/sb1152"
+
+[[actions]]
+action = "Referred to"
+body = "TRANSPORTATION"
+chamber = "senate"
+date = "2016-03-09"
+full_action = "Referred to TRANSPORTATION, March 9, 2016 [Senate]"
+pn = "1591"
+seq = 1
+
+[[actions]]
+action = "Reported as committed"
+body = "TRANSPORTATION"
+chamber = "senate"
+date = "2016-03-16"
+full_action = "Reported as committed, March 16, 2016 [Senate]"
+pn = "1591"
+seq = 2
+
+[[actions]]
+action = "First consideration"
+chamber = "senate"
+date = "2016-03-16"
+full_action = "First consideration, March 16, 2016 [Senate]"
+pn = "1591"
+seq = 3
+
+[[actions]]
+action = "Second consideration"
+chamber = "senate"
+date = "2016-03-22"
+full_action = "Second consideration, March 22, 2016 [Senate]"
+pn = "1591"
+seq = 4
+
+[[actions]]
+action = "Third consideration and final passage"
+chamber = "senate"
+date = "2016-04-13"
+full_action = "Third consideration and final passage, April 13, 2016 (49-0) [Senate]"
+pn = "1591"
+seq = 5
+tally = "49-0"
+
+[[actions]]
+action = "In the House"
+chamber = "house"
+full_action = "In the House [House]"
+pn = "1591"
+seq = 6
+
+[[actions]]
+action = "Referred to"
+body = "TRANSPORTATION"
+chamber = "house"
+date = "2016-04-14"
+full_action = "Referred to TRANSPORTATION, April 14, 2016 [House]"
+pn = "1591"
+seq = 7
+
+[[actions]]
+action = "Reported as committed"
+body = "TRANSPORTATION"
+chamber = "house"
+date = "2016-05-16"
+full_action = "Reported as committed, May 16, 2016 [House]"
+pn = "1591"
+seq = 8
+
+[[actions]]
+action = "First consideration"
+chamber = "house"
+date = "2016-05-16"
+full_action = "First consideration, May 16, 2016 [House]"
+pn = "1591"
+seq = 9
+
+[[actions]]
+action = "Laid on the table"
+chamber = "house"
+date = "2016-05-16"
+full_action = "Laid on the table, May 16, 2016 [House]"
+pn = "1591"
+seq = 10
+
+[[actions]]
+action = "Removed from table"
+chamber = "house"
+date = "2016-05-17"
+full_action = "Removed from table, May 17, 2016 [House]"
+pn = "1591"
+seq = 11
+
+[[actions]]
+action = "Second consideration"
+chamber = "house"
+date = "2016-05-18"
+full_action = "Second consideration, May 18, 2016 [House]"
+pn = "1591"
+seq = 12
+
+[[actions]]
+action = "Re-referred to"
+body = "APPROPRIATIONS"
+chamber = "house"
+date = "2016-05-18"
+full_action = "Re-referred to APPROPRIATIONS, May 18, 2016 [House]"
+pn = "1591"
+seq = 13
+
+[[actions]]
+action = "Re-reported as committed"
+body = "APPROPRIATIONS"
+chamber = "house"
+date = "2016-05-23"
+full_action = "Re-reported as committed, May 23, 2016 [House]"
+pn = "1591"
+seq = 14
+
+[[actions]]
+action = "Third consideration and final passage"
+chamber = "house"
+date = "2016-05-23"
+full_action = "Third consideration and final passage, May 23, 2016 (175-20) [House]"
+pn = "1591"
+seq = 15
+tally = "175-20"
+
+[[actions]]
+action = "Signed in Senate"
+chamber = "senate"
+date = "2016-05-30"
+full_action = "Signed in Senate, May 30, 2016 [Senate]"
+pn = "1591"
+seq = 16
+
+[[actions]]
+action = "Signed in House"
+chamber = "house"
+date = "2016-06-06"
+full_action = "Signed in House, June 6, 2016 [House]"
+pn = "1591"
+seq = 17
+
+[[actions]]
+action = "Presented to the Governor"
+chamber = "governor"
+date = "2016-06-06"
+full_action = "Presented to the Governor, June 6, 2016"
+pn = "1591"
+seq = 18
+
+[[actions]]
+action = "Approved by the Governor"
+chamber = "governor"
+date = "2016-06-13"
+full_action = "Approved by the Governor, June 13, 2016"
+pn = "1591"
+seq = 19
+
+[[actions]]
+action = "Act No."
+chamber = "governor"
+date = "2016-06-13"
+full_action = "Act No. 43"
+pn = "1591"
+seq = 20
+
+[[printers_numbers]]
+pn = "1591"
+seq = 1
+
+[[sponsors]]
+member_id = "browne"
+palegis_name = "BROWNE"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "vulakovich"
+palegis_name = "VULAKOVICH"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "bartolotta"
+palegis_name = "BARTOLOTTA"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "mcgarrigle"
+palegis_name = "McGARRIGLE"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "mensch"
+palegis_name = "MENSCH"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "rafferty"
+palegis_name = "RAFFERTY"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "reschenthaler"
+palegis_name = "RESCHENTHALER"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "teplitz"
+palegis_name = "TEPLITZ"
+role = "co"
+seq = 7
+
+[[sponsors]]
+member_id = "costa"
+palegis_name = "COSTA"
+role = "co"
+seq = 8
+
+[[sponsors]]
+member_id = "dinniman"
+palegis_name = "DINNIMAN"
+role = "co"
+seq = 9
+
+[[sponsors]]
+member_id = "tartaglione"
+palegis_name = "TARTAGLIONE"
+role = "co"
+seq = 10
+
+[[sponsors]]
+member_id = "kitchen"
+palegis_name = "KITCHEN"
+role = "co"
+seq = 11
+
+[[sponsors]]
+member_id = "ward_kim"
+palegis_name = "WARD"
+role = "co"
+seq = 12

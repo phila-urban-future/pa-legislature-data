@@ -1,0 +1,36 @@
+bill_id = "sr412"
+chamber = "senate"
+outcome = "pending"
+palegis_id = "20250SR0412"
+prime_sponsor = "tartaglione"
+session_year = "2025"
+status = "Referred to HEALTH AND HUMAN SERVICES"
+title = "A Resolution directing the Legislative Budget and Finance Committee to conduct a performance audit of pharmacy benefit arrangements under the Commonwealth's Medical Assistance managed care program, including the use of public resources, payment transparency, applicable requirements, Department of Human Services oversight and beneficiary pharmacy access and report its findings and recommendations."
+type = "Senate Resolution"
+url = "https://www.palegis.us/legislation/bills/2025/sr412"
+
+[[actions]]
+action = "Referred to"
+body = "HEALTH AND HUMAN SERVICES"
+chamber = "senate"
+date = "2026-10-27"
+full_action = "Referred to HEALTH AND HUMAN SERVICES, Oct. 27, 2026"
+pn = "2084"
+seq = 1
+
+[[printers_numbers]]
+pdf_url = "https://www.palegis.us/legislation/bills/text/PDF/2025/0/SR0412/PN2084"
+pn = "2084"
+seq = 1
+
+[[sponsors]]
+member_id = "tartaglione"
+palegis_name = "TARTAGLIONE"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "ward_judy"
+palegis_name = "J. WARD"
+role = "co"
+seq = 1

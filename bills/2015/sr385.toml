@@ -1,0 +1,125 @@
+bill_id = "sr385"
+chamber = "senate"
+outcome = "passed"
+palegis_id = "20150SR0385"
+prime_sponsor = "brooks"
+session_year = "2015"
+status = "Transmitted as directed, Oct. 24, 2016 [Senate]"
+title = "A Resolution directing the Joint State Government Commission to conduct a study to analyze and identify which environmental laws and regulations of this Commonwealth have more stringent standards than Federal law requires."
+type = "Senate Resolution"
+url = "https://www.palegis.us/legislation/bills/2015/sr385"
+
+[[actions]]
+action = "Referred to"
+body = "ENVIRONMENTAL RESOURCES AND ENERGY"
+chamber = "senate"
+date = "2016-06-06"
+full_action = "Referred to ENVIRONMENTAL RESOURCES AND ENERGY, June 6, 2016 [Senate]"
+pn = "1878"
+seq = 1
+
+[[actions]]
+action = "Reported as amended"
+body = "ENVIRONMENTAL RESOURCES AND ENERGY"
+chamber = "senate"
+date = "2016-09-27"
+full_action = "Reported as amended, Sept. 27, 2016 [Senate]"
+pn = "2092"
+seq = 2
+
+[[actions]]
+action = "Adopted"
+chamber = "senate"
+date = "2016-10-18"
+full_action = "Adopted, Oct. 18, 2016 (27-21) [Senate]"
+pn = "2092"
+seq = 3
+tally = "27-21"
+
+[[actions]]
+action = "Transmitted as directed"
+chamber = "senate"
+date = "2016-10-24"
+full_action = "Transmitted as directed, Oct. 24, 2016 [Senate]"
+pn = "2092"
+seq = 4
+
+[[printers_numbers]]
+pn = "2092"
+seq = 1
+
+[[printers_numbers]]
+pn = "1878"
+seq = 2
+
+[[sponsors]]
+member_id = "brooks"
+palegis_name = "BROOKS"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "scarnati"
+palegis_name = "SCARNATI"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "vogel"
+palegis_name = "VOGEL"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "bartolotta"
+palegis_name = "BARTOLOTTA"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "vulakovich"
+palegis_name = "VULAKOVICH"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "folmer"
+palegis_name = "FOLMER"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "hutchinson"
+palegis_name = "HUTCHINSON"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "white_s41"
+palegis_name = "WHITE"
+role = "co"
+seq = 7
+
+[[sponsors]]
+member_id = "stefano"
+palegis_name = "STEFANO"
+role = "co"
+seq = 8
+
+[[sponsors]]
+member_id = "ward_kim"
+palegis_name = "WARD"
+role = "co"
+seq = 9
+
+[[sponsors]]
+member_id = "aument"
+palegis_name = "AUMENT"
+role = "co"
+seq = 10
+
+[[sponsors]]
+member_id = "reschenthaler"
+palegis_name = "RESCHENTHALER"
+role = "co"
+seq = 11

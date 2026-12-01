@@ -1,0 +1,153 @@
+bill_id = "sb190"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20230SB0190"
+prime_sponsor = "brooks"
+session_year = "2023"
+status = "Referred to STATE GOVERNMENT, May 22, 2023 [House]"
+title = "An Act amending the act of June 25, 1982 (P.L.633, No.181), known as the Regulatory Review Act, further providing for definitions and for existing regulations."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2023/sb190"
+
+[[actions]]
+action = "Referred to"
+body = "INTERGOVERNMENTAL OPERATIONS"
+chamber = "senate"
+date = "2023-01-19"
+full_action = "Referred to INTERGOVERNMENTAL OPERATIONS, Jan. 19, 2023 [Senate]"
+pn = "0088"
+seq = 1
+
+[[actions]]
+action = "Reported as committed"
+body = "INTERGOVERNMENTAL OPERATIONS"
+chamber = "senate"
+date = "2023-03-08"
+full_action = "Reported as committed, March 8, 2023 [Senate]"
+pn = "0088"
+seq = 2
+
+[[actions]]
+action = "First consideration"
+chamber = "senate"
+date = "2023-03-08"
+full_action = "First consideration, March 8, 2023 [Senate]"
+pn = "0088"
+seq = 3
+
+[[actions]]
+action = "Second consideration"
+chamber = "senate"
+date = "2023-04-24"
+full_action = "Second consideration, April 24, 2023 [Senate]"
+pn = "0088"
+seq = 4
+
+[[actions]]
+action = "Re-referred to"
+body = "APPROPRIATIONS"
+chamber = "senate"
+date = "2023-04-24"
+full_action = "Re-referred to APPROPRIATIONS, April 24, 2023 [Senate]"
+pn = "0088"
+seq = 5
+
+[[actions]]
+action = "Re-reported as committed"
+body = "APPROPRIATIONS"
+chamber = "senate"
+date = "2023-05-08"
+full_action = "Re-reported as committed, May 8, 2023 [Senate]"
+pn = "0088"
+seq = 6
+
+[[actions]]
+action = "Third consideration and final passage"
+chamber = "senate"
+date = "2023-05-09"
+full_action = "Third consideration and final passage, May 9, 2023 (28-21) [Senate]"
+pn = "0088"
+seq = 7
+tally = "28-21"
+
+[[actions]]
+action = "(Remarks see Senate Journal Page"
+chamber = "senate"
+date = "2023-05-09"
+full_action = "(Remarks see Senate Journal Page 423-424), May 9, 2023 [Senate]"
+pn = "0088"
+seq = 8
+
+[[actions]]
+action = "In the House"
+chamber = "house"
+full_action = "In the House [House]"
+pn = "0088"
+seq = 9
+
+[[actions]]
+action = "Referred to"
+body = "STATE GOVERNMENT"
+chamber = "house"
+date = "2023-05-22"
+full_action = "Referred to STATE GOVERNMENT, May 22, 2023 [House]"
+pn = "0088"
+seq = 10
+
+[[printers_numbers]]
+pn = "0088"
+seq = 1
+
+[[sponsors]]
+member_id = "brooks"
+palegis_name = "BROOKS"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "dush"
+palegis_name = "DUSH"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "phillips_hill"
+palegis_name = "PHILLIPS-HILL"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "stefano"
+palegis_name = "STEFANO"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "mastriano"
+palegis_name = "MASTRIANO"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "martin"
+palegis_name = "MARTIN"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "rothman"
+palegis_name = "ROTHMAN"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "hutchinson"
+palegis_name = "HUTCHINSON"
+role = "co"
+seq = 7
+
+[[sponsors]]
+member_id = "aument"
+palegis_name = "AUMENT"
+role = "co"
+seq = 8

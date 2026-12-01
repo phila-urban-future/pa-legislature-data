@@ -1,0 +1,59 @@
+bill_id = "hb501"
+chamber = "house"
+outcome = "died"
+palegis_id = "20210HB0501"
+prime_sponsor = "driscoll"
+session_year = "2021"
+status = "Referred to COMMERCE, Feb. 10, 2021 [House]"
+title = "An Act amending Title 12 (Commerce and Trade) of the Pennsylvania Consolidated Statutes, in Pennsylvania Industrial Development Program, providing for loans to benefit corporations."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2021/hb501"
+
+[[actions]]
+action = "Referred to"
+body = "COMMERCE"
+chamber = "house"
+date = "2021-02-10"
+full_action = "Referred to COMMERCE, Feb. 10, 2021 [House]"
+pn = "0463"
+seq = 1
+
+[[printers_numbers]]
+pn = "0463"
+seq = 1
+
+[[sponsors]]
+member_id = "driscoll"
+palegis_name = "DRISCOLL"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "burgos"
+palegis_name = "BURGOS"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "sanchez"
+palegis_name = "SANCHEZ"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "warren"
+palegis_name = "WARREN"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "hennessey"
+palegis_name = "HENNESSEY"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "rozzi"
+palegis_name = "ROZZI"
+role = "co"
+seq = 5

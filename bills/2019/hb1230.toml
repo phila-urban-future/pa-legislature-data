@@ -1,0 +1,59 @@
+bill_id = "hb1230"
+chamber = "house"
+outcome = "died"
+palegis_id = "20190HB1230"
+prime_sponsor = "gillespie"
+session_year = "2019"
+status = "Referred to FINANCE, April 17, 2019 [House]"
+title = "A Joint Resolution proposing an amendment to the Constitution of the Commonwealth of Pennsylvania, further providing for exemptions and special provisions."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2019/hb1230"
+
+[[actions]]
+action = "Referred to"
+body = "FINANCE"
+chamber = "house"
+date = "2019-04-17"
+full_action = "Referred to FINANCE, April 17, 2019 [House]"
+pn = "1467"
+seq = 1
+
+[[printers_numbers]]
+pn = "1467"
+seq = 1
+
+[[sponsors]]
+member_id = "gillespie"
+palegis_name = "GILLESPIE"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "schlossberg"
+palegis_name = "SCHLOSSBERG"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "barrar"
+palegis_name = "BARRAR"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "zimmerman"
+palegis_name = "ZIMMERMAN"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "mentzer"
+palegis_name = "MENTZER"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "kortz"
+palegis_name = "KORTZ"
+role = "co"
+seq = 5

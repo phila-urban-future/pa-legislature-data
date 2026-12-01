@@ -1,0 +1,47 @@
+bill_id = "hb690"
+chamber = "house"
+outcome = "died"
+palegis_id = "20170HB0690"
+prime_sponsor = "cruz"
+session_year = "2017"
+status = "Referred to EDUCATION, March 3, 2017 [House]"
+title = "An Act amending the act of March 10, 1949 (P.L.30, No.14), known as the Public School Code of 1949, in pupils and attendance, further providing for possession of telephone pagers prohibited."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2017/hb690"
+
+[[actions]]
+action = "Referred to"
+body = "EDUCATION"
+chamber = "house"
+date = "2017-03-03"
+full_action = "Referred to EDUCATION, March 3, 2017 [House]"
+pn = "0741"
+seq = 1
+
+[[printers_numbers]]
+pn = "0741"
+seq = 1
+
+[[sponsors]]
+member_id = "cruz"
+palegis_name = "CRUZ"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "youngblood"
+palegis_name = "YOUNGBLOOD"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "costa_h21"
+palegis_name = "D. COSTA"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "readshaw"
+palegis_name = "READSHAW"
+role = "co"
+seq = 3

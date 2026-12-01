@@ -1,0 +1,41 @@
+bill_id = "sb1195"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20230SB1195"
+prime_sponsor = "baker"
+session_year = "2023"
+status = "Referred to STATE GOVERNMENT, May 17, 2024 [Senate]"
+title = "An Act amending Title 65 (Public Officers) of the Pennsylvania Consolidated Statutes, in lobbying disclosure, further providing for definitions, for registration, for exemption from registration and reporting, for prohibited activities, for administration and for penalties; and making an editorial change."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2023/sb1195"
+
+[[actions]]
+action = "Referred to"
+body = "STATE GOVERNMENT"
+chamber = "senate"
+date = "2024-05-17"
+full_action = "Referred to STATE GOVERNMENT, May 17, 2024 [Senate]"
+pn = "1614"
+seq = 1
+
+[[printers_numbers]]
+pn = "1614"
+seq = 1
+
+[[sponsors]]
+member_id = "baker"
+palegis_name = "BAKER"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "brown_rosemary"
+palegis_name = "BROWN"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "costa"
+palegis_name = "COSTA"
+role = "co"
+seq = 2

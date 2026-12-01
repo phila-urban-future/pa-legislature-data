@@ -1,0 +1,44 @@
+bill_id = "hb486"
+chamber = "house"
+cosponsorship_memo_title = "Barring Artificially-Generated Voices for Campaign Purposes"
+cosponsorship_memo_url = "https://www.palegis.us/house/co-sponsorship/memo?memoID=44064&document=HB486"
+outcome = "pending"
+palegis_id = "20250HB0486"
+prime_sponsor = "heffley"
+session_year = "2025"
+status = "Referred to COMMUNICATIONS AND TECHNOLOGY"
+title = "An Act amending the act of June 3, 1937 (P.L.1333, No.320), known as the Pennsylvania Election Code, in primary and election expenses, further providing for advertising."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2025/hb486"
+
+[[actions]]
+action = "Referred to"
+body = "COMMUNICATIONS AND TECHNOLOGY"
+chamber = "house"
+date = "2025-02-04"
+full_action = "Referred to COMMUNICATIONS AND TECHNOLOGY, Feb. 4, 2025"
+pn = "0470"
+seq = 1
+
+[[printers_numbers]]
+pdf_url = "https://www.palegis.us/legislation/bills/text/PDF/2025/0/HB0486/PN0470"
+pn = "0470"
+seq = 1
+
+[[sponsors]]
+member_id = "heffley"
+palegis_name = "HEFFLEY"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "james"
+palegis_name = "JAMES"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "pickett"
+palegis_name = "PICKETT"
+role = "co"
+seq = 2

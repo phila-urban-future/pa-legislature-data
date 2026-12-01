@@ -1,0 +1,55 @@
+bill_id = "hr1027"
+chamber = "house"
+outcome = "passed"
+palegis_id = "20190HR1027"
+prime_sponsor = "kinsey"
+session_year = "2019"
+status = "Adopted, Oct. 20, 2020 (202-0) [House]"
+title = 'A Resolution designating the week of September 10 through 16, 2020, as "Direct Support Professionals Week" in Pennsylvania.'
+type = "House Resolution"
+url = "https://www.palegis.us/legislation/bills/2019/hr1027"
+
+[[actions]]
+action = "INTRODUCED AS NONCONTROVERSIAL RESOLUTION UNDER RULE 35"
+chamber = "house"
+date = "2020-09-29"
+full_action = "INTRODUCED AS NONCONTROVERSIAL RESOLUTION UNDER RULE 35, Sept. 29, 2020 [House]"
+pn = "4445"
+seq = 1
+
+[[actions]]
+action = "Adopted"
+chamber = "house"
+date = "2020-10-20"
+full_action = "Adopted, Oct. 20, 2020 (202-0) [House]"
+pn = "4445"
+seq = 2
+tally = "202-0"
+
+[[printers_numbers]]
+pn = "4445"
+seq = 1
+
+[[sponsors]]
+member_id = "kinsey"
+palegis_name = "KINSEY"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "burgos"
+palegis_name = "BURGOS"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "hohenstein"
+palegis_name = "HOHENSTEIN"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "malagari"
+palegis_name = "MALAGARI"
+role = "co"
+seq = 3

@@ -1,0 +1,29 @@
+bill_id = "hb2531"
+chamber = "house"
+outcome = "died"
+palegis_id = "20190HB2531"
+prime_sponsor = "thomas_h178"
+session_year = "2019"
+status = "Referred to HEALTH, May 19, 2020 [House]"
+title = "An Act amending the act of April 9, 1929 (P.L.177, No.175), known as The Administrative Code of 1929, providing for report on telemedicine benefits during COVID-19 pandemic."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2019/hb2531"
+
+[[actions]]
+action = "Referred to"
+body = "HEALTH"
+chamber = "house"
+date = "2020-05-19"
+full_action = "Referred to HEALTH, May 19, 2020 [House]"
+pn = "3783"
+seq = 1
+
+[[printers_numbers]]
+pn = "3783"
+seq = 1
+
+[[sponsors]]
+member_id = "thomas_h178"
+palegis_name = "THOMAS"
+role = "prime"
+seq = 0

@@ -1,0 +1,29 @@
+bill_id = "hb2933"
+chamber = "house"
+outcome = "died"
+palegis_id = "20190HB2933"
+prime_sponsor = "bonner_h8"
+session_year = "2019"
+status = "Referred to JUDICIARY, Oct. 15, 2020 [House]"
+title = "An Act amending Title 42 (Judiciary and Judicial Procedure) of the Pennsylvania Consolidated Statutes, in sentencing, further providing for sentencing procedure for murder of the first degree."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2019/hb2933"
+
+[[actions]]
+action = "Referred to"
+body = "JUDICIARY"
+chamber = "house"
+date = "2020-10-15"
+full_action = "Referred to JUDICIARY, Oct. 15, 2020 [House]"
+pn = "4510"
+seq = 1
+
+[[printers_numbers]]
+pn = "4510"
+seq = 1
+
+[[sponsors]]
+member_id = "bonner_h8"
+palegis_name = "BONNER"
+role = "prime"
+seq = 0

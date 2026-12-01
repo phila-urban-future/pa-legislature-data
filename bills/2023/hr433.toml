@@ -1,0 +1,95 @@
+bill_id = "hr433"
+chamber = "house"
+outcome = "passed"
+palegis_id = "20230HR0433"
+prime_sponsor = "malagari"
+session_year = "2023"
+status = "Adopted, June 27, 2024 (201-1) [House]"
+title = 'A Resolution recognizing May 17, 2024, as "World Neurofibromatosis Awareness Day" in Pennsylvania.'
+type = "House Resolution"
+url = "https://www.palegis.us/legislation/bills/2023/hr433"
+
+[[actions]]
+action = "Referred to"
+body = "HEALTH"
+chamber = "house"
+date = "2024-05-14"
+full_action = "Referred to HEALTH, May 14, 2024 [House]"
+pn = "3099"
+seq = 1
+
+[[actions]]
+action = "Reported as committed"
+body = "HEALTH"
+chamber = "house"
+date = "2024-05-21"
+full_action = "Reported as committed, May 21, 2024 [House]"
+pn = "3099"
+seq = 2
+
+[[actions]]
+action = "Adopted"
+chamber = "house"
+date = "2024-06-27"
+full_action = "Adopted, June 27, 2024 (201-1) [House]"
+pn = "3099"
+seq = 3
+tally = "201-1"
+
+[[printers_numbers]]
+pn = "3099"
+seq = 1
+
+[[sponsors]]
+member_id = "malagari"
+palegis_name = "MALAGARI"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "conklin"
+palegis_name = "CONKLIN"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "sanchez"
+palegis_name = "SANCHEZ"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "hill_evans"
+palegis_name = "HILL-EVANS"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "rozzi"
+palegis_name = "ROZZI"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "neilson"
+palegis_name = "NEILSON"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "kinsey"
+palegis_name = "KINSEY"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "curry"
+palegis_name = "CURRY"
+role = "co"
+seq = 7
+
+[[sponsors]]
+member_id = "green"
+palegis_name = "GREEN"
+role = "co"
+seq = 8

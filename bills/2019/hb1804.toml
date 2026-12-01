@@ -1,0 +1,53 @@
+bill_id = "hb1804"
+chamber = "house"
+outcome = "died"
+palegis_id = "20190HB1804"
+prime_sponsor = "struzzi"
+session_year = "2019"
+status = "Referred to STATE GOVERNMENT, Sept. 12, 2019 [House]"
+title = "An Act amending Titles 51 (Military Affairs) and 62 (Procurement) of the Pennsylvania Consolidated Statutes, in veteran-owned small businesses, further providing for definitions, for regulations and for duties of Department of General Services; and, in small and disadvantaged businesses, further providing for definitions, for regulations and for duties of department."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2019/hb1804"
+
+[[actions]]
+action = "Referred to"
+body = "STATE GOVERNMENT"
+chamber = "house"
+date = "2019-09-12"
+full_action = "Referred to STATE GOVERNMENT, Sept. 12, 2019 [House]"
+pn = "2447"
+seq = 1
+
+[[printers_numbers]]
+pn = "2447"
+seq = 1
+
+[[sponsors]]
+member_id = "struzzi"
+palegis_name = "STRUZZI"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "gillen"
+palegis_name = "GILLEN"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "schmitt"
+palegis_name = "SCHMITT"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "zimmerman"
+palegis_name = "ZIMMERMAN"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "dush_h66"
+palegis_name = "DUSH"
+role = "co"
+seq = 4

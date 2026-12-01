@@ -1,0 +1,77 @@
+bill_id = "sb767"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20210SB0767"
+prime_sponsor = "boscola"
+session_year = "2021"
+status = "Referred to HEALTH AND HUMAN SERVICES, June 15, 2021 [Senate]"
+title = "An Act amending the act of June 13, 1967 (P.L.31, No.21), known as the Human Services Code, in departmental powers and duties as to licensing, providing for lifeguards."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2021/sb767"
+
+[[actions]]
+action = "Referred to"
+body = "HEALTH AND HUMAN SERVICES"
+chamber = "senate"
+date = "2021-06-15"
+full_action = "Referred to HEALTH AND HUMAN SERVICES, June 15, 2021 [Senate]"
+pn = "0908"
+seq = 1
+
+[[printers_numbers]]
+pn = "0908"
+seq = 1
+
+[[sponsors]]
+member_id = "boscola"
+palegis_name = "BOSCOLA"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "fontana"
+palegis_name = "FONTANA"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "phillips_hill"
+palegis_name = "PHILLIPS-HILL"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "costa"
+palegis_name = "COSTA"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "stefano"
+palegis_name = "STEFANO"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "mensch"
+palegis_name = "MENSCH"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "yudichak"
+palegis_name = "YUDICHAK"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "brewster"
+palegis_name = "BREWSTER"
+role = "co"
+seq = 7
+
+[[sponsors]]
+member_id = "schwank"
+palegis_name = "SCHWANK"
+role = "co"
+seq = 8

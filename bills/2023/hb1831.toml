@@ -1,0 +1,41 @@
+bill_id = "hb1831"
+chamber = "house"
+outcome = "died"
+palegis_id = "20230HB1831"
+prime_sponsor = "rabb"
+session_year = "2023"
+status = "Referred to STATE GOVERNMENT, Nov. 8, 2023 [House]"
+title = "An Act amending the act of June 3, 1937 (P.L.1333, No.320), known as the Pennsylvania Election Code, in dates of elections and primaries and special elections, further providing for special elections for Senator and Representative in the General Assembly, for special elections for members of councils or legislative bodies of cities, boroughs, towns and townships and for nominations for special election for Representative in Congress, Senator and Representative in the General Assembly and member of council or legislative body of cities, boroughs, towns and townships and providing for special election for Senator or Representative in General Assembly or member of council or legislative body of cities, boroughs, towns and townships and for fines imposed for certain resignations and establishing the Special Election Fund; in nomination of candidates, further providing for number of signers required for nomination petitions of candidates at primaries, providing for secure online signature collection for Federal, State and municipal political offices and further providing for nominations by political bodies, for limitations on eligibility of candidates, for contents of nomination papers, restriction on names and campaign finances and for filing fee; in voting machines, further providing for requirements of voting machines; in electronic voting systems, further providing for requirements of electronic voting systems and for forms; in voting by qualified mail-in electors, repealing provisions relating to qualified mail-in electors, providing for automatic issuance of mail-in ballots, repealing provisions relating to applications for official mail-in ballots, to date of application for mail-in ballot and to approval of application for mail-in ballot and further providing for delivering or mailing ballots, for voting by mail-in electors and for public records; in primary and election expenses, further providing for authorization of political committee and for reporting by candidate and political committees and other persons; and imposing penalties."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2023/hb1831"
+
+[[actions]]
+action = "Referred to"
+body = "STATE GOVERNMENT"
+chamber = "house"
+date = "2023-11-08"
+full_action = "Referred to STATE GOVERNMENT, Nov. 8, 2023 [House]"
+pn = "2267"
+seq = 1
+
+[[printers_numbers]]
+pn = "2267"
+seq = 1
+
+[[sponsors]]
+member_id = "rabb"
+palegis_name = "RABB"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "madden"
+palegis_name = "MADDEN"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "sanchez"
+palegis_name = "SANCHEZ"
+role = "co"
+seq = 2

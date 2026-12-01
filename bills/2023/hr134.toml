@@ -1,0 +1,29 @@
+bill_id = "hr134"
+chamber = "house"
+outcome = "died"
+palegis_id = "20230HR0134"
+prime_sponsor = "kutz"
+session_year = "2023"
+status = "Referred to STATE GOVERNMENT, June 1, 2023 [House]"
+title = "A Resolution honoring Her Majesty Queen Maria I of Portugal for her assistance to Pennsylvania in the cause of freedom during the American Revolution and honoring her direct descendant, His Serene Highness Dom Filipe Alberto Folque de Mend&#243;&#231;a, as a member in good standing of the Washingtonburg Chapter of the Pennsylvania Society Sons of the American Revolution."
+type = "House Resolution"
+url = "https://www.palegis.us/legislation/bills/2023/hr134"
+
+[[actions]]
+action = "Referred to"
+body = "STATE GOVERNMENT"
+chamber = "house"
+date = "2023-06-01"
+full_action = "Referred to STATE GOVERNMENT, June 1, 2023 [House]"
+pn = "1412"
+seq = 1
+
+[[printers_numbers]]
+pn = "1412"
+seq = 1
+
+[[sponsors]]
+member_id = "kutz"
+palegis_name = "KUTZ"
+role = "prime"
+seq = 0

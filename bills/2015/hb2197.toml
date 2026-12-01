@@ -1,0 +1,29 @@
+bill_id = "hb2197"
+chamber = "house"
+outcome = "died"
+palegis_id = "20150HB2197"
+prime_sponsor = "thomas"
+session_year = "2015"
+status = "Referred to LOCAL GOVERNMENT, June 21, 2016 [House]"
+title = "An Act amending Title 53 (Municipalities Generally) of the Pennsylvania Consolidated Statutes, in consolidated county assessment, further providing for subjects of local taxation."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2015/hb2197"
+
+[[actions]]
+action = "Referred to"
+body = "LOCAL GOVERNMENT"
+chamber = "house"
+date = "2016-06-21"
+full_action = "Referred to LOCAL GOVERNMENT, June 21, 2016 [House]"
+pn = "3584"
+seq = 1
+
+[[printers_numbers]]
+pn = "3584"
+seq = 1
+
+[[sponsors]]
+member_id = "thomas"
+palegis_name = "THOMAS"
+role = "prime"
+seq = 0

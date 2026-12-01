@@ -1,0 +1,37 @@
+bill_id = "hr320"
+chamber = "house"
+outcome = "passed"
+palegis_id = "20150HR0320"
+prime_sponsor = "taylor"
+session_year = "2015"
+status = "Adopted, May 6, 2015 (196-0) [House]"
+title = "A Resolution urging USA Wrestling to designate Pennsylvania Wrestling Club, Inc., as the organizing committee for the election of the City of Philadelphia as the host city for the 2017 Veterans World Wrestling Championships."
+type = "House Resolution"
+url = "https://www.palegis.us/legislation/bills/2015/hr320"
+
+[[actions]]
+action = "INTRODUCED AS NONCONTROVERSIAL RESOLUTION UNDER RULE 35"
+chamber = "house"
+date = "2015-05-06"
+full_action = "INTRODUCED AS NONCONTROVERSIAL RESOLUTION UNDER RULE 35, May 6, 2015 [House]"
+pn = "1448"
+seq = 1
+
+[[actions]]
+action = "Adopted"
+chamber = "house"
+date = "2015-05-06"
+full_action = "Adopted, May 6, 2015 (196-0) [House]"
+pn = "1448"
+seq = 2
+tally = "196-0"
+
+[[printers_numbers]]
+pn = "1448"
+seq = 1
+
+[[sponsors]]
+member_id = "taylor"
+palegis_name = "TAYLOR"
+role = "prime"
+seq = 0

@@ -1,0 +1,37 @@
+bill_id = "hr1116"
+chamber = "house"
+outcome = "passed"
+palegis_id = "20150HR1116"
+prime_sponsor = "cook_artis"
+session_year = "2015"
+status = "Adopted, Nov. 15, 2016 (185-0) [House]"
+title = "A Resolution honoring the life and legacy of Harold B. Hairston, the first African-American Fire Commissioner of Philadelphia, and expressing condolences on his passing."
+type = "House Resolution"
+url = "https://www.palegis.us/legislation/bills/2015/hr1116"
+
+[[actions]]
+action = "INTRODUCED AS NONCONTROVERSIAL RESOLUTION UNDER RULE 35"
+chamber = "house"
+date = "2016-11-15"
+full_action = "INTRODUCED AS NONCONTROVERSIAL RESOLUTION UNDER RULE 35, Nov. 15, 2016 [House]"
+pn = "4152"
+seq = 1
+
+[[actions]]
+action = "Adopted"
+chamber = "house"
+date = "2016-11-15"
+full_action = "Adopted, Nov. 15, 2016 (185-0) [House]"
+pn = "4152"
+seq = 2
+tally = "185-0"
+
+[[printers_numbers]]
+pn = "4152"
+seq = 1
+
+[[sponsors]]
+member_id = "cook_artis"
+palegis_name = "COOK-ARTIS"
+role = "prime"
+seq = 0

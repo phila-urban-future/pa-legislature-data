@@ -1,0 +1,141 @@
+bill_id = "hr783"
+chamber = "house"
+outcome = "passed"
+palegis_id = "20150HR0783"
+prime_sponsor = "harper"
+session_year = "2015"
+status = "Signed in Senate, April 12, 2016 [Senate]"
+title = "A Concurrent Resolution further providing for submission to the electorate of a constitutional amendment on retirement for justices, judges and justices of the peace."
+type = "House Resolution"
+url = "https://www.palegis.us/legislation/bills/2015/hr783"
+
+[[actions]]
+action = "Referred to"
+body = "JUDICIARY"
+chamber = "house"
+date = "2016-04-04"
+full_action = "Referred to JUDICIARY, April 4, 2016 [House]"
+pn = "3071"
+seq = 1
+
+[[actions]]
+action = "Reported as committed"
+body = "JUDICIARY"
+chamber = "house"
+date = "2016-04-05"
+full_action = "Reported as committed, April 5, 2016 [House]"
+pn = "3071"
+seq = 2
+
+[[actions]]
+action = "Re-committed to"
+body = "RULES"
+chamber = "house"
+date = "2016-04-05"
+full_action = "Re-committed to RULES, April 5, 2016 [House]"
+pn = "3071"
+seq = 3
+
+[[actions]]
+action = "Re-reported as amended"
+body = "RULES"
+chamber = "house"
+date = "2016-04-05"
+full_action = "Re-reported as amended, April 5, 2016 [House]"
+pn = "3091"
+seq = 4
+
+[[actions]]
+action = "Adopted"
+chamber = "house"
+date = "2016-04-06"
+full_action = "Adopted, April 6, 2016 (110-77) [House]"
+pn = "3091"
+seq = 5
+tally = "110-77"
+
+[[actions]]
+action = "(Remarks see House Journal Page"
+chamber = "house"
+date = "2016-04-06"
+full_action = "(Remarks see House Journal Page 529-530), April 6, 2016 [House]"
+pn = "3091"
+seq = 6
+
+[[actions]]
+action = "In the Senate"
+chamber = "senate"
+full_action = "In the Senate [Senate]"
+pn = "3091"
+seq = 7
+
+[[actions]]
+action = "Referred to"
+body = "RULES AND EXECUTIVE NOMINATIONS"
+chamber = "senate"
+date = "2016-04-07"
+full_action = "Referred to RULES AND EXECUTIVE NOMINATIONS, April 7, 2016 [Senate]"
+pn = "3091"
+seq = 8
+
+[[actions]]
+action = "Reported as committed"
+body = "RULES AND EXECUTIVE NOMINATIONS"
+chamber = "senate"
+date = "2016-04-11"
+full_action = "Reported as committed, April 11, 2016 [Senate]"
+pn = "3091"
+seq = 9
+
+[[actions]]
+action = "Adopted"
+chamber = "senate"
+date = "2016-04-11"
+full_action = "Adopted, April 11, 2016 (32-17) [Senate]"
+pn = "3091"
+seq = 10
+tally = "32-17"
+
+[[actions]]
+action = "(Remarks see Senate Journal Page"
+chamber = "senate"
+date = "2016-04-11"
+full_action = "(Remarks see Senate Journal Page 304-307), April 11, 2016 [Senate]"
+pn = "3091"
+seq = 11
+
+[[actions]]
+action = "Signed in House"
+chamber = "house"
+date = "2016-04-12"
+full_action = "Signed in House, April 12, 2016 [House]"
+pn = "3091"
+seq = 12
+
+[[actions]]
+action = "Signed in Senate"
+chamber = "senate"
+date = "2016-04-12"
+full_action = "Signed in Senate, April 12, 2016 [Senate]"
+pn = "3091"
+seq = 13
+
+[[printers_numbers]]
+pn = "3091"
+seq = 1
+
+[[printers_numbers]]
+pn = "3071"
+seq = 2
+
+[[sponsors]]
+member_id = "harper"
+palegis_name = "HARPER"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "marsico"
+palegis_name = "MARSICO"
+role = "co"
+seq = 1

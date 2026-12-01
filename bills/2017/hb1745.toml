@@ -1,0 +1,266 @@
+bill_id = "hb1745"
+chamber = "house"
+outcome = "died"
+palegis_id = "20170HB1745"
+prime_sponsor = "hickernell"
+session_year = "2017"
+status = "First consideration, Oct. 2, 2018 [Senate]"
+title = "An Act providing for a fostering independence waiver program for youth who are or have been in substitute care."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2017/hb1745"
+
+[[actions]]
+action = "Referred to"
+body = "EDUCATION"
+chamber = "house"
+date = "2017-08-24"
+full_action = "Referred to EDUCATION, Aug. 24, 2017 [House]"
+pn = "2342"
+seq = 1
+
+[[actions]]
+action = "Reported as amended"
+body = "EDUCATION"
+chamber = "house"
+date = "2018-06-19"
+full_action = "Reported as amended, June 19, 2018 [House]"
+pn = "3744"
+seq = 2
+
+[[actions]]
+action = "First consideration"
+chamber = "house"
+date = "2018-06-19"
+full_action = "First consideration, June 19, 2018 [House]"
+pn = "3744"
+seq = 3
+
+[[actions]]
+action = "Re-committed to"
+body = "RULES"
+chamber = "house"
+date = "2018-06-19"
+full_action = "Re-committed to RULES, June 19, 2018 [House]"
+pn = "3744"
+seq = 4
+
+[[actions]]
+action = "Re-reported as committed"
+body = "RULES"
+chamber = "house"
+date = "2018-06-21"
+full_action = "Re-reported as committed, June 21, 2018 [House]"
+pn = "3744"
+seq = 5
+
+[[actions]]
+action = "Second consideration"
+chamber = "house"
+date = "2018-06-21"
+full_action = "Second consideration, June 21, 2018 [House]"
+pn = "3744"
+seq = 6
+
+[[actions]]
+action = "Re-committed to"
+body = "APPROPRIATIONS"
+chamber = "house"
+date = "2018-06-21"
+full_action = "Re-committed to APPROPRIATIONS, June 21, 2018 [House]"
+pn = "3744"
+seq = 7
+
+[[actions]]
+action = "Re-reported as committed"
+body = "APPROPRIATIONS"
+chamber = "house"
+date = "2018-06-22"
+full_action = "Re-reported as committed, June 22, 2018 [House]"
+pn = "3744"
+seq = 8
+
+[[actions]]
+action = "Third consideration and final passage"
+chamber = "house"
+date = "2018-06-22"
+full_action = "Third consideration and final passage, June 22, 2018 (194-0) [House]"
+pn = "3744"
+seq = 9
+tally = "194-0"
+
+[[actions]]
+action = "In the Senate"
+chamber = "senate"
+full_action = "In the Senate [Senate]"
+pn = "3744"
+seq = 10
+
+[[actions]]
+action = "Referred to"
+body = "EDUCATION"
+chamber = "senate"
+date = "2018-06-22"
+full_action = "Referred to EDUCATION, June 22, 2018 [Senate]"
+pn = "3744"
+seq = 11
+
+[[actions]]
+action = "Reported as amended"
+body = "EDUCATION"
+chamber = "senate"
+date = "2018-10-02"
+full_action = "Reported as amended, Oct. 2, 2018 [Senate]"
+pn = "4143"
+seq = 12
+
+[[actions]]
+action = "First consideration"
+chamber = "senate"
+date = "2018-10-02"
+full_action = "First consideration, Oct. 2, 2018 [Senate]"
+pn = "4143"
+seq = 13
+
+[[printers_numbers]]
+pn = "4143"
+seq = 1
+
+[[printers_numbers]]
+pn = "3744"
+seq = 2
+
+[[printers_numbers]]
+pn = "2342"
+seq = 3
+
+[[sponsors]]
+member_id = "hickernell"
+palegis_name = "HICKERNELL"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "boback"
+palegis_name = "BOBACK"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "charlton"
+palegis_name = "CHARLTON"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "cutler"
+palegis_name = "CUTLER"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "fee"
+palegis_name = "FEE"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "heffley"
+palegis_name = "HEFFLEY"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "phillips_hill_h93"
+palegis_name = "PHILLIPS-HILL"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "mentzer"
+palegis_name = "MENTZER"
+role = "co"
+seq = 7
+
+[[sponsors]]
+member_id = "millard"
+palegis_name = "MILLARD"
+role = "co"
+seq = 8
+
+[[sponsors]]
+member_id = "murt"
+palegis_name = "MURT"
+role = "co"
+seq = 9
+
+[[sponsors]]
+member_id = "rapp"
+palegis_name = "RAPP"
+role = "co"
+seq = 10
+
+[[sponsors]]
+member_id = "roebuck"
+palegis_name = "ROEBUCK"
+role = "co"
+seq = 11
+
+[[sponsors]]
+member_id = "saylor"
+palegis_name = "SAYLOR"
+role = "co"
+seq = 12
+
+[[sponsors]]
+member_id = "schweyer_h22"
+palegis_name = "SCHWEYER"
+role = "co"
+seq = 13
+
+[[sponsors]]
+member_id = "ward_h80"
+palegis_name = "WARD"
+role = "co"
+seq = 14
+
+[[sponsors]]
+member_id = "watson"
+palegis_name = "WATSON"
+role = "co"
+seq = 15
+
+[[sponsors]]
+member_id = "zimmerman"
+palegis_name = "ZIMMERMAN"
+role = "co"
+seq = 16
+
+[[sponsors]]
+member_id = "toohil"
+palegis_name = "TOOHIL"
+role = "co"
+seq = 17
+
+[[sponsors]]
+member_id = "harris_jordan"
+palegis_name = "J. HARRIS"
+role = "co"
+seq = 18
+
+[[sponsors]]
+member_id = "madden"
+palegis_name = "MADDEN"
+role = "co"
+seq = 19
+
+[[sponsors]]
+member_id = "tai"
+palegis_name = "TAI"
+role = "co"
+seq = 20
+
+[[sponsors]]
+member_id = "nelson_eric"
+palegis_name = "NELSON"
+role = "co"
+seq = 21

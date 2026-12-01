@@ -1,0 +1,65 @@
+bill_id = "hb383"
+chamber = "house"
+outcome = "died"
+palegis_id = "20190HB0383"
+prime_sponsor = "diamond"
+session_year = "2019"
+status = "Referred to EDUCATION, Feb. 5, 2019 [House]"
+title = "An Act amending the act of March 10, 1949 (P.L.30, No.14), known as the Public School Code of 1949, in collective bargaining, further providing for matters of inherent managerial policy."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2019/hb383"
+
+[[actions]]
+action = "Referred to"
+body = "EDUCATION"
+chamber = "house"
+date = "2019-02-05"
+full_action = "Referred to EDUCATION, Feb. 5, 2019 [House]"
+pn = "0353"
+seq = 1
+
+[[printers_numbers]]
+pn = "0353"
+seq = 1
+
+[[sponsors]]
+member_id = "diamond"
+palegis_name = "DIAMOND"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "cox"
+palegis_name = "COX"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "james"
+palegis_name = "JAMES"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "jozwiak"
+palegis_name = "JOZWIAK"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "millard"
+palegis_name = "MILLARD"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "simmons"
+palegis_name = "SIMMONS"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "thomas_h178"
+palegis_name = "THOMAS"
+role = "co"
+seq = 6

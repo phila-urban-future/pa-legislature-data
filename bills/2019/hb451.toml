@@ -1,0 +1,41 @@
+bill_id = "hb451"
+chamber = "house"
+outcome = "died"
+palegis_id = "20190HB0451"
+prime_sponsor = "cruz"
+session_year = "2019"
+status = "Referred to JUDICIARY, Feb. 11, 2019 [House]"
+title = "An Act amending Title 18 (Crimes and Offenses) of the Pennsylvania Consolidated Statutes, in other offenses, providing for the offense of wireless communications device use while dispensing liquid fuels."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2019/hb451"
+
+[[actions]]
+action = "Referred to"
+body = "JUDICIARY"
+chamber = "house"
+date = "2019-02-11"
+full_action = "Referred to JUDICIARY, Feb. 11, 2019 [House]"
+pn = "0436"
+seq = 1
+
+[[printers_numbers]]
+pn = "0436"
+seq = 1
+
+[[sponsors]]
+member_id = "cruz"
+palegis_name = "CRUZ"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "youngblood"
+palegis_name = "YOUNGBLOOD"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "murt"
+palegis_name = "MURT"
+role = "co"
+seq = 2

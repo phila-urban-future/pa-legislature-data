@@ -1,0 +1,41 @@
+bill_id = "sb1197"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20230SB1197"
+prime_sponsor = "phillips_hill"
+session_year = "2023"
+status = "Referred to EDUCATION, May 17, 2024 [Senate]"
+title = "An Act amending the act of March 10, 1949 (P.L.30, No.14), known as the Public School Code of 1949, in certification of teachers, providing for instructional certificate grade spans and age levels; and making an editorial change."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2023/sb1197"
+
+[[actions]]
+action = "Referred to"
+body = "EDUCATION"
+chamber = "senate"
+date = "2024-05-17"
+full_action = "Referred to EDUCATION, May 17, 2024 [Senate]"
+pn = "1619"
+seq = 1
+
+[[printers_numbers]]
+pn = "1619"
+seq = 1
+
+[[sponsors]]
+member_id = "phillips_hill"
+palegis_name = "PHILLIPS-HILL"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "brown_rosemary"
+palegis_name = "BROWN"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "pennycuick"
+palegis_name = "PENNYCUICK"
+role = "co"
+seq = 2

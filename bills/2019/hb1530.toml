@@ -1,0 +1,53 @@
+bill_id = "hb1530"
+chamber = "house"
+outcome = "died"
+palegis_id = "20190HB1530"
+prime_sponsor = "james"
+session_year = "2019"
+status = "Referred to LOCAL GOVERNMENT, May 30, 2019 [House]"
+title = "An Act amending the act of May 1, 1933 (P.L.103, No.69), known as The Second Class Township Code, in township supervisors, further providing for compensation of supervisors."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2019/hb1530"
+
+[[actions]]
+action = "Referred to"
+body = "LOCAL GOVERNMENT"
+chamber = "house"
+date = "2019-05-30"
+full_action = "Referred to LOCAL GOVERNMENT, May 30, 2019 [House]"
+pn = "1932"
+seq = 1
+
+[[printers_numbers]]
+pn = "1932"
+seq = 1
+
+[[sponsors]]
+member_id = "james"
+palegis_name = "JAMES"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "moul"
+palegis_name = "MOUL"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "everett"
+palegis_name = "EVERETT"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "freeman"
+palegis_name = "FREEMAN"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "sappey"
+palegis_name = "SAPPEY"
+role = "co"
+seq = 4

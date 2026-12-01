@@ -1,0 +1,127 @@
+bill_id = "sb907"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20210SB0907"
+prime_sponsor = "yaw"
+session_year = "2021"
+status = "Referred to AGRICULTURE AND RURAL AFFAIRS, June 21, 2022 [House]"
+title = "An Act establishing the Animal Welfare Board; and providing for its powers and duties."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2021/sb907"
+
+[[actions]]
+action = "Referred to"
+body = "AGRICULTURE AND RURAL AFFAIRS"
+chamber = "senate"
+date = "2021-10-18"
+full_action = "Referred to AGRICULTURE AND RURAL AFFAIRS, Oct. 18, 2021 [Senate]"
+pn = "1151"
+seq = 1
+
+[[actions]]
+action = "Reported as amended"
+body = "AGRICULTURE AND RURAL AFFAIRS"
+chamber = "senate"
+date = "2022-04-05"
+full_action = "Reported as amended, April 5, 2022 [Senate]"
+pn = "1550"
+seq = 2
+
+[[actions]]
+action = "First consideration"
+chamber = "senate"
+date = "2022-04-05"
+full_action = "First consideration, April 5, 2022 [Senate]"
+pn = "1550"
+seq = 3
+
+[[actions]]
+action = "Second consideration"
+chamber = "senate"
+date = "2022-05-23"
+full_action = "Second consideration, May 23, 2022 [Senate]"
+pn = "1550"
+seq = 4
+
+[[actions]]
+action = "Re-referred to"
+body = "APPROPRIATIONS"
+chamber = "senate"
+date = "2022-05-23"
+full_action = "Re-referred to APPROPRIATIONS, May 23, 2022 [Senate]"
+pn = "1550"
+seq = 5
+
+[[actions]]
+action = "Re-reported as committed"
+body = "APPROPRIATIONS"
+chamber = "senate"
+date = "2022-06-13"
+full_action = "Re-reported as committed, June 13, 2022 [Senate]"
+pn = "1550"
+seq = 6
+
+[[actions]]
+action = "Third consideration and final passage"
+chamber = "senate"
+date = "2022-06-20"
+full_action = "Third consideration and final passage, June 20, 2022 (29-20) [Senate]"
+pn = "1550"
+seq = 7
+tally = "29-20"
+
+[[actions]]
+action = "(Remarks see Senate Journal Page"
+chamber = "senate"
+date = "2022-06-20"
+full_action = "(Remarks see Senate Journal Page 582), June 20, 2022 [Senate]"
+pn = "1550"
+seq = 8
+
+[[actions]]
+action = "In the House"
+chamber = "house"
+full_action = "In the House [House]"
+pn = "1550"
+seq = 9
+
+[[actions]]
+action = "Referred to"
+body = "AGRICULTURE AND RURAL AFFAIRS"
+chamber = "house"
+date = "2022-06-21"
+full_action = "Referred to AGRICULTURE AND RURAL AFFAIRS, June 21, 2022 [House]"
+pn = "1550"
+seq = 10
+
+[[printers_numbers]]
+pn = "1550"
+seq = 1
+
+[[printers_numbers]]
+pn = "1151"
+seq = 2
+
+[[sponsors]]
+member_id = "yaw"
+palegis_name = "YAW"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "baker"
+palegis_name = "BAKER"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "brewster"
+palegis_name = "BREWSTER"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "brooks"
+palegis_name = "BROOKS"
+role = "co"
+seq = 3

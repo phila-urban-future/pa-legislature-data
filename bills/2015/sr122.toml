@@ -1,0 +1,42 @@
+bill_id = "sr122"
+chamber = "senate"
+outcome = "passed"
+palegis_id = "20150SR0122"
+prime_sponsor = "tomlinson_s6"
+session_year = "2015"
+status = "(Remarks see Senate Journal Page 490), May 12, 2015 [Senate]"
+title = 'A Resolution designating the month of May 2015 as "Melanoma and Skin Cancer Detection and Prevention Month" in Pennsylvania.'
+type = "Senate Resolution"
+url = "https://www.palegis.us/legislation/bills/2015/sr122"
+
+[[actions]]
+action = "Introduced and adopted"
+chamber = "senate"
+date = "2015-05-12"
+full_action = "Introduced and adopted, May 12, 2015 [Senate]"
+pn = "0895"
+seq = 1
+
+[[actions]]
+action = "(Remarks see Senate Journal Page"
+chamber = "senate"
+date = "2015-05-12"
+full_action = "(Remarks see Senate Journal Page 490), May 12, 2015 [Senate]"
+pn = "0895"
+seq = 2
+
+[[printers_numbers]]
+pn = "0895"
+seq = 1
+
+[[sponsors]]
+member_id = "tomlinson_s6"
+palegis_name = "TOMLINSON"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "browne"
+palegis_name = "BROWNE"
+role = "co"
+seq = 1

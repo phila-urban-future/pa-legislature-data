@@ -1,0 +1,59 @@
+bill_id = "sb520"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20190SB0520"
+prime_sponsor = "hughes"
+session_year = "2019"
+status = "Referred to STATE GOVERNMENT, April 4, 2019 [Senate]"
+title = "An Act amending Title 62 (Procurement) of the Pennsylvania Consolidated Statutes, in source selection and contract formation, further providing for debarment or suspension."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2019/sb520"
+
+[[actions]]
+action = "Referred to"
+body = "STATE GOVERNMENT"
+chamber = "senate"
+date = "2019-04-04"
+full_action = "Referred to STATE GOVERNMENT, April 4, 2019 [Senate]"
+pn = "0551"
+seq = 1
+
+[[printers_numbers]]
+pn = "0551"
+seq = 1
+
+[[sponsors]]
+member_id = "hughes"
+palegis_name = "HUGHES"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "farnese"
+palegis_name = "FARNESE"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "leach"
+palegis_name = "LEACH"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "brewster"
+palegis_name = "BREWSTER"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "schwank"
+palegis_name = "SCHWANK"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "kearney"
+palegis_name = "KEARNEY"
+role = "co"
+seq = 5

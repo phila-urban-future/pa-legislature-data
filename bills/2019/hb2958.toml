@@ -1,0 +1,59 @@
+bill_id = "hb2958"
+chamber = "house"
+outcome = "died"
+palegis_id = "20190HB2958"
+prime_sponsor = "murt"
+session_year = "2019"
+status = "Referred to EDUCATION, Nov. 5, 2020 [House]"
+title = "An Act amending the act of March 10, 1949 (P.L.30, No.14), known as the Public School Code of 1949, in miscellaneous provisions relating to institutions of higher education, providing for drug, alcohol and polysubstance use, abuse and overdose reporting."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2019/hb2958"
+
+[[actions]]
+action = "Referred to"
+body = "EDUCATION"
+chamber = "house"
+date = "2020-11-05"
+full_action = "Referred to EDUCATION, Nov. 5, 2020 [House]"
+pn = "4592"
+seq = 1
+
+[[printers_numbers]]
+pn = "4592"
+seq = 1
+
+[[sponsors]]
+member_id = "murt"
+palegis_name = "MURT"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "readshaw"
+palegis_name = "READSHAW"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "roebuck"
+palegis_name = "ROEBUCK"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "daley"
+palegis_name = "DALEY"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "schlossberg"
+palegis_name = "SCHLOSSBERG"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "green"
+palegis_name = "GREEN"
+role = "co"
+seq = 5

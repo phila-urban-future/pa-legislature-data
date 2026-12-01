@@ -1,0 +1,53 @@
+bill_id = "hb391"
+chamber = "house"
+outcome = "died"
+palegis_id = "20170HB0391"
+prime_sponsor = "schemel"
+session_year = "2017"
+status = "Referred to EDUCATION, Feb. 7, 2017 [House]"
+title = "An Act amending the act of March 10, 1949 (P.L.30, No.14), known as the Public School Code of 1949, in school directors, further providing for persons not to be employed by or do business with district and exceptions."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2017/hb391"
+
+[[actions]]
+action = "Referred to"
+body = "EDUCATION"
+chamber = "house"
+date = "2017-02-07"
+full_action = "Referred to EDUCATION, Feb. 7, 2017 [House]"
+pn = "0394"
+seq = 1
+
+[[printers_numbers]]
+pn = "0394"
+seq = 1
+
+[[sponsors]]
+member_id = "schemel"
+palegis_name = "SCHEMEL"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "flynn_h113"
+palegis_name = "FLYNN"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "rader"
+palegis_name = "RADER"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "ward_h80"
+palegis_name = "WARD"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "zimmerman"
+palegis_name = "ZIMMERMAN"
+role = "co"
+seq = 4

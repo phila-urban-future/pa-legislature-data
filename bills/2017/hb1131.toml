@@ -1,0 +1,53 @@
+bill_id = "hb1131"
+chamber = "house"
+outcome = "died"
+palegis_id = "20170HB1131"
+prime_sponsor = "ryan"
+session_year = "2017"
+status = "Referred to LOCAL GOVERNMENT, May 23, 2017 [House]"
+title = "An Act amending Title 53 (Municipalities Generally) of the Pennsylvania Consolidated Statutes, in general provisions, further providing for definitions; in miscellaneous provisions, repealing provisions relating to qualified interest rate management agreements, further providing for financial reporting, providing for application of subchapter, for definitions, for qualified interest rate management agreements and providing for interest rate risk and interest cost management in first class cities and counties; and making editorial changes."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2017/hb1131"
+
+[[actions]]
+action = "Referred to"
+body = "LOCAL GOVERNMENT"
+chamber = "house"
+date = "2017-05-23"
+full_action = "Referred to LOCAL GOVERNMENT, May 23, 2017 [House]"
+pn = "1814"
+seq = 1
+
+[[printers_numbers]]
+pn = "1814"
+seq = 1
+
+[[sponsors]]
+member_id = "ryan"
+palegis_name = "RYAN"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "greiner"
+palegis_name = "GREINER"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "miller_brett"
+palegis_name = "B. MILLER"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "pickett"
+palegis_name = "PICKETT"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "solomon"
+palegis_name = "SOLOMON"
+role = "co"
+seq = 4

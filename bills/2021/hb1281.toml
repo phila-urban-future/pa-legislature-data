@@ -1,0 +1,137 @@
+bill_id = "hb1281"
+chamber = "house"
+outcome = "died"
+palegis_id = "20210HB1281"
+prime_sponsor = "delozier"
+session_year = "2021"
+status = "Referred to STATE GOVERNMENT, April 12, 2022 [Senate]"
+title = "An Act amending Title 62 (Procurement) of the Pennsylvania Consolidated Statutes, in contracts for public works, providing for specifications for contracts."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2021/hb1281"
+
+[[actions]]
+action = "Referred to"
+body = "STATE GOVERNMENT"
+chamber = "house"
+date = "2021-04-26"
+full_action = "Referred to STATE GOVERNMENT, April 26, 2021 [House]"
+pn = "1365"
+seq = 1
+
+[[actions]]
+action = "Reported as committed"
+body = "STATE GOVERNMENT"
+chamber = "house"
+date = "2022-02-09"
+full_action = "Reported as committed, Feb. 9, 2022 [House]"
+pn = "1365"
+seq = 2
+
+[[actions]]
+action = "First consideration"
+chamber = "house"
+date = "2022-02-09"
+full_action = "First consideration, Feb. 9, 2022 [House]"
+pn = "1365"
+seq = 3
+
+[[actions]]
+action = "Laid on the table"
+chamber = "house"
+date = "2022-02-09"
+full_action = "Laid on the table, Feb. 9, 2022 [House]"
+pn = "1365"
+seq = 4
+
+[[actions]]
+action = "Removed from table"
+chamber = "house"
+date = "2022-03-29"
+full_action = "Removed from table, March 29, 2022 [House]"
+pn = "1365"
+seq = 5
+
+[[actions]]
+action = "Second consideration, with amendments"
+chamber = "house"
+date = "2022-03-30"
+full_action = "Second consideration, with amendments, March 30, 2022 [House]"
+pn = "2908"
+seq = 6
+
+[[actions]]
+action = "Re-committed to"
+body = "APPROPRIATIONS"
+chamber = "house"
+date = "2022-03-30"
+full_action = "Re-committed to APPROPRIATIONS, March 30, 2022 [House]"
+pn = "2908"
+seq = 7
+
+[[actions]]
+action = "(Remarks see House Journal Page"
+chamber = "house"
+date = "2022-03-30"
+full_action = "(Remarks see House Journal Page 227-229), March 30, 2022 [House]"
+pn = "2908"
+seq = 8
+
+[[actions]]
+action = "Re-reported as committed"
+body = "APPROPRIATIONS"
+chamber = "house"
+date = "2022-04-11"
+full_action = "Re-reported as committed, April 11, 2022 [House]"
+pn = "2908"
+seq = 9
+
+[[actions]]
+action = "Third consideration and final passage"
+chamber = "house"
+date = "2022-04-11"
+full_action = "Third consideration and final passage, April 11, 2022 (200-0) [House]"
+pn = "2908"
+seq = 10
+tally = "200-0"
+
+[[actions]]
+action = "In the Senate"
+chamber = "senate"
+full_action = "In the Senate [Senate]"
+pn = "2908"
+seq = 11
+
+[[actions]]
+action = "Referred to"
+body = "STATE GOVERNMENT"
+chamber = "senate"
+date = "2022-04-12"
+full_action = "Referred to STATE GOVERNMENT, April 12, 2022 [Senate]"
+pn = "2908"
+seq = 12
+
+[[printers_numbers]]
+pn = "2908"
+seq = 1
+
+[[printers_numbers]]
+pn = "1365"
+seq = 2
+
+[[sponsors]]
+member_id = "delozier"
+palegis_name = "DELOZIER"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "james"
+palegis_name = "JAMES"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "keefer_h92"
+palegis_name = "KEEFER"
+role = "co"
+seq = 2

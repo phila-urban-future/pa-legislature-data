@@ -1,0 +1,36 @@
+bill_id = "sr117"
+chamber = "senate"
+outcome = "passed"
+palegis_id = "20150SR0117"
+prime_sponsor = "dinniman"
+session_year = "2015"
+status = "(Remarks see Senate Journal Page 452), May 6, 2015 [Senate]"
+title = 'A Resolution recognizing the week of May 3 through 9, 2015, as "National Teacher Appreciation Week" and May 5, 2015, as "National Teacher Appreciation Day" in Pennsylvania.'
+type = "Senate Resolution"
+url = "https://www.palegis.us/legislation/bills/2015/sr117"
+
+[[actions]]
+action = "Introduced and adopted"
+chamber = "senate"
+date = "2015-05-06"
+full_action = "Introduced and adopted, May 6, 2015 [Senate]"
+pn = "0867"
+seq = 1
+
+[[actions]]
+action = "(Remarks see Senate Journal Page"
+chamber = "senate"
+date = "2015-05-06"
+full_action = "(Remarks see Senate Journal Page 452), May 6, 2015 [Senate]"
+pn = "0867"
+seq = 2
+
+[[printers_numbers]]
+pn = "0867"
+seq = 1
+
+[[sponsors]]
+member_id = "dinniman"
+palegis_name = "DINNIMAN"
+role = "prime"
+seq = 0

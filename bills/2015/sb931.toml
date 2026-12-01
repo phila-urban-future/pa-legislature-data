@@ -1,0 +1,103 @@
+bill_id = "sb931"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20150SB0931"
+prime_sponsor = "rafferty"
+session_year = "2015"
+status = "Referred to URBAN AFFAIRS, Nov. 16, 2015 [House]"
+title = "An Act amending Title 26 (Eminent Domain) of the Pennsylvania Consolidated Statutes, in special damages for displacement, further providing for moving and related expenses of displaced persons, for replacement housing for homeowners and for replacement housing for tenants and others."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2015/sb931"
+
+[[actions]]
+action = "Referred to"
+body = "TRANSPORTATION"
+chamber = "senate"
+date = "2015-06-29"
+full_action = "Referred to TRANSPORTATION, June 29, 2015 [Senate]"
+pn = "1143"
+seq = 1
+
+[[actions]]
+action = "Reported as committed"
+body = "TRANSPORTATION"
+chamber = "senate"
+date = "2015-06-30"
+full_action = "Reported as committed, June 30, 2015 [Senate]"
+pn = "1143"
+seq = 2
+
+[[actions]]
+action = "First consideration"
+chamber = "senate"
+date = "2015-06-30"
+full_action = "First consideration, June 30, 2015 [Senate]"
+pn = "1143"
+seq = 3
+
+[[actions]]
+action = "Re-referred to"
+body = "APPROPRIATIONS"
+chamber = "senate"
+date = "2015-07-14"
+full_action = "Re-referred to APPROPRIATIONS, July 14, 2015 [Senate]"
+pn = "1143"
+seq = 4
+
+[[actions]]
+action = "Re-reported as committed"
+body = "APPROPRIATIONS"
+chamber = "senate"
+date = "2015-09-28"
+full_action = "Re-reported as committed, Sept. 28, 2015 [Senate]"
+pn = "1143"
+seq = 5
+
+[[actions]]
+action = "Second consideration"
+chamber = "senate"
+date = "2015-09-30"
+full_action = "Second consideration, Sept. 30, 2015 [Senate]"
+pn = "1143"
+seq = 6
+
+[[actions]]
+action = "Third consideration and final passage"
+chamber = "senate"
+date = "2015-10-19"
+full_action = "Third consideration and final passage, Oct. 19, 2015 (49-0) [Senate]"
+pn = "1143"
+seq = 7
+tally = "49-0"
+
+[[actions]]
+action = "In the House"
+chamber = "house"
+full_action = "In the House [House]"
+pn = "1143"
+seq = 8
+
+[[actions]]
+action = "Referred to"
+body = "URBAN AFFAIRS"
+chamber = "house"
+date = "2015-11-16"
+full_action = "Referred to URBAN AFFAIRS, Nov. 16, 2015 [House]"
+pn = "1143"
+seq = 9
+
+[[printers_numbers]]
+pn = "1143"
+seq = 1
+
+[[sponsors]]
+member_id = "rafferty"
+palegis_name = "RAFFERTY"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "wozniak"
+palegis_name = "WOZNIAK"
+role = "co"
+seq = 1

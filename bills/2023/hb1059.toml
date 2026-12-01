@@ -1,0 +1,102 @@
+bill_id = "hb1059"
+chamber = "house"
+outcome = "died"
+palegis_id = "20230HB1059"
+prime_sponsor = "delozier"
+session_year = "2023"
+status = "Laid on the table, April 16, 2024 [House]"
+title = "An Act amending Title 23 (Domestic Relations) of the Pennsylvania Consolidated Statutes, in child protective services, further providing for definitions."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2023/hb1059"
+
+[[actions]]
+action = "Referred to"
+body = "CHILDREN AND YOUTH"
+chamber = "house"
+date = "2023-04-28"
+full_action = "Referred to CHILDREN AND YOUTH, April 28, 2023 [House]"
+pn = "1073"
+seq = 1
+
+[[actions]]
+action = "Reported as committed"
+body = "CHILDREN AND YOUTH"
+chamber = "house"
+date = "2024-04-16"
+full_action = "Reported as committed, April 16, 2024 [House]"
+pn = "1073"
+seq = 2
+
+[[actions]]
+action = "First consideration"
+chamber = "house"
+date = "2024-04-16"
+full_action = "First consideration, April 16, 2024 [House]"
+pn = "1073"
+seq = 3
+
+[[actions]]
+action = "Laid on the table"
+chamber = "house"
+date = "2024-04-16"
+full_action = "Laid on the table, April 16, 2024 [House]"
+pn = "1073"
+seq = 4
+
+[[printers_numbers]]
+pn = "1073"
+seq = 1
+
+[[sponsors]]
+member_id = "delozier"
+palegis_name = "DELOZIER"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "gillen"
+palegis_name = "GILLEN"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "james"
+palegis_name = "JAMES"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "leadbeter"
+palegis_name = "LEADBETER"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "marcell"
+palegis_name = "MARCELL"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "nelson_napoleon"
+palegis_name = "N. NELSON"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "rowe"
+palegis_name = "ROWE"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "kutz"
+palegis_name = "KUTZ"
+role = "co"
+seq = 7
+
+[[sponsors]]
+member_id = "khan"
+palegis_name = "KHAN"
+role = "co"
+seq = 8

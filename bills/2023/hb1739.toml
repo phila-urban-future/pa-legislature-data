@@ -1,0 +1,35 @@
+bill_id = "hb1739"
+chamber = "house"
+outcome = "died"
+palegis_id = "20230HB1739"
+prime_sponsor = "rader"
+session_year = "2023"
+status = "Referred to LOCAL GOVERNMENT, Oct. 3, 2023 [House]"
+title = "An Act amending the act of June 24, 1931 (P.L.1206, No.331), known as The First Class Township Code, in finance and taxation, further providing for tax levies."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2023/hb1739"
+
+[[actions]]
+action = "Referred to"
+body = "LOCAL GOVERNMENT"
+chamber = "house"
+date = "2023-10-03"
+full_action = "Referred to LOCAL GOVERNMENT, Oct. 3, 2023 [House]"
+pn = "2097"
+seq = 1
+
+[[printers_numbers]]
+pn = "2097"
+seq = 1
+
+[[sponsors]]
+member_id = "rader"
+palegis_name = "RADER"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "flood"
+palegis_name = "FLOOD"
+role = "co"
+seq = 1

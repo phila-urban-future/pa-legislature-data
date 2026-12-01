@@ -1,0 +1,38 @@
+bill_id = "hb1823"
+chamber = "house"
+cosponsorship_memo_title = "Local share grant approval process"
+cosponsorship_memo_url = "https://www.palegis.us/house/co-sponsorship/memo?memoID=47263&document=HB1823"
+outcome = "pending"
+palegis_id = "20250HB1823"
+prime_sponsor = "cook"
+session_year = "2025"
+status = "Referred to GAMING OVERSIGHT"
+title = "An Act amending Title 4 (Amusements) of the Pennsylvania Consolidated Statutes, in revenues, further providing for establishment of State Gaming Fund and net slot machine revenue distribution."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2025/hb1823"
+
+[[actions]]
+action = "Referred to"
+body = "GAMING OVERSIGHT"
+chamber = "house"
+date = "2025-08-28"
+full_action = "Referred to GAMING OVERSIGHT, Aug. 28, 2025"
+pn = "2245"
+seq = 1
+
+[[printers_numbers]]
+pdf_url = "https://www.palegis.us/legislation/bills/text/PDF/2025/0/HB1823/PN2245"
+pn = "2245"
+seq = 1
+
+[[sponsors]]
+member_id = "cook"
+palegis_name = "COOK"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "james"
+palegis_name = "JAMES"
+role = "co"
+seq = 1

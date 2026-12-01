@@ -1,0 +1,47 @@
+bill_id = "sb1277"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20170SB1277"
+prime_sponsor = "greenleaf"
+session_year = "2017"
+status = "Referred to EDUCATION, Oct. 25, 2018 [Senate]"
+title = "An Act amending Title 61 (Prisons and Parole) of the Pennsylvania Consolidated Statutes, providing for Second Chance PHEAA Pilot Program; in Pennsylvania Board of Probation and Parole, providing for Post-Prison Education Program Demonstration Project; and establishing the Post-Prison Education Program Demonstration Project Fund."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2017/sb1277"
+
+[[actions]]
+action = "Referred to"
+body = "EDUCATION"
+chamber = "senate"
+date = "2018-10-25"
+full_action = "Referred to EDUCATION, Oct. 25, 2018 [Senate]"
+pn = "2135"
+seq = 1
+
+[[printers_numbers]]
+pn = "2135"
+seq = 1
+
+[[sponsors]]
+member_id = "greenleaf"
+palegis_name = "GREENLEAF"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "mensch"
+palegis_name = "MENSCH"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "schwank"
+palegis_name = "SCHWANK"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "brewster"
+palegis_name = "BREWSTER"
+role = "co"
+seq = 3

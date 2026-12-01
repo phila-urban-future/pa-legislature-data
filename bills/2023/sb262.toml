@@ -1,0 +1,350 @@
+act_number = 5
+bill_id = "sb262"
+chamber = "senate"
+outcome = "passed"
+palegis_id = "20230SB0262"
+prime_sponsor = "schwank"
+session_year = "2023"
+status = "Act No. 5 of 2023"
+title = "An Act amending the act of May 9, 2018 (P.L.118, No.24), known as the Maternal Mortality Review Act, further providing for maternal mortality review committee and for purpose and duties of committee."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2023/sb262"
+
+[[actions]]
+action = "Referred to"
+body = "HEALTH AND HUMAN SERVICES"
+chamber = "senate"
+date = "2023-01-31"
+full_action = "Referred to HEALTH AND HUMAN SERVICES, Jan. 31, 2023 [Senate]"
+pn = "0225"
+seq = 1
+
+[[actions]]
+action = "Reported as committed"
+body = "HEALTH AND HUMAN SERVICES"
+chamber = "senate"
+date = "2023-05-02"
+full_action = "Reported as committed, May 2, 2023 [Senate]"
+pn = "0225"
+seq = 2
+
+[[actions]]
+action = "First consideration"
+chamber = "senate"
+date = "2023-05-02"
+full_action = "First consideration, May 2, 2023 [Senate]"
+pn = "0225"
+seq = 3
+
+[[actions]]
+action = "Second consideration"
+chamber = "senate"
+date = "2023-05-03"
+full_action = "Second consideration, May 3, 2023 [Senate]"
+pn = "0225"
+seq = 4
+
+[[actions]]
+action = "Re-referred to"
+body = "APPROPRIATIONS"
+chamber = "senate"
+date = "2023-05-03"
+full_action = "Re-referred to APPROPRIATIONS, May 3, 2023 [Senate]"
+pn = "0225"
+seq = 5
+
+[[actions]]
+action = "Re-reported as committed"
+body = "APPROPRIATIONS"
+chamber = "senate"
+date = "2023-05-09"
+full_action = "Re-reported as committed, May 9, 2023 [Senate]"
+pn = "0225"
+seq = 6
+
+[[actions]]
+action = "Amended on third consideration"
+chamber = "senate"
+date = "2023-06-05"
+full_action = "Amended on third consideration, June 5, 2023 [Senate]"
+pn = "0833"
+seq = 7
+
+[[actions]]
+action = "(Remarks see Senate Journal Page"
+chamber = "senate"
+date = "2023-06-05"
+full_action = "(Remarks see Senate Journal Page 478-479), June 5, 2023 [Senate]"
+pn = "0833"
+seq = 8
+
+[[actions]]
+action = "Third consideration and final passage"
+chamber = "senate"
+date = "2023-06-06"
+full_action = "Third consideration and final passage, June 6, 2023 (50-0) [Senate]"
+pn = "0833"
+seq = 9
+tally = "50-0"
+
+[[actions]]
+action = "(Remarks see Senate Journal Page"
+chamber = "senate"
+date = "2023-06-06"
+full_action = "(Remarks see Senate Journal Page 495), June 6, 2023 [Senate]"
+pn = "0833"
+seq = 10
+
+[[actions]]
+action = "In the House"
+chamber = "house"
+full_action = "In the House [House]"
+pn = "0833"
+seq = 11
+
+[[actions]]
+action = "Referred to"
+body = "HEALTH"
+chamber = "house"
+date = "2023-06-07"
+full_action = "Referred to HEALTH, June 7, 2023 [House]"
+pn = "0833"
+seq = 12
+
+[[actions]]
+action = "Reported as committed"
+body = "HEALTH"
+chamber = "house"
+date = "2023-06-14"
+full_action = "Reported as committed, June 14, 2023 [House]"
+pn = "0833"
+seq = 13
+
+[[actions]]
+action = "First consideration"
+chamber = "house"
+date = "2023-06-14"
+full_action = "First consideration, June 14, 2023 [House]"
+pn = "0833"
+seq = 14
+
+[[actions]]
+action = "Laid on the table"
+chamber = "house"
+date = "2023-06-14"
+full_action = "Laid on the table, June 14, 2023 [House]"
+pn = "0833"
+seq = 15
+
+[[actions]]
+action = "Removed from table"
+chamber = "house"
+date = "2023-06-20"
+full_action = "Removed from table, June 20, 2023 [House]"
+pn = "0833"
+seq = 16
+
+[[actions]]
+action = "Second consideration"
+chamber = "house"
+date = "2023-06-21"
+full_action = "Second consideration, June 21, 2023 [House]"
+pn = "0833"
+seq = 17
+
+[[actions]]
+action = "Re-referred to"
+body = "APPROPRIATIONS"
+chamber = "house"
+date = "2023-06-21"
+full_action = "Re-referred to APPROPRIATIONS, June 21, 2023 [House]"
+pn = "0833"
+seq = 18
+
+[[actions]]
+action = "Re-reported as committed"
+body = "APPROPRIATIONS"
+chamber = "house"
+date = "2023-06-22"
+full_action = "Re-reported as committed, June 22, 2023 [House]"
+pn = "0833"
+seq = 19
+
+[[actions]]
+action = "Third consideration and final passage"
+chamber = "house"
+date = "2023-06-22"
+full_action = "Third consideration and final passage, June 22, 2023 (202-0) [House]"
+pn = "0833"
+seq = 20
+tally = "202-0"
+
+[[actions]]
+action = "(Remarks see House Journal Page"
+chamber = "house"
+date = "2023-06-22"
+full_action = "(Remarks see House Journal Page 820-823), June 22, 2023 [House]"
+pn = "0833"
+seq = 21
+
+[[actions]]
+action = "Signed in Senate"
+chamber = "senate"
+date = "2023-06-26"
+full_action = "Signed in Senate, June 26, 2023 [Senate]"
+pn = "0833"
+seq = 22
+
+[[actions]]
+action = "Signed in House"
+chamber = "house"
+date = "2023-06-27"
+full_action = "Signed in House, June 27, 2023 [House]"
+pn = "0833"
+seq = 23
+
+[[actions]]
+action = "Presented to the Governor"
+chamber = "governor"
+date = "2023-06-28"
+full_action = "Presented to the Governor, June 28, 2023"
+pn = "0833"
+seq = 24
+
+[[actions]]
+action = "Approved by the Governor"
+chamber = "governor"
+date = "2023-07-05"
+full_action = "Approved by the Governor, July 5, 2023"
+pn = "0833"
+seq = 25
+
+[[actions]]
+action = "Act No."
+chamber = "governor"
+date = "2023-07-05"
+full_action = "Act No. 5 of 2023, July 5, 2023"
+pn = "0833"
+seq = 26
+
+[[printers_numbers]]
+pn = "0833"
+seq = 1
+
+[[printers_numbers]]
+pn = "0225"
+seq = 2
+
+[[sponsors]]
+member_id = "schwank"
+palegis_name = "SCHWANK"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "haywood"
+palegis_name = "HAYWOOD"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "collett"
+palegis_name = "COLLETT"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "dillon"
+palegis_name = "DILLON"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "fontana"
+palegis_name = "FONTANA"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "flynn"
+palegis_name = "FLYNN"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "hughes"
+palegis_name = "HUGHES"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "boscola"
+palegis_name = "BOSCOLA"
+role = "co"
+seq = 7
+
+[[sponsors]]
+member_id = "tartaglione"
+palegis_name = "TARTAGLIONE"
+role = "co"
+seq = 8
+
+[[sponsors]]
+member_id = "cappelletti"
+palegis_name = "CAPPELLETTI"
+role = "co"
+seq = 9
+
+[[sponsors]]
+member_id = "santarsiero"
+palegis_name = "SANTARSIERO"
+role = "co"
+seq = 10
+
+[[sponsors]]
+member_id = "comitta"
+palegis_name = "COMITTA"
+role = "co"
+seq = 11
+
+[[sponsors]]
+member_id = "costa"
+palegis_name = "COSTA"
+role = "co"
+seq = 12
+
+[[sponsors]]
+member_id = "williams_lindsey"
+palegis_name = "L. WILLIAMS"
+role = "co"
+seq = 13
+
+[[sponsors]]
+member_id = "kearney"
+palegis_name = "KEARNEY"
+role = "co"
+seq = 14
+
+[[sponsors]]
+member_id = "saval"
+palegis_name = "SAVAL"
+role = "co"
+seq = 15
+
+[[sponsors]]
+member_id = "muth"
+palegis_name = "MUTH"
+role = "co"
+seq = 16
+
+[[sponsors]]
+member_id = "street"
+palegis_name = "STREET"
+role = "co"
+seq = 17
+
+[[sponsors]]
+member_id = "kane"
+palegis_name = "KANE"
+role = "co"
+seq = 18

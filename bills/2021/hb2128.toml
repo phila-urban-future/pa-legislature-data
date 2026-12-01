@@ -1,0 +1,65 @@
+bill_id = "hb2128"
+chamber = "house"
+outcome = "died"
+palegis_id = "20210HB2128"
+prime_sponsor = "howard"
+session_year = "2021"
+status = "Referred to LABOR AND INDUSTRY, Dec. 2, 2021 [House]"
+title = "An Act amending the act of November 10, 1999 (P.L.491, No.45), known as the Pennsylvania Construction Code Act, providing for building permits and endangered and threatened species; and making an appropriation."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2021/hb2128"
+
+[[actions]]
+action = "Referred to"
+body = "LABOR AND INDUSTRY"
+chamber = "house"
+date = "2021-12-02"
+full_action = "Referred to LABOR AND INDUSTRY, Dec. 2, 2021 [House]"
+pn = "2466"
+seq = 1
+
+[[printers_numbers]]
+pn = "2466"
+seq = 1
+
+[[sponsors]]
+member_id = "howard"
+palegis_name = "HOWARD"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "nelson_napoleon"
+palegis_name = "N. NELSON"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "hill_evans"
+palegis_name = "HILL-EVANS"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "sanchez"
+palegis_name = "SANCHEZ"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "ciresi"
+palegis_name = "CIRESI"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "sims"
+palegis_name = "SIMS"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "herrin"
+palegis_name = "HERRIN"
+role = "co"
+seq = 6

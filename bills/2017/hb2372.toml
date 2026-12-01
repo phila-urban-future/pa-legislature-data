@@ -1,0 +1,17 @@
+actions = []
+bill_id = "hb2372"
+chamber = "house"
+outcome = "died"
+palegis_id = "20170HB2372"
+prime_sponsor = "davis"
+printers_numbers = []
+session_year = "2017"
+title = 'An Act amending the act of March 4, 1970 (P.L.128, No.49), entitled "An act granting to the Governor of the Commonwealth the sole authority for regulating the display of the flag of the United States from any public ground or building and from any ground or building of certain other institutions," further providing for the display of the official POW/MIA flag.'
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2017/hb2372"
+
+[[sponsors]]
+member_id = "davis"
+palegis_name = "DAVIS"
+role = "prime"
+seq = 0

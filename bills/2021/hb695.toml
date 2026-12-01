@@ -1,0 +1,41 @@
+bill_id = "hb695"
+chamber = "house"
+outcome = "died"
+palegis_id = "20210HB0695"
+prime_sponsor = "thomas_h178"
+session_year = "2021"
+status = "Referred to INSURANCE, Feb. 26, 2021 [House]"
+title = "An Act providing for short-term limited duration insurance policies, regulations, for fines and penalties and for repeals."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2021/hb695"
+
+[[actions]]
+action = "Referred to"
+body = "INSURANCE"
+chamber = "house"
+date = "2021-02-26"
+full_action = "Referred to INSURANCE, Feb. 26, 2021 [House]"
+pn = "0652"
+seq = 1
+
+[[printers_numbers]]
+pn = "0652"
+seq = 1
+
+[[sponsors]]
+member_id = "thomas_h178"
+palegis_name = "THOMAS"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "zimmerman"
+palegis_name = "ZIMMERMAN"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "boyle"
+palegis_name = "BOYLE"
+role = "co"
+seq = 2

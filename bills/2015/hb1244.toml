@@ -1,0 +1,77 @@
+bill_id = "hb1244"
+chamber = "house"
+outcome = "died"
+palegis_id = "20150HB1244"
+prime_sponsor = "kinsey"
+session_year = "2015"
+status = "Referred to JUDICIARY, May 28, 2015 [House]"
+title = "An Act amending Title 18 (Crimes and Offenses) of the Pennsylvania Consolidated Statutes, in forgery and fraudulent practices, providing for academic fraud."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2015/hb1244"
+
+[[actions]]
+action = "Referred to"
+body = "JUDICIARY"
+chamber = "house"
+date = "2015-05-28"
+full_action = "Referred to JUDICIARY, May 28, 2015 [House]"
+pn = "1638"
+seq = 1
+
+[[printers_numbers]]
+pn = "1638"
+seq = 1
+
+[[sponsors]]
+member_id = "kinsey"
+palegis_name = "KINSEY"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "english"
+palegis_name = "ENGLISH"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "millard"
+palegis_name = "MILLARD"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "rozzi"
+palegis_name = "ROZZI"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "brown_h190"
+palegis_name = "V. BROWN"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "godshall"
+palegis_name = "GODSHALL"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "mcneill"
+palegis_name = "McNEILL"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "murt"
+palegis_name = "MURT"
+role = "co"
+seq = 7
+
+[[sponsors]]
+member_id = "donatucci"
+palegis_name = "DONATUCCI"
+role = "co"
+seq = 8

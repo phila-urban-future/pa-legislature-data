@@ -1,0 +1,71 @@
+bill_id = "hb2006"
+chamber = "house"
+outcome = "died"
+palegis_id = "20230HB2006"
+prime_sponsor = "green"
+session_year = "2023"
+status = "Referred to EDUCATION, Feb. 1, 2024 [House]"
+title = "An Act amending the act of March 10, 1949 (P.L.30, No.14), known as the Public School Code of 1949, in terms and courses of study, providing for mindfulness techniques."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2023/hb2006"
+
+[[actions]]
+action = "Referred to"
+body = "EDUCATION"
+chamber = "house"
+date = "2024-02-01"
+full_action = "Referred to EDUCATION, Feb. 1, 2024 [House]"
+pn = "2561"
+seq = 1
+
+[[printers_numbers]]
+pn = "2561"
+seq = 1
+
+[[sponsors]]
+member_id = "green"
+palegis_name = "GREEN"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "kinsey"
+palegis_name = "KINSEY"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "miller_dan"
+palegis_name = "D. MILLER"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "hohenstein"
+palegis_name = "HOHENSTEIN"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "hill_evans"
+palegis_name = "HILL-EVANS"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "sanchez"
+palegis_name = "SANCHEZ"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "otten"
+palegis_name = "OTTEN"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "daley"
+palegis_name = "DALEY"
+role = "co"
+seq = 7

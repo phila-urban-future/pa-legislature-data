@@ -1,0 +1,95 @@
+bill_id = "hb312"
+chamber = "house"
+outcome = "died"
+palegis_id = "20230HB0312"
+prime_sponsor = "diamond"
+session_year = "2023"
+status = "Referred to STATE GOVERNMENT, March 10, 2023 [House]"
+title = 'An Act amending the act of April 13, 1887 (P.L.21, No.18), entitled "An act for the establishment of a uniform standard of time throughout the Commonwealth," prohibiting the use of daylight saving time.'
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2023/hb312"
+
+[[actions]]
+action = "Referred to"
+body = "STATE GOVERNMENT"
+chamber = "house"
+date = "2023-03-10"
+full_action = "Referred to STATE GOVERNMENT, March 10, 2023 [House]"
+pn = "0267"
+seq = 1
+
+[[printers_numbers]]
+pn = "0267"
+seq = 1
+
+[[sponsors]]
+member_id = "diamond"
+palegis_name = "DIAMOND"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "stambaugh"
+palegis_name = "STAMBAUGH"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "james"
+palegis_name = "JAMES"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "mihalek"
+palegis_name = "MIHALEK"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "struzzi"
+palegis_name = "STRUZZI"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "ecker"
+palegis_name = "ECKER"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "kuzma"
+palegis_name = "KUZMA"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "rowe"
+palegis_name = "ROWE"
+role = "co"
+seq = 7
+
+[[sponsors]]
+member_id = "watro"
+palegis_name = "WATRO"
+role = "co"
+seq = 8
+
+[[sponsors]]
+member_id = "jones_tom"
+palegis_name = "T. JONES"
+role = "co"
+seq = 9
+
+[[sponsors]]
+member_id = "kauffman"
+palegis_name = "KAUFFMAN"
+role = "co"
+seq = 10
+
+[[sponsors]]
+member_id = "pielli"
+palegis_name = "PIELLI"
+role = "co"
+seq = 11

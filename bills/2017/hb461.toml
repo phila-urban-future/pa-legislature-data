@@ -1,0 +1,41 @@
+bill_id = "hb461"
+chamber = "house"
+outcome = "died"
+palegis_id = "20170HB0461"
+prime_sponsor = "deluca"
+session_year = "2017"
+status = "Referred to TRANSPORTATION, Feb. 13, 2017 [House]"
+title = "An Act amending Title 75 (Vehicles) of the Pennsylvania Consolidated Statutes, in rules of the road in general, further providing for prohibiting text-based communications."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2017/hb461"
+
+[[actions]]
+action = "Referred to"
+body = "TRANSPORTATION"
+chamber = "house"
+date = "2017-02-13"
+full_action = "Referred to TRANSPORTATION, Feb. 13, 2017 [House]"
+pn = "0482"
+seq = 1
+
+[[printers_numbers]]
+pn = "0482"
+seq = 1
+
+[[sponsors]]
+member_id = "deluca"
+palegis_name = "DeLUCA"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "samuelson"
+palegis_name = "SAMUELSON"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "schlossberg"
+palegis_name = "SCHLOSSBERG"
+role = "co"
+seq = 2

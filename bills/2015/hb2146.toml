@@ -1,0 +1,29 @@
+bill_id = "hb2146"
+chamber = "house"
+outcome = "died"
+palegis_id = "20150HB2146"
+prime_sponsor = "christiana"
+session_year = "2015"
+status = "Referred to FINANCE, June 9, 2016 [House]"
+title = "A Joint Resolution proposing an amendment to the Constitution of the Commonwealth of Pennsylvania, prohibiting the taxation of real property."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2015/hb2146"
+
+[[actions]]
+action = "Referred to"
+body = "FINANCE"
+chamber = "house"
+date = "2016-06-09"
+full_action = "Referred to FINANCE, June 9, 2016 [House]"
+pn = "3490"
+seq = 1
+
+[[printers_numbers]]
+pn = "3490"
+seq = 1
+
+[[sponsors]]
+member_id = "christiana"
+palegis_name = "CHRISTIANA"
+role = "prime"
+seq = 0

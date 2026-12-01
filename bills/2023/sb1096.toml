@@ -1,0 +1,65 @@
+bill_id = "sb1096"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20230SB1096"
+prime_sponsor = "robinson"
+session_year = "2023"
+status = "Referred to JUDICIARY, March 11, 2024 [Senate]"
+title = "An Act amending Title 42 (Judiciary and Judicial Procedure) of the Pennsylvania Consolidated Statutes, in bonds and recognizances, providing for bail of persons posing threat to public safety."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2023/sb1096"
+
+[[actions]]
+action = "Referred to"
+body = "JUDICIARY"
+chamber = "senate"
+date = "2024-03-11"
+full_action = "Referred to JUDICIARY, March 11, 2024 [Senate]"
+pn = "1413"
+seq = 1
+
+[[printers_numbers]]
+pn = "1413"
+seq = 1
+
+[[sponsors]]
+member_id = "robinson"
+palegis_name = "ROBINSON"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "langerholc"
+palegis_name = "LANGERHOLC"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "pennycuick"
+palegis_name = "PENNYCUICK"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "farry"
+palegis_name = "FARRY"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "brewster"
+palegis_name = "BREWSTER"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "dush"
+palegis_name = "DUSH"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "mastriano"
+palegis_name = "MASTRIANO"
+role = "co"
+seq = 6

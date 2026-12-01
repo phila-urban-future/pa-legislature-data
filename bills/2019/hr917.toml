@@ -1,0 +1,153 @@
+bill_id = "hr917"
+chamber = "house"
+outcome = "passed"
+palegis_id = "20190HR0917"
+prime_sponsor = "hickernell"
+session_year = "2019"
+status = "Adopted, Nov. 18, 2020 (202-0) [House]"
+title = 'A Resolution designating the month of July 2020 as "MECP2 Duplication Syndrome Awareness Month" in Pennsylvania.'
+type = "House Resolution"
+url = "https://www.palegis.us/legislation/bills/2019/hr917"
+
+[[actions]]
+action = "Referred to"
+body = "HEALTH"
+chamber = "house"
+date = "2020-06-23"
+full_action = "Referred to HEALTH, June 23, 2020 [House]"
+pn = "4001"
+seq = 1
+
+[[actions]]
+action = "Reported as committed"
+body = "HEALTH"
+chamber = "house"
+date = "2020-09-02"
+full_action = "Reported as committed, Sept. 2, 2020 [House]"
+pn = "4001"
+seq = 2
+
+[[actions]]
+action = "Laid on the table"
+chamber = "house"
+date = "2020-11-16"
+full_action = "Laid on the table, Nov. 16, 2020 [House]"
+pn = "4001"
+seq = 3
+
+[[actions]]
+action = "Removed from table"
+chamber = "house"
+date = "2020-11-16"
+full_action = "Removed from table, Nov. 16, 2020 [House]"
+pn = "4001"
+seq = 4
+
+[[actions]]
+action = "Adopted"
+chamber = "house"
+date = "2020-11-18"
+full_action = "Adopted, Nov. 18, 2020 (202-0) [House]"
+pn = "4001"
+seq = 5
+tally = "202-0"
+
+[[printers_numbers]]
+pn = "4001"
+seq = 1
+
+[[sponsors]]
+member_id = "hickernell"
+palegis_name = "HICKERNELL"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "emrick"
+palegis_name = "EMRICK"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "jones_mike"
+palegis_name = "JONES"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "kortz"
+palegis_name = "KORTZ"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "longietti"
+palegis_name = "LONGIETTI"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "mentzer"
+palegis_name = "MENTZER"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "millard"
+palegis_name = "MILLARD"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "murt"
+palegis_name = "MURT"
+role = "co"
+seq = 7
+
+[[sponsors]]
+member_id = "neilson"
+palegis_name = "NEILSON"
+role = "co"
+seq = 8
+
+[[sponsors]]
+member_id = "readshaw"
+palegis_name = "READSHAW"
+role = "co"
+seq = 9
+
+[[sponsors]]
+member_id = "rozzi"
+palegis_name = "ROZZI"
+role = "co"
+seq = 10
+
+[[sponsors]]
+member_id = "ryan"
+palegis_name = "RYAN"
+role = "co"
+seq = 11
+
+[[sponsors]]
+member_id = "saylor"
+palegis_name = "SAYLOR"
+role = "co"
+seq = 12
+
+[[sponsors]]
+member_id = "sonney"
+palegis_name = "SONNEY"
+role = "co"
+seq = 13
+
+[[sponsors]]
+member_id = "tomlinson"
+palegis_name = "TOMLINSON"
+role = "co"
+seq = 14
+
+[[sponsors]]
+member_id = "zimmerman"
+palegis_name = "ZIMMERMAN"
+role = "co"
+seq = 15

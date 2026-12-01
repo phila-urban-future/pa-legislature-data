@@ -1,0 +1,50 @@
+bill_id = "hb380"
+chamber = "house"
+cosponsorship_memo_title = "Cleaning up eligibility for special occasion permits in the liquor code"
+cosponsorship_memo_url = "https://www.palegis.us/house/co-sponsorship/memo?memoID=44134&document=HB380"
+outcome = "pending"
+palegis_id = "20250HB0380"
+prime_sponsor = "major"
+session_year = "2025"
+status = "Referred to LIQUOR CONTROL"
+title = "An Act amending the act of April 12, 1951 (P.L.90, No.21), known as the Liquor Code, in preliminary provisions, further providing for definitions."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2025/hb380"
+
+[[actions]]
+action = "Referred to"
+body = "LIQUOR CONTROL"
+chamber = "house"
+date = "2025-01-28"
+full_action = "Referred to LIQUOR CONTROL, Jan. 28, 2025"
+pn = "0345"
+seq = 1
+
+[[printers_numbers]]
+pdf_url = "https://www.palegis.us/legislation/bills/text/PDF/2025/0/HB0380/PN0345"
+pn = "0345"
+seq = 1
+
+[[sponsors]]
+member_id = "major"
+palegis_name = "MAJOR"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "pickett"
+palegis_name = "PICKETT"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "smith"
+palegis_name = "SMITH"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "barger"
+palegis_name = "BARGER"
+role = "co"
+seq = 3

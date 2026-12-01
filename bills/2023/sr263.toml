@@ -1,0 +1,68 @@
+bill_id = "sr263"
+chamber = "senate"
+outcome = "passed"
+palegis_id = "20230SR0263"
+prime_sponsor = "mastriano"
+session_year = "2023"
+status = "Transmitted as directed, April 16, 2024 [Senate]"
+title = "A Resolution urging the Chief of the National Guard Bureau to select Pennsylvania as the new State partner with the Kingdom of Sweden under the State Partnership Program."
+type = "Senate Resolution"
+url = "https://www.palegis.us/legislation/bills/2023/sr263"
+
+[[actions]]
+action = "Referred to"
+body = "VETERANS AFFAIRS AND EMERGENCY PREPAREDNESS"
+chamber = "senate"
+date = "2024-04-05"
+full_action = "Referred to VETERANS AFFAIRS AND EMERGENCY PREPAREDNESS, April 5, 2024 [Senate]"
+pn = "1488"
+seq = 1
+
+[[actions]]
+action = "Reported as committed"
+body = "VETERANS AFFAIRS AND EMERGENCY PREPAREDNESS"
+chamber = "senate"
+date = "2024-04-09"
+full_action = "Reported as committed, April 9, 2024 [Senate]"
+pn = "1488"
+seq = 2
+
+[[actions]]
+action = "Adopted"
+chamber = "senate"
+date = "2024-04-10"
+full_action = "Adopted, April 10, 2024 [Senate]"
+pn = "1488"
+seq = 3
+
+[[actions]]
+action = "(Remarks see Senate Journal Page"
+chamber = "senate"
+date = "2024-04-10"
+full_action = "(Remarks see Senate Journal Page 203-204), April 10, 2024 [Senate]"
+pn = "1488"
+seq = 4
+
+[[actions]]
+action = "Transmitted as directed"
+chamber = "senate"
+date = "2024-04-16"
+full_action = "Transmitted as directed, April 16, 2024 [Senate]"
+pn = "1488"
+seq = 5
+
+[[printers_numbers]]
+pn = "1488"
+seq = 1
+
+[[sponsors]]
+member_id = "mastriano"
+palegis_name = "MASTRIANO"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "argall"
+palegis_name = "ARGALL"
+role = "co"
+seq = 1

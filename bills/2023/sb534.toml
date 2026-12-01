@@ -1,0 +1,29 @@
+bill_id = "sb534"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20230SB0534"
+prime_sponsor = "coleman"
+session_year = "2023"
+status = "Referred to FINANCE, March 20, 2023 [Senate]"
+title = "An Act amending the act of April 9, 1929 (P.L.343, No.176), known as The Fiscal Code, in bonus and tax reports and returns and reports and records relating to tax collections, further providing for confidential information."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2023/sb534"
+
+[[actions]]
+action = "Referred to"
+body = "FINANCE"
+chamber = "senate"
+date = "2023-03-20"
+full_action = "Referred to FINANCE, March 20, 2023 [Senate]"
+pn = "0514"
+seq = 1
+
+[[printers_numbers]]
+pn = "0514"
+seq = 1
+
+[[sponsors]]
+member_id = "coleman"
+palegis_name = "COLEMAN"
+role = "prime"
+seq = 0

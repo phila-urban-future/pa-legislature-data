@@ -1,0 +1,105 @@
+bill_id = "hr188"
+chamber = "house"
+outcome = "passed"
+palegis_id = "20210HR0188"
+prime_sponsor = "hennessey"
+session_year = "2021"
+status = "Signed in Senate, March 30, 2022 [Senate]"
+title = "A Concurrent Resolution extending in whole the disaster emergency declared on January 28, 2022, and extended in whole by the General Assembly until March 31, 2022, in response to the Forbes Avenue/Fern Hollow Bridge Collapse."
+type = "House Resolution"
+url = "https://www.palegis.us/legislation/bills/2021/hr188"
+
+[[actions]]
+action = "Referred to"
+body = "VETERANS AFFAIRS AND EMERGENCY PREPAREDNESS"
+chamber = "house"
+date = "2022-03-24"
+full_action = "Referred to VETERANS AFFAIRS AND EMERGENCY PREPAREDNESS, March 24, 2022 [House]"
+pn = "2878"
+seq = 1
+
+[[actions]]
+action = "Reported as committed"
+body = "VETERANS AFFAIRS AND EMERGENCY PREPAREDNESS"
+chamber = "house"
+date = "2022-03-29"
+full_action = "Reported as committed, March 29, 2022 [House]"
+pn = "2878"
+seq = 2
+
+[[actions]]
+action = "Adopted"
+chamber = "house"
+date = "2022-03-30"
+full_action = "Adopted, March 30, 2022 (174-24) [House]"
+pn = "2878"
+seq = 3
+tally = "174-24"
+
+[[actions]]
+action = "(Remarks see House Journal Page"
+chamber = "house"
+date = "2022-03-30"
+full_action = "(Remarks see House Journal Page 219-220), March 30, 2022 [House]"
+pn = "2878"
+seq = 4
+
+[[actions]]
+action = "In the Senate"
+chamber = "senate"
+full_action = "In the Senate [Senate]"
+pn = "2878"
+seq = 5
+
+[[actions]]
+action = "Referred to"
+body = "VETERANS AFFAIRS AND EMERGENCY PREPAREDNESS"
+chamber = "senate"
+date = "2022-03-30"
+full_action = "Referred to VETERANS AFFAIRS AND EMERGENCY PREPAREDNESS, March 30, 2022 [Senate]"
+pn = "2878"
+seq = 6
+
+[[actions]]
+action = "Reported as committed"
+body = "VETERANS AFFAIRS AND EMERGENCY PREPAREDNESS"
+chamber = "senate"
+date = "2022-03-30"
+full_action = "Reported as committed, March 30, 2022 [Senate]"
+pn = "2878"
+seq = 7
+
+[[actions]]
+action = "Adopted"
+chamber = "senate"
+date = "2022-03-30"
+full_action = "Adopted, March 30, 2022 (48-0) [Senate]"
+pn = "2878"
+seq = 8
+tally = "48-0"
+
+[[actions]]
+action = "Signed in House"
+chamber = "house"
+date = "2022-03-30"
+full_action = "Signed in House, March 30, 2022 [House]"
+pn = "2878"
+seq = 9
+
+[[actions]]
+action = "Signed in Senate"
+chamber = "senate"
+date = "2022-03-30"
+full_action = "Signed in Senate, March 30, 2022 [Senate]"
+pn = "2878"
+seq = 10
+
+[[printers_numbers]]
+pn = "2878"
+seq = 1
+
+[[sponsors]]
+member_id = "hennessey"
+palegis_name = "HENNESSEY"
+role = "prime"
+seq = 0

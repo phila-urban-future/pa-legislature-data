@@ -1,0 +1,65 @@
+bill_id = "hb69"
+chamber = "house"
+outcome = "died"
+palegis_id = "20170HB0069"
+prime_sponsor = "burns"
+session_year = "2017"
+status = "Referred to LIQUOR CONTROL, Jan. 23, 2017 [House]"
+title = "An Act amending the act of April 12, 1951 (P.L.90, No.21), known as the Liquor Code, in Pennsylvania Liquor Control Board, further providing for general powers of board."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2017/hb69"
+
+[[actions]]
+action = "Referred to"
+body = "LIQUOR CONTROL"
+chamber = "house"
+date = "2017-01-23"
+full_action = "Referred to LIQUOR CONTROL, Jan. 23, 2017 [House]"
+pn = "0064"
+seq = 1
+
+[[printers_numbers]]
+pn = "0064"
+seq = 1
+
+[[sponsors]]
+member_id = "burns"
+palegis_name = "BURNS"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "boback"
+palegis_name = "BOBACK"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "murt"
+palegis_name = "MURT"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "baker_h68"
+palegis_name = "BAKER"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "deasy"
+palegis_name = "DEASY"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "brown_h190"
+palegis_name = "V. BROWN"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "kortz"
+palegis_name = "KORTZ"
+role = "co"
+seq = 6

@@ -1,0 +1,41 @@
+bill_id = "sb763"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20150SB0763"
+prime_sponsor = "mcgarrigle"
+session_year = "2015"
+status = "Referred to CONSUMER PROTECTION AND PROFESSIONAL LICENSURE, April 23, 2015 [Senate]"
+title = "An Act amending Titles 53 (Municipalities Generally) and 66 (Public Utilities) of the Pennsylvania Consolidated Statutes, in general provisions, further providing for definitions; in Public Utility Commission, further providing for commission to cooperate with other departments; in powers and duties, further providing for assessment for regulatory expenses upon public utilities and for power of commission to require insurance; and providing for transportation network services."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2015/sb763"
+
+[[actions]]
+action = "Referred to"
+body = "CONSUMER PROTECTION AND PROFESSIONAL LICENSURE"
+chamber = "senate"
+date = "2015-04-23"
+full_action = "Referred to CONSUMER PROTECTION AND PROFESSIONAL LICENSURE, April 23, 2015 [Senate]"
+pn = "0810"
+seq = 1
+
+[[printers_numbers]]
+pn = "0810"
+seq = 1
+
+[[sponsors]]
+member_id = "mcgarrigle"
+palegis_name = "McGARRIGLE"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "costa"
+palegis_name = "COSTA"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "rafferty"
+palegis_name = "RAFFERTY"
+role = "co"
+seq = 2

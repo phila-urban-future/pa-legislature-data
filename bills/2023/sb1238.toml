@@ -1,0 +1,59 @@
+bill_id = "sb1238"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20230SB1238"
+prime_sponsor = "bartolotta"
+session_year = "2023"
+status = "Referred to FINANCE, June 4, 2024 [Senate]"
+title = "An Act amending Title 24 (Education) of the Pennsylvania Consolidated Statutes, in preliminary provisions relating to retirement for school employees, further providing for definitions."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2023/sb1238"
+
+[[actions]]
+action = "Referred to"
+body = "FINANCE"
+chamber = "senate"
+date = "2024-06-04"
+full_action = "Referred to FINANCE, June 4, 2024 [Senate]"
+pn = "1673"
+seq = 1
+
+[[printers_numbers]]
+pn = "1673"
+seq = 1
+
+[[sponsors]]
+member_id = "bartolotta"
+palegis_name = "BARTOLOTTA"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "rothman"
+palegis_name = "ROTHMAN"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "vogel"
+palegis_name = "VOGEL"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "baker"
+palegis_name = "BAKER"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "langerholc"
+palegis_name = "LANGERHOLC"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "ward_judy"
+palegis_name = "J. WARD"
+role = "co"
+seq = 5

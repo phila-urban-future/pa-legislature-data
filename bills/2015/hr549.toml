@@ -1,0 +1,45 @@
+bill_id = "hr549"
+chamber = "house"
+outcome = "passed"
+palegis_id = "20150HR0549"
+prime_sponsor = "klunk"
+session_year = "2015"
+status = "(Remarks see House Journal Page 1767), Oct. 19, 2015 [House]"
+title = 'A Resolution recognizing the week of October 23 through 31, 2015, as "Red Ribbon Week" in Pennsylvania and encouraging Pennsylvanians to participate in drug prevention education activities throughout the year to demonstrate their strong commitment to a drug-free Commonwealth.'
+type = "House Resolution"
+url = "https://www.palegis.us/legislation/bills/2015/hr549"
+
+[[actions]]
+action = "INTRODUCED AS NONCONTROVERSIAL RESOLUTION UNDER RULE 35"
+chamber = "house"
+date = "2015-10-19"
+full_action = "INTRODUCED AS NONCONTROVERSIAL RESOLUTION UNDER RULE 35, Oct. 19, 2015 [House]"
+pn = "2369"
+seq = 1
+
+[[actions]]
+action = "Adopted"
+chamber = "house"
+date = "2015-10-19"
+full_action = "Adopted, Oct. 19, 2015 (195-0) [House]"
+pn = "2369"
+seq = 2
+tally = "195-0"
+
+[[actions]]
+action = "(Remarks see House Journal Page"
+chamber = "house"
+date = "2015-10-19"
+full_action = "(Remarks see House Journal Page 1767), Oct. 19, 2015 [House]"
+pn = "2369"
+seq = 3
+
+[[printers_numbers]]
+pn = "2369"
+seq = 1
+
+[[sponsors]]
+member_id = "klunk"
+palegis_name = "KLUNK"
+role = "prime"
+seq = 0

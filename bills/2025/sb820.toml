@@ -1,0 +1,56 @@
+bill_id = "sb820"
+chamber = "senate"
+cosponsorship_memo_title = "Food Additive Safety Act"
+cosponsorship_memo_url = "https://www.palegis.us/senate/co-sponsorship/memo?memoID=44611&document=SB820"
+outcome = "pending"
+palegis_id = "20250SB0820"
+prime_sponsor = "flynn"
+session_year = "2025"
+status = "Referred to AGRICULTURE AND RURAL AFFAIRS"
+title = "An Act amending Title 3 (Agriculture) of the Pennsylvania Consolidated Statutes, in food protection, further providing for poisonous or deleterious substances and tolerances."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2025/sb820"
+
+[[actions]]
+action = "Referred to"
+body = "AGRICULTURE AND RURAL AFFAIRS"
+chamber = "senate"
+date = "2025-06-03"
+full_action = "Referred to AGRICULTURE AND RURAL AFFAIRS, June 3, 2025"
+pn = "0891"
+seq = 1
+
+[[printers_numbers]]
+pdf_url = "https://www.palegis.us/legislation/bills/text/PDF/2025/0/SB0820/PN0891"
+pn = "0891"
+seq = 1
+
+[[sponsors]]
+member_id = "flynn"
+palegis_name = "FLYNN"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "costa"
+palegis_name = "COSTA"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "mastriano"
+palegis_name = "MASTRIANO"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "miller_nick"
+palegis_name = "MILLER"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "keefer"
+palegis_name = "KEEFER"
+role = "co"
+seq = 4

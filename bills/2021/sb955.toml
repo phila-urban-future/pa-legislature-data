@@ -1,0 +1,71 @@
+bill_id = "sb955"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20210SB0955"
+prime_sponsor = "brooks"
+session_year = "2021"
+status = "Referred to BANKING AND INSURANCE, Nov. 18, 2021 [Senate]"
+title = "An Act amending the act of November 30, 1965 (P.L.847, No.356), known as the Banking Code of 1965, in general provisions, providing for prohibition regarding information about an individual's personal banking transactions."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2021/sb955"
+
+[[actions]]
+action = "Referred to"
+body = "BANKING AND INSURANCE"
+chamber = "senate"
+date = "2021-11-18"
+full_action = "Referred to BANKING AND INSURANCE, Nov. 18, 2021 [Senate]"
+pn = "1232"
+seq = 1
+
+[[printers_numbers]]
+pn = "1232"
+seq = 1
+
+[[sponsors]]
+member_id = "brooks"
+palegis_name = "BROOKS"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "martin"
+palegis_name = "MARTIN"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "bartolotta"
+palegis_name = "BARTOLOTTA"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "mastriano"
+palegis_name = "MASTRIANO"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "mensch"
+palegis_name = "MENSCH"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "ward_judy"
+palegis_name = "J. WARD"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "pittman"
+palegis_name = "PITTMAN"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "stefano"
+palegis_name = "STEFANO"
+role = "co"
+seq = 7

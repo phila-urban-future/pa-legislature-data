@@ -1,0 +1,37 @@
+bill_id = "hr157"
+chamber = "house"
+outcome = "passed"
+palegis_id = "20190HR0157"
+prime_sponsor = "zabel"
+session_year = "2019"
+status = "Adopted, April 16, 2019 (196-0) [House]"
+title = 'A Resolution designating the month of April 2019 as "Sikh Heritage Month" in Pennsylvania.'
+type = "House Resolution"
+url = "https://www.palegis.us/legislation/bills/2019/hr157"
+
+[[actions]]
+action = "INTRODUCED AS NONCONTROVERSIAL RESOLUTION UNDER RULE 35"
+chamber = "house"
+date = "2019-04-05"
+full_action = "INTRODUCED AS NONCONTROVERSIAL RESOLUTION UNDER RULE 35, April 5, 2019 [House]"
+pn = "1188"
+seq = 1
+
+[[actions]]
+action = "Adopted"
+chamber = "house"
+date = "2019-04-16"
+full_action = "Adopted, April 16, 2019 (196-0) [House]"
+pn = "1188"
+seq = 2
+tally = "196-0"
+
+[[printers_numbers]]
+pn = "1188"
+seq = 1
+
+[[sponsors]]
+member_id = "zabel"
+palegis_name = "ZABEL"
+role = "prime"
+seq = 0

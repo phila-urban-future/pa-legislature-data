@@ -1,0 +1,71 @@
+bill_id = "hb1545"
+chamber = "house"
+outcome = "died"
+palegis_id = "20150HB1545"
+prime_sponsor = "cruz"
+session_year = "2015"
+status = "Referred to JUDICIARY, Sept. 29, 2015 [House]"
+title = "An Act amending Title 18 (Crimes and Offenses) of the Pennsylvania Consolidated Statutes, in firearms and other dangerous articles, providing for the sale of toy or imitation firearms and imposing penalties."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2015/hb1545"
+
+[[actions]]
+action = "Referred to"
+body = "JUDICIARY"
+chamber = "house"
+date = "2015-09-29"
+full_action = "Referred to JUDICIARY, Sept. 29, 2015 [House]"
+pn = "2228"
+seq = 1
+
+[[printers_numbers]]
+pn = "2228"
+seq = 1
+
+[[sponsors]]
+member_id = "cruz"
+palegis_name = "CRUZ"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "youngblood"
+palegis_name = "YOUNGBLOOD"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "costa_h21"
+palegis_name = "D. COSTA"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "brown_h190"
+palegis_name = "V. BROWN"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "thomas"
+palegis_name = "THOMAS"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "boyle"
+palegis_name = "BOYLE"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "schlossberg"
+palegis_name = "SCHLOSSBERG"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "cohen"
+palegis_name = "COHEN"
+role = "co"
+seq = 7

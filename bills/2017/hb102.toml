@@ -1,0 +1,59 @@
+bill_id = "hb102"
+chamber = "house"
+outcome = "died"
+palegis_id = "20170HB0102"
+prime_sponsor = "godshall"
+session_year = "2017"
+status = "Referred to JUDICIARY, Jan. 23, 2017 [House]"
+title = "An Act amending Title 20 (Decedents, Estates and Fiduciaries) of the Pennsylvania Consolidated Statutes, providing for autopsies."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2017/hb102"
+
+[[actions]]
+action = "Referred to"
+body = "JUDICIARY"
+chamber = "house"
+date = "2017-01-23"
+full_action = "Referred to JUDICIARY, Jan. 23, 2017 [House]"
+pn = "0080"
+seq = 1
+
+[[printers_numbers]]
+pn = "0080"
+seq = 1
+
+[[sponsors]]
+member_id = "godshall"
+palegis_name = "GODSHALL"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "benninghoff"
+palegis_name = "BENNINGHOFF"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "costa_h21"
+palegis_name = "D. COSTA"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "harris_h82"
+palegis_name = "A. HARRIS"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "heffley"
+palegis_name = "HEFFLEY"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "watson"
+palegis_name = "WATSON"
+role = "co"
+seq = 5

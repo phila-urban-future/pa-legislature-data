@@ -1,0 +1,53 @@
+bill_id = "hb284"
+chamber = "house"
+outcome = "died"
+palegis_id = "20150HB0284"
+prime_sponsor = "thomas"
+session_year = "2015"
+status = "Referred to COMMERCE, Feb. 2, 2015 [House]"
+title = "An Act establishing the Pennsylvania Small Business Forgivable Loan Program; and conferring powers and imposing duties on the Department of Community and Economic Development."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2015/hb284"
+
+[[actions]]
+action = "Referred to"
+body = "COMMERCE"
+chamber = "house"
+date = "2015-02-02"
+full_action = "Referred to COMMERCE, Feb. 2, 2015 [House]"
+pn = "0283"
+seq = 1
+
+[[printers_numbers]]
+pn = "0283"
+seq = 1
+
+[[sponsors]]
+member_id = "thomas"
+palegis_name = "THOMAS"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "longietti"
+palegis_name = "LONGIETTI"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "cohen"
+palegis_name = "COHEN"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "kinsey"
+palegis_name = "KINSEY"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "brown_h190"
+palegis_name = "V. BROWN"
+role = "co"
+seq = 4

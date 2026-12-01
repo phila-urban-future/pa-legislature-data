@@ -1,0 +1,139 @@
+bill_id = "sb1233"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20150SB1233"
+prime_sponsor = "aument"
+session_year = "2015"
+status = "Referred to TRANSPORTATION, June 27, 2016 [House]"
+title = 'An Act amending Title 75 (Vehicles) of the Pennsylvania Consolidated Statutes, in preliminary provisions, further providing for the definitions of "emergency service responder" and "emergency vehicle."'
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2015/sb1233"
+
+[[actions]]
+action = "Referred to"
+body = "TRANSPORTATION"
+chamber = "senate"
+date = "2016-05-18"
+full_action = "Referred to TRANSPORTATION, May 18, 2016 [Senate]"
+pn = "1828"
+seq = 1
+
+[[actions]]
+action = "Reported as committed"
+body = "TRANSPORTATION"
+chamber = "senate"
+date = "2016-06-14"
+full_action = "Reported as committed, June 14, 2016 [Senate]"
+pn = "1828"
+seq = 2
+
+[[actions]]
+action = "First consideration"
+chamber = "senate"
+date = "2016-06-14"
+full_action = "First consideration, June 14, 2016 [Senate]"
+pn = "1828"
+seq = 3
+
+[[actions]]
+action = "Second consideration"
+chamber = "senate"
+date = "2016-06-22"
+full_action = "Second consideration, June 22, 2016 [Senate]"
+pn = "1828"
+seq = 4
+
+[[actions]]
+action = "Third consideration and final passage"
+chamber = "senate"
+date = "2016-06-23"
+full_action = "Third consideration and final passage, June 23, 2016 (50-0) [Senate]"
+pn = "1828"
+seq = 5
+tally = "50-0"
+
+[[actions]]
+action = "In the House"
+chamber = "house"
+full_action = "In the House [House]"
+pn = "1828"
+seq = 6
+
+[[actions]]
+action = "Referred to"
+body = "TRANSPORTATION"
+chamber = "house"
+date = "2016-06-27"
+full_action = "Referred to TRANSPORTATION, June 27, 2016 [House]"
+pn = "1828"
+seq = 7
+
+[[printers_numbers]]
+pn = "1828"
+seq = 1
+
+[[sponsors]]
+member_id = "aument"
+palegis_name = "AUMENT"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "eichelberger"
+palegis_name = "EICHELBERGER"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "teplitz"
+palegis_name = "TEPLITZ"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "rafferty"
+palegis_name = "RAFFERTY"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "bartolotta"
+palegis_name = "BARTOLOTTA"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "costa"
+palegis_name = "COSTA"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "schwank"
+palegis_name = "SCHWANK"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "vulakovich"
+palegis_name = "VULAKOVICH"
+role = "co"
+seq = 7
+
+[[sponsors]]
+member_id = "yudichak"
+palegis_name = "YUDICHAK"
+role = "co"
+seq = 8
+
+[[sponsors]]
+member_id = "hughes"
+palegis_name = "HUGHES"
+role = "co"
+seq = 9
+
+[[sponsors]]
+member_id = "stefano"
+palegis_name = "STEFANO"
+role = "co"
+seq = 10

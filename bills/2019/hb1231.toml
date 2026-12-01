@@ -1,0 +1,59 @@
+bill_id = "hb1231"
+chamber = "house"
+outcome = "died"
+palegis_id = "20190HB1231"
+prime_sponsor = "gillespie"
+session_year = "2019"
+status = "Referred to FINANCE, April 17, 2019 [House]"
+title = "An Act providing for tax levies and information related to taxes; authorizing the imposition of a personal income tax or an earned income tax by a school district subject to voter approval; providing for education tax and for imposition of and exclusions from a sales and use tax for the elimination of residential property taxes; establishing the Public Transportation Reserve Fund; providing for increase to the personal income tax, for certain licenses, for hotel occupancy tax, for procedure and administration of the tax, for expiration of authority to issue certain debt and for reporting by local government units of debt outstanding; establishing the Residential Property Tax Elimination Fund; providing for disbursements from this fund and for certain rebates and assistance to senior citizens; and repealing sales tax provisions of the Tax Reform Code of 1971 and earned income tax of the Taxpayer Relief Act."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2019/hb1231"
+
+[[actions]]
+action = "Referred to"
+body = "FINANCE"
+chamber = "house"
+date = "2019-04-17"
+full_action = "Referred to FINANCE, April 17, 2019 [House]"
+pn = "1468"
+seq = 1
+
+[[printers_numbers]]
+pn = "1468"
+seq = 1
+
+[[sponsors]]
+member_id = "gillespie"
+palegis_name = "GILLESPIE"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "zimmerman"
+palegis_name = "ZIMMERMAN"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "toohil"
+palegis_name = "TOOHIL"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "hershey"
+palegis_name = "HERSHEY"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "mentzer"
+palegis_name = "MENTZER"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "hahn"
+palegis_name = "HAHN"
+role = "co"
+seq = 5

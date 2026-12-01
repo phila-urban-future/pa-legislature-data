@@ -1,7 +1,20 @@
 full_name = "Joe Kerwin"
 member_id = "kerwin"
 palegis_bio_id = "1907"
-palegis_names = ["Joe Kerwin"]
+palegis_names = ["Joe Kerwin", "KERWIN"]
+
+[[terms]]
+chamber = "house"
+district = "125"
+party = "R"
+session_year = "2021"
+
+[[terms]]
+chamber = "house"
+district = "125"
+map = "2022"
+party = "R"
+session_year = "2023"
 
 [[terms]]
 chamber = "house"

@@ -1,0 +1,36 @@
+bill_id = "sr53"
+chamber = "senate"
+outcome = "passed"
+palegis_id = "20230SR0053"
+prime_sponsor = "brewster"
+session_year = "2023"
+status = "(Remarks see Senate Journal Page 171-172), Feb. 27, 2023 [Senate]"
+title = "A Resolution honoring the life and service of McKeesport Police Officer Sean L. Sluganski."
+type = "Senate Resolution"
+url = "https://www.palegis.us/legislation/bills/2023/sr53"
+
+[[actions]]
+action = "Introduced and adopted"
+chamber = "senate"
+date = "2023-02-27"
+full_action = "Introduced and adopted, Feb. 27, 2023 [Senate]"
+pn = "0376"
+seq = 1
+
+[[actions]]
+action = "(Remarks see Senate Journal Page"
+chamber = "senate"
+date = "2023-02-27"
+full_action = "(Remarks see Senate Journal Page 171-172), Feb. 27, 2023 [Senate]"
+pn = "0376"
+seq = 2
+
+[[printers_numbers]]
+pn = "0376"
+seq = 1
+
+[[sponsors]]
+member_id = "brewster"
+palegis_name = "BREWSTER"
+role = "prime"
+seq = 0

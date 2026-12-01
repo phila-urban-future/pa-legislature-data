@@ -1,0 +1,36 @@
+bill_id = "sr384"
+chamber = "senate"
+outcome = "passed"
+palegis_id = "20210SR0384"
+prime_sponsor = "costa"
+session_year = "2021"
+status = "(Remarks see Senate Journal Page ....), Oct. 26, 2022 [Senate]"
+title = "A Resolution honoring the life and achievements of former State Senator Jim Ferlo."
+type = "Senate Resolution"
+url = "https://www.palegis.us/legislation/bills/2021/sr384"
+
+[[actions]]
+action = "Introduced and adopted"
+chamber = "senate"
+date = "2022-10-26"
+full_action = "Introduced and adopted, Oct. 26, 2022 [Senate]"
+pn = "2015"
+seq = 1
+
+[[actions]]
+action = "(Remarks see Senate Journal Page"
+chamber = "senate"
+date = "2022-10-26"
+full_action = "(Remarks see Senate Journal Page ....), Oct. 26, 2022 [Senate]"
+pn = "2015"
+seq = 2
+
+[[printers_numbers]]
+pn = "2015"
+seq = 1
+
+[[sponsors]]
+member_id = "costa"
+palegis_name = "COSTA"
+role = "prime"
+seq = 0

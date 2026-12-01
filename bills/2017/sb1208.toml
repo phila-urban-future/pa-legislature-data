@@ -1,0 +1,71 @@
+bill_id = "sb1208"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20170SB1208"
+prime_sponsor = "yaw"
+session_year = "2017"
+status = "Referred to ENVIRONMENTAL RESOURCES AND ENERGY, June 14, 2018 [Senate]"
+title = "An Act amending Titles 27 (Environmental Resources) and 75 (Vehicles) of the Pennsylvania Consolidated Statutes, providing for Keystone Tree Fund; and, in registration of vehicles, providing for contributions to the Keystone Tree Fund."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2017/sb1208"
+
+[[actions]]
+action = "Referred to"
+body = "ENVIRONMENTAL RESOURCES AND ENERGY"
+chamber = "senate"
+date = "2018-06-14"
+full_action = "Referred to ENVIRONMENTAL RESOURCES AND ENERGY, June 14, 2018 [Senate]"
+pn = "1883"
+seq = 1
+
+[[printers_numbers]]
+pn = "1883"
+seq = 1
+
+[[sponsors]]
+member_id = "yaw"
+palegis_name = "YAW"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "yudichak"
+palegis_name = "YUDICHAK"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "tartaglione"
+palegis_name = "TARTAGLIONE"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "gordner"
+palegis_name = "GORDNER"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "martin"
+palegis_name = "MARTIN"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "schwank"
+palegis_name = "SCHWANK"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "costa"
+palegis_name = "COSTA"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "brewster"
+palegis_name = "BREWSTER"
+role = "co"
+seq = 7

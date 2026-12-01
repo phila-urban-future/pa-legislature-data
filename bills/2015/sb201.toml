@@ -1,0 +1,152 @@
+bill_id = "sb201"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20150SB0201"
+prime_sponsor = "schwank"
+session_year = "2015"
+status = "Laid on the table (Pursuant to Senate Rule 9), Jan. 27, 2016 [Senate]"
+title = "An Act amending the act of December 19, 1974 (P.L.973, No.319), known as the Pennsylvania Farmland and Forest Land Assessment Act of 1974, further providing for roll-back taxes and special circumstances."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2015/sb201"
+
+[[actions]]
+action = "Referred to"
+body = "AGRICULTURE AND RURAL AFFAIRS"
+chamber = "senate"
+date = "2015-01-15"
+full_action = "Referred to AGRICULTURE AND RURAL AFFAIRS, Jan. 15, 2015 [Senate]"
+pn = "0113"
+seq = 1
+
+[[actions]]
+action = "Reported as amended"
+body = "AGRICULTURE AND RURAL AFFAIRS"
+chamber = "senate"
+date = "2015-02-24"
+full_action = "Reported as amended, Feb. 24, 2015 [Senate]"
+pn = "0504"
+seq = 2
+
+[[actions]]
+action = "First consideration"
+chamber = "senate"
+date = "2015-02-24"
+full_action = "First consideration, Feb. 24, 2015 [Senate]"
+pn = "0504"
+seq = 3
+
+[[actions]]
+action = "Re-referred to"
+body = "APPROPRIATIONS"
+chamber = "senate"
+date = "2015-03-03"
+full_action = "Re-referred to APPROPRIATIONS, March 3, 2015 [Senate]"
+pn = "0504"
+seq = 4
+
+[[actions]]
+action = "Re-reported as committed"
+body = "APPROPRIATIONS"
+chamber = "senate"
+date = "2015-10-26"
+full_action = "Re-reported as committed, Oct. 26, 2015 [Senate]"
+pn = "0504"
+seq = 5
+
+[[actions]]
+action = "Laid on the table"
+chamber = "senate"
+date = "2015-12-06"
+full_action = "Laid on the table, Dec. 6, 2015 [Senate]"
+pn = "0504"
+seq = 6
+
+[[actions]]
+action = "Removed from table"
+chamber = "senate"
+date = "2015-12-06"
+full_action = "Removed from table, Dec. 6, 2015 [Senate]"
+pn = "0504"
+seq = 7
+
+[[actions]]
+action = "Laid on the table (Pursuant to Senate Rule 9)"
+chamber = "senate"
+date = "2016-01-27"
+full_action = "Laid on the table (Pursuant to Senate Rule 9), Jan. 27, 2016 [Senate]"
+pn = "0504"
+seq = 8
+
+[[printers_numbers]]
+pn = "0504"
+seq = 1
+
+[[printers_numbers]]
+pn = "0113"
+seq = 2
+
+[[sponsors]]
+member_id = "schwank"
+palegis_name = "SCHWANK"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "vogel"
+palegis_name = "VOGEL"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "teplitz"
+palegis_name = "TEPLITZ"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "smith_s37"
+palegis_name = "SMITH"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "yudichak"
+palegis_name = "YUDICHAK"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "boscola"
+palegis_name = "BOSCOLA"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "costa"
+palegis_name = "COSTA"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "vulakovich"
+palegis_name = "VULAKOVICH"
+role = "co"
+seq = 7
+
+[[sponsors]]
+member_id = "rafferty"
+palegis_name = "RAFFERTY"
+role = "co"
+seq = 8
+
+[[sponsors]]
+member_id = "ward_kim"
+palegis_name = "WARD"
+role = "co"
+seq = 9
+
+[[sponsors]]
+member_id = "browne"
+palegis_name = "BROWNE"
+role = "co"
+seq = 10

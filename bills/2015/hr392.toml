@@ -1,0 +1,57 @@
+bill_id = "hr392"
+chamber = "house"
+outcome = "passed"
+palegis_id = "20150HR0392"
+prime_sponsor = "lewis"
+session_year = "2015"
+status = "(Remarks see House Journal Page 1211-1212), June 25, 2015 [House]"
+title = "A Resolution congratulating the City of Coatesville upon the momentous occasion of its centennial anniversary."
+type = "House Resolution"
+url = "https://www.palegis.us/legislation/bills/2015/hr392"
+
+[[actions]]
+action = "INTRODUCED AS NONCONTROVERSIAL RESOLUTION UNDER RULE 35"
+chamber = "house"
+date = "2015-06-16"
+full_action = "INTRODUCED AS NONCONTROVERSIAL RESOLUTION UNDER RULE 35, June 16, 2015 [House]"
+pn = "1804"
+seq = 1
+
+[[actions]]
+action = "Adopted"
+chamber = "house"
+date = "2015-06-25"
+full_action = "Adopted, June 25, 2015 (192-0) [House]"
+pn = "1804"
+seq = 2
+tally = "192-0"
+
+[[actions]]
+action = "(Remarks see House Journal Page"
+chamber = "house"
+date = "2015-06-25"
+full_action = "(Remarks see House Journal Page 1211-1212), June 25, 2015 [House]"
+pn = "1804"
+seq = 3
+
+[[printers_numbers]]
+pn = "1804"
+seq = 1
+
+[[sponsors]]
+member_id = "lewis"
+palegis_name = "LEWIS"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "hennessey"
+palegis_name = "HENNESSEY"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "miccarelli"
+palegis_name = "MICCARELLI"
+role = "co"
+seq = 2

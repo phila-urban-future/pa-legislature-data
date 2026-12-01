@@ -1,0 +1,46 @@
+bill_id = "sr16"
+chamber = "senate"
+outcome = "passed"
+palegis_id = "20230SR0016"
+prime_sponsor = "pittman"
+session_year = "2023"
+status = "Adopted, Jan. 11, 2023 (28-20) [Senate]"
+title = "A Resolution proposing a special rule of practice and procedure in the Senate when sitting on impeachment trials."
+type = "Senate Resolution"
+url = "https://www.palegis.us/legislation/bills/2023/sr16"
+
+[[actions]]
+action = "Introduced"
+chamber = "senate"
+date = "2023-01-11"
+full_action = "Introduced, Jan. 11, 2023 [Senate]"
+pn = "0027"
+seq = 1
+
+[[actions]]
+action = "Undefined Action"
+chamber = "senate"
+date = "2023-01-11"
+full_action = "Considered, not withstanding Senate Rule 25, Jan. 11, 2023 (28-20) [Senate]"
+pn = "0027"
+seq = 2
+tally = "28-20"
+
+[[actions]]
+action = "Adopted"
+chamber = "senate"
+date = "2023-01-11"
+full_action = "Adopted, Jan. 11, 2023 (28-20) [Senate]"
+pn = "0027"
+seq = 3
+tally = "28-20"
+
+[[printers_numbers]]
+pn = "0027"
+seq = 1
+
+[[sponsors]]
+member_id = "pittman"
+palegis_name = "PITTMAN"
+role = "prime"
+seq = 0

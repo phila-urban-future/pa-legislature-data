@@ -1,0 +1,47 @@
+bill_id = "sb853"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20190SB0853"
+prime_sponsor = "argall"
+session_year = "2019"
+status = "Referred to CONSUMER PROTECTION AND PROFESSIONAL LICENSURE, Sept. 19, 2019 [Senate]"
+title = "An Act amending the act of December 20, 1985 (P.L.457, No.112), known as the Medical Practice Act of 1985, further providing for definitions and for applicability of act."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2019/sb853"
+
+[[actions]]
+action = "Referred to"
+body = "CONSUMER PROTECTION AND PROFESSIONAL LICENSURE"
+chamber = "senate"
+date = "2019-09-19"
+full_action = "Referred to CONSUMER PROTECTION AND PROFESSIONAL LICENSURE, Sept. 19, 2019 [Senate]"
+pn = "1166"
+seq = 1
+
+[[printers_numbers]]
+pn = "1166"
+seq = 1
+
+[[sponsors]]
+member_id = "argall"
+palegis_name = "ARGALL"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "martin"
+palegis_name = "MARTIN"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "regan"
+palegis_name = "REGAN"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "costa"
+palegis_name = "COSTA"
+role = "co"
+seq = 3

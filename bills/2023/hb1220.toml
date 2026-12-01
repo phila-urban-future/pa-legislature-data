@@ -1,0 +1,181 @@
+bill_id = "hb1220"
+chamber = "house"
+outcome = "died"
+palegis_id = "20230HB1220"
+prime_sponsor = "freeman"
+session_year = "2023"
+status = "Referred to STATE GOVERNMENT, April 22, 2024 [Senate]"
+title = "An Act amending the act of June 3, 1937 (P.L.1333, No.320), known as the Pennsylvania Election Code, in primary and election expenses, further providing for reporting by candidate and political committees and other persons."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2023/hb1220"
+
+[[actions]]
+action = "Referred to"
+body = "STATE GOVERNMENT"
+chamber = "house"
+date = "2023-05-24"
+full_action = "Referred to STATE GOVERNMENT, May 24, 2023 [House]"
+pn = "1311"
+seq = 1
+
+[[actions]]
+action = "Reported as committed"
+body = "STATE GOVERNMENT"
+chamber = "house"
+date = "2024-03-19"
+full_action = "Reported as committed, March 19, 2024 [House]"
+pn = "1311"
+seq = 2
+
+[[actions]]
+action = "First consideration"
+chamber = "house"
+date = "2024-03-19"
+full_action = "First consideration, March 19, 2024 [House]"
+pn = "1311"
+seq = 3
+
+[[actions]]
+action = "Laid on the table"
+chamber = "house"
+date = "2024-03-19"
+full_action = "Laid on the table, March 19, 2024 [House]"
+pn = "1311"
+seq = 4
+
+[[actions]]
+action = "Removed from table"
+chamber = "house"
+date = "2024-04-10"
+full_action = "Removed from table, April 10, 2024 [House]"
+pn = "1311"
+seq = 5
+
+[[actions]]
+action = "Second consideration, with amendments"
+chamber = "house"
+date = "2024-04-15"
+full_action = "Second consideration, with amendments, April 15, 2024 [House]"
+pn = "2940"
+seq = 6
+
+[[actions]]
+action = "Re-committed to"
+body = "APPROPRIATIONS"
+chamber = "house"
+date = "2024-04-15"
+full_action = "Re-committed to APPROPRIATIONS, April 15, 2024 [House]"
+pn = "2940"
+seq = 7
+
+[[actions]]
+action = "(Remarks see House Journal Page"
+chamber = "house"
+date = "2024-04-15"
+full_action = "(Remarks see House Journal Page 311-313), April 15, 2024 [House]"
+pn = "2940"
+seq = 8
+
+[[actions]]
+action = "Re-reported as committed"
+body = "APPROPRIATIONS"
+chamber = "house"
+date = "2024-04-16"
+full_action = "Re-reported as committed, April 16, 2024 [House]"
+pn = "2940"
+seq = 9
+
+[[actions]]
+action = "Third consideration and final passage"
+chamber = "house"
+date = "2024-04-16"
+full_action = "Third consideration and final passage, April 16, 2024 (190-11) [House]"
+pn = "2940"
+seq = 10
+tally = "190-11"
+
+[[actions]]
+action = "(Remarks see House Journal Page"
+chamber = "house"
+date = "2024-04-16"
+full_action = "(Remarks see House Journal Page 348-349), April 16, 2024 [House]"
+pn = "2940"
+seq = 11
+
+[[actions]]
+action = "In the Senate"
+chamber = "senate"
+full_action = "In the Senate [Senate]"
+pn = "2940"
+seq = 12
+
+[[actions]]
+action = "Referred to"
+body = "STATE GOVERNMENT"
+chamber = "senate"
+date = "2024-04-22"
+full_action = "Referred to STATE GOVERNMENT, April 22, 2024 [Senate]"
+pn = "2940"
+seq = 13
+
+[[printers_numbers]]
+pn = "2940"
+seq = 1
+
+[[printers_numbers]]
+pn = "1311"
+seq = 2
+
+[[sponsors]]
+member_id = "freeman"
+palegis_name = "FREEMAN"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "samuelson"
+palegis_name = "SAMUELSON"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "madden"
+palegis_name = "MADDEN"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "shusterman"
+palegis_name = "SHUSTERMAN"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "fiedler"
+palegis_name = "FIEDLER"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "williams_dan"
+palegis_name = "D. WILLIAMS"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "nelson_napoleon"
+palegis_name = "N. NELSON"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "kinsey"
+palegis_name = "KINSEY"
+role = "co"
+seq = 7
+
+[[sponsors]]
+member_id = "green"
+palegis_name = "GREEN"
+role = "co"
+seq = 8

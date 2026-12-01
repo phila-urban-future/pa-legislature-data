@@ -1,0 +1,47 @@
+bill_id = "hb978"
+chamber = "house"
+outcome = "died"
+palegis_id = "20170HB0978"
+prime_sponsor = "masser"
+session_year = "2017"
+status = "Referred to STATE GOVERNMENT, March 27, 2017 [House]"
+title = "An Act amending the act of August 5, 1941 (P.L.752, No.286), known as the Civil Service Act, in prohibitions, penalties and enforcement, further providing for political activity."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2017/hb978"
+
+[[actions]]
+action = "Referred to"
+body = "STATE GOVERNMENT"
+chamber = "house"
+date = "2017-03-27"
+full_action = "Referred to STATE GOVERNMENT, March 27, 2017 [House]"
+pn = "1135"
+seq = 1
+
+[[printers_numbers]]
+pn = "1135"
+seq = 1
+
+[[sponsors]]
+member_id = "masser"
+palegis_name = "MASSER"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "millard"
+palegis_name = "MILLARD"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "ward_h80"
+palegis_name = "WARD"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "costa_h21"
+palegis_name = "D. COSTA"
+role = "co"
+seq = 3

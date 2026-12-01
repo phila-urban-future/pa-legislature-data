@@ -1,0 +1,105 @@
+bill_id = "hb2341"
+chamber = "house"
+cosponsorship_memo_title = "Health Care Facility Threat Assessment Grant Program"
+cosponsorship_memo_url = "https://www.palegis.us/house/co-sponsorship/memo?memoID=46934&document=HB2341"
+outcome = "pending"
+palegis_id = "20250HB2341"
+prime_sponsor = "ortitay"
+session_year = "2025"
+status = "Laid on the table"
+title = "An Act amending the act of April 9, 1929 (P.L.343, No.176), known as The Fiscal Code, establishing the Hospital Security Grant Fund; and imposing duties on the Pennsylvania Commission on Crime and Delinquency."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2025/hb2341"
+
+[[actions]]
+action = "Referred to"
+body = "HEALTH"
+chamber = "house"
+date = "2026-03-31"
+full_action = "Referred to HEALTH, March 31, 2026"
+pn = "3114"
+seq = 1
+
+[[actions]]
+action = "Reported as amended"
+body = "HEALTH"
+chamber = "house"
+date = "2026-06-02"
+full_action = "Reported as amended, June 2, 2026"
+pn = "3486"
+seq = 2
+
+[[actions]]
+action = "First consideration"
+chamber = "house"
+date = "2026-06-02"
+full_action = "First consideration, June 2, 2026"
+pn = "3486"
+seq = 3
+
+[[actions]]
+action = "Re-committed to"
+body = "RULES"
+chamber = "house"
+date = "2026-06-02"
+full_action = "Re-committed to RULES, June 2, 2026"
+pn = "3486"
+seq = 4
+
+[[actions]]
+action = "Re-reported as committed"
+body = "RULES"
+chamber = "house"
+date = "2026-09-08"
+full_action = "Re-reported as committed, Sept. 8, 2026"
+pn = "3486"
+seq = 5
+
+[[actions]]
+action = "Laid on the table"
+chamber = "house"
+date = "2026-09-08"
+full_action = "Laid on the table, Sept. 8, 2026"
+pn = "3486"
+seq = 6
+
+[[amendments]]
+amends_pn = "3114"
+chamber = "house"
+date = "2026-06-02"
+number = "A03394"
+url = "https://www.palegis.us/legislation/amendments/text/2025/0/A03394"
+
+[[printers_numbers]]
+pdf_url = "https://www.palegis.us/legislation/bills/text/PDF/2025/0/HB2341/PN3486"
+pn = "3486"
+seq = 1
+
+[[printers_numbers]]
+pdf_url = "https://www.palegis.us/legislation/bills/text/PDF/2025/0/HB2341/PN3114"
+pn = "3114"
+seq = 2
+
+[[sponsors]]
+member_id = "ortitay"
+palegis_name = "ORTITAY"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "mehaffie"
+palegis_name = "MEHAFFIE"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "kuzma"
+palegis_name = "KUZMA"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "ciresi"
+palegis_name = "CIRESI"
+role = "co"
+seq = 3

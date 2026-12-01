@@ -1,0 +1,75 @@
+bill_id = "hb2880"
+chamber = "house"
+cosponsorship_memo_title = "Cutting Costs and Expanding Access to Customer-Owned Energy"
+cosponsorship_memo_url = "https://www.palegis.us/house/co-sponsorship/memo?memoID=49380&document=HB2880"
+outcome = "pending"
+palegis_id = "20250HB2880"
+prime_sponsor = "davidson"
+session_year = "2025"
+status = "Corrective Reprint, Printer's No. 4100"
+title = "An Act amending Title 66 (Public Utilities) of the Pennsylvania Consolidated Statutes, in restructuring of electric utility industry, further providing for definitions and for duties of electric distribution companies."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2025/hb2880"
+
+[[actions]]
+action = "Referred to"
+body = "CONSUMER PROTECTION, TECHNOLOGY AND UTILITIES"
+chamber = "house"
+date = "2026-10-21"
+full_action = "Referred to CONSUMER PROTECTION, TECHNOLOGY AND UTILITIES, Oct. 21, 2026"
+pn = "4096"
+seq = 1
+
+[[actions]]
+action = "Corrective Reprint, Printer's No."
+chamber = "house"
+date = "2026-10-27"
+full_action = "Corrective Reprint, Printer's No. 4100, Oct. 27, 2026"
+pn = "4100"
+seq = 2
+
+[[printers_numbers]]
+pdf_url = "https://www.palegis.us/legislation/bills/text/PDF/2025/0/HB2880/PN4100"
+pn = "4100"
+seq = 1
+
+[[printers_numbers]]
+pdf_url = "https://www.palegis.us/legislation/bills/text/PDF/2025/0/HB2880/PN4096"
+pn = "4096"
+seq = 2
+
+[[sponsors]]
+member_id = "davidson"
+palegis_name = "DAVIDSON"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "stambaugh"
+palegis_name = "STAMBAUGH"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "guzman"
+palegis_name = "GUZMAN"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "pielli"
+palegis_name = "PIELLI"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "hohenstein"
+palegis_name = "HOHENSTEIN"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "rivera"
+palegis_name = "RIVERA"
+role = "co"
+seq = 5

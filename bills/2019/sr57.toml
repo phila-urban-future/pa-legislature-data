@@ -1,0 +1,66 @@
+bill_id = "sr57"
+chamber = "senate"
+outcome = "passed"
+palegis_id = "20190SR0057"
+prime_sponsor = "browne"
+session_year = "2019"
+status = "(Remarks see Senate Journal Page 226), March 25, 2019 [Senate]"
+title = 'A Resolution designating the month of March 2019 as "International DeMolay Month" in Pennsylvania.'
+type = "Senate Resolution"
+url = "https://www.palegis.us/legislation/bills/2019/sr57"
+
+[[actions]]
+action = "Introduced and adopted"
+chamber = "senate"
+date = "2019-03-25"
+full_action = "Introduced and adopted, March 25, 2019 [Senate]"
+pn = "0493"
+seq = 1
+
+[[actions]]
+action = "(Remarks see Senate Journal Page"
+chamber = "senate"
+date = "2019-03-25"
+full_action = "(Remarks see Senate Journal Page 226), March 25, 2019 [Senate]"
+pn = "0493"
+seq = 2
+
+[[printers_numbers]]
+pn = "0493"
+seq = 1
+
+[[sponsors]]
+member_id = "browne"
+palegis_name = "BROWNE"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "santarsiero"
+palegis_name = "SANTARSIERO"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "hughes"
+palegis_name = "HUGHES"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "folmer"
+palegis_name = "FOLMER"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "ward_judy"
+palegis_name = "J. WARD"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "costa"
+palegis_name = "COSTA"
+role = "co"
+seq = 5

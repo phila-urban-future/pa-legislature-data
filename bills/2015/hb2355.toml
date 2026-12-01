@@ -1,0 +1,65 @@
+bill_id = "hb2355"
+chamber = "house"
+outcome = "died"
+palegis_id = "20150HB2355"
+prime_sponsor = "moul"
+session_year = "2015"
+status = "Referred to STATE GOVERNMENT, Sept. 21, 2016 [House]"
+title = "An Act amending the act of June 25, 1982 (P.L.633, No.181), known as the Regulatory Review Act, further providing for definitions, for final-form regulations and final-omitted regulations and procedures for review, for procedures for disapproval of final-form and final-omitted regulations and emergency-certified regulations, for procedures for subsequent review of disapproved final-form or final-omitted regulations and for changes in final-form and final-omitted regulations."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2015/hb2355"
+
+[[actions]]
+action = "Referred to"
+body = "STATE GOVERNMENT"
+chamber = "house"
+date = "2016-09-21"
+full_action = "Referred to STATE GOVERNMENT, Sept. 21, 2016 [House]"
+pn = "3890"
+seq = 1
+
+[[printers_numbers]]
+pn = "3890"
+seq = 1
+
+[[sponsors]]
+member_id = "moul"
+palegis_name = "MOUL"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "causer"
+palegis_name = "CAUSER"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "pickett"
+palegis_name = "PICKETT"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "tallman"
+palegis_name = "TALLMAN"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "miller_brett"
+palegis_name = "B. MILLER"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "zimmerman"
+palegis_name = "ZIMMERMAN"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "cutler"
+palegis_name = "CUTLER"
+role = "co"
+seq = 6

@@ -1,0 +1,161 @@
+bill_id = "sb1026"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20230SB1026"
+prime_sponsor = "miller_nick"
+session_year = "2023"
+status = "Referred to LABOR AND INDUSTRY, July 11, 2024 [House]"
+title = 'An Act amending the act of December 19, 1975 (P.L.604, No.173), entitled "An act to facilitate the use of electronic funds transfer systems by providing that credits to accounts in financial institutions designated by recipients shall satisfy legal requirements for payments by cash or checks," further providing for electronic funds transfers, for consumer protections and for payroll card accounts.'
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2023/sb1026"
+
+[[actions]]
+action = "Referred to"
+body = "LABOR AND INDUSTRY"
+chamber = "senate"
+date = "2024-01-05"
+full_action = "Referred to LABOR AND INDUSTRY, Jan. 5, 2024 [Senate]"
+pn = "1307"
+seq = 1
+
+[[actions]]
+action = "Reported as amended"
+body = "LABOR AND INDUSTRY"
+chamber = "senate"
+date = "2024-05-08"
+full_action = "Reported as amended, May 8, 2024 [Senate]"
+pn = "1592"
+seq = 2
+
+[[actions]]
+action = "First consideration"
+chamber = "senate"
+date = "2024-05-08"
+full_action = "First consideration, May 8, 2024 [Senate]"
+pn = "1592"
+seq = 3
+
+[[actions]]
+action = "Laid on the table"
+chamber = "senate"
+date = "2024-06-27"
+full_action = "Laid on the table, June 27, 2024 [Senate]"
+pn = "1592"
+seq = 4
+
+[[actions]]
+action = "Removed from table"
+chamber = "senate"
+date = "2024-06-27"
+full_action = "Removed from table, June 27, 2024 [Senate]"
+pn = "1592"
+seq = 5
+
+[[actions]]
+action = "Second consideration"
+chamber = "senate"
+date = "2024-07-09"
+full_action = "Second consideration, July 9, 2024 [Senate]"
+pn = "1592"
+seq = 6
+
+[[actions]]
+action = "Re-referred to"
+body = "APPROPRIATIONS"
+chamber = "senate"
+date = "2024-07-09"
+full_action = "Re-referred to APPROPRIATIONS, July 9, 2024 [Senate]"
+pn = "1592"
+seq = 7
+
+[[actions]]
+action = "Re-reported as committed"
+body = "APPROPRIATIONS"
+chamber = "senate"
+date = "2024-07-10"
+full_action = "Re-reported as committed, July 10, 2024 [Senate]"
+pn = "1592"
+seq = 8
+
+[[actions]]
+action = "Third consideration and final passage"
+chamber = "senate"
+date = "2024-07-11"
+full_action = "Third consideration and final passage, July 11, 2024 (44-5) [Senate]"
+pn = "1592"
+seq = 9
+tally = "44-5"
+
+[[actions]]
+action = "(Remarks see Senate Journal Page"
+chamber = "senate"
+date = "2024-07-11"
+full_action = "(Remarks see Senate Journal Page 677), July 11, 2024 [Senate]"
+pn = "1592"
+seq = 10
+
+[[actions]]
+action = "In the House"
+chamber = "house"
+full_action = "In the House [House]"
+pn = "1592"
+seq = 11
+
+[[actions]]
+action = "Referred to"
+body = "LABOR AND INDUSTRY"
+chamber = "house"
+date = "2024-07-11"
+full_action = "Referred to LABOR AND INDUSTRY, July 11, 2024 [House]"
+pn = "1592"
+seq = 12
+
+[[printers_numbers]]
+pn = "1592"
+seq = 1
+
+[[printers_numbers]]
+pn = "1307"
+seq = 2
+
+[[sponsors]]
+member_id = "miller_nick"
+palegis_name = "MILLER"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "baker"
+palegis_name = "BAKER"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "gebhard"
+palegis_name = "GEBHARD"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "fontana"
+palegis_name = "FONTANA"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "costa"
+palegis_name = "COSTA"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "cappelletti"
+palegis_name = "CAPPELLETTI"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "street"
+palegis_name = "STREET"
+role = "co"
+seq = 6

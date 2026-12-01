@@ -1,0 +1,50 @@
+bill_id = "hb2324"
+chamber = "house"
+cosponsorship_memo_title = "Constitutional Amendment to Give Property Tax Relief to First Responders"
+cosponsorship_memo_url = "https://www.palegis.us/house/co-sponsorship/memo?memoID=48163&document=HB2324"
+outcome = "pending"
+palegis_id = "20250HB2324"
+prime_sponsor = "walsh"
+session_year = "2025"
+status = "Referred to FINANCE"
+title = "A Joint Resolution proposing an amendment to the Constitution of the Commonwealth of Pennsylvania, further providing for exemptions and special provisions relating to property tax relief for disabled first responders."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2025/hb2324"
+
+[[actions]]
+action = "Referred to"
+body = "FINANCE"
+chamber = "house"
+date = "2026-03-27"
+full_action = "Referred to FINANCE, March 27, 2026"
+pn = "3099"
+seq = 1
+
+[[printers_numbers]]
+pdf_url = "https://www.palegis.us/legislation/bills/text/PDF/2025/0/HB2324/PN3099"
+pn = "3099"
+seq = 1
+
+[[sponsors]]
+member_id = "walsh"
+palegis_name = "WALSH"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "mackenzie"
+palegis_name = "M. MACKENZIE"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "banta"
+palegis_name = "BANTA"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "barger"
+palegis_name = "BARGER"
+role = "co"
+seq = 3

@@ -1,0 +1,29 @@
+bill_id = "hb900"
+chamber = "house"
+outcome = "died"
+palegis_id = "20190HB0900"
+prime_sponsor = "o_mara"
+session_year = "2019"
+status = "Referred to VETERANS AFFAIRS AND EMERGENCY PREPAREDNESS, March 20, 2019 [House]"
+title = "An Act amending Title 75 (Vehicles) of the Pennsylvania Consolidated Statutes, in registration of vehicles, further providing for contributions to Veterans' Trust Fund."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2019/hb900"
+
+[[actions]]
+action = "Referred to"
+body = "VETERANS AFFAIRS AND EMERGENCY PREPAREDNESS"
+chamber = "house"
+date = "2019-03-20"
+full_action = "Referred to VETERANS AFFAIRS AND EMERGENCY PREPAREDNESS, March 20, 2019 [House]"
+pn = "1021"
+seq = 1
+
+[[printers_numbers]]
+pn = "1021"
+seq = 1
+
+[[sponsors]]
+member_id = "o_mara"
+palegis_name = "O'MARA"
+role = "prime"
+seq = 0

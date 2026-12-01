@@ -1,0 +1,59 @@
+bill_id = "hb2746"
+chamber = "house"
+outcome = "died"
+palegis_id = "20210HB2746"
+prime_sponsor = "deluca"
+session_year = "2021"
+status = "Referred to EDUCATION, July 13, 2022 [House]"
+title = "An Act amending the act of March 10, 1949 (P.L.30, No.14), known as the Public School Code of 1949, in pupils and attendance, providing for possession of cell phones."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2021/hb2746"
+
+[[actions]]
+action = "Referred to"
+body = "EDUCATION"
+chamber = "house"
+date = "2022-07-13"
+full_action = "Referred to EDUCATION, July 13, 2022 [House]"
+pn = "3384"
+seq = 1
+
+[[printers_numbers]]
+pn = "3384"
+seq = 1
+
+[[sponsors]]
+member_id = "deluca"
+palegis_name = "DeLUCA"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "millard"
+palegis_name = "MILLARD"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "diamond"
+palegis_name = "DIAMOND"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "delrosso"
+palegis_name = "LEWIS DELROSSO"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "hennessey"
+palegis_name = "HENNESSEY"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "warner"
+palegis_name = "WARNER"
+role = "co"
+seq = 5

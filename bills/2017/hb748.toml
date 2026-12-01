@@ -1,0 +1,47 @@
+bill_id = "hb748"
+chamber = "house"
+outcome = "died"
+palegis_id = "20170HB0748"
+prime_sponsor = "cruz"
+session_year = "2017"
+status = "Referred to FINANCE, March 7, 2017 [House]"
+title = "An Act amending the act of November 26, 1997 (P.L.508, No.55), known as the Institutions of Purely Public Charity Act, further providing for definitions, for State-related institutions and for criteria for institutions of purely public charity."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2017/hb748"
+
+[[actions]]
+action = "Referred to"
+body = "FINANCE"
+chamber = "house"
+date = "2017-03-07"
+full_action = "Referred to FINANCE, March 7, 2017 [House]"
+pn = "0814"
+seq = 1
+
+[[printers_numbers]]
+pn = "0814"
+seq = 1
+
+[[sponsors]]
+member_id = "cruz"
+palegis_name = "CRUZ"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "donatucci"
+palegis_name = "DONATUCCI"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "schweyer_h22"
+palegis_name = "SCHWEYER"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "millard"
+palegis_name = "MILLARD"
+role = "co"
+seq = 3

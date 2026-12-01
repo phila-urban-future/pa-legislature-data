@@ -1,0 +1,41 @@
+bill_id = "hb1316"
+chamber = "house"
+outcome = "died"
+palegis_id = "20150HB1316"
+prime_sponsor = "day"
+session_year = "2015"
+status = "Referred to TOURISM AND RECREATIONAL DEVELOPMENT, June 10, 2015 [House]"
+title = "An Act amending Title 53 (Municipalities Generally) of the Pennsylvania Consolidated Statutes, in other subjects of taxation, further providing for excise tax on hotel room rental."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2015/hb1316"
+
+[[actions]]
+action = "Referred to"
+body = "TOURISM AND RECREATIONAL DEVELOPMENT"
+chamber = "house"
+date = "2015-06-10"
+full_action = "Referred to TOURISM AND RECREATIONAL DEVELOPMENT, June 10, 2015 [House]"
+pn = "1779"
+seq = 1
+
+[[printers_numbers]]
+pn = "1779"
+seq = 1
+
+[[sponsors]]
+member_id = "day"
+palegis_name = "DAY"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "cohen"
+palegis_name = "COHEN"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "murt"
+palegis_name = "MURT"
+role = "co"
+seq = 2

@@ -1,0 +1,65 @@
+bill_id = "sb121"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20190SB0121"
+prime_sponsor = "disanto"
+session_year = "2019"
+status = "Referred to FINANCE, Jan. 28, 2019 [Senate]"
+title = "A Joint Resolution proposing an amendment to the Constitution of the Commonwealth of Pennsylvania, in legislation, providing for taxation bills."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2019/sb121"
+
+[[actions]]
+action = "Referred to"
+body = "FINANCE"
+chamber = "senate"
+date = "2019-01-28"
+full_action = "Referred to FINANCE, Jan. 28, 2019 [Senate]"
+pn = "0087"
+seq = 1
+
+[[printers_numbers]]
+pn = "0087"
+seq = 1
+
+[[sponsors]]
+member_id = "disanto"
+palegis_name = "DiSANTO"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "folmer"
+palegis_name = "FOLMER"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "aument"
+palegis_name = "AUMENT"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "hutchinson"
+palegis_name = "HUTCHINSON"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "martin"
+palegis_name = "MARTIN"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "phillips_hill"
+palegis_name = "PHILLIPS-HILL"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "white_s41"
+palegis_name = "WHITE"
+role = "co"
+seq = 6

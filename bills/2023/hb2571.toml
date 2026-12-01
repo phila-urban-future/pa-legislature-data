@@ -1,0 +1,71 @@
+bill_id = "hb2571"
+chamber = "house"
+outcome = "died"
+palegis_id = "20230HB2571"
+prime_sponsor = "solomon"
+session_year = "2023"
+status = "Referred to STATE GOVERNMENT, Sept. 19, 2024 [House]"
+title = "An Act providing for the establishment, conduct and composition of the Independent Congressional Redistricting Commission, for adoption of congressional district maps, for prioritized redistricting criteria, for failure to adopt final congressional district map and for judicial review."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2023/hb2571"
+
+[[actions]]
+action = "Referred to"
+body = "STATE GOVERNMENT"
+chamber = "house"
+date = "2024-09-19"
+full_action = "Referred to STATE GOVERNMENT, Sept. 19, 2024 [House]"
+pn = "3622"
+seq = 1
+
+[[printers_numbers]]
+pn = "3622"
+seq = 1
+
+[[sponsors]]
+member_id = "solomon"
+palegis_name = "SOLOMON"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "gregory"
+palegis_name = "GREGORY"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "mehaffie"
+palegis_name = "MEHAFFIE"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "venkat"
+palegis_name = "VENKAT"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "hill_evans"
+palegis_name = "HILL-EVANS"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "probst"
+palegis_name = "PROBST"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "haddock"
+palegis_name = "HADDOCK"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "madsen"
+palegis_name = "MADSEN"
+role = "co"
+seq = 7

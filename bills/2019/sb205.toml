@@ -1,0 +1,65 @@
+bill_id = "sb205"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20190SB0205"
+prime_sponsor = "blake"
+session_year = "2019"
+status = "Referred to LOCAL GOVERNMENT, Feb. 5, 2019 [Senate]"
+title = "An Act amending Titles 53 (Municipalities Generally) and 65 (Public Officers) of the Pennsylvania Consolidated Statutes, in municipal authorities, further providing for money of authority and for competition in award of contracts; and, in ethics standards and financial disclosure, further providing for investigations by commission."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2019/sb205"
+
+[[actions]]
+action = "Referred to"
+body = "LOCAL GOVERNMENT"
+chamber = "senate"
+date = "2019-02-05"
+full_action = "Referred to LOCAL GOVERNMENT, Feb. 5, 2019 [Senate]"
+pn = "0178"
+seq = 1
+
+[[printers_numbers]]
+pn = "0178"
+seq = 1
+
+[[sponsors]]
+member_id = "blake"
+palegis_name = "BLAKE"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "folmer"
+palegis_name = "FOLMER"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "disanto"
+palegis_name = "DiSANTO"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "schwank"
+palegis_name = "SCHWANK"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "costa"
+palegis_name = "COSTA"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "boscola"
+palegis_name = "BOSCOLA"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "browne"
+palegis_name = "BROWNE"
+role = "co"
+seq = 6

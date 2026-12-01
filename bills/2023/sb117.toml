@@ -1,0 +1,72 @@
+bill_id = "sb117"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20230SB0117"
+prime_sponsor = "ward_judy"
+session_year = "2023"
+status = "Laid on the table (Pursuant to Senate Rule 9), Sept. 17, 2024 [Senate]"
+title = "An Act amending the act of April 12, 1951 (P.L.90, No.21), known as the Liquor Code, in licenses and regulations and liquor, alcohol and malt and brewed beverages, further providing for sale of malt or brewed beverages by liquor licensees, for wine expanded permits and for retail dispensers' restrictions on purchases and sales."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2023/sb117"
+
+[[actions]]
+action = "Referred to"
+body = "LAW AND JUSTICE"
+chamber = "senate"
+date = "2023-01-18"
+full_action = "Referred to LAW AND JUSTICE, Jan. 18, 2023 [Senate]"
+pn = "0074"
+seq = 1
+
+[[actions]]
+action = "Reported as committed"
+body = "LAW AND JUSTICE"
+chamber = "senate"
+date = "2024-06-26"
+full_action = "Reported as committed, June 26, 2024 [Senate]"
+pn = "0074"
+seq = 2
+
+[[actions]]
+action = "First consideration"
+chamber = "senate"
+date = "2024-06-26"
+full_action = "First consideration, June 26, 2024 [Senate]"
+pn = "0074"
+seq = 3
+
+[[actions]]
+action = "Laid on the table (Pursuant to Senate Rule 9)"
+chamber = "senate"
+date = "2024-09-17"
+full_action = "Laid on the table (Pursuant to Senate Rule 9), Sept. 17, 2024 [Senate]"
+pn = "0074"
+seq = 4
+
+[[printers_numbers]]
+pn = "0074"
+seq = 1
+
+[[sponsors]]
+member_id = "ward_judy"
+palegis_name = "J. WARD"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "disanto"
+palegis_name = "DiSANTO"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "stefano"
+palegis_name = "STEFANO"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "yaw"
+palegis_name = "YAW"
+role = "co"
+seq = 3

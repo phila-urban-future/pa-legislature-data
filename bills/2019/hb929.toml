@@ -1,0 +1,47 @@
+bill_id = "hb929"
+chamber = "house"
+outcome = "died"
+palegis_id = "20190HB0929"
+prime_sponsor = "moul"
+session_year = "2019"
+status = "Referred to GAME AND FISHERIES, March 25, 2019 [House]"
+title = "An Act amending Title 30 (Fish) of the Pennsylvania Consolidated Statutes, in fishing licenses, further providing for nonresident and tourist licenses, for one-day resident fishing licenses and for license, permit and issuing agent fees; and, in special licenses and permits, further providing for permits for protection and management of particular fish, for Lake Erie fishing permits and for fishing guide and charter boat permits."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2019/hb929"
+
+[[actions]]
+action = "Referred to"
+body = "GAME AND FISHERIES"
+chamber = "house"
+date = "2019-03-25"
+full_action = "Referred to GAME AND FISHERIES, March 25, 2019 [House]"
+pn = "1061"
+seq = 1
+
+[[printers_numbers]]
+pn = "1061"
+seq = 1
+
+[[sponsors]]
+member_id = "moul"
+palegis_name = "MOUL"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "gillespie"
+palegis_name = "GILLESPIE"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "zimmerman"
+palegis_name = "ZIMMERMAN"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "tobash"
+palegis_name = "TOBASH"
+role = "co"
+seq = 3

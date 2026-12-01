@@ -1,0 +1,53 @@
+bill_id = "hb1425"
+chamber = "house"
+outcome = "died"
+palegis_id = "20170HB1425"
+prime_sponsor = "barrar"
+session_year = "2017"
+status = "Referred to STATE GOVERNMENT, May 22, 2017 [House]"
+title = "An Act amending the act of June 3, 1937 (P.L.1333, No.320), known as the Pennsylvania Election Code, in district election officers, further providing for qualifications of election officers and for vacancies in election boards."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2017/hb1425"
+
+[[actions]]
+action = "Referred to"
+body = "STATE GOVERNMENT"
+chamber = "house"
+date = "2017-05-22"
+full_action = "Referred to STATE GOVERNMENT, May 22, 2017 [House]"
+pn = "1793"
+seq = 1
+
+[[printers_numbers]]
+pn = "1793"
+seq = 1
+
+[[sponsors]]
+member_id = "barrar"
+palegis_name = "BARRAR"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "deluca"
+palegis_name = "DeLUCA"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "dush_h66"
+palegis_name = "DUSH"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "godshall"
+palegis_name = "GODSHALL"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "mcneill"
+palegis_name = "McNEILL"
+role = "co"
+seq = 4

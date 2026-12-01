@@ -1,0 +1,133 @@
+bill_id = "hr203"
+chamber = "house"
+cosponsorship_memo_title = "Reducing Medication Errors and Improving Patient Safety"
+cosponsorship_memo_url = "https://www.palegis.us/house/co-sponsorship/memo?memoID=46371&document=HR203"
+outcome = "passed"
+palegis_id = "20250HR0203"
+prime_sponsor = "guzman"
+session_year = "2025"
+status = "(Remarks see House Journal Page 436-438)"
+title = "A Resolution directing the Joint State Government Commission to conduct a study of reported patient safety events and issue a report with recommendations for reducing reportable patient safety events and improving patient safety."
+type = "House Resolution"
+url = "https://www.palegis.us/legislation/bills/2025/hr203"
+
+[[actions]]
+action = "Referred to"
+body = "HEALTH"
+chamber = "house"
+date = "2025-04-22"
+full_action = "Referred to HEALTH, April 22, 2025"
+pn = "1458"
+seq = 1
+
+[[actions]]
+action = "Reported as amended"
+body = "HEALTH"
+chamber = "house"
+date = "2026-02-03"
+full_action = "Reported as amended, Feb. 3, 2026"
+pn = "2855"
+seq = 2
+
+[[actions]]
+action = "Amended"
+chamber = "house"
+date = "2026-05-05"
+full_action = "Amended, May 5, 2026"
+pn = "3351"
+seq = 3
+
+[[actions]]
+action = "Adopted"
+chamber = "house"
+date = "2026-05-05"
+full_action = "Adopted, May 5, 2026 (126-75)"
+pn = "3351"
+seq = 4
+tally = "126-75"
+
+[[actions]]
+action = "(Remarks see House Journal Page"
+chamber = "house"
+date = "2026-11-02"
+full_action = "(Remarks see House Journal Page 436-438), May 5, 2026"
+pn = "3351"
+seq = 5
+
+[[amendments]]
+amends_pn = "1458"
+chamber = "house"
+date = "2026-02-03"
+number = "A02337"
+url = "https://www.palegis.us/legislation/amendments/text/2025/0/A02337"
+
+[[amendments]]
+amends_pn = "1458"
+chamber = "house"
+date = "2026-02-03"
+number = "A02373"
+url = "https://www.palegis.us/legislation/amendments/text/2025/0/A02373"
+
+[[amendments]]
+amends_pn = "2855"
+chamber = "house"
+date = "2026-05-05"
+number = "A02722"
+url = "https://www.palegis.us/legislation/amendments/text/2025/0/A02722"
+
+[[printers_numbers]]
+pdf_url = "https://www.palegis.us/legislation/bills/text/PDF/2025/0/HR0203/PN3351"
+pn = "3351"
+seq = 1
+
+[[printers_numbers]]
+pdf_url = "https://www.palegis.us/legislation/bills/text/PDF/2025/0/HR0203/PN2855"
+pn = "2855"
+seq = 2
+
+[[printers_numbers]]
+pdf_url = "https://www.palegis.us/legislation/bills/text/PDF/2025/0/HR0203/PN1458"
+pn = "1458"
+seq = 3
+
+[[sponsors]]
+member_id = "guzman"
+palegis_name = "GUZMAN"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "hill_evans"
+palegis_name = "HILL-EVANS"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "sanchez"
+palegis_name = "SANCHEZ"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "rivera"
+palegis_name = "RIVERA"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "cepeda_freytiz"
+palegis_name = "CEPEDA-FREYTIZ"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "matzie"
+palegis_name = "MATZIE"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "khan"
+palegis_name = "KHAN"
+role = "co"
+seq = 6

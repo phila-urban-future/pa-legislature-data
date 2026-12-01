@@ -1,0 +1,62 @@
+bill_id = "hb2101"
+chamber = "house"
+cosponsorship_memo_title = "Timely License Suspensions"
+cosponsorship_memo_url = "https://www.palegis.us/house/co-sponsorship/memo?memoID=47699&document=HB2101"
+outcome = "pending"
+palegis_id = "20250HB2101"
+prime_sponsor = "mihalek"
+session_year = "2025"
+status = "Referred to TRANSPORTATION"
+title = "An Act amending Title 75 (Vehicles) of the Pennsylvania Consolidated Statutes, in licensing of drivers, providing for initiation of suspension of operating privilege."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2025/hb2101"
+
+[[actions]]
+action = "Referred to"
+body = "TRANSPORTATION"
+chamber = "house"
+date = "2025-12-15"
+full_action = "Referred to TRANSPORTATION, Dec. 15, 2025"
+pn = "2701"
+seq = 1
+
+[[printers_numbers]]
+pdf_url = "https://www.palegis.us/legislation/bills/text/PDF/2025/0/HB2101/PN2701"
+pn = "2701"
+seq = 1
+
+[[sponsors]]
+member_id = "mihalek"
+palegis_name = "MIHALEK"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "krupa"
+palegis_name = "KRUPA"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "gillen"
+palegis_name = "GILLEN"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "kuzma"
+palegis_name = "KUZMA"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "rivera"
+palegis_name = "RIVERA"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "cooper"
+palegis_name = "COOPER"
+role = "co"
+seq = 5

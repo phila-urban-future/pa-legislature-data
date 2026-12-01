@@ -1,0 +1,36 @@
+bill_id = "sr175"
+chamber = "senate"
+outcome = "passed"
+palegis_id = "20150SR0175"
+prime_sponsor = "hughes"
+session_year = "2015"
+status = "(Remarks see Senate Journal Page 928), Sept. 16, 2015 [Senate]"
+title = 'A Resolution recognizing the week of July 13 through 19, 2015, as "National Youth Sports Week" in Pennsylvania.'
+type = "Senate Resolution"
+url = "https://www.palegis.us/legislation/bills/2015/sr175"
+
+[[actions]]
+action = "Introduced and adopted"
+chamber = "senate"
+date = "2015-09-16"
+full_action = "Introduced and adopted, Sept. 16, 2015 [Senate]"
+pn = "1241"
+seq = 1
+
+[[actions]]
+action = "(Remarks see Senate Journal Page"
+chamber = "senate"
+date = "2015-09-16"
+full_action = "(Remarks see Senate Journal Page 928), Sept. 16, 2015 [Senate]"
+pn = "1241"
+seq = 2
+
+[[printers_numbers]]
+pn = "1241"
+seq = 1
+
+[[sponsors]]
+member_id = "hughes"
+palegis_name = "HUGHES"
+role = "prime"
+seq = 0

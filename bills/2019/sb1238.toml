@@ -1,0 +1,41 @@
+bill_id = "sb1238"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20190SB1238"
+prime_sponsor = "street"
+session_year = "2019"
+status = "Referred to APPROPRIATIONS, July 27, 2020 [Senate]"
+title = "An Act amending the act of April 9, 1929 (P.L.343, No.176), known as The Fiscal Code, in emergency COVID-19 response, providing for appropriations from the account and for continuing appropriations."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2019/sb1238"
+
+[[actions]]
+action = "Referred to"
+body = "APPROPRIATIONS"
+chamber = "senate"
+date = "2020-07-27"
+full_action = "Referred to APPROPRIATIONS, July 27, 2020 [Senate]"
+pn = "1860"
+seq = 1
+
+[[printers_numbers]]
+pn = "1860"
+seq = 1
+
+[[sponsors]]
+member_id = "street"
+palegis_name = "STREET"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "tartaglione"
+palegis_name = "TARTAGLIONE"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "muth"
+palegis_name = "MUTH"
+role = "co"
+seq = 2

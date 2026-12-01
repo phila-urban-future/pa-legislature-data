@@ -1,0 +1,47 @@
+bill_id = "hb1620"
+chamber = "house"
+outcome = "died"
+palegis_id = "20170HB1620"
+prime_sponsor = "miccarelli"
+session_year = "2017"
+status = "Referred to CONSUMER AFFAIRS, June 26, 2017 [House]"
+title = "An Act amending the act of October 24, 2012 (P.L.1501, No.191), known as the Wireless Broadband Collocation Act, further providing for short title, for definitions, for regulation of wireless support structures, for processing of applications, for enforcement and for preservation of local governing authority and providing for use of public rights-of-way, for access to municipal poles, for indemnification and for prohibitions."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2017/hb1620"
+
+[[actions]]
+action = "Referred to"
+body = "CONSUMER AFFAIRS"
+chamber = "house"
+date = "2017-06-26"
+full_action = "Referred to CONSUMER AFFAIRS, June 26, 2017 [House]"
+pn = "2146"
+seq = 1
+
+[[printers_numbers]]
+pn = "2146"
+seq = 1
+
+[[sponsors]]
+member_id = "miccarelli"
+palegis_name = "MICCARELLI"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "farry_h142"
+palegis_name = "FARRY"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "snyder"
+palegis_name = "SNYDER"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "bizzarro"
+palegis_name = "BIZZARRO"
+role = "co"
+seq = 3

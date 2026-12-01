@@ -1,0 +1,65 @@
+bill_id = "hb1343"
+chamber = "house"
+outcome = "died"
+palegis_id = "20190HB1343"
+prime_sponsor = "moul"
+session_year = "2019"
+status = "Referred to JUDICIARY, April 29, 2019 [House]"
+title = "An Act amending Title 18 (Crimes and Offenses) of the Pennsylvania Consolidated Statutes, in other offenses, further providing for the offense of drug trafficking sentencing and penalties."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2019/hb1343"
+
+[[actions]]
+action = "Referred to"
+body = "JUDICIARY"
+chamber = "house"
+date = "2019-04-29"
+full_action = "Referred to JUDICIARY, April 29, 2019 [House]"
+pn = "1606"
+seq = 1
+
+[[printers_numbers]]
+pn = "1606"
+seq = 1
+
+[[sponsors]]
+member_id = "moul"
+palegis_name = "MOUL"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "schmitt"
+palegis_name = "SCHMITT"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "zimmerman"
+palegis_name = "ZIMMERMAN"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "millard"
+palegis_name = "MILLARD"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "bernstine_h10"
+palegis_name = "BERNSTINE"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "keefer_h92"
+palegis_name = "KEEFER"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "deluca"
+palegis_name = "DeLUCA"
+role = "co"
+seq = 6

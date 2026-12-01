@@ -1,0 +1,65 @@
+bill_id = "hb871"
+chamber = "house"
+outcome = "died"
+palegis_id = "20230HB0871"
+prime_sponsor = "heffley"
+session_year = "2023"
+status = "Referred to FINANCE, April 10, 2023 [House]"
+title = "An Act amending the act of June 27, 2006 (1st Sp.Sess., P.L.1873, No.1), known as the Taxpayer Relief Act, providing for additional homestead exclusion allocation; and making an appropriation."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2023/hb871"
+
+[[actions]]
+action = "Referred to"
+body = "FINANCE"
+chamber = "house"
+date = "2023-04-10"
+full_action = "Referred to FINANCE, April 10, 2023 [House]"
+pn = "0847"
+seq = 1
+
+[[printers_numbers]]
+pn = "0847"
+seq = 1
+
+[[sponsors]]
+member_id = "heffley"
+palegis_name = "HEFFLEY"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "ciresi"
+palegis_name = "CIRESI"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "mackenzie_h187"
+palegis_name = "R. MACKENZIE"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "shusterman"
+palegis_name = "SHUSTERMAN"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "zimmerman"
+palegis_name = "ZIMMERMAN"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "gillen"
+palegis_name = "GILLEN"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "cabell"
+palegis_name = "CABELL"
+role = "co"
+seq = 6

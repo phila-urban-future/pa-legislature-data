@@ -1,0 +1,59 @@
+bill_id = "sb1147"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20150SB1147"
+prime_sponsor = "kitchen"
+session_year = "2015"
+status = "Referred to JUDICIARY, March 4, 2016 [Senate]"
+title = "An Act amending Title 18 (Crimes and Offenses) of the Pennsylvania Consolidated Statutes, in authorized disposition of offenders, further providing for sentence of persons under the age of 18 for murder, murder of an unborn child and murder of a law enforcement officer."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2015/sb1147"
+
+[[actions]]
+action = "Referred to"
+body = "JUDICIARY"
+chamber = "senate"
+date = "2016-03-04"
+full_action = "Referred to JUDICIARY, March 4, 2016 [Senate]"
+pn = "1576"
+seq = 1
+
+[[printers_numbers]]
+pn = "1576"
+seq = 1
+
+[[sponsors]]
+member_id = "kitchen"
+palegis_name = "KITCHEN"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "schwank"
+palegis_name = "SCHWANK"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "haywood"
+palegis_name = "HAYWOOD"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "leach"
+palegis_name = "LEACH"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "sabatina_s5"
+palegis_name = "SABATINA"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "hughes"
+palegis_name = "HUGHES"
+role = "co"
+seq = 5

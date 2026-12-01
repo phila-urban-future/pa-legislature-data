@@ -1,0 +1,53 @@
+bill_id = "hb2756"
+chamber = "house"
+outcome = "died"
+palegis_id = "20190HB2756"
+prime_sponsor = "oberlander"
+session_year = "2019"
+status = "Referred to LOCAL GOVERNMENT, Aug. 7, 2020 [House]"
+title = "An Act amending the act of August 9, 1955 (P.L.323, No.130), known as The County Code, in fiscal affairs, providing for county local services and occupational tax."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2019/hb2756"
+
+[[actions]]
+action = "Referred to"
+body = "LOCAL GOVERNMENT"
+chamber = "house"
+date = "2020-08-07"
+full_action = "Referred to LOCAL GOVERNMENT, Aug. 7, 2020 [House]"
+pn = "4215"
+seq = 1
+
+[[printers_numbers]]
+pn = "4215"
+seq = 1
+
+[[sponsors]]
+member_id = "oberlander"
+palegis_name = "OBERLANDER"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "conklin"
+palegis_name = "CONKLIN"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "causer"
+palegis_name = "CAUSER"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "ciresi"
+palegis_name = "CIRESI"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "struzzi"
+palegis_name = "STRUZZI"
+role = "co"
+seq = 4
