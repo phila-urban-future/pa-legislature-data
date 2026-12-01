@@ -1,0 +1,35 @@
+bill_id = "hb962"
+chamber = "house"
+outcome = "died"
+palegis_id = "20210HB0962"
+prime_sponsor = "owlett"
+session_year = "2021"
+status = "Referred to JUDICIARY, March 18, 2021 [House]"
+title = "An Act amending the act of July 28, 1953 (P.L.723, No.230), known as the Second Class County Code, in district attorney, assistants and detectives, further providing for filling of vacancies."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2021/hb962"
+
+[[actions]]
+action = "Referred to"
+body = "JUDICIARY"
+chamber = "house"
+date = "2021-03-18"
+full_action = "Referred to JUDICIARY, March 18, 2021 [House]"
+pn = "0972"
+seq = 1
+
+[[printers_numbers]]
+pn = "0972"
+seq = 1
+
+[[sponsors]]
+member_id = "owlett"
+palegis_name = "OWLETT"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "pickett"
+palegis_name = "PICKETT"
+role = "co"
+seq = 1

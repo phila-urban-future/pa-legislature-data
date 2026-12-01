@@ -1,0 +1,93 @@
+bill_id = "sb733"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20210SB0733"
+prime_sponsor = "ward_judy"
+session_year = "2021"
+status = "Re-referred to APPROPRIATIONS, June 16, 2021 [Senate]"
+title = "An Act establishing the Education Opportunity Account Scholarship Program for Exceptional Students; and imposing duties on the Treasury Department, participating schools and resident school districts."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2021/sb733"
+
+[[actions]]
+action = "Referred to"
+body = "EDUCATION"
+chamber = "senate"
+date = "2021-06-03"
+full_action = "Referred to EDUCATION, June 3, 2021 [Senate]"
+pn = "0835"
+seq = 1
+
+[[actions]]
+action = "Reported as committed"
+body = "EDUCATION"
+chamber = "senate"
+date = "2021-06-07"
+full_action = "Reported as committed, June 7, 2021 [Senate]"
+pn = "0835"
+seq = 2
+
+[[actions]]
+action = "First consideration"
+chamber = "senate"
+date = "2021-06-07"
+full_action = "First consideration, June 7, 2021 [Senate]"
+pn = "0835"
+seq = 3
+
+[[actions]]
+action = "Second consideration"
+chamber = "senate"
+date = "2021-06-16"
+full_action = "Second consideration, June 16, 2021 [Senate]"
+pn = "0835"
+seq = 4
+
+[[actions]]
+action = "Re-referred to"
+body = "APPROPRIATIONS"
+chamber = "senate"
+date = "2021-06-16"
+full_action = "Re-referred to APPROPRIATIONS, June 16, 2021 [Senate]"
+pn = "0835"
+seq = 5
+
+[[printers_numbers]]
+pn = "0835"
+seq = 1
+
+[[sponsors]]
+member_id = "ward_judy"
+palegis_name = "J. WARD"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "phillips_hill"
+palegis_name = "PHILLIPS-HILL"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "martin"
+palegis_name = "MARTIN"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "aument"
+palegis_name = "AUMENT"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "disanto"
+palegis_name = "DiSANTO"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "regan"
+palegis_name = "REGAN"
+role = "co"
+seq = 5

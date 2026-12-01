@@ -1,0 +1,71 @@
+bill_id = "sr48"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20210SR0048"
+prime_sponsor = "muth"
+session_year = "2021"
+status = "Referred to EDUCATION, March 22, 2021 [Senate]"
+title = "A Resolution urging Congress to enact broad, comprehensive student loan debt forgiveness."
+type = "Senate Resolution"
+url = "https://www.palegis.us/legislation/bills/2021/sr48"
+
+[[actions]]
+action = "Referred to"
+body = "EDUCATION"
+chamber = "senate"
+date = "2021-03-22"
+full_action = "Referred to EDUCATION, March 22, 2021 [Senate]"
+pn = "0480"
+seq = 1
+
+[[printers_numbers]]
+pn = "0480"
+seq = 1
+
+[[sponsors]]
+member_id = "muth"
+palegis_name = "MUTH"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "williams_lindsey"
+palegis_name = "L. WILLIAMS"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "cappelletti"
+palegis_name = "CAPPELLETTI"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "saval"
+palegis_name = "SAVAL"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "kane"
+palegis_name = "KANE"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "kearney"
+palegis_name = "KEARNEY"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "costa"
+palegis_name = "COSTA"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "street"
+palegis_name = "STREET"
+role = "co"
+seq = 7

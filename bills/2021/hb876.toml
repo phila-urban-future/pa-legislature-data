@@ -1,0 +1,41 @@
+bill_id = "hb876"
+chamber = "house"
+outcome = "died"
+palegis_id = "20210HB0876"
+prime_sponsor = "delozier"
+session_year = "2021"
+status = "Referred to JUDICIARY, March 11, 2021 [House]"
+title = "An Act amending Title 23 (Domestic Relations) of the Pennsylvania Consolidated Statutes, in alimony and support, further providing for alimony pendente lite, counsel fees and expenses."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2021/hb876"
+
+[[actions]]
+action = "Referred to"
+body = "JUDICIARY"
+chamber = "house"
+date = "2021-03-11"
+full_action = "Referred to JUDICIARY, March 11, 2021 [House]"
+pn = "0862"
+seq = 1
+
+[[printers_numbers]]
+pn = "0862"
+seq = 1
+
+[[sponsors]]
+member_id = "delozier"
+palegis_name = "DELOZIER"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "hill_evans"
+palegis_name = "HILL-EVANS"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "ryan"
+palegis_name = "RYAN"
+role = "co"
+seq = 2

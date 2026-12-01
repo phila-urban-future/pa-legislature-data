@@ -1,0 +1,53 @@
+bill_id = "hb1146"
+chamber = "house"
+outcome = "died"
+palegis_id = "20210HB1146"
+prime_sponsor = "boback"
+session_year = "2021"
+status = "Referred to JUDICIARY, April 8, 2021 [House]"
+title = "An Act amending Title 18 (Crimes and Offenses) of the Pennsylvania Consolidated Statutes, in offenses against the family, providing for the offense of unregulated transfer of custody of a child."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2021/hb1146"
+
+[[actions]]
+action = "Referred to"
+body = "JUDICIARY"
+chamber = "house"
+date = "2021-04-08"
+full_action = "Referred to JUDICIARY, April 8, 2021 [House]"
+pn = "1201"
+seq = 1
+
+[[printers_numbers]]
+pn = "1201"
+seq = 1
+
+[[sponsors]]
+member_id = "boback"
+palegis_name = "BOBACK"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "davis"
+palegis_name = "T. DAVIS"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "helm"
+palegis_name = "HELM"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "ciresi"
+palegis_name = "CIRESI"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "neilson"
+palegis_name = "NEILSON"
+role = "co"
+seq = 4

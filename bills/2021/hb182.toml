@@ -1,0 +1,47 @@
+bill_id = "hb182"
+chamber = "house"
+outcome = "died"
+palegis_id = "20210HB0182"
+prime_sponsor = "kosierowski"
+session_year = "2021"
+status = "Referred to EDUCATION, Jan. 15, 2021 [House]"
+title = "An Act amending the act of March 10, 1949 (P.L.30, No.14), known as the Public School Code of 1949, in duties and powers of boards of school directors, further providing for publication of rules, regulations and policies."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2021/hb182"
+
+[[actions]]
+action = "Referred to"
+body = "EDUCATION"
+chamber = "house"
+date = "2021-01-15"
+full_action = "Referred to EDUCATION, Jan. 15, 2021 [House]"
+pn = "0150"
+seq = 1
+
+[[printers_numbers]]
+pn = "0150"
+seq = 1
+
+[[sponsors]]
+member_id = "kosierowski"
+palegis_name = "KOSIEROWSKI"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "frankel"
+palegis_name = "FRANKEL"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "sanchez"
+palegis_name = "SANCHEZ"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "schlossberg"
+palegis_name = "SCHLOSSBERG"
+role = "co"
+seq = 3

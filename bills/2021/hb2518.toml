@@ -1,0 +1,71 @@
+bill_id = "hb2518"
+chamber = "house"
+outcome = "died"
+palegis_id = "20210HB2518"
+prime_sponsor = "zabel"
+session_year = "2021"
+status = "Referred to JUDICIARY, April 14, 2022 [House]"
+title = "An Act amending Title 18 (Crimes and Offenses) of the Pennsylvania Consolidated Statutes, in firearms and other dangerous articles, further providing for firearms not to be carried without a license, for carrying firearms on public streets or public property in Philadelphia, for licenses, for antique firearms and for proof of license and exception."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2021/hb2518"
+
+[[actions]]
+action = "Referred to"
+body = "JUDICIARY"
+chamber = "house"
+date = "2022-04-14"
+full_action = "Referred to JUDICIARY, April 14, 2022 [House]"
+pn = "2997"
+seq = 1
+
+[[printers_numbers]]
+pn = "2997"
+seq = 1
+
+[[sponsors]]
+member_id = "zabel"
+palegis_name = "ZABEL"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "herrin"
+palegis_name = "HERRIN"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "schlossberg"
+palegis_name = "SCHLOSSBERG"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "vitali"
+palegis_name = "VITALI"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "sanchez"
+palegis_name = "SANCHEZ"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "isaacson"
+palegis_name = "ISAACSON"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "warren"
+palegis_name = "WARREN"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "madden"
+palegis_name = "MADDEN"
+role = "co"
+seq = 7

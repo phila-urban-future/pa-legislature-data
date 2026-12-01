@@ -1,0 +1,29 @@
+bill_id = "hr79"
+chamber = "house"
+outcome = "died"
+palegis_id = "20210HR0079"
+prime_sponsor = "grove"
+session_year = "2021"
+status = "Referred to RULES, March 17, 2021 [House]"
+title = "A Resolution providing the State Government Committee with enhanced legislative oversight powers as authorized under House Rules 45 and 51 to properly execute its constitutional duties."
+type = "House Resolution"
+url = "https://www.palegis.us/legislation/bills/2021/hr79"
+
+[[actions]]
+action = "Referred to"
+body = "RULES"
+chamber = "house"
+date = "2021-03-17"
+full_action = "Referred to RULES, March 17, 2021 [House]"
+pn = "0960"
+seq = 1
+
+[[printers_numbers]]
+pn = "0960"
+seq = 1
+
+[[sponsors]]
+member_id = "grove"
+palegis_name = "GROVE"
+role = "prime"
+seq = 0

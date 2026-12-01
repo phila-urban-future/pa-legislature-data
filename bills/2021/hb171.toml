@@ -1,0 +1,53 @@
+bill_id = "hb171"
+chamber = "house"
+outcome = "died"
+palegis_id = "20210HB0171"
+prime_sponsor = "deluca"
+session_year = "2021"
+status = "Referred to HEALTH, Jan. 14, 2021 [House]"
+title = "An Act limiting restrictive covenants in health care practitioner employment agreements."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2021/hb171"
+
+[[actions]]
+action = "Referred to"
+body = "HEALTH"
+chamber = "house"
+date = "2021-01-14"
+full_action = "Referred to HEALTH, Jan. 14, 2021 [House]"
+pn = "0138"
+seq = 1
+
+[[printers_numbers]]
+pn = "0138"
+seq = 1
+
+[[sponsors]]
+member_id = "deluca"
+palegis_name = "DeLUCA"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "freeman"
+palegis_name = "FREEMAN"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "ciresi"
+palegis_name = "CIRESI"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "mcclinton"
+palegis_name = "McCLINTON"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "welby"
+palegis_name = "WELBY"
+role = "co"
+seq = 4

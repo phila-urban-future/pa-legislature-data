@@ -1,0 +1,47 @@
+bill_id = "hb2717"
+chamber = "house"
+outcome = "died"
+palegis_id = "20210HB2717"
+prime_sponsor = "rabb"
+session_year = "2021"
+status = "Referred to JUDICIARY, June 30, 2022 [House]"
+title = "An Act amending Title 18 (Crimes and Offenses) of the Pennsylvania Consolidated Statutes, in general provisions, providing for inflation adjustment; in theft and related offenses, further providing for retail theft, for library theft and for theft of secondary metal; and, in trade and commerce, further providing for buying or exchanging Federal Supplemental Nutrition Assistance Program (SNAP) benefit coupons, stamps, authorization cards or access devices."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2021/hb2717"
+
+[[actions]]
+action = "Referred to"
+body = "JUDICIARY"
+chamber = "house"
+date = "2022-06-30"
+full_action = "Referred to JUDICIARY, June 30, 2022 [House]"
+pn = "3338"
+seq = 1
+
+[[printers_numbers]]
+pn = "3338"
+seq = 1
+
+[[sponsors]]
+member_id = "rabb"
+palegis_name = "RABB"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "sanchez"
+palegis_name = "SANCHEZ"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "ciresi"
+palegis_name = "CIRESI"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "sims"
+palegis_name = "SIMS"
+role = "co"
+seq = 3

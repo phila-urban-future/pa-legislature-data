@@ -1,0 +1,53 @@
+bill_id = "hb1734"
+chamber = "house"
+outcome = "died"
+palegis_id = "20210HB1734"
+prime_sponsor = "ryan"
+session_year = "2021"
+status = "Referred to FINANCE, July 30, 2021 [House]"
+title = "An Act amending the act of June 27, 2006 (1st Sp.Sess., P.L.1873, No.1), known as the Taxpayer Relief Act, in senior citizens property tax and rent rebate assistance, further providing for definitions."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2021/hb1734"
+
+[[actions]]
+action = "Referred to"
+body = "FINANCE"
+chamber = "house"
+date = "2021-07-30"
+full_action = "Referred to FINANCE, July 30, 2021 [House]"
+pn = "1965"
+seq = 1
+
+[[printers_numbers]]
+pn = "1965"
+seq = 1
+
+[[sponsors]]
+member_id = "ryan"
+palegis_name = "RYAN"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "ciresi"
+palegis_name = "CIRESI"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "jozwiak"
+palegis_name = "JOZWIAK"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "williams_craig"
+palegis_name = "C. WILLIAMS"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "otten"
+palegis_name = "OTTEN"
+role = "co"
+seq = 4

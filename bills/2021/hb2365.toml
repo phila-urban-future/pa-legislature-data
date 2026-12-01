@@ -1,0 +1,77 @@
+bill_id = "hb2365"
+chamber = "house"
+outcome = "died"
+palegis_id = "20210HB2365"
+prime_sponsor = "fritz"
+session_year = "2021"
+status = "Referred to ENVIRONMENTAL RESOURCES AND ENERGY, March 8, 2022 [House]"
+title = "An Act amending Title 27 (Environmental Resources) of the Pennsylvania Consolidated Statutes, providing for permit review process and establishing the Permitting Technology Restricted Account."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2021/hb2365"
+
+[[actions]]
+action = "Referred to"
+body = "ENVIRONMENTAL RESOURCES AND ENERGY"
+chamber = "house"
+date = "2022-03-08"
+full_action = "Referred to ENVIRONMENTAL RESOURCES AND ENERGY, March 8, 2022 [House]"
+pn = "2779"
+seq = 1
+
+[[printers_numbers]]
+pn = "2779"
+seq = 1
+
+[[sponsors]]
+member_id = "fritz"
+palegis_name = "FRITZ"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "bernstine_h10"
+palegis_name = "BERNSTINE"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "hamm"
+palegis_name = "HAMM"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "delrosso"
+palegis_name = "LEWIS DELROSSO"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "millard"
+palegis_name = "MILLARD"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "moul"
+palegis_name = "MOUL"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "jozwiak"
+palegis_name = "JOZWIAK"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "pickett"
+palegis_name = "PICKETT"
+role = "co"
+seq = 7
+
+[[sponsors]]
+member_id = "zimmerman"
+palegis_name = "ZIMMERMAN"
+role = "co"
+seq = 8

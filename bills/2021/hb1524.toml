@@ -1,0 +1,71 @@
+bill_id = "hb1524"
+chamber = "house"
+outcome = "died"
+palegis_id = "20210HB1524"
+prime_sponsor = "longietti"
+session_year = "2021"
+status = "Referred to INSURANCE, June 1, 2021 [House]"
+title = "An Act amending the act of December 15, 1982 (P.L.1291, No.292), known as the Medicare Supplement Insurance Act, further providing for requirements for replacement."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2021/hb1524"
+
+[[actions]]
+action = "Referred to"
+body = "INSURANCE"
+chamber = "house"
+date = "2021-06-01"
+full_action = "Referred to INSURANCE, June 1, 2021 [House]"
+pn = "1651"
+seq = 1
+
+[[printers_numbers]]
+pn = "1651"
+seq = 1
+
+[[sponsors]]
+member_id = "longietti"
+palegis_name = "LONGIETTI"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "freeman"
+palegis_name = "FREEMAN"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "hill_evans"
+palegis_name = "HILL-EVANS"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "sanchez"
+palegis_name = "SANCHEZ"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "hohenstein"
+palegis_name = "HOHENSTEIN"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "zimmerman"
+palegis_name = "ZIMMERMAN"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "howard"
+palegis_name = "HOWARD"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "ciresi"
+palegis_name = "CIRESI"
+role = "co"
+seq = 7

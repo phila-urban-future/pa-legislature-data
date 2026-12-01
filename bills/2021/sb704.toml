@@ -1,0 +1,187 @@
+bill_id = "sb704"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20210SB0704"
+prime_sponsor = "baker"
+session_year = "2021"
+status = "Referred to JUDICIARY, April 7, 2022 [House]"
+title = "An Act amending Title 18 (Crimes and Offenses) of the Pennsylvania Consolidated Statutes, in sexual offenses, further providing for the offense of institutional sexual assault."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2021/sb704"
+
+[[actions]]
+action = "Referred to"
+body = "JUDICIARY"
+chamber = "senate"
+date = "2021-05-21"
+full_action = "Referred to JUDICIARY, May 21, 2021 [Senate]"
+pn = "0789"
+seq = 1
+
+[[actions]]
+action = "Reported as amended"
+body = "JUDICIARY"
+chamber = "senate"
+date = "2021-05-25"
+full_action = "Reported as amended, May 25, 2021 [Senate]"
+pn = "0804"
+seq = 2
+
+[[actions]]
+action = "First consideration"
+chamber = "senate"
+date = "2021-05-25"
+full_action = "First consideration, May 25, 2021 [Senate]"
+pn = "0804"
+seq = 3
+
+[[actions]]
+action = "Laid on the table"
+chamber = "senate"
+date = "2021-06-22"
+full_action = "Laid on the table, June 22, 2021 [Senate]"
+pn = "0804"
+seq = 4
+
+[[actions]]
+action = "Removed from table"
+chamber = "senate"
+date = "2021-06-22"
+full_action = "Removed from table, June 22, 2021 [Senate]"
+pn = "0804"
+seq = 5
+
+[[actions]]
+action = "Second consideration"
+chamber = "senate"
+date = "2021-06-25"
+full_action = "Second consideration, June 25, 2021 [Senate]"
+pn = "0804"
+seq = 6
+
+[[actions]]
+action = "Laid on the table"
+chamber = "senate"
+date = "2021-10-19"
+full_action = "Laid on the table, Oct. 19, 2021 [Senate]"
+pn = "0804"
+seq = 7
+
+[[actions]]
+action = "Removed from table"
+chamber = "senate"
+date = "2021-10-19"
+full_action = "Removed from table, Oct. 19, 2021 [Senate]"
+pn = "0804"
+seq = 8
+
+[[actions]]
+action = "Laid on the table"
+chamber = "senate"
+date = "2022-01-18"
+full_action = "Laid on the table, Jan. 18, 2022 [Senate]"
+pn = "0804"
+seq = 9
+
+[[actions]]
+action = "Removed from table"
+chamber = "senate"
+date = "2022-01-18"
+full_action = "Removed from table, Jan. 18, 2022 [Senate]"
+pn = "0804"
+seq = 10
+
+[[actions]]
+action = "Third consideration and final passage"
+chamber = "senate"
+date = "2022-04-05"
+full_action = "Third consideration and final passage, April 5, 2022 (47-2) [Senate]"
+pn = "0804"
+seq = 11
+tally = "47-2"
+
+[[actions]]
+action = "(Remarks see Senate Journal Page"
+chamber = "senate"
+date = "2022-04-05"
+full_action = "(Remarks see Senate Journal Page 245-246), April 5, 2022 [Senate]"
+pn = "0804"
+seq = 12
+
+[[actions]]
+action = "In the House"
+chamber = "house"
+full_action = "In the House [House]"
+pn = "0804"
+seq = 13
+
+[[actions]]
+action = "Referred to"
+body = "JUDICIARY"
+chamber = "house"
+date = "2022-04-07"
+full_action = "Referred to JUDICIARY, April 7, 2022 [House]"
+pn = "0804"
+seq = 14
+
+[[printers_numbers]]
+pn = "0804"
+seq = 1
+
+[[printers_numbers]]
+pn = "0789"
+seq = 2
+
+[[sponsors]]
+member_id = "baker"
+palegis_name = "BAKER"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "martin"
+palegis_name = "MARTIN"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "vogel"
+palegis_name = "VOGEL"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "santarsiero"
+palegis_name = "SANTARSIERO"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "fontana"
+palegis_name = "FONTANA"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "mastriano"
+palegis_name = "MASTRIANO"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "stefano"
+palegis_name = "STEFANO"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "schwank"
+palegis_name = "SCHWANK"
+role = "co"
+seq = 7
+
+[[sponsors]]
+member_id = "mensch"
+palegis_name = "MENSCH"
+role = "co"
+seq = 8

@@ -1,0 +1,65 @@
+bill_id = "hb2132"
+chamber = "house"
+outcome = "died"
+palegis_id = "20210HB2132"
+prime_sponsor = "struzzi"
+session_year = "2021"
+status = "Referred to LABOR AND INDUSTRY, Dec. 7, 2021 [House]"
+title = "An Act amending the act of June 28, 1935 (P.L.477, No.193), referred to as the Enforcement Officer Disability Benefits Law, further providing for disability benefits for campus police officers and for definitions."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2021/hb2132"
+
+[[actions]]
+action = "Referred to"
+body = "LABOR AND INDUSTRY"
+chamber = "house"
+date = "2021-12-07"
+full_action = "Referred to LABOR AND INDUSTRY, Dec. 7, 2021 [House]"
+pn = "2477"
+seq = 1
+
+[[printers_numbers]]
+pn = "2477"
+seq = 1
+
+[[sponsors]]
+member_id = "struzzi"
+palegis_name = "STRUZZI"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "hill_evans"
+palegis_name = "HILL-EVANS"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "smith"
+palegis_name = "SMITH"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "millard"
+palegis_name = "MILLARD"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "snyder"
+palegis_name = "SNYDER"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "oberlander"
+palegis_name = "OBERLANDER"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "ciresi"
+palegis_name = "CIRESI"
+role = "co"
+seq = 6

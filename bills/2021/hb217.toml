@@ -1,0 +1,79 @@
+bill_id = "hb217"
+chamber = "house"
+outcome = "died"
+palegis_id = "20210HB0217"
+prime_sponsor = "saylor"
+session_year = "2021"
+status = "Re-committed to APPROPRIATIONS, Jan. 27, 2021 [House]"
+title = "A Supplement to the act of May 29, 2020 (P.L. , No.1A), known as the General Appropriation Act of 2020, further providing for additional appropriations from the General Fund for the expenses of the Executive Department for the fiscal year July 1, 2020, to June 30, 2021."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2021/hb217"
+
+[[actions]]
+action = "Referred to"
+body = "APPROPRIATIONS"
+chamber = "house"
+date = "2021-01-22"
+full_action = "Referred to APPROPRIATIONS, Jan. 22, 2021 [House]"
+pn = "0183"
+seq = 1
+
+[[actions]]
+action = "Reported as committed"
+body = "APPROPRIATIONS"
+chamber = "house"
+date = "2021-01-26"
+full_action = "Reported as committed, Jan. 26, 2021 [House]"
+pn = "0183"
+seq = 2
+
+[[actions]]
+action = "First consideration"
+chamber = "house"
+date = "2021-01-26"
+full_action = "First consideration, Jan. 26, 2021 [House]"
+pn = "0183"
+seq = 3
+
+[[actions]]
+action = "Laid on the table"
+chamber = "house"
+date = "2021-01-26"
+full_action = "Laid on the table, Jan. 26, 2021 [House]"
+pn = "0183"
+seq = 4
+
+[[actions]]
+action = "Removed from table"
+chamber = "house"
+date = "2021-01-26"
+full_action = "Removed from table, Jan. 26, 2021 [House]"
+pn = "0183"
+seq = 5
+
+[[actions]]
+action = "Second consideration"
+chamber = "house"
+date = "2021-01-27"
+full_action = "Second consideration, Jan. 27, 2021 [House]"
+pn = "0183"
+seq = 6
+
+[[actions]]
+action = "Re-committed to"
+body = "APPROPRIATIONS"
+chamber = "house"
+date = "2021-01-27"
+full_action = "Re-committed to APPROPRIATIONS, Jan. 27, 2021 [House]"
+pn = "0183"
+seq = 7
+
+[[printers_numbers]]
+pn = "0183"
+seq = 1
+
+[[sponsors]]
+member_id = "saylor"
+palegis_name = "SAYLOR"
+role = "prime"
+seq = 0

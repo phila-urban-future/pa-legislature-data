@@ -1,0 +1,41 @@
+bill_id = "hb507"
+chamber = "house"
+outcome = "died"
+palegis_id = "20210HB0507"
+prime_sponsor = "deluca"
+session_year = "2021"
+status = "Referred to JUDICIARY, Feb. 11, 2021 [House]"
+title = "An Act amending Title 18 (Crimes and Offenses) of the Pennsylvania Consolidated Statutes, in trade and commerce, providing for the offense of unlawful employment of undocumented individuals and imposing a penalty."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2021/hb507"
+
+[[actions]]
+action = "Referred to"
+body = "JUDICIARY"
+chamber = "house"
+date = "2021-02-11"
+full_action = "Referred to JUDICIARY, Feb. 11, 2021 [House]"
+pn = "0473"
+seq = 1
+
+[[printers_numbers]]
+pn = "0473"
+seq = 1
+
+[[sponsors]]
+member_id = "deluca"
+palegis_name = "DeLUCA"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "schweyer_h22"
+palegis_name = "SCHWEYER"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "neilson"
+palegis_name = "NEILSON"
+role = "co"
+seq = 2

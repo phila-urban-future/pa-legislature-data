@@ -1,0 +1,83 @@
+bill_id = "sb1142"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20210SB1142"
+prime_sponsor = "tomlinson_s6"
+session_year = "2021"
+status = "Referred to LABOR AND INDUSTRY, March 11, 2022 [Senate]"
+title = "An Act amending the act of August 15, 1961 (P.L.987, No.442), known as the Pennsylvania Prevailing Wage Act, further providing for prevailing wage."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2021/sb1142"
+
+[[actions]]
+action = "Referred to"
+body = "LABOR AND INDUSTRY"
+chamber = "senate"
+date = "2022-03-11"
+full_action = "Referred to LABOR AND INDUSTRY, March 11, 2022 [Senate]"
+pn = "1480"
+seq = 1
+
+[[printers_numbers]]
+pn = "1480"
+seq = 1
+
+[[sponsors]]
+member_id = "tomlinson_s6"
+palegis_name = "TOMLINSON"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "tartaglione"
+palegis_name = "TARTAGLIONE"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "hughes"
+palegis_name = "HUGHES"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "fontana"
+palegis_name = "FONTANA"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "kane"
+palegis_name = "KANE"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "mensch"
+palegis_name = "MENSCH"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "comitta"
+palegis_name = "COMITTA"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "schwank"
+palegis_name = "SCHWANK"
+role = "co"
+seq = 7
+
+[[sponsors]]
+member_id = "saval"
+palegis_name = "SAVAL"
+role = "co"
+seq = 8
+
+[[sponsors]]
+member_id = "dillon"
+palegis_name = "DILLON"
+role = "co"
+seq = 9

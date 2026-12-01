@@ -1,0 +1,29 @@
+bill_id = "sb1248"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20210SB1248"
+prime_sponsor = "corman"
+session_year = "2021"
+status = "Referred to STATE GOVERNMENT, May 24, 2022 [Senate]"
+title = "An Act authorizing the Department of General Services, with the approval of the Governor, to grant and convey certain lands and improvements situate in Benner Township, Centre County, to the Centre County Industrial Development Corporation."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2021/sb1248"
+
+[[actions]]
+action = "Referred to"
+body = "STATE GOVERNMENT"
+chamber = "senate"
+date = "2022-05-24"
+full_action = "Referred to STATE GOVERNMENT, May 24, 2022 [Senate]"
+pn = "1676"
+seq = 1
+
+[[printers_numbers]]
+pn = "1676"
+seq = 1
+
+[[sponsors]]
+member_id = "corman"
+palegis_name = "CORMAN"
+role = "prime"
+seq = 0

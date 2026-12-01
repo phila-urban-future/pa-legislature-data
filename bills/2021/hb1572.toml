@@ -1,0 +1,53 @@
+bill_id = "hb1572"
+chamber = "house"
+outcome = "died"
+palegis_id = "20210HB1572"
+prime_sponsor = "heffley"
+session_year = "2021"
+status = "Referred to JUDICIARY, June 8, 2021 [House]"
+title = "An Act amending Title 42 (Judiciary and Judicial Procedure) of the Pennsylvania Consolidated Statutes, in general provisions relating to civil actions and proceedings, further providing for comparative negligence."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2021/hb1572"
+
+[[actions]]
+action = "Referred to"
+body = "JUDICIARY"
+chamber = "house"
+date = "2021-06-08"
+full_action = "Referred to JUDICIARY, June 8, 2021 [House]"
+pn = "1709"
+seq = 1
+
+[[printers_numbers]]
+pn = "1709"
+seq = 1
+
+[[sponsors]]
+member_id = "heffley"
+palegis_name = "HEFFLEY"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "rowe"
+palegis_name = "ROWE"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "brown_h189"
+palegis_name = "R. BROWN"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "rader"
+palegis_name = "RADER"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "hershey"
+palegis_name = "HERSHEY"
+role = "co"
+seq = 4

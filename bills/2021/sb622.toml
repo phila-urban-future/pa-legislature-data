@@ -1,0 +1,103 @@
+bill_id = "sb622"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20210SB0622"
+prime_sponsor = "pittman"
+session_year = "2021"
+status = "Referred to STATE GOVERNMENT, May 25, 2022 [House]"
+title = "An Act amending Title 71 (State Government) of the Pennsylvania Consolidated Statutes, in preliminary provisions relating to retirement for State employees and officers, further providing for definitions."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2021/sb622"
+
+[[actions]]
+action = "Referred to"
+body = "FINANCE"
+chamber = "senate"
+date = "2021-05-20"
+full_action = "Referred to FINANCE, May 20, 2021 [Senate]"
+pn = "0779"
+seq = 1
+
+[[actions]]
+action = "Reported as committed"
+body = "FINANCE"
+chamber = "senate"
+date = "2022-02-09"
+full_action = "Reported as committed, Feb. 9, 2022 [Senate]"
+pn = "0779"
+seq = 2
+
+[[actions]]
+action = "First consideration"
+chamber = "senate"
+date = "2022-02-09"
+full_action = "First consideration, Feb. 9, 2022 [Senate]"
+pn = "0779"
+seq = 3
+
+[[actions]]
+action = "Second consideration"
+chamber = "senate"
+date = "2022-04-05"
+full_action = "Second consideration, April 5, 2022 [Senate]"
+pn = "0779"
+seq = 4
+
+[[actions]]
+action = "Re-referred to"
+body = "APPROPRIATIONS"
+chamber = "senate"
+date = "2022-04-05"
+full_action = "Re-referred to APPROPRIATIONS, April 5, 2022 [Senate]"
+pn = "0779"
+seq = 5
+
+[[actions]]
+action = "Re-reported as committed"
+body = "APPROPRIATIONS"
+chamber = "senate"
+date = "2022-05-23"
+full_action = "Re-reported as committed, May 23, 2022 [Senate]"
+pn = "0779"
+seq = 6
+
+[[actions]]
+action = "Third consideration and final passage"
+chamber = "senate"
+date = "2022-05-24"
+full_action = "Third consideration and final passage, May 24, 2022 (45-0) [Senate]"
+pn = "0779"
+seq = 7
+tally = "45-0"
+
+[[actions]]
+action = "In the House"
+chamber = "house"
+full_action = "In the House [House]"
+pn = "0779"
+seq = 8
+
+[[actions]]
+action = "Referred to"
+body = "STATE GOVERNMENT"
+chamber = "house"
+date = "2022-05-25"
+full_action = "Referred to STATE GOVERNMENT, May 25, 2022 [House]"
+pn = "0779"
+seq = 9
+
+[[printers_numbers]]
+pn = "0779"
+seq = 1
+
+[[sponsors]]
+member_id = "pittman"
+palegis_name = "PITTMAN"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "stefano"
+palegis_name = "STEFANO"
+role = "co"
+seq = 1

@@ -1,0 +1,35 @@
+bill_id = "hb2477"
+chamber = "house"
+outcome = "died"
+palegis_id = "20210HB2477"
+prime_sponsor = "cruz"
+session_year = "2021"
+status = "Referred to EDUCATION, April 4, 2022 [House]"
+title = "An Act amending the act of March 10, 1949 (P.L.30, No.14), known as the Public School Code of 1949, in safe schools, providing for policy relating to clear backpacks."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2021/hb2477"
+
+[[actions]]
+action = "Referred to"
+body = "EDUCATION"
+chamber = "house"
+date = "2022-04-04"
+full_action = "Referred to EDUCATION, April 4, 2022 [House]"
+pn = "2922"
+seq = 1
+
+[[printers_numbers]]
+pn = "2922"
+seq = 1
+
+[[sponsors]]
+member_id = "cruz"
+palegis_name = "CRUZ"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "guenst"
+palegis_name = "GUENST"
+role = "co"
+seq = 1

@@ -1,0 +1,70 @@
+bill_id = "hb1230"
+chamber = "house"
+outcome = "died"
+palegis_id = "20210HB1230"
+prime_sponsor = "mehaffie"
+session_year = "2021"
+status = "Laid on the table, Sept. 21, 2021 [House]"
+title = "An Act amending Title 75 (Vehicles) of the Pennsylvania Consolidated Statutes, in liquid fuels and fuels tax, further providing for political subdivision and volunteer service use of tax-free motor fuels."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2021/hb1230"
+
+[[actions]]
+action = "Referred to"
+body = "FINANCE"
+chamber = "house"
+date = "2021-04-20"
+full_action = "Referred to FINANCE, April 20, 2021 [House]"
+pn = "1295"
+seq = 1
+
+[[actions]]
+action = "Reported as committed"
+body = "FINANCE"
+chamber = "house"
+date = "2021-05-26"
+full_action = "Reported as committed, May 26, 2021 [House]"
+pn = "1295"
+seq = 2
+
+[[actions]]
+action = "First consideration"
+chamber = "house"
+date = "2021-05-26"
+full_action = "First consideration, May 26, 2021 [House]"
+pn = "1295"
+seq = 3
+
+[[actions]]
+action = "Laid on the table"
+chamber = "house"
+date = "2021-05-26"
+full_action = "Laid on the table, May 26, 2021 [House]"
+pn = "1295"
+seq = 4
+
+[[actions]]
+action = "Removed from table"
+chamber = "house"
+date = "2021-09-21"
+full_action = "Removed from table, Sept. 21, 2021 [House]"
+pn = "1295"
+seq = 5
+
+[[actions]]
+action = "Laid on the table"
+chamber = "house"
+date = "2021-09-21"
+full_action = "Laid on the table, Sept. 21, 2021 [House]"
+pn = "1295"
+seq = 6
+
+[[printers_numbers]]
+pn = "1295"
+seq = 1
+
+[[sponsors]]
+member_id = "mehaffie"
+palegis_name = "MEHAFFIE"
+role = "prime"
+seq = 0

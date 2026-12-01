@@ -1,0 +1,182 @@
+bill_id = "sb191"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20210SB0191"
+prime_sponsor = "ward_judy"
+session_year = "2021"
+status = "Referred to LABOR AND INDUSTRY, March 24, 2021 [House]"
+title = "An Act amending the act of November 10, 1999 (P.L.491, No.45), known as the Pennsylvania Construction Code Act, in preliminary provisions, further providing for definitions and for application."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2021/sb191"
+
+[[actions]]
+action = "Referred to"
+body = "LABOR AND INDUSTRY"
+chamber = "senate"
+date = "2021-02-10"
+full_action = "Referred to LABOR AND INDUSTRY, Feb. 10, 2021 [Senate]"
+pn = "0159"
+seq = 1
+
+[[actions]]
+action = "Reported as committed"
+body = "LABOR AND INDUSTRY"
+chamber = "senate"
+date = "2021-02-23"
+full_action = "Reported as committed, Feb. 23, 2021 [Senate]"
+pn = "0159"
+seq = 2
+
+[[actions]]
+action = "First consideration"
+chamber = "senate"
+date = "2021-02-23"
+full_action = "First consideration, Feb. 23, 2021 [Senate]"
+pn = "0159"
+seq = 3
+
+[[actions]]
+action = "Second consideration, with amendments"
+chamber = "senate"
+date = "2021-03-16"
+full_action = "Second consideration, with amendments, March 16, 2021 [Senate]"
+pn = "0442"
+seq = 4
+
+[[actions]]
+action = "(Remarks see Senate Journal Page"
+chamber = "senate"
+date = "2021-03-16"
+full_action = "(Remarks see Senate Journal Page 326-327), March 16, 2021 [Senate]"
+pn = "0442"
+seq = 5
+
+[[actions]]
+action = "Third consideration and final passage"
+chamber = "senate"
+date = "2021-03-24"
+full_action = "Third consideration and final passage, March 24, 2021 (29-18) [Senate]"
+pn = "0442"
+seq = 6
+tally = "29-18"
+
+[[actions]]
+action = "Vote on final passage reconsidered"
+chamber = "senate"
+date = "2021-03-24"
+full_action = "Vote on final passage reconsidered, March 24, 2021 [Senate]"
+pn = "0442"
+seq = 7
+
+[[actions]]
+action = "Final passage"
+chamber = "senate"
+date = "2021-03-24"
+full_action = "Final passage, March 24, 2021 (28-19) [Senate]"
+pn = "0442"
+seq = 8
+tally = "28-19"
+
+[[actions]]
+action = "(Remarks see Senate Journal Page"
+chamber = "senate"
+date = "2021-03-24"
+full_action = "(Remarks see Senate Journal Page 380-381), March 24, 2021 [Senate]"
+pn = "0442"
+seq = 9
+
+[[actions]]
+action = "In the House"
+chamber = "house"
+full_action = "In the House [House]"
+pn = "0442"
+seq = 10
+
+[[actions]]
+action = "Referred to"
+body = "LABOR AND INDUSTRY"
+chamber = "house"
+date = "2021-03-24"
+full_action = "Referred to LABOR AND INDUSTRY, March 24, 2021 [House]"
+pn = "0442"
+seq = 11
+
+[[printers_numbers]]
+pn = "0442"
+seq = 1
+
+[[printers_numbers]]
+pn = "0159"
+seq = 2
+
+[[sponsors]]
+member_id = "ward_judy"
+palegis_name = "J. WARD"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "regan"
+palegis_name = "REGAN"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "phillips_hill"
+palegis_name = "PHILLIPS-HILL"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "langerholc"
+palegis_name = "LANGERHOLC"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "stefano"
+palegis_name = "STEFANO"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "disanto"
+palegis_name = "DiSANTO"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "aument"
+palegis_name = "AUMENT"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "mastriano"
+palegis_name = "MASTRIANO"
+role = "co"
+seq = 7
+
+[[sponsors]]
+member_id = "baker"
+palegis_name = "BAKER"
+role = "co"
+seq = 8
+
+[[sponsors]]
+member_id = "hutchinson"
+palegis_name = "HUTCHINSON"
+role = "co"
+seq = 9
+
+[[sponsors]]
+member_id = "pittman"
+palegis_name = "PITTMAN"
+role = "co"
+seq = 10
+
+[[sponsors]]
+member_id = "mensch"
+palegis_name = "MENSCH"
+role = "co"
+seq = 11

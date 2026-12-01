@@ -1,0 +1,29 @@
+bill_id = "hb443"
+chamber = "house"
+outcome = "died"
+palegis_id = "20210HB0443"
+prime_sponsor = "bradford"
+session_year = "2021"
+status = "Referred to APPROPRIATIONS, March 1, 2021 [House]"
+title = 'A Supplement to the act of April 1, 1863 (P.L.213, No.227), entitled "An act to accept the grant of Public Lands, by the United States, to the several states, for the endowment of Agricultural Colleges," making appropriations for carrying the same into effect; providing for a basis for payments of such appropriations, for a method of accounting for the funds appropriated and for certain fiscal information disclosure; and making an appropriation from a restricted account within the Agricultural College Land Scrip Fund.'
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2021/hb443"
+
+[[actions]]
+action = "Referred to"
+body = "APPROPRIATIONS"
+chamber = "house"
+date = "2021-03-01"
+full_action = "Referred to APPROPRIATIONS, March 1, 2021 [House]"
+pn = "0700"
+seq = 1
+
+[[printers_numbers]]
+pn = "0700"
+seq = 1
+
+[[sponsors]]
+member_id = "bradford"
+palegis_name = "BRADFORD"
+role = "prime"
+seq = 0

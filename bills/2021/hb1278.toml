@@ -1,0 +1,83 @@
+bill_id = "hb1278"
+chamber = "house"
+outcome = "died"
+palegis_id = "20210HB1278"
+prime_sponsor = "hill_evans"
+session_year = "2021"
+status = "Corrective Reprint, Printer's No. 2708, Feb. 4, 2022 [House]"
+title = "An Act amending Title 75 (Vehicles) of the Pennsylvania Consolidated Statutes, in licensing of drivers, providing for Relief from Administrative Suspension Program."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2021/hb1278"
+
+[[actions]]
+action = "Referred to"
+body = "TRANSPORTATION"
+chamber = "house"
+date = "2021-04-23"
+full_action = "Referred to TRANSPORTATION, April 23, 2021 [House]"
+pn = "1358"
+seq = 1
+
+[[actions]]
+action = "Corrective Reprint, Printer's No."
+chamber = "house"
+date = "2022-02-04"
+full_action = "Corrective Reprint, Printer's No. 2708, Feb. 4, 2022 [House]"
+pn = "2708"
+seq = 2
+
+[[printers_numbers]]
+pn = "2708"
+seq = 1
+
+[[printers_numbers]]
+pn = "1358"
+seq = 2
+
+[[sponsors]]
+member_id = "hill_evans"
+palegis_name = "HILL-EVANS"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "burgos"
+palegis_name = "BURGOS"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "sturla"
+palegis_name = "STURLA"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "sanchez"
+palegis_name = "SANCHEZ"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "guzman"
+palegis_name = "GUZMAN"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "briggs"
+palegis_name = "BRIGGS"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "davis_h35"
+palegis_name = "A. DAVIS"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "kinsey"
+palegis_name = "KINSEY"
+role = "co"
+seq = 7

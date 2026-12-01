@@ -1,0 +1,35 @@
+bill_id = "hb499"
+chamber = "house"
+outcome = "died"
+palegis_id = "20210HB0499"
+prime_sponsor = "warren"
+session_year = "2021"
+status = "Referred to AGRICULTURE AND RURAL AFFAIRS, Feb. 10, 2021 [House]"
+title = "An Act amending Title 3 (Agriculture) of the Pennsylvania Consolidated Statutes, in retail food facility safety, prohibiting return of groceries and other foodstuffs during COVID-19 disaster emergency."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2021/hb499"
+
+[[actions]]
+action = "Referred to"
+body = "AGRICULTURE AND RURAL AFFAIRS"
+chamber = "house"
+date = "2021-02-10"
+full_action = "Referred to AGRICULTURE AND RURAL AFFAIRS, Feb. 10, 2021 [House]"
+pn = "0462"
+seq = 1
+
+[[printers_numbers]]
+pn = "0462"
+seq = 1
+
+[[sponsors]]
+member_id = "warren"
+palegis_name = "WARREN"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "sanchez"
+palegis_name = "SANCHEZ"
+role = "co"
+seq = 1

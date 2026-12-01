@@ -1,0 +1,125 @@
+bill_id = "hb2126"
+chamber = "house"
+outcome = "died"
+palegis_id = "20210HB2126"
+prime_sponsor = "schroeder"
+session_year = "2021"
+status = "Referred to TRANSPORTATION, Feb. 14, 2022 [Senate]"
+title = "An Act amending Title 74 (Transportation) of the Pennsylvania Consolidated Statutes, in preliminary provisions relating to aviation, further providing for Aviation Restricted Account; and making a related repeal."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2021/hb2126"
+
+[[actions]]
+action = "Referred to"
+body = "TRANSPORTATION"
+chamber = "house"
+date = "2021-12-02"
+full_action = "Referred to TRANSPORTATION, Dec. 2, 2021 [House]"
+pn = "2464"
+seq = 1
+
+[[actions]]
+action = "Reported as committed"
+body = "TRANSPORTATION"
+chamber = "house"
+date = "2022-01-25"
+full_action = "Reported as committed, Jan. 25, 2022 [House]"
+pn = "2464"
+seq = 2
+
+[[actions]]
+action = "First consideration"
+chamber = "house"
+date = "2022-01-25"
+full_action = "First consideration, Jan. 25, 2022 [House]"
+pn = "2464"
+seq = 3
+
+[[actions]]
+action = "Laid on the table"
+chamber = "house"
+date = "2022-01-25"
+full_action = "Laid on the table, Jan. 25, 2022 [House]"
+pn = "2464"
+seq = 4
+
+[[actions]]
+action = "Removed from table"
+chamber = "house"
+date = "2022-02-07"
+full_action = "Removed from table, Feb. 7, 2022 [House]"
+pn = "2464"
+seq = 5
+
+[[actions]]
+action = "Second consideration"
+chamber = "house"
+date = "2022-02-08"
+full_action = "Second consideration, Feb. 8, 2022 [House]"
+pn = "2464"
+seq = 6
+
+[[actions]]
+action = "Re-committed to"
+body = "APPROPRIATIONS"
+chamber = "house"
+date = "2022-02-08"
+full_action = "Re-committed to APPROPRIATIONS, Feb. 8, 2022 [House]"
+pn = "2464"
+seq = 7
+
+[[actions]]
+action = "Re-reported as committed"
+body = "APPROPRIATIONS"
+chamber = "house"
+date = "2022-02-09"
+full_action = "Re-reported as committed, Feb. 9, 2022 [House]"
+pn = "2464"
+seq = 8
+
+[[actions]]
+action = "Third consideration and final passage"
+chamber = "house"
+date = "2022-02-09"
+full_action = "Third consideration and final passage, Feb. 9, 2022 (199-0) [House]"
+pn = "2464"
+seq = 9
+tally = "199-0"
+
+[[actions]]
+action = "In the Senate"
+chamber = "senate"
+full_action = "In the Senate [Senate]"
+pn = "2464"
+seq = 10
+
+[[actions]]
+action = "Referred to"
+body = "TRANSPORTATION"
+chamber = "senate"
+date = "2022-02-14"
+full_action = "Referred to TRANSPORTATION, Feb. 14, 2022 [Senate]"
+pn = "2464"
+seq = 11
+
+[[printers_numbers]]
+pn = "2464"
+seq = 1
+
+[[sponsors]]
+member_id = "schroeder"
+palegis_name = "SCHROEDER"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "millard"
+palegis_name = "MILLARD"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "topper"
+palegis_name = "TOPPER"
+role = "co"
+seq = 2

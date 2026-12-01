@@ -1,0 +1,100 @@
+bill_id = "sb297"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20210SB0297"
+prime_sponsor = "argall"
+session_year = "2021"
+status = "Laid on the table (Pursuant to Senate Rule 9), June 29, 2022 [Senate]"
+title = "An Act amending Title 53 (Municipalities Generally) of the Pennsylvania Consolidated Statutes, in consolidated county assessment, further providing for appeals by taxing districts and providing for standards of redress in appeals."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2021/sb297"
+
+[[actions]]
+action = "Referred to"
+body = "URBAN AFFAIRS AND HOUSING"
+chamber = "senate"
+date = "2021-03-04"
+full_action = "Referred to URBAN AFFAIRS AND HOUSING, March 4, 2021 [Senate]"
+pn = "0306"
+seq = 1
+
+[[actions]]
+action = "Reported as committed"
+body = "URBAN AFFAIRS AND HOUSING"
+chamber = "senate"
+date = "2022-03-30"
+full_action = "Reported as committed, March 30, 2022 [Senate]"
+pn = "0306"
+seq = 2
+
+[[actions]]
+action = "First consideration"
+chamber = "senate"
+date = "2022-03-30"
+full_action = "First consideration, March 30, 2022 [Senate]"
+pn = "0306"
+seq = 3
+
+[[actions]]
+action = "Laid on the table"
+chamber = "senate"
+date = "2022-06-06"
+full_action = "Laid on the table, June 6, 2022 [Senate]"
+pn = "0306"
+seq = 4
+
+[[actions]]
+action = "Removed from table"
+chamber = "senate"
+date = "2022-06-06"
+full_action = "Removed from table, June 6, 2022 [Senate]"
+pn = "0306"
+seq = 5
+
+[[actions]]
+action = "Laid on the table (Pursuant to Senate Rule 9)"
+chamber = "senate"
+date = "2022-06-29"
+full_action = "Laid on the table (Pursuant to Senate Rule 9), June 29, 2022 [Senate]"
+pn = "0306"
+seq = 6
+
+[[printers_numbers]]
+pn = "0306"
+seq = 1
+
+[[sponsors]]
+member_id = "argall"
+palegis_name = "ARGALL"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "ward_kim"
+palegis_name = "K. WARD"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "disanto"
+palegis_name = "DiSANTO"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "regan"
+palegis_name = "REGAN"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "stefano"
+palegis_name = "STEFANO"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "dush"
+palegis_name = "DUSH"
+role = "co"
+seq = 5

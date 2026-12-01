@@ -1,0 +1,65 @@
+bill_id = "sb1145"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20210SB1145"
+prime_sponsor = "kearney"
+session_year = "2021"
+status = "Referred to HEALTH AND HUMAN SERVICES, March 17, 2022 [Senate]"
+title = "An Act amending the act of June 29, 1953 (P.L.304, No.66), known as the Vital Statistics Law of 1953, in birth registration, providing for certain information prohibited."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2021/sb1145"
+
+[[actions]]
+action = "Referred to"
+body = "HEALTH AND HUMAN SERVICES"
+chamber = "senate"
+date = "2022-03-17"
+full_action = "Referred to HEALTH AND HUMAN SERVICES, March 17, 2022 [Senate]"
+pn = "1492"
+seq = 1
+
+[[printers_numbers]]
+pn = "1492"
+seq = 1
+
+[[sponsors]]
+member_id = "kearney"
+palegis_name = "KEARNEY"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "cappelletti"
+palegis_name = "CAPPELLETTI"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "muth"
+palegis_name = "MUTH"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "williams_lindsey"
+palegis_name = "L. WILLIAMS"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "saval"
+palegis_name = "SAVAL"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "street"
+palegis_name = "STREET"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "kane"
+palegis_name = "KANE"
+role = "co"
+seq = 6

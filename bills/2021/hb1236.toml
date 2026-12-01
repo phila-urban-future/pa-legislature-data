@@ -1,0 +1,41 @@
+bill_id = "hb1236"
+chamber = "house"
+outcome = "died"
+palegis_id = "20210HB1236"
+prime_sponsor = "quinn_h168"
+session_year = "2021"
+status = "Referred to PROFESSIONAL LICENSURE, April 20, 2021 [House]"
+title = "An Act amending the act of December 20, 1985 (P.L.457, No.112), known as the Medical Practice Act of 1985, further providing for genetic counselor."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2021/hb1236"
+
+[[actions]]
+action = "Referred to"
+body = "PROFESSIONAL LICENSURE"
+chamber = "house"
+date = "2021-04-20"
+full_action = "Referred to PROFESSIONAL LICENSURE, April 20, 2021 [House]"
+pn = "1300"
+seq = 1
+
+[[printers_numbers]]
+pn = "1300"
+seq = 1
+
+[[sponsors]]
+member_id = "quinn_h168"
+palegis_name = "QUINN"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "burgos"
+palegis_name = "BURGOS"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "rozzi"
+palegis_name = "ROZZI"
+role = "co"
+seq = 2

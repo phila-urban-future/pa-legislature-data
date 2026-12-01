@@ -1,0 +1,41 @@
+bill_id = "hb1743"
+chamber = "house"
+outcome = "died"
+palegis_id = "20210HB1743"
+prime_sponsor = "ryan"
+session_year = "2021"
+status = "Referred to URBAN AFFAIRS, July 30, 2021 [House]"
+title = "An Act amending the act of July 7, 1947 (P.L.1368, No.542), known as the Real Estate Tax Sale Law, in short title and definitions, further providing for definitions; and, in sale of property, further providing for upset sale price and for hearing and order for judicial sale and providing for sale of residential property."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2021/hb1743"
+
+[[actions]]
+action = "Referred to"
+body = "URBAN AFFAIRS"
+chamber = "house"
+date = "2021-07-30"
+full_action = "Referred to URBAN AFFAIRS, July 30, 2021 [House]"
+pn = "1974"
+seq = 1
+
+[[printers_numbers]]
+pn = "1974"
+seq = 1
+
+[[sponsors]]
+member_id = "ryan"
+palegis_name = "RYAN"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "gleim"
+palegis_name = "GLEIM"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "moul"
+palegis_name = "MOUL"
+role = "co"
+seq = 2

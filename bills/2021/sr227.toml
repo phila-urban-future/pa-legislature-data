@@ -1,0 +1,35 @@
+bill_id = "sr227"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20210SR0227"
+prime_sponsor = "dush"
+session_year = "2021"
+status = "Referred to INTERGOVERNMENTAL OPERATIONS, Feb. 18, 2022 [Senate]"
+title = "A Concurrent Resolution calling for an amendment to the Constitution of the United States via a Convention of the States, pursuant to Article V of the Constitution of the United States, establishing term limits for members of Congress."
+type = "Senate Resolution"
+url = "https://www.palegis.us/legislation/bills/2021/sr227"
+
+[[actions]]
+action = "Referred to"
+body = "INTERGOVERNMENTAL OPERATIONS"
+chamber = "senate"
+date = "2022-02-18"
+full_action = "Referred to INTERGOVERNMENTAL OPERATIONS, Feb. 18, 2022 [Senate]"
+pn = "1417"
+seq = 1
+
+[[printers_numbers]]
+pn = "1417"
+seq = 1
+
+[[sponsors]]
+member_id = "dush"
+palegis_name = "DUSH"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "corman"
+palegis_name = "CORMAN"
+role = "co"
+seq = 1

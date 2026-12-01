@@ -1,0 +1,212 @@
+bill_id = "hb199"
+chamber = "house"
+outcome = "died"
+palegis_id = "20210HB0199"
+prime_sponsor = "dunbar"
+session_year = "2021"
+status = "Re-referred to APPROPRIATIONS, May 23, 2022 [Senate]"
+title = "An Act amending the act of March 4, 1971 (P.L.6, No.2), known as the Tax Reform Code of 1971, in personal income tax, further providing for classes of income."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2021/hb199"
+
+[[actions]]
+action = "Referred to"
+body = "FINANCE"
+chamber = "house"
+date = "2021-01-21"
+full_action = "Referred to FINANCE, Jan. 21, 2021 [House]"
+pn = "0165"
+seq = 1
+
+[[actions]]
+action = "Reported as committed"
+body = "FINANCE"
+chamber = "house"
+date = "2022-01-11"
+full_action = "Reported as committed, Jan. 11, 2022 [House]"
+pn = "0165"
+seq = 2
+
+[[actions]]
+action = "First consideration"
+chamber = "house"
+date = "2022-01-11"
+full_action = "First consideration, Jan. 11, 2022 [House]"
+pn = "0165"
+seq = 3
+
+[[actions]]
+action = "Laid on the table"
+chamber = "house"
+date = "2022-01-11"
+full_action = "Laid on the table, Jan. 11, 2022 [House]"
+pn = "0165"
+seq = 4
+
+[[actions]]
+action = "Removed from table"
+chamber = "house"
+date = "2022-01-12"
+full_action = "Removed from table, Jan. 12, 2022 [House]"
+pn = "0165"
+seq = 5
+
+[[actions]]
+action = "Second consideration"
+chamber = "house"
+date = "2022-01-24"
+full_action = "Second consideration, Jan. 24, 2022 [House]"
+pn = "0165"
+seq = 6
+
+[[actions]]
+action = "Re-committed to"
+body = "APPROPRIATIONS"
+chamber = "house"
+date = "2022-01-24"
+full_action = "Re-committed to APPROPRIATIONS, Jan. 24, 2022 [House]"
+pn = "0165"
+seq = 7
+
+[[actions]]
+action = "(Remarks see House Journal Page"
+chamber = "house"
+date = "2022-01-24"
+full_action = "(Remarks see House Journal Page 59-61), Jan. 24, 2022 [House]"
+pn = "0165"
+seq = 8
+
+[[actions]]
+action = "Amended in House Committee on"
+body = "APPROPRIATIONS"
+chamber = "house"
+date = "2022-01-25"
+full_action = "Amended in House Committee on APPROPRIATIONS, Jan. 25, 2022 [House]"
+pn = "2654"
+seq = 9
+
+[[actions]]
+action = "Re-reported as amended"
+body = "APPROPRIATIONS"
+chamber = "house"
+date = "2022-01-25"
+full_action = "Re-reported as amended, Jan. 25, 2022 [House]"
+pn = "2654"
+seq = 10
+
+[[actions]]
+action = "Third consideration and final passage"
+chamber = "house"
+date = "2022-01-25"
+full_action = "Third consideration and final passage, Jan. 25, 2022 (118-82) [House]"
+pn = "2654"
+seq = 11
+tally = "118-82"
+
+[[actions]]
+action = "(Remarks see House Journal Page"
+chamber = "house"
+date = "2022-01-25"
+full_action = "(Remarks see House Journal Page 85-87), Jan. 25, 2022 [House]"
+pn = "2654"
+seq = 12
+
+[[actions]]
+action = "In the Senate"
+chamber = "senate"
+full_action = "In the Senate [Senate]"
+pn = "2654"
+seq = 13
+
+[[actions]]
+action = "Referred to"
+body = "FINANCE"
+chamber = "senate"
+date = "2022-01-25"
+full_action = "Referred to FINANCE, Jan. 25, 2022 [Senate]"
+pn = "2654"
+seq = 14
+
+[[actions]]
+action = "Reported as committed"
+body = "FINANCE"
+chamber = "senate"
+date = "2022-04-13"
+full_action = "Reported as committed, April 13, 2022 [Senate]"
+pn = "2654"
+seq = 15
+
+[[actions]]
+action = "First consideration"
+chamber = "senate"
+date = "2022-04-13"
+full_action = "First consideration, April 13, 2022 [Senate]"
+pn = "2654"
+seq = 16
+
+[[actions]]
+action = "Second consideration"
+chamber = "senate"
+date = "2022-05-23"
+full_action = "Second consideration, May 23, 2022 [Senate]"
+pn = "2654"
+seq = 17
+
+[[actions]]
+action = "Re-referred to"
+body = "APPROPRIATIONS"
+chamber = "senate"
+date = "2022-05-23"
+full_action = "Re-referred to APPROPRIATIONS, May 23, 2022 [Senate]"
+pn = "2654"
+seq = 18
+
+[[printers_numbers]]
+pn = "2654"
+seq = 1
+
+[[printers_numbers]]
+pn = "0165"
+seq = 2
+
+[[sponsors]]
+member_id = "dunbar"
+palegis_name = "DUNBAR"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "gleim"
+palegis_name = "GLEIM"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "metcalfe"
+palegis_name = "METCALFE"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "moul"
+palegis_name = "MOUL"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "ryan"
+palegis_name = "RYAN"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "zimmerman"
+palegis_name = "ZIMMERMAN"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "wheeland"
+palegis_name = "WHEELAND"
+role = "co"
+seq = 6

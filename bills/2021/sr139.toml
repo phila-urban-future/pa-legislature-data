@@ -1,0 +1,65 @@
+bill_id = "sr139"
+chamber = "senate"
+outcome = "passed"
+palegis_id = "20210SR0139"
+prime_sponsor = "mensch"
+session_year = "2021"
+status = "(Remarks see Senate Journal Page 792), June 24, 2021 [Senate]"
+title = 'A Resolution urging the United States Environmental Protection Agency (EPA) to exercise&#160;its authority under section&#160;211(o)(7)(A)(i) of the Clean Air Act to revise the&#160;nationwide Renewable Fuel Standard ("RFS") updating volume mandates to provide relief to refiners in Pennsylvania, the East Coast and elsewhere, and to implement additional reforms going forward which will allow for the blending of renewable fuels consistent with the original intention of the RFS program, while containing costs for independent refiners.'
+type = "Senate Resolution"
+url = "https://www.palegis.us/legislation/bills/2021/sr139"
+
+[[actions]]
+action = "Referred to"
+body = "ENVIRONMENTAL RESOURCES AND ENERGY"
+chamber = "senate"
+date = "2021-06-15"
+full_action = "Referred to ENVIRONMENTAL RESOURCES AND ENERGY, June 15, 2021 [Senate]"
+pn = "0897"
+seq = 1
+
+[[actions]]
+action = "Reported as amended"
+body = "ENVIRONMENTAL RESOURCES AND ENERGY"
+chamber = "senate"
+date = "2021-06-23"
+full_action = "Reported as amended, June 23, 2021 [Senate]"
+pn = "0947"
+seq = 2
+
+[[actions]]
+action = "Adopted"
+chamber = "senate"
+date = "2021-06-24"
+full_action = "Adopted, June 24, 2021 (47-3) [Senate]"
+pn = "0947"
+seq = 3
+tally = "47-3"
+
+[[actions]]
+action = "(Remarks see Senate Journal Page"
+chamber = "senate"
+date = "2021-06-24"
+full_action = "(Remarks see Senate Journal Page 792), June 24, 2021 [Senate]"
+pn = "0947"
+seq = 4
+
+[[printers_numbers]]
+pn = "0947"
+seq = 1
+
+[[printers_numbers]]
+pn = "0897"
+seq = 2
+
+[[sponsors]]
+member_id = "mensch"
+palegis_name = "MENSCH"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "kane"
+palegis_name = "KANE"
+role = "co"
+seq = 1

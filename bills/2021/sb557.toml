@@ -1,0 +1,35 @@
+bill_id = "sb557"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20210SB0557"
+prime_sponsor = "comitta"
+session_year = "2021"
+status = "Referred to LOCAL GOVERNMENT, April 13, 2021 [Senate]"
+title = "An Act amending the act of July 31, 1968 (P.L.805, No.247), known as the Pennsylvania Municipalities Planning Code, in zoning, providing for prohibiting the location of advertising signs in certain locations."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2021/sb557"
+
+[[actions]]
+action = "Referred to"
+body = "LOCAL GOVERNMENT"
+chamber = "senate"
+date = "2021-04-13"
+full_action = "Referred to LOCAL GOVERNMENT, April 13, 2021 [Senate]"
+pn = "0586"
+seq = 1
+
+[[printers_numbers]]
+pn = "0586"
+seq = 1
+
+[[sponsors]]
+member_id = "comitta"
+palegis_name = "COMITTA"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "fontana"
+palegis_name = "FONTANA"
+role = "co"
+seq = 1

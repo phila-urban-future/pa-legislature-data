@@ -1,0 +1,53 @@
+bill_id = "hb2462"
+chamber = "house"
+outcome = "died"
+palegis_id = "20210HB2462"
+prime_sponsor = "davis_h35"
+session_year = "2021"
+status = "Referred to TRANSPORTATION, March 30, 2022 [House]"
+title = "An Act amending Title 74 (Transportation) of the Pennsylvania Consolidated Statutes, in administrative practice and procedure, repealing provisions relating to diverse business participation; providing for small and diverse businesses; and establishing the Small Diverse Business Program."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2021/hb2462"
+
+[[actions]]
+action = "Referred to"
+body = "TRANSPORTATION"
+chamber = "house"
+date = "2022-03-30"
+full_action = "Referred to TRANSPORTATION, March 30, 2022 [House]"
+pn = "2899"
+seq = 1
+
+[[printers_numbers]]
+pn = "2899"
+seq = 1
+
+[[sponsors]]
+member_id = "davis_h35"
+palegis_name = "A. DAVIS"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "guenst"
+palegis_name = "GUENST"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "brooks_h54"
+palegis_name = "BROOKS"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "mizgorski"
+palegis_name = "MIZGORSKI"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "cephas"
+palegis_name = "CEPHAS"
+role = "co"
+seq = 4

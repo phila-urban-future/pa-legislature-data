@@ -1,0 +1,53 @@
+bill_id = "hr242"
+chamber = "house"
+outcome = "died"
+palegis_id = "20210HR0242"
+prime_sponsor = "rabb"
+session_year = "2021"
+status = "Referred to RULES, Nov. 16, 2022 [House]"
+title = "A Resolution amending House Rule 17, further providing for order of business; and amending the Rules of the House of Representatives to provide for land acknowledgment."
+type = "House Resolution"
+url = "https://www.palegis.us/legislation/bills/2021/hr242"
+
+[[actions]]
+action = "Referred to"
+body = "RULES"
+chamber = "house"
+date = "2022-11-16"
+full_action = "Referred to RULES, Nov. 16, 2022 [House]"
+pn = "3633"
+seq = 1
+
+[[printers_numbers]]
+pn = "3633"
+seq = 1
+
+[[sponsors]]
+member_id = "rabb"
+palegis_name = "RABB"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "kenyatta"
+palegis_name = "KENYATTA"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "hill_evans"
+palegis_name = "HILL-EVANS"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "schlossberg"
+palegis_name = "SCHLOSSBERG"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "fiedler"
+palegis_name = "FIEDLER"
+role = "co"
+seq = 4

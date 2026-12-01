@@ -1,0 +1,88 @@
+bill_id = "hb1770"
+chamber = "house"
+outcome = "died"
+palegis_id = "20210HB1770"
+prime_sponsor = "sappey"
+session_year = "2021"
+status = "Laid on the table, Feb. 9, 2022 [House]"
+title = "An Act amending Title 57 (Notaries Public) of the Pennsylvania Consolidated Statutes, in revised uniform law on notarial acts, further providing for appointment and commission as notary public, qualifications and no immunity or benefit."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2021/hb1770"
+
+[[actions]]
+action = "Referred to"
+body = "PROFESSIONAL LICENSURE"
+chamber = "house"
+date = "2021-08-09"
+full_action = "Referred to PROFESSIONAL LICENSURE, Aug. 9, 2021 [House]"
+pn = "2007"
+seq = 1
+
+[[actions]]
+action = "Reported as committed"
+body = "PROFESSIONAL LICENSURE"
+chamber = "house"
+date = "2021-11-15"
+full_action = "Reported as committed, Nov. 15, 2021 [House]"
+pn = "2007"
+seq = 2
+
+[[actions]]
+action = "First consideration"
+chamber = "house"
+date = "2021-11-15"
+full_action = "First consideration, Nov. 15, 2021 [House]"
+pn = "2007"
+seq = 3
+
+[[actions]]
+action = "Laid on the table"
+chamber = "house"
+date = "2021-11-15"
+full_action = "Laid on the table, Nov. 15, 2021 [House]"
+pn = "2007"
+seq = 4
+
+[[actions]]
+action = "Removed from table"
+chamber = "house"
+date = "2022-02-09"
+full_action = "Removed from table, Feb. 9, 2022 [House]"
+pn = "2007"
+seq = 5
+
+[[actions]]
+action = "Laid on the table"
+chamber = "house"
+date = "2022-02-09"
+full_action = "Laid on the table, Feb. 9, 2022 [House]"
+pn = "2007"
+seq = 6
+
+[[printers_numbers]]
+pn = "2007"
+seq = 1
+
+[[sponsors]]
+member_id = "sappey"
+palegis_name = "SAPPEY"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "james"
+palegis_name = "JAMES"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "knowles"
+palegis_name = "KNOWLES"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "freeman"
+palegis_name = "FREEMAN"
+role = "co"
+seq = 3

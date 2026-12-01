@@ -1,0 +1,35 @@
+bill_id = "hb1683"
+chamber = "house"
+outcome = "died"
+palegis_id = "20210HB1683"
+prime_sponsor = "topper"
+session_year = "2021"
+status = "Referred to LIQUOR CONTROL, June 23, 2021 [House]"
+title = "An Act amending the act of April 12, 1951 (P.L.90, No.21), known as the Liquor Code, in Pennsylvania Liquor Control Board, further providing for general powers of board."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2021/hb1683"
+
+[[actions]]
+action = "Referred to"
+body = "LIQUOR CONTROL"
+chamber = "house"
+date = "2021-06-23"
+full_action = "Referred to LIQUOR CONTROL, June 23, 2021 [House]"
+pn = "1903"
+seq = 1
+
+[[printers_numbers]]
+pn = "1903"
+seq = 1
+
+[[sponsors]]
+member_id = "topper"
+palegis_name = "TOPPER"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "bernstine_h10"
+palegis_name = "BERNSTINE"
+role = "co"
+seq = 1

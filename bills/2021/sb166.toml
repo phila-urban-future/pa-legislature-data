@@ -1,0 +1,71 @@
+bill_id = "sb166"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20210SB0166"
+prime_sponsor = "schwank"
+session_year = "2021"
+status = "Referred to HEALTH AND HUMAN SERVICES, April 27, 2021 [Senate]"
+title = "An Act amending the act of April 9, 1929 (P.L.177, No.175), known as The Administrative Code of 1929, in powers and duties of the Department of Drug and Alcohol Programs, further providing for department powers and duties and establishing the Drug and Alcohol Facility License Account; and making inconsistent repeals of certain provisions of the Human Services Code."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2021/sb166"
+
+[[actions]]
+action = "Referred to"
+body = "STATE GOVERNMENT"
+chamber = "senate"
+date = "2021-02-05"
+full_action = "Referred to STATE GOVERNMENT, Feb. 5, 2021 [Senate]"
+pn = "0150"
+seq = 1
+
+[[actions]]
+action = "Reported with recommendation to re-refer to"
+body = "HEALTH AND HUMAN SERVICES"
+chamber = "senate"
+date = "2021-04-27"
+full_action = "Reported with recommendation to re-refer to HEALTH AND HUMAN SERVICES, April 27, 2021 [Senate]"
+pn = "0150"
+seq = 2
+
+[[actions]]
+action = "Referred to"
+body = "HEALTH AND HUMAN SERVICES"
+chamber = "senate"
+date = "2021-04-27"
+full_action = "Referred to HEALTH AND HUMAN SERVICES, April 27, 2021 [Senate]"
+pn = "0150"
+seq = 3
+
+[[printers_numbers]]
+pn = "0150"
+seq = 1
+
+[[sponsors]]
+member_id = "schwank"
+palegis_name = "SCHWANK"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "comitta"
+palegis_name = "COMITTA"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "haywood"
+palegis_name = "HAYWOOD"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "yudichak"
+palegis_name = "YUDICHAK"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "tartaglione"
+palegis_name = "TARTAGLIONE"
+role = "co"
+seq = 4

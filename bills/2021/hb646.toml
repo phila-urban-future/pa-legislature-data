@@ -1,0 +1,59 @@
+bill_id = "hb646"
+chamber = "house"
+outcome = "died"
+palegis_id = "20210HB0646"
+prime_sponsor = "merski"
+session_year = "2021"
+status = "Referred to FINANCE, Feb. 24, 2021 [House]"
+title = "An Act amending the act of December 31, 1965 (P.L.1257, No.511), known as The Local Tax Enabling Act, in consolidated collection of local income taxes, further providing for definitions."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2021/hb646"
+
+[[actions]]
+action = "Referred to"
+body = "FINANCE"
+chamber = "house"
+date = "2021-02-24"
+full_action = "Referred to FINANCE, Feb. 24, 2021 [House]"
+pn = "0602"
+seq = 1
+
+[[printers_numbers]]
+pn = "0602"
+seq = 1
+
+[[sponsors]]
+member_id = "merski"
+palegis_name = "MERSKI"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "markosek"
+palegis_name = "MARKOSEK"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "sanchez"
+palegis_name = "SANCHEZ"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "freeman"
+palegis_name = "FREEMAN"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "webster"
+palegis_name = "WEBSTER"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "o_mara"
+palegis_name = "O'MARA"
+role = "co"
+seq = 5

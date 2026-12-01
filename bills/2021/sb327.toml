@@ -1,0 +1,225 @@
+bill_id = "sb327"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20210SB0327"
+prime_sponsor = "ward_judy"
+session_year = "2021"
+status = "Referred to LOCAL GOVERNMENT, March 8, 2022 [House]"
+title = "An Act amending the act of August 9, 1955 (P.L.323, No.130), known as The County Code, in coroner, further providing for coroner's investigation."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2021/sb327"
+
+[[actions]]
+action = "Referred to"
+body = "LOCAL GOVERNMENT"
+chamber = "senate"
+date = "2021-03-10"
+full_action = "Referred to LOCAL GOVERNMENT, March 10, 2021 [Senate]"
+pn = "0334"
+seq = 1
+
+[[actions]]
+action = "Reported as amended"
+body = "LOCAL GOVERNMENT"
+chamber = "senate"
+date = "2021-06-15"
+full_action = "Reported as amended, June 15, 2021 [Senate]"
+pn = "0902"
+seq = 2
+
+[[actions]]
+action = "First consideration"
+chamber = "senate"
+date = "2021-06-15"
+full_action = "First consideration, June 15, 2021 [Senate]"
+pn = "0902"
+seq = 3
+
+[[actions]]
+action = "Second consideration"
+chamber = "senate"
+date = "2021-06-16"
+full_action = "Second consideration, June 16, 2021 [Senate]"
+pn = "0902"
+seq = 4
+
+[[actions]]
+action = "Re-referred to"
+body = "APPROPRIATIONS"
+chamber = "senate"
+date = "2021-06-16"
+full_action = "Re-referred to APPROPRIATIONS, June 16, 2021 [Senate]"
+pn = "0902"
+seq = 5
+
+[[actions]]
+action = "Re-reported as committed"
+body = "APPROPRIATIONS"
+chamber = "senate"
+date = "2021-10-18"
+full_action = "Re-reported as committed, Oct. 18, 2021 [Senate]"
+pn = "0902"
+seq = 6
+
+[[actions]]
+action = "Laid on the table"
+chamber = "senate"
+date = "2021-12-14"
+full_action = "Laid on the table, Dec. 14, 2021 [Senate]"
+pn = "0902"
+seq = 7
+
+[[actions]]
+action = "Removed from table"
+chamber = "senate"
+date = "2021-12-14"
+full_action = "Removed from table, Dec. 14, 2021 [Senate]"
+pn = "0902"
+seq = 8
+
+[[actions]]
+action = "Third consideration and final passage"
+chamber = "senate"
+date = "2022-02-07"
+full_action = "Third consideration and final passage, Feb. 7, 2022 (33-16) [Senate]"
+pn = "0902"
+seq = 9
+tally = "33-16"
+
+[[actions]]
+action = "In the House"
+chamber = "house"
+full_action = "In the House [House]"
+pn = "0902"
+seq = 10
+
+[[actions]]
+action = "Referred to"
+body = "LOCAL GOVERNMENT"
+chamber = "house"
+date = "2022-03-08"
+full_action = "Referred to LOCAL GOVERNMENT, March 8, 2022 [House]"
+pn = "0902"
+seq = 11
+
+[[printers_numbers]]
+pn = "0902"
+seq = 1
+
+[[printers_numbers]]
+pn = "0334"
+seq = 2
+
+[[sponsors]]
+member_id = "ward_judy"
+palegis_name = "J. WARD"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "argall"
+palegis_name = "ARGALL"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "bartolotta"
+palegis_name = "BARTOLOTTA"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "phillips_hill"
+palegis_name = "PHILLIPS-HILL"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "regan"
+palegis_name = "REGAN"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "ward_kim"
+palegis_name = "K. WARD"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "stefano"
+palegis_name = "STEFANO"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "martin"
+palegis_name = "MARTIN"
+role = "co"
+seq = 7
+
+[[sponsors]]
+member_id = "yaw"
+palegis_name = "YAW"
+role = "co"
+seq = 8
+
+[[sponsors]]
+member_id = "gordner"
+palegis_name = "GORDNER"
+role = "co"
+seq = 9
+
+[[sponsors]]
+member_id = "brooks"
+palegis_name = "BROOKS"
+role = "co"
+seq = 10
+
+[[sponsors]]
+member_id = "mensch"
+palegis_name = "MENSCH"
+role = "co"
+seq = 11
+
+[[sponsors]]
+member_id = "aument"
+palegis_name = "AUMENT"
+role = "co"
+seq = 12
+
+[[sponsors]]
+member_id = "baker"
+palegis_name = "BAKER"
+role = "co"
+seq = 13
+
+[[sponsors]]
+member_id = "mastriano"
+palegis_name = "MASTRIANO"
+role = "co"
+seq = 14
+
+[[sponsors]]
+member_id = "hutchinson"
+palegis_name = "HUTCHINSON"
+role = "co"
+seq = 15
+
+[[sponsors]]
+member_id = "schwank"
+palegis_name = "SCHWANK"
+role = "co"
+seq = 16
+
+[[sponsors]]
+member_id = "pittman"
+palegis_name = "PITTMAN"
+role = "co"
+seq = 17
+
+[[sponsors]]
+member_id = "browne"
+palegis_name = "BROWNE"
+role = "co"
+seq = 18

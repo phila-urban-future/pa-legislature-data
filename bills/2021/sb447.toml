@@ -1,0 +1,183 @@
+bill_id = "sb447"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20210SB0447"
+prime_sponsor = "brooks"
+session_year = "2021"
+status = "Referred to FINANCE, June 16, 2022 [House]"
+title = "An Act amending the act of March 4, 1971 (P.L.6, No.2), known as the Tax Reform Code of 1971, in corporate net income tax, further providing for imposition of tax."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2021/sb447"
+
+[[actions]]
+action = "Referred to"
+body = "FINANCE"
+chamber = "senate"
+date = "2021-03-18"
+full_action = "Referred to FINANCE, March 18, 2021 [Senate]"
+pn = "0448"
+seq = 1
+
+[[actions]]
+action = "Reported as committed"
+body = "FINANCE"
+chamber = "senate"
+date = "2021-06-14"
+full_action = "Reported as committed, June 14, 2021 [Senate]"
+pn = "0448"
+seq = 2
+
+[[actions]]
+action = "First consideration"
+chamber = "senate"
+date = "2021-06-14"
+full_action = "First consideration, June 14, 2021 [Senate]"
+pn = "0448"
+seq = 3
+
+[[actions]]
+action = "Re-referred to"
+body = "APPROPRIATIONS"
+chamber = "senate"
+date = "2021-06-25"
+full_action = "Re-referred to APPROPRIATIONS, June 25, 2021 [Senate]"
+pn = "0448"
+seq = 4
+
+[[actions]]
+action = "Re-reported as committed"
+body = "APPROPRIATIONS"
+chamber = "senate"
+date = "2022-06-14"
+full_action = "Re-reported as committed, June 14, 2022 [Senate]"
+pn = "0448"
+seq = 5
+
+[[actions]]
+action = "Second consideration"
+chamber = "senate"
+date = "2022-06-14"
+full_action = "Second consideration, June 14, 2022 [Senate]"
+pn = "0448"
+seq = 6
+
+[[actions]]
+action = "Third consideration and final passage"
+chamber = "senate"
+date = "2022-06-15"
+full_action = "Third consideration and final passage, June 15, 2022 (31-19) [Senate]"
+pn = "0448"
+seq = 7
+tally = "31-19"
+
+[[actions]]
+action = "(Remarks see Senate Journal Page"
+chamber = "senate"
+date = "2022-06-15"
+full_action = "(Remarks see Senate Journal Page 542), June 15, 2022 [Senate]"
+pn = "0448"
+seq = 8
+
+[[actions]]
+action = "In the House"
+chamber = "house"
+full_action = "In the House [House]"
+pn = "0448"
+seq = 9
+
+[[actions]]
+action = "Referred to"
+body = "FINANCE"
+chamber = "house"
+date = "2022-06-16"
+full_action = "Referred to FINANCE, June 16, 2022 [House]"
+pn = "0448"
+seq = 10
+
+[[printers_numbers]]
+pn = "0448"
+seq = 1
+
+[[sponsors]]
+member_id = "brooks"
+palegis_name = "BROOKS"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "langerholc"
+palegis_name = "LANGERHOLC"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "martin"
+palegis_name = "MARTIN"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "bartolotta"
+palegis_name = "BARTOLOTTA"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "ward_judy"
+palegis_name = "J. WARD"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "hutchinson"
+palegis_name = "HUTCHINSON"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "stefano"
+palegis_name = "STEFANO"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "phillips_hill"
+palegis_name = "PHILLIPS-HILL"
+role = "co"
+seq = 7
+
+[[sponsors]]
+member_id = "disanto"
+palegis_name = "DiSANTO"
+role = "co"
+seq = 8
+
+[[sponsors]]
+member_id = "ward_kim"
+palegis_name = "K. WARD"
+role = "co"
+seq = 9
+
+[[sponsors]]
+member_id = "pittman"
+palegis_name = "PITTMAN"
+role = "co"
+seq = 10
+
+[[sponsors]]
+member_id = "aument"
+palegis_name = "AUMENT"
+role = "co"
+seq = 11
+
+[[sponsors]]
+member_id = "boscola"
+palegis_name = "BOSCOLA"
+role = "co"
+seq = 12
+
+[[sponsors]]
+member_id = "mastriano"
+palegis_name = "MASTRIANO"
+role = "co"
+seq = 13

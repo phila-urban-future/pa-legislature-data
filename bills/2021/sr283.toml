@@ -1,0 +1,73 @@
+bill_id = "sr283"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20210SR0283"
+prime_sponsor = "kearney"
+session_year = "2021"
+status = "(Remarks see Senate Journal Page 308), April 12, 2022 [Senate]"
+title = 'A Resolution designating the month of April 2022 as "Sikh Awareness and Appreciation Month" in Pennsylvania to promote public awareness of the Sikh faith and recognize the important contributions of the Sikh community.'
+type = "Senate Resolution"
+url = "https://www.palegis.us/legislation/bills/2021/sr283"
+
+[[actions]]
+action = "Referred to"
+body = "RULES AND EXECUTIVE NOMINATIONS"
+chamber = "senate"
+date = "2022-04-21"
+full_action = "Referred to RULES AND EXECUTIVE NOMINATIONS, April 21, 2022 [Senate]"
+pn = "1608"
+seq = 1
+
+[[actions]]
+action = "(Remarks see Senate Journal Page"
+chamber = "senate"
+date = "2022-04-12"
+full_action = "(Remarks see Senate Journal Page 308), April 12, 2022 [Senate]"
+pn = "1608"
+seq = 2
+
+[[printers_numbers]]
+pn = "1608"
+seq = 1
+
+[[sponsors]]
+member_id = "kearney"
+palegis_name = "KEARNEY"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "hughes"
+palegis_name = "HUGHES"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "martin"
+palegis_name = "MARTIN"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "fontana"
+palegis_name = "FONTANA"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "street"
+palegis_name = "STREET"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "kane"
+palegis_name = "KANE"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "costa"
+palegis_name = "COSTA"
+role = "co"
+seq = 6

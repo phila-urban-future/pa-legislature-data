@@ -1,0 +1,36 @@
+bill_id = "sr389"
+chamber = "senate"
+outcome = "passed"
+palegis_id = "20210SR0389"
+prime_sponsor = "street"
+session_year = "2021"
+status = "(Remarks see Senate Journal Page ....), Nov. 29, 2022 [Senate]"
+title = "A Resolution honoring the life and achievements of the Honorable T. Milton Street, Sr., and expressing condolences on his passing."
+type = "Senate Resolution"
+url = "https://www.palegis.us/legislation/bills/2021/sr389"
+
+[[actions]]
+action = "Introduced and adopted"
+chamber = "senate"
+date = "2022-11-29"
+full_action = "Introduced and adopted, Nov. 29, 2022 [Senate]"
+pn = "2022"
+seq = 1
+
+[[actions]]
+action = "(Remarks see Senate Journal Page"
+chamber = "senate"
+date = "2022-11-29"
+full_action = "(Remarks see Senate Journal Page ....), Nov. 29, 2022 [Senate]"
+pn = "2022"
+seq = 2
+
+[[printers_numbers]]
+pn = "2022"
+seq = 1
+
+[[sponsors]]
+member_id = "street"
+palegis_name = "STREET"
+role = "prime"
+seq = 0

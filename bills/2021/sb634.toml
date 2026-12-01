@@ -1,0 +1,35 @@
+bill_id = "sb634"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20210SB0634"
+prime_sponsor = "laughlin"
+session_year = "2021"
+status = "Referred to LABOR AND INDUSTRY, May 4, 2021 [Senate]"
+title = "An Act amending the act of November 10, 1999 (P.L.491, No.45), known as the Pennsylvania Construction Code Act, in adoption and enforcement by municipalities, further providing for administration and enforcement."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2021/sb634"
+
+[[actions]]
+action = "Referred to"
+body = "LABOR AND INDUSTRY"
+chamber = "senate"
+date = "2021-05-04"
+full_action = "Referred to LABOR AND INDUSTRY, May 4, 2021 [Senate]"
+pn = "0707"
+seq = 1
+
+[[printers_numbers]]
+pn = "0707"
+seq = 1
+
+[[sponsors]]
+member_id = "laughlin"
+palegis_name = "LAUGHLIN"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "disanto"
+palegis_name = "DiSANTO"
+role = "co"
+seq = 1

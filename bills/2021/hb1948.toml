@@ -1,0 +1,71 @@
+bill_id = "hb1948"
+chamber = "house"
+outcome = "died"
+palegis_id = "20210HB1948"
+prime_sponsor = "kenyatta"
+session_year = "2021"
+status = "Referred to HEALTH, Oct. 4, 2021 [House]"
+title = "An Act amending the act of April 17, 2016 (P.L.84, No.16), known as the Medical Marijuana Act, in preliminary provisions, further providing for definitions; and, in patients, further providing for caregivers and for minors."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2021/hb1948"
+
+[[actions]]
+action = "Referred to"
+body = "HEALTH"
+chamber = "house"
+date = "2021-10-04"
+full_action = "Referred to HEALTH, Oct. 4, 2021 [House]"
+pn = "2224"
+seq = 1
+
+[[printers_numbers]]
+pn = "2224"
+seq = 1
+
+[[sponsors]]
+member_id = "kenyatta"
+palegis_name = "KENYATTA"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "kinsey"
+palegis_name = "KINSEY"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "hohenstein"
+palegis_name = "HOHENSTEIN"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "hill_evans"
+palegis_name = "HILL-EVANS"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "madden"
+palegis_name = "MADDEN"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "sims"
+palegis_name = "SIMS"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "sanchez"
+palegis_name = "SANCHEZ"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "rowe"
+palegis_name = "ROWE"
+role = "co"
+seq = 7

@@ -1,0 +1,87 @@
+bill_id = "hb2640"
+chamber = "house"
+outcome = "died"
+palegis_id = "20210HB2640"
+prime_sponsor = "kaufer"
+session_year = "2021"
+status = "Re-committed to APPROPRIATIONS, June 15, 2022 [House]"
+title = "An Act amending the act of March 4, 1971 (P.L.6, No.2), known as the Tax Reform Code of 1971, in sales and use tax, further providing for definitions."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2021/hb2640"
+
+[[actions]]
+action = "Referred to"
+body = "FINANCE"
+chamber = "house"
+date = "2022-06-01"
+full_action = "Referred to FINANCE, June 1, 2022 [House]"
+pn = "3185"
+seq = 1
+
+[[actions]]
+action = "Reported as committed"
+body = "FINANCE"
+chamber = "house"
+date = "2022-06-07"
+full_action = "Reported as committed, June 7, 2022 [House]"
+pn = "3185"
+seq = 2
+
+[[actions]]
+action = "First consideration"
+chamber = "house"
+date = "2022-06-07"
+full_action = "First consideration, June 7, 2022 [House]"
+pn = "3185"
+seq = 3
+
+[[actions]]
+action = "Re-committed to"
+body = "RULES"
+chamber = "house"
+date = "2022-06-07"
+full_action = "Re-committed to RULES, June 7, 2022 [House]"
+pn = "3185"
+seq = 4
+
+[[actions]]
+action = "Re-reported as committed"
+body = "RULES"
+chamber = "house"
+date = "2022-06-15"
+full_action = "Re-reported as committed, June 15, 2022 [House]"
+pn = "3185"
+seq = 5
+
+[[actions]]
+action = "Second consideration"
+chamber = "house"
+date = "2022-06-15"
+full_action = "Second consideration, June 15, 2022 [House]"
+pn = "3185"
+seq = 6
+
+[[actions]]
+action = "Re-committed to"
+body = "APPROPRIATIONS"
+chamber = "house"
+date = "2022-06-15"
+full_action = "Re-committed to APPROPRIATIONS, June 15, 2022 [House]"
+pn = "3185"
+seq = 7
+
+[[printers_numbers]]
+pn = "3185"
+seq = 1
+
+[[sponsors]]
+member_id = "kaufer"
+palegis_name = "KAUFER"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "bernstine_h10"
+palegis_name = "BERNSTINE"
+role = "co"
+seq = 1

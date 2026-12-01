@@ -1,0 +1,47 @@
+bill_id = "hb1569"
+chamber = "house"
+outcome = "died"
+palegis_id = "20210HB1569"
+prime_sponsor = "sonney"
+session_year = "2021"
+status = "Referred to ENVIRONMENTAL RESOURCES AND ENERGY, June 7, 2021 [House]"
+title = "An Act authorizing the Department of General Services to lease submerged lands within Erie County for the assessment, development, construction and operation of utility scale offshore wind or solar energy generation facilities; providing for collection of royalty payments; establishing the Lake Erie Large-Scale Energy System Development Fund; and providing for distributions and transfers from the fund."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2021/hb1569"
+
+[[actions]]
+action = "Referred to"
+body = "ENVIRONMENTAL RESOURCES AND ENERGY"
+chamber = "house"
+date = "2021-06-07"
+full_action = "Referred to ENVIRONMENTAL RESOURCES AND ENERGY, June 7, 2021 [House]"
+pn = "1705"
+seq = 1
+
+[[printers_numbers]]
+pn = "1705"
+seq = 1
+
+[[sponsors]]
+member_id = "sonney"
+palegis_name = "SONNEY"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "millard"
+palegis_name = "MILLARD"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "webster"
+palegis_name = "WEBSTER"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "zimmerman"
+palegis_name = "ZIMMERMAN"
+role = "co"
+seq = 3

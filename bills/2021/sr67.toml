@@ -1,0 +1,58 @@
+bill_id = "sr67"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20210SR0067"
+prime_sponsor = "dush"
+session_year = "2021"
+status = "Laid on the table (Pursuant to Senate Rule 9), March 30, 2022 [Senate]"
+title = "A Concurrent Resolution directing the Congress of the United States to call a convention limited to proposing an amendment to the Constitution of the United States of America to require that the Supreme Court of the United States be composed of nine justices."
+type = "Senate Resolution"
+url = "https://www.palegis.us/legislation/bills/2021/sr67"
+
+[[actions]]
+action = "Referred to"
+body = "STATE GOVERNMENT"
+chamber = "senate"
+date = "2021-05-05"
+full_action = "Referred to STATE GOVERNMENT, May 5, 2021 [Senate]"
+pn = "0716"
+seq = 1
+
+[[actions]]
+action = "Reported as committed"
+body = "STATE GOVERNMENT"
+chamber = "senate"
+date = "2021-12-14"
+full_action = "Reported as committed, Dec. 14, 2021 [Senate]"
+pn = "0716"
+seq = 2
+
+[[actions]]
+action = "Laid on the table (Pursuant to Senate Rule 9)"
+chamber = "senate"
+date = "2022-03-30"
+full_action = "Laid on the table (Pursuant to Senate Rule 9), March 30, 2022 [Senate]"
+pn = "0716"
+seq = 3
+
+[[printers_numbers]]
+pn = "0716"
+seq = 1
+
+[[sponsors]]
+member_id = "dush"
+palegis_name = "DUSH"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "argall"
+palegis_name = "ARGALL"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "pittman"
+palegis_name = "PITTMAN"
+role = "co"
+seq = 2

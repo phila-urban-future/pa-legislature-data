@@ -1,0 +1,216 @@
+act_number = 106
+bill_id = "hb875"
+chamber = "house"
+outcome = "passed"
+palegis_id = "20210HB0875"
+prime_sponsor = "irvin"
+session_year = "2021"
+status = "Act No. 106 of 2022"
+title = "An Act amending Title 23 (Domestic Relations) of the Pennsylvania Consolidated Statutes, in dissolution of marital status, further providing for decree of court."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2021/hb875"
+
+[[actions]]
+action = "Referred to"
+body = "JUDICIARY"
+chamber = "house"
+date = "2021-03-11"
+full_action = "Referred to JUDICIARY, March 11, 2021 [House]"
+pn = "0861"
+seq = 1
+
+[[actions]]
+action = "Reported as amended"
+body = "JUDICIARY"
+chamber = "house"
+date = "2022-03-30"
+full_action = "Reported as amended, March 30, 2022 [House]"
+pn = "2904"
+seq = 2
+
+[[actions]]
+action = "First consideration"
+chamber = "house"
+date = "2022-03-30"
+full_action = "First consideration, March 30, 2022 [House]"
+pn = "2904"
+seq = 3
+
+[[actions]]
+action = "Laid on the table"
+chamber = "house"
+date = "2022-03-30"
+full_action = "Laid on the table, March 30, 2022 [House]"
+pn = "2904"
+seq = 4
+
+[[actions]]
+action = "Removed from table"
+chamber = "house"
+date = "2022-04-12"
+full_action = "Removed from table, April 12, 2022 [House]"
+pn = "2904"
+seq = 5
+
+[[actions]]
+action = "Second consideration"
+chamber = "house"
+date = "2022-04-13"
+full_action = "Second consideration, April 13, 2022 [House]"
+pn = "2904"
+seq = 6
+
+[[actions]]
+action = "Re-committed to"
+body = "APPROPRIATIONS"
+chamber = "house"
+date = "2022-04-13"
+full_action = "Re-committed to APPROPRIATIONS, April 13, 2022 [House]"
+pn = "2904"
+seq = 7
+
+[[actions]]
+action = "Re-reported as committed"
+body = "APPROPRIATIONS"
+chamber = "house"
+date = "2022-04-25"
+full_action = "Re-reported as committed, April 25, 2022 [House]"
+pn = "2904"
+seq = 8
+
+[[actions]]
+action = "Third consideration and final passage"
+chamber = "house"
+date = "2022-04-25"
+full_action = "Third consideration and final passage, April 25, 2022 (200-0) [House]"
+pn = "2904"
+seq = 9
+tally = "200-0"
+
+[[actions]]
+action = "In the Senate"
+chamber = "senate"
+full_action = "In the Senate [Senate]"
+pn = "2904"
+seq = 10
+
+[[actions]]
+action = "Referred to"
+body = "JUDICIARY"
+chamber = "senate"
+date = "2022-04-26"
+full_action = "Referred to JUDICIARY, April 26, 2022 [Senate]"
+pn = "2904"
+seq = 11
+
+[[actions]]
+action = "Reported as committed"
+body = "JUDICIARY"
+chamber = "senate"
+date = "2022-09-20"
+full_action = "Reported as committed, Sept. 20, 2022 [Senate]"
+pn = "2904"
+seq = 12
+
+[[actions]]
+action = "First consideration"
+chamber = "senate"
+date = "2022-09-20"
+full_action = "First consideration, Sept. 20, 2022 [Senate]"
+pn = "2904"
+seq = 13
+
+[[actions]]
+action = "Second consideration"
+chamber = "senate"
+date = "2022-09-21"
+full_action = "Second consideration, Sept. 21, 2022 [Senate]"
+pn = "2904"
+seq = 14
+
+[[actions]]
+action = "Third consideration and final passage"
+chamber = "senate"
+date = "2022-10-24"
+full_action = "Third consideration and final passage, Oct. 24, 2022 (49-0) [Senate]"
+pn = "2904"
+seq = 15
+tally = "49-0"
+
+[[actions]]
+action = "Signed in House"
+chamber = "house"
+date = "2022-10-25"
+full_action = "Signed in House, Oct. 25, 2022 [House]"
+pn = "2904"
+seq = 16
+
+[[actions]]
+action = "Signed in Senate"
+chamber = "senate"
+date = "2022-10-26"
+full_action = "Signed in Senate, Oct. 26, 2022 [Senate]"
+pn = "2904"
+seq = 17
+
+[[actions]]
+action = "Presented to the Governor"
+chamber = "governor"
+date = "2022-10-26"
+full_action = "Presented to the Governor, Oct. 26, 2022"
+pn = "2904"
+seq = 18
+
+[[actions]]
+action = "Approved by the Governor"
+chamber = "governor"
+date = "2022-11-03"
+full_action = "Approved by the Governor, Nov. 3, 2022"
+pn = "2904"
+seq = 19
+
+[[actions]]
+action = "Act No."
+chamber = "governor"
+date = "2022-11-03"
+full_action = "Act No. 106 of 2022, Nov. 3, 2022"
+pn = "2904"
+seq = 20
+
+[[printers_numbers]]
+pn = "2904"
+seq = 1
+
+[[printers_numbers]]
+pn = "0861"
+seq = 2
+
+[[sponsors]]
+member_id = "irvin"
+palegis_name = "IRVIN"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "bernstine_h10"
+palegis_name = "BERNSTINE"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "ryan"
+palegis_name = "RYAN"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "schmitt"
+palegis_name = "SCHMITT"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "warren"
+palegis_name = "WARREN"
+role = "co"
+seq = 4

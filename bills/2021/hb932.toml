@@ -1,0 +1,53 @@
+bill_id = "hb932"
+chamber = "house"
+outcome = "died"
+palegis_id = "20210HB0932"
+prime_sponsor = "brown_h189"
+session_year = "2021"
+status = "Referred to EDUCATION, March 16, 2021 [House]"
+title = "An Act amending the act of March 10, 1949 (P.L.30, No.14), known as the Public School Code of 1949, in school directors, providing for county-wide board of school directors pilot program."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2021/hb932"
+
+[[actions]]
+action = "Referred to"
+body = "EDUCATION"
+chamber = "house"
+date = "2021-03-16"
+full_action = "Referred to EDUCATION, March 16, 2021 [House]"
+pn = "0927"
+seq = 1
+
+[[printers_numbers]]
+pn = "0927"
+seq = 1
+
+[[sponsors]]
+member_id = "brown_h189"
+palegis_name = "R. BROWN"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "bernstine_h10"
+palegis_name = "BERNSTINE"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "emrick"
+palegis_name = "EMRICK"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "helm"
+palegis_name = "HELM"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "masser"
+palegis_name = "MASSER"
+role = "co"
+seq = 4

@@ -1,0 +1,101 @@
+bill_id = "sb594"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20210SB0594"
+prime_sponsor = "ward_judy"
+session_year = "2021"
+status = "Re-referred to APPROPRIATIONS, June 25, 2021 [Senate]"
+title = "An Act amending the act of April 9, 1929 (P.L.343, No.176), known as The Fiscal Code, in emergency COVID-19 response, providing for appropriations from the account and for Nonprofit Economic Emergency Delivery System Grants Program."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2021/sb594"
+
+[[actions]]
+action = "Referred to"
+body = "COMMUNITY, ECONOMIC AND RECREATIONAL DEVELOPMENT"
+chamber = "senate"
+date = "2021-04-21"
+full_action = "Referred to COMMUNITY, ECONOMIC AND RECREATIONAL DEVELOPMENT, April 21, 2021 [Senate]"
+pn = "0640"
+seq = 1
+
+[[actions]]
+action = "Reported as amended"
+body = "COMMUNITY, ECONOMIC AND RECREATIONAL DEVELOPMENT"
+chamber = "senate"
+date = "2021-06-15"
+full_action = "Reported as amended, June 15, 2021 [Senate]"
+pn = "0903"
+seq = 2
+
+[[actions]]
+action = "First consideration"
+chamber = "senate"
+date = "2021-06-15"
+full_action = "First consideration, June 15, 2021 [Senate]"
+pn = "0903"
+seq = 3
+
+[[actions]]
+action = "Re-referred to"
+body = "APPROPRIATIONS"
+chamber = "senate"
+date = "2021-06-25"
+full_action = "Re-referred to APPROPRIATIONS, June 25, 2021 [Senate]"
+pn = "0903"
+seq = 4
+
+[[printers_numbers]]
+pn = "0903"
+seq = 1
+
+[[printers_numbers]]
+pn = "0640"
+seq = 2
+
+[[sponsors]]
+member_id = "ward_judy"
+palegis_name = "J. WARD"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "bartolotta"
+palegis_name = "BARTOLOTTA"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "collett"
+palegis_name = "COLLETT"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "kane"
+palegis_name = "KANE"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "phillips_hill"
+palegis_name = "PHILLIPS-HILL"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "williams_lindsey"
+palegis_name = "L. WILLIAMS"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "kearney"
+palegis_name = "KEARNEY"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "aument"
+palegis_name = "AUMENT"
+role = "co"
+seq = 7

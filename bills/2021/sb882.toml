@@ -1,0 +1,47 @@
+bill_id = "sb882"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20210SB0882"
+prime_sponsor = "boscola"
+session_year = "2021"
+status = "Referred to STATE GOVERNMENT, Sept. 28, 2021 [Senate]"
+title = "A Joint Resolution proposing an amendment to the Constitution of the Commonwealth of Pennsylvania, further providing for proposal of amendments by the General Assembly and their adoption."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2021/sb882"
+
+[[actions]]
+action = "Referred to"
+body = "STATE GOVERNMENT"
+chamber = "senate"
+date = "2021-09-28"
+full_action = "Referred to STATE GOVERNMENT, Sept. 28, 2021 [Senate]"
+pn = "1112"
+seq = 1
+
+[[printers_numbers]]
+pn = "1112"
+seq = 1
+
+[[sponsors]]
+member_id = "boscola"
+palegis_name = "BOSCOLA"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "fontana"
+palegis_name = "FONTANA"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "cappelletti"
+palegis_name = "CAPPELLETTI"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "brewster"
+palegis_name = "BREWSTER"
+role = "co"
+seq = 3

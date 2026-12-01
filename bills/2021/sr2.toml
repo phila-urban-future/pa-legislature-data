@@ -1,0 +1,54 @@
+bill_id = "sr2"
+chamber = "senate"
+outcome = "passed"
+palegis_id = "20210SR0002"
+prime_sponsor = "ward_kim"
+session_year = "2021"
+status = "(Remarks see Senate Journal Page 23-28), Jan. 5, 2021 [Senate]"
+title = "A Resolution adopting Financial Operating Rules of the Senate."
+type = "Senate Resolution"
+url = "https://www.palegis.us/legislation/bills/2021/sr2"
+
+[[actions]]
+action = "Introduced and adopted"
+chamber = "senate"
+date = "2021-01-05"
+full_action = "Introduced and adopted, Jan. 5, 2021 (47-2) [Senate]"
+pn = "0002"
+seq = 1
+tally = "47-2"
+
+[[actions]]
+action = "Vote by which this resolution was adopted, reconsidered"
+chamber = "senate"
+date = "2021-01-05"
+full_action = "Vote by which this resolution was adopted, reconsidered, Jan. 5, 2021 [Senate]"
+pn = "0002"
+seq = 2
+
+[[actions]]
+action = "Adopted"
+chamber = "senate"
+date = "2021-01-05"
+full_action = "Adopted, Jan. 5, 2021 (46-3) [Senate]"
+pn = "0002"
+seq = 3
+tally = "46-3"
+
+[[actions]]
+action = "(Remarks see Senate Journal Page"
+chamber = "senate"
+date = "2021-01-05"
+full_action = "(Remarks see Senate Journal Page 23-28), Jan. 5, 2021 [Senate]"
+pn = "0002"
+seq = 4
+
+[[printers_numbers]]
+pn = "0002"
+seq = 1
+
+[[sponsors]]
+member_id = "ward_kim"
+palegis_name = "K. WARD"
+role = "prime"
+seq = 0

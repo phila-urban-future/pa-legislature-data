@@ -1,0 +1,65 @@
+bill_id = "hb1875"
+chamber = "house"
+outcome = "died"
+palegis_id = "20210HB1875"
+prime_sponsor = "gillen"
+session_year = "2021"
+status = "Referred to STATE GOVERNMENT, Sept. 20, 2021 [House]"
+title = 'An Act amending Title 71 (State Government) of the Pennsylvania Consolidated Statutes, in retirement for State employees and officers, further defining "enforcement officer"; and providing for installment payments.'
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2021/hb1875"
+
+[[actions]]
+action = "Referred to"
+body = "STATE GOVERNMENT"
+chamber = "house"
+date = "2021-09-20"
+full_action = "Referred to STATE GOVERNMENT, Sept. 20, 2021 [House]"
+pn = "2126"
+seq = 1
+
+[[printers_numbers]]
+pn = "2126"
+seq = 1
+
+[[sponsors]]
+member_id = "gillen"
+palegis_name = "GILLEN"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "james"
+palegis_name = "JAMES"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "ryan"
+palegis_name = "RYAN"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "polinchock"
+palegis_name = "POLINCHOCK"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "hershey"
+palegis_name = "HERSHEY"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "boback"
+palegis_name = "BOBACK"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "pennycuick_h147"
+palegis_name = "PENNYCUICK"
+role = "co"
+seq = 6

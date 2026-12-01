@@ -1,0 +1,35 @@
+bill_id = "sb517"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20210SB0517"
+prime_sponsor = "yaw"
+session_year = "2021"
+status = "Referred to EDUCATION, April 1, 2021 [Senate]"
+title = "An Act amending the act of March 10, 1949 (P.L.30, No.14), known as the Public School Code of 1949, in duties and powers of boards of school directors, providing for school athletic playoffs and championships."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2021/sb517"
+
+[[actions]]
+action = "Referred to"
+body = "EDUCATION"
+chamber = "senate"
+date = "2021-04-01"
+full_action = "Referred to EDUCATION, April 1, 2021 [Senate]"
+pn = "0508"
+seq = 1
+
+[[printers_numbers]]
+pn = "0508"
+seq = 1
+
+[[sponsors]]
+member_id = "yaw"
+palegis_name = "YAW"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "gordner"
+palegis_name = "GORDNER"
+role = "co"
+seq = 1

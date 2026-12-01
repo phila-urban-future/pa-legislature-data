@@ -1,0 +1,98 @@
+bill_id = "hb774"
+chamber = "house"
+outcome = "died"
+palegis_id = "20210HB0774"
+prime_sponsor = "pisciottano_h38"
+session_year = "2021"
+status = "Laid on the table, Dec. 15, 2021 [House]"
+title = "An Act amending Title 8 (Boroughs and Incorporated Towns) of the Pennsylvania Consolidated Statutes, in powers, duties and rights of appointed officers and employees, further providing for appointments and incompatible offices."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2021/hb774"
+
+[[actions]]
+action = "Referred to"
+body = "LOCAL GOVERNMENT"
+chamber = "house"
+date = "2021-03-04"
+full_action = "Referred to LOCAL GOVERNMENT, March 4, 2021 [House]"
+pn = "0761"
+seq = 1
+
+[[actions]]
+action = "Reported as amended"
+body = "LOCAL GOVERNMENT"
+chamber = "house"
+date = "2021-09-29"
+full_action = "Reported as amended, Sept. 29, 2021 [House]"
+pn = "2206"
+seq = 2
+
+[[actions]]
+action = "First consideration"
+chamber = "house"
+date = "2021-09-29"
+full_action = "First consideration, Sept. 29, 2021 [House]"
+pn = "2206"
+seq = 3
+
+[[actions]]
+action = "Laid on the table"
+chamber = "house"
+date = "2021-09-29"
+full_action = "Laid on the table, Sept. 29, 2021 [House]"
+pn = "2206"
+seq = 4
+
+[[actions]]
+action = "Removed from table"
+chamber = "house"
+date = "2021-12-15"
+full_action = "Removed from table, Dec. 15, 2021 [House]"
+pn = "2206"
+seq = 5
+
+[[actions]]
+action = "Laid on the table"
+chamber = "house"
+date = "2021-12-15"
+full_action = "Laid on the table, Dec. 15, 2021 [House]"
+pn = "2206"
+seq = 6
+
+[[printers_numbers]]
+pn = "2206"
+seq = 1
+
+[[printers_numbers]]
+pn = "0761"
+seq = 2
+
+[[sponsors]]
+member_id = "pisciottano_h38"
+palegis_name = "PISCIOTTANO"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "hill_evans"
+palegis_name = "HILL-EVANS"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "neilson"
+palegis_name = "NEILSON"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "lee"
+palegis_name = "LEE"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "brown_h190"
+palegis_name = "A. BROWN"
+role = "co"
+seq = 4

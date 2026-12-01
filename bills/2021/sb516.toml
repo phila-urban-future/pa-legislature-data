@@ -1,0 +1,272 @@
+bill_id = "sb516"
+chamber = "senate"
+outcome = "vetoed"
+palegis_id = "20210SB0516"
+prime_sponsor = "browne"
+session_year = "2021"
+status = "Bill, together with Governor's Veto Message, laid on the table, Sept. 21, 2021 [Senate]"
+title = "An Act amending Title 42 (Judiciary and Judicial Procedure) of the Pennsylvania Consolidated Statutes, in sentencing, further providing for payment of court costs, restitution and fines."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2021/sb516"
+
+[[actions]]
+action = "Referred to"
+body = "JUDICIARY"
+chamber = "senate"
+date = "2021-04-01"
+full_action = "Referred to JUDICIARY, April 1, 2021 [Senate]"
+pn = "0507"
+seq = 1
+
+[[actions]]
+action = "Reported as amended"
+body = "JUDICIARY"
+chamber = "senate"
+date = "2021-05-25"
+full_action = "Reported as amended, May 25, 2021 [Senate]"
+pn = "0802"
+seq = 2
+
+[[actions]]
+action = "First consideration"
+chamber = "senate"
+date = "2021-05-25"
+full_action = "First consideration, May 25, 2021 [Senate]"
+pn = "0802"
+seq = 3
+
+[[actions]]
+action = "Second consideration"
+chamber = "senate"
+date = "2021-05-26"
+full_action = "Second consideration, May 26, 2021 [Senate]"
+pn = "0802"
+seq = 4
+
+[[actions]]
+action = "Re-referred to"
+body = "APPROPRIATIONS"
+chamber = "senate"
+date = "2021-05-26"
+full_action = "Re-referred to APPROPRIATIONS, May 26, 2021 [Senate]"
+pn = "0802"
+seq = 5
+
+[[actions]]
+action = "Re-reported as committed"
+body = "APPROPRIATIONS"
+chamber = "senate"
+date = "2021-06-07"
+full_action = "Re-reported as committed, June 7, 2021 [Senate]"
+pn = "0802"
+seq = 6
+
+[[actions]]
+action = "Third consideration and final passage"
+chamber = "senate"
+date = "2021-06-09"
+full_action = "Third consideration and final passage, June 9, 2021 (34-15) [Senate]"
+pn = "0802"
+seq = 7
+tally = "34-15"
+
+[[actions]]
+action = "(Remarks see Senate Journal Page"
+chamber = "senate"
+date = "2021-06-09"
+full_action = "(Remarks see Senate Journal Page 623), June 9, 2021 [Senate]"
+pn = "0802"
+seq = 8
+
+[[actions]]
+action = "In the House"
+chamber = "house"
+full_action = "In the House [House]"
+pn = "0802"
+seq = 9
+
+[[actions]]
+action = "Referred to"
+body = "JUDICIARY"
+chamber = "house"
+date = "2021-06-10"
+full_action = "Referred to JUDICIARY, June 10, 2021 [House]"
+pn = "0802"
+seq = 10
+
+[[actions]]
+action = "Reported as committed"
+body = "JUDICIARY"
+chamber = "house"
+date = "2021-06-22"
+full_action = "Reported as committed, June 22, 2021 [House]"
+pn = "0802"
+seq = 11
+
+[[actions]]
+action = "First consideration"
+chamber = "house"
+date = "2021-06-22"
+full_action = "First consideration, June 22, 2021 [House]"
+pn = "0802"
+seq = 12
+
+[[actions]]
+action = "Laid on the table"
+chamber = "house"
+date = "2021-06-22"
+full_action = "Laid on the table, June 22, 2021 [House]"
+pn = "0802"
+seq = 13
+
+[[actions]]
+action = "Removed from table"
+chamber = "house"
+date = "2021-06-23"
+full_action = "Removed from table, June 23, 2021 [House]"
+pn = "0802"
+seq = 14
+
+[[actions]]
+action = "Second consideration"
+chamber = "house"
+date = "2021-06-24"
+full_action = "Second consideration, June 24, 2021 [House]"
+pn = "0802"
+seq = 15
+
+[[actions]]
+action = "Re-referred to"
+body = "APPROPRIATIONS"
+chamber = "house"
+date = "2021-06-24"
+full_action = "Re-referred to APPROPRIATIONS, June 24, 2021 [House]"
+pn = "0802"
+seq = 16
+
+[[actions]]
+action = "(Remarks see House Journal Page"
+chamber = "house"
+date = "2021-06-24"
+full_action = "(Remarks see House Journal Page 1086-1092), June 24, 2021 [House]"
+pn = "0802"
+seq = 17
+
+[[actions]]
+action = "Re-reported as committed"
+body = "APPROPRIATIONS"
+chamber = "house"
+date = "2021-06-25"
+full_action = "Re-reported as committed, June 25, 2021 [House]"
+pn = "0802"
+seq = 18
+
+[[actions]]
+action = "Third consideration and final passage"
+chamber = "house"
+date = "2021-06-25"
+full_action = "Third consideration and final passage, June 25, 2021 (109-92) [House]"
+pn = "0802"
+seq = 19
+tally = "109-92"
+
+[[actions]]
+action = "(Remarks see House Journal Page"
+chamber = "house"
+date = "2021-06-25"
+full_action = "(Remarks see House Journal Page 1136-1138), June 25, 2021 [House]"
+pn = "0802"
+seq = 20
+
+[[actions]]
+action = "Signed in Senate"
+chamber = "senate"
+date = "2021-06-25"
+full_action = "Signed in Senate, June 25, 2021 [Senate]"
+pn = "0802"
+seq = 21
+
+[[actions]]
+action = "Signed in House"
+chamber = "house"
+date = "2021-06-25"
+full_action = "Signed in House, June 25, 2021 [House]"
+pn = "0802"
+seq = 22
+
+[[actions]]
+action = "Presented to the Governor"
+chamber = "governor"
+date = "2021-06-28"
+full_action = "Presented to the Governor, June 28, 2021"
+pn = "0802"
+seq = 23
+
+[[actions]]
+action = "Vetoed by the Governor"
+chamber = "governor"
+date = "2021-07-01"
+full_action = "Vetoed by the Governor, July 1, 2021"
+pn = "0802"
+seq = 24
+
+[[actions]]
+action = "Veto No."
+chamber = "governor"
+date = "2021-07-01"
+full_action = "Veto No. 2"
+pn = "0802"
+seq = 25
+
+[[actions]]
+action = "In the Senate"
+chamber = "senate"
+full_action = "In the Senate [Senate]"
+pn = "0802"
+seq = 26
+
+[[actions]]
+action = "Bill, together with Governor's Veto Message, laid on the table"
+chamber = "senate"
+date = "2021-09-21"
+full_action = "Bill, together with Governor's Veto Message, laid on the table, Sept. 21, 2021 [Senate]"
+pn = "0802"
+seq = 27
+
+[[printers_numbers]]
+pn = "0802"
+seq = 1
+
+[[printers_numbers]]
+pn = "0507"
+seq = 2
+
+[[sponsors]]
+member_id = "browne"
+palegis_name = "BROWNE"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "martin"
+palegis_name = "MARTIN"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "mensch"
+palegis_name = "MENSCH"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "stefano"
+palegis_name = "STEFANO"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "langerholc"
+palegis_name = "LANGERHOLC"
+role = "co"
+seq = 4

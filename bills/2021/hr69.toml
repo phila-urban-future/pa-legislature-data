@@ -1,0 +1,95 @@
+bill_id = "hr69"
+chamber = "house"
+outcome = "passed"
+palegis_id = "20210HR0069"
+prime_sponsor = "gaydos"
+session_year = "2021"
+status = "Adopted, Oct. 4, 2021 (200-0) [House]"
+title = "A Resolution directing the Joint State Government Commission to conduct a study on the impact of common interest ownership communities on local governments and the Commonwealth, the challenges facing residents and governing bodies of common interest ownership communities and opportunities for the Commonwealth to assist local governments and common interest ownership communities to deliver adequate services to their residents at an affordable cost."
+type = "House Resolution"
+url = "https://www.palegis.us/legislation/bills/2021/hr69"
+
+[[actions]]
+action = "Referred to"
+body = "URBAN AFFAIRS"
+chamber = "house"
+date = "2021-03-03"
+full_action = "Referred to URBAN AFFAIRS, March 3, 2021 [House]"
+pn = "0733"
+seq = 1
+
+[[actions]]
+action = "Reported as committed"
+body = "URBAN AFFAIRS"
+chamber = "house"
+date = "2021-09-28"
+full_action = "Reported as committed, Sept. 28, 2021 [House]"
+pn = "0733"
+seq = 2
+
+[[actions]]
+action = "Adopted"
+chamber = "house"
+date = "2021-10-04"
+full_action = "Adopted, Oct. 4, 2021 (200-0) [House]"
+pn = "0733"
+seq = 3
+tally = "200-0"
+
+[[printers_numbers]]
+pn = "0733"
+seq = 1
+
+[[sponsors]]
+member_id = "gaydos"
+palegis_name = "GAYDOS"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "burgos"
+palegis_name = "BURGOS"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "hill_evans"
+palegis_name = "HILL-EVANS"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "jozwiak"
+palegis_name = "JOZWIAK"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "helm"
+palegis_name = "HELM"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "freeman"
+palegis_name = "FREEMAN"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "mizgorski"
+palegis_name = "MIZGORSKI"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "brown_h189"
+palegis_name = "R. BROWN"
+role = "co"
+seq = 7
+
+[[sponsors]]
+member_id = "guzman"
+palegis_name = "GUZMAN"
+role = "co"
+seq = 8

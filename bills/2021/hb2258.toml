@@ -1,0 +1,59 @@
+bill_id = "hb2258"
+chamber = "house"
+outcome = "died"
+palegis_id = "20210HB2258"
+prime_sponsor = "warner"
+session_year = "2021"
+status = "Referred to EDUCATION, Jan. 20, 2022 [House]"
+title = """An Act amending the act of February 22, 1855 (P.L.46, No.50), entitled "An act to incorporate the Farmers' High School of Pennsylvania," further providing for management by board of trustees, for membership of board of trustees, name and style of board and power of board to take and dispose of property and for first meeting of trustees, term of office and election to choose successors."""
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2021/hb2258"
+
+[[actions]]
+action = "Referred to"
+body = "EDUCATION"
+chamber = "house"
+date = "2022-01-20"
+full_action = "Referred to EDUCATION, Jan. 20, 2022 [House]"
+pn = "2618"
+seq = 1
+
+[[printers_numbers]]
+pn = "2618"
+seq = 1
+
+[[sponsors]]
+member_id = "warner"
+palegis_name = "WARNER"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "brown_h189"
+palegis_name = "R. BROWN"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "keefer_h92"
+palegis_name = "KEEFER"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "mackenzie"
+palegis_name = "M. MACKENZIE"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "millard"
+palegis_name = "MILLARD"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "ryan"
+palegis_name = "RYAN"
+role = "co"
+seq = 5

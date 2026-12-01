@@ -1,0 +1,208 @@
+bill_id = "sb1043"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20210SB1043"
+prime_sponsor = "stefano"
+session_year = "2021"
+status = "Laid on the table, Sept. 21, 2022 [House]"
+title = "An Act amending the act of March 3, 1978 (P.L.6, No.3), known as the Steel Products Procurement Act, further providing for payments under contracts by requiring centralized portal for electronic submission of documentation."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2021/sb1043"
+
+[[actions]]
+action = "Referred to"
+body = "STATE GOVERNMENT"
+chamber = "senate"
+date = "2022-02-03"
+full_action = "Referred to STATE GOVERNMENT, Feb. 3, 2022 [Senate]"
+pn = "1366"
+seq = 1
+
+[[actions]]
+action = "Reported as committed"
+body = "STATE GOVERNMENT"
+chamber = "senate"
+date = "2022-02-07"
+full_action = "Reported as committed, Feb. 7, 2022 [Senate]"
+pn = "1366"
+seq = 2
+
+[[actions]]
+action = "First consideration"
+chamber = "senate"
+date = "2022-02-07"
+full_action = "First consideration, Feb. 7, 2022 [Senate]"
+pn = "1366"
+seq = 3
+
+[[actions]]
+action = "Second consideration"
+chamber = "senate"
+date = "2022-02-08"
+full_action = "Second consideration, Feb. 8, 2022 [Senate]"
+pn = "1366"
+seq = 4
+
+[[actions]]
+action = "Re-referred to"
+body = "APPROPRIATIONS"
+chamber = "senate"
+date = "2022-02-08"
+full_action = "Re-referred to APPROPRIATIONS, Feb. 8, 2022 [Senate]"
+pn = "1366"
+seq = 5
+
+[[actions]]
+action = "Re-reported as committed"
+body = "APPROPRIATIONS"
+chamber = "senate"
+date = "2022-04-05"
+full_action = "Re-reported as committed, April 5, 2022 [Senate]"
+pn = "1366"
+seq = 6
+
+[[actions]]
+action = "Third consideration and final passage"
+chamber = "senate"
+date = "2022-05-23"
+full_action = "Third consideration and final passage, May 23, 2022 (47-0) [Senate]"
+pn = "1366"
+seq = 7
+tally = "47-0"
+
+[[actions]]
+action = "In the House"
+chamber = "house"
+full_action = "In the House [House]"
+pn = "1366"
+seq = 8
+
+[[actions]]
+action = "Referred to"
+body = "STATE GOVERNMENT"
+chamber = "house"
+date = "2022-05-24"
+full_action = "Referred to STATE GOVERNMENT, May 24, 2022 [House]"
+pn = "1366"
+seq = 9
+
+[[actions]]
+action = "Reported as amended"
+body = "STATE GOVERNMENT"
+chamber = "house"
+date = "2022-06-21"
+full_action = "Reported as amended, June 21, 2022 [House]"
+pn = "1797"
+seq = 10
+
+[[actions]]
+action = "First consideration"
+chamber = "house"
+date = "2022-06-21"
+full_action = "First consideration, June 21, 2022 [House]"
+pn = "1797"
+seq = 11
+
+[[actions]]
+action = "Laid on the table"
+chamber = "house"
+date = "2022-06-21"
+full_action = "Laid on the table, June 21, 2022 [House]"
+pn = "1797"
+seq = 12
+
+[[actions]]
+action = "Removed from table"
+chamber = "house"
+date = "2022-09-21"
+full_action = "Removed from table, Sept. 21, 2022 [House]"
+pn = "1797"
+seq = 13
+
+[[actions]]
+action = "Laid on the table"
+chamber = "house"
+date = "2022-09-21"
+full_action = "Laid on the table, Sept. 21, 2022 [House]"
+pn = "1797"
+seq = 14
+
+[[printers_numbers]]
+pn = "1797"
+seq = 1
+
+[[printers_numbers]]
+pn = "1366"
+seq = 2
+
+[[sponsors]]
+member_id = "stefano"
+palegis_name = "STEFANO"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "argall"
+palegis_name = "ARGALL"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "mastriano"
+palegis_name = "MASTRIANO"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "phillips_hill"
+palegis_name = "PHILLIPS-HILL"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "martin"
+palegis_name = "MARTIN"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "mensch"
+palegis_name = "MENSCH"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "ward_judy"
+palegis_name = "J. WARD"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "hutchinson"
+palegis_name = "HUTCHINSON"
+role = "co"
+seq = 7
+
+[[sponsors]]
+member_id = "pittman"
+palegis_name = "PITTMAN"
+role = "co"
+seq = 8
+
+[[sponsors]]
+member_id = "yudichak"
+palegis_name = "YUDICHAK"
+role = "co"
+seq = 9
+
+[[sponsors]]
+member_id = "disanto"
+palegis_name = "DiSANTO"
+role = "co"
+seq = 10
+
+[[sponsors]]
+member_id = "dush"
+palegis_name = "DUSH"
+role = "co"
+seq = 11

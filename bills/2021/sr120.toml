@@ -1,0 +1,65 @@
+bill_id = "sr120"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20210SR0120"
+prime_sponsor = "fontana"
+session_year = "2021"
+status = "Referred to RULES AND EXECUTIVE NOMINATIONS, May 25, 2021 [Senate]"
+title = "A Resolution recognizing the 50th anniversary of the passage of the Higher Education Equal Opportunity Act of 1971."
+type = "Senate Resolution"
+url = "https://www.palegis.us/legislation/bills/2021/sr120"
+
+[[actions]]
+action = "Referred to"
+body = "RULES AND EXECUTIVE NOMINATIONS"
+chamber = "senate"
+date = "2021-05-25"
+full_action = "Referred to RULES AND EXECUTIVE NOMINATIONS, May 25, 2021 [Senate]"
+pn = "0811"
+seq = 1
+
+[[printers_numbers]]
+pn = "0811"
+seq = 1
+
+[[sponsors]]
+member_id = "fontana"
+palegis_name = "FONTANA"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "hughes"
+palegis_name = "HUGHES"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "williams_lindsey"
+palegis_name = "L. WILLIAMS"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "costa"
+palegis_name = "COSTA"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "phillips_hill"
+palegis_name = "PHILLIPS-HILL"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "yudichak"
+palegis_name = "YUDICHAK"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "mensch"
+palegis_name = "MENSCH"
+role = "co"
+seq = 6

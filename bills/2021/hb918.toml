@@ -1,0 +1,59 @@
+bill_id = "hb918"
+chamber = "house"
+outcome = "died"
+palegis_id = "20210HB0918"
+prime_sponsor = "jozwiak"
+session_year = "2021"
+status = "Referred to JUDICIARY, March 15, 2021 [House]"
+title = "An Act amending Title 61 (Prisons and Parole) of the Pennsylvania Consolidated Statutes, in miscellaneous provisions, further providing for contraband prohibited."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2021/hb918"
+
+[[actions]]
+action = "Referred to"
+body = "JUDICIARY"
+chamber = "house"
+date = "2021-03-15"
+full_action = "Referred to JUDICIARY, March 15, 2021 [House]"
+pn = "0904"
+seq = 1
+
+[[printers_numbers]]
+pn = "0904"
+seq = 1
+
+[[sponsors]]
+member_id = "jozwiak"
+palegis_name = "JOZWIAK"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "millard"
+palegis_name = "MILLARD"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "bernstine_h10"
+palegis_name = "BERNSTINE"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "miller_brett"
+palegis_name = "B. MILLER"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "rigby"
+palegis_name = "RIGBY"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "wheeland"
+palegis_name = "WHEELAND"
+role = "co"
+seq = 5
