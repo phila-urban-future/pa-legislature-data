@@ -1,0 +1,27 @@
+chamber = "house"
+circulated_date = "2026-12-01"
+circulated_to = "All House Members"
+circulated_utc = "2026-12-01T17:13:00Z"
+last_updated_utc = "2026-12-01T17:14:00Z"
+memo_id = "49744"
+prime_sponsor = "warren"
+session_year = "2027"
+text = """
+I will soon be reintroducing legislation to ensure that an insurance company cannot deny coverage for care that is received from a health care provider solely because it is provided in a school setting.
+
+There has been an observable decline in equitable access to health care, whether it is due to a facility closing, financial hardship, or lack of adequate internet to access telemedicine for low-income or rural households. Schools can help fill these gaps in access. When a student is allowed to receive health care without leaving school, the child is set up for success. Taking a child out of school interrupts the child's school day and interrupts a parent or caregiver's workday. This proposal updates Pennsylvania law to remove arbitrary barriers to care and allow access to certain in-person and telehealth appointments in school settings.
+
+This legislation will prohibit an insurer from denying what would otherwise be a service covered by the policy simply because the health care service was received in a school setting.
+
+Please join me in co-sponsoring this important legislation."""
+title = "Removing Barriers to Health Care Coverage in School Settings"
+url = "https://www.palegis.us/house/co-sponsorship/memo?memoID=49744"
+
+[[sponsors]]
+district = "31"
+member_id = "warren"
+palegis_bio_id = "1743"
+palegis_name = "Perry Warren"
+party = "D"
+role = "prime"
+seq = 0

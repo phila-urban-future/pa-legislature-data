@@ -1,0 +1,39 @@
+chamber = "senate"
+circulated_date = "2026-12-01"
+circulated_to = "All Senate Members"
+circulated_utc = "2026-12-01T17:53:00Z"
+last_updated_utc = "2026-12-01T17:59:00Z"
+memo_id = "49787"
+prime_sponsor = "muth"
+session_year = "2027"
+text = """
+In the near future, I will be reintroducing legislation to protect Pennsylvania residents and small businesses from subsidizing the energy and infrastructure costs associated with hyperscale data centers and other large-load electric customers. This legislation was previously introduced as
+
+Senate Bill 1114
+
+in the 2025-2026 Legislative Session.
+
+The rapid growth of these facilities across Pennsylvania is driving demand for electricity at a time when many Pennsylvanians are already struggling to afford their utility bills. Serving these facilities will require substantial investments in electric generation, transmission and distribution infrastructure. The responsibility for those costs must fall on the corporations driving that demand, not on ordinary ratepayers.
+
+My legislation, the Pennsylvania Ratepayer Protection Act, would establish a separate and distinct customer classification and electric tariff for large-load customers. The Pennsylvania Public Utility Commission (PUC) would be required to establish a regulatory framework that ensures large-load customers bear the costs associated with providing them electric service and prevents those costs from being passed onto other ratepayers.
+
+This legislation would require large-load customers to enter into electric service contracts of no less than 20 years, with minimum payment obligations, financial security, load ramping schedules and early termination fees to protect ratepayers from the financial risks associated with large-load development. This legislation would also prevent large-load customers from circumventing regulatory requirements by dividing their electricity demand among multiple facilities or interconnection points.
+
+To protect grid reliability, the PUC would be required to establish emergency load curtailment procedures that protect other ratepayers from service interruptions attributable to large-load demand. The PUC would also establish conditions under which new large loads may connect to the electric grid without compromising the adequacy or reliability of service to existing customers.
+
+The legislation would also require that large-load customers contribute to universal service and energy conservation programs, safeguard existing alternative energy requirements, prohibit nondisclosure agreements that shield information pertaining to large-load development from public scrutiny, and require annual reporting to the General Assembly.
+
+Pennsylvanians should not have to contend with higher electricity bills or an increased risk of power outages to accommodate the energy demands of some of the largest corporations in the world.
+
+Please join me in co-sponsoring this important legislation to protect Pennsylvania ratepayers and preserve the reliability and affordability of our electric grid."""
+title = "Protecting Ratepayers from Large-Load Energy Costs (Pennsylvania Ratepayer Protection Act)"
+url = "https://www.palegis.us/senate/co-sponsorship/memo?memoID=49787"
+
+[[sponsors]]
+district = "44"
+member_id = "muth"
+palegis_bio_id = "1802"
+palegis_name = "Katie Muth"
+party = "D"
+role = "prime"
+seq = 0

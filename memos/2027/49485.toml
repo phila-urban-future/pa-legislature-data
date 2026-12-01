@@ -1,0 +1,44 @@
+chamber = "house"
+circulated_date = "2026-12-01"
+circulated_to = "All House Members"
+circulated_utc = "2026-12-01T14:04:00Z"
+memo_id = "49485"
+prime_sponsor = "venkat"
+session_year = "2027"
+text = """
+The federal Affordable Care Act requires insurers to provide coverage of specific evidence-based preventive services, including screenings, vaccines, and medications. Covered services are based on recommendations made by federal entities, primarily the U.S. Preventive Services Task Force (USPSTF), the Advisory Committee on Immunization Practices (ACIP), and the Health Resources and Services Administration (HRSA). However, changes to these panels have caused concern over their independence, scientific credibility, and their ability to provide necessary recommendations on preventive medical care.
+
+To ensure that Pennsylvanians maintain access to essential preventive medical care, we plan to introduce legislation that would require insurers to cover all preventive services recommended by USPSTF, ACIP, and HRSA as of January 1, 2025. The Pennsylvania Department of Health would also have the authority to add or remove preventive service requirements based on widely reviewed scientific evidence from professional medical and/or scientific organizations.
+
+Preventive services help people live longer, healthier lives. It is critical that Pennsylvanians continue to have access to these services based on up-to-date, science-based determinations.
+
+Please join us in sponsoring this important legislation that will protect access to preventive medical care for all Pennsylvanians."""
+title = "Protecting Insurance Coverage of Preventive Medical Care"
+url = "https://www.palegis.us/house/co-sponsorship/memo?memoID=49485"
+
+[[sponsors]]
+district = "30"
+member_id = "venkat"
+palegis_bio_id = "1944"
+palegis_name = "Arvind Venkat"
+party = "D"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+district = "194"
+member_id = "khan"
+palegis_bio_id = "1983"
+palegis_name = "Tarik Khan"
+party = "D"
+role = "prime"
+seq = 1
+
+[[sponsors]]
+district = "114"
+member_id = "khan"
+palegis_bio_id = "1983"
+palegis_name = "Bridget Kosierowski"
+party = "D"
+role = "prime"
+seq = 2

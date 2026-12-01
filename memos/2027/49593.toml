@@ -1,0 +1,55 @@
+chamber = "house"
+circulated_date = "2026-12-01"
+circulated_to = "All House Members"
+circulated_utc = "2026-12-01T15:02:00Z"
+memo_id = "49593"
+prime_sponsor = "shusterman"
+session_year = "2027"
+text = """
+The news headlines of 2026 have been filled with the developments of Frontier AI (artificial intelligence) models. The CEOs of the largest companies developing frontier models have all publicly stated they believe government regulation is necessary.[1] [2]
+
+Frontier Artificial Intelligence (AI) models are the largest and most advanced of the AI systems available, and they have continued to push the envelope for what can be accomplished using this technology. Frontier models are emblematic of the unique potential of AI as a double-edged sword. The technological advances made through these models can reshape industries, create work efficiencies, and make our everyday lives easier. However, if not given proper guardrails, AI can be an unreliable tool, or at its worst in the hands of bad actors or terrorists, become a catastrophic risk for the well-being and safety of the people of our Commonwealth[3]. Experts agree the risks of AI cyber-attacks on public utility systems, nuclear energy, and financial systems are extremely high.
+
+In the absence of adequate action at the federal level, Pennsylvania needs to join other large states and be proactive in mitigating catastrophic risks related to AI. Our legislation would create appropriate measures to do this and would be based on language from laws passed with bipartisan support in other states such as California, Illinois, and New York. These measures would include requirements for forming and adhering to AI safety frameworks, creating a mechanism for reporting critical safety incidents, protecting whistleblowers who report catastrophic risks, and having third parties perform independent audits for compliance.
+
+If AI is going to be a mainstay in the future of our lives, we need to be prepared to require the creation of sensible safety frameworks, containment measures, and financial protections related to the most advanced AI models being used.
+
+Please join me in co-sponsoring this legislation to protect Pennsylvanians from potential dangers of fronter AI models.
+
+[1]
+
+Heads of AI firms tell UN Security Council that it could imperil humanity | AP News
+
+, Sept. 24, 2026.
+
+[2]
+
+Altman, Musk Back Amodei’s AI Warning: The Frontier May Be Moving Too Fast
+
+. Sept. 15, 2026.
+
+[3]
+
+‘Black October’: cybersecurity experts sound the alarm over new era of AI-enabled hacking | Technology | The Guardian
+
+, Oct. 22, 2026."""
+title = "Addressing Catastrophic Risks from Frontier Artificial Intelligence Models"
+url = "https://www.palegis.us/house/co-sponsorship/memo?memoID=49593"
+
+[[sponsors]]
+district = "157"
+member_id = "shusterman"
+palegis_bio_id = "1851"
+palegis_name = "Melissa Shusterman"
+party = "D"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+district = "54"
+member_id = "scott"
+palegis_bio_id = "1950"
+palegis_name = "Greg Scott"
+party = "D"
+role = "prime"
+seq = 1

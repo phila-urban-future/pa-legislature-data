@@ -1,0 +1,50 @@
+chamber = "house"
+circulated_date = "2026-12-01"
+circulated_to = "All House Members"
+circulated_utc = "2026-12-01T16:11:00Z"
+memo_id = "49680"
+prime_sponsor = "borowski"
+session_year = "2027"
+text = """
+We rely on innovation in the health care industry to develop new medications and technologies that save lives. However, pharmaceutical manufacturers are currently required to complete the lengthy FDA approval process before applying for a Pennsylvania license, delaying the launch time for new pharmaceuticals.
+
+To simplify the process, we plan to introduce legislation that would allow pharmaceutical manufacturers to apply for a state license at the same time that they seek FDA approval. Companies would be required to confirm that they have submitted an application to the FDA or intend to do so within a year.
+
+Most other states do not require FDA approval prior to state licensure. Updating our licensing requirements will help make Pennsylvania an attractive place for pharmaceutical companies that want to establish a home base.
+
+Please join us in co-sponsoring this necessary legislation to update state licensure requirements for pharmaceutical manufacturers and ensure that Pennsylvania remains competitive.
+
+This legislation was introduced last session as
+
+HB2162
+
+."""
+title = "Incentivizing Pharmaceutical & Biomedical Innovation in PA"
+url = "https://www.palegis.us/house/co-sponsorship/memo?memoID=49680"
+
+[[sponsors]]
+district = "168"
+member_id = "borowski"
+palegis_bio_id = "1977"
+palegis_name = "Lisa Borowski"
+party = "D"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+district = "26"
+member_id = "friel"
+palegis_bio_id = "1942"
+palegis_name = "Paul Friel"
+party = "D"
+role = "prime"
+seq = 1
+
+[[sponsors]]
+district = "87"
+member_id = "friel"
+palegis_bio_id = "1942"
+palegis_name = "Thomas Kutz"
+party = "R"
+role = "prime"
+seq = 2

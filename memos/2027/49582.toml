@@ -1,0 +1,33 @@
+chamber = "house"
+circulated_date = "2026-12-01"
+circulated_to = "All House Members"
+circulated_utc = "2026-12-01T14:58:00Z"
+memo_id = "49582"
+prime_sponsor = "pielli"
+session_year = "2027"
+text = """
+Under a new United States Postal Service policy, postmarks are now applied at regional sorting facilities, not the local post office receiving the mail. This new policy has the potential to create significant delays for mail-in and absentee ballots, resulting in ballots cast by mail to not be received by county election offices by the time the polls close on Election Day—even if they were mailed several days in advance. In Pennsylvania, this creates a unique risk given that our state law provides that mail-in and absentee ballots can only be counted if they are received by 8 p.m. on the day of an election. Together, this law and the new postmarking procedure could result in legitimately and timely cast ballots not being counted.
+
+To ensure every ballot is counted, we are introducing legislation to extend the date by which county election offices can accept mail-in ballots. Our bill would allow mail-in and absentee ballots to be counted if they are received up to seven days after the election, mirroring the current deadline for military and overseas ballots. By aligning the deadline for all voters with the existing standard for military and overseas ballots, we create a simple, uniform window that guarantees every timely cast vote is actually counted.
+
+Voting is the foundation of our democratic society. We ask that you support this commonsense piece of legislation and join us in updating this outdated law. Help protect the right to vote and ensure that every vote counts."""
+title = "Extending the Mail-In Ballot Deadline"
+url = "https://www.palegis.us/house/co-sponsorship/memo?memoID=49582"
+
+[[sponsors]]
+district = "156"
+member_id = "pielli"
+palegis_bio_id = "1975"
+palegis_name = "Chris Pielli"
+party = "D"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+district = "141"
+member_id = "davis"
+palegis_bio_id = "1204"
+palegis_name = "Tina Davis"
+party = "D"
+role = "prime"
+seq = 1

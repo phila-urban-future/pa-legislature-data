@@ -1,0 +1,33 @@
+chamber = "house"
+circulated_date = "2026-12-01"
+circulated_to = "All House Members"
+circulated_utc = "2026-12-01T16:16:00Z"
+memo_id = "49686"
+prime_sponsor = "rivera"
+session_year = "2027"
+text = """
+At least 90% of teachers nationwide spend money out of their own pockets on supplies and equipment for their classrooms. This includes reading libraries, educational software, pencils, paper, and even snacks for kids who may not have enough to eat at home. Studies show that, on average, teachers spend $800 or more of their own money per year to make sure our children have all the tools they need to succeed.
+
+At the federal level, teachers can claim a tax deduction for the purchase of unreimbursed classroom supplies. We believe it is time that Pennsylvania joined this effort. That is why we will soon be introducing legislation that would provide a $100 refundable tax credit to teachers, counselors, and aides who spend their own money on classroom supplies and equipment. Our tax credit proposal would be administered separately from the federal deduction to ensure Pennsylvania educators always have this option available to them.
+
+Please join us in taking this step toward lowering the cost of being an educator and showing these hardworking, caring individuals our appreciation."""
+title = "Educator Classroom Supplies Tax Credit"
+url = "https://www.palegis.us/house/co-sponsorship/memo?memoID=49686"
+
+[[sponsors]]
+district = "96"
+member_id = "rivera"
+palegis_bio_id = "2030"
+palegis_name = "Nikki Rivera"
+party = "D"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+district = "174"
+member_id = "neilson"
+palegis_bio_id = "1615"
+palegis_name = "Ed Neilson"
+party = "D"
+role = "prime"
+seq = 1

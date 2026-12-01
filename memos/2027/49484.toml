@@ -1,0 +1,44 @@
+chamber = "house"
+circulated_date = "2026-12-01"
+circulated_to = "All House Members"
+circulated_utc = "2026-12-01T14:01:00Z"
+memo_id = "49484"
+prime_sponsor = "venkat"
+session_year = "2027"
+text = """
+Vaccines have saved at least 154 million lives worldwide over the last 50 years. The Centers for Disease Control and Prevention (CDC) and all physician and public health professional societies affirm that the safest and most effective way to protect yourself, your family, and your community from vaccine-preventable illnesses are immunizations. Changes to the CDC’s Advisory Committee on Immunization Practices (ACIP), a deliberative body that makes binding recommendations under the Affordable Care Act and the Vaccines for Children program on vaccine coverage and use in the United States, have raised concerns about the relevant experience of appointees and their potential to restrict or eliminate the use of life-saving immunizations without scientific justification.
+
+Governor Shapiro, the Pennsylvania Secretary of Health, and the Pennsylvania Insurance Commissioner have all emphasized the importance of vaccines and further noted the negative consequences that failure to continue recommending current Food and Drug Administration (FDA) approved vaccines would have for our constituents. This failure to recommend existing vaccines would lead to gaps in insurance coverage for this vital public health intervention. It would increase long-term healthcare spending, strain our already stretched thin healthcare infrastructure, and, most importantly, leave all Pennsylvanians susceptible to preventable illnesses or diseases.
+
+To ensure that vaccines remain accessible, we plan to introduce legislation to require private insurance coverage of vaccines without cost-sharing that are FDA-approved and recommended by professional medical societies representing pediatricians, obstetricians and gynecologists, internists, or primary care/family physicians per their immunization schedules that have been historically developed with scientific evidence and relied upon in clinical practice.
+
+Please consider joining us in co-sponsoring this legislation to protect access to the proven beneficial public health intervention of vaccines for all Pennsylvanians."""
+title = "Protecting Vaccine Access in Pennsylvania"
+url = "https://www.palegis.us/house/co-sponsorship/memo?memoID=49484"
+
+[[sponsors]]
+district = "30"
+member_id = "venkat"
+palegis_bio_id = "1944"
+palegis_name = "Arvind Venkat"
+party = "D"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+district = "194"
+member_id = "khan"
+palegis_bio_id = "1983"
+palegis_name = "Tarik Khan"
+party = "D"
+role = "prime"
+seq = 1
+
+[[sponsors]]
+district = "114"
+member_id = "khan"
+palegis_bio_id = "1983"
+palegis_name = "Bridget Kosierowski"
+party = "D"
+role = "prime"
+seq = 2

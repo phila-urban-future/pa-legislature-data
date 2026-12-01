@@ -1,0 +1,43 @@
+chamber = "house"
+circulated_date = "2026-12-01"
+circulated_to = "All House Members"
+circulated_utc = "2026-12-01T15:58:00Z"
+memo_id = "49667"
+prime_sponsor = "frankel"
+session_year = "2027"
+text = """
+Why should 64-year-old Pennsylvania pay more for prescription drugs than their 65-year-old-neighbors?
+
+More than 455,000 Pennsylvania Medicare seniors are expected to see a 53% average drop in out-of-pocket costs for 10 negotiated brand-name medications taking effect January 1, 2026, alongside a new $2,100 annual out-of-pocket cap for covered medications in 2026. That’s great news.
+
+It’s time to extend those benefits to employees and taxpayers who aren’t on Medicare.
+
+Soon, I intend to introduce legislation to create a drug negotiations oversight board to manage Pennsylvania’s drug price negotiations and help ensure we get fair prices for the medications we buy.
+
+The board would work with the agencies that administer the Commonwealth’s employee and retiree health plans to pursue lower prices. It would use Medicare’s “Maximum Fair Prices” as benchmarks to encourage competition among brand-name drugs, generics, and biosimilars. We’d get public reporting on savings and program performance to ensure the Commonwealth is getting the most for its money.
+
+As Medicare’s negotiation program evolves, more drugs will have Maximum Fair Prices, creating more opportunities for Pennsylvania to save. This legislation gives the Commonwealth a framework to take advantage of those savings as they grow.
+
+This is a practical, fiscally responsible approach that uses existing purchasing power to seek savings for taxpayers. There’s no reason Pennsylvania should forego a better deal, while our federal government is saving money.
+
+I hope you will join me in supporting this legislation and helping Pennsylvania obtain fairer prices for prescription drugs."""
+title = "The Better Bargaining for Better Drug Prices Act"
+url = "https://www.palegis.us/house/co-sponsorship/memo?memoID=49667"
+
+[[sponsors]]
+district = "23"
+member_id = "frankel"
+palegis_bio_id = "84"
+palegis_name = "Dan Frankel"
+party = "D"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+district = "194"
+member_id = "khan"
+palegis_bio_id = "1983"
+palegis_name = "Tarik Khan"
+party = "D"
+role = "prime"
+seq = 1

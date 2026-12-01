@@ -1,0 +1,47 @@
+chamber = "house"
+circulated_date = "2026-12-01"
+circulated_to = "All House Members"
+circulated_utc = "2026-12-01T15:40:00Z"
+last_updated_utc = "2026-12-01T15:41:00Z"
+memo_id = "49646"
+prime_sponsor = "khan"
+session_year = "2027"
+text = """
+Speed limits are there to protect people, but speeding remains one of the leading causes of serious crashes on Pennsylvania roads. The consequences are devastating for families and communities.
+
+In 2018, the General Assembly authorized the use of automated speed enforcement on Roosevelt Boulevard in Philadelphia. The results have been striking. Speeding violations dropped by 95 percent, fatal and serious injury crashes fell by 21 percent, and pedestrian crashes were reduced by nearly 50 percent. What was once considered one of the most dangerous roads in the country became far safer because of this technology. But under current law, Philadelphia is still the only municipality allowed to use it.
+
+To address this, we plan to introduce legislation that would allow any municipality, through a local ordinance, to use automated speed enforcement on dangerous road corridors. Before a device could be installed, the municipality would have to show there is a real speeding or crash problem and provide an opportunity for public input. These devices would apply only to drivers traveling well above the speed limit, and violations would not add points to a driver’s license or affect insurance rates.
+
+Automated speed enforcement is a proven tool that can reduce dangerous speeding, save lives, and allow law enforcement to focus on other serious public safety issues.
+
+Please join us in supporting this important legislation to give communities another tool to protect drivers, pedestrians, and cyclists."""
+title = "Local Option for Automated Speed Enforcement"
+url = "https://www.palegis.us/house/co-sponsorship/memo?memoID=49646"
+
+[[sponsors]]
+district = "194"
+member_id = "khan"
+palegis_bio_id = "1983"
+palegis_name = "Tarik Khan"
+party = "D"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+district = "154"
+member_id = "nelson_napoleon"
+palegis_bio_id = "1914"
+palegis_name = "Napoleon J. Nelson"
+party = "D"
+role = "prime"
+seq = 1
+
+[[sponsors]]
+district = "181"
+member_id = "nelson_napoleon"
+palegis_bio_id = "1914"
+palegis_name = "Malcolm Kenyatta"
+party = "D"
+role = "prime"
+seq = 2

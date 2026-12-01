@@ -1,0 +1,36 @@
+chamber = "senate"
+circulated_date = "2026-12-01"
+circulated_to = "All Senate Members"
+circulated_utc = "2026-12-01T16:49:00Z"
+memo_id = "49718"
+prime_sponsor = "boscola"
+session_year = "2027"
+text = """
+In the near future, I plan to reintroduce legislation to provide for Election Day Registration (EDR). By implementing an EDR process, eligible individuals would be able to register and vote on the same day of any primary, municipal or general election by completing a voter registration form, signing a declaration of eligibility and providing proof of residence.
+
+Currently, 24 states and the District of Columbia permit some form of Same-Day Registration, with 21 of those states and the District of Columbia permitting registration on Election Day itself. Additionally, Massachusetts voters approved a measure in November 2026 to implement Election Day Registration beginning in 2028.¹
+
+Election Day Registration increases voter accessibility and convenience by providing eligible voters with an opportunity to participate in an election even if they missed the voter registration deadline. It also allows voters to take into consideration news, debates and other developments in a candidate’s campaign that occur after the registration deadline.
+
+Idaho and Wyoming have permitted Election Day Registration since 1994. During the 2024 general election, more than 121,000 Idahoans utilized Election Day Registration, representing approximately 13% of the total ballots cast in that election.²
+
+Please join me in cosponsoring this legislation.
+
+Last session, as Senate Bill 442, this legislation was cosponsored by Senators STREET, SAVAL, COMITTA, FONTANA, KEARNEY, TARTAGLIONE, COSTA, HAYWOOD, KANE, SCHWANK, SANTARSIERO and COLLETT.
+
+________________________________________
+
+¹ National Conference of State Legislatures, “Same Day Voter Registration”; Congressional Research Service, “Voter Registration: Recent Developments and Issues for Congress,” Oct. 30, 2026; Massachusetts Secretary of the Commonwealth, “2026 Ballot Question 4: Election Day Registration.”
+
+² National Conference of State Legislatures, “Same Day Voter Registration”; Idaho Secretary of State, “2024 General Election: Voting Statistics,” Nov. 5, 2024."""
+title = "Election Day Registration"
+url = "https://www.palegis.us/senate/co-sponsorship/memo?memoID=49718"
+
+[[sponsors]]
+district = "18"
+member_id = "boscola"
+palegis_bio_id = "179"
+palegis_name = "Lisa Boscola"
+party = "D"
+role = "prime"
+seq = 0

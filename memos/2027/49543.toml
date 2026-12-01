@@ -1,0 +1,37 @@
+chamber = "senate"
+circulated_date = "2026-12-01"
+circulated_to = "All Senate Members"
+circulated_utc = "2026-12-01T14:37:00Z"
+memo_id = "49543"
+prime_sponsor = "boscola"
+session_year = "2027"
+text = """
+Year after year, one of the top concerns for the homeowners of the Lehigh Valley, as well as many longtime homeowners across the Commonwealth, is rising property taxes.
+
+The General Assembly understands this is a problem, especially for counties facing a reassessment after decades of inaction. That is, in part, why both the Senate and House recently passed legislation that Governor Shapiro signed into law as Act 53 of 2024. This Act opened the door for property tax relief to longtime homeowners in the City of Pittsburgh. Homeowners who have lived in their homes for at least 10 years may soon benefit from an exemption or deferral of property tax increases during future reassessments. While this is a significant step forward for Pittsburgh residents, it did nothing to help the homeowners we know struggling back home and no other municipalities outside of Philadelphia or Allegheny County can opt into such a program.
+
+To address this, we will reintroduce a bill to expand eligibility for the Longtime Owner-Occupant Program (LOOP), allowing more counties to participate, including those in the Lehigh Valley.
+
+The LOOP provides property tax relief to homeowners who have lived in their homes for at least 10 years by exempting or deferring property tax increases, even if their home assessment values rise in the future. This bill will enable other counties to establish their own LOOP programs, offering much-needed relief to homeowners, particularly those on fixed incomes, and mitigating the negative impacts of property reassessments in counties that have not had a county-wide reassessment in decades.
+
+We encourage our colleagues to join us in supporting this legislation, which aims to bring equitable property tax relief to more communities across Pennsylvania."""
+title = "Expanding the Longtime Owner Occupant Program (LOOP) to Provide Property Tax Relief to More Pennsylvanians"
+url = "https://www.palegis.us/senate/co-sponsorship/memo?memoID=49543"
+
+[[sponsors]]
+district = "18"
+member_id = "boscola"
+palegis_bio_id = "179"
+palegis_name = "Lisa Boscola"
+party = "D"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+district = "14"
+member_id = "miller_nick"
+palegis_bio_id = "2009"
+palegis_name = "Nick Miller"
+party = "D"
+role = "prime"
+seq = 1

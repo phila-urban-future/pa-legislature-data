@@ -1,0 +1,30 @@
+chamber = "house"
+circulated_date = "2026-12-01"
+circulated_to = "All House Members"
+circulated_utc = "2026-12-01T14:30:00Z"
+memo_id = "49532"
+prime_sponsor = "kosierowski"
+session_year = "2027"
+text = """
+The federal CURES Act made enormous changes in patient access to medical records and test information. As anyone who has received a medical test recently knows, we have immediate access to our test results as soon as the information is posted to our electronic health records – often at the same time our own physicians receive them. This federal change makes our existing law out of date.
+
+Currently, diagnostic imaging centers are directed to contact some patients telling them to call their doctors for results in certain situations. My legislation changes Pennsylvania law to reflect the new federal law, requiring providers to inform patients that they will be receiving their test results in their electronic health record, or that they can ask the provider to mail the results to them.
+
+However, the bill also addresses another concern from patients and providers: with immediate access to test results, patients may be getting worrisome information without important context on their own prognosis or treatment options. And general internet searches simply cannot replace guidance from a health care provider for a terrified parent receiving a cancer diagnosis for their child.
+
+In the bill, pathology or radiology reports likely to show a finding of cancer, or tests that may reveal a serious genetic condition, can be delayed for one full business day after they are finalized, unless the healthcare practitioner directs otherwise. This allows time for the patient’s doctor to verify potentially alarming and upsetting results and provide appropriate counsel.
+
+This bill is modeled on legislation that passed in states as different as Kentucky and California; it aims to strike a balance between the rights of patients to access their health information with the important role of providers to give context and help patients understand the implications of their results. The goal is to reduce undue anxiety, while ensuring patients have control over their own health care information.
+
+I hope you will support patients and providers by co-sponsoring this important legislation."""
+title = "Patient Test Results"
+url = "https://www.palegis.us/house/co-sponsorship/memo?memoID=49532"
+
+[[sponsors]]
+district = "114"
+member_id = "kosierowski"
+palegis_bio_id = "1866"
+palegis_name = "Bridget Kosierowski"
+party = "D"
+role = "prime"
+seq = 0

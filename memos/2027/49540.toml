@@ -1,0 +1,69 @@
+chamber = "senate"
+circulated_date = "2026-12-01"
+circulated_to = "All Senate Members"
+circulated_utc = "2026-12-01T14:34:00Z"
+last_updated_utc = "2026-12-01T14:35:00Z"
+memo_id = "49540"
+prime_sponsor = "boscola"
+session_year = "2027"
+text = """
+In the near future, we plan to reintroduce legislation to repeal Pennsylvania’s closed primary system and allow independent and unaffiliated voters to participate in primary elections.
+
+According to the Pennsylvania Department of State, more than 1.5 million registered voters were not affiliated with either of the two major political parties at the time of the November 2026 general election, representing nearly 17% of Pennsylvania’s registered voters.¹
+
+All Pennsylvania taxpayers help fund primary elections, yet this collection of over 1.5 million independent and unaffiliated voters are excluded from participating in the nomination of candidates for public office. And most concerningly, in some jurisdictions, municipal, school board and judicial races are effectively decided during the primary, leaving these voters with little meaningful choice by the time they cast their ballots in November.
+
+Pennsylvania is now one of only eight states with a fully closed primary system, according to the National Conference of State Legislatures. As recently as 2025, New Mexico enacted legislation opening its primaries to unaffiliated voters without requiring them to change their voter registration.²
+
+Our legislation would provide independent and unaffiliated Pennsylvanians with the same opportunity by allowing them to participate in either the Republican or Democratic primary without changing their voter registration. Registered Republicans and Democrats would continue to vote in their respective party’s primary, and the election of political party officers would remain limited to registered members of each party.
+
+Last session, the House of Representatives passed similar legislation with bipartisan support, by a vote of 115-88. Unfortunately, the proposal died in the Senate.
+
+We ask that you join us in cosponsoring this legislation to give more Pennsylvanians a voice in the nomination of candidates for public office without requiring them to sacrifice their independence.
+
+Last session, as Senate Bill 400, this legislation was cosponsored by Senators SCHWANK, KEARNEY, FONTANA, COMITTA, SANTARSIERO, PENNYCUICK, ROBINSON, CAPPELLETTI, PICOZZI, MILLER, BARTOLOTTA and BROWN.
+
+¹ Pennsylvania Department of State, “
+
+Certified Voter Registration Statistics: November 2026 General Election
+
+,” p. 2.
+
+² National Conference of State Legislatures, “
+
+State Primary Election Types
+
+,” May 19, 2026; New Mexico Secretary of State, “
+
+Semi-Open Primaries
+
+.”"""
+title = "Open Primaries for Independent & Unaffiliated Voters"
+url = "https://www.palegis.us/senate/co-sponsorship/memo?memoID=49540"
+
+[[sponsors]]
+district = "18"
+member_id = "boscola"
+palegis_bio_id = "179"
+palegis_name = "Lisa Boscola"
+party = "D"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+district = "8"
+member_id = "williams_anthony"
+palegis_bio_id = "153"
+palegis_name = "Anthony Williams"
+party = "D"
+role = "prime"
+seq = 1
+
+[[sponsors]]
+district = "49"
+member_id = "williams_anthony"
+palegis_bio_id = "153"
+palegis_name = "Daniel Laughlin"
+party = "R"
+role = "prime"
+seq = 2

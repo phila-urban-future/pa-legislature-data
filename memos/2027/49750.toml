@@ -1,0 +1,38 @@
+chamber = "house"
+circulated_date = "2026-12-01"
+circulated_to = "All House Members"
+circulated_utc = "2026-12-01T17:16:00Z"
+last_updated_utc = "2026-12-01T17:17:00Z"
+memo_id = "49750"
+prime_sponsor = "dawkins"
+session_year = "2027"
+text = """
+While the cost of basic necessities for working families have soared, Pennsylvania’s minimum wage has been stuck at $7.25 an hour since 2009. Over this time, the purchasing power of the minimum wage has declined nearly 40 percent due to inflation. Presently, an individual working full-time who is paid the Commonwealth’s minimum wage will only earn about $15,000 annually, which is below the federal poverty threshold for a single person.
+
+For more than a decade, Pennsylvania has continued falling behind our neighboring states, who have all had higher minimum wages than ours since 2015. In 2027, almost all of them will have minimum wages that are more than double Pennsylvania’s $7.25 an hour: Delaware: $15.00/hour; Maryland: $15.00/hour; New Jersey: $16.48/hour, New York: $17.00/hour; Ohio: $11.40/hour; and West Virginia: $8.75/hour.
+
+According to the Pennsylvania Department of Labor and Industry, in 2025, more than 550,000 Pennsylvanians earned $15 or less per hour, and the Keystone Research Center estimates that more than 860,000 workers would see their pay increase if the state’s minimum wage was raised to $15.00 an hour.
+
+The House has passed legislation three separate times in the past three years to raise the Commonwealth’s minimum wage, but the Senate never considered any of those bills. With a new session presenting new opportunities, the time has finally come to raise Pennsylvania’s minimum wage.
+
+Please join us in cosponsoring this long overdue legislation."""
+title = "Raise the Minimum Wage"
+url = "https://www.palegis.us/house/co-sponsorship/memo?memoID=49750"
+
+[[sponsors]]
+district = "179"
+member_id = "dawkins"
+palegis_bio_id = "1685"
+palegis_name = "Jason Dawkins"
+party = "D"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+district = "190"
+member_id = "green"
+palegis_bio_id = "1874"
+palegis_name = "G. Roni Green"
+party = "D"
+role = "prime"
+seq = 1

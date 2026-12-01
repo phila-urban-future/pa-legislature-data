@@ -1,0 +1,43 @@
+chamber = "house"
+circulated_date = "2026-12-01"
+circulated_to = "All House Members"
+circulated_utc = "2026-12-01T15:48:00Z"
+last_updated_utc = "2026-12-01T15:49:00Z"
+memo_id = "49655"
+prime_sponsor = "o_mara"
+session_year = "2027"
+text = """
+Our emergency responders are there for us at our worst moments: fires, accidents, medical emergencies, disasters. But they cannot do that work without reliable equipment, and the cost of that equipment has risen to unsustainable levels. This is largely due to private equity firms acquiring significant portions of the emergency response apparatus industry.
+
+In Pennsylvania, we have seen the consequences firsthand. KME, a family-owned fire truck manufacturer, operated in Nesquehoning for seven decades before a private equity firm bought it in 2016. It was one of six fire truck brands acquired by a single firm, and by 2022, KME was closed. As a result of this consolidation, new apparatus became unaffordable as fire companies were left with less options.
+
+When these companies are purchased, the hole left in the community is felt by everyone. That is why we will introduce legislation to expand Pennsylvania's antitrust oversight by establishing a state-level notification and review process for mergers and acquisitions involving public-safety vehicle manufacturers. This bill will provide tools for investigating and challenging anti-competitive acts. Please join us in ensuring our emergency responders have the equipment they need to continue protecting our communities."""
+title = "Private Equity in Emergency Services Equipment"
+url = "https://www.palegis.us/house/co-sponsorship/memo?memoID=49655"
+
+[[sponsors]]
+district = "165"
+member_id = "o_mara"
+palegis_bio_id = "1855"
+palegis_name = "Jennifer O'Mara"
+party = "D"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+district = "3"
+member_id = "bizzarro"
+palegis_bio_id = "1619"
+palegis_name = "Ryan Bizzarro"
+party = "D"
+role = "prime"
+seq = 1
+
+[[sponsors]]
+district = "103"
+member_id = "bizzarro"
+palegis_bio_id = "1619"
+palegis_name = "Nathan Davidson"
+party = "D"
+role = "prime"
+seq = 2

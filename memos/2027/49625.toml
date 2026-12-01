@@ -1,0 +1,31 @@
+chamber = "house"
+circulated_date = "2026-12-01"
+circulated_to = "All House Members"
+circulated_utc = "2026-12-01T15:24:00Z"
+last_updated_utc = "2026-12-01T15:25:00Z"
+memo_id = "49625"
+prime_sponsor = "struzzi"
+session_year = "2027"
+text = """
+In the near future, I will be reintroducing a bill (HB 112 of 2025-26) to extend Pennsylvania’s Lemon Law to cover farm equipment.
+
+The purchase of agricultural equipment is a major expense for our farming families and the failure of this equipment can result in devastating consequences for those families and communities that depend on those crops. Certain farm implements, such as combines, harvesters, and tractors, can cost more than the house located on that same farm.
+
+While there are certain warranty protections that are provided federally under the Magnuson-Moss Warranty Act (15 U.S.C. §2301 et seq.), those protections do not cover farm machinery or implements since they are used in the business of farming and not ‘personal use’.
+
+Our farmers deserve the same level of protection for their farm equipment that you and I receive under the Lemon Law when we purchase a new car. This would require manufacturers to fix defects that substantially impair the use, value, or safety of the equipment during the first year of ownership or if the equipment must be ‘in the shop’ for more than 30 days during the first year.
+
+Many states have already taken this legislative action, including Georgia, North Dakota, Missouri, Minnesota, New York, New Jersey, and South Dakota.
+
+I hope you will consider co-sponsoring this bill to help protect our farmers."""
+title = "Extending Pennsylvania’s Lemon Law to Cover Farm Equipment"
+url = "https://www.palegis.us/house/co-sponsorship/memo?memoID=49625"
+
+[[sponsors]]
+district = "62"
+member_id = "struzzi"
+palegis_bio_id = "1835"
+palegis_name = "James Struzzi"
+party = "R"
+role = "prime"
+seq = 0

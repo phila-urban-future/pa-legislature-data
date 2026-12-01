@@ -1,0 +1,45 @@
+chamber = "house"
+circulated_date = "2026-12-01"
+circulated_to = "All House Members"
+circulated_utc = "2026-12-01T17:17:00Z"
+last_updated_utc = "2026-12-01T17:34:00Z"
+memo_id = "49771"
+prime_sponsor = "hanbidge"
+session_year = "2027"
+text = """
+Pennsylvania’s current Child Protective Services Law (CPSL) uses outdated terms, lacks references to new offenses that have been added to Title 18 (Crimes and Offenses) in provisions related to background checks, contains provisions that do not align with federal requirements, and maintains burdensome barriers to information sharing between state agencies.
+
+That is why I intend to introduce legislation that would remedy those deficiencies and bring the CPSL up to date. Some of the changes include clearly distinguishing between the child abuse registry and the broader statewide data system, providing the Department of Human Services with the same level of access to reports as counties, and adding the offenses of trafficking in individuals and strangulation, among others, as offenses that are disqualifying for prospective employees that would have direct contact with children.
+
+As state legislators, we have a duty to ensure that the most vulnerable groups in our society are protected, and this legislation will contribute greatly to that effort.
+
+While Pennsylvania continues to implement a new statewide case management system, we have an opportunity to strengthen and modernize the CPSL. By updating the law’s terminology, closing gaps in information sharing, and strengthening background check requirements, we can better protect the children of Pennsylvania. I hope you will join me in this effort."""
+title = "Revisions to the Child Protective Services Law"
+url = "https://www.palegis.us/house/co-sponsorship/memo?memoID=49771"
+
+[[sponsors]]
+district = "61"
+member_id = "hanbidge"
+palegis_bio_id = "1834"
+palegis_name = "Liz Hanbidge"
+party = "D"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+district = "192"
+member_id = "cephas"
+palegis_bio_id = "1759"
+palegis_name = "Morgan Cephas"
+party = "D"
+role = "prime"
+seq = 1
+
+[[sponsors]]
+district = "194"
+member_id = "cephas"
+palegis_bio_id = "1759"
+palegis_name = "Tarik Khan"
+party = "D"
+role = "prime"
+seq = 2

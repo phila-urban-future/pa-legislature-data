@@ -1,0 +1,28 @@
+chamber = "senate"
+circulated_date = "2026-12-01"
+circulated_to = "All Senate Members"
+circulated_utc = "2026-12-01T14:26:00Z"
+memo_id = "49522"
+prime_sponsor = "boscola"
+session_year = "2027"
+text = """
+Soon, I intend to reintroduce legislation to clarify Pennsylvania’s Election Code regarding the counting of provisional ballots when an eligible elector’s mail-in or absentee ballot has been rejected due to a defect.
+
+During the 2023 primary election, several Delaware County voters whose mail-in ballots were rejected subsequently voted in person by provisional ballot. However, the county initially refused to count their provisional ballots because their mail-in ballots had already been received.
+
+In October 2024, the Pennsylvania Supreme Court ruled in Genser v. Butler County Board of Elections that otherwise valid provisional ballots must be counted when an eligible elector’s mail-in ballot has been rejected due to certain defects. While subsequent court decisions and Department of State guidance have clarified this procedure, the underlying statutory language remains unchanged.
+
+My legislation would codify this judicial precedent, eliminate ambiguity in the Election Code, and provide clear and consistent statutory direction to county boards of elections across the Commonwealth, while ensuring that no elector has more than one ballot counted.
+
+Please join me in co-sponsoring this legislation."""
+title = "Procedure for Counting In-Person Provisional Ballots When Mail-In Ballots are Rejected Due to Defect"
+url = "https://www.palegis.us/senate/co-sponsorship/memo?memoID=49522"
+
+[[sponsors]]
+district = "18"
+member_id = "boscola"
+palegis_bio_id = "179"
+palegis_name = "Lisa Boscola"
+party = "D"
+role = "prime"
+seq = 0

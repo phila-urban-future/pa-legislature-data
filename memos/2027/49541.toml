@@ -1,0 +1,33 @@
+chamber = "house"
+circulated_date = "2026-12-01"
+circulated_to = "All House Members"
+circulated_utc = "2026-12-01T14:35:00Z"
+memo_id = "49541"
+prime_sponsor = "pielli"
+session_year = "2027"
+text = """
+Health care employees that work directly with patients often experience horrific instances of violence on the job, and tragically rates of violence against our health care workers have only gotten worse in recent years. The U.S. Bureau of Labor Statistics has reported that health care workers account for almost 75% of all nonfatal workplace injuries, five times the rate of any other worker. A 2022 report from the American College of Emergency Physicians found that 79% of emergency department staff reported being assaulted on the job, and 85% of physicians reported increased anxiety and emotional trauma from experiencing workplace violence. These workers often rely on hospital security staff to intervene in hostile situations, to de-escalate, and to remove them from harm’s way, all too often becoming the victims of the same assaults.
+
+To address the continuing increase in violence, we will be introducing legislation that will extend existing protections for law enforcement officers to hospital security personnel, making it a felony of the first degree to assault them or force them to come into contact with bodily fluids. It is common sense to extend these protections that are currently afforded to law enforcement officers to the security personnel that we trust to protect our health care workers and hospitals.
+
+While Pennsylvania made great progress in 2020 by making it a felony offense to assault a health care worker and provided for better protection of health care workers’ identities by omitting last names from ID badges, we still have work to do. I look forward to you joining me in doing everything we can to remove violence from our health care system."""
+title = "Protecting Our Hospital Security Employees"
+url = "https://www.palegis.us/house/co-sponsorship/memo?memoID=49541"
+
+[[sponsors]]
+district = "156"
+member_id = "pielli"
+palegis_bio_id = "1975"
+palegis_name = "Chris Pielli"
+party = "D"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+district = "157"
+member_id = "shusterman"
+palegis_bio_id = "1851"
+palegis_name = "Melissa Shusterman"
+party = "D"
+role = "prime"
+seq = 1

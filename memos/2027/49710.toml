@@ -1,0 +1,51 @@
+chamber = "senate"
+circulated_date = "2026-12-01"
+circulated_to = "All Senate Members"
+circulated_utc = "2026-12-01T16:40:00Z"
+last_updated_utc = "2026-12-01T16:41:00Z"
+memo_id = "49710"
+prime_sponsor = "saval"
+session_year = "2027"
+text = """
+Soon, we will introduce legislation to set standards and conditions for accessory dwelling units to be allowable uses by right in certain single-family zoning districts. This legislation is part of a package of bills to alleviate municipal zoning regulations that impede housing affordability so that quality housing options are available to all Pennsylvanians.
+
+Also called granny flats, guesthouses, or backyard cottages, accessory dwelling units are independent residences that are detached from, attached to, or within a larger primary dwelling on a single lot. A common and traditional type of American housing that largely disappeared after the rise of restrictive zoning, ADUs are back in popularity across the country as more municipalities and states recognize their benefits to property owners, seniors, and communities. Many states – red, blue, and purple – have acted to legalize ADUs in the last few years alone, including Montana, Massachusetts, Maine, Arizona, Arkansas, and Iowa.
+
+Pennsylvania is primed to join these diverse states. By some estimates, Pennsylvania has a housing shortage of approximately 105,000 homes, and yet the state ranked 44th out of 50 states for the rate of housing built between 2017 and 2023, according to the Pew Research Center. The commonwealth is not building enough housing to meet the demand, causing home prices and rents to skyrocket and placing a financial burden on too many residents, including income-limited seniors. Among their benefits, ADUs provide an attractive housing option for many seniors to age-in-place, allowing them to downsize to a more affordable and accessible home within their communities.
+
+This legislation will set standards and conditions for ADUs to be built by right in lots zoned for single-family detached dwellings, while staying aligned with the Uniform Construction Code. A state standard will help reduce the costs of construction by reducing regulatory hurdles, spurring new financial products specifically for ADU construction, and providing clarity for builders that will help them master the costs of their services. It will also reduce the pressure on our municipalities to draft, pass, and defend individual ordinances on ADUs, in addition to saving time and contention from unnecessary zoning and planning meetings.
+
+Every municipality faces housing challenges, but it is impossible for each municipality to solve them individually. State strategies are needed to improve our housing stock in every area of the state, creating an even playing field between all municipalities. By making Pennsylvania a more affordable place to find a home, we can attract new residents, companies, and prosperity.
+
+Previous session cosponsors include Senators Tartaglione, Fontana, Haywood, Argall, Vogel, Cappelletti, Stefano, and Street
+
+Please join us in growing our state and economy by providing for the construction of more affordable housing options."""
+title = "Accessory Dwelling Unit Reform"
+url = "https://www.palegis.us/senate/co-sponsorship/memo?memoID=49710"
+
+[[sponsors]]
+district = "1"
+member_id = "saval"
+palegis_bio_id = "1921"
+palegis_name = "Nikil Saval"
+party = "D"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+district = "26"
+member_id = "kearney"
+palegis_bio_id = "1800"
+palegis_name = "Timothy Kearney"
+party = "D"
+role = "prime"
+seq = 1
+
+[[sponsors]]
+district = "34"
+member_id = "kearney"
+palegis_bio_id = "1800"
+palegis_name = "Greg Rothman"
+party = "R"
+role = "prime"
+seq = 2

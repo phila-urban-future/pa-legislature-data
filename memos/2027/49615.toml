@@ -1,0 +1,26 @@
+chamber = "house"
+circulated_date = "2026-12-01"
+circulated_to = "All House Members"
+circulated_utc = "2026-12-01T15:17:00Z"
+memo_id = "49615"
+prime_sponsor = "venkat"
+session_year = "2027"
+text = """
+In 2025, almost $1.3 billion was spent in Pennsylvania’s Medicaid program for GLP-1 medications. Coverage for these medications was restricted and no longer offered for GLP-1s that are used to treat obesity beginning January 1, 2026. Although spending has since been reduced to around $600 million, this action left more than 50,000 beneficiaries without coverage for their GLP-1s. The challenge with the cost of these medications is that while expensive now, the benefit from reduced obesity and resulting reduction of related health conditions and their expenses will not be realized for some time. The state, therefore, must balance immediate costs versus savings related to reductions in chronic diseases, which may not occur for many years.
+
+Louisiana and Washington have both implemented subscription models, which are sometimes colloquially referred to as the “Netflix model,” for medications used to treat Hepatitis C. Under this payment model, the state agrees to pay a certain amount per treatment up to a cap, at which point additional treatments are provided at no cost to the state. Among other benefits, this approach allows the state flexibility to find a good price based on bulk purchasing and ensures certainty in this area of pharmaceutical costs.
+
+To mirror these approaches, I plan to introduce legislation to require the Department of Human Services to seek a waiver from the Centers for Medicare and Medicaid Services to allow the state to enter into supplemental rebate agreements for GLP-1 medications used to treat obesity under the Medicaid program. My legislation will drastically reduce spending on these drugs without limiting the number of people who can receive necessary treatment.
+
+Please consider joining me in co-sponsoring this legislation to reduce costs related to GLP-1s for our Medicaid program."""
+title = "Reducing Medicaid Costs for GLP-1 Medications for Obesity"
+url = "https://www.palegis.us/house/co-sponsorship/memo?memoID=49615"
+
+[[sponsors]]
+district = "30"
+member_id = "venkat"
+palegis_bio_id = "1944"
+palegis_name = "Arvind Venkat"
+party = "D"
+role = "prime"
+seq = 0

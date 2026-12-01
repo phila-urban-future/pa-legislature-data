@@ -1,0 +1,28 @@
+chamber = "senate"
+circulated_date = "2026-12-01"
+circulated_to = "All Senate Members"
+circulated_utc = "2026-12-01T15:06:00Z"
+memo_id = "49601"
+prime_sponsor = "boscola"
+session_year = "2027"
+text = """
+To protect the integrity of Pennsylvania elections and the right of our voters to make decisions based on accurate information, I will soon reintroduce legislation to prohibit the publication of AI-generated deepfakes targeting candidates for public office during the critical weeks before an election.
+
+Generative AI technology has advanced to the point where fabricated video, audio, and images of real people can be nearly impossible to distinguish from authentic content. These “deepfakes” can put words in a candidate’s mouth, fabricate damaging conduct, or deceive voters about what a candidate actually stands for. Across the country, voters have already been exposed to synthetic media designed to manipulate their choices.
+
+In response, 29 states have already enacted laws addressing AI deepfakes in elections, including our neighbors in New York, New Jersey, Delaware, and Maryland. Pennsylvania is one of the few large battleground states that has not acted. That gap makes our Commonwealth a more attractive target for bad actors in every election cycle going forward.
+
+My legislation will prohibit AI-generated or AI-altered video, audio, or images depicting a candidate for public office during the 90 days before an election, where the publisher intends to harm the candidate’s reputation or to deceive voters about the candidate’s conduct or positions.
+
+Please join me in co-sponsoring this important legislation to protect Pennsylvania voters and the integrity of our elections."""
+title = "Addressing AI Deepfakes in Elections"
+url = "https://www.palegis.us/senate/co-sponsorship/memo?memoID=49601"
+
+[[sponsors]]
+district = "18"
+member_id = "boscola"
+palegis_bio_id = "179"
+palegis_name = "Lisa Boscola"
+party = "D"
+role = "prime"
+seq = 0

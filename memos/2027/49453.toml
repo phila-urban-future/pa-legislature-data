@@ -1,0 +1,28 @@
+chamber = "house"
+circulated_date = "2026-12-01"
+circulated_to = "All House Members"
+circulated_utc = "2026-12-01T13:03:00Z"
+memo_id = "49453"
+prime_sponsor = "flick"
+session_year = "2027"
+text = """
+In recent years, our law enforcement agencies have been under increasing pressure to allocate their limited resources effectively and enhance public safety. Unfortunately, some portions of our current law make it harder for our police to safely manage our communities.
+
+Under current law, radar and speedometers are required to be calibrated every year. However, electronic timing devices, although having been proven to withstand longer calibration cycles, are subject to a calibration cycle of 60 days. This current 60-day calibration requirement for electronic timing devices not only consumes valuable time and resources, but also poses significant logistical challenges for our officers.
+
+My legislation will synchronize the calibration requirements between radar, speedometers, and electronic timing devices, and allow for technicians to electronically complete a certificate of accuracy for the equipment.
+
+Public safety remains a top priority and this legislation will not compromise the accuracy of timing devices. It will simply align our law enforcement with industry best practices while reducing an administrative burden on our police departments.
+
+I hope you will join me in sponsoring this crucial piece of legislation."""
+title = "Automated Speed Enforcement - Calibration of timing devices"
+url = "https://www.palegis.us/house/co-sponsorship/memo?memoID=49453"
+
+[[sponsors]]
+district = "83"
+member_id = "flick"
+palegis_bio_id = "1954"
+palegis_name = "Jamie Flick"
+party = "R"
+role = "prime"
+seq = 0

@@ -1,0 +1,65 @@
+chamber = "house"
+circulated_date = "2026-12-01"
+circulated_to = "All House Members"
+circulated_utc = "2026-12-01T17:43:00Z"
+memo_id = "49776"
+prime_sponsor = "fiedler"
+session_year = "2027"
+text = """
+As energy demand grows and utility bills continue to rise, Pennsylvanians need more tools to lower costs and take control of their energy future. Modernizing the Pennsylvania Energy Development Authority (PEDA) will allow it to become the Energy Bank of Pennsylvania: a statewide financing institution dedicated to helping families, local businesses, and communities invest in energy-saving improvements and local energy projects.
+
+The Energy Bank of Pennsylvania would use innovative financing tools, including loans, credit enhancements, and revolving funds to stretch limited public dollars and attract significantly larger amounts of private investment. By leveraging private capital, the Bank can support far more projects than traditional grant programs alone.
+
+PEDA was created more than forty years ago and lacks many of the tools used by successful energy finance institutions across the country. This legislation updates the Authority's mission and powers to meet today's energy challenges.
+
+The Energy Bank of Pennsylvania will:
+
+Lower Energy Bills by financing energy efficiency and cost-saving improvements,
+
+Empower Consumers to take greater control of their energy use and costs,
+
+Leverage Private Investment to multiply the impact of public dollars,
+
+Strengthen Energy Reliability through investments in diverse energy resources,
+
+Protect Against Price Volatility by reducing exposure to fluctuations in energy markets.
+
+Please join us in co-sponsoring legislation that will unlock billions in investment, reduce energy costs, and build a more affordable and reliable energy future."""
+title = "Energy Bank of Pennsylvania"
+url = "https://www.palegis.us/house/co-sponsorship/memo?memoID=49776"
+
+[[sponsors]]
+district = "184"
+member_id = "fiedler"
+palegis_bio_id = "1861"
+palegis_name = "Elizabeth Fiedler"
+party = "D"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+district = "165"
+member_id = "o_mara"
+palegis_bio_id = "1855"
+palegis_name = "Jennifer O'Mara"
+party = "D"
+role = "prime"
+seq = 1
+
+[[sponsors]]
+district = "33"
+member_id = "o_mara"
+palegis_bio_id = "1855"
+palegis_name = "Mandy Steele"
+party = "D"
+role = "prime"
+seq = 2
+
+[[sponsors]]
+district = "172"
+member_id = "steele"
+palegis_bio_id = "1945"
+palegis_name = "Sean Dougherty"
+party = "D"
+role = "prime"
+seq = 3

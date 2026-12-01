@@ -1,0 +1,24 @@
+chamber = "house"
+circulated_date = "2026-12-01"
+circulated_to = "All House Members"
+circulated_utc = "2026-12-01T05:02:00Z"
+memo_id = "49408"
+prime_sponsor = "conklin"
+session_year = "2027"
+text = """
+On July 7, 2016, a drug-detecting dog named Totti was left inside a hot vehicle for over two hours after a training exercise at the Rockview State Correctional Institution. Sadly, Totti, a 2-year-old yellow lab, succumbed to the injuries sustained from being locked in the hot car. While an investigation into the matter is pending, I believe that we can do more to prevent similar incidences in the future.
+
+On July 21, 2016, my local news station aired a segment about police departments that utilize K-9 heat detection devices in police vehicles in order to ensure the safety of police dogs. When the inside of the vehicle reaches a certain temperature, these heat detection systems sound an alarm and the car horn, and automatically lowers the winders. At a cost of around $900, I believe these machines are a reasonable safety measure that can prevent the loss of a trained police dog, which costs approximately $20,000.
+
+Join me in supporting this legislation that would require any emergency vehicle transporting a K-9 officer to be equipped with a K-9 heat-detection device. It will ensure the continued safety of our K-9 protectors."""
+title = "K-9 Heat-detection Devices in Emergency Vehicles"
+url = "https://www.palegis.us/house/co-sponsorship/memo?memoID=49408"
+
+[[sponsors]]
+district = "77"
+member_id = "conklin"
+palegis_bio_id = "1096"
+palegis_name = "Scott Conklin"
+party = "D"
+role = "prime"
+seq = 0

@@ -1,0 +1,38 @@
+chamber = "senate"
+circulated_date = "2026-12-01"
+circulated_to = "All Senate Members"
+circulated_utc = "2026-12-01T16:50:00Z"
+memo_id = "49719"
+prime_sponsor = "boscola"
+session_year = "2027"
+text = """
+In the near future, I plan to reintroduce legislation to establish a notification program for younger Pennsylvanians regarding their eligibility to register to vote.
+
+While Pennsylvania implemented automatic voter registration at PennDOT in 2023, this option is not available to individuals who will not reach the age of 18 by the date of the next election.
+
+My legislation would amend Title 25 (Elections) to require PennDOT to maintain a record of these individuals and follow up with them by providing voter registration materials, along with a notice of eligibility, upon reaching the age of 18.
+
+Similar efforts in other states have demonstrated the potential benefits of notifying younger individuals about voter registration. In 2008, Washington conducted a pilot program in which 55% of individuals who were mailed prefilled voter registration applications registered in time for the general election, compared to 46% of those who received no notification.¹ More recently, Michigan enacted legislation in 2023 requiring annual voter registration outreach to younger driver’s license and state identification card applicants.²
+
+The intent of my legislation is to build upon our existing voter registration efforts and encourage civic participation among younger Pennsylvanians by ensuring they are informed of their eligibility to register to vote.
+
+Please join me in cosponsoring this legislation.
+
+Last session, as Senate Bill 445, this legislation was cosponsored by Senators STREET, SAVAL, FONTANA, KEARNEY, TARTAGLIONE, COSTA, HAYWOOD, KANE and SCHWANK.
+
+________________________________________
+
+¹ Pew Center on the States, “Washington State’s ‘Make Voting Work for 18 Year-Olds’ Experiment,” October 2009, p. 2.
+
+² Michigan Legislature, “Michigan Election Law, Section 168.496a(10),” Public Act 258 of 2023."""
+title = "Voter Registration Eligibility Notification for Younger Pennsylvanians"
+url = "https://www.palegis.us/senate/co-sponsorship/memo?memoID=49719"
+
+[[sponsors]]
+district = "18"
+member_id = "boscola"
+palegis_bio_id = "179"
+palegis_name = "Lisa Boscola"
+party = "D"
+role = "prime"
+seq = 0

@@ -1,0 +1,24 @@
+chamber = "house"
+circulated_date = "2026-12-01"
+circulated_to = "All House Members"
+circulated_utc = "2026-12-01T16:33:00Z"
+memo_id = "49705"
+prime_sponsor = "hanbidge"
+session_year = "2027"
+text = """
+In 2024, the U.S. Food and Drug Administration extended the shelf life of certain naloxone products by a year, although further research has demonstrated that naloxone may be used long after its expiration date with limited effects on the product’s effectiveness. Other states have started taking action, with Kansas recently enacting a law that allows for the use of expired naloxone, and other states introducing similar legislation.
+
+Using expired naloxone has been shown to be safe, effective, and is a potential cost-saving and life saving opportunity. For those reasons, I plan to introduce legislation allowing for the use of expired naloxone for up to five years past its expiration date. My legislation will also extend immunity provisions for the distribution and administration of expired naloxone within those parameters.
+
+Please consider joining me in this effort to further expand the availability of naloxone and ensure that products are used to their full extent."""
+title = "Expired Naloxone"
+url = "https://www.palegis.us/house/co-sponsorship/memo?memoID=49705"
+
+[[sponsors]]
+district = "61"
+member_id = "hanbidge"
+palegis_bio_id = "1834"
+palegis_name = "Liz Hanbidge"
+party = "D"
+role = "prime"
+seq = 0

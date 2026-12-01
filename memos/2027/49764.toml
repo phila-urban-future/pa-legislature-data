@@ -1,0 +1,39 @@
+chamber = "senate"
+circulated_date = "2026-12-01"
+circulated_to = "All Senate Members"
+circulated_utc = "2026-12-01T17:27:00Z"
+memo_id = "49764"
+prime_sponsor = "miller_nick"
+session_year = "2027"
+text = """
+In the near future, we will reintroduce Senate Bill 1398 of the 2025-26 legislative session to cover firefighters' cancer screenings without out-of-pocket costs. Firefighters work in some of the most dangerous conditions imaginable. While the risks of fire and structural collapse are obvious, one of the greatest threats they face is largely invisible: repeated exposure to cancer-causing chemicals.
+
+Cancer is now one of the leading causes of firefighter line-of-duty deaths. Yet too many firefighters put off routine cancer screenings because deductibles, copayments, and other out-of-pocket costs make preventive care hard to afford.
+
+Our legislation creates a statewide program to ensure firefighters can receive annual cancer screening examinations at no cost when those services are not covered by their health insurance. The program applies to all firefighters - career and volunteer alike - so that access to lifesaving preventive care does not depend on employment status or department size.
+
+By focusing on prevention and early detection, this legislation will save lives, reduce long-term healthcare costs, and demonstrate the Commonwealth’s commitment to protecting those who protect our communities.
+
+Senate Bill 1398
+
+was companion legislation to its counterpart House Bill 2826. It was previously cosponsored by: Picozzi, Mastriano, Haywood, Kane, Pennycuick, Brooks, Yaw and Farry. Please join us in co-sponsoring this legislation."""
+title = "Cancer Screenings for Firefighters"
+url = "https://www.palegis.us/senate/co-sponsorship/memo?memoID=49764"
+
+[[sponsors]]
+district = "14"
+member_id = "miller_nick"
+palegis_bio_id = "2009"
+palegis_name = "Nick Miller"
+party = "D"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+district = "46"
+member_id = "bartolotta"
+palegis_bio_id = "1698"
+palegis_name = "Camera Bartolotta"
+party = "R"
+role = "prime"
+seq = 1

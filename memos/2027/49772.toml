@@ -1,0 +1,33 @@
+chamber = "senate"
+circulated_date = "2026-12-01"
+circulated_to = "All Senate Members"
+circulated_utc = "2026-12-01T17:36:00Z"
+memo_id = "49772"
+prime_sponsor = "picozzi"
+session_year = "2027"
+text = """
+The loss of a loved one can be overwhelming, especially when sudden and caused by circumstances beyond our control. Surviving families of first responders killed in the performance of their duties are among those who, while dealing with the pain of loss, are suddenly faced with possible loss of income to pay tax burdens associated their home.
+
+In an effort to provide relief to these families during such times of hardship, we will be re-introducing legislation to give a surviving spouse or minor children of a first responder, who receive benefits under the Emergency and Law Enforcement Personnel Death Benefit Act, a tax credit to cover the realty transfer tax if they sell the family home within five years of death. We believe this is a small gesture that can go far to show our appreciation for the hard work and sacrifice of Pennsylvania’s first responders and their families.
+
+Please show your support for these dedicated Pennsylvanians and their families by cosponsoring this important piece of legislation with us."""
+title = "Realty Transfer Tax Credit for First Responders' Surviving Families"
+url = "https://www.palegis.us/senate/co-sponsorship/memo?memoID=49772"
+
+[[sponsors]]
+district = "5"
+member_id = "picozzi"
+palegis_bio_id = "2036"
+palegis_name = "Joe Picozzi"
+party = "R"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+district = "50"
+member_id = "brooks"
+palegis_bio_id = "1087"
+palegis_name = "Michele Brooks"
+party = "R"
+role = "prime"
+seq = 1

@@ -1,0 +1,30 @@
+chamber = "senate"
+circulated_date = "2026-12-01"
+circulated_to = "All Senate Members"
+circulated_utc = "2026-12-01T11:21:00Z"
+memo_id = "49441"
+prime_sponsor = "brooks"
+session_year = "2027"
+text = """
+I plan to carry on the work and efforts of Senators Pennycuick and Brown last session by reintroducing legislation aimed at strengthening the Right-to-Know process by helping to protect against cybersecurity risks and preventing the malicious use of Artificial Intelligence (AI) to generate Right-to-Know requests.
+
+As with any new technology, bad actors are seeking to exploit AI for their benefit at the expense of others. Many local governments have reported that AI is being used to generate Right-to-Know requests that serve no legitimate purpose. These requests often lack accurate contact information and are largely incomplete. These requests also pose significant cybersecurity risks, which often ask the receiving organization to click on links or open attachments. Local governments manage vast amounts of sensitive information, making them prime targets for cybersecurity threats.
+
+The Right-to-Know law is invaluable in providing citizens with access to public information and increasing government transparency and accountability. This legislation aligns with my Senate Bill 350 of the previous session, which I will also be reintroducing, reforming the Right-to-Know Law regarding commercial requests, and Senator Dush’s SB 790 regarding vexatious requests. While vexatious requests are not new, AI has the potential to escalate the volume of these requests to unprecedented levels. These operations pose a real threat to privacy and data security, since this harvested information is often stored and used in commercial operations and AI training.
+
+This legislation will help to ensure that AI is not being utilized to overwhelm and exploit municipalities and help protect them against cyber threats disguised as hyperlinks or attachments. It will also preserve the right to appeal a decision or denial by a government’s open-records officer.
+
+In the 2025-2026 session, SB 431 was cosponsored by Senators Bartolotta, Culver, Kearney, Baker, Miller, Stefano and Dush, and was unanimously reported from the Senate Communications & Technology Committee.
+
+Please join me in co-sponsoring this important piece of legislation which will help to preserve the integrity of the Right-to-Know law and ensure that municipal governments and citizens’ information is protected. Thank you."""
+title = "Combatting Cybersecurity Risks and Artificial Intelligence Right-to-Know Requests"
+url = "https://www.palegis.us/senate/co-sponsorship/memo?memoID=49441"
+
+[[sponsors]]
+district = "50"
+member_id = "brooks"
+palegis_bio_id = "1087"
+palegis_name = "Michele Brooks"
+party = "R"
+role = "prime"
+seq = 0

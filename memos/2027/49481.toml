@@ -1,0 +1,35 @@
+chamber = "house"
+circulated_date = "2026-12-01"
+circulated_to = "All House Members"
+circulated_utc = "2026-12-01T13:57:00Z"
+memo_id = "49481"
+prime_sponsor = "venkat"
+session_year = "2027"
+text = """
+Audiologists and speech-language pathologists provide vital services to people of all ages with hearing, speech, and language-related disorders. However, increased demand for these essential services has led to a shortage of audiologists and speech-language pathologists in Pennsylvania.
+
+Pennsylvania residents that require diagnosis, treatment, or monitoring for hearing or speech disorders should be able to access the care they need. That is why we plan to introduce legislation that would authorize Pennsylvania to join the Audiology & Speech-Language Pathology Interstate Compact (ASLP-IC). Joining this compact will bring patients greater access to audiologists and speech-language pathologists by providing a pathway in which these practitioners can obtain the authorization to practice in states where they do not currently hold a license.
+
+To date, 37 states and U.S. territories have joined the ASLP-IC, including neighboring states such as Delaware, Maryland, Ohio, and West Virginia. Should Pennsylvania join the compact, audiologists and speech-language pathologists in those states would be able to more easily acquire the ability to practice in the Commonwealth and vice versa. Last session, this legislation passed unanimously out of the State House.
+
+Please join us in co-sponsoring this legislation to help bring Pennsylvanians greater access to highly qualified audiologists and speech-language pathologists."""
+title = "Authorizing Pennsylvania to Join the Audiology & Speech-Language Pathology Interstate Compact"
+url = "https://www.palegis.us/house/co-sponsorship/memo?memoID=49481"
+
+[[sponsors]]
+district = "30"
+member_id = "venkat"
+palegis_bio_id = "1944"
+palegis_name = "Arvind Venkat"
+party = "D"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+district = "178"
+member_id = "marcell"
+palegis_bio_id = "1979"
+palegis_name = "Kristin Marcell"
+party = "R"
+role = "prime"
+seq = 1

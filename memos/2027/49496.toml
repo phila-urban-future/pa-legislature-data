@@ -1,0 +1,26 @@
+chamber = "house"
+circulated_date = "2026-12-01"
+circulated_to = "All House Members"
+circulated_utc = "2026-12-01T14:15:00Z"
+memo_id = "49496"
+prime_sponsor = "sappey"
+session_year = "2027"
+text = """
+Local governments in our commonwealth are considering data center proposals, and construction of these facilities is already occurring in some areas; however, questions remain. What happens at the end of the data center’s life cycle? What happens to the physical plant and its contents, and how are they disposed of or recycled? What environmental assurances does the state and local government get? Who pays for the decommissioning of the data center when the user is gone?
+
+These questions must be answered, and this is why I will be introducing legislation to require data center owners to submit a detailed decommissioning plan upon delivery of the Decommissioning Study being done by the Legislative Budget and Finance Committee, the resolution for which was passed by the House in October 2026.
+
+The quality and availability of our land, water, energy, and the strength of our local economies are at stake when a data center leaves town. It is our duty to protect our communities and to prevent taxpayers from being financially responsible at the end of a data center’s life cycle.
+
+Several states, including Kentucky, Michigan, and Nebraska, have already considered or enacted data center decommissioning legislation. I hope you will join me in support of PA joining them."""
+title = "Data Centers Decommissioning"
+url = "https://www.palegis.us/house/co-sponsorship/memo?memoID=49496"
+
+[[sponsors]]
+district = "158"
+member_id = "sappey"
+palegis_bio_id = "1852"
+palegis_name = "Christina Sappey"
+party = "D"
+role = "prime"
+seq = 0

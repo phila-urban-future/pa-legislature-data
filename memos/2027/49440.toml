@@ -1,0 +1,26 @@
+chamber = "senate"
+circulated_date = "2026-12-01"
+circulated_to = "All Senate Members"
+circulated_utc = "2026-12-01T11:21:00Z"
+memo_id = "49440"
+prime_sponsor = "brooks"
+session_year = "2027"
+text = """
+Act 81 of 2024 created the Money Match Program authorizing the State Treasurer to pay unclaimed property valued at less than $500 to a person identified as its sole owner regardless of whether the owner files a claim for the property.
+
+This was designed to simplify and modernize our unclaimed property system. Unclaimed property can be old bank accounts, uncashed paychecks, insurance payments, and rebates. More than 1 in 10 Pennsylvanians have unclaimed property available to be claimed, and more than $50 million was returned to Pennsylvanians through Money Match in 2025.
+
+This legislation seeks to build upon the success of this program. I am proposing to update the current limit of $500 to $2,500 to allow more Pennsylvanians the opportunity to get their property and money back.
+
+I hope you will join me in co-sponsoring this legislation. Thank you."""
+title = "Upgrading Pennsylvania Money Match: Automatic Return of Unclaimed Property"
+url = "https://www.palegis.us/senate/co-sponsorship/memo?memoID=49440"
+
+[[sponsors]]
+district = "50"
+member_id = "brooks"
+palegis_bio_id = "1087"
+palegis_name = "Michele Brooks"
+party = "R"
+role = "prime"
+seq = 0

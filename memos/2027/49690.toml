@@ -1,0 +1,43 @@
+chamber = "house"
+circulated_date = "2026-12-01"
+circulated_to = "All House Members"
+circulated_utc = "2026-12-01T16:17:00Z"
+last_updated_utc = "2026-12-01T16:18:00Z"
+memo_id = "49690"
+prime_sponsor = "hanbidge"
+session_year = "2027"
+text = """
+In the United States, roughly 1.3 million women will transition into menopause each year. For many of these women, menopause may be accompanied by symptoms including hot flashes, night sweats, difficulty sleeping, incontinence, mood changes, weight gain, dry skin, muscle and joint pain, and osteoporosis. There are many treatments that can be used to alleviate these symptoms, such as U.S. Food and Drug Administration approved hormone therapy, non-hormonal prescriptions, and alternate methods such as increasing exercise and cognitive behavioral therapy. However, many women may not be able to access these treatments and may not be aware that they have options to treat their symptoms.
+
+For these reasons, we are introducing legislation to require private insurers to provide coverage for treatments for menopausal symptoms, including treatments for menopause that has been induced by a hysterectomy.
+
+Please consider co-sponsoring this crucial legislation to improve access to treatments for menopausal symptoms."""
+title = "Insurance Coverage for Menopause"
+url = "https://www.palegis.us/house/co-sponsorship/memo?memoID=49690"
+
+[[sponsors]]
+district = "61"
+member_id = "hanbidge"
+palegis_bio_id = "1834"
+palegis_name = "Liz Hanbidge"
+party = "D"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+district = "192"
+member_id = "cephas"
+palegis_bio_id = "1759"
+palegis_name = "Morgan Cephas"
+party = "D"
+role = "prime"
+seq = 1
+
+[[sponsors]]
+district = "157"
+member_id = "cephas"
+palegis_bio_id = "1759"
+palegis_name = "Melissa Shusterman"
+party = "D"
+role = "prime"
+seq = 2

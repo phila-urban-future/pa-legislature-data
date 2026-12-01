@@ -1,0 +1,27 @@
+chamber = "senate"
+circulated_date = "2026-12-01"
+circulated_to = "All Senate Members"
+circulated_utc = "2026-12-01T14:28:00Z"
+last_updated_utc = "2026-12-01T14:29:00Z"
+memo_id = "49528"
+prime_sponsor = "boscola"
+session_year = "2027"
+text = """
+Soon, I will be reintroducing legislation to allow employees up to two successive hours of time off to vote on an election day in the Commonwealth. Employers must be notified in advance and the individual must be registered to vote. I invite you to join me as a co-sponsor.
+
+Employees in Pennsylvania have protections against retaliation - such as threats or termination - for voting, not voting, or for the selection of their vote under current state law. However, there is no requirement to provide leave to employees during a workday that falls on an election day.
+
+Long voting lines on election days are common in both urban and suburban communities. As registered voters schedule their voting time within their workday, they factor in commutes, public transportation schedules and other unforeseen delays such as a broken voting machine at their location.
+
+There are currently 29 states with laws allowing some form of employee time off to vote on election days. Please consider lending your support as a co-sponsor of this proposal."""
+title = "Employee Time Off to Vote"
+url = "https://www.palegis.us/senate/co-sponsorship/memo?memoID=49528"
+
+[[sponsors]]
+district = "18"
+member_id = "boscola"
+palegis_bio_id = "179"
+palegis_name = "Lisa Boscola"
+party = "D"
+role = "prime"
+seq = 0

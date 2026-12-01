@@ -1,0 +1,31 @@
+chamber = "senate"
+circulated_date = "2026-12-01"
+circulated_to = "All Senate Members"
+circulated_utc = "2026-12-01T14:19:00Z"
+memo_id = "49504"
+prime_sponsor = "street"
+session_year = "2027"
+text = """
+In the near future, I will introduce a resolution directing the Joint State Government Commission to study the feasibility of daylighting, installing protected bicycle infrastructure, congestion reduction, and traffic calming measures on PennDOT-controlled highways in Cities of the First Class. While local officials have been successful at implementing critical measures to improve the safety of roadways in the City of Philadelphia, streets controlled by PennDOT have not seen as much infrastructural reengineering. PennDOT-controlled roadways in Philadelphia feature frequently on Philadelphia’s High Injury Network, and pedestrians and cyclists killed or seriously injured on such roads tend to be disproportionately low income and people of color. Safer Philadelphia streets require engagement with Harrisburg on how to improve traffic infrastructure on state-controlled roads. At the same time, rising congestion threatens the livelihoods of commuters and the productivity of our local economy, while degrading our environment. I believe an effective balance between safety enhancement and congestion reduction is achievable, and I believe PennDOT must prioritize both.
+
+Please join me in cosponsoring this critical legislation."""
+title = "Traffic Safety and Congestion Reduction Study of State-controlled Roads in Philadelphia"
+url = "https://www.palegis.us/senate/co-sponsorship/memo?memoID=49504"
+
+[[sponsors]]
+district = "3"
+member_id = "street"
+palegis_bio_id = "1767"
+palegis_name = "Sharif Street"
+party = "D"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+district = "2"
+member_id = "tartaglione"
+palegis_bio_id = "277"
+palegis_name = "Christine Tartaglione"
+party = "D"
+role = "prime"
+seq = 1

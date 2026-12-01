@@ -1,0 +1,24 @@
+chamber = "house"
+circulated_date = "2026-12-01"
+circulated_to = "All House Members"
+circulated_utc = "2026-12-01T05:01:00Z"
+memo_id = "49407"
+prime_sponsor = "conklin"
+session_year = "2027"
+text = """
+Gun violence and school shootings are a uniquely American epidemic. In 2023, there were 346 school shootings in the United States, which is the highest total recorded since 1966. Those school shootings resulting in 248 victims either wounded or killed, not including the shooter.
+
+It is our legislative duty to ensure that law enforcement and other first responders going into these dangerous situations have every tool and all possible information available at their disposal. Providing current blueprints of each school building to the Pennsylvania State Police or municipal police department, would be a major step in ensuring that law enforcement has every tool necessary to quickly end active school shooter incidents.
+
+Because seconds count when saving lives, let’s join together in this effort to protect our children."""
+title = "Helping First Responders Protect Our Children"
+url = "https://www.palegis.us/house/co-sponsorship/memo?memoID=49407"
+
+[[sponsors]]
+district = "77"
+member_id = "conklin"
+palegis_bio_id = "1096"
+palegis_name = "Scott Conklin"
+party = "D"
+role = "prime"
+seq = 0

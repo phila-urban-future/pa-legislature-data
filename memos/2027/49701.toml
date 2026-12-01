@@ -1,0 +1,34 @@
+chamber = "house"
+circulated_date = "2026-12-01"
+circulated_to = "All House Members"
+circulated_utc = "2026-12-01T16:26:00Z"
+last_updated_utc = "2026-12-01T16:27:00Z"
+memo_id = "49701"
+prime_sponsor = "hanbidge"
+session_year = "2027"
+text = """
+For many families in Pennsylvania, child care is an essential, yet unaffordable, expense. During a time when wages are not keeping up with the cost of living, this is particularly true for our child care workforce. In a 2023 study, almost 50% of early childhood teachers reported that they planned to leave the child care sector or reported being unsure if they would be working in the sector within five years, with higher wages being the top incentive to remain in the sector. For each child care worker that is forced to leave the industry because of economic pressure, many more families whose children are enrolled in child care become at risk of needing to leave the workforce as child care becomes inaccessible.
+
+To assist child care workers, and preserve the strength of the Commonwealth’s entire workforce, we plan to introduce legislation that would allow child care workers, including direct support professionals in a child care setting, to be eligible for subsidized child care, regardless of income. Our legislation would allow child care workers to apply for the Child Care Works program, making child care for their families more affordable.
+
+Please consider joining us in co-sponsoring this legislation to provide needed support to our child care workforce."""
+title = "Child Care Subsidies for Child Care Workers"
+url = "https://www.palegis.us/house/co-sponsorship/memo?memoID=49701"
+
+[[sponsors]]
+district = "61"
+member_id = "hanbidge"
+palegis_bio_id = "1834"
+palegis_name = "Liz Hanbidge"
+party = "D"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+district = "175"
+member_id = "isaacson"
+palegis_bio_id = "1857"
+palegis_name = "MaryLouise Isaacson"
+party = "D"
+role = "prime"
+seq = 1

@@ -1,0 +1,38 @@
+chamber = "house"
+circulated_date = "2026-12-01"
+circulated_to = "All House Members"
+circulated_utc = "2026-12-01T14:18:00Z"
+last_updated_utc = "2026-12-01T14:50:00Z"
+memo_id = "49500"
+prime_sponsor = "pielli"
+session_year = "2027"
+text = """
+With energy costs rising and electric infrastructure investments increasingly important to Pennsylvania's economy, the General Assembly must ensure that our laws promote a reliable, affordable, and competitive energy system.
+
+To that end, we will soon introduce legislation to modernize energy transmission policy by eliminating an outdated incentive that no longer serves its original purpose.
+
+Under current policy overseen by the Federal Energy Regulatory Commission (FERC), investor-owned utilities receive a 50-basis-point profit adder as an incentive to join a regional transmission organization (RTO). That incentive was created to encourage voluntary participation in regional energy markets and transmission planning. However, participation is effectively required, and the incentive no longer influences utility behavior; however, the adder does increase costs for energy users.
+
+This legislation requires utilities to comply with RTO participation requirements. Once enacted, the Public Utility Commission and Consumer Advocate can file with FERC to remove the unnecessary incentive payment. By aligning compensation with actual policy objectives, this reform will help reduce energy costs, improve regulatory accountability, and ensure energy infrastructure investments are priced fairly.
+
+We urge your support for this commonsense energy reform to strengthen Pennsylvania's energy system and protect residents and businesses from unnecessary costs."""
+title = "Eliminating Unneeded Energy Transmission Costs"
+url = "https://www.palegis.us/house/co-sponsorship/memo?memoID=49500"
+
+[[sponsors]]
+district = "156"
+member_id = "pielli"
+palegis_bio_id = "1975"
+palegis_name = "Chris Pielli"
+party = "D"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+district = "184"
+member_id = "fiedler"
+palegis_bio_id = "1861"
+palegis_name = "Elizabeth Fiedler"
+party = "D"
+role = "prime"
+seq = 1

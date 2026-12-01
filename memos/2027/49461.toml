@@ -1,0 +1,44 @@
+chamber = "house"
+circulated_date = "2026-12-01"
+circulated_to = "All House Members"
+circulated_utc = "2026-12-01T13:15:00Z"
+memo_id = "49461"
+prime_sponsor = "cooper"
+session_year = "2027"
+text = """
+In the near future, I will be introducing legislation that would permit local police departments to use RADAR/LIDAR devices for speed enforcement.
+
+A recent nationwide study found that nearly half of all fatal car accidents in Pennsylvania occurred due to speeding drivers, resulting in the Commonwealth ranking third nationwide for the most speeding-related fatalities.
+
+Currently, the Vehicle Code limits local police to the use of speed timing devices for speed enforcement, and the use of RADAR is currently limited to the Pennsylvania State Police. Under my legislation, a local police department would be permitted to use RADAR/LIDAR contingent upon the following:
+
+A municipality would need to first pass an ordinance authorizing the use of RADAR/LIDAR.
+
+A municipality must install signs advertising the use of RADAR/LIDAR at the municipality’s border.
+
+Collected revenue may not exceed the previous year’s speed enforcement revenue by more than 1/%.
+
+Local police officers would be required to complete a training course before use.
+
+RADAR/LIDAR may only be used when the officer is in or adjacent to a clearly marked law enforcement vehicle.
+
+No citation may be issued unless the driver is exceeding the posted speed limit by 10 mph or more, or unless the driver is exceeding the posted speed limit by 6 mph or more in a work or school zone.
+
+Citations may not result in the issuance of points or insurance surcharges.
+
+For the first 90 days of enforcement using RADAR/LIDAR, only written warnings may be used.
+
+Pennsylvania is the only state in the country where municipal police are unable to use radar technology to enforce speed limits. It’s time to give local police the tools they need to keep our roadways and motorists safe.
+
+I hope you will join me in co-sponsoring this necessary legislation"""
+title = "Permit Local Police Departments to Use RADAR/LIDAR Devices for Speed Enforcement"
+url = "https://www.palegis.us/house/co-sponsorship/memo?memoID=49461"
+
+[[sponsors]]
+district = "55"
+member_id = "cooper"
+palegis_bio_id = "1951"
+palegis_name = "Jill Cooper"
+party = "R"
+role = "prime"
+seq = 0

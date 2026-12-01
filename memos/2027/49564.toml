@@ -1,0 +1,62 @@
+chamber = "house"
+circulated_date = "2026-12-01"
+circulated_to = "All House Members"
+circulated_utc = "2026-12-01T14:50:00Z"
+last_updated_utc = "2026-12-01T14:51:00Z"
+memo_id = "49564"
+prime_sponsor = "borowski"
+session_year = "2027"
+text = """
+Our 911 EMS providers are in a crisis. Across the Commonwealth, they are struggling financially. Many are closing their doors.
+
+EMS providers are mandated to provide local municipalities with 24/7/365 emergency medical services. Unlike other medical providers, EMS providers cannot choose to respond to a call based on the person’s insurance coverage or reimbursement rate; they must respond to every 911 call.
+
+Because state law requires EMS providers to respond to any and all calls, we believe it is reasonable for them to be provided with the financial resources necessary to deliver life-saving services. They are required to be positioned at the ready to respond whether a call comes in or not.
+
+In the near future, we plan to introduce legislation that would establish a fair and direct reimbursement rate for mandated 911 emergency medical services provided by EMS providers from insurers regardless of whether the EMS provider is in the insurance network or not.
+
+As state legislators, we need to ensure the members of our community are provided with emergency medical services in times of need. This bill will provide reliable financial reimbursement so local EMS providers can focus on performing their mission of saving lives.
+
+Please join us in co-sponsoring this legislation.
+
+This legislation was introduced last session as
+
+HB1152"""
+title = "Saving Our 911 EMS Providers"
+url = "https://www.palegis.us/house/co-sponsorship/memo?memoID=49564"
+
+[[sponsors]]
+district = "168"
+member_id = "borowski"
+palegis_bio_id = "1977"
+palegis_name = "Lisa Borowski"
+party = "D"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+district = "55"
+member_id = "cooper"
+palegis_bio_id = "1951"
+palegis_name = "Jill Cooper"
+party = "R"
+role = "prime"
+seq = 1
+
+[[sponsors]]
+district = "30"
+member_id = "cooper"
+palegis_bio_id = "1951"
+palegis_name = "Arvind Venkat"
+party = "D"
+role = "prime"
+seq = 2
+
+[[sponsors]]
+district = "108"
+member_id = "venkat"
+palegis_bio_id = "1944"
+palegis_name = "Michael Stender"
+party = "R"
+role = "prime"
+seq = 3

@@ -1,0 +1,36 @@
+chamber = "house"
+circulated_date = "2026-12-01"
+circulated_to = "All House Members"
+circulated_utc = "2026-12-01T14:23:00Z"
+last_updated_utc = "2026-12-01T14:24:00Z"
+memo_id = "49517"
+prime_sponsor = "boyd"
+session_year = "2027"
+text = """
+Everyday, thousands of Pennsylvanians clock into jobs that fail to provide them with livable wages and benefits. When employers pay subpar wages and offer unaffordable or inadequate benefits, workers are then forced to rely on state public assistance programs, like Medicaid.
+
+Medicaid is a safe, fiscally responsible, time-tested program that has helped Americans access healthcare and medicine for decades. But employers who drive their workers to utilize Medicaid because of their low wages and benefits don’t actually pay what they owe into the program. According to The Medicaid and CHIP Payment and Access Commission (MACPAC), Pennsylvania spent an average of $7,717 per non-disabled adult Medicaid enrollee in 2023. It is time that the large corporations that rely on Medicaid to subsidize the healthcare of their employees chip in a reasonable contribution to the program that they rely on to support a healthy workforce.
+
+The Medical Assistance Accountability Act requires employers with high amounts of non-disabled, full-time workers enrolled in Medicaid to pay what they owe towards our state’s Medicaid program. The Medical Assistance Accountability Act in Pennsylvania will expand access to healthcare, incentivize better jobs with better benefits, help hospitals stay open, and protect taxpayers' hard-earned money.
+
+Please join us in co-sponsoring this common-sense, fiscally responsible legislation."""
+title = "Medical Assistance Accountability Act"
+url = "https://www.palegis.us/house/co-sponsorship/memo?memoID=49517"
+
+[[sponsors]]
+district = "163"
+member_id = "boyd"
+palegis_bio_id = "2015"
+palegis_name = "Heather Boyd"
+party = "D"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+district = "42"
+member_id = "mazzocco"
+palegis_bio_id = "2063"
+palegis_name = "Jen Mazzocco"
+party = "D"
+role = "prime"
+seq = 1

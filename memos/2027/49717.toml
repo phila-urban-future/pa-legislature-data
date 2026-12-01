@@ -1,0 +1,51 @@
+chamber = "house"
+circulated_date = "2026-12-01"
+circulated_to = "All House Members"
+circulated_utc = "2026-12-01T16:49:00Z"
+memo_id = "49717"
+prime_sponsor = "venkat"
+session_year = "2027"
+text = """
+Insurance denials of medically necessary treatment and services can have devastating consequences for affected patients. While individuals can appeal denied health care claims to their insurer or the Pennsylvania Insurance Department (PID), many of these claims should not have been denied in the first place. Almost half of denials are overturned on appeal, either internally or externally, pointing to a pattern of systematically wrongly denying reimbursement for medically necessary care.
+
+To address egregious health care claim denials, we plan to introduce legislation to impose penalties on insurers who repeatedly and wrongly deny reimbursement for medically necessary health care claims. Our legislation would require health insurers to report their rates of denials overturned on appeal to the public and pay escalating monetary penalties if more than 50% of their claim denials are overturned on appeal.
+
+Trust in the insurance industry has been eroded by practices perceived as prioritizing profits over patients. The appeals process can be time-consuming and burdensome, and as a result, less than 1% of claims denials are ever appealed. Pennsylvanians deserve immediate access to care without facing the administrative hurdles of the appeal process. It is time we hold repeat offenders responsible and promote improved claims evaluations processes that do not wrongfully deny care.
+
+Please join us in co-sponsoring this bill to protect consumers from unjust denials of medically necessary care and to encourage health insurers to uphold their ethical and contractual obligations to their policyholders."""
+title = "Insurance Denial of Medically Necessary Care Should Have Consequences"
+url = "https://www.palegis.us/house/co-sponsorship/memo?memoID=49717"
+
+[[sponsors]]
+district = "30"
+member_id = "venkat"
+palegis_bio_id = "1944"
+palegis_name = "Arvind Venkat"
+party = "D"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+district = "147"
+palegis_bio_id = "2082"
+palegis_name = "Margaret Burke"
+party = "D"
+role = "prime"
+seq = 1
+
+[[sponsors]]
+district = "26"
+palegis_bio_id = "2082"
+palegis_name = "Paul Friel"
+party = "D"
+role = "prime"
+seq = 2
+
+[[sponsors]]
+district = "114"
+member_id = "friel"
+palegis_bio_id = "1942"
+palegis_name = "Bridget Kosierowski"
+party = "D"
+role = "prime"
+seq = 3

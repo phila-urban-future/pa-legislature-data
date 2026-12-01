@@ -1,0 +1,50 @@
+chamber = "house"
+circulated_date = "2026-12-01"
+circulated_to = "All House Members"
+circulated_utc = "2026-12-01T16:24:00Z"
+memo_id = "49700"
+prime_sponsor = "khan"
+session_year = "2027"
+text = """
+In the near future, we will be reintroducing legislation (Prior HB 2431) to allow students to drive tractors to school for agriculture-related educational events.
+
+In the past, students in the Commonwealth loved to drive their tractors to school for agriculture-related educational events and took pride in being able to participate in these events to show their peers the importance of agriculture. Students across the Commonwealth would look forward to these events, but current law is being interpreted by local police departments and the State Police to not permit students to drive their tractors to school for agriculture-related educational events. We believe that students should be able to share their love for agriculture and participate in agriculture-related educational events by allowing them to drive their tractors to school for these events.
+
+To that end, our legislation allows an implement of husbandry to be driven to a school from a farm that is an individual’s residence for the purpose of participating in an agriculture-related educational event if the distance between the individual’s residence does not exceed 25 miles. Additionally, our legislation exempts an individual that is 14 years of age or older from having to having to obtain a driver’s license to operate an implement of husbandry that does not exceed 11 feet in width on a roadway between sunrise and sunset for the purpose of driving to an agriculture-related event hosted by a school within 25 miles.
+
+I hope you will join us in co-sponsoring this important legislation to allow students to participate in agriculture-related educational events with their tractors."""
+title = "Driving Tractors to Agricultural Related Educational Events"
+url = "https://www.palegis.us/house/co-sponsorship/memo?memoID=49700"
+
+[[sponsors]]
+district = "194"
+member_id = "khan"
+palegis_bio_id = "1983"
+palegis_name = "Tarik Khan"
+party = "D"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+district = "13"
+palegis_bio_id = "2087"
+palegis_name = "Madelyn Alvarino"
+party = "D"
+role = "prime"
+seq = 1
+
+[[sponsors]]
+district = "187"
+palegis_bio_id = "2087"
+palegis_name = "Rachel Cuevas"
+party = "D"
+role = "prime"
+seq = 2
+
+[[sponsors]]
+district = "41"
+palegis_bio_id = "2079"
+palegis_name = "Brad Chambers"
+party = "D"
+role = "prime"
+seq = 3

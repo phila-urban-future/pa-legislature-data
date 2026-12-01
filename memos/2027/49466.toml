@@ -1,0 +1,36 @@
+chamber = "senate"
+circulated_date = "2026-12-01"
+circulated_to = "All Senate Members"
+circulated_utc = "2026-12-01T13:24:00Z"
+last_updated_utc = "2026-12-01T13:36:00Z"
+memo_id = "49466"
+prime_sponsor = "schwank"
+session_year = "2027"
+text = """
+On March 24, 2023, a tragic explosion occurred at the R.M. Palmer Company in West Reading. This horrific event sent shockwaves through the entire Commonwealth of Pennsylvania. We still feel those effects today as we continue to mourn the seven lives we sadly lost.
+
+The National Transportation Safety Board (NTSB) conducted a thorough and meticulous investigation to help our community fully understand what went wrong and how we can prevent similar incidents in the future. NTSB has released the final report of their investigation and provided several recommendations. As legislators, it is our job to do all that we can within our capacity to institute change for the betterment and safety of our communities.
+
+This is why we will soon introduce a package of bills providing for each of the three recommendations made by NTSB to the Commonwealth of Pennsylvania: (1) to modify the Underground Utility Line Protection Law to require all owners and operators of pipelines transporting steam or other high-temperature materials located in public rights-of-way to register their assets with the Pennsylvania One Call System; (2) to clarify that confidential security information disclosure restrictions do not apply to the National Transportation Safety Board when it is conducting an accident investigation; and (3) to require the installation of natural gas alarms that meet the specifications of National Fire Protection Association 715 in businesses, residences, and other buildings where people congregate that could be affected by a natural gas leak.
+
+We urge our colleagues to join us in co-sponsoring this essential measure in preventing horrific incidents such as these from occurring in other communities."""
+title = "Instituting the NTSB Recommendations Made Following the R.M. Palmer Co. Natural Gas Explosion"
+url = "https://www.palegis.us/senate/co-sponsorship/memo?memoID=49466"
+
+[[sponsors]]
+district = "11"
+member_id = "schwank"
+palegis_bio_id = "1234"
+palegis_name = "Judith Schwank"
+party = "D"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+district = "18"
+member_id = "boscola"
+palegis_bio_id = "179"
+palegis_name = "Lisa Boscola"
+party = "D"
+role = "prime"
+seq = 1

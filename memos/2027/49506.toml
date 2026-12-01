@@ -1,0 +1,46 @@
+chamber = "senate"
+circulated_date = "2026-12-01"
+circulated_to = "All Senate Members"
+circulated_utc = "2026-12-01T14:20:00Z"
+memo_id = "49506"
+prime_sponsor = "street"
+session_year = "2027"
+text = """
+In the near future, I will be reintroducing
+
+SB1191
+
+from the previous session renaming the 400 Block of North Broad Street, between Spring Garden Street and Callowhill Street outside the School District of Philadelphia headquarters, as “Dr. Constance E. Clayton Way.”
+
+Dr. Constance Elaine Clayton was a trailblazing figure in Philadelphia history, stewarding the School District of Philadelphia from 1983 till her retirement in 1993, the first African American and woman to do so. She began her career in education in 1955 as an elementary school teacher at the former William H. Harrison School. She later served as a fourth-grade teacher for nine years, then spent five years designing social studies curricula for elementary grades. In 1973, she became the first Director and then Associate Superintendent of the Early Childhood Program for the District, turning it into a national model. Dr. Clayton left an ingrained mark on the hearts and minds of countless young Philadelphians through her unwavering commitment to educational excellence, equity, and social justice. Many civic leaders in Philadelphia, myself included, were educated during her tenure as Philadelphia Schools Superintendent, and benefited from her focus on overlooked and under-supported students in the school system.
+
+I hope you will join me in cosponsoring this legislation honoring a giant of Philadelphia, whose work touched so many in the City and continues to today."""
+title = "Dr. Constance E. Clayton Way"
+url = "https://www.palegis.us/senate/co-sponsorship/memo?memoID=49506"
+
+[[sponsors]]
+district = "3"
+member_id = "street"
+palegis_bio_id = "1767"
+palegis_name = "Sharif Street"
+party = "D"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+district = "1"
+member_id = "saval"
+palegis_bio_id = "1921"
+palegis_name = "Nikil Saval"
+party = "D"
+role = "prime"
+seq = 1
+
+[[sponsors]]
+district = "8"
+member_id = "saval"
+palegis_bio_id = "1921"
+palegis_name = "Anthony Williams"
+party = "D"
+role = "prime"
+seq = 2

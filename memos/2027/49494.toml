@@ -1,0 +1,26 @@
+chamber = "house"
+circulated_date = "2026-12-01"
+circulated_to = "All House Members"
+circulated_utc = "2026-12-01T14:14:00Z"
+memo_id = "49494"
+prime_sponsor = "sappey"
+session_year = "2027"
+text = """
+With ever-growing demand for generative artificial intelligence (AI), our society will increasingly rely on data centers; however, with this growth, we must ensure emergency preparedness from potential overheating or electrical failures of data centers.
+
+The high-density layout of computing and storage equipment could lead to fast-spreading fires. The consequences of a data center fire extend beyond service interruptions, loss of data, and threats to facilities; fires of this type pose special hazards to firefighters and other first responders.
+
+Data centers are huge buildings with complex floor plans, ultra-secure perimeters, and high-value equipment that reacts poorly to water. As such, fighting fires at data centers require specialized training, planning, and cooperation between firefighters and on-site staff such as security and engineering personnel. For these reasons and more, I will be introducing legislation to assist local governments and fire departments in the event of this type of emergency, including requiring data centers to meet the National Fire Protection Association’s standards for energy storage facilities, updated fire plans and coordination with local government and emergency response agencies.
+
+Data center fires are rare. Nonetheless, it is our responsibility to give those on the ground all the tools they need to quickly and safely extinguish data center fires. Please join me in co-sponsoring this imperative measure."""
+title = "Data Center Emergency Preparedness"
+url = "https://www.palegis.us/house/co-sponsorship/memo?memoID=49494"
+
+[[sponsors]]
+district = "158"
+member_id = "sappey"
+palegis_bio_id = "1852"
+palegis_name = "Christina Sappey"
+party = "D"
+role = "prime"
+seq = 0

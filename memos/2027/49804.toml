@@ -1,0 +1,42 @@
+chamber = "senate"
+circulated_date = "2026-12-01"
+circulated_to = "All Senate Members"
+circulated_utc = "2026-12-01T18:11:00Z"
+last_updated_utc = "2026-12-01T18:12:00Z"
+memo_id = "49804"
+prime_sponsor = "miller_nick"
+session_year = "2027"
+text = """
+In the near future, we will reintroduce legislation that was formerly Senate Bill 1158 updating Pennsylvania's Pesticide Control Act. The average American citizen is exposed to many toxic chemicals both at work and at home. There has been a growing concern over the various toxic ingredients in our food, air, soil, and products in our homes that have made Americans one of the sickest populations of any high-income nation.
+
+Citizens young and old are urging leaders to make common-sense reforms to improve their lives and the lives of their children. Though some of these issues can be complex, there are some logical and clear changes that can be made, especially when it comes to pesticides.
+
+Paraquat, which is part of the first generation of commercial pesticides, has killed thousands of people across the globe. It has been linked to Parkinson’s disease and childhood leukemia, and research has found that it can harm people both after a single exposure and after repeated, low-level exposures. Even a small amount can be fatal.
+
+Over 70 countries have banned its use including the entire EU and China, where Paraquat is made. Yet more than 10 million pounds of paraquat is sprayed on American crops each year. Other countries have found safer alternatives to paraquat, and we think it’s time for Pennsylvania to do the same.
+
+SB 1158
+
+served as a companion to House Bill 1135 last session and its Senate cosponsors included: Haywood, Mastriano, Comitta, Collett, Kane, Tartaglione, Pennycuick, Santarsiero, Kearney, Fontana, Keefer and Pisciottano.
+
+Please join us in sponsoring this bill to protect our farmers, agriculture workers and citizens from this dangerous pesticide."""
+title = "Paraquat Ban"
+url = "https://www.palegis.us/senate/co-sponsorship/memo?memoID=49804"
+
+[[sponsors]]
+district = "14"
+member_id = "miller_nick"
+palegis_bio_id = "2009"
+palegis_name = "Nick Miller"
+party = "D"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+district = "37"
+member_id = "robinson"
+palegis_bio_id = "1924"
+palegis_name = "Devlin Robinson"
+party = "R"
+role = "prime"
+seq = 1
