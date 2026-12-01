@@ -49,6 +49,15 @@ class Signals(unittest.TestCase):
         with self.assertRaises(SystemExit):
             area("An Act amending Title 75 (Education) of the Pennsylvania Consolidated Statutes, in general provisions.")
 
+    def test_a_listed_source_typo_is_accepted_and_the_number_is_trusted(self):
+        a, _ = area("An Act amending Title 35 (Municipalities Generally) of the Pennsylvania Consolidated Statutes, "
+                    "providing for opioid stewardship.")
+        self.assertEqual(a, "health_human")
+
+    def test_a_typo_not_on_the_list_still_stops_the_build(self):
+        with self.assertRaises(SystemExit):
+            area("An Act amending Title 35 (Education) of the Pennsylvania Consolidated Statutes, in general provisions.")
+
     def test_an_act_citation_is_not_read_as_a_title(self):
         self.assertEqual(B.statute_titles("An Act amending the act of April 9, 1929 (P.L.177, No.175), known as "
                                           "The Administrative Code of 1929, in finance."), [])

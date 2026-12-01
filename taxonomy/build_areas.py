@@ -52,7 +52,7 @@ def votes_for(bill):
     for num, name in statute_titles(title):
         if num not in R.TITLE_AREA:
             raise SystemExit(f"{bill['bill_id']}: Title {num} ({name}) is not in rules.TITLE_AREA; add it")
-        if not re.search(R.TITLE_NAMES[num], name, re.I):
+        if not re.search(R.TITLE_NAMES[num], name, re.I) and (num, name.lower()) not in R.TITLE_NAME_ERRORS:
             raise SystemExit(f"{bill['bill_id']}: Title {num} is printed as {name!r}, expected {R.TITLE_NAMES[num]!r}")
         area, w = R.TITLE_AREA[num]
         votes[area] += w

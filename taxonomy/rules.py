@@ -19,7 +19,8 @@ import re
 # ---- 1. statute titles, by number. (area, weight). The name is checked, never trusted: see TITLE_NAMES.
 STRONG, WEAK = 3, 1
 TITLE_AREA = {
-    1: ("govt_ethics", WEAK), 2: ("govt_ethics", WEAK), 3: ("env_energy", STRONG), 4: ("business_econ", STRONG),
+    1: ("govt_ethics", WEAK), 2: ("govt_ethics", WEAK), 14: ("govt_ethics", WEAK), 29: ("govt_ethics", WEAK),
+    38: ("ceremonial", STRONG), 43: ("labor", STRONG), 73: ("govt_ethics", STRONG), 76: ("business_econ", WEAK), 3: ("env_energy", STRONG), 4: ("business_econ", STRONG),
     5: ("parks_arts", STRONG), 7: ("tax_budget", STRONG), 8: ("govt_ethics", STRONG), 9: ("health_human", WEAK),
     10: ("health_human", STRONG), 11: ("govt_ethics", STRONG), 12: ("business_econ", STRONG),
     13: ("business_econ", STRONG), 15: ("business_econ", STRONG), 16: ("govt_ethics", STRONG),
@@ -34,13 +35,14 @@ TITLE_AREA = {
     57: ("govt_ethics", WEAK), 58: ("env_energy", STRONG), 61: ("safety_justice", STRONG),
     62: ("govt_ethics", STRONG), 63: ("business_econ", STRONG), 64: ("govt_ethics", STRONG),
     65: ("govt_ethics", STRONG), 66: ("env_energy", STRONG), 68: ("housing_land", STRONG),
-    71: ("govt_ethics", WEAK), 72: ("tax_budget", STRONG), 74: ("transport", STRONG), 75: ("transport", STRONG),
+    67: ("health_human", STRONG), 71: ("govt_ethics", WEAK), 72: ("tax_budget", STRONG), 74: ("transport", STRONG), 75: ("transport", STRONG),
 }
 # The name the legislature prints after each number, lower-cased, matched loosely (the Title 18 and 42 names
 # are spelled several ways in the source). A bill whose parenthetical does not start with the expected words is
 # refused, not guessed: a number reused for another title would otherwise be classified silently.
 TITLE_NAMES = {
-    1: "general", 2: "administrative", 3: "agric", 4: "amusement", 5: "athletic", 7: "bank", 8: "borough", 9: "burial",
+    1: "general", 2: "administrative", 14: "community", 29: "federal", 38: "holiday", 43: "labor", 67: "public welfare",
+    73: "township", 76: "weights", 3: "agric", 4: "amusement", 5: "athletic", 7: "bank", 8: "borough", 9: "burial",
     10: "charit", 11: "cities", 12: "commerce", 13: "commercial", 15: "corporation", 16: "counties", 17: "credit",
     18: "crime", 20: "decedent", 22: "detective", 23: "domestic", 24: "education", 25: "election", 26: "eminent",
     27: "environmental", 30: "fish", 32: "forest", 34: "game", 35: "health", 37: "historical", 40: "insurance",
@@ -48,6 +50,12 @@ TITLE_NAMES = {
     51: "military", 53: "municipalities", 54: "names", 57: "notaries", 58: "oil", 61: "penal|prison",
     62: "procurement", 63: "profession", 64: "public authorities", 65: "public officer", 66: "public utilities",
     68: "real and personal", 71: "state government", 72: "taxation", 74: "transportation", 75: "vehicles",
+}
+
+# Known typos in the legislature's own text: (number, name as printed, lower-cased) -> accepted. The number is trusted
+# and the name is the error. One line per bill, with what it is, so nobody adds one without looking.
+TITLE_NAME_ERRORS = {
+    (35, "municipalities generally"),  # HB 602 (2025): opioid stewardship; Title 35 is Health and Safety, 53 is Municipalities
 }
 
 # ---- 2. named acts: (regex over the act's name, area, weight)

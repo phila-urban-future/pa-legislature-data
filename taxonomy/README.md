@@ -24,6 +24,10 @@ A resolution that only honors, recognizes or designates is **Ceremonial**, the s
 
 The rules are not validated by hand yet. `score` is the winning area's vote total, so **a score of 3 or more rests on a statute title, an act or a recognized honor, and a score under 3 is a guess from words or a committee**: treat those as a starting point. Bills with no signal are `other`. Tell us where it is wrong by opening an issue with a few example bills.
 
+## Licenses, and what never goes in this folder's CC BY files
+
+`bill_areas.csv` and everything else here is built by the rules in `rules.py` and is CC BY 4.0. **Nothing in it is trained on, copied from or tuned against labeled data from another project.** The Comparative Agendas Project's Pennsylvania codes (Temple University) are published under CC BY-NC-SA 4.0. If we ever publish a file derived from them, it goes in its own folder, `taxonomy/cap/`, with that license and a notice, and the default `area_id` stays CC BY so nobody has to touch the non-commercial material. Nothing is there now.
+
 ## License
 
 Data is CC BY 4.0, code is Apache-2.0, as in the rest of this repository.
