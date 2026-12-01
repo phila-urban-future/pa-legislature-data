@@ -4,10 +4,20 @@ One subject area per bill, from the same list of areas as Philadelphia's ([`phl-
 
 | File | What it is |
 |---|---|
-| `bill_areas.csv` | One row per bill: `area_id`, a runner-up `area2_id` when the evidence supports one, a `score` and the `basis` that voted |
+| `bill_areas.csv` | One row per bill, keyed on `session_year` and `bill_id` (bill numbers recur across sessions): `area_id`, a runner-up `area2_id` when the evidence supports one, a `score` and the `basis` that voted |
 | `shared_areas.csv` | The areas and what belongs in each. Copied from phl-council-data; edit it there |
 | `rules.py` | The four rule tables, written to be read |
-| `build_areas.py` | Builds `bill_areas.csv` from the records. Rerun it when the records or the rules change |
+| `build_areas.py` | Builds `bill_areas.csv` from the records. Rerun it when the rules change, or to pick up newly loaded bills |
+
+## Coverage, and what the tests promise
+
+`bill_areas.csv` covers every bill in the store when it was last built: 31,506 bills, sessions 2015-16 through 2025-26. `tests/test_taxonomy.py` (run in CI) checks that:
+
+- the rules run over **every** bill record without stopping. A statute title number the rules do not know, or a printed name that does not match, stops the build and fails the tests: add it to `rules.py` after checking what the title is;
+- **every row** in `bill_areas.csv` names a bill that exists and equals what the rules give that bill now. Change a rule and the file must be rebuilt in the same commit;
+- each (`session_year`, `bill_id`) appears once, in an area from `shared_areas.csv`.
+
+Bills loaded after the file was last built are allowed: the tests print how many there are and do not fail. Rebuild with `python taxonomy/build_areas.py` to add them.
 
 ## How a bill gets an area
 
@@ -15,7 +25,7 @@ Four signals each vote. Nothing is trained on anything.
 
 1. **The statute title it amends** ("Title 75 (Vehicles)"): three votes, one for catch-all titles such as Municipalities Generally or State Government. A number the rules do not know, or a printed name that does not match, stops the build.
 2. **The act it amends** ("known as the Public School Code of 1949"): three votes, one for catch-alls such as the Administrative Code or the Fiscal Code.
-3. **Words in the title**, after removing the statute and act names and who is asked to act: two votes each, at most two areas.
+3. **Words in the title**, after removing the statute and act names and who is asked to act: two votes each, at most two areas. Short words match whole words only, so `mental` does not fire on "governmental" or `rent` on "current".
 4. **The committee** it was referred to: one vote. Appropriations, Rules and Intergovernmental Operations are ignored, because bills go there for money or procedure, not subject.
 
 A resolution that only honors, recognizes or designates is **Ceremonial**, the same rule as in Philadelphia. The highest total wins, and a tie goes to the area listed first in `shared_areas.csv`. `City property & contracts` is not used for state bills: it is the city's own property, and procurement rules belong to Government.

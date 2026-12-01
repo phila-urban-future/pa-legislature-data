@@ -7,7 +7,9 @@ Reads the bill records and applies the tables in rules.py. The records stay raw:
 Each signal votes for an area. The statute title and the named act carry three votes (one for a catch-all), a title
 pattern two, a committee one. The area with the most votes wins; a tie goes to the area listed first in
 shared_areas.csv, so the result never depends on dict order. `area2_id` is the runner-up when it has at least two votes,
-so an alert for either area can match. A bill nothing votes for is `other`.
+for a bill with a second subject. A bill nothing votes for is `other`.
+
+Rows are keyed on (session_year, bill_id): the same bill number recurs in later sessions.
 
 A statute title number that rules.py does not know, or whose printed name does not match, STOPS the build: a new title
 number or a reused one must not be classified by default.
@@ -98,27 +100,41 @@ def pick(votes, order):
     return ranked[0], second, votes[ranked[0]]
 
 
-def main():
-    ap = argparse.ArgumentParser()
-    ap.add_argument("--bills", default=os.path.join(HERE, "..", "bills"))
-    ap.add_argument("--out", default=os.path.join(HERE, "bill_areas.csv"))
-    a = ap.parse_args()
+FIELDS = ["session_year", "bill_id", "area_id", "area2_id", "score", "basis"]
+
+
+def area_order():
     with open(os.path.join(HERE, "shared_areas.csv"), newline="", encoding="utf-8") as fh:
         order = [r["area_id"] for r in csv.DictReader(fh)]
     used = {area for area, _ in R.TITLE_AREA.values()} | {x[1] for x in R.ACT_RULES} | {x[1] for x in R.TITLE_RULES} \
         | {x[1] for x in R.COMMITTEE_RULES} | {"ceremonial", "govt_ethics"}
     if used - set(order):
         raise SystemExit(f"rules.py uses areas missing from shared_areas.csv: {sorted(used - set(order))}")
+    return order
+
+
+def classify(bills_dir, order):
+    """One row per bill record under bills_dir/<session_year>/, values as strings, in path order."""
     rows = []
-    for path in sorted(glob.glob(os.path.join(a.bills, "*", "*.toml"))):
+    for path in sorted(glob.glob(os.path.join(bills_dir, "*", "*.toml"))):
         with open(path, "rb") as fh:
             b = tomllib.load(fh)
         votes, basis = votes_for(b)
         area, area2, score = pick(votes, order)
-        rows.append({"bill_id": b["bill_id"], "session_year": b["session_year"], "area_id": area, "area2_id": area2,
-                     "score": score, "basis": ";".join(basis)})
+        rows.append({"session_year": str(b["session_year"]), "bill_id": b["bill_id"], "area_id": area,
+                     "area2_id": area2, "score": str(score), "basis": ";".join(basis)})
+    return rows
+
+
+def main(argv=None):
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--bills", default=os.path.join(HERE, "..", "bills"))
+    ap.add_argument("--out", default=os.path.join(HERE, "bill_areas.csv"))
+    a = ap.parse_args(argv)
+    order = area_order()
+    rows = classify(a.bills, order)
     with open(a.out, "w", newline="", encoding="utf-8") as fh:
-        w = csv.DictWriter(fh, fieldnames=["bill_id", "session_year", "area_id", "area2_id", "score", "basis"])
+        w = csv.DictWriter(fh, fieldnames=FIELDS)
         w.writeheader()
         w.writerows(rows)
     c = collections.Counter(r["area_id"] for r in rows)

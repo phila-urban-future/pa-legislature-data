@@ -66,8 +66,9 @@ ACT_RULES = [
     (r"election code|right.to.know|public official compensation|\bcounty code|class county code|township code|"
      r"borough code|city code|city home rule", "govt_ethics", STRONG),
     (r"insurance (?:company|department) law|insurance department act|unfair insurance", "tax_budget", STRONG),
-    (r"public welfare code|mcare|medical care availability|health care facilities|pharmacy act|medical practice act|"
-     r"nursing law|tobacco settlement|human relations act", "health_human", STRONG),
+    # the Human Services Code is the Public Welfare Code's current name
+    (r"public welfare code|human services code|mcare|medical care availability|health care facilities|pharmacy act|"
+     r"medical practice act|nursing law|tobacco settlement|human relations act", "health_human", STRONG),
     (r"controlled substance|dog law", "safety_justice", STRONG),
     (r"unemployment compensation|prevailing wage|minimum wage|workers.? compensation", "labor", STRONG),
     (r"construction code|municipalities planning code|landlord and tenant|housing finance agency",
@@ -77,25 +78,28 @@ ACT_RULES = [
 ]
 
 # ---- 3. title patterns (regex, area). Two votes each, at most two distinct areas count.
+# A short word gets a \b on each side it needs, so it cannot fire inside a longer word: `mental` in governmental,
+# `rent` in current, `road` in broad, `rail` in trail, `wage` in sewage, `labor` in laboratory, `traffic` in
+# trafficking, `park` in parking, `tenant` in lieutenant, `transit` in transition, `wind` in window.
 TITLE_RULES = [
-    (r"zoning|dwelling|accessory dwelling|multi-?family|housing|homeowner|tenant|landlord|planned residential|"
-     r"rent\b|eviction|construction code", "housing_land"),
-    (r"\bvehicle|motor|highway|road|bridge|transit|speed camera|automated speed|parking|bicycle|rail|aviation|"
-     r"driver|traffic", "transport"),
-    (r"\btax|taxation|budget|appropriat|revenue|fiscal|bond|debt", "tax_budget"),
-    (r"school|student|teacher|college|universit|education|charter school", "education"),
-    (r"health|hospital|medical|medicaid|nursing|pharmac|mental|disabilit|child care|welfare|human services|"
+    (r"zoning|dwelling|multi-?family|housing|homeowner|\btenant|landlord|planned residential|"
+     r"\brent(?:s|al|als)?\b|eviction|construction code", "housing_land"),
+    (r"\bvehicle|\bmotor|highway|\broad(?:s|way|ways)?\b|\bbridge|\btransit\b|speed camera|automated speed|\bparking|"
+     r"bicycle|\brail(?:s|road|roads|way|ways)?\b|aviation|\bdriver|\btraffic\b", "transport"),
+    (r"\btax|budget|appropriat|revenue|fiscal|\bbonds?\b|\bdebt", "tax_budget"),
+    (r"school|student|teacher|college|universit|education", "education"),
+    (r"health|hospital|medical|medicaid|nursing|pharmac|\bmental(?:ly)?\b|disabilit|child care|welfare|human services|"
      r"opioid|prescription", "health_human"),
-    (r"police|firearm|\bgun|crime|criminal|prison|sentenc|court|judicial|emergency|fire compan|ambulance|"
+    (r"police|firearm|\bguns?\b|crime|criminal|prison|sentenc|\bcourts?\b|judicial|emergency|fire compan|ambulance|"
      r"victim|veteran|counterdrug|controlled substance|trafficking", "safety_justice"),
     (r"energy|gas well|natural gas|electric|utility|utilities|water|sewer|environment|pollution|climate|waste|"
-     r"recycl|solar|wind|agricultur|farm|fish|game commission", "env_energy"),
-    (r"wage|labor|employ|worker|pension|retirement|unemployment|collective bargaining", "labor"),
+     r"recycl|solar|\bwind\b|agricultur|\bfarm|\bfish|game commission", "env_energy"),
+    (r"\bwages?\b|\blabor\b|employ|worker|pension|retirement|unemployment|collective bargaining", "labor"),
     (r"licens|business|commerce|consumer|insurance|banking|gaming|gambling|liquor|cannabis|marijuana|corporation|"
      r"professional", "business_econ"),
-    (r"election|voter|ballot|ethic|lobby|public official|open records|right.to.know|government|municipalit|"
+    (r"election|voter|ballot|\bethic|lobby|public official|open records|right.to.know|government|municipalit|"
      r"township|borough|county|constitution|redistrict", "govt_ethics"),
-    (r"park|recreation|arts\b|museum|historic|sports|tourism|library", "parks_arts"),
+    (r"\bparks?\b|recreation|\barts\b|museum|historic|\bsports?\b|tourism|library", "parks_arts"),
 ]
 
 # ---- 4. committees: (regex over the committee name, area). One vote each, distinct areas only.

@@ -2,7 +2,10 @@
 
 Run from the repository root: python -m unittest discover -s tests
 """
+import contextlib
 import csv
+import glob
+import io
 import os
 import sys
 import tempfile
@@ -82,22 +85,74 @@ class Signals(unittest.TestCase):
         self.assertEqual(v["transport"], 1)
 
 
-class Output(unittest.TestCase):
-    def test_the_committed_file_is_what_the_records_produce(self):
-        with tempfile.TemporaryDirectory() as d:
-            out = os.path.join(d, "a.csv")
-            sys.argv = ["build_areas", "--out", out]
-            B.main()
-            self.assertEqual(open(out, encoding="utf-8").read(),
-                             open(os.path.join(ROOT, "taxonomy", "bill_areas.csv"), encoding="utf-8").read(),
-                             "bill_areas.csv is stale: rerun python taxonomy/build_areas.py")
+class WordBoundaries(unittest.TestCase):
+    def test_short_words_do_not_fire_inside_longer_words(self):
+        for title in ("An Act providing for fundamental and supplemental reports.",
+                      "An Act providing for the current parent and the broad trail.",
+                      "An Act providing for the parts of a window."):
+            self.assertEqual(area(title), ("other", []), title)
 
-    def test_every_bill_once_in_a_published_area(self):
-        rows = list(csv.DictReader(open(os.path.join(ROOT, "taxonomy", "bill_areas.csv"), encoding="utf-8")))
-        ids = [r["bill_id"] for r in rows]
-        self.assertEqual(len(ids), len(set(ids)))
-        self.assertTrue({r["area_id"] for r in rows} <= set(ORDER))
-        self.assertTrue(rows)
+    def test_the_words_themselves_still_fire(self):
+        self.assertEqual(area("An Act providing for mental health first aid.")[0], "health_human")
+        self.assertEqual(area("An Act providing for rent stabilization.")[0], "housing_land")
+        self.assertEqual(area("An Act providing for road and rail crossings.")[0], "transport")
+
+    def test_the_human_services_code_is_the_public_welfare_code(self):
+        self.assertEqual(area("An Act amending the act of June 13, 1967 (P.L.31, No.21), known as the Human Services "
+                              "Code, in public assistance, further providing for definitions.")[0], "health_human")
+
+
+class Output(unittest.TestCase):
+    """The rules run over every bill in the store, and every committed row is what they give that bill now.
+
+    Bills loaded after bill_areas.csv was last rebuilt are allowed and only counted, so a data load does not turn CI
+    red. A statute title the rules do not know still stops the build, and so fails here.
+    """
+
+    @classmethod
+    def setUpClass(cls):
+        cls.order = B.area_order()
+        cls.current = {(r["session_year"], r["bill_id"]): r for r in B.classify(os.path.join(ROOT, "bills"), cls.order)}
+        with open(os.path.join(ROOT, "taxonomy", "bill_areas.csv"), newline="", encoding="utf-8") as fh:
+            cls.reader_fields = csv.DictReader(fh).fieldnames
+        with open(os.path.join(ROOT, "taxonomy", "bill_areas.csv"), newline="", encoding="utf-8") as fh:
+            cls.committed = list(csv.DictReader(fh))
+
+    def test_the_rules_run_over_every_bill(self):
+        records = glob.glob(os.path.join(ROOT, "bills", "*", "*.toml"))
+        self.assertEqual(len(self.current), len(records), "two records share a (session_year, bill_id)")
+
+    def test_columns(self):
+        self.assertEqual(self.reader_fields, B.FIELDS)
+
+    def test_each_bill_once_in_a_published_area(self):
+        keys = [(r["session_year"], r["bill_id"]) for r in self.committed]
+        self.assertTrue(keys)
+        self.assertEqual(len(keys), len(set(keys)))
+        self.assertTrue({r["area_id"] for r in self.committed} <= set(ORDER))
+
+    def test_every_committed_row_is_a_bill_and_is_current(self):
+        missing = [k for k in ((r["session_year"], r["bill_id"]) for r in self.committed) if k not in self.current]
+        self.assertEqual(missing[:10], [], f"{len(missing)} rows name no bill record")
+        stale = [r for r in self.committed if r != self.current[(r["session_year"], r["bill_id"])]]
+        self.assertEqual([(r["session_year"], r["bill_id"]) for r in stale[:10]], [],
+                         f"{len(stale)} rows are stale: rerun python taxonomy/build_areas.py")
+
+    def test_newer_bills_are_counted_not_failed(self):
+        newer = set(self.current) - {(r["session_year"], r["bill_id"]) for r in self.committed}
+        print(f"\nbill_areas.csv: {len(self.committed)} rows; {len(newer)} newer bills not in it yet", file=sys.stderr)
+
+    def test_main_writes_the_file(self):
+        argv = sys.argv
+        try:
+            with tempfile.TemporaryDirectory() as d:
+                sys.argv = ["build_areas", "--bills", os.path.join(d, "none"), "--out", os.path.join(d, "a.csv")]
+                with contextlib.redirect_stdout(io.StringIO()):
+                    B.main()
+                with open(os.path.join(d, "a.csv"), encoding="utf-8") as fh:
+                    self.assertEqual(fh.read().strip(), ",".join(B.FIELDS))
+        finally:
+            sys.argv = argv
 
 
 if __name__ == "__main__":
