@@ -1,0 +1,27 @@
+---
+import Layout from "../../layouts/Layout.astro";
+import { getStore } from "../../lib/data";
+const { bills, members, districts, committees } = getStore();
+const repo = "https://github.com/phila-urban-future/pa-legislature-data";
+---
+<Layout title="Data">
+  <h1>The data</h1>
+  <p>This site is built from a public <a href="https://github.com/JarvusInnovations/gitsheets">gitsheets</a> store: one plain-text TOML file per record, validated against a JSON Schema, with its full change history in git. Every page here links back to the record it came from.</p>
+  <table class="list">
+    <thead><tr><th>Sheet</th><th>One file per</th><th>Records</th></tr></thead>
+    <tbody>
+      <tr><td><a href={`${repo}/tree/main/bills`}>bills/</a></td><td>bill or resolution, with sponsors, printings, actions, amendments and roll calls</td><td>{bills.length.toLocaleString()}</td></tr>
+      <tr><td><a href={`${repo}/tree/main/members`}>members/</a></td><td>legislator, with seats held</td><td>{members.size}</td></tr>
+      <tr><td><a href={`${repo}/tree/main/districts`}>districts/</a></td><td>House or Senate district under one map</td><td>{districts.size}</td></tr>
+      {committees.size > 0 && <tr><td><a href={`${repo}/tree/main/committees`}>committees/</a></td><td>standing committee</td><td>{committees.size}</td></tr>}
+    </tbody>
+  </table>
+  <h2>Using it</h2>
+  <ul>
+    <li>Clone or download the <a href={repo}>repository</a>. Field definitions are in <a href={`${repo}/tree/main/.gitsheets`}>.gitsheets/</a>.</li>
+    <li>Read the <a href={`${repo}/blob/main/docs/DATA_NOTES.md`}>data notes</a> first: they say what is and isn&rsquo;t covered yet.</li>
+    <li>Data is licensed <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. Credit &ldquo;Center for Philadelphia&rsquo;s Urban Future, Pennsylvania General Assembly legislative record&rdquo; and link to the repository.</li>
+  </ul>
+  <h2>How this site is made</h2>
+  <p class="small">The site lives in the repository&rsquo;s <code>site/</code> folder. On every push to <code>main</code>, a GitHub Actions workflow reads the TOML records, renders a static page for every bill, member and district, and publishes to GitHub Pages. Stages such as &ldquo;Passed House, in Senate&rdquo; are computed from each bill&rsquo;s action history; nothing on the site is hand-entered.</p>
+</Layout>
