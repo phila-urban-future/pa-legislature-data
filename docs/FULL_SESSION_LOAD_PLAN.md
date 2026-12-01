@@ -1,6 +1,6 @@
 # Plan: load whole sessions, and keep the current one fresh
 
-**Status:** plan, not started. Where it goes: this repository, the Pennsylvania section of CPUF's open legislative data (it is what `phl-council-data` is for the City). The store holds 41 seed bills now; this takes it to every bill and resolution since 2015, refreshed hourly on weekdays.
+**Status:** steps 1 to 3 done on 2026-12-01: every regular session from 2015-16 through 2025-26, plus the 2023-24 special session, is loaded (about 31,500 bills and resolutions). The hourly refresh and events are not built. Where it goes: this repository, the Pennsylvania section of CPUF's open legislative data (it is what `phl-council-data` is for the City). It took the store from 41 seed bills to every bill and resolution since 2015; the refresh will keep the current session up to date hourly on weekdays.
 
 ## The source
 
@@ -34,11 +34,11 @@ Each bill carries the full title, sponsors (surname, party, district), printer's
 
 ## Order of work
 
-1. Importer `--all` and the member roster, tested on a scratch copy of the store (never on `main`).
-2. Dry run: load 2025-26 only; compare with the 41 existing records for the bills they share.
-3. Load the older sessions one session-year at a time, one PR each, so a problem shows up in one place.
+1. **Done.** Importer `--all` and the member roster, tested on a scratch copy of the store (never on `main`).
+2. **Done.** Dry run: load 2025-26 only; compare with the 41 existing records for the bills they share.
+3. **Done.** Load the older sessions one session-year at a time, one PR each, so a problem shows up in one place.
 4. Hourly refresh: a workflow fetches the current session's ZIP at most once an hour, Monday to Friday, loads, and commits only when something changed. One scheduler only. Never enable it beside a hand-run refresh.
-5. Events for alerts: derive a typed event per action (introduced, referred, reported, passed, signed) with its first-seen time and a baseline marker, the way `phl-council-data` does. The alert matcher reads that file.
+5. Events: derive a typed event per action (introduced, referred, reported, passed, signed) with its first-seen time and a baseline marker, the way `phl-council-data` does, so anyone using the data can tell what changed and when.
 6. Make the repo public once counsel has seen the source and license terms.
 
 ## Size and cost
