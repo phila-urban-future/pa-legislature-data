@@ -1,0 +1,44 @@
+bill_id = "sb356"
+chamber = "senate"
+cosponsorship_memo_title = "Keeping More Inheritance Tax Proceeds Local"
+cosponsorship_memo_url = "https://www.palegis.us/senate/co-sponsorship/memo?memoID=45157&document=SB356"
+outcome = "pending"
+palegis_id = "20250SB0356"
+prime_sponsor = "argall"
+session_year = "2025"
+status = "Referred to FINANCE"
+title = "An Act amending the act of June 20, 1919 (P.L.521, No.258), referred to as the Transfer Inheritance Tax Law, changing the rate of commission."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2025/sb356"
+
+[[actions]]
+action = "Referred to"
+body = "FINANCE"
+chamber = "senate"
+date = "2025-02-28"
+full_action = "Referred to FINANCE, Feb. 28, 2025"
+pn = "0311"
+seq = 1
+
+[[printers_numbers]]
+pdf_url = "https://www.palegis.us/legislation/bills/text/PDF/2025/0/SB0356/PN0311"
+pn = "0311"
+seq = 1
+
+[[sponsors]]
+member_id = "argall"
+palegis_name = "ARGALL"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "pennycuick"
+palegis_name = "PENNYCUICK"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "costa"
+palegis_name = "COSTA"
+role = "co"
+seq = 2

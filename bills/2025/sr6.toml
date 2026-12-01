@@ -1,0 +1,47 @@
+bill_id = "sr6"
+chamber = "senate"
+outcome = "pending"
+palegis_id = "20250SR0006"
+prime_sponsor = "muth"
+session_year = "2025"
+status = "(Remarks see Senate Journal Page 30)"
+title = "A Resolution adopting the Rules of the Senate for the 209th and 210th Regular Session."
+type = "Senate Resolution"
+url = "https://www.palegis.us/legislation/bills/2025/sr6"
+
+[[actions]]
+action = "Introduced"
+chamber = "senate"
+date = "2025-01-07"
+full_action = "Introduced, Jan. 7, 2025"
+pn = "0006"
+seq = 1
+
+[[actions]]
+action = "Referred to"
+body = "RULES AND EXECUTIVE NOMINATIONS"
+chamber = "senate"
+date = "2025-01-07"
+full_action = "Referred to RULES AND EXECUTIVE NOMINATIONS, Jan. 7, 2025 (27-21)"
+pn = "0006"
+seq = 2
+tally = "27-21"
+
+[[actions]]
+action = "(Remarks see Senate Journal Page"
+chamber = "senate"
+date = "2025-04-03"
+full_action = "(Remarks see Senate Journal Page 30), Jan. 7, 2025"
+pn = "0006"
+seq = 3
+
+[[printers_numbers]]
+pdf_url = "https://www.palegis.us/legislation/bills/text/PDF/2025/0/SR0006/PN0006"
+pn = "0006"
+seq = 1
+
+[[sponsors]]
+member_id = "muth"
+palegis_name = "MUTH"
+role = "prime"
+seq = 0

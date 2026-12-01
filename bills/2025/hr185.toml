@@ -1,0 +1,74 @@
+bill_id = "hr185"
+chamber = "house"
+cosponsorship_memo_title = "Pennsylvania House of Representatives Election Observer Program (PA HEOP)"
+cosponsorship_memo_url = "https://www.palegis.us/house/co-sponsorship/memo?memoID=45854&document=HR185"
+outcome = "pending"
+palegis_id = "20250HR0185"
+prime_sponsor = "grove"
+session_year = "2025"
+status = "Referred to RULES"
+title = "A Resolution amending House Rule 45 (a), further providing for government oversight committee."
+type = "House Resolution"
+url = "https://www.palegis.us/legislation/bills/2025/hr185"
+
+[[actions]]
+action = "Referred to"
+body = "RULES"
+chamber = "house"
+date = "2025-04-09"
+full_action = "Referred to RULES, April 9, 2025"
+pn = "1321"
+seq = 1
+
+[[printers_numbers]]
+pdf_url = "https://www.palegis.us/legislation/bills/text/PDF/2025/0/HR0185/PN1321"
+pn = "1321"
+seq = 1
+
+[[sponsors]]
+member_id = "grove"
+palegis_name = "GROVE"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "leadbeter"
+palegis_name = "LEADBETER"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "fee"
+palegis_name = "FEE"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "ryncavage"
+palegis_name = "RYNCAVAGE"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "gillen"
+palegis_name = "GILLEN"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "ortitay"
+palegis_name = "ORTITAY"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "mackenzie"
+palegis_name = "M. MACKENZIE"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "bernstine"
+palegis_name = "BERNSTINE"
+role = "co"
+seq = 7

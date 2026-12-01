@@ -1,0 +1,56 @@
+bill_id = "sb1203"
+chamber = "senate"
+cosponsorship_memo_title = "Removing Unnecessary Barriers to Homeownership"
+cosponsorship_memo_url = "https://www.palegis.us/senate/co-sponsorship/memo?memoID=48196&document=SB1203"
+outcome = "pending"
+palegis_id = "20250SB1203"
+prime_sponsor = "malone"
+session_year = "2025"
+status = "Referred to JUDICIARY"
+title = "An Act amending Title 20 (Decedents, Estates and Fiduciaries) of the Pennsylvania Consolidated Statutes, in dispositions independent of letters, family exemption, probate of wills and grant of letters, providing for small estate primary residence affidavit."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2025/sb1203"
+
+[[actions]]
+action = "Referred to"
+body = "JUDICIARY"
+chamber = "senate"
+date = "2026-03-30"
+full_action = "Referred to JUDICIARY, March 30, 2026"
+pn = "1540"
+seq = 1
+
+[[printers_numbers]]
+pdf_url = "https://www.palegis.us/legislation/bills/text/PDF/2025/0/SB1203/PN1540"
+pn = "1540"
+seq = 1
+
+[[sponsors]]
+member_id = "malone"
+palegis_name = "MALONE"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "kane"
+palegis_name = "KANE"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "hughes"
+palegis_name = "HUGHES"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "costa"
+palegis_name = "COSTA"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "santarsiero"
+palegis_name = "SANTARSIERO"
+role = "co"
+seq = 4

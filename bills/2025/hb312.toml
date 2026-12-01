@@ -1,0 +1,50 @@
+bill_id = "hb312"
+chamber = "house"
+cosponsorship_memo_title = "25-Year Requirement for Road Maintenance (former HB 1796)"
+cosponsorship_memo_url = "https://www.palegis.us/house/co-sponsorship/memo?memoID=43874&document=HB312"
+outcome = "pending"
+palegis_id = "20250HB0312"
+prime_sponsor = "stambaugh"
+session_year = "2025"
+status = "Referred to TRANSPORTATION"
+title = "An Act amending the act of June 1, 1945 (P.L.1242, No.428), known as the State Highway Law, in construction, improvement, maintenance and repair of State highways, further providing for duty on Department of Highways."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2025/hb312"
+
+[[actions]]
+action = "Referred to"
+body = "TRANSPORTATION"
+chamber = "house"
+date = "2025-01-23"
+full_action = "Referred to TRANSPORTATION, Jan. 23, 2025"
+pn = "0265"
+seq = 1
+
+[[printers_numbers]]
+pdf_url = "https://www.palegis.us/legislation/bills/text/PDF/2025/0/HB0312/PN0265"
+pn = "0265"
+seq = 1
+
+[[sponsors]]
+member_id = "stambaugh"
+palegis_name = "STAMBAUGH"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "hamm"
+palegis_name = "HAMM"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "zimmerman"
+palegis_name = "ZIMMERMAN"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "gillen"
+palegis_name = "GILLEN"
+role = "co"
+seq = 3

@@ -1,0 +1,53 @@
+bill_id = "hr266"
+chamber = "house"
+outcome = "pending"
+palegis_id = "20250HR0266"
+prime_sponsor = "davidson"
+session_year = "2025"
+status = "Laid on the table (Pursuant to House Rule 71)"
+title = 'A Resolution designating July 16, 2025, as "Water Utility Worker Appreciation Day" in Pennsylvania.'
+type = "House Resolution"
+url = "https://www.palegis.us/legislation/bills/2025/hr266"
+
+[[actions]]
+action = "Referred to"
+body = "CONSUMER PROTECTION, TECHNOLOGY AND UTILITIES"
+chamber = "house"
+date = "2025-06-18"
+full_action = "Referred to CONSUMER PROTECTION, TECHNOLOGY AND UTILITIES, June 18, 2025"
+pn = "1964"
+seq = 1
+
+[[actions]]
+action = "Reported as committed"
+body = "CONSUMER PROTECTION, TECHNOLOGY AND UTILITIES"
+chamber = "house"
+date = "2025-06-24"
+full_action = "Reported as committed, June 24, 2025"
+pn = "1964"
+seq = 2
+
+[[actions]]
+action = "Laid on the table (Pursuant to House Rule 71)"
+chamber = "house"
+date = "2025-08-11"
+full_action = "Laid on the table (Pursuant to House Rule 71), Aug. 11, 2025"
+pn = "1964"
+seq = 3
+
+[[printers_numbers]]
+pdf_url = "https://www.palegis.us/legislation/bills/text/PDF/2025/0/HR0266/PN1964"
+pn = "1964"
+seq = 1
+
+[[sponsors]]
+member_id = "davidson"
+palegis_name = "DAVIDSON"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "diamond"
+palegis_name = "DIAMOND"
+role = "co"
+seq = 1

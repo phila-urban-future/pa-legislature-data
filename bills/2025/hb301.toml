@@ -1,0 +1,80 @@
+bill_id = "hb301"
+chamber = "house"
+cosponsorship_memo_title = "Term Limits for Members of the General Assembly (former HB 332)"
+cosponsorship_memo_url = "https://www.palegis.us/house/co-sponsorship/memo?memoID=43734&document=HB301"
+outcome = "pending"
+palegis_id = "20250HB0301"
+prime_sponsor = "stambaugh"
+session_year = "2025"
+status = "Referred to STATE GOVERNMENT"
+title = "A Joint Resolution proposing an amendment to the Constitution of the Commonwealth of Pennsylvania, further providing for terms of members."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2025/hb301"
+
+[[actions]]
+action = "Referred to"
+body = "STATE GOVERNMENT"
+chamber = "house"
+date = "2025-01-23"
+full_action = "Referred to STATE GOVERNMENT, Jan. 23, 2025"
+pn = "0244"
+seq = 1
+
+[[printers_numbers]]
+pdf_url = "https://www.palegis.us/legislation/bills/text/PDF/2025/0/HB0301/PN0244"
+pn = "0244"
+seq = 1
+
+[[sponsors]]
+member_id = "stambaugh"
+palegis_name = "STAMBAUGH"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "stehr"
+palegis_name = "STEHR"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "kauffman"
+palegis_name = "KAUFFMAN"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "brown_marla"
+palegis_name = "M. BROWN"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "solomon"
+palegis_name = "SOLOMON"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "shaffer"
+palegis_name = "SHAFFER"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "bonner"
+palegis_name = "BONNER"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "krupa"
+palegis_name = "KRUPA"
+role = "co"
+seq = 7
+
+[[sponsors]]
+member_id = "pugh"
+palegis_name = "PUGH"
+role = "co"
+seq = 8

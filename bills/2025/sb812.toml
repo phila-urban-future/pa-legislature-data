@@ -1,0 +1,87 @@
+bill_id = "sb812"
+chamber = "senate"
+cosponsorship_memo_title = "Allowing the Public to Attend Voting Machine Inspections"
+cosponsorship_memo_url = "https://www.palegis.us/senate/co-sponsorship/memo?memoID=46793&document=SB812"
+outcome = "pending"
+palegis_id = "20250SB0812"
+prime_sponsor = "santarsiero"
+session_year = "2025"
+status = "Laid on the table (Pursuant to Senate Rule 9)"
+title = "An Act amending the act of June 3, 1937 (P.L.1333, No.320), known as the Pennsylvania Election Code, in electronic voting systems, further providing for examination and approval of electronic voting systems by the Secretary of the Commonwealth and providing for malfunction and certification reporting; and making an editorial change."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2025/sb812"
+
+[[actions]]
+action = "Referred to"
+body = "STATE GOVERNMENT"
+chamber = "senate"
+date = "2025-05-30"
+full_action = "Referred to STATE GOVERNMENT, May 30, 2025"
+pn = "0858"
+seq = 1
+
+[[actions]]
+action = "Reported as amended"
+body = "STATE GOVERNMENT"
+chamber = "senate"
+date = "2025-06-03"
+full_action = "Reported as amended, June 3, 2025"
+pn = "0864"
+seq = 2
+
+[[actions]]
+action = "First consideration"
+chamber = "senate"
+date = "2025-06-03"
+full_action = "First consideration, June 3, 2025"
+pn = "0864"
+seq = 3
+
+[[actions]]
+action = "Laid on the table (Pursuant to Senate Rule 9)"
+chamber = "senate"
+date = "2025-07-16"
+full_action = "Laid on the table (Pursuant to Senate Rule 9), July 16, 2025"
+pn = "0864"
+seq = 4
+
+[[amendments]]
+amends_pn = "0858"
+chamber = "senate"
+date = "2025-06-03"
+number = "A00820"
+url = "https://www.palegis.us/legislation/amendments/text/2025/0/A00820"
+
+[[printers_numbers]]
+pdf_url = "https://www.palegis.us/legislation/bills/text/PDF/2025/0/SB0812/PN0864"
+pn = "0864"
+seq = 1
+
+[[printers_numbers]]
+pdf_url = "https://www.palegis.us/legislation/bills/text/PDF/2025/0/SB0812/PN0858"
+pn = "0858"
+seq = 2
+
+[[sponsors]]
+member_id = "santarsiero"
+palegis_name = "SANTARSIERO"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "dush"
+palegis_name = "DUSH"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "rothman"
+palegis_name = "ROTHMAN"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "costa"
+palegis_name = "COSTA"
+role = "co"
+seq = 3

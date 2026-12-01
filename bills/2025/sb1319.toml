@@ -1,0 +1,50 @@
+bill_id = "sb1319"
+chamber = "senate"
+cosponsorship_memo_title = "Helping Pennsylvanians Get PHIT"
+cosponsorship_memo_url = "https://www.palegis.us/senate/co-sponsorship/memo?memoID=47824&document=SB1319"
+outcome = "pending"
+palegis_id = "20250SB1319"
+prime_sponsor = "picozzi"
+session_year = "2025"
+status = "Referred to FINANCE"
+title = "An Act amending the act of March 4, 1971 (P.L.6, No.2), known as the Tax Reform Code of 1971, in personal income tax, further providing for definitions and providing for physical health improvement tax credit."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2025/sb1319"
+
+[[actions]]
+action = "Referred to"
+body = "FINANCE"
+chamber = "senate"
+date = "2026-05-07"
+full_action = "Referred to FINANCE, May 7, 2026"
+pn = "1705"
+seq = 1
+
+[[printers_numbers]]
+pdf_url = "https://www.palegis.us/legislation/bills/text/PDF/2025/0/SB1319/PN1705"
+pn = "1705"
+seq = 1
+
+[[sponsors]]
+member_id = "picozzi"
+palegis_name = "PICOZZI"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "langerholc"
+palegis_name = "LANGERHOLC"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "santarsiero"
+palegis_name = "SANTARSIERO"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "flynn"
+palegis_name = "FLYNN"
+role = "co"
+seq = 3

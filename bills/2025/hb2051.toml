@@ -1,0 +1,56 @@
+bill_id = "hb2051"
+chamber = "house"
+cosponsorship_memo_title = "Program Integrity and Innovation"
+cosponsorship_memo_url = "https://www.palegis.us/house/co-sponsorship/memo?memoID=44310&document=HB2051"
+outcome = "pending"
+palegis_id = "20250HB2051"
+prime_sponsor = "grove"
+session_year = "2025"
+status = "Referred to JUDICIARY"
+title = "An Act amending Title 71 (State Government) of the Pennsylvania Consolidated Statutes, providing for liability for false claims, for adoption of congressional intent of the Federal False Claims Act, for damages, costs and civil penalties, for powers of Attorney General, for qui tam actions and for civil investigative demands."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2025/hb2051"
+
+[[actions]]
+action = "Referred to"
+body = "JUDICIARY"
+chamber = "house"
+date = "2025-11-19"
+full_action = "Referred to JUDICIARY, Nov. 19, 2025"
+pn = "2629"
+seq = 1
+
+[[printers_numbers]]
+pdf_url = "https://www.palegis.us/legislation/bills/text/PDF/2025/0/HB2051/PN2629"
+pn = "2629"
+seq = 1
+
+[[sponsors]]
+member_id = "grove"
+palegis_name = "GROVE"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "james"
+palegis_name = "JAMES"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "jones_mike"
+palegis_name = "M. JONES"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "gillen"
+palegis_name = "GILLEN"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "klunk"
+palegis_name = "KLUNK"
+role = "co"
+seq = 4

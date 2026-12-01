@@ -1,0 +1,107 @@
+bill_id = "sb990"
+chamber = "senate"
+cosponsorship_memo_title = "Vehicle Choice"
+cosponsorship_memo_url = "https://www.palegis.us/senate/co-sponsorship/memo?memoID=47090&document=SB990"
+outcome = "pending"
+palegis_id = "20250SB0990"
+prime_sponsor = "bartolotta"
+session_year = "2025"
+status = "Referred to STATE GOVERNMENT"
+title = "An Act amending Title 75 (Vehicles) of the Pennsylvania Consolidated Statutes, in powers of department and local authorities, providing for restrictions of motor vehicles based on power source prohibited."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2025/sb990"
+
+[[actions]]
+action = "Referred to"
+body = "TRANSPORTATION"
+chamber = "senate"
+date = "2025-09-04"
+full_action = "Referred to TRANSPORTATION, Sept. 4, 2025"
+pn = "1140"
+seq = 1
+
+[[actions]]
+action = "Reported as committed"
+body = "TRANSPORTATION"
+chamber = "senate"
+date = "2026-02-02"
+full_action = "Reported as committed, Feb. 2, 2026"
+pn = "1140"
+seq = 2
+
+[[actions]]
+action = "First consideration"
+chamber = "senate"
+date = "2026-02-02"
+full_action = "First consideration, Feb. 2, 2026"
+pn = "1140"
+seq = 3
+
+[[actions]]
+action = "Second consideration"
+chamber = "senate"
+date = "2026-02-04"
+full_action = "Second consideration, Feb. 4, 2026"
+pn = "1140"
+seq = 4
+
+[[actions]]
+action = "Third consideration and final passage"
+chamber = "senate"
+date = "2026-03-16"
+full_action = "Third consideration and final passage, March 16, 2026 (28-22)"
+pn = "1140"
+seq = 5
+tally = "28-22"
+
+[[actions]]
+action = "In the House"
+chamber = "house"
+date = "2026-03-18"
+full_action = "In the House"
+pn = "1140"
+seq = 6
+
+[[actions]]
+action = "Referred to"
+body = "STATE GOVERNMENT"
+chamber = "house"
+date = "2026-03-18"
+full_action = "Referred to STATE GOVERNMENT, March 18, 2026"
+pn = "1140"
+seq = 7
+
+[[printers_numbers]]
+pdf_url = "https://www.palegis.us/legislation/bills/text/PDF/2025/0/SB0990/PN1140"
+pn = "1140"
+seq = 1
+
+[[sponsors]]
+member_id = "bartolotta"
+palegis_name = "BARTOLOTTA"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "brown_rosemary"
+palegis_name = "BROWN"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "mastriano"
+palegis_name = "MASTRIANO"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "keefer"
+palegis_name = "KEEFER"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "hutchinson"
+palegis_name = "HUTCHINSON"
+role = "co"
+seq = 4

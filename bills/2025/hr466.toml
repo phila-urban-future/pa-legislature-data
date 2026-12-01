@@ -1,0 +1,80 @@
+bill_id = "hr466"
+chamber = "house"
+cosponsorship_memo_title = '"Sex Ed for All Month" in Pennsylvania'
+cosponsorship_memo_url = "https://www.palegis.us/house/co-sponsorship/memo?memoID=48217&document=HR466"
+outcome = "pending"
+palegis_id = "20250HR0466"
+prime_sponsor = "daley"
+session_year = "2025"
+status = "Referred to HEALTH"
+title = 'A Resolution recognizing the month of May 2026 as "Sex Ed for All Month" in Pennsylvania.'
+type = "House Resolution"
+url = "https://www.palegis.us/legislation/bills/2025/hr466"
+
+[[actions]]
+action = "Referred to"
+body = "HEALTH"
+chamber = "house"
+date = "2026-04-02"
+full_action = "Referred to HEALTH, April 2, 2026"
+pn = "3133"
+seq = 1
+
+[[printers_numbers]]
+pdf_url = "https://www.palegis.us/legislation/bills/text/PDF/2025/0/HR0466/PN3133"
+pn = "3133"
+seq = 1
+
+[[sponsors]]
+member_id = "daley"
+palegis_name = "DALEY"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "mayes"
+palegis_name = "MAYES"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "waxman"
+palegis_name = "WAXMAN"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "sanchez"
+palegis_name = "SANCHEZ"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "hill_evans"
+palegis_name = "HILL-EVANS"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "rivera"
+palegis_name = "RIVERA"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "harris_keith"
+palegis_name = "K. HARRIS"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "cepeda_freytiz"
+palegis_name = "CEPEDA-FREYTIZ"
+role = "co"
+seq = 7
+
+[[sponsors]]
+member_id = "parker"
+palegis_name = "PARKER"
+role = "co"
+seq = 8

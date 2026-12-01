@@ -1,0 +1,50 @@
+bill_id = "sb1458"
+chamber = "senate"
+cosponsorship_memo_title = "Simplifying Civics Assessments for Pennsylvania Schools"
+cosponsorship_memo_url = "https://www.palegis.us/senate/co-sponsorship/memo?memoID=49041&document=SB1458"
+outcome = "pending"
+palegis_id = "20250SB1458"
+prime_sponsor = "culver"
+session_year = "2025"
+status = "Referred to EDUCATION"
+title = "An Act amending the act of March 10, 1949 (P.L.30, No.14), known as the Public School Code of 1949, in high schools, further providing for assessment of civic knowledge."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2025/sb1458"
+
+[[actions]]
+action = "Referred to"
+body = "EDUCATION"
+chamber = "senate"
+date = "2026-09-24"
+full_action = "Referred to EDUCATION, Sept. 24, 2026"
+pn = "1946"
+seq = 1
+
+[[printers_numbers]]
+pdf_url = "https://www.palegis.us/legislation/bills/text/PDF/2025/0/SB1458/PN1946"
+pn = "1946"
+seq = 1
+
+[[sponsors]]
+member_id = "culver"
+palegis_name = "CULVER"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "argall"
+palegis_name = "ARGALL"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "picozzi"
+palegis_name = "PICOZZI"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "stefano"
+palegis_name = "STEFANO"
+role = "co"
+seq = 3

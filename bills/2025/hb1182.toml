@@ -1,0 +1,56 @@
+bill_id = "hb1182"
+chamber = "house"
+cosponsorship_memo_title = "Child Support for the Unborn"
+cosponsorship_memo_url = "https://www.palegis.us/house/co-sponsorship/memo?memoID=44257&document=HB1182"
+outcome = "pending"
+palegis_id = "20250HB1182"
+prime_sponsor = "grove"
+session_year = "2025"
+status = "Referred to CHILDREN AND YOUTH"
+title = "An Act amending Title 23 (Domestic Relations) of the Pennsylvania Consolidated Statutes, in support matters generally, providing for support of unborn child."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2025/hb1182"
+
+[[actions]]
+action = "Referred to"
+body = "CHILDREN AND YOUTH"
+chamber = "house"
+date = "2025-04-09"
+full_action = "Referred to CHILDREN AND YOUTH, April 9, 2025"
+pn = "1323"
+seq = 1
+
+[[printers_numbers]]
+pdf_url = "https://www.palegis.us/legislation/bills/text/PDF/2025/0/HB1182/PN1323"
+pn = "1323"
+seq = 1
+
+[[sponsors]]
+member_id = "grove"
+palegis_name = "GROVE"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "kauffman"
+palegis_name = "KAUFFMAN"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "mackenzie"
+palegis_name = "M. MACKENZIE"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "gillen"
+palegis_name = "GILLEN"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "leadbeter"
+palegis_name = "LEADBETER"
+role = "co"
+seq = 4

@@ -1,0 +1,43 @@
+bill_id = "sr249"
+chamber = "senate"
+outcome = "passed"
+palegis_id = "20250SR0249"
+prime_sponsor = "muth"
+session_year = "2025"
+status = "(Remarks see Senate Journal Page 95)"
+title = "A Resolution honoring the life and extending condolences to the family of Corporal Timothy J. O'Connor, Jr."
+type = "Senate Resolution"
+url = "https://www.palegis.us/legislation/bills/2025/sr249"
+
+[[actions]]
+action = "Introduced and adopted"
+chamber = "senate"
+date = "2026-03-16"
+full_action = "Introduced and adopted, March 16, 2026"
+pn = "1504"
+seq = 1
+
+[[actions]]
+action = "(Remarks see Senate Journal Page"
+chamber = "senate"
+date = "2026-09-16"
+full_action = "(Remarks see Senate Journal Page 95), March 16, 2026"
+pn = "1504"
+seq = 2
+
+[[printers_numbers]]
+pdf_url = "https://www.palegis.us/legislation/bills/text/PDF/2025/0/SR0249/PN1504"
+pn = "1504"
+seq = 1
+
+[[sponsors]]
+member_id = "muth"
+palegis_name = "MUTH"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "comitta"
+palegis_name = "COMITTA"
+role = "co"
+seq = 1

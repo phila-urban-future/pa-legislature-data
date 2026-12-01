@@ -1,0 +1,50 @@
+bill_id = "hb1845"
+chamber = "house"
+cosponsorship_memo_title = "Increasing Protections for Mothers During Medical Abortions Legislative Package"
+cosponsorship_memo_url = "https://www.palegis.us/house/co-sponsorship/memo?memoID=45958&document=HB1845"
+outcome = "pending"
+palegis_id = "20250HB1845"
+prime_sponsor = "brown_marla"
+session_year = "2025"
+status = "Referred to HEALTH"
+title = "An Act amending the act of May 1, 1984 (P.L.206, No.43), known as the Pennsylvania Safe Drinking Water Act, further providing for definitions and for public nuisances."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2025/hb1845"
+
+[[actions]]
+action = "Referred to"
+body = "HEALTH"
+chamber = "house"
+date = "2025-09-09"
+full_action = "Referred to HEALTH, Sept. 9, 2025"
+pn = "2281"
+seq = 1
+
+[[printers_numbers]]
+pdf_url = "https://www.palegis.us/legislation/bills/text/PDF/2025/0/HB1845/PN2281"
+pn = "2281"
+seq = 1
+
+[[sponsors]]
+member_id = "brown_marla"
+palegis_name = "M. BROWN"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "kauffman"
+palegis_name = "KAUFFMAN"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "bernstine"
+palegis_name = "BERNSTINE"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "gleim"
+palegis_name = "GLEIM"
+role = "co"
+seq = 3

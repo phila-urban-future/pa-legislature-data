@@ -1,0 +1,50 @@
+bill_id = "hb1818"
+chamber = "house"
+cosponsorship_memo_title = "Ensuring the Right to Constitutional Carry"
+cosponsorship_memo_url = "https://www.palegis.us/house/co-sponsorship/memo?memoID=47076&document=HB1818"
+outcome = "pending"
+palegis_id = "20250HB1818"
+prime_sponsor = "burns"
+session_year = "2025"
+status = "Referred to JUDICIARY"
+title = "A Joint Resolution proposing an amendment to the Constitution of the Commonwealth of Pennsylvania, providing for a constitutional right to carry."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2025/hb1818"
+
+[[actions]]
+action = "Referred to"
+body = "JUDICIARY"
+chamber = "house"
+date = "2025-08-22"
+full_action = "Referred to JUDICIARY, Aug. 22, 2025"
+pn = "2238"
+seq = 1
+
+[[printers_numbers]]
+pdf_url = "https://www.palegis.us/legislation/bills/text/PDF/2025/0/HB1818/PN2238"
+pn = "2238"
+seq = 1
+
+[[sponsors]]
+member_id = "burns"
+palegis_name = "BURNS"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "haddock"
+palegis_name = "HADDOCK"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "steele"
+palegis_name = "STEELE"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "gillen"
+palegis_name = "GILLEN"
+role = "co"
+seq = 3

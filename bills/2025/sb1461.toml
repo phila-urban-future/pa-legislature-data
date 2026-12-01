@@ -1,0 +1,44 @@
+bill_id = "sb1461"
+chamber = "senate"
+cosponsorship_memo_title = "Data Center Accountability and Community Protection Package"
+cosponsorship_memo_url = "https://www.palegis.us/senate/co-sponsorship/memo?memoID=48781&document=SB1461"
+outcome = "pending"
+palegis_id = "20250SB1461"
+prime_sponsor = "pennycuick"
+session_year = "2025"
+status = "Referred to LOCAL GOVERNMENT"
+title = "An Act amending the act of July 31, 1968 (P.L.805, No.247), known as the Pennsylvania Municipalities Planning Code, in general provisions, further providing for definitions; and, in zoning, providing for hyperscale data centers and public input."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2025/sb1461"
+
+[[actions]]
+action = "Referred to"
+body = "LOCAL GOVERNMENT"
+chamber = "senate"
+date = "2026-09-24"
+full_action = "Referred to LOCAL GOVERNMENT, Sept. 24, 2026"
+pn = "1955"
+seq = 1
+
+[[printers_numbers]]
+pdf_url = "https://www.palegis.us/legislation/bills/text/PDF/2025/0/SB1461/PN1955"
+pn = "1955"
+seq = 1
+
+[[sponsors]]
+member_id = "pennycuick"
+palegis_name = "PENNYCUICK"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "vogel"
+palegis_name = "VOGEL"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "culver"
+palegis_name = "CULVER"
+role = "co"
+seq = 2

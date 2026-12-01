@@ -1,0 +1,62 @@
+bill_id = "hr204"
+chamber = "house"
+outcome = "passed"
+palegis_id = "20250HR0204"
+prime_sponsor = "cepeda_freytiz"
+session_year = "2025"
+status = "(Remarks see House Journal Page 439-440)"
+title = 'A Resolution designating April 8, 2025, as "Dominican Remembrance Day" in Pennsylvania in honor of the victims who perished in the Jet Set Nightclub, located in Santo Domingo, Dominican Republic.'
+type = "House Resolution"
+url = "https://www.palegis.us/legislation/bills/2025/hr204"
+
+[[actions]]
+action = "Referred to"
+body = "TOURISM, RECREATION AND ECONOMIC DEVELOPMENT"
+chamber = "house"
+date = "2025-04-22"
+full_action = "Referred to TOURISM, RECREATION AND ECONOMIC DEVELOPMENT, April 22, 2025"
+pn = "1459"
+seq = 1
+
+[[actions]]
+action = "Reported as committed"
+body = "TOURISM, RECREATION AND ECONOMIC DEVELOPMENT"
+chamber = "house"
+date = "2025-04-23"
+full_action = "Reported as committed, April 23, 2025"
+pn = "1459"
+seq = 2
+
+[[actions]]
+action = "Adopted"
+chamber = "house"
+date = "2025-04-24"
+full_action = "Adopted, April 24, 2025 (203-0)"
+pn = "1459"
+seq = 3
+tally = "203-0"
+
+[[actions]]
+action = "(Remarks see House Journal Page"
+chamber = "house"
+date = "2026-04-09"
+full_action = "(Remarks see House Journal Page 439-440), April 24, 2025"
+pn = "1459"
+seq = 4
+
+[[printers_numbers]]
+pdf_url = "https://www.palegis.us/legislation/bills/text/PDF/2025/0/HR0204/PN1459"
+pn = "1459"
+seq = 1
+
+[[sponsors]]
+member_id = "cepeda_freytiz"
+palegis_name = "CEPEDA-FREYTIZ"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "khan"
+palegis_name = "KHAN"
+role = "co"
+seq = 1

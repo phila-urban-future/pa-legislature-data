@@ -1,0 +1,30 @@
+bill_id = "sr2"
+chamber = "senate"
+outcome = "passed"
+palegis_id = "20250SR0002"
+prime_sponsor = "pittman"
+session_year = "2025"
+status = "Introduced and adopted, Jan. 7, 2025 (46-2)"
+title = "A Resolution adopting Financial Operating Rules of the Senate."
+type = "Senate Resolution"
+url = "https://www.palegis.us/legislation/bills/2025/sr2"
+
+[[actions]]
+action = "Introduced and adopted"
+chamber = "senate"
+date = "2025-01-21"
+full_action = "Introduced and adopted, Jan. 7, 2025 (46-2)"
+pn = "0002"
+seq = 1
+tally = "46-2"
+
+[[printers_numbers]]
+pdf_url = "https://www.palegis.us/legislation/bills/text/PDF/2025/0/SR0002/PN0002"
+pn = "0002"
+seq = 1
+
+[[sponsors]]
+member_id = "pittman"
+palegis_name = "PITTMAN"
+role = "prime"
+seq = 0

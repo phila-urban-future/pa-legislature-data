@@ -1,0 +1,80 @@
+bill_id = "hr589"
+chamber = "house"
+outcome = "passed"
+palegis_id = "20250HR0589"
+prime_sponsor = "mcclinton"
+session_year = "2025"
+status = "(Remarks see House Journal Page )"
+title = "A Resolution celebrating the momentous and historic occasion of the United States Semiquincentennial."
+type = "House Resolution"
+url = "https://www.palegis.us/legislation/bills/2025/hr589"
+
+[[actions]]
+action = "Referred to"
+body = "TOURISM, RECREATION AND ECONOMIC DEVELOPMENT"
+chamber = "house"
+date = "2026-07-22"
+full_action = "Referred to TOURISM, RECREATION AND ECONOMIC DEVELOPMENT, July 22, 2026"
+pn = "3790"
+seq = 1
+
+[[actions]]
+action = "Reported as committed"
+body = "TOURISM, RECREATION AND ECONOMIC DEVELOPMENT"
+chamber = "house"
+date = "2026-09-08"
+full_action = "Reported as committed, Sept. 8, 2026"
+pn = "3790"
+seq = 2
+
+[[actions]]
+action = "Adopted"
+chamber = "house"
+date = "2026-09-09"
+full_action = "Adopted, Sept. 9, 2026 (203-0)"
+pn = "3790"
+seq = 3
+tally = "203-0"
+
+[[actions]]
+action = "(Remarks see House Journal Page"
+chamber = "house"
+date = "2026-09-09"
+full_action = "(Remarks see House Journal Page ), Sept. 9, 2026"
+pn = "3790"
+seq = 4
+
+[[printers_numbers]]
+pdf_url = "https://www.palegis.us/legislation/bills/text/PDF/2025/0/HR0589/PN3790"
+pn = "3790"
+seq = 1
+
+[[sponsors]]
+member_id = "mcclinton"
+palegis_name = "McCLINTON"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "bradford"
+palegis_name = "BRADFORD"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "topper"
+palegis_name = "TOPPER"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "shaffer"
+palegis_name = "SHAFFER"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "briggs"
+palegis_name = "BRIGGS"
+role = "co"
+seq = 4

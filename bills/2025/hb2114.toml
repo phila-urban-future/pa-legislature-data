@@ -1,0 +1,44 @@
+bill_id = "hb2114"
+chamber = "house"
+cosponsorship_memo_title = "Restricting the Use of Sticky Traps"
+cosponsorship_memo_url = "https://www.palegis.us/house/co-sponsorship/memo?memoID=46704&document=HB2114"
+outcome = "pending"
+palegis_id = "20250HB2114"
+prime_sponsor = "mako"
+session_year = "2025"
+status = "Referred to GAME AND FISHERIES"
+title = "An Act amending Title 18 (Crimes and Offenses) of the Pennsylvania Consolidated Statutes, in other offenses, providing for adhesive pest control devices; and imposing a penalty."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2025/hb2114"
+
+[[actions]]
+action = "Referred to"
+body = "GAME AND FISHERIES"
+chamber = "house"
+date = "2026-01-06"
+full_action = "Referred to GAME AND FISHERIES, Jan. 6, 2026"
+pn = "2735"
+seq = 1
+
+[[printers_numbers]]
+pdf_url = "https://www.palegis.us/legislation/bills/text/PDF/2025/0/HB2114/PN2735"
+pn = "2735"
+seq = 1
+
+[[sponsors]]
+member_id = "mako"
+palegis_name = "MAKO"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "freeman"
+palegis_name = "FREEMAN"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "warren"
+palegis_name = "WARREN"
+role = "co"
+seq = 2

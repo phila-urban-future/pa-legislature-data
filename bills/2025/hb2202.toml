@@ -1,0 +1,38 @@
+bill_id = "hb2202"
+chamber = "house"
+cosponsorship_memo_title = "Relief from Surging Utility Bills"
+cosponsorship_memo_url = "https://www.palegis.us/house/co-sponsorship/memo?memoID=47606&document=HB2202"
+outcome = "pending"
+palegis_id = "20250HB2202"
+prime_sponsor = "hogan"
+session_year = "2025"
+status = "Referred to FINANCE"
+title = "An Act amending the act of June 27, 2006 (1st Sp.Sess., P.L.1873, No.1), known as the Taxpayer Relief Act, in senior citizens property tax and rent rebate assistance, further providing for definitions and for proof of claim."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2025/hb2202"
+
+[[actions]]
+action = "Referred to"
+body = "FINANCE"
+chamber = "house"
+date = "2026-02-09"
+full_action = "Referred to FINANCE, Feb. 9, 2026"
+pn = "2895"
+seq = 1
+
+[[printers_numbers]]
+pdf_url = "https://www.palegis.us/legislation/bills/text/PDF/2025/0/HB2202/PN2895"
+pn = "2895"
+seq = 1
+
+[[sponsors]]
+member_id = "hogan"
+palegis_name = "HOGAN"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "watro"
+palegis_name = "WATRO"
+role = "co"
+seq = 1

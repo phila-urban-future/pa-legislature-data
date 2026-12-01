@@ -1,0 +1,79 @@
+bill_id = "hb1836"
+chamber = "house"
+outcome = "pending"
+palegis_id = "20250HB1836"
+prime_sponsor = "freeman"
+session_year = "2025"
+status = "Laid on the table"
+title = "An Act amending Title 73 (Townships) of the Pennsylvania Consolidated Statutes, consolidating the First Class Township Code; and making a repeal."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2025/hb1836"
+
+[[actions]]
+action = "Referred to"
+body = "LOCAL GOVERNMENT"
+chamber = "house"
+date = "2025-09-04"
+full_action = "Referred to LOCAL GOVERNMENT, Sept. 4, 2025"
+pn = "2259"
+seq = 1
+
+[[actions]]
+action = "Reported as committed"
+body = "LOCAL GOVERNMENT"
+chamber = "house"
+date = "2025-11-19"
+full_action = "Reported as committed, Nov. 19, 2025"
+pn = "2259"
+seq = 2
+
+[[actions]]
+action = "First consideration"
+chamber = "house"
+date = "2025-11-19"
+full_action = "First consideration, Nov. 19, 2025"
+pn = "2259"
+seq = 3
+
+[[actions]]
+action = "Laid on the table"
+chamber = "house"
+date = "2025-11-19"
+full_action = "Laid on the table, Nov. 19, 2025"
+pn = "2259"
+seq = 4
+
+[[printers_numbers]]
+pdf_url = "https://www.palegis.us/legislation/bills/text/PDF/2025/0/HB1836/PN2259"
+pn = "2259"
+seq = 1
+
+[[sponsors]]
+member_id = "freeman"
+palegis_name = "FREEMAN"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "sappey"
+palegis_name = "SAPPEY"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "smith_wade_el"
+palegis_name = "SMITH-WADE-EL"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "james"
+palegis_name = "JAMES"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "miller_brett"
+palegis_name = "B. MILLER"
+role = "co"
+seq = 4

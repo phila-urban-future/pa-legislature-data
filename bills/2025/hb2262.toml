@@ -1,0 +1,56 @@
+bill_id = "hb2262"
+chamber = "house"
+cosponsorship_memo_title = "Making It Easier to Get on the Ballot"
+cosponsorship_memo_url = "https://www.palegis.us/house/co-sponsorship/memo?memoID=48112&document=HB2262"
+outcome = "pending"
+palegis_id = "20250HB2262"
+prime_sponsor = "waxman"
+session_year = "2025"
+status = "Referred to STATE GOVERNMENT"
+title = "An Act amending the act of June 3, 1937 (P.L.1333, No.320), known as the Pennsylvania Election Code, in dates of elections and primaries and special elections, further providing for special elections for United States Senator and nominations and for nominations for special election for Representative in Congress, Senator and Representative in the General Assembly and member of council or legislative body of cities, boroughs, towns and townships; and, in nominations of candidates, further providing for number of signers required for nomination petitions of candidates at primaries, for nominations by minor political parties, for place and time of filing nomination petitions and filing fees and for nominations by political bodies, repealing provisions relating to filing fee and further providing for examination of nomination petitions, certificates and papers and return of rejected nomination petitions, certificates and papers and for vacancy in party nomination by failure to pay filing fee or for failure to file loyalty oath."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2025/hb2262"
+
+[[actions]]
+action = "Referred to"
+body = "STATE GOVERNMENT"
+chamber = "house"
+date = "2026-03-05"
+full_action = "Referred to STATE GOVERNMENT, March 5, 2026"
+pn = "2960"
+seq = 1
+
+[[printers_numbers]]
+pdf_url = "https://www.palegis.us/legislation/bills/text/PDF/2025/0/HB2262/PN2960"
+pn = "2960"
+seq = 1
+
+[[sponsors]]
+member_id = "waxman"
+palegis_name = "WAXMAN"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "donahue"
+palegis_name = "DONAHUE"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "pielli"
+palegis_name = "PIELLI"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "rivera"
+palegis_name = "RIVERA"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "ciresi"
+palegis_name = "CIRESI"
+role = "co"
+seq = 4

@@ -1,0 +1,50 @@
+bill_id = "hb521"
+chamber = "house"
+cosponsorship_memo_title = "Alimony Pendente Lite Reform &#8211; (former House Bill 1524)"
+cosponsorship_memo_url = "https://www.palegis.us/house/co-sponsorship/memo?memoID=44433&document=HB521"
+outcome = "pending"
+palegis_id = "20250HB0521"
+prime_sponsor = "delozier"
+session_year = "2025"
+status = "Referred to JUDICIARY"
+title = "An Act amending Title 23 (Domestic Relations) of the Pennsylvania Consolidated Statutes, in alimony and support, further providing for alimony pendente lite, counsel fees and expenses."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2025/hb521"
+
+[[actions]]
+action = "Referred to"
+body = "JUDICIARY"
+chamber = "house"
+date = "2026-05-12"
+full_action = "Referred to JUDICIARY, Feb. 5, 2025"
+pn = "0514"
+seq = 1
+
+[[printers_numbers]]
+pdf_url = "https://www.palegis.us/legislation/bills/text/PDF/2025/0/HB0521/PN0514"
+pn = "0514"
+seq = 1
+
+[[sponsors]]
+member_id = "delozier"
+palegis_name = "DELOZIER"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "james"
+palegis_name = "JAMES"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "lawrence"
+palegis_name = "LAWRENCE"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "schlegel"
+palegis_name = "SCHLEGEL"
+role = "co"
+seq = 3

@@ -1,0 +1,44 @@
+bill_id = "hb2686"
+chamber = "house"
+cosponsorship_memo_title = "Removing the Corbett-Era Gas Tax"
+cosponsorship_memo_url = "https://www.palegis.us/house/co-sponsorship/memo?memoID=48777&document=HB2686"
+outcome = "pending"
+palegis_id = "20250HB2686"
+prime_sponsor = "burns"
+session_year = "2025"
+status = "Referred to FINANCE"
+title = "An Act amending Title 75 (Vehicles) of the Pennsylvania Consolidated Statutes, in liquid fuels and fuels tax, further providing for definitions."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2025/hb2686"
+
+[[actions]]
+action = "Referred to"
+body = "FINANCE"
+chamber = "house"
+date = "2026-07-01"
+full_action = "Referred to FINANCE, July 1, 2026"
+pn = "3744"
+seq = 1
+
+[[printers_numbers]]
+pdf_url = "https://www.palegis.us/legislation/bills/text/PDF/2025/0/HB2686/PN3744"
+pn = "3744"
+seq = 1
+
+[[sponsors]]
+member_id = "burns"
+palegis_name = "BURNS"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "probst"
+palegis_name = "PROBST"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "gillen"
+palegis_name = "GILLEN"
+role = "co"
+seq = 2

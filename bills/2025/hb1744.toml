@@ -1,0 +1,56 @@
+bill_id = "hb1744"
+chamber = "house"
+cosponsorship_memo_title = "Parole Consideration for Second Degree Murder"
+cosponsorship_memo_url = "https://www.palegis.us/house/co-sponsorship/memo?memoID=47004&document=HB1744"
+outcome = "pending"
+palegis_id = "20250HB1744"
+prime_sponsor = "conklin"
+session_year = "2025"
+status = "Referred to JUDICIARY"
+title = "An Act amending Title 18 (Crimes and Offenses) of the Pennsylvania Consolidated Statutes, in authorized disposition of offenders, further providing for sentence for murder, murder of unborn child and murder of law enforcement officer."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2025/hb1744"
+
+[[actions]]
+action = "Referred to"
+body = "JUDICIARY"
+chamber = "house"
+date = "2025-07-17"
+full_action = "Referred to JUDICIARY, July 17, 2025"
+pn = "2150"
+seq = 1
+
+[[printers_numbers]]
+pdf_url = "https://www.palegis.us/legislation/bills/text/PDF/2025/0/HB1744/PN2150"
+pn = "2150"
+seq = 1
+
+[[sponsors]]
+member_id = "conklin"
+palegis_name = "CONKLIN"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "sanchez"
+palegis_name = "SANCHEZ"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "guzman"
+palegis_name = "GUZMAN"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "williams_dan"
+palegis_name = "D. WILLIAMS"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "green"
+palegis_name = "GREEN"
+role = "co"
+seq = 4

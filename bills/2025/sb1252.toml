@@ -1,0 +1,50 @@
+bill_id = "sb1252"
+chamber = "senate"
+cosponsorship_memo_title = "Increasing County Court Automation Fees"
+cosponsorship_memo_url = "https://www.palegis.us/senate/co-sponsorship/memo?memoID=48195&document=SB1252"
+outcome = "pending"
+palegis_id = "20250SB1252"
+prime_sponsor = "kane"
+session_year = "2025"
+status = "Referred to JUDICIARY"
+title = "An Act amending the act of November 26, 1982 (P.L.744, No.203), referred to as the Prothonotary Fee Law, further providing for automation fee for prothonotary's office."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2025/sb1252"
+
+[[actions]]
+action = "Referred to"
+body = "JUDICIARY"
+chamber = "senate"
+date = "2026-03-30"
+full_action = "Referred to JUDICIARY, March 30, 2026"
+pn = "1551"
+seq = 1
+
+[[printers_numbers]]
+pdf_url = "https://www.palegis.us/legislation/bills/text/PDF/2025/0/SB1252/PN1551"
+pn = "1551"
+seq = 1
+
+[[sponsors]]
+member_id = "kane"
+palegis_name = "KANE"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "kearney"
+palegis_name = "KEARNEY"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "vogel"
+palegis_name = "VOGEL"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "costa"
+palegis_name = "COSTA"
+role = "co"
+seq = 3

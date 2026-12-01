@@ -1,0 +1,38 @@
+bill_id = "sb964"
+chamber = "senate"
+cosponsorship_memo_title = "Foreign Law Protection Act"
+cosponsorship_memo_url = "https://www.palegis.us/senate/co-sponsorship/memo?memoID=45975&document=SB964"
+outcome = "pending"
+palegis_id = "20250SB0964"
+prime_sponsor = "mastriano"
+session_year = "2025"
+status = "Referred to JUDICIARY"
+title = "An Act amending Title 42 (Judiciary and Judicial Procedure) of the Pennsylvania Consolidated Statutes, providing for application of international law."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2025/sb964"
+
+[[actions]]
+action = "Referred to"
+body = "JUDICIARY"
+chamber = "senate"
+date = "2025-08-13"
+full_action = "Referred to JUDICIARY, Aug. 13, 2025"
+pn = "1103"
+seq = 1
+
+[[printers_numbers]]
+pdf_url = "https://www.palegis.us/legislation/bills/text/PDF/2025/0/SB0964/PN1103"
+pn = "1103"
+seq = 1
+
+[[sponsors]]
+member_id = "mastriano"
+palegis_name = "MASTRIANO"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "hutchinson"
+palegis_name = "HUTCHINSON"
+role = "co"
+seq = 1

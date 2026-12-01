@@ -1,0 +1,50 @@
+bill_id = "sb1038"
+chamber = "senate"
+cosponsorship_memo_title = "No Child Left Alone Act &#8211; Parental Rights"
+cosponsorship_memo_url = "https://www.palegis.us/senate/co-sponsorship/memo?memoID=46313&document=SB1038"
+outcome = "pending"
+palegis_id = "20250SB1038"
+prime_sponsor = "mastriano"
+session_year = "2025"
+status = "Referred to HEALTH AND HUMAN SERVICES"
+title = "An Act providing for parental presence during medical and dental examinations of minors; protecting the rights of parents; and imposing duties on health care providers and health care facilities."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2025/sb1038"
+
+[[actions]]
+action = "Referred to"
+body = "HEALTH AND HUMAN SERVICES"
+chamber = "senate"
+date = "2025-10-07"
+full_action = "Referred to HEALTH AND HUMAN SERVICES, Oct. 7, 2025"
+pn = "1219"
+seq = 1
+
+[[printers_numbers]]
+pdf_url = "https://www.palegis.us/legislation/bills/text/PDF/2025/0/SB1038/PN1219"
+pn = "1219"
+seq = 1
+
+[[sponsors]]
+member_id = "mastriano"
+palegis_name = "MASTRIANO"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "stefano"
+palegis_name = "STEFANO"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "keefer"
+palegis_name = "KEEFER"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "baker"
+palegis_name = "BAKER"
+role = "co"
+seq = 3

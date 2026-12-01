@@ -1,0 +1,44 @@
+bill_id = "hb2170"
+chamber = "house"
+cosponsorship_memo_title = "Employer Blood Drive Tax Incentive"
+cosponsorship_memo_url = "https://www.palegis.us/house/co-sponsorship/memo?memoID=44953&document=HB2170"
+outcome = "pending"
+palegis_id = "20250HB2170"
+prime_sponsor = "flood"
+session_year = "2025"
+status = "Referred to FINANCE"
+title = "An Act amending the act of March 4, 1971 (P.L.6, No.2), known as the Tax Reform Code of 1971, in tax credit and tax benefit administration, further providing for definitions; and establishing the employer blood donation tax credit."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2025/hb2170"
+
+[[actions]]
+action = "Referred to"
+body = "FINANCE"
+chamber = "house"
+date = "2026-01-29"
+full_action = "Referred to FINANCE, Jan. 29, 2026"
+pn = "2823"
+seq = 1
+
+[[printers_numbers]]
+pdf_url = "https://www.palegis.us/legislation/bills/text/PDF/2025/0/HB2170/PN2823"
+pn = "2823"
+seq = 1
+
+[[sponsors]]
+member_id = "flood"
+palegis_name = "FLOOD"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "gillen"
+palegis_name = "GILLEN"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "mackenzie"
+palegis_name = "M. MACKENZIE"
+role = "co"
+seq = 2

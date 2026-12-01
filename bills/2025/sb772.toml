@@ -1,0 +1,50 @@
+bill_id = "sb772"
+chamber = "senate"
+cosponsorship_memo_title = "Alleviating the Burden of Ever-Increasing Turnpike Tolls"
+cosponsorship_memo_url = "https://www.palegis.us/senate/co-sponsorship/memo?memoID=45166&document=SB772"
+outcome = "pending"
+palegis_id = "20250SB0772"
+prime_sponsor = "santarsiero"
+session_year = "2025"
+status = "Referred to FINANCE"
+title = "An Act amending the act of March 4, 1971 (P.L.6, No.2), known as the Tax Reform Code of 1971, providing for commuter and commerce toll tax credit."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2025/sb772"
+
+[[actions]]
+action = "Referred to"
+body = "FINANCE"
+chamber = "senate"
+date = "2025-05-22"
+full_action = "Referred to FINANCE, May 22, 2025"
+pn = "0826"
+seq = 1
+
+[[printers_numbers]]
+pdf_url = "https://www.palegis.us/legislation/bills/text/PDF/2025/0/SB0772/PN0826"
+pn = "0826"
+seq = 1
+
+[[sponsors]]
+member_id = "santarsiero"
+palegis_name = "SANTARSIERO"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "collett"
+palegis_name = "COLLETT"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "costa"
+palegis_name = "COSTA"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "muth"
+palegis_name = "MUTH"
+role = "co"
+seq = 3

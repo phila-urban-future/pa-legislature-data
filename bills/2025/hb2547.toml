@@ -1,0 +1,56 @@
+bill_id = "hb2547"
+chamber = "house"
+cosponsorship_memo_title = "Adding Linear Generators to AEPS"
+cosponsorship_memo_url = "https://www.palegis.us/house/co-sponsorship/memo?memoID=48742&document=HB2547"
+outcome = "pending"
+palegis_id = "20250HB2547"
+prime_sponsor = "venkat"
+session_year = "2025"
+status = "Referred to ENERGY"
+title = "An Act amending the act of November 30, 2004 (P.L.1672, No.213), known as the Alternative Energy Portfolio Standards Act, further providing for definitions."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2025/hb2547"
+
+[[actions]]
+action = "Referred to"
+body = "ENERGY"
+chamber = "house"
+date = "2026-05-28"
+full_action = "Referred to ENERGY, May 28, 2026"
+pn = "3455"
+seq = 1
+
+[[printers_numbers]]
+pdf_url = "https://www.palegis.us/legislation/bills/text/PDF/2025/0/HB2547/PN3455"
+pn = "3455"
+seq = 1
+
+[[sponsors]]
+member_id = "venkat"
+palegis_name = "VENKAT"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "guzman"
+palegis_name = "GUZMAN"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "rivera"
+palegis_name = "RIVERA"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "curry"
+palegis_name = "CURRY"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "inglis"
+palegis_name = "INGLIS"
+role = "co"
+seq = 4

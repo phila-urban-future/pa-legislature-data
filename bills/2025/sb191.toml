@@ -1,0 +1,44 @@
+bill_id = "sb191"
+chamber = "senate"
+cosponsorship_memo_title = "Job Creating Tax Credits"
+cosponsorship_memo_url = "https://www.palegis.us/senate/co-sponsorship/memo?memoID=43324&document=SB191"
+outcome = "pending"
+palegis_id = "20250SB0191"
+prime_sponsor = "street"
+session_year = "2025"
+status = "Referred to FINANCE"
+title = "An Act amending the act of March 4, 1971 (P.L.6, No.2), known as the Tax Reform Code of 1971, in tax credit and tax benefit administration, further providing for definitions; in research and development tax credit, further providing for limitation on credits; and providing for Angel Investment Tax Credit."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2025/sb191"
+
+[[actions]]
+action = "Referred to"
+body = "FINANCE"
+chamber = "senate"
+date = "2025-01-29"
+full_action = "Referred to FINANCE, Jan. 29, 2025"
+pn = "0141"
+seq = 1
+
+[[printers_numbers]]
+pdf_url = "https://www.palegis.us/legislation/bills/text/PDF/2025/0/SB0191/PN0141"
+pn = "0141"
+seq = 1
+
+[[sponsors]]
+member_id = "street"
+palegis_name = "STREET"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "costa"
+palegis_name = "COSTA"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "kane"
+palegis_name = "KANE"
+role = "co"
+seq = 2

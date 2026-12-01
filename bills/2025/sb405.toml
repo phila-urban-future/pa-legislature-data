@@ -1,0 +1,56 @@
+bill_id = "sb405"
+chamber = "senate"
+cosponsorship_memo_title = "Vaccines in Food"
+cosponsorship_memo_url = "https://www.palegis.us/senate/co-sponsorship/memo?memoID=44465&document=SB405"
+outcome = "pending"
+palegis_id = "20250SB0405"
+prime_sponsor = "bartolotta"
+session_year = "2025"
+status = "Referred to HEALTH AND HUMAN SERVICES"
+title = "An Act amending the act of April 14, 1972 (P.L.233, No.64), known as The Controlled Substance, Drug, Device and Cosmetic Act, further providing for definitions."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2025/sb405"
+
+[[actions]]
+action = "Referred to"
+body = "HEALTH AND HUMAN SERVICES"
+chamber = "senate"
+date = "2025-03-17"
+full_action = "Referred to HEALTH AND HUMAN SERVICES, March 17, 2025"
+pn = "0396"
+seq = 1
+
+[[printers_numbers]]
+pdf_url = "https://www.palegis.us/legislation/bills/text/PDF/2025/0/SB0405/PN0396"
+pn = "0396"
+seq = 1
+
+[[sponsors]]
+member_id = "bartolotta"
+palegis_name = "BARTOLOTTA"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "mastriano"
+palegis_name = "MASTRIANO"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "stefano"
+palegis_name = "STEFANO"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "dush"
+palegis_name = "DUSH"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "keefer"
+palegis_name = "KEEFER"
+role = "co"
+seq = 4

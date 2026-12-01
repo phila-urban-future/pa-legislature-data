@@ -1,0 +1,111 @@
+bill_id = "hb2534"
+chamber = "house"
+cosponsorship_memo_title = "AI Transparency"
+cosponsorship_memo_url = "https://www.palegis.us/house/co-sponsorship/memo?memoID=47589&document=HB2534"
+outcome = "pending"
+palegis_id = "20250HB2534"
+prime_sponsor = "ortitay"
+session_year = "2025"
+status = "Laid on the table"
+title = "An Act providing for artificial intelligence transparency, for duties of covered providers of generative artificial intelligence systems and for large online platforms and generative artificial intelligence system hosting platforms; and imposing a penalty."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2025/hb2534"
+
+[[actions]]
+action = "Referred to"
+body = "COMMUNICATIONS AND TECHNOLOGY"
+chamber = "house"
+date = "2026-05-26"
+full_action = "Referred to COMMUNICATIONS AND TECHNOLOGY, May 26, 2026"
+pn = "3431"
+seq = 1
+
+[[actions]]
+action = "Reported as amended"
+body = "COMMUNICATIONS AND TECHNOLOGY"
+chamber = "house"
+date = "2026-09-30"
+full_action = "Reported as amended, Sept. 30, 2026"
+pn = "3968"
+seq = 2
+
+[[actions]]
+action = "First consideration"
+chamber = "house"
+date = "2026-09-30"
+full_action = "First consideration, Sept. 30, 2026"
+pn = "3968"
+seq = 3
+
+[[actions]]
+action = "Laid on the table"
+chamber = "house"
+date = "2026-09-30"
+full_action = "Laid on the table, Sept. 30, 2026"
+pn = "3968"
+seq = 4
+
+[[amendments]]
+amends_pn = "3431"
+chamber = "house"
+date = "2026-09-30"
+number = "A04342"
+url = "https://www.palegis.us/legislation/amendments/text/2025/0/A04342"
+
+[[printers_numbers]]
+pdf_url = "https://www.palegis.us/legislation/bills/text/PDF/2025/0/HB2534/PN3968"
+pn = "3968"
+seq = 1
+
+[[printers_numbers]]
+pdf_url = "https://www.palegis.us/legislation/bills/text/PDF/2025/0/HB2534/PN3431"
+pn = "3431"
+seq = 2
+
+[[sponsors]]
+member_id = "ortitay"
+palegis_name = "ORTITAY"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "ciresi"
+palegis_name = "CIRESI"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "venkat"
+palegis_name = "VENKAT"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "pickett"
+palegis_name = "PICKETT"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "powell"
+palegis_name = "POWELL"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "rivera"
+palegis_name = "RIVERA"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "howard"
+palegis_name = "HOWARD"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "sanchez"
+palegis_name = "SANCHEZ"
+role = "co"
+seq = 7

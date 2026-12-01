@@ -1,0 +1,50 @@
+bill_id = "hb1673"
+chamber = "house"
+cosponsorship_memo_title = "Prohibiting Law Enforcement from Using Crowd Control Agents"
+cosponsorship_memo_url = "https://www.palegis.us/house/co-sponsorship/memo?memoID=46892&document=HB1673"
+outcome = "pending"
+palegis_id = "20250HB1673"
+prime_sponsor = "rabb"
+session_year = "2025"
+status = "Referred to JUDICIARY"
+title = "An Act amending Title 44 (Law and Justice) of the Pennsylvania Consolidated Statutes, providing for prohibition on law enforcement use of chemical weapons."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2025/hb1673"
+
+[[actions]]
+action = "Referred to"
+body = "JUDICIARY"
+chamber = "house"
+date = "2025-06-30"
+full_action = "Referred to JUDICIARY, June 30, 2025"
+pn = "2046"
+seq = 1
+
+[[printers_numbers]]
+pdf_url = "https://www.palegis.us/legislation/bills/text/PDF/2025/0/HB1673/PN2046"
+pn = "2046"
+seq = 1
+
+[[sponsors]]
+member_id = "rabb"
+palegis_name = "RABB"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "webster"
+palegis_name = "WEBSTER"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "fiedler"
+palegis_name = "FIEDLER"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "green"
+palegis_name = "GREEN"
+role = "co"
+seq = 3

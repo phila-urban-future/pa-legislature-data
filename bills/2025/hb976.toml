@@ -1,0 +1,44 @@
+bill_id = "hb976"
+chamber = "house"
+cosponsorship_memo_title = "Equity in Education"
+cosponsorship_memo_url = "https://www.palegis.us/house/co-sponsorship/memo?memoID=45633&document=HB976"
+outcome = "pending"
+palegis_id = "20250HB0976"
+prime_sponsor = "gaydos"
+session_year = "2025"
+status = "Referred to EDUCATION"
+title = "An Act amending the act of March 10, 1949 (P.L.30, No.14), known as the Public School Code of 1949, in pupils and attendance, further providing for exceptional children and education and training."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2025/hb976"
+
+[[actions]]
+action = "Referred to"
+body = "EDUCATION"
+chamber = "house"
+date = "2025-03-19"
+full_action = "Referred to EDUCATION, March 19, 2025"
+pn = "1059"
+seq = 1
+
+[[printers_numbers]]
+pdf_url = "https://www.palegis.us/legislation/bills/text/PDF/2025/0/HB0976/PN1059"
+pn = "1059"
+seq = 1
+
+[[sponsors]]
+member_id = "gaydos"
+palegis_name = "GAYDOS"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "ortitay"
+palegis_name = "ORTITAY"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "rivera"
+palegis_name = "RIVERA"
+role = "co"
+seq = 2

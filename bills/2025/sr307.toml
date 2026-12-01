@@ -1,0 +1,57 @@
+bill_id = "sr307"
+chamber = "senate"
+outcome = "passed"
+palegis_id = "20250SR0307"
+prime_sponsor = "yaw"
+session_year = "2025"
+status = "Transmitted as directed"
+title = "A Resolution recognizing The United States Army Field Band for its participation in the ceremonial meeting of the Pennsylvania Senate that will convene on May 5, 2026, at the National Constitution Center in Philadelphia as part of the United States Semiquincentennial."
+type = "Senate Resolution"
+url = "https://www.palegis.us/legislation/bills/2025/sr307"
+
+[[actions]]
+action = "Introduced and adopted"
+chamber = "senate"
+date = "2026-05-04"
+full_action = "Introduced and adopted, May 4, 2026"
+pn = "1686"
+seq = 1
+
+[[actions]]
+action = "(Remarks see Senate Journal Page"
+chamber = "senate"
+date = "2026-07-01"
+full_action = "(Remarks see Senate Journal Page 248), May 5, 2026"
+pn = "1686"
+seq = 2
+
+[[actions]]
+action = "Transmitted as directed"
+chamber = "senate"
+date = "2026-05-14"
+full_action = "Transmitted as directed, May 14, 2026"
+pn = "1686"
+seq = 3
+
+[[printers_numbers]]
+pdf_url = "https://www.palegis.us/legislation/bills/text/PDF/2025/0/SR0307/PN1686"
+pn = "1686"
+seq = 1
+
+[[sponsors]]
+member_id = "yaw"
+palegis_name = "YAW"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "mastriano"
+palegis_name = "MASTRIANO"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "pennycuick"
+palegis_name = "PENNYCUICK"
+role = "co"
+seq = 2

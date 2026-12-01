@@ -1,0 +1,68 @@
+bill_id = "sb1280"
+chamber = "senate"
+cosponsorship_memo_title = "The S.H.I.P. Act"
+cosponsorship_memo_url = "https://www.palegis.us/senate/co-sponsorship/memo?memoID=47555&document=SB1280"
+outcome = "pending"
+palegis_id = "20250SB1280"
+prime_sponsor = "boscola"
+session_year = "2025"
+status = "Referred to EDUCATION"
+title = "An Act directing the Department of Education to establish a career and technical education program of study in shipbuilding and maritime trades; providing for grants and coordination with apprenticeship programs; and imposing powers and duties on the Department of Education."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2025/sb1280"
+
+[[actions]]
+action = "Referred to"
+body = "EDUCATION"
+chamber = "senate"
+date = "2026-04-14"
+full_action = "Referred to EDUCATION, April 14, 2026"
+pn = "1590"
+seq = 1
+
+[[printers_numbers]]
+pdf_url = "https://www.palegis.us/legislation/bills/text/PDF/2025/0/SB1280/PN1590"
+pn = "1590"
+seq = 1
+
+[[sponsors]]
+member_id = "boscola"
+palegis_name = "BOSCOLA"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "tartaglione"
+palegis_name = "TARTAGLIONE"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "kearney"
+palegis_name = "KEARNEY"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "pennycuick"
+palegis_name = "PENNYCUICK"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "vogel"
+palegis_name = "VOGEL"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "street"
+palegis_name = "STREET"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "kane"
+palegis_name = "KANE"
+role = "co"
+seq = 6

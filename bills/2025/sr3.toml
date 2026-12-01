@@ -1,0 +1,30 @@
+bill_id = "sr3"
+chamber = "senate"
+outcome = "passed"
+palegis_id = "20250SR0003"
+prime_sponsor = "pittman"
+session_year = "2025"
+status = "Introduced and adopted, Jan. 7, 2025 (46-2)"
+title = "A Resolution adopting the Rules of the Senate for the 209th and 210th Regular Session."
+type = "Senate Resolution"
+url = "https://www.palegis.us/legislation/bills/2025/sr3"
+
+[[actions]]
+action = "Introduced and adopted"
+chamber = "senate"
+date = "2025-01-21"
+full_action = "Introduced and adopted, Jan. 7, 2025 (46-2)"
+pn = "0003"
+seq = 1
+tally = "46-2"
+
+[[printers_numbers]]
+pdf_url = "https://www.palegis.us/legislation/bills/text/PDF/2025/0/SR0003/PN0003"
+pn = "0003"
+seq = 1
+
+[[sponsors]]
+member_id = "pittman"
+palegis_name = "PITTMAN"
+role = "prime"
+seq = 0

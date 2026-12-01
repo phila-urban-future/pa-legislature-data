@@ -1,0 +1,50 @@
+bill_id = "sb982"
+chamber = "senate"
+cosponsorship_memo_title = "Jonny's Law - Anti-Bullying Legislation"
+cosponsorship_memo_url = "https://www.palegis.us/senate/co-sponsorship/memo?memoID=47287&document=SB982"
+outcome = "pending"
+palegis_id = "20250SB0982"
+prime_sponsor = "mastriano"
+session_year = "2025"
+status = "Referred to EDUCATION"
+title = "An Act amending Title 24 (Education) of the Pennsylvania Consolidated Statutes, providing for basic education and bullying and cyberbullying prevention and response."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2025/sb982"
+
+[[actions]]
+action = "Referred to"
+body = "EDUCATION"
+chamber = "senate"
+date = "2025-08-27"
+full_action = "Referred to EDUCATION, Aug. 27, 2025"
+pn = "1127"
+seq = 1
+
+[[printers_numbers]]
+pdf_url = "https://www.palegis.us/legislation/bills/text/PDF/2025/0/SB0982/PN1127"
+pn = "1127"
+seq = 1
+
+[[sponsors]]
+member_id = "mastriano"
+palegis_name = "MASTRIANO"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "fontana"
+palegis_name = "FONTANA"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "malone"
+palegis_name = "MALONE"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "vogel"
+palegis_name = "VOGEL"
+role = "co"
+seq = 3

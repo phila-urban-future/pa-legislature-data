@@ -1,0 +1,56 @@
+bill_id = "sr313"
+chamber = "senate"
+cosponsorship_memo_title = 'Recognizing May 9, 2026, as "National Train Day" in Pennsylvania'
+cosponsorship_memo_url = "https://www.palegis.us/senate/co-sponsorship/memo?memoID=48561&document=SR313"
+outcome = "pending"
+palegis_id = "20250SR0313"
+prime_sponsor = "street"
+session_year = "2025"
+status = "Referred to RULES AND EXECUTIVE NOMINATIONS"
+title = 'A Resolution recognizing May 9, 2026, as "National Train Day" in Pennsylvania.'
+type = "Senate Resolution"
+url = "https://www.palegis.us/legislation/bills/2025/sr313"
+
+[[actions]]
+action = "Referred to"
+body = "RULES AND EXECUTIVE NOMINATIONS"
+chamber = "senate"
+date = "2026-05-07"
+full_action = "Referred to RULES AND EXECUTIVE NOMINATIONS, May 7, 2026"
+pn = "1711"
+seq = 1
+
+[[printers_numbers]]
+pdf_url = "https://www.palegis.us/legislation/bills/text/PDF/2025/0/SR0313/PN1711"
+pn = "1711"
+seq = 1
+
+[[sponsors]]
+member_id = "street"
+palegis_name = "STREET"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "kearney"
+palegis_name = "KEARNEY"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "haywood"
+palegis_name = "HAYWOOD"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "costa"
+palegis_name = "COSTA"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "cappelletti"
+palegis_name = "CAPPELLETTI"
+role = "co"
+seq = 4

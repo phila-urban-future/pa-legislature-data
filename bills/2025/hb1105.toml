@@ -1,0 +1,80 @@
+bill_id = "hb1105"
+chamber = "house"
+cosponsorship_memo_title = "Budget Reforms to Eliminate the Structural Deficit"
+cosponsorship_memo_url = "https://www.palegis.us/house/co-sponsorship/memo?memoID=44246&document=HB1105"
+outcome = "pending"
+palegis_id = "20250HB1105"
+prime_sponsor = "grove"
+session_year = "2025"
+status = "Referred to APPROPRIATIONS"
+title = "An Act providing for zero-based budgeting."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2025/hb1105"
+
+[[actions]]
+action = "Referred to"
+body = "APPROPRIATIONS"
+chamber = "house"
+date = "2025-04-03"
+full_action = "Referred to APPROPRIATIONS, April 3, 2025"
+pn = "1226"
+seq = 1
+
+[[printers_numbers]]
+pdf_url = "https://www.palegis.us/legislation/bills/text/PDF/2025/0/HB1105/PN1226"
+pn = "1226"
+seq = 1
+
+[[sponsors]]
+member_id = "grove"
+palegis_name = "GROVE"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "hamm"
+palegis_name = "HAMM"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "greiner"
+palegis_name = "GREINER"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "stambaugh"
+palegis_name = "STAMBAUGH"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "kauffman"
+palegis_name = "KAUFFMAN"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "gillen"
+palegis_name = "GILLEN"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "rowe"
+palegis_name = "ROWE"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "warner"
+palegis_name = "WARNER"
+role = "co"
+seq = 7
+
+[[sponsors]]
+member_id = "kutz"
+palegis_name = "KUTZ"
+role = "co"
+seq = 8

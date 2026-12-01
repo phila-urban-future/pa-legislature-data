@@ -1,0 +1,149 @@
+bill_id = "sb323"
+chamber = "senate"
+cosponsorship_memo_title = "The Keystone National Finance Authority"
+cosponsorship_memo_url = "https://www.palegis.us/senate/co-sponsorship/memo?memoID=43823&document=SB323"
+outcome = "pending"
+palegis_id = "20250SB0323"
+prime_sponsor = "argall"
+session_year = "2025"
+status = "Referred to FINANCE"
+title = "An Act amending Title 64 (Public Authorities and Quasi-Public Corporations) of the Pennsylvania Consolidated Statutes, in economic development financing, providing for Keystone National Finance Authority."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2025/sb323"
+
+[[actions]]
+action = "Referred to"
+body = "FINANCE"
+chamber = "senate"
+date = "2025-02-26"
+full_action = "Referred to FINANCE, Feb. 26, 2025"
+pn = "0254"
+seq = 1
+
+[[actions]]
+action = "Reported as committed"
+body = "FINANCE"
+chamber = "senate"
+date = "2025-04-01"
+full_action = "Reported as committed, April 1, 2025"
+pn = "0254"
+seq = 2
+
+[[actions]]
+action = "First consideration"
+chamber = "senate"
+date = "2025-04-01"
+full_action = "First consideration, April 1, 2025"
+pn = "0254"
+seq = 3
+
+[[actions]]
+action = "Second consideration"
+chamber = "senate"
+date = "2025-05-07"
+full_action = "Second consideration, May 7, 2025"
+pn = "0254"
+seq = 4
+
+[[actions]]
+action = "Re-referred to"
+body = "APPROPRIATIONS"
+chamber = "senate"
+date = "2025-05-07"
+full_action = "Re-referred to APPROPRIATIONS, May 7, 2025"
+pn = "0254"
+seq = 5
+
+[[actions]]
+action = "Re-reported as amended"
+body = "APPROPRIATIONS"
+chamber = "senate"
+date = "2026-04-20"
+full_action = "Re-reported as amended, April 20, 2026"
+pn = "1620"
+seq = 6
+
+[[actions]]
+action = "Third consideration and final passage"
+chamber = "senate"
+date = "2026-04-21"
+full_action = "Third consideration and final passage, April 21, 2026 (40-8)"
+pn = "1620"
+seq = 7
+tally = "40-8"
+
+[[actions]]
+action = "In the House"
+chamber = "house"
+date = "2026-04-23"
+full_action = "In the House"
+pn = "1620"
+seq = 8
+
+[[actions]]
+action = "Referred to"
+body = "FINANCE"
+chamber = "house"
+date = "2026-04-23"
+full_action = "Referred to FINANCE, April 23, 2026"
+pn = "1620"
+seq = 9
+
+[[amendments]]
+amends_pn = "0254"
+chamber = "senate"
+date = "2026-04-20"
+number = "A02863"
+url = "https://www.palegis.us/legislation/amendments/text/2025/0/A02863"
+
+[[printers_numbers]]
+pdf_url = "https://www.palegis.us/legislation/bills/text/PDF/2025/0/SB0323/PN1620"
+pn = "1620"
+seq = 1
+
+[[printers_numbers]]
+pdf_url = "https://www.palegis.us/legislation/bills/text/PDF/2025/0/SB0323/PN0254"
+pn = "0254"
+seq = 2
+
+[[sponsors]]
+member_id = "argall"
+palegis_name = "ARGALL"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "street"
+palegis_name = "STREET"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "pennycuick"
+palegis_name = "PENNYCUICK"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "kane"
+palegis_name = "KANE"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "miller_nick"
+palegis_name = "MILLER"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "costa"
+palegis_name = "COSTA"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "picozzi"
+palegis_name = "PICOZZI"
+role = "co"
+seq = 6

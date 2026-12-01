@@ -1,0 +1,62 @@
+bill_id = "hb1994"
+chamber = "house"
+cosponsorship_memo_title = "Political Intimidation"
+cosponsorship_memo_url = "https://www.palegis.us/house/co-sponsorship/memo?memoID=47385&document=HB1994"
+outcome = "pending"
+palegis_id = "20250HB1994"
+prime_sponsor = "fritz"
+session_year = "2025"
+status = "Referred to JUDICIARY"
+title = "An Act amending Title 18 (Crimes and Offenses) of the Pennsylvania Consolidated Statutes, in assault, providing for the offense of political intimidation."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2025/hb1994"
+
+[[actions]]
+action = "Referred to"
+body = "JUDICIARY"
+chamber = "house"
+date = "2025-10-27"
+full_action = "Referred to JUDICIARY, Oct. 27, 2025"
+pn = "2523"
+seq = 1
+
+[[printers_numbers]]
+pdf_url = "https://www.palegis.us/legislation/bills/text/PDF/2025/0/HB1994/PN2523"
+pn = "2523"
+seq = 1
+
+[[sponsors]]
+member_id = "fritz"
+palegis_name = "FRITZ"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "pugh"
+palegis_name = "PUGH"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "pickett"
+palegis_name = "PICKETT"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "banta"
+palegis_name = "BANTA"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "steele"
+palegis_name = "STEELE"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "watro"
+palegis_name = "WATRO"
+role = "co"
+seq = 5

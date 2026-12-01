@@ -1,0 +1,50 @@
+bill_id = "hb1221"
+chamber = "house"
+cosponsorship_memo_title = "Team PA Foundation Financial Reforms"
+cosponsorship_memo_url = "https://www.palegis.us/house/co-sponsorship/memo?memoID=45582&document=HB1221"
+outcome = "pending"
+palegis_id = "20250HB1221"
+prime_sponsor = "grove"
+session_year = "2025"
+status = "Referred to STATE GOVERNMENT"
+title = "An Act amending Title 15 (Corporations and Unincorporated Associations) of the Pennsylvania Consolidated Statutes, in general provisions relating to partnerships and limited liability companies, providing for duties of nonprofit corporations in public-private partnerships with the Commonwealth."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2025/hb1221"
+
+[[actions]]
+action = "Referred to"
+body = "STATE GOVERNMENT"
+chamber = "house"
+date = "2025-04-15"
+full_action = "Referred to STATE GOVERNMENT, April 15, 2025"
+pn = "1369"
+seq = 1
+
+[[printers_numbers]]
+pdf_url = "https://www.palegis.us/legislation/bills/text/PDF/2025/0/HB1221/PN1369"
+pn = "1369"
+seq = 1
+
+[[sponsors]]
+member_id = "grove"
+palegis_name = "GROVE"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "bernstine"
+palegis_name = "BERNSTINE"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "kauffman"
+palegis_name = "KAUFFMAN"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "james"
+palegis_name = "JAMES"
+role = "co"
+seq = 3

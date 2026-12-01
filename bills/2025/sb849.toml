@@ -1,0 +1,38 @@
+bill_id = "sb849"
+chamber = "senate"
+cosponsorship_memo_title = "Fluoride Choice Act"
+cosponsorship_memo_url = "https://www.palegis.us/senate/co-sponsorship/memo?memoID=46613&document=SB849"
+outcome = "pending"
+palegis_id = "20250SB0849"
+prime_sponsor = "keefer"
+session_year = "2025"
+status = "Referred to ENVIRONMENTAL RESOURCES AND ENERGY"
+title = "An Act amending the act of May 1, 1984 (P.L.206, No.43), known as the Pennsylvania Safe Drinking Water Act, providing for prohibition on fluoride in public water systems."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2025/sb849"
+
+[[actions]]
+action = "Referred to"
+body = "ENVIRONMENTAL RESOURCES AND ENERGY"
+chamber = "senate"
+date = "2025-06-19"
+full_action = "Referred to ENVIRONMENTAL RESOURCES AND ENERGY, June 19, 2025"
+pn = "0972"
+seq = 1
+
+[[printers_numbers]]
+pdf_url = "https://www.palegis.us/legislation/bills/text/PDF/2025/0/SB0849/PN0972"
+pn = "0972"
+seq = 1
+
+[[sponsors]]
+member_id = "keefer"
+palegis_name = "KEEFER"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "langerholc"
+palegis_name = "LANGERHOLC"
+role = "co"
+seq = 1

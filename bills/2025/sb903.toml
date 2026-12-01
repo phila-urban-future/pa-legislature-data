@@ -1,0 +1,56 @@
+bill_id = "sb903"
+chamber = "senate"
+cosponsorship_memo_title = "Improving Pennsylvania's Drug and Alcohol Addiction Recovery System"
+cosponsorship_memo_url = "https://www.palegis.us/senate/co-sponsorship/memo?memoID=46585&document=SB903"
+outcome = "pending"
+palegis_id = "20250SB0903"
+prime_sponsor = "tartaglione"
+session_year = "2025"
+status = "Referred to HEALTH AND HUMAN SERVICES"
+title = "An Act amending Title 35 (Health and Safety) of the Pennsylvania Consolidated Statutes, providing for alcohol and other drug addiction continuing education."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2025/sb903"
+
+[[actions]]
+action = "Referred to"
+body = "HEALTH AND HUMAN SERVICES"
+chamber = "senate"
+date = "2025-06-30"
+full_action = "Referred to HEALTH AND HUMAN SERVICES, June 30, 2025"
+pn = "1022"
+seq = 1
+
+[[printers_numbers]]
+pdf_url = "https://www.palegis.us/legislation/bills/text/PDF/2025/0/SB0903/PN1022"
+pn = "1022"
+seq = 1
+
+[[sponsors]]
+member_id = "tartaglione"
+palegis_name = "TARTAGLIONE"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "kane"
+palegis_name = "KANE"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "costa"
+palegis_name = "COSTA"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "santarsiero"
+palegis_name = "SANTARSIERO"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "schwank"
+palegis_name = "SCHWANK"
+role = "co"
+seq = 4

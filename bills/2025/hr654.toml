@@ -1,0 +1,106 @@
+bill_id = "hr654"
+chamber = "house"
+cosponsorship_memo_title = "Bill White Day (October 21, 2026)"
+cosponsorship_memo_url = "https://www.palegis.us/house/co-sponsorship/memo?memoID=49359&document=HR654"
+outcome = "passed"
+palegis_id = "20250HR0654"
+prime_sponsor = "brennan"
+session_year = "2025"
+status = "(Remarks see House Journal Page )"
+title = 'A Resolution recognizing November 10, 2026, as "Bill White Day" in Pennsylvania.'
+type = "House Resolution"
+url = "https://www.palegis.us/legislation/bills/2025/hr654"
+
+[[actions]]
+action = "Referred to"
+body = "TOURISM, RECREATION AND ECONOMIC DEVELOPMENT"
+chamber = "house"
+date = "2026-10-09"
+full_action = "Referred to TOURISM, RECREATION AND ECONOMIC DEVELOPMENT, Oct. 9, 2026"
+pn = "4034"
+seq = 1
+
+[[actions]]
+action = "Reported as amended"
+body = "TOURISM, RECREATION AND ECONOMIC DEVELOPMENT"
+chamber = "house"
+date = "2026-10-19"
+full_action = "Reported as amended, Oct. 19, 2026"
+pn = "4051"
+seq = 2
+
+[[actions]]
+action = "Adopted"
+chamber = "house"
+date = "2026-11-10"
+full_action = "Adopted, Nov. 10, 2026 (200-2)"
+pn = "4051"
+seq = 3
+tally = "200-2"
+
+[[actions]]
+action = "(Remarks see House Journal Page"
+chamber = "house"
+date = "2026-11-10"
+full_action = "(Remarks see House Journal Page ), Nov. 10, 2026"
+pn = "4051"
+seq = 4
+
+[[amendments]]
+amends_pn = "4034"
+chamber = "house"
+date = "2026-10-19"
+number = "A04634"
+url = "https://www.palegis.us/legislation/amendments/text/2025/0/A04634"
+
+[[printers_numbers]]
+pdf_url = "https://www.palegis.us/legislation/bills/text/PDF/2025/0/HR0654/PN4051"
+pn = "4051"
+seq = 1
+
+[[printers_numbers]]
+pdf_url = "https://www.palegis.us/legislation/bills/text/PDF/2025/0/HR0654/PN4034"
+pn = "4034"
+seq = 2
+
+[[sponsors]]
+member_id = "brennan"
+palegis_name = "BRENNAN"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "stambaugh"
+palegis_name = "STAMBAUGH"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "guenst"
+palegis_name = "GUENST"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "guzman"
+palegis_name = "GUZMAN"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "waxman"
+palegis_name = "WAXMAN"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "mentzer"
+palegis_name = "MENTZER"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "malagari"
+palegis_name = "MALAGARI"
+role = "co"
+seq = 6

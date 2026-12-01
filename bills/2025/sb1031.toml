@@ -1,0 +1,56 @@
+bill_id = "sb1031"
+chamber = "senate"
+cosponsorship_memo_title = "Sale of Net Operating Losses"
+cosponsorship_memo_url = "https://www.palegis.us/senate/co-sponsorship/memo?memoID=47114&document=SB1031"
+outcome = "pending"
+palegis_id = "20250SB1031"
+prime_sponsor = "boscola"
+session_year = "2025"
+status = "Referred to FINANCE"
+title = "An Act amending the act of March 4, 1971 (P.L.6, No.2), known as the Tax Reform Code of 1971, in corporate net income tax, repealing provisions relating to penalties and to repealer and effective date; establishing the Net Operating Loss Transfer Program; and imposing penalties."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2025/sb1031"
+
+[[actions]]
+action = "Referred to"
+body = "FINANCE"
+chamber = "senate"
+date = "2025-10-03"
+full_action = "Referred to FINANCE, Oct. 3, 2025"
+pn = "1196"
+seq = 1
+
+[[printers_numbers]]
+pdf_url = "https://www.palegis.us/legislation/bills/text/PDF/2025/0/SB1031/PN1196"
+pn = "1196"
+seq = 1
+
+[[sponsors]]
+member_id = "boscola"
+palegis_name = "BOSCOLA"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "farry"
+palegis_name = "FARRY"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "costa"
+palegis_name = "COSTA"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "vogel"
+palegis_name = "VOGEL"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "miller_nick"
+palegis_name = "MILLER"
+role = "co"
+seq = 4

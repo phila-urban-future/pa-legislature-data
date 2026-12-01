@@ -1,0 +1,56 @@
+bill_id = "hb130"
+chamber = "house"
+cosponsorship_memo_title = "Education Money to Follow the Child"
+cosponsorship_memo_url = "https://www.palegis.us/house/co-sponsorship/memo?memoID=43666&document=HB130"
+outcome = "pending"
+palegis_id = "20250HB0130"
+prime_sponsor = "mackenzie"
+session_year = "2025"
+status = "Referred to EDUCATION"
+title = "A Joint Resolution proposing an amendment to the Constitution of the Commonwealth of Pennsylvania, further providing for the maintenance and support of public education."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2025/hb130"
+
+[[actions]]
+action = "Referred to"
+body = "EDUCATION"
+chamber = "house"
+date = "2025-01-16"
+full_action = "Referred to EDUCATION, Jan. 16, 2025"
+pn = "0111"
+seq = 1
+
+[[printers_numbers]]
+pdf_url = "https://www.palegis.us/legislation/bills/text/PDF/2025/0/HB0130/PN0111"
+pn = "0111"
+seq = 1
+
+[[sponsors]]
+member_id = "mackenzie"
+palegis_name = "M. MACKENZIE"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "hamm"
+palegis_name = "HAMM"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "kauffman"
+palegis_name = "KAUFFMAN"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "scialabba"
+palegis_name = "SCIALABBA"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "zimmerman"
+palegis_name = "ZIMMERMAN"
+role = "co"
+seq = 4

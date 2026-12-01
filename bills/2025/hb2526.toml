@@ -1,0 +1,38 @@
+bill_id = "hb2526"
+chamber = "house"
+cosponsorship_memo_title = "Clean Communities and Anti-Litter Enforcement Act"
+cosponsorship_memo_url = "https://www.palegis.us/house/co-sponsorship/memo?memoID=48697&document=HB2526"
+outcome = "pending"
+palegis_id = "20250HB2526"
+prime_sponsor = "day"
+session_year = "2025"
+status = "Referred to ENVIRONMENTAL AND NATURAL RESOURCE PROTECTION"
+title = "An Act amending Title 75 (Vehicles) of the Pennsylvania Consolidated Statutes, in general provisions relating to operation of vehicles, providing for automated litter enforcement systems in public rights-of-way and highways; and imposing penalties."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2025/hb2526"
+
+[[actions]]
+action = "Referred to"
+body = "ENVIRONMENTAL AND NATURAL RESOURCE PROTECTION"
+chamber = "house"
+date = "2026-05-21"
+full_action = "Referred to ENVIRONMENTAL AND NATURAL RESOURCE PROTECTION, May 21, 2026"
+pn = "3425"
+seq = 1
+
+[[printers_numbers]]
+pdf_url = "https://www.palegis.us/legislation/bills/text/PDF/2025/0/HB2526/PN3425"
+pn = "3425"
+seq = 1
+
+[[sponsors]]
+member_id = "day"
+palegis_name = "DAY"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "ciresi"
+palegis_name = "CIRESI"
+role = "co"
+seq = 1
