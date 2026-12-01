@@ -1,0 +1,81 @@
+bill_id = "hb2325"
+chamber = "house"
+outcome = "died"
+palegis_id = "20230HB2325"
+prime_sponsor = "j_harris"
+session_year = "2023"
+status = "Re-committed to APPROPRIATIONS, June 27, 2024 [House]"
+title = "An Act providing for the Agricultural College Land Scrip Fund."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2023/hb2325"
+
+[[actions]]
+action = "Referred to"
+body = "APPROPRIATIONS"
+chamber = "house"
+date = "2024-04-10"
+full_action = "Referred to APPROPRIATIONS, April 10, 2024 [House]"
+pn = "2904"
+seq = 1
+
+[[actions]]
+action = "Reported as committed"
+body = "APPROPRIATIONS"
+chamber = "house"
+date = "2024-06-25"
+full_action = "Reported as committed, June 25, 2024 [House]"
+pn = "2904"
+seq = 2
+
+[[actions]]
+action = "First consideration"
+chamber = "house"
+date = "2024-06-25"
+full_action = "First consideration, June 25, 2024 [House]"
+pn = "2904"
+seq = 3
+
+[[actions]]
+action = "Re-committed to"
+body = "RULES"
+chamber = "house"
+date = "2024-06-25"
+full_action = "Re-committed to RULES, June 25, 2024 [House]"
+pn = "2904"
+seq = 4
+
+[[actions]]
+action = "Re-reported as committed"
+body = "RULES"
+chamber = "house"
+date = "2024-06-27"
+full_action = "Re-reported as committed, June 27, 2024 [House]"
+pn = "2904"
+seq = 5
+
+[[actions]]
+action = "Second consideration"
+chamber = "house"
+date = "2024-06-27"
+full_action = "Second consideration, June 27, 2024 [House]"
+pn = "2904"
+seq = 6
+
+[[actions]]
+action = "Re-committed to"
+body = "APPROPRIATIONS"
+chamber = "house"
+date = "2024-06-27"
+full_action = "Re-committed to APPROPRIATIONS, June 27, 2024 [House]"
+pn = "2904"
+seq = 7
+
+[[printers_numbers]]
+pn = "2904"
+seq = 1
+
+[[sponsors]]
+member_id = "j_harris"
+palegis_name = "J.HARRIS"
+role = "prime"
+seq = 0

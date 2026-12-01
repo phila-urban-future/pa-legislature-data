@@ -1,0 +1,29 @@
+bill_id = "hr403"
+chamber = "house"
+outcome = "died"
+palegis_id = "20230HR0403"
+prime_sponsor = "bradford"
+session_year = "2023"
+status = "Referred to RULES, April 19, 2024 [House]"
+title = "A Resolution amending the General Operating Rules of the House of Representatives, providing for member incapacity inquiries."
+type = "House Resolution"
+url = "https://www.palegis.us/legislation/bills/2023/hr403"
+
+[[actions]]
+action = "Referred to"
+body = "RULES"
+chamber = "house"
+date = "2024-04-19"
+full_action = "Referred to RULES, April 19, 2024 [House]"
+pn = "2976"
+seq = 1
+
+[[printers_numbers]]
+pn = "2976"
+seq = 1
+
+[[sponsors]]
+member_id = "bradford"
+palegis_name = "BRADFORD"
+role = "prime"
+seq = 0

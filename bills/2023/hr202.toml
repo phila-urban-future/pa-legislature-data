@@ -1,0 +1,113 @@
+bill_id = "hr202"
+chamber = "house"
+outcome = "passed"
+palegis_id = "20230HR0202"
+prime_sponsor = "krueger"
+session_year = "2023"
+status = "Adopted, Oct. 4, 2023 (200-3) [House]"
+title = 'A Resolution designating October 6, 2023, as "College Radio Day" in Pennsylvania.'
+type = "House Resolution"
+url = "https://www.palegis.us/legislation/bills/2023/hr202"
+
+[[actions]]
+action = "Referred to"
+body = "HEALTH"
+chamber = "house"
+date = "2023-09-13"
+full_action = "Referred to HEALTH, Sept. 13, 2023 [House]"
+pn = "1983"
+seq = 1
+
+[[actions]]
+action = "Reported as committed"
+body = "HEALTH"
+chamber = "house"
+date = "2023-09-27"
+full_action = "Reported as committed, Sept. 27, 2023 [House]"
+pn = "1983"
+seq = 2
+
+[[actions]]
+action = "Adopted"
+chamber = "house"
+date = "2023-10-04"
+full_action = "Adopted, Oct. 4, 2023 (200-3) [House]"
+pn = "1983"
+seq = 3
+tally = "200-3"
+
+[[printers_numbers]]
+pn = "1983"
+seq = 1
+
+[[sponsors]]
+member_id = "krueger"
+palegis_name = "KRUEGER"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "vitali"
+palegis_name = "VITALI"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "gallagher"
+palegis_name = "GALLAGHER"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "hill_evans"
+palegis_name = "HILL-EVANS"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "sanchez"
+palegis_name = "SANCHEZ"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "howard"
+palegis_name = "HOWARD"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "khan"
+palegis_name = "KHAN"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "cepeda_freytiz"
+palegis_name = "CEPEDA-FREYTIZ"
+role = "co"
+seq = 7
+
+[[sponsors]]
+member_id = "borowski"
+palegis_name = "BOROWSKI"
+role = "co"
+seq = 8
+
+[[sponsors]]
+member_id = "warren"
+palegis_name = "WARREN"
+role = "co"
+seq = 9
+
+[[sponsors]]
+member_id = "green"
+palegis_name = "GREEN"
+role = "co"
+seq = 10
+
+[[sponsors]]
+member_id = "neilson"
+palegis_name = "NEILSON"
+role = "co"
+seq = 11

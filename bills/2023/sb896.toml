@@ -1,0 +1,41 @@
+bill_id = "sb896"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20230SB0896"
+prime_sponsor = "disanto"
+session_year = "2023"
+status = "Referred to LABOR AND INDUSTRY, Sept. 12, 2023 [Senate]"
+title = "An Act providing for open contracting by the Commonwealth and its political subdivisions and their agencies and authorities."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2023/sb896"
+
+[[actions]]
+action = "Referred to"
+body = "LABOR AND INDUSTRY"
+chamber = "senate"
+date = "2023-09-12"
+full_action = "Referred to LABOR AND INDUSTRY, Sept. 12, 2023 [Senate]"
+pn = "1078"
+seq = 1
+
+[[printers_numbers]]
+pn = "1078"
+seq = 1
+
+[[sponsors]]
+member_id = "disanto"
+palegis_name = "DiSANTO"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "coleman"
+palegis_name = "COLEMAN"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "phillips_hill"
+palegis_name = "PHILLIPS-HILL"
+role = "co"
+seq = 2

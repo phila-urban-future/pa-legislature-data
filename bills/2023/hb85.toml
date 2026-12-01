@@ -1,0 +1,65 @@
+bill_id = "hb85"
+chamber = "house"
+outcome = "died"
+palegis_id = "20230HB0085"
+prime_sponsor = "irvin"
+session_year = "2023"
+status = "Referred to TRANSPORTATION, March 7, 2023 [House]"
+title = "An Act amending Title 75 (Vehicles) of the Pennsylvania Consolidated Statutes, in general provisions, further providing for definitions; in liquid fuels and fuels tax, further providing for definitions and for imposition of tax, exemptions and deductions and providing for pilot program for electric vehicle fee; imposing duties on the Department of Revenue; and making an editorial change."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2023/hb85"
+
+[[actions]]
+action = "Referred to"
+body = "TRANSPORTATION"
+chamber = "house"
+date = "2023-03-07"
+full_action = "Referred to TRANSPORTATION, March 7, 2023 [House]"
+pn = "0074"
+seq = 1
+
+[[printers_numbers]]
+pn = "0074"
+seq = 1
+
+[[sponsors]]
+member_id = "irvin"
+palegis_name = "IRVIN"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "armanini"
+palegis_name = "ARMANINI"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "greiner"
+palegis_name = "GREINER"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "james"
+palegis_name = "JAMES"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "kinkead"
+palegis_name = "KINKEAD"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "scialabba"
+palegis_name = "SCIALABBA"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "mentzer"
+palegis_name = "MENTZER"
+role = "co"
+seq = 6

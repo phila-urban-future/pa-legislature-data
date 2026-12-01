@@ -1,0 +1,47 @@
+bill_id = "hb294"
+chamber = "house"
+outcome = "died"
+palegis_id = "20230HB0294"
+prime_sponsor = "schemel"
+session_year = "2023"
+status = "Referred to JUDICIARY, March 10, 2023 [House]"
+title = "An Act amending Title 20 (Decedents, Estates and Fiduciaries) of the Pennsylvania Consolidated Statutes, in general provisions relating to health care, further providing for applicability, for definitions and for criminal penalties; in living wills, further providing for emergency medical services; in out-of-hospital nonresuscitation, further providing for definitions, for orders, bracelets and necklaces, for revocation, for absence of order, bracelet or necklace and for emergency medical services, repealing provisions relating to advisory committee and providing for discontinuance; and providing for Pennsylvania orders for life-sustaining treatment."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2023/hb294"
+
+[[actions]]
+action = "Referred to"
+body = "JUDICIARY"
+chamber = "house"
+date = "2023-03-10"
+full_action = "Referred to JUDICIARY, March 10, 2023 [House]"
+pn = "0250"
+seq = 1
+
+[[printers_numbers]]
+pn = "0250"
+seq = 1
+
+[[sponsors]]
+member_id = "schemel"
+palegis_name = "SCHEMEL"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "rowe"
+palegis_name = "ROWE"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "zimmerman"
+palegis_name = "ZIMMERMAN"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "greiner"
+palegis_name = "GREINER"
+role = "co"
+seq = 3

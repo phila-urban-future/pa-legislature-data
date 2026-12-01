@@ -1,0 +1,59 @@
+bill_id = "sb1257"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20230SB1257"
+prime_sponsor = "street"
+session_year = "2023"
+status = "Referred to STATE GOVERNMENT, June 12, 2024 [Senate]"
+title = "An Act amending Title 25 (Elections) of the Pennsylvania Consolidated Statutes, in voter registration, further providing for qualifications to register, for government agencies and for preparation and distribution of applications; and, in voting procedures, further providing for application for absentee ballots."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2023/sb1257"
+
+[[actions]]
+action = "Referred to"
+body = "STATE GOVERNMENT"
+chamber = "senate"
+date = "2024-06-12"
+full_action = "Referred to STATE GOVERNMENT, June 12, 2024 [Senate]"
+pn = "1736"
+seq = 1
+
+[[printers_numbers]]
+pn = "1736"
+seq = 1
+
+[[sponsors]]
+member_id = "street"
+palegis_name = "STREET"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "fontana"
+palegis_name = "FONTANA"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "hughes"
+palegis_name = "HUGHES"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "schwank"
+palegis_name = "SCHWANK"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "cappelletti"
+palegis_name = "CAPPELLETTI"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "kearney"
+palegis_name = "KEARNEY"
+role = "co"
+seq = 5

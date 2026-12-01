@@ -1,0 +1,53 @@
+bill_id = "hb418"
+chamber = "house"
+outcome = "died"
+palegis_id = "20230HB0418"
+prime_sponsor = "stehr"
+session_year = "2023"
+status = "Referred to CHILDREN AND YOUTH, March 15, 2023 [House]"
+title = "An Act amending Title 23 (Domestic Relations) of the Pennsylvania Consolidated Statutes, in child protective services, further providing for organization for child protective services."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2023/hb418"
+
+[[actions]]
+action = "Referred to"
+body = "CHILDREN AND YOUTH"
+chamber = "house"
+date = "2023-03-15"
+full_action = "Referred to CHILDREN AND YOUTH, March 15, 2023 [House]"
+pn = "0386"
+seq = 1
+
+[[printers_numbers]]
+pn = "0386"
+seq = 1
+
+[[sponsors]]
+member_id = "stehr"
+palegis_name = "STEHR"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "guenst"
+palegis_name = "GUENST"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "scheuren"
+palegis_name = "SCHEUREN"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "cook"
+palegis_name = "COOK"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "kerwin"
+palegis_name = "KERWIN"
+role = "co"
+seq = 4

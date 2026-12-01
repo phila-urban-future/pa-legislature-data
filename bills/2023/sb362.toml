@@ -1,0 +1,85 @@
+bill_id = "sb362"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20230SB0362"
+prime_sponsor = "farry"
+session_year = "2023"
+status = "Re-referred to APPROPRIATIONS, May 1, 2023 [Senate]"
+title = "An Act amending Titles 42 (Judiciary and Judicial Procedure) and 75 (Vehicles) of the Pennsylvania Consolidated Statutes, in budget and finance, further providing for county portion of fines, etc.; in miscellaneous provisions, further providing for railroad trains not to block crossings; and imposing penalties."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2023/sb362"
+
+[[actions]]
+action = "Referred to"
+body = "TRANSPORTATION"
+chamber = "senate"
+date = "2023-02-10"
+full_action = "Referred to TRANSPORTATION, Feb. 10, 2023 [Senate]"
+pn = "0288"
+seq = 1
+
+[[actions]]
+action = "Reported as amended"
+body = "TRANSPORTATION"
+chamber = "senate"
+date = "2023-04-26"
+full_action = "Reported as amended, April 26, 2023 [Senate]"
+pn = "0655"
+seq = 2
+
+[[actions]]
+action = "First consideration"
+chamber = "senate"
+date = "2023-04-26"
+full_action = "First consideration, April 26, 2023 [Senate]"
+pn = "0655"
+seq = 3
+
+[[actions]]
+action = "Second consideration"
+chamber = "senate"
+date = "2023-05-01"
+full_action = "Second consideration, May 1, 2023 [Senate]"
+pn = "0655"
+seq = 4
+
+[[actions]]
+action = "Re-referred to"
+body = "APPROPRIATIONS"
+chamber = "senate"
+date = "2023-05-01"
+full_action = "Re-referred to APPROPRIATIONS, May 1, 2023 [Senate]"
+pn = "0655"
+seq = 5
+
+[[printers_numbers]]
+pn = "0655"
+seq = 1
+
+[[printers_numbers]]
+pn = "0288"
+seq = 2
+
+[[sponsors]]
+member_id = "farry"
+palegis_name = "FARRY"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "santarsiero"
+palegis_name = "SANTARSIERO"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "stefano"
+palegis_name = "STEFANO"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "langerholc"
+palegis_name = "LANGERHOLC"
+role = "co"
+seq = 3

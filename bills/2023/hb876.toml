@@ -1,0 +1,112 @@
+bill_id = "hb876"
+chamber = "house"
+outcome = "died"
+palegis_id = "20230HB0876"
+prime_sponsor = "cabell"
+session_year = "2023"
+status = "Laid on the table (Pursuant to House Rule 71), Dec. 12, 2023 [House]"
+title = "An Act amending the act of June 13, 1967 (P.L.31, No.21), known as the Human Services Code, in fraud and abuse control, further providing for definitions, for restrictions on provider charges and payments and for venue and limitations on actions."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2023/hb876"
+
+[[actions]]
+action = "Referred to"
+body = "HUMAN SERVICES"
+chamber = "house"
+date = "2023-04-10"
+full_action = "Referred to HUMAN SERVICES, April 10, 2023 [House]"
+pn = "0852"
+seq = 1
+
+[[actions]]
+action = "Reported as committed"
+body = "HUMAN SERVICES"
+chamber = "house"
+date = "2023-07-05"
+full_action = "Reported as committed, July 5, 2023 [House]"
+pn = "0852"
+seq = 2
+
+[[actions]]
+action = "First consideration"
+chamber = "house"
+date = "2023-07-05"
+full_action = "First consideration, July 5, 2023 [House]"
+pn = "0852"
+seq = 3
+
+[[actions]]
+action = "Re-committed to"
+body = "RULES"
+chamber = "house"
+date = "2023-07-05"
+full_action = "Re-committed to RULES, July 5, 2023 [House]"
+pn = "0852"
+seq = 4
+
+[[actions]]
+action = "Re-reported as committed"
+body = "RULES"
+chamber = "house"
+date = "2023-09-22"
+full_action = "Re-reported as committed, Sept. 22, 2023 [House]"
+pn = "0852"
+seq = 5
+
+[[actions]]
+action = "Laid on the table"
+chamber = "house"
+date = "2023-09-22"
+full_action = "Laid on the table, Sept. 22, 2023 [House]"
+pn = "0852"
+seq = 6
+
+[[actions]]
+action = "Removed from table"
+chamber = "house"
+date = "2023-09-22"
+full_action = "Removed from table, Sept. 22, 2023 [House]"
+pn = "0852"
+seq = 7
+
+[[actions]]
+action = "Re-committed to"
+body = "RULES"
+chamber = "house"
+date = "2023-09-22"
+full_action = "Re-committed to RULES, Sept. 22, 2023 [House]"
+pn = "0852"
+seq = 8
+
+[[actions]]
+action = "Re-reported as committed"
+body = "RULES"
+chamber = "house"
+date = "2023-10-03"
+full_action = "Re-reported as committed, Oct. 3, 2023 [House]"
+pn = "0852"
+seq = 9
+
+[[actions]]
+action = "Laid on the table (Pursuant to House Rule 71)"
+chamber = "house"
+date = "2023-12-12"
+full_action = "Laid on the table (Pursuant to House Rule 71), Dec. 12, 2023 [House]"
+pn = "0852"
+seq = 10
+
+[[printers_numbers]]
+pn = "0852"
+seq = 1
+
+[[sponsors]]
+member_id = "cabell"
+palegis_name = "CABELL"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "grove"
+palegis_name = "GROVE"
+role = "co"
+seq = 1

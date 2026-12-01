@@ -1,0 +1,53 @@
+bill_id = "hb1723"
+chamber = "house"
+outcome = "died"
+palegis_id = "20230HB1723"
+prime_sponsor = "rabb"
+session_year = "2023"
+status = "Referred to LABOR AND INDUSTRY, Sept. 27, 2023 [House]"
+title = 'An Act amending the act of June 28, 1935 (P.L.477, No.193), referred to as the Enforcement Officer Disability Benefits Law, further providing for the payment of the salary and medical and hospital expenses of certain employees of State and local government who are injured or contract certain diseases in the performance of their duty; repealing provisions relating to the term "fireman"; and providing for affirmation and for definitions.'
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2023/hb1723"
+
+[[actions]]
+action = "Referred to"
+body = "LABOR AND INDUSTRY"
+chamber = "house"
+date = "2023-09-27"
+full_action = "Referred to LABOR AND INDUSTRY, Sept. 27, 2023 [House]"
+pn = "2047"
+seq = 1
+
+[[printers_numbers]]
+pn = "2047"
+seq = 1
+
+[[sponsors]]
+member_id = "rabb"
+palegis_name = "RABB"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "waxman"
+palegis_name = "WAXMAN"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "bullock"
+palegis_name = "BULLOCK"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "parker"
+palegis_name = "PARKER"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "sanchez"
+palegis_name = "SANCHEZ"
+role = "co"
+seq = 4

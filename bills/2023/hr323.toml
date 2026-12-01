@@ -1,0 +1,131 @@
+bill_id = "hr323"
+chamber = "house"
+outcome = "passed"
+palegis_id = "20230HR0323"
+prime_sponsor = "solomon"
+session_year = "2023"
+status = "(Remarks see House Journal Page ), Oct. 2, 2024 [House]"
+title = 'A Resolution designating the month of August 2024 as "Civic Health Month" in Pennsylvania.'
+type = "House Resolution"
+url = "https://www.palegis.us/legislation/bills/2023/hr323"
+
+[[actions]]
+action = "Referred to"
+body = "STATE GOVERNMENT"
+chamber = "house"
+date = "2024-02-20"
+full_action = "Referred to STATE GOVERNMENT, Feb. 20, 2024 [House]"
+pn = "2610"
+seq = 1
+
+[[actions]]
+action = "Reported as committed"
+body = "STATE GOVERNMENT"
+chamber = "house"
+date = "2024-06-24"
+full_action = "Reported as committed, June 24, 2024 [House]"
+pn = "2610"
+seq = 2
+
+[[actions]]
+action = "Laid on the table (Pursuant to House Rule 71)"
+chamber = "house"
+date = "2024-09-25"
+full_action = "Laid on the table (Pursuant to House Rule 71), Sept. 25, 2024 [House]"
+pn = "2610"
+seq = 3
+
+[[actions]]
+action = "Removed from table"
+chamber = "house"
+date = "2024-10-01"
+full_action = "Removed from table, Oct. 1, 2024 [House]"
+pn = "2610"
+seq = 4
+
+[[actions]]
+action = "Adopted"
+chamber = "house"
+date = "2024-10-02"
+full_action = "Adopted, Oct. 2, 2024 (105-97) [House]"
+pn = "2610"
+seq = 5
+tally = "105-97"
+
+[[actions]]
+action = "(Remarks see House Journal Page"
+chamber = "house"
+date = "2024-10-02"
+full_action = "(Remarks see House Journal Page ), Oct. 2, 2024 [House]"
+pn = "2610"
+seq = 6
+
+[[printers_numbers]]
+pn = "2610"
+seq = 1
+
+[[sponsors]]
+member_id = "solomon"
+palegis_name = "SOLOMON"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "sanchez"
+palegis_name = "SANCHEZ"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "hill_evans"
+palegis_name = "HILL-EVANS"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "cerrato"
+palegis_name = "CERRATO"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "conklin"
+palegis_name = "CONKLIN"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "williams_dan"
+palegis_name = "D. WILLIAMS"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "daley"
+palegis_name = "DALEY"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "neilson"
+palegis_name = "NEILSON"
+role = "co"
+seq = 7
+
+[[sponsors]]
+member_id = "green"
+palegis_name = "GREEN"
+role = "co"
+seq = 8
+
+[[sponsors]]
+member_id = "young"
+palegis_name = "YOUNG"
+role = "co"
+seq = 9
+
+[[sponsors]]
+member_id = "venkat"
+palegis_name = "VENKAT"
+role = "co"
+seq = 10

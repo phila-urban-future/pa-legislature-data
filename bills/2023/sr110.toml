@@ -1,0 +1,77 @@
+bill_id = "sr110"
+chamber = "senate"
+outcome = "passed"
+palegis_id = "20230SR0110"
+prime_sponsor = "coleman"
+session_year = "2023"
+status = "Transmitted as directed, Dec. 14, 2023 [Senate]"
+title = "A Resolution directing the Legislative Budget and Finance Committee to conduct a performance audit of the Neighborhood Improvement Zone and Allentown Neighborhood Improvement Zone Development Authority programs administered by the Department of Revenue."
+type = "Senate Resolution"
+url = "https://www.palegis.us/legislation/bills/2023/sr110"
+
+[[actions]]
+action = "Referred to"
+body = "FINANCE"
+chamber = "senate"
+date = "2023-05-03"
+full_action = "Referred to FINANCE, May 3, 2023 [Senate]"
+pn = "0704"
+seq = 1
+
+[[actions]]
+action = "Reported as committed"
+body = "FINANCE"
+chamber = "senate"
+date = "2023-12-13"
+full_action = "Reported as committed, Dec. 13, 2023 [Senate]"
+pn = "0704"
+seq = 2
+
+[[actions]]
+action = "Adopted"
+chamber = "senate"
+date = "2023-12-13"
+full_action = "Adopted, Dec. 13, 2023 (50-0) [Senate]"
+pn = "0704"
+seq = 3
+tally = "50-0"
+
+[[actions]]
+action = "(Remarks see Senate Journal Page"
+chamber = "senate"
+date = "2023-12-13"
+full_action = "(Remarks see Senate Journal Page 1184), Dec. 13, 2023 [Senate]"
+pn = "0704"
+seq = 4
+
+[[actions]]
+action = "(Remarks see Senate Journal Page"
+chamber = "senate"
+date = "2024-10-22"
+full_action = "(Remarks see Senate Journal Page ....), Oct. 22, 2024 [Senate]"
+pn = "0704"
+seq = 5
+
+[[actions]]
+action = "Transmitted as directed"
+chamber = "senate"
+date = "2023-12-14"
+full_action = "Transmitted as directed, Dec. 14, 2023 [Senate]"
+pn = "0704"
+seq = 6
+
+[[printers_numbers]]
+pn = "0704"
+seq = 1
+
+[[sponsors]]
+member_id = "coleman"
+palegis_name = "COLEMAN"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "dush"
+palegis_name = "DUSH"
+role = "co"
+seq = 1

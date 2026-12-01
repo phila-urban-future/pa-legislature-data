@@ -1,0 +1,53 @@
+bill_id = "hr463"
+chamber = "house"
+outcome = "passed"
+palegis_id = "20230HR0463"
+prime_sponsor = "nelson_napoleon"
+session_year = "2023"
+status = "Adopted, June 12, 2024 (198-3) [House]"
+title = 'A Resolution recognizing June 19, 2024, as "Juneteenth Independence Day" in Pennsylvania in commemoration of June 19, 1865, the date on which slavery was abolished finally in all regions of the United States.'
+type = "House Resolution"
+url = "https://www.palegis.us/legislation/bills/2023/hr463"
+
+[[actions]]
+action = "Referred to"
+body = "TOURISM AND ECONOMIC AND RECREATIONAL DEVELOPMENT"
+chamber = "house"
+date = "2024-06-04"
+full_action = "Referred to TOURISM AND ECONOMIC AND RECREATIONAL DEVELOPMENT, June 4, 2024 [House]"
+pn = "3227"
+seq = 1
+
+[[actions]]
+action = "Reported as committed"
+body = "TOURISM AND ECONOMIC AND RECREATIONAL DEVELOPMENT"
+chamber = "house"
+date = "2024-06-05"
+full_action = "Reported as committed, June 5, 2024 [House]"
+pn = "3227"
+seq = 2
+
+[[actions]]
+action = "Adopted"
+chamber = "house"
+date = "2024-06-12"
+full_action = "Adopted, June 12, 2024 (198-3) [House]"
+pn = "3227"
+seq = 3
+tally = "198-3"
+
+[[printers_numbers]]
+pn = "3227"
+seq = 1
+
+[[sponsors]]
+member_id = "nelson_napoleon"
+palegis_name = "N. NELSON"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "madsen"
+palegis_name = "MADSEN"
+role = "co"
+seq = 1

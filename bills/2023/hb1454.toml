@@ -1,0 +1,59 @@
+bill_id = "hb1454"
+chamber = "house"
+outcome = "died"
+palegis_id = "20230HB1454"
+prime_sponsor = "warner"
+session_year = "2023"
+status = "Referred to EDUCATION, June 21, 2023 [House]"
+title = """An Act amending the act of February 22, 1855 (P.L.46, No.50), entitled "An act to incorporate the Farmers' High School of Pennsylvania," further providing for management by board of trustees, for membership of board of trustees, name and style of board and power of board to take and dispose of property and for first meeting of trustees, term of office and election to choose successors."""
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2023/hb1454"
+
+[[actions]]
+action = "Referred to"
+body = "EDUCATION"
+chamber = "house"
+date = "2023-06-21"
+full_action = "Referred to EDUCATION, June 21, 2023 [House]"
+pn = "1642"
+seq = 1
+
+[[printers_numbers]]
+pn = "1642"
+seq = 1
+
+[[sponsors]]
+member_id = "warner"
+palegis_name = "WARNER"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "james"
+palegis_name = "JAMES"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "hamm"
+palegis_name = "HAMM"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "jozwiak"
+palegis_name = "JOZWIAK"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "kauffman"
+palegis_name = "KAUFFMAN"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "bernstine"
+palegis_name = "BERNSTINE"
+role = "co"
+seq = 5

@@ -1,0 +1,47 @@
+bill_id = "hb103"
+chamber = "house"
+outcome = "died"
+palegis_id = "20230HB0103"
+prime_sponsor = "schmitt"
+session_year = "2023"
+status = "Referred to JUDICIARY, March 7, 2023 [House]"
+title = "An Act amending Title 75 (Vehicles) of the Pennsylvania Consolidated Statutes, in general provisions, further providing for definitions; and, in abandoned vehicles and cargos, further providing for reports by private property owners of abandoned vehicles."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2023/hb103"
+
+[[actions]]
+action = "Referred to"
+body = "JUDICIARY"
+chamber = "house"
+date = "2023-03-07"
+full_action = "Referred to JUDICIARY, March 7, 2023 [House]"
+pn = "0088"
+seq = 1
+
+[[printers_numbers]]
+pn = "0088"
+seq = 1
+
+[[sponsors]]
+member_id = "schmitt"
+palegis_name = "SCHMITT"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "irvin"
+palegis_name = "IRVIN"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "james"
+palegis_name = "JAMES"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "zimmerman"
+palegis_name = "ZIMMERMAN"
+role = "co"
+seq = 3

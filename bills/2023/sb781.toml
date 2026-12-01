@@ -1,0 +1,65 @@
+bill_id = "sb781"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20230SB0781"
+prime_sponsor = "mastriano"
+session_year = "2023"
+status = "Referred to FINANCE, June 19, 2023 [Senate]"
+title = "An Act providing for the creation of keystone opportunity dairy zones to facilitate the economic development of Pennsylvania's dairy industry; authorizing expenditures; providing tax exemptions, tax deductions, tax abatements and tax credits; creating additional obligations of the Commonwealth and local governmental units; prescribing powers and duties of certain State and local departments, agencies and officials; and imposing penalties."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2023/sb781"
+
+[[actions]]
+action = "Referred to"
+body = "FINANCE"
+chamber = "senate"
+date = "2023-06-19"
+full_action = "Referred to FINANCE, June 19, 2023 [Senate]"
+pn = "0918"
+seq = 1
+
+[[printers_numbers]]
+pn = "0918"
+seq = 1
+
+[[sponsors]]
+member_id = "mastriano"
+palegis_name = "MASTRIANO"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "argall"
+palegis_name = "ARGALL"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "gebhard"
+palegis_name = "GEBHARD"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "schwank"
+palegis_name = "SCHWANK"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "culver"
+palegis_name = "CULVER"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "ward_judy"
+palegis_name = "J. WARD"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "dush"
+palegis_name = "DUSH"
+role = "co"
+seq = 6

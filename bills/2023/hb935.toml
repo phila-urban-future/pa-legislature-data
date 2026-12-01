@@ -1,0 +1,71 @@
+bill_id = "hb935"
+chamber = "house"
+outcome = "died"
+palegis_id = "20230HB0935"
+prime_sponsor = "pickett"
+session_year = "2023"
+status = "Referred to ENVIRONMENTAL RESOURCES AND ENERGY, April 17, 2023 [House]"
+title = "An Act amending the act of November 26, 1978 (P.L.1375, No.325), known as the Dam Safety and Encroachments Act, providing for county conservation district stream reconstruction emergency permit authorizations."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2023/hb935"
+
+[[actions]]
+action = "Referred to"
+body = "ENVIRONMENTAL RESOURCES AND ENERGY"
+chamber = "house"
+date = "2023-04-17"
+full_action = "Referred to ENVIRONMENTAL RESOURCES AND ENERGY, April 17, 2023 [House]"
+pn = "0922"
+seq = 1
+
+[[printers_numbers]]
+pn = "0922"
+seq = 1
+
+[[sponsors]]
+member_id = "pickett"
+palegis_name = "PICKETT"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "causer"
+palegis_name = "CAUSER"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "hamm"
+palegis_name = "HAMM"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "james"
+palegis_name = "JAMES"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "mackenzie_h187"
+palegis_name = "R. MACKENZIE"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "marshall"
+palegis_name = "MARSHALL"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "owlett"
+palegis_name = "OWLETT"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "zimmerman"
+palegis_name = "ZIMMERMAN"
+role = "co"
+seq = 7

@@ -1,0 +1,41 @@
+bill_id = "hb881"
+chamber = "house"
+outcome = "died"
+palegis_id = "20230HB0881"
+prime_sponsor = "mackenzie_h187"
+session_year = "2023"
+status = "Referred to LABOR AND INDUSTRY, April 10, 2023 [House]"
+title = "An Act amending the act of June 2, 1915 (P.L.736, No.338), known as the Workers' Compensation Act, in liability and compensation, further providing for the treatment of work-related injuries; and, in procedure, further providing for peer review."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2023/hb881"
+
+[[actions]]
+action = "Referred to"
+body = "LABOR AND INDUSTRY"
+chamber = "house"
+date = "2023-04-10"
+full_action = "Referred to LABOR AND INDUSTRY, April 10, 2023 [House]"
+pn = "0857"
+seq = 1
+
+[[printers_numbers]]
+pn = "0857"
+seq = 1
+
+[[sponsors]]
+member_id = "mackenzie_h187"
+palegis_name = "R. MACKENZIE"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "kauffman"
+palegis_name = "KAUFFMAN"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "mackenzie"
+palegis_name = "M. MACKENZIE"
+role = "co"
+seq = 2

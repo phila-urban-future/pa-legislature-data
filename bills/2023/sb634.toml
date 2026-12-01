@@ -1,0 +1,111 @@
+bill_id = "sb634"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20230SB0634"
+prime_sponsor = "pennycuick"
+session_year = "2023"
+status = "Referred to STATE GOVERNMENT, Dec. 13, 2023 [House]"
+title = "An Act amending the act of February 14, 2008 (P.L.6, No.3), known as the Right-to-Know Law, in procedure, further providing for exceptions for public records."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2023/sb634"
+
+[[actions]]
+action = "Referred to"
+body = "STATE GOVERNMENT"
+chamber = "senate"
+date = "2023-05-01"
+full_action = "Referred to STATE GOVERNMENT, May 1, 2023 [Senate]"
+pn = "0673"
+seq = 1
+
+[[actions]]
+action = "Reported as committed"
+body = "STATE GOVERNMENT"
+chamber = "senate"
+date = "2023-11-14"
+full_action = "Reported as committed, Nov. 14, 2023 [Senate]"
+pn = "0673"
+seq = 2
+
+[[actions]]
+action = "First consideration"
+chamber = "senate"
+date = "2023-11-14"
+full_action = "First consideration, Nov. 14, 2023 [Senate]"
+pn = "0673"
+seq = 3
+
+[[actions]]
+action = "Second consideration"
+chamber = "senate"
+date = "2023-11-15"
+full_action = "Second consideration, Nov. 15, 2023 [Senate]"
+pn = "0673"
+seq = 4
+
+[[actions]]
+action = "Re-referred to"
+body = "APPROPRIATIONS"
+chamber = "senate"
+date = "2023-11-15"
+full_action = "Re-referred to APPROPRIATIONS, Nov. 15, 2023 [Senate]"
+pn = "0673"
+seq = 5
+
+[[actions]]
+action = "Re-reported as committed"
+body = "APPROPRIATIONS"
+chamber = "senate"
+date = "2023-12-11"
+full_action = "Re-reported as committed, Dec. 11, 2023 [Senate]"
+pn = "0673"
+seq = 6
+
+[[actions]]
+action = "Third consideration and final passage"
+chamber = "senate"
+date = "2023-12-13"
+full_action = "Third consideration and final passage, Dec. 13, 2023 (50-0) [Senate]"
+pn = "0673"
+seq = 7
+tally = "50-0"
+
+[[actions]]
+action = "(Remarks see Senate Journal Page"
+chamber = "senate"
+date = "2023-12-13"
+full_action = "(Remarks see Senate Journal Page 1135), Dec. 13, 2023 [Senate]"
+pn = "0673"
+seq = 8
+
+[[actions]]
+action = "In the House"
+chamber = "house"
+full_action = "In the House [House]"
+pn = "0673"
+seq = 9
+
+[[actions]]
+action = "Referred to"
+body = "STATE GOVERNMENT"
+chamber = "house"
+date = "2023-12-13"
+full_action = "Referred to STATE GOVERNMENT, Dec. 13, 2023 [House]"
+pn = "0673"
+seq = 10
+
+[[printers_numbers]]
+pn = "0673"
+seq = 1
+
+[[sponsors]]
+member_id = "pennycuick"
+palegis_name = "PENNYCUICK"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "collett"
+palegis_name = "COLLETT"
+role = "co"
+seq = 1

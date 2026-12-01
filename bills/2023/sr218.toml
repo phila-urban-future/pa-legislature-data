@@ -1,0 +1,91 @@
+bill_id = "sr218"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20230SR0218"
+prime_sponsor = "cappelletti"
+session_year = "2023"
+status = "(Remarks see Senate Journal Page 1190-1191), Dec. 13, 2023 [Senate]"
+title = 'A Resolution designating December 13, 2023, as "Period Positivity Day" in Pennsylvania.'
+type = "Senate Resolution"
+url = "https://www.palegis.us/legislation/bills/2023/sr218"
+
+[[actions]]
+action = "Referred to"
+body = "RULES AND EXECUTIVE NOMINATIONS"
+chamber = "senate"
+date = "2023-12-18"
+full_action = "Referred to RULES AND EXECUTIVE NOMINATIONS, Dec. 18, 2023 [Senate]"
+pn = "1298"
+seq = 1
+
+[[actions]]
+action = "(Remarks see Senate Journal Page"
+chamber = "senate"
+date = "2023-12-13"
+full_action = "(Remarks see Senate Journal Page 1190-1191), Dec. 13, 2023 [Senate]"
+pn = "1298"
+seq = 2
+
+[[printers_numbers]]
+pn = "1298"
+seq = 1
+
+[[sponsors]]
+member_id = "cappelletti"
+palegis_name = "CAPPELLETTI"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "schwank"
+palegis_name = "SCHWANK"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "collett"
+palegis_name = "COLLETT"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "saval"
+palegis_name = "SAVAL"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "street"
+palegis_name = "STREET"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "haywood"
+palegis_name = "HAYWOOD"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "santarsiero"
+palegis_name = "SANTARSIERO"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "brewster"
+palegis_name = "BREWSTER"
+role = "co"
+seq = 7
+
+[[sponsors]]
+member_id = "costa"
+palegis_name = "COSTA"
+role = "co"
+seq = 8
+
+[[sponsors]]
+member_id = "comitta"
+palegis_name = "COMITTA"
+role = "co"
+seq = 9

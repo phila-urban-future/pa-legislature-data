@@ -1,0 +1,100 @@
+bill_id = "hr32"
+chamber = "house"
+outcome = "died"
+palegis_id = "20230HR0032"
+prime_sponsor = "webster"
+session_year = "2023"
+status = "Laid on the table (Pursuant to House Rule 71), July 6, 2023 [House]"
+title = "A Resolution directing the Joint State Government Commission to conduct a study on the current utilization of poll workers, polling places, voting compartments and voting machines to determine the best course of action in order to minimize the time investment required to vote and ensure that the average time required to vote does not promote inequities based on geography, economic status, race, gender or other relevant factors."
+type = "House Resolution"
+url = "https://www.palegis.us/legislation/bills/2023/hr32"
+
+[[actions]]
+action = "Referred to"
+body = "STATE GOVERNMENT"
+chamber = "house"
+date = "2023-03-10"
+full_action = "Referred to STATE GOVERNMENT, March 10, 2023 [House]"
+pn = "0272"
+seq = 1
+
+[[actions]]
+action = "Reported as committed"
+body = "STATE GOVERNMENT"
+chamber = "house"
+date = "2023-06-05"
+full_action = "Reported as committed, June 5, 2023 [House]"
+pn = "0272"
+seq = 2
+
+[[actions]]
+action = "Laid on the table (Pursuant to House Rule 71)"
+chamber = "house"
+date = "2023-07-06"
+full_action = "Laid on the table (Pursuant to House Rule 71), July 6, 2023 [House]"
+pn = "0272"
+seq = 3
+
+[[printers_numbers]]
+pn = "0272"
+seq = 1
+
+[[sponsors]]
+member_id = "webster"
+palegis_name = "WEBSTER"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "schlossberg"
+palegis_name = "SCHLOSSBERG"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "madden"
+palegis_name = "MADDEN"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "sanchez"
+palegis_name = "SANCHEZ"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "hanbidge"
+palegis_name = "HANBIDGE"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "hill_evans"
+palegis_name = "HILL-EVANS"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "delloso"
+palegis_name = "DELLOSO"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "kinkead"
+palegis_name = "KINKEAD"
+role = "co"
+seq = 7
+
+[[sponsors]]
+member_id = "williams_dan"
+palegis_name = "D. WILLIAMS"
+role = "co"
+seq = 8
+
+[[sponsors]]
+member_id = "green"
+palegis_name = "GREEN"
+role = "co"
+seq = 9

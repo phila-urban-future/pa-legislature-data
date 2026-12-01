@@ -1,0 +1,41 @@
+bill_id = "sb1038"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20230SB1038"
+prime_sponsor = "coleman"
+session_year = "2023"
+status = "Referred to STATE GOVERNMENT, Jan. 10, 2024 [Senate]"
+title = "An Act amending the act of June 3, 1937 (P.L.1333, No.320), known as the Pennsylvania Election Code, in preliminary provisions, further providing for definitions; in county boards of elections, further providing for powers and duties of county boards; in preparation for and conduct of primaries and elections, further providing for manner of applying to vote, persons entitled to vote, voter's certificates, entries to be made in district register, numbered lists of voters and challenges and for what ballots shall be counted and manner of counting and defective ballots; in voting by qualified absentee electors, further providing for applications for official absentee ballots, for date of application for absentee ballot, for approval of application for absentee ballot, for absentee and mail-in electors files and lists, for official absentee voters ballots, for envelopes for official absentee ballots, for voting by absentee electors and for canvassing of official absentee ballots and mail-in ballots and providing for violation of provisions relating to absentee voting; and, in voting by qualified mail-in electors, further providing for applications for official mail-in ballots, for date of application for mail-in ballot and for approval of application for mail-in ballot, providing for mail-in electors' files and lists, further providing for official mail-in elector ballots, for envelopes for official mail-in ballots and for voting by mail-in electors and providing for violation of provisions relating to mail-in voting."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2023/sb1038"
+
+[[actions]]
+action = "Referred to"
+body = "STATE GOVERNMENT"
+chamber = "senate"
+date = "2024-01-10"
+full_action = "Referred to STATE GOVERNMENT, Jan. 10, 2024 [Senate]"
+pn = "1320"
+seq = 1
+
+[[printers_numbers]]
+pn = "1320"
+seq = 1
+
+[[sponsors]]
+member_id = "coleman"
+palegis_name = "COLEMAN"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "dush"
+palegis_name = "DUSH"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "hutchinson"
+palegis_name = "HUTCHINSON"
+role = "co"
+seq = 2

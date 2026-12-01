@@ -1,0 +1,114 @@
+bill_id = "hb2070"
+chamber = "house"
+outcome = "died"
+palegis_id = "20230HB2070"
+prime_sponsor = "schemel"
+session_year = "2023"
+status = "Laid on the table, March 26, 2024 [House]"
+title = "An Act amending Title 20 (Decedents, Estates and Fiduciaries) of the Pennsylvania Consolidated Statutes, in ownership of property and legal title and equitable estate, further providing for right to dispose of a decedent's remains."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2023/hb2070"
+
+[[actions]]
+action = "Referred to"
+body = "JUDICIARY"
+chamber = "house"
+date = "2024-02-27"
+full_action = "Referred to JUDICIARY, Feb. 27, 2024 [House]"
+pn = "2643"
+seq = 1
+
+[[actions]]
+action = "Reported as committed"
+body = "JUDICIARY"
+chamber = "house"
+date = "2024-03-26"
+full_action = "Reported as committed, March 26, 2024 [House]"
+pn = "2643"
+seq = 2
+
+[[actions]]
+action = "First consideration"
+chamber = "house"
+date = "2024-03-26"
+full_action = "First consideration, March 26, 2024 [House]"
+pn = "2643"
+seq = 3
+
+[[actions]]
+action = "Laid on the table"
+chamber = "house"
+date = "2024-03-26"
+full_action = "Laid on the table, March 26, 2024 [House]"
+pn = "2643"
+seq = 4
+
+[[printers_numbers]]
+pn = "2643"
+seq = 1
+
+[[sponsors]]
+member_id = "schemel"
+palegis_name = "SCHEMEL"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "kauffman"
+palegis_name = "KAUFFMAN"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "major"
+palegis_name = "MAJOR"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "kuzma"
+palegis_name = "KUZMA"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "rapp"
+palegis_name = "RAPP"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "moul"
+palegis_name = "MOUL"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "scheuren"
+palegis_name = "SCHEUREN"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "jozwiak"
+palegis_name = "JOZWIAK"
+role = "co"
+seq = 7
+
+[[sponsors]]
+member_id = "gleim"
+palegis_name = "GLEIM"
+role = "co"
+seq = 8
+
+[[sponsors]]
+member_id = "daley"
+palegis_name = "DALEY"
+role = "co"
+seq = 9
+
+[[sponsors]]
+member_id = "hanbidge"
+palegis_name = "HANBIDGE"
+role = "co"
+seq = 10

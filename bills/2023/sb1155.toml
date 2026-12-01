@@ -1,0 +1,118 @@
+bill_id = "sb1155"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20230SB1155"
+prime_sponsor = "argall"
+session_year = "2023"
+status = "Referred to EDUCATION, June 12, 2024 [House]"
+title = "An Act amending the act of March 10, 1949 (P.L.30, No.14), known as the Public School Code of 1949, in miscellaneous provisions relating to institutions of higher education, providing for Higher Education Task Force."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2023/sb1155"
+
+[[actions]]
+action = "Referred to"
+body = "EDUCATION"
+chamber = "senate"
+date = "2024-04-26"
+full_action = "Referred to EDUCATION, April 26, 2024 [Senate]"
+pn = "1560"
+seq = 1
+
+[[actions]]
+action = "Reported as committed"
+body = "EDUCATION"
+chamber = "senate"
+date = "2024-04-30"
+full_action = "Reported as committed, April 30, 2024 [Senate]"
+pn = "1560"
+seq = 2
+
+[[actions]]
+action = "First consideration"
+chamber = "senate"
+date = "2024-04-30"
+full_action = "First consideration, April 30, 2024 [Senate]"
+pn = "1560"
+seq = 3
+
+[[actions]]
+action = "Second consideration"
+chamber = "senate"
+date = "2024-05-01"
+full_action = "Second consideration, May 1, 2024 [Senate]"
+pn = "1560"
+seq = 4
+
+[[actions]]
+action = "Re-referred to"
+body = "APPROPRIATIONS"
+chamber = "senate"
+date = "2024-05-01"
+full_action = "Re-referred to APPROPRIATIONS, May 1, 2024 [Senate]"
+pn = "1560"
+seq = 5
+
+[[actions]]
+action = "Re-reported as committed"
+body = "APPROPRIATIONS"
+chamber = "senate"
+date = "2024-06-10"
+full_action = "Re-reported as committed, June 10, 2024 [Senate]"
+pn = "1560"
+seq = 6
+
+[[actions]]
+action = "Amended on third consideration"
+chamber = "senate"
+date = "2024-06-10"
+full_action = "Amended on third consideration, June 10, 2024 (29-21) [Senate]"
+pn = "1714"
+seq = 7
+tally = "29-21"
+
+[[actions]]
+action = "(Remarks see Senate Journal Page"
+chamber = "senate"
+date = "2024-06-10"
+full_action = "(Remarks see Senate Journal Page 442), June 10, 2024 [Senate]"
+pn = "1714"
+seq = 8
+
+[[actions]]
+action = "Third consideration and final passage"
+chamber = "senate"
+date = "2024-06-11"
+full_action = "Third consideration and final passage, June 11, 2024 (28-21) [Senate]"
+pn = "1714"
+seq = 9
+tally = "28-21"
+
+[[actions]]
+action = "In the House"
+chamber = "house"
+full_action = "In the House [House]"
+pn = "1714"
+seq = 10
+
+[[actions]]
+action = "Referred to"
+body = "EDUCATION"
+chamber = "house"
+date = "2024-06-12"
+full_action = "Referred to EDUCATION, June 12, 2024 [House]"
+pn = "1714"
+seq = 11
+
+[[printers_numbers]]
+pn = "1714"
+seq = 1
+
+[[printers_numbers]]
+pn = "1560"
+seq = 2
+
+[[sponsors]]
+member_id = "argall"
+palegis_name = "ARGALL"
+role = "prime"
+seq = 0

@@ -1,0 +1,29 @@
+bill_id = "hb2305"
+chamber = "house"
+outcome = "died"
+palegis_id = "20230HB2305"
+prime_sponsor = "marshall"
+session_year = "2023"
+status = "Referred to TRANSPORTATION, May 20, 2024 [House]"
+title = "An Act designating a bridge carrying the Pennsylvania Turnpike Mainline Eastbound over the Beaver River at mile marker 13.2 as the Colonel Joseph H. Thompson Memorial Bridge."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2023/hb2305"
+
+[[actions]]
+action = "Referred to"
+body = "TRANSPORTATION"
+chamber = "house"
+date = "2024-05-20"
+full_action = "Referred to TRANSPORTATION, May 20, 2024 [House]"
+pn = "3120"
+seq = 1
+
+[[printers_numbers]]
+pn = "3120"
+seq = 1
+
+[[sponsors]]
+member_id = "marshall"
+palegis_name = "MARSHALL"
+role = "prime"
+seq = 0

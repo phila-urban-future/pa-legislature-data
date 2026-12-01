@@ -1,0 +1,47 @@
+bill_id = "hb1813"
+chamber = "house"
+outcome = "died"
+palegis_id = "20230HB1813"
+prime_sponsor = "lawrence"
+session_year = "2023"
+status = "Referred to LOCAL GOVERNMENT, Nov. 2, 2023 [House]"
+title = "An Act amending the act of June 28, 1995 (P.L.89, No.18), known as the Conservation and Natural Resources Act, in preliminary provisions, further providing for findings and statement of purpose and definitions; in Department of Conservation and Natural Resources, further providing for forests and for parks, providing for preserves and further providing for community recreation and heritage conservation."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2023/hb1813"
+
+[[actions]]
+action = "Referred to"
+body = "LOCAL GOVERNMENT"
+chamber = "house"
+date = "2023-11-02"
+full_action = "Referred to LOCAL GOVERNMENT, Nov. 2, 2023 [House]"
+pn = "2245"
+seq = 1
+
+[[printers_numbers]]
+pn = "2245"
+seq = 1
+
+[[sponsors]]
+member_id = "lawrence"
+palegis_name = "LAWRENCE"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "borowski"
+palegis_name = "BOROWSKI"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "mentzer"
+palegis_name = "MENTZER"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "james"
+palegis_name = "JAMES"
+role = "co"
+seq = 3

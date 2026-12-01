@@ -1,0 +1,59 @@
+bill_id = "hb2519"
+chamber = "house"
+outcome = "died"
+palegis_id = "20230HB2519"
+prime_sponsor = "mackenzie"
+session_year = "2023"
+status = "Referred to EDUCATION, July 30, 2024 [House]"
+title = "An Act amending the act of March 10, 1949 (P.L.30, No.14), known as the Public School Code of 1949, in higher education accountability and transparency, further providing for comparison tool."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2023/hb2519"
+
+[[actions]]
+action = "Referred to"
+body = "EDUCATION"
+chamber = "house"
+date = "2024-07-30"
+full_action = "Referred to EDUCATION, July 30, 2024 [House]"
+pn = "3542"
+seq = 1
+
+[[printers_numbers]]
+pn = "3542"
+seq = 1
+
+[[sponsors]]
+member_id = "mackenzie"
+palegis_name = "M. MACKENZIE"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "mackenzie_h187"
+palegis_name = "R. MACKENZIE"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "bernstine"
+palegis_name = "BERNSTINE"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "hamm"
+palegis_name = "HAMM"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "rowe"
+palegis_name = "ROWE"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "jones_tom"
+palegis_name = "T. JONES"
+role = "co"
+seq = 5

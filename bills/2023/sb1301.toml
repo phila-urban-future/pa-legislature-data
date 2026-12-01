@@ -1,0 +1,53 @@
+bill_id = "sb1301"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20230SB1301"
+prime_sponsor = "boscola"
+session_year = "2023"
+status = "Referred to HEALTH AND HUMAN SERVICES, Aug. 20, 2024 [Senate]"
+title = "An Act amending Title 35 (Health and Safety) of the Pennsylvania Consolidated Statutes, providing for medical devices."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2023/sb1301"
+
+[[actions]]
+action = "Referred to"
+body = "HEALTH AND HUMAN SERVICES"
+chamber = "senate"
+date = "2024-08-20"
+full_action = "Referred to HEALTH AND HUMAN SERVICES, Aug. 20, 2024 [Senate]"
+pn = "1848"
+seq = 1
+
+[[printers_numbers]]
+pn = "1848"
+seq = 1
+
+[[sponsors]]
+member_id = "boscola"
+palegis_name = "BOSCOLA"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "fontana"
+palegis_name = "FONTANA"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "costa"
+palegis_name = "COSTA"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "brewster"
+palegis_name = "BREWSTER"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "miller_nick"
+palegis_name = "MILLER"
+role = "co"
+seq = 4

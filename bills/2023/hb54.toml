@@ -1,0 +1,59 @@
+bill_id = "hb54"
+chamber = "house"
+outcome = "died"
+palegis_id = "20230HB0054"
+prime_sponsor = "owlett"
+session_year = "2023"
+status = "Referred to JUDICIARY, March 7, 2023 [House]"
+title = "A Joint Resolution proposing an amendment to the Constitution of the Commonwealth of Pennsylvania, further providing for tenure of justices, judges and justices of the peace."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2023/hb54"
+
+[[actions]]
+action = "Referred to"
+body = "JUDICIARY"
+chamber = "house"
+date = "2023-03-07"
+full_action = "Referred to JUDICIARY, March 7, 2023 [House]"
+pn = "0043"
+seq = 1
+
+[[printers_numbers]]
+pn = "0043"
+seq = 1
+
+[[sponsors]]
+member_id = "owlett"
+palegis_name = "OWLETT"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "hamm"
+palegis_name = "HAMM"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "james"
+palegis_name = "JAMES"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "zimmerman"
+palegis_name = "ZIMMERMAN"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "jones_mike"
+palegis_name = "M. JONES"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "rowe"
+palegis_name = "ROWE"
+role = "co"
+seq = 5

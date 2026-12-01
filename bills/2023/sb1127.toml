@@ -1,0 +1,145 @@
+bill_id = "sb1127"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20230SB1127"
+prime_sponsor = "laughlin"
+session_year = "2023"
+status = "Referred to JUDICIARY, April 10, 2024 [House]"
+title = "An Act amending Title 42 (Judiciary and Judicial Procedure) of the Pennsylvania Consolidated Statutes, in general provisions relating to criminal proceedings, providing for citizenship status of criminal defendants."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2023/sb1127"
+
+[[actions]]
+action = "Referred to"
+body = "JUDICIARY"
+chamber = "senate"
+date = "2024-03-27"
+full_action = "Referred to JUDICIARY, March 27, 2024 [Senate]"
+pn = "1459"
+seq = 1
+
+[[actions]]
+action = "Reported as amended"
+body = "JUDICIARY"
+chamber = "senate"
+date = "2024-04-08"
+full_action = "Reported as amended, April 8, 2024 [Senate]"
+pn = "1513"
+seq = 2
+
+[[actions]]
+action = "First consideration"
+chamber = "senate"
+date = "2024-04-08"
+full_action = "First consideration, April 8, 2024 [Senate]"
+pn = "1513"
+seq = 3
+
+[[actions]]
+action = "Second consideration"
+chamber = "senate"
+date = "2024-04-09"
+full_action = "Second consideration, April 9, 2024 [Senate]"
+pn = "1513"
+seq = 4
+
+[[actions]]
+action = "Third consideration and final passage"
+chamber = "senate"
+date = "2024-04-10"
+full_action = "Third consideration and final passage, April 10, 2024 (34-16) [Senate]"
+pn = "1513"
+seq = 5
+tally = "34-16"
+
+[[actions]]
+action = "(Remarks see Senate Journal Page"
+chamber = "senate"
+date = "2024-04-10"
+full_action = "(Remarks see Senate Journal Page 200-201), April 10, 2024 [Senate]"
+pn = "1513"
+seq = 6
+
+[[actions]]
+action = "In the House"
+chamber = "house"
+full_action = "In the House [House]"
+pn = "1513"
+seq = 7
+
+[[actions]]
+action = "Referred to"
+body = "JUDICIARY"
+chamber = "house"
+date = "2024-04-10"
+full_action = "Referred to JUDICIARY, April 10, 2024 [House]"
+pn = "1513"
+seq = 8
+
+[[printers_numbers]]
+pn = "1513"
+seq = 1
+
+[[printers_numbers]]
+pn = "1459"
+seq = 2
+
+[[sponsors]]
+member_id = "laughlin"
+palegis_name = "LAUGHLIN"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "langerholc"
+palegis_name = "LANGERHOLC"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "gebhard"
+palegis_name = "GEBHARD"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "rothman"
+palegis_name = "ROTHMAN"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "pennycuick"
+palegis_name = "PENNYCUICK"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "phillips_hill"
+palegis_name = "PHILLIPS-HILL"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "regan"
+palegis_name = "REGAN"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "brooks"
+palegis_name = "BROOKS"
+role = "co"
+seq = 7
+
+[[sponsors]]
+member_id = "aument"
+palegis_name = "AUMENT"
+role = "co"
+seq = 8
+
+[[sponsors]]
+member_id = "ward_judy"
+palegis_name = "J. WARD"
+role = "co"
+seq = 9

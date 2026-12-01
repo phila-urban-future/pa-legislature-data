@@ -1,0 +1,133 @@
+bill_id = "hr398"
+chamber = "house"
+outcome = "passed"
+palegis_id = "20230HR0398"
+prime_sponsor = "schlossberg"
+session_year = "2023"
+status = "(Remarks see House Journal Page ), July 1, 2024 [House]"
+title = 'A Resolution designating the week of August 5 through 9, 2024, as "National Conference of State Legislatures Week" in Pennsylvania.'
+type = "House Resolution"
+url = "https://www.palegis.us/legislation/bills/2023/hr398"
+
+[[actions]]
+action = "Referred to"
+body = "STATE GOVERNMENT"
+chamber = "house"
+date = "2024-04-16"
+full_action = "Referred to STATE GOVERNMENT, April 16, 2024 [House]"
+pn = "2957"
+seq = 1
+
+[[actions]]
+action = "Reported as committed"
+body = "STATE GOVERNMENT"
+chamber = "house"
+date = "2024-06-03"
+full_action = "Reported as committed, June 3, 2024 [House]"
+pn = "2957"
+seq = 2
+
+[[actions]]
+action = "Adopted"
+chamber = "house"
+date = "2024-07-01"
+full_action = "Adopted, July 1, 2024 (179-23) [House]"
+pn = "2957"
+seq = 3
+tally = "179-23"
+
+[[actions]]
+action = "(Remarks see House Journal Page"
+chamber = "house"
+date = "2024-07-01"
+full_action = "(Remarks see House Journal Page ), July 1, 2024 [House]"
+pn = "2957"
+seq = 4
+
+[[printers_numbers]]
+pn = "2957"
+seq = 1
+
+[[sponsors]]
+member_id = "schlossberg"
+palegis_name = "SCHLOSSBERG"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "grove"
+palegis_name = "GROVE"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "hill_evans"
+palegis_name = "HILL-EVANS"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "giral"
+palegis_name = "GIRAL"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "kinsey"
+palegis_name = "KINSEY"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "sanchez"
+palegis_name = "SANCHEZ"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "mackenzie_h187"
+palegis_name = "R. MACKENZIE"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "khan"
+palegis_name = "KHAN"
+role = "co"
+seq = 7
+
+[[sponsors]]
+member_id = "hanbidge"
+palegis_name = "HANBIDGE"
+role = "co"
+seq = 8
+
+[[sponsors]]
+member_id = "rowe"
+palegis_name = "ROWE"
+role = "co"
+seq = 9
+
+[[sponsors]]
+member_id = "neilson"
+palegis_name = "NEILSON"
+role = "co"
+seq = 10
+
+[[sponsors]]
+member_id = "haddock"
+palegis_name = "HADDOCK"
+role = "co"
+seq = 11
+
+[[sponsors]]
+member_id = "bellmon"
+palegis_name = "BELLMON"
+role = "co"
+seq = 12
+
+[[sponsors]]
+member_id = "green"
+palegis_name = "GREEN"
+role = "co"
+seq = 13

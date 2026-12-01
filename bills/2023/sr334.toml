@@ -1,0 +1,123 @@
+bill_id = "sr334"
+chamber = "senate"
+outcome = "passed"
+palegis_id = "20230SR0334"
+prime_sponsor = "coleman"
+session_year = "2023"
+status = "(Remarks see Senate Journal Page ....), Oct. 22, 2024 [Senate]"
+title = "A Resolution directing the President of the Senate to instruct the Sergeant-at-Arms to bring Patrick M. Browne, Secretary of Revenue, before the bar of the Senate for refusal to comply with a subpoena issued by the Committee on Intergovernmental Operations."
+type = "Senate Resolution"
+url = "https://www.palegis.us/legislation/bills/2023/sr334"
+
+[[actions]]
+action = "Referred to"
+body = "RULES AND EXECUTIVE NOMINATIONS"
+chamber = "senate"
+date = "2024-09-18"
+full_action = "Referred to RULES AND EXECUTIVE NOMINATIONS, Sept. 18, 2024 [Senate]"
+pn = "1892"
+seq = 1
+
+[[actions]]
+action = "Reported as committed"
+body = "RULES AND EXECUTIVE NOMINATIONS"
+chamber = "senate"
+date = "2024-10-07"
+full_action = "Reported as committed, Oct. 7, 2024 [Senate]"
+pn = "1892"
+seq = 2
+
+[[actions]]
+action = "Adopted"
+chamber = "senate"
+date = "2024-10-08"
+full_action = "Adopted, Oct. 8, 2024 (28-22) [Senate]"
+pn = "1892"
+seq = 3
+tally = "28-22"
+
+[[actions]]
+action = "(Remarks see Senate Journal Page"
+chamber = "senate"
+date = "2024-10-08"
+full_action = "(Remarks see Senate Journal Page ....), Oct. 8, 2024 [Senate]"
+pn = "1892"
+seq = 4
+
+[[actions]]
+action = "(Remarks see Senate Journal Page"
+chamber = "senate"
+date = "2024-10-22"
+full_action = "(Remarks see Senate Journal Page ....), Oct. 22, 2024 [Senate]"
+pn = "1892"
+seq = 5
+
+[[printers_numbers]]
+pn = "1892"
+seq = 1
+
+[[sponsors]]
+member_id = "coleman"
+palegis_name = "COLEMAN"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "ward_kim"
+palegis_name = "K. WARD"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "pittman"
+palegis_name = "PITTMAN"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "martin"
+palegis_name = "MARTIN"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "aument"
+palegis_name = "AUMENT"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "phillips_hill"
+palegis_name = "PHILLIPS-HILL"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "hutchinson"
+palegis_name = "HUTCHINSON"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "disanto"
+palegis_name = "DiSANTO"
+role = "co"
+seq = 7
+
+[[sponsors]]
+member_id = "dush"
+palegis_name = "DUSH"
+role = "co"
+seq = 8
+
+[[sponsors]]
+member_id = "mastriano"
+palegis_name = "MASTRIANO"
+role = "co"
+seq = 9
+
+[[sponsors]]
+member_id = "rothman"
+palegis_name = "ROTHMAN"
+role = "co"
+seq = 10

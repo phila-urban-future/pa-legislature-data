@@ -1,0 +1,47 @@
+bill_id = "sb1098"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20230SB1098"
+prime_sponsor = "phillips_hill"
+session_year = "2023"
+status = "Referred to STATE GOVERNMENT, March 11, 2024 [Senate]"
+title = "An Act amending Title 65 (Public Officers) of the Pennsylvania Consolidated Statutes, in lobbying disclosure, further providing for prohibited activities."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2023/sb1098"
+
+[[actions]]
+action = "Referred to"
+body = "STATE GOVERNMENT"
+chamber = "senate"
+date = "2024-03-11"
+full_action = "Referred to STATE GOVERNMENT, March 11, 2024 [Senate]"
+pn = "1415"
+seq = 1
+
+[[printers_numbers]]
+pn = "1415"
+seq = 1
+
+[[sponsors]]
+member_id = "phillips_hill"
+palegis_name = "PHILLIPS-HILL"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "coleman"
+palegis_name = "COLEMAN"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "williams_lindsey"
+palegis_name = "L. WILLIAMS"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "ward_judy"
+palegis_name = "J. WARD"
+role = "co"
+seq = 3

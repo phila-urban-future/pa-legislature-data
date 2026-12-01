@@ -1,0 +1,45 @@
+bill_id = "hr472"
+chamber = "house"
+outcome = "passed"
+palegis_id = "20230HR0472"
+prime_sponsor = "leadbeter"
+session_year = "2023"
+status = "(Remarks see House Journal Page ), June 10, 2024 [House]"
+title = "A Resolution extending sincere condolences on the death of the Honorable Kent D. Shelhamer, Sr., a former member from North Centre Township, Columbia County."
+type = "House Resolution"
+url = "https://www.palegis.us/legislation/bills/2023/hr472"
+
+[[actions]]
+action = "INTRODUCED AS NONCONTROVERSIAL RESOLUTION UNDER RULE 35"
+chamber = "house"
+date = "2024-06-06"
+full_action = "INTRODUCED AS NONCONTROVERSIAL RESOLUTION UNDER RULE 35, June 6, 2024 [House]"
+pn = "3260"
+seq = 1
+
+[[actions]]
+action = "Adopted"
+chamber = "house"
+date = "2024-06-10"
+full_action = "Adopted, June 10, 2024 (201-0) [House]"
+pn = "3260"
+seq = 2
+tally = "201-0"
+
+[[actions]]
+action = "(Remarks see House Journal Page"
+chamber = "house"
+date = "2024-06-10"
+full_action = "(Remarks see House Journal Page ), June 10, 2024 [House]"
+pn = "3260"
+seq = 3
+
+[[printers_numbers]]
+pn = "3260"
+seq = 1
+
+[[sponsors]]
+member_id = "leadbeter"
+palegis_name = "LEADBETER"
+role = "prime"
+seq = 0

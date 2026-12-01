@@ -1,0 +1,103 @@
+bill_id = "hr33"
+chamber = "house"
+outcome = "passed"
+palegis_id = "20230HR0033"
+prime_sponsor = "struzzi"
+session_year = "2023"
+status = "(Remarks see House Journal Page 665), June 14, 2023 [House]"
+title = 'A Resolution recognizing the month of July 2023 as "Juvenile Arthritis Awareness Month" in Pennsylvania.'
+type = "House Resolution"
+url = "https://www.palegis.us/legislation/bills/2023/hr33"
+
+[[actions]]
+action = "Referred to"
+body = "HEALTH"
+chamber = "house"
+date = "2023-03-10"
+full_action = "Referred to HEALTH, March 10, 2023 [House]"
+pn = "0273"
+seq = 1
+
+[[actions]]
+action = "Reported as committed"
+body = "HEALTH"
+chamber = "house"
+date = "2023-05-22"
+full_action = "Reported as committed, May 22, 2023 [House]"
+pn = "0273"
+seq = 2
+
+[[actions]]
+action = "Adopted"
+chamber = "house"
+date = "2023-06-14"
+full_action = "Adopted, June 14, 2023 (202-1) [House]"
+pn = "0273"
+seq = 3
+tally = "202-1"
+
+[[actions]]
+action = "(Remarks see House Journal Page"
+chamber = "house"
+date = "2023-06-14"
+full_action = "(Remarks see House Journal Page 665), June 14, 2023 [House]"
+pn = "0273"
+seq = 4
+
+[[printers_numbers]]
+pn = "0273"
+seq = 1
+
+[[sponsors]]
+member_id = "struzzi"
+palegis_name = "STRUZZI"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "delloso"
+palegis_name = "DELLOSO"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "fee"
+palegis_name = "FEE"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "khan"
+palegis_name = "KHAN"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "kinsey"
+palegis_name = "KINSEY"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "pickett"
+palegis_name = "PICKETT"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "schmitt"
+palegis_name = "SCHMITT"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "neilson"
+palegis_name = "NEILSON"
+role = "co"
+seq = 7
+
+[[sponsors]]
+member_id = "gillen"
+palegis_name = "GILLEN"
+role = "co"
+seq = 8

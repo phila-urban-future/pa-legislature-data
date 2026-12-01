@@ -1,0 +1,53 @@
+bill_id = "hb569"
+chamber = "house"
+outcome = "died"
+palegis_id = "20230HB0569"
+prime_sponsor = "zimmerman"
+session_year = "2023"
+status = "Referred to LOCAL GOVERNMENT, March 20, 2023 [House]"
+title = "An Act amending Title 8 (Boroughs and Incorporated Towns) of the Pennsylvania Consolidated Statutes, in powers and duties of elected officials, further providing for powers of council and providing for waiver."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2023/hb569"
+
+[[actions]]
+action = "Referred to"
+body = "LOCAL GOVERNMENT"
+chamber = "house"
+date = "2023-03-20"
+full_action = "Referred to LOCAL GOVERNMENT, March 20, 2023 [House]"
+pn = "0541"
+seq = 1
+
+[[printers_numbers]]
+pn = "0541"
+seq = 1
+
+[[sponsors]]
+member_id = "zimmerman"
+palegis_name = "ZIMMERMAN"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "davis"
+palegis_name = "T. DAVIS"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "greiner"
+palegis_name = "GREINER"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "burgos"
+palegis_name = "BURGOS"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "jones_mike"
+palegis_name = "M. JONES"
+role = "co"
+seq = 4

@@ -1,0 +1,47 @@
+bill_id = "hb1068"
+chamber = "house"
+outcome = "died"
+palegis_id = "20230HB1068"
+prime_sponsor = "metzgar"
+session_year = "2023"
+status = "Referred to JUDICIARY, May 2, 2023 [House]"
+title = "An Act amending Title 61 (Prisons and Parole) of the Pennsylvania Consolidated Statutes, in general administration relating to correctional institutions, providing for inmate transfer to restricted unit."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2023/hb1068"
+
+[[actions]]
+action = "Referred to"
+body = "JUDICIARY"
+chamber = "house"
+date = "2023-05-02"
+full_action = "Referred to JUDICIARY, May 2, 2023 [House]"
+pn = "1095"
+seq = 1
+
+[[printers_numbers]]
+pn = "1095"
+seq = 1
+
+[[sponsors]]
+member_id = "metzgar"
+palegis_name = "METZGAR"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "staats"
+palegis_name = "STAATS"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "struzzi"
+palegis_name = "STRUZZI"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "zimmerman"
+palegis_name = "ZIMMERMAN"
+role = "co"
+seq = 3

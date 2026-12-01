@@ -1,0 +1,89 @@
+bill_id = "hr203"
+chamber = "house"
+outcome = "passed"
+palegis_id = "20230HR0203"
+prime_sponsor = "rapp"
+session_year = "2023"
+status = "Adopted, Oct. 2, 2023 (202-1) [House]"
+title = 'A Resolution designating the week of September 17 through 24, 2023, as "Idiopathic Pulmonary Fibrosis Research and Awareness Week" in Pennsylvania to increase awareness and understanding of idiopathic pulmonary fibrosis.'
+type = "House Resolution"
+url = "https://www.palegis.us/legislation/bills/2023/hr203"
+
+[[actions]]
+action = "Referred to"
+body = "HEALTH"
+chamber = "house"
+date = "2023-09-13"
+full_action = "Referred to HEALTH, Sept. 13, 2023 [House]"
+pn = "1984"
+seq = 1
+
+[[actions]]
+action = "Reported as committed"
+body = "HEALTH"
+chamber = "house"
+date = "2023-09-27"
+full_action = "Reported as committed, Sept. 27, 2023 [House]"
+pn = "1984"
+seq = 2
+
+[[actions]]
+action = "Adopted"
+chamber = "house"
+date = "2023-10-02"
+full_action = "Adopted, Oct. 2, 2023 (202-1) [House]"
+pn = "1984"
+seq = 3
+tally = "202-1"
+
+[[printers_numbers]]
+pn = "1984"
+seq = 1
+
+[[sponsors]]
+member_id = "rapp"
+palegis_name = "RAPP"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "zimmerman"
+palegis_name = "ZIMMERMAN"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "khan"
+palegis_name = "KHAN"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "causer"
+palegis_name = "CAUSER"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "haddock"
+palegis_name = "HADDOCK"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "pickett"
+palegis_name = "PICKETT"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "rowe"
+palegis_name = "ROWE"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "green"
+palegis_name = "GREEN"
+role = "co"
+seq = 7

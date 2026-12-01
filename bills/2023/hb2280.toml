@@ -1,0 +1,53 @@
+bill_id = "hb2280"
+chamber = "house"
+outcome = "died"
+palegis_id = "20230HB2280"
+prime_sponsor = "owlett"
+session_year = "2023"
+status = "Referred to STATE GOVERNMENT, May 14, 2024 [House]"
+title = "An Act providing for the protection of public investment from global risks, for duties of public funds and for an annual report."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2023/hb2280"
+
+[[actions]]
+action = "Referred to"
+body = "STATE GOVERNMENT"
+chamber = "house"
+date = "2024-05-14"
+full_action = "Referred to STATE GOVERNMENT, May 14, 2024 [House]"
+pn = "3087"
+seq = 1
+
+[[printers_numbers]]
+pn = "3087"
+seq = 1
+
+[[sponsors]]
+member_id = "owlett"
+palegis_name = "OWLETT"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "pickett"
+palegis_name = "PICKETT"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "mercuri"
+palegis_name = "MERCURI"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "scheuren"
+palegis_name = "SCHEUREN"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "armanini"
+palegis_name = "ARMANINI"
+role = "co"
+seq = 4

@@ -1,0 +1,59 @@
+bill_id = "hb1224"
+chamber = "house"
+outcome = "died"
+palegis_id = "20230HB1224"
+prime_sponsor = "warren"
+session_year = "2023"
+status = "Referred to LABOR AND INDUSTRY, May 24, 2023 [House]"
+title = "An Act providing for criteria for independent contractors in the traveling sales industry and for the powers and duties of the Department of Labor and Industry; and imposing penalties."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2023/hb1224"
+
+[[actions]]
+action = "Referred to"
+body = "LABOR AND INDUSTRY"
+chamber = "house"
+date = "2023-05-24"
+full_action = "Referred to LABOR AND INDUSTRY, May 24, 2023 [House]"
+pn = "1315"
+seq = 1
+
+[[printers_numbers]]
+pn = "1315"
+seq = 1
+
+[[sponsors]]
+member_id = "warren"
+palegis_name = "WARREN"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "sanchez"
+palegis_name = "SANCHEZ"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "delloso"
+palegis_name = "DELLOSO"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "howard"
+palegis_name = "HOWARD"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "madden"
+palegis_name = "MADDEN"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "hohenstein"
+palegis_name = "HOHENSTEIN"
+role = "co"
+seq = 5

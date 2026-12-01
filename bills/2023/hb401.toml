@@ -1,0 +1,47 @@
+bill_id = "hb401"
+chamber = "house"
+outcome = "died"
+palegis_id = "20230HB0401"
+prime_sponsor = "kauffman"
+session_year = "2023"
+status = "Referred to HEALTH, March 14, 2023 [House]"
+title = "An Act amending the act of April 9, 1929 (P.L.343, No.176), known as The Fiscal Code, in 2022-2023 budget implementation, further providing for Department of Human Services."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2023/hb401"
+
+[[actions]]
+action = "Referred to"
+body = "HEALTH"
+chamber = "house"
+date = "2023-03-14"
+full_action = "Referred to HEALTH, March 14, 2023 [House]"
+pn = "0368"
+seq = 1
+
+[[printers_numbers]]
+pn = "0368"
+seq = 1
+
+[[sponsors]]
+member_id = "kauffman"
+palegis_name = "KAUFFMAN"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "briggs"
+palegis_name = "BRIGGS"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "pickett"
+palegis_name = "PICKETT"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "jozwiak"
+palegis_name = "JOZWIAK"
+role = "co"
+seq = 3

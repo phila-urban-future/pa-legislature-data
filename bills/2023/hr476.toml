@@ -1,0 +1,91 @@
+bill_id = "hr476"
+chamber = "house"
+outcome = "passed"
+palegis_id = "20230HR0476"
+prime_sponsor = "nelson_napoleon"
+session_year = "2023"
+status = "(Remarks see House Journal Page ), June 25, 2024 [House]"
+title = 'A Resolution recognizing June 25, 2024, as "World Vitiligo Day" in Pennsylvania.'
+type = "House Resolution"
+url = "https://www.palegis.us/legislation/bills/2023/hr476"
+
+[[actions]]
+action = "Referred to"
+body = "HEALTH"
+chamber = "house"
+date = "2024-06-10"
+full_action = "Referred to HEALTH, June 10, 2024 [House]"
+pn = "3286"
+seq = 1
+
+[[actions]]
+action = "Reported as committed"
+body = "HEALTH"
+chamber = "house"
+date = "2024-06-12"
+full_action = "Reported as committed, June 12, 2024 [House]"
+pn = "3286"
+seq = 2
+
+[[actions]]
+action = "Adopted"
+chamber = "house"
+date = "2024-06-25"
+full_action = "Adopted, June 25, 2024 (201-1) [House]"
+pn = "3286"
+seq = 3
+tally = "201-1"
+
+[[actions]]
+action = "(Remarks see House Journal Page"
+chamber = "house"
+date = "2024-06-25"
+full_action = "(Remarks see House Journal Page ), June 25, 2024 [House]"
+pn = "3286"
+seq = 4
+
+[[printers_numbers]]
+pn = "3286"
+seq = 1
+
+[[sponsors]]
+member_id = "nelson_napoleon"
+palegis_name = "N. NELSON"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "hill_evans"
+palegis_name = "HILL-EVANS"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "sanchez"
+palegis_name = "SANCHEZ"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "hohenstein"
+palegis_name = "HOHENSTEIN"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "giral"
+palegis_name = "GIRAL"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "schlossberg"
+palegis_name = "SCHLOSSBERG"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "green"
+palegis_name = "GREEN"
+role = "co"
+seq = 6

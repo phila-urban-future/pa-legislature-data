@@ -1,0 +1,41 @@
+bill_id = "sb708"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20230SB0708"
+prime_sponsor = "boscola"
+session_year = "2023"
+status = "Referred to GAME AND FISHERIES, June 14, 2023 [Senate]"
+title = "An Act amending Title 34 (Game) of the Pennsylvania Consolidated Statutes, in game or wildlife protection, further providing for regulations."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2023/sb708"
+
+[[actions]]
+action = "Referred to"
+body = "GAME AND FISHERIES"
+chamber = "senate"
+date = "2023-06-14"
+full_action = "Referred to GAME AND FISHERIES, June 14, 2023 [Senate]"
+pn = "0878"
+seq = 1
+
+[[printers_numbers]]
+pn = "0878"
+seq = 1
+
+[[sponsors]]
+member_id = "boscola"
+palegis_name = "BOSCOLA"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "brewster"
+palegis_name = "BREWSTER"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "hutchinson"
+palegis_name = "HUTCHINSON"
+role = "co"
+seq = 2

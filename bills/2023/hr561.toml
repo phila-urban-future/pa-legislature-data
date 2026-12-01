@@ -1,0 +1,77 @@
+bill_id = "hr561"
+chamber = "house"
+outcome = "died"
+palegis_id = "20230HR0561"
+prime_sponsor = "marcell"
+session_year = "2023"
+status = "Referred to JUDICIARY, Oct. 9, 2024 [House]"
+title = 'A Resolution recognizing the month of January 2025 as "Stalking Awareness Month" in Pennsylvania.'
+type = "House Resolution"
+url = "https://www.palegis.us/legislation/bills/2023/hr561"
+
+[[actions]]
+action = "Referred to"
+body = "JUDICIARY"
+chamber = "house"
+date = "2024-10-09"
+full_action = "Referred to JUDICIARY, Oct. 9, 2024 [House]"
+pn = "3754"
+seq = 1
+
+[[printers_numbers]]
+pn = "3754"
+seq = 1
+
+[[sponsors]]
+member_id = "marcell"
+palegis_name = "MARCELL"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "labs"
+palegis_name = "LABS"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "major"
+palegis_name = "MAJOR"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "mihalek"
+palegis_name = "MIHALEK"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "tomlinson"
+palegis_name = "TOMLINSON"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "greiner"
+palegis_name = "GREINER"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "guenst"
+palegis_name = "GUENST"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "scheuren"
+palegis_name = "SCHEUREN"
+role = "co"
+seq = 7
+
+[[sponsors]]
+member_id = "powell"
+palegis_name = "POWELL"
+role = "co"
+seq = 8

@@ -1,0 +1,224 @@
+act_number = 10
+bill_id = "sb836"
+chamber = "senate"
+outcome = "passed"
+palegis_id = "20230SB0836"
+prime_sponsor = "farry"
+session_year = "2023"
+status = "Act No. 10 of 2023"
+title = "An Act amending Title 53 (Municipalities Generally) of the Pennsylvania Consolidated Statutes, in employees, further providing for definitions and for powers and duties of commission."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2023/sb836"
+
+[[actions]]
+action = "Referred to"
+body = "LAW AND JUSTICE"
+chamber = "senate"
+date = "2023-06-20"
+full_action = "Referred to LAW AND JUSTICE, June 20, 2023 [Senate]"
+pn = "0925"
+seq = 1
+
+[[actions]]
+action = "Reported as committed"
+body = "LAW AND JUSTICE"
+chamber = "senate"
+date = "2023-06-21"
+full_action = "Reported as committed, June 21, 2023 [Senate]"
+pn = "0925"
+seq = 2
+
+[[actions]]
+action = "First consideration"
+chamber = "senate"
+date = "2023-06-21"
+full_action = "First consideration, June 21, 2023 [Senate]"
+pn = "0925"
+seq = 3
+
+[[actions]]
+action = "Second consideration"
+chamber = "senate"
+date = "2023-06-22"
+full_action = "Second consideration, June 22, 2023 [Senate]"
+pn = "0925"
+seq = 4
+
+[[actions]]
+action = "Re-referred to"
+body = "APPROPRIATIONS"
+chamber = "senate"
+date = "2023-06-22"
+full_action = "Re-referred to APPROPRIATIONS, June 22, 2023 [Senate]"
+pn = "0925"
+seq = 5
+
+[[actions]]
+action = "Re-reported as committed"
+body = "APPROPRIATIONS"
+chamber = "senate"
+date = "2023-06-26"
+full_action = "Re-reported as committed, June 26, 2023 [Senate]"
+pn = "0925"
+seq = 6
+
+[[actions]]
+action = "Third consideration and final passage"
+chamber = "senate"
+date = "2023-06-26"
+full_action = "Third consideration and final passage, June 26, 2023 (49-0) [Senate]"
+pn = "0925"
+seq = 7
+tally = "49-0"
+
+[[actions]]
+action = "In the House"
+chamber = "house"
+full_action = "In the House [House]"
+pn = "0925"
+seq = 8
+
+[[actions]]
+action = "Referred to"
+body = "JUDICIARY"
+chamber = "house"
+date = "2023-06-27"
+full_action = "Referred to JUDICIARY, June 27, 2023 [House]"
+pn = "0925"
+seq = 9
+
+[[actions]]
+action = "Reported as committed"
+body = "JUDICIARY"
+chamber = "house"
+date = "2023-06-29"
+full_action = "Reported as committed, June 29, 2023 [House]"
+pn = "0925"
+seq = 10
+
+[[actions]]
+action = "First consideration"
+chamber = "house"
+date = "2023-06-29"
+full_action = "First consideration, June 29, 2023 [House]"
+pn = "0925"
+seq = 11
+
+[[actions]]
+action = "Laid on the table"
+chamber = "house"
+date = "2023-06-29"
+full_action = "Laid on the table, June 29, 2023 [House]"
+pn = "0925"
+seq = 12
+
+[[actions]]
+action = "Removed from table"
+chamber = "house"
+date = "2023-07-06"
+full_action = "Removed from table, July 6, 2023 [House]"
+pn = "0925"
+seq = 13
+
+[[actions]]
+action = "Second consideration"
+chamber = "house"
+date = "2023-09-27"
+full_action = "Second consideration, Sept. 27, 2023 [House]"
+pn = "0925"
+seq = 14
+
+[[actions]]
+action = "Re-referred to"
+body = "APPROPRIATIONS"
+chamber = "house"
+date = "2023-09-27"
+full_action = "Re-referred to APPROPRIATIONS, Sept. 27, 2023 [House]"
+pn = "0925"
+seq = 15
+
+[[actions]]
+action = "Re-reported as committed"
+body = "APPROPRIATIONS"
+chamber = "house"
+date = "2023-10-02"
+full_action = "Re-reported as committed, Oct. 2, 2023 [House]"
+pn = "0925"
+seq = 16
+
+[[actions]]
+action = "Third consideration and final passage"
+chamber = "house"
+date = "2023-10-02"
+full_action = "Third consideration and final passage, Oct. 2, 2023 (202-1) [House]"
+pn = "0925"
+seq = 17
+tally = "202-1"
+
+[[actions]]
+action = "Signed in Senate"
+chamber = "senate"
+date = "2023-10-03"
+full_action = "Signed in Senate, Oct. 3, 2023 [Senate]"
+pn = "0925"
+seq = 18
+
+[[actions]]
+action = "Signed in House"
+chamber = "house"
+date = "2023-10-03"
+full_action = "Signed in House, Oct. 3, 2023 [House]"
+pn = "0925"
+seq = 19
+
+[[actions]]
+action = "Presented to the Governor"
+chamber = "governor"
+date = "2023-10-04"
+full_action = "Presented to the Governor, Oct. 4, 2023"
+pn = "0925"
+seq = 20
+
+[[actions]]
+action = "Approved by the Governor"
+chamber = "governor"
+date = "2023-10-11"
+full_action = "Approved by the Governor, Oct. 11, 2023"
+pn = "0925"
+seq = 21
+
+[[actions]]
+action = "Act No."
+chamber = "governor"
+date = "2023-10-11"
+full_action = "Act No. 10 of 2023, Oct. 11, 2023"
+pn = "0925"
+seq = 22
+
+[[printers_numbers]]
+pn = "0925"
+seq = 1
+
+[[sponsors]]
+member_id = "farry"
+palegis_name = "FARRY"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "schwank"
+palegis_name = "SCHWANK"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "regan"
+palegis_name = "REGAN"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "brewster"
+palegis_name = "BREWSTER"
+role = "co"
+seq = 3

@@ -1,0 +1,53 @@
+bill_id = "hb2111"
+chamber = "house"
+outcome = "died"
+palegis_id = "20230HB2111"
+prime_sponsor = "green"
+session_year = "2023"
+status = "Referred to ENVIRONMENTAL RESOURCES AND ENERGY, March 14, 2024 [House]"
+title = "An Act amending Title 12 (Commerce and Trade) of the Pennsylvania Consolidated Statutes, in miscellaneous provisions, providing for bag usage."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2023/hb2111"
+
+[[actions]]
+action = "Referred to"
+body = "ENVIRONMENTAL RESOURCES AND ENERGY"
+chamber = "house"
+date = "2024-03-14"
+full_action = "Referred to ENVIRONMENTAL RESOURCES AND ENERGY, March 14, 2024 [House]"
+pn = "2695"
+seq = 1
+
+[[printers_numbers]]
+pn = "2695"
+seq = 1
+
+[[sponsors]]
+member_id = "green"
+palegis_name = "GREEN"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "hohenstein"
+palegis_name = "HOHENSTEIN"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "borowski"
+palegis_name = "BOROWSKI"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "brennan"
+palegis_name = "BRENNAN"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "daley"
+palegis_name = "DALEY"
+role = "co"
+seq = 4

@@ -1,0 +1,238 @@
+act_number = 2
+bill_id = "sb753"
+chamber = "senate"
+outcome = "passed"
+palegis_id = "20230SB0753"
+prime_sponsor = "kearney"
+session_year = "2023"
+status = "Act No. 2 of 2024"
+title = "An Act amending Title 8 (Boroughs and Incorporated Towns) of the Pennsylvania Consolidated Statutes, in associations and organizations, further providing for associations and organizations for mayors; in elections of officers, further providing for eligibility, for officers elected and for decrease in number of members of council; in powers, duties and rights of appointed officers and employees, further providing for appointments and incompatible offices and for police serving under cooperative agreement or contract; in corporate powers, further providing for specific powers; in taxation and finance, further providing for investment of funds; providing for solid waste collection and disposition; in ordinances, further providing for ordinances and resolutions and for publication; and making an editorial change."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2023/sb753"
+
+[[actions]]
+action = "Referred to"
+body = "LOCAL GOVERNMENT"
+chamber = "senate"
+date = "2023-06-01"
+full_action = "Referred to LOCAL GOVERNMENT, June 1, 2023 [Senate]"
+pn = "0800"
+seq = 1
+
+[[actions]]
+action = "Reported as committed"
+body = "LOCAL GOVERNMENT"
+chamber = "senate"
+date = "2023-06-06"
+full_action = "Reported as committed, June 6, 2023 [Senate]"
+pn = "0800"
+seq = 2
+
+[[actions]]
+action = "First consideration"
+chamber = "senate"
+date = "2023-06-06"
+full_action = "First consideration, June 6, 2023 [Senate]"
+pn = "0800"
+seq = 3
+
+[[actions]]
+action = "Second consideration"
+chamber = "senate"
+date = "2023-06-07"
+full_action = "Second consideration, June 7, 2023 [Senate]"
+pn = "0800"
+seq = 4
+
+[[actions]]
+action = "Re-referred to"
+body = "APPROPRIATIONS"
+chamber = "senate"
+date = "2023-06-07"
+full_action = "Re-referred to APPROPRIATIONS, June 7, 2023 [Senate]"
+pn = "0800"
+seq = 5
+
+[[actions]]
+action = "Re-reported as committed"
+body = "APPROPRIATIONS"
+chamber = "senate"
+date = "2023-06-21"
+full_action = "Re-reported as committed, June 21, 2023 [Senate]"
+pn = "0800"
+seq = 6
+
+[[actions]]
+action = "Third consideration and final passage"
+chamber = "senate"
+date = "2023-06-22"
+full_action = "Third consideration and final passage, June 22, 2023 (48-0) [Senate]"
+pn = "0800"
+seq = 7
+tally = "48-0"
+
+[[actions]]
+action = "(Remarks see Senate Journal Page"
+chamber = "senate"
+date = "2023-06-22"
+full_action = "(Remarks see Senate Journal Page 621), June 22, 2023 [Senate]"
+pn = "0800"
+seq = 8
+
+[[actions]]
+action = "In the House"
+chamber = "house"
+full_action = "In the House [House]"
+pn = "0800"
+seq = 9
+
+[[actions]]
+action = "Referred to"
+body = "LOCAL GOVERNMENT"
+chamber = "house"
+date = "2023-06-23"
+full_action = "Referred to LOCAL GOVERNMENT, June 23, 2023 [House]"
+pn = "0800"
+seq = 10
+
+[[actions]]
+action = "Reported as committed"
+body = "LOCAL GOVERNMENT"
+chamber = "house"
+date = "2023-10-18"
+full_action = "Reported as committed, Oct. 18, 2023 [House]"
+pn = "0800"
+seq = 11
+
+[[actions]]
+action = "First consideration"
+chamber = "house"
+date = "2023-10-18"
+full_action = "First consideration, Oct. 18, 2023 [House]"
+pn = "0800"
+seq = 12
+
+[[actions]]
+action = "Laid on the table"
+chamber = "house"
+date = "2023-10-18"
+full_action = "Laid on the table, Oct. 18, 2023 [House]"
+pn = "0800"
+seq = 13
+
+[[actions]]
+action = "Removed from table"
+chamber = "house"
+date = "2023-12-12"
+full_action = "Removed from table, Dec. 12, 2023 [House]"
+pn = "0800"
+seq = 14
+
+[[actions]]
+action = "Second consideration"
+chamber = "house"
+date = "2023-12-13"
+full_action = "Second consideration, Dec. 13, 2023 [House]"
+pn = "0800"
+seq = 15
+
+[[actions]]
+action = "Re-referred to"
+body = "APPROPRIATIONS"
+chamber = "house"
+date = "2023-12-13"
+full_action = "Re-referred to APPROPRIATIONS, Dec. 13, 2023 [House]"
+pn = "0800"
+seq = 16
+
+[[actions]]
+action = "Re-reported as committed"
+body = "APPROPRIATIONS"
+chamber = "house"
+date = "2024-03-18"
+full_action = "Re-reported as committed, March 18, 2024 [House]"
+pn = "0800"
+seq = 17
+
+[[actions]]
+action = "Third consideration and final passage"
+chamber = "house"
+date = "2024-03-18"
+full_action = "Third consideration and final passage, March 18, 2024 (135-66) [House]"
+pn = "0800"
+seq = 18
+tally = "135-66"
+
+[[actions]]
+action = "Signed in Senate"
+chamber = "senate"
+date = "2024-03-18"
+full_action = "Signed in Senate, March 18, 2024 [Senate]"
+pn = "0800"
+seq = 19
+
+[[actions]]
+action = "Signed in House"
+chamber = "house"
+date = "2024-03-19"
+full_action = "Signed in House, March 19, 2024 [House]"
+pn = "0800"
+seq = 20
+
+[[actions]]
+action = "Presented to the Governor"
+chamber = "governor"
+date = "2024-03-20"
+full_action = "Presented to the Governor, March 20, 2024"
+pn = "0800"
+seq = 21
+
+[[actions]]
+action = "Approved by the Governor"
+chamber = "governor"
+date = "2024-03-28"
+full_action = "Approved by the Governor, March 28, 2024"
+pn = "0800"
+seq = 22
+
+[[actions]]
+action = "Act No."
+chamber = "governor"
+date = "2024-03-28"
+full_action = "Act No. 2 of 2024, March 28, 2024"
+pn = "0800"
+seq = 23
+
+[[printers_numbers]]
+pn = "0800"
+seq = 1
+
+[[sponsors]]
+member_id = "kearney"
+palegis_name = "KEARNEY"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "hutchinson"
+palegis_name = "HUTCHINSON"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "dush"
+palegis_name = "DUSH"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "brown_rosemary"
+palegis_name = "BROWN"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "comitta"
+palegis_name = "COMITTA"
+role = "co"
+seq = 4

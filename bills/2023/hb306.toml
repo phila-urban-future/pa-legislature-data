@@ -1,0 +1,71 @@
+bill_id = "hb306"
+chamber = "house"
+outcome = "died"
+palegis_id = "20230HB0306"
+prime_sponsor = "harkins"
+session_year = "2023"
+status = "Referred to FINANCE, March 10, 2023 [House]"
+title = "An Act amending the act of March 4, 1971 (P.L.6, No.2), known as the Tax Reform Code of 1971, providing for stillbirth tax credit."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2023/hb306"
+
+[[actions]]
+action = "Referred to"
+body = "FINANCE"
+chamber = "house"
+date = "2023-03-10"
+full_action = "Referred to FINANCE, March 10, 2023 [House]"
+pn = "0261"
+seq = 1
+
+[[printers_numbers]]
+pn = "0261"
+seq = 1
+
+[[sponsors]]
+member_id = "harkins"
+palegis_name = "HARKINS"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "hill_evans"
+palegis_name = "HILL-EVANS"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "sanchez"
+palegis_name = "SANCHEZ"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "guenst"
+palegis_name = "GUENST"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "madden"
+palegis_name = "MADDEN"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "gillen"
+palegis_name = "GILLEN"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "daley"
+palegis_name = "DALEY"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "boyd"
+palegis_name = "BOYD"
+role = "co"
+seq = 7

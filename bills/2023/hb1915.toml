@@ -1,0 +1,71 @@
+bill_id = "hb1915"
+chamber = "house"
+outcome = "died"
+palegis_id = "20230HB1915"
+prime_sponsor = "stambaugh"
+session_year = "2023"
+status = "Referred to APPROPRIATIONS, Dec. 12, 2023 [House]"
+title = "An Act amending the act of April 9, 1929 (P.L.343, No.176), known as The Fiscal Code, in Board of Finance and Revenue, further providing for restricted account within Agricultural College Land Scrip Fund; and making an appropriation."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2023/hb1915"
+
+[[actions]]
+action = "Referred to"
+body = "APPROPRIATIONS"
+chamber = "house"
+date = "2023-12-12"
+full_action = "Referred to APPROPRIATIONS, Dec. 12, 2023 [House]"
+pn = "2426"
+seq = 1
+
+[[printers_numbers]]
+pn = "2426"
+seq = 1
+
+[[sponsors]]
+member_id = "stambaugh"
+palegis_name = "STAMBAUGH"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "gleim"
+palegis_name = "GLEIM"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "kauffman"
+palegis_name = "KAUFFMAN"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "greiner"
+palegis_name = "GREINER"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "hamm"
+palegis_name = "HAMM"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "leadbeter"
+palegis_name = "LEADBETER"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "rowe"
+palegis_name = "ROWE"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "zimmerman"
+palegis_name = "ZIMMERMAN"
+role = "co"
+seq = 7

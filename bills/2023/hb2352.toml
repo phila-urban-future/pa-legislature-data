@@ -1,0 +1,59 @@
+bill_id = "hb2352"
+chamber = "house"
+outcome = "died"
+palegis_id = "20230HB2352"
+prime_sponsor = "marcell"
+session_year = "2023"
+status = "Referred to JUDICIARY, June 10, 2024 [House]"
+title = "An Act amending Title 18 (Crimes and Offenses) of the Pennsylvania Consolidated Statutes, in burglary and other criminal intrusion, providing for the offense of institutional trespass."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2023/hb2352"
+
+[[actions]]
+action = "Referred to"
+body = "JUDICIARY"
+chamber = "house"
+date = "2024-06-10"
+full_action = "Referred to JUDICIARY, June 10, 2024 [House]"
+pn = "3282"
+seq = 1
+
+[[printers_numbers]]
+pn = "3282"
+seq = 1
+
+[[sponsors]]
+member_id = "marcell"
+palegis_name = "MARCELL"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "white"
+palegis_name = "WHITE"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "scheuren"
+palegis_name = "SCHEUREN"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "staats"
+palegis_name = "STAATS"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "grove"
+palegis_name = "GROVE"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "kuzma"
+palegis_name = "KUZMA"
+role = "co"
+seq = 5

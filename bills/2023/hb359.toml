@@ -1,0 +1,65 @@
+bill_id = "hb359"
+chamber = "house"
+outcome = "died"
+palegis_id = "20230HB0359"
+prime_sponsor = "pisciottano_h38"
+session_year = "2023"
+status = "Referred to COMMERCE, March 14, 2023 [House]"
+title = "An Act amending Title 64 (Public Authorities and Quasi-Public Corporations) of the Pennsylvania Consolidated Statutes, in Commonwealth Financing Authority, further providing for indebtedness."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2023/hb359"
+
+[[actions]]
+action = "Referred to"
+body = "COMMERCE"
+chamber = "house"
+date = "2023-03-14"
+full_action = "Referred to COMMERCE, March 14, 2023 [House]"
+pn = "0326"
+seq = 1
+
+[[printers_numbers]]
+pn = "0326"
+seq = 1
+
+[[sponsors]]
+member_id = "pisciottano_h38"
+palegis_name = "PISCIOTTANO"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "schlossberg"
+palegis_name = "SCHLOSSBERG"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "haddock"
+palegis_name = "HADDOCK"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "hill_evans"
+palegis_name = "HILL-EVANS"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "burgos"
+palegis_name = "BURGOS"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "sanchez"
+palegis_name = "SANCHEZ"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "deasy"
+palegis_name = "DEASY"
+role = "co"
+seq = 6

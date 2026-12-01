@@ -1,0 +1,78 @@
+bill_id = "hb2449"
+chamber = "house"
+outcome = "died"
+palegis_id = "20230HB2449"
+prime_sponsor = "freeman"
+session_year = "2023"
+status = "Laid on the table, Sept. 30, 2024 [House]"
+title = "An Act amending the act of May 1, 1933 (P.L.103, No.69), known as The Second Class Township Code, in election of officers and vacancies in office, further providing for vacancies in general."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2023/hb2449"
+
+[[actions]]
+action = "Referred to"
+body = "LOCAL GOVERNMENT"
+chamber = "house"
+date = "2024-06-26"
+full_action = "Referred to LOCAL GOVERNMENT, June 26, 2024 [House]"
+pn = "3400"
+seq = 1
+
+[[actions]]
+action = "Reported as committed"
+body = "LOCAL GOVERNMENT"
+chamber = "house"
+date = "2024-09-30"
+full_action = "Reported as committed, Sept. 30, 2024 [House]"
+pn = "3400"
+seq = 2
+
+[[actions]]
+action = "First consideration"
+chamber = "house"
+date = "2024-09-30"
+full_action = "First consideration, Sept. 30, 2024 [House]"
+pn = "3400"
+seq = 3
+
+[[actions]]
+action = "Laid on the table"
+chamber = "house"
+date = "2024-09-30"
+full_action = "Laid on the table, Sept. 30, 2024 [House]"
+pn = "3400"
+seq = 4
+
+[[printers_numbers]]
+pn = "3400"
+seq = 1
+
+[[sponsors]]
+member_id = "freeman"
+palegis_name = "FREEMAN"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "sappey"
+palegis_name = "SAPPEY"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "smith_wade_el"
+palegis_name = "SMITH-WADE-EL"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "james"
+palegis_name = "JAMES"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "moul"
+palegis_name = "MOUL"
+role = "co"
+seq = 4

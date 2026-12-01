@@ -1,0 +1,45 @@
+bill_id = "hr9"
+chamber = "house"
+outcome = "passed"
+palegis_id = "20230HR0009"
+prime_sponsor = "schweyer"
+session_year = "2023"
+status = "(Remarks see House Journal Page 34-40), March 1, 2023 [House]"
+title = "A Resolution providing for the adoption of a temporary rule relating to the consideration of a resolution providing for the 2023-2024 General Operating Rules of the House of Representatives."
+type = "House Resolution"
+url = "https://www.palegis.us/legislation/bills/2023/hr9"
+
+[[actions]]
+action = "Introduced"
+chamber = "house"
+date = "2023-03-01"
+full_action = "Introduced, March 1, 2023 [House]"
+pn = "0003"
+seq = 1
+
+[[actions]]
+action = "Adopted"
+chamber = "house"
+date = "2023-03-01"
+full_action = "Adopted, March 1, 2023 (102-100) [House]"
+pn = "0003"
+seq = 2
+tally = "102-100"
+
+[[actions]]
+action = "(Remarks see House Journal Page"
+chamber = "house"
+date = "2023-03-01"
+full_action = "(Remarks see House Journal Page 34-40), March 1, 2023 [House]"
+pn = "0003"
+seq = 3
+
+[[printers_numbers]]
+pn = "0003"
+seq = 1
+
+[[sponsors]]
+member_id = "schweyer"
+palegis_name = "SCHWEYER"
+role = "prime"
+seq = 0

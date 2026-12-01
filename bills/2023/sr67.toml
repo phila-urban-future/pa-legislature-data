@@ -1,0 +1,71 @@
+bill_id = "sr67"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20230SR0067"
+prime_sponsor = "dush"
+session_year = "2023"
+status = "Referred to ENVIRONMENTAL RESOURCES AND ENERGY, March 15, 2023 [Senate]"
+title = "A Resolution directing the Joint State Government Commission to conduct a study of the economic, environmental and health impacts relating to development of the critical mineral industry in this Commonwealth."
+type = "Senate Resolution"
+url = "https://www.palegis.us/legislation/bills/2023/sr67"
+
+[[actions]]
+action = "Referred to"
+body = "ENVIRONMENTAL RESOURCES AND ENERGY"
+chamber = "senate"
+date = "2023-03-15"
+full_action = "Referred to ENVIRONMENTAL RESOURCES AND ENERGY, March 15, 2023 [Senate]"
+pn = "0483"
+seq = 1
+
+[[printers_numbers]]
+pn = "0483"
+seq = 1
+
+[[sponsors]]
+member_id = "dush"
+palegis_name = "DUSH"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "brewster"
+palegis_name = "BREWSTER"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "miller_nick"
+palegis_name = "MILLER"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "phillips_hill"
+palegis_name = "PHILLIPS-HILL"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "vogel"
+palegis_name = "VOGEL"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "hutchinson"
+palegis_name = "HUTCHINSON"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "robinson"
+palegis_name = "ROBINSON"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "culver"
+palegis_name = "CULVER"
+role = "co"
+seq = 7

@@ -1,0 +1,83 @@
+bill_id = "hb753"
+chamber = "house"
+outcome = "died"
+palegis_id = "20230HB0753"
+prime_sponsor = "bonner"
+session_year = "2023"
+status = "Referred to HEALTH, March 28, 2023 [House]"
+title = "An Act amending Title 18 (Crimes and Offenses) of the Pennsylvania Consolidated Statutes, in abortion, further providing for medical consultation and judgment."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2023/hb753"
+
+[[actions]]
+action = "Referred to"
+body = "HEALTH"
+chamber = "house"
+date = "2023-03-28"
+full_action = "Referred to HEALTH, March 28, 2023 [House]"
+pn = "0702"
+seq = 1
+
+[[printers_numbers]]
+pn = "0702"
+seq = 1
+
+[[sponsors]]
+member_id = "bonner"
+palegis_name = "BONNER"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "james"
+palegis_name = "JAMES"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "jones_mike"
+palegis_name = "M. JONES"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "jozwiak"
+palegis_name = "JOZWIAK"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "kauffman"
+palegis_name = "KAUFFMAN"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "oberlander"
+palegis_name = "OBERLANDER"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "owlett"
+palegis_name = "OWLETT"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "rowe"
+palegis_name = "ROWE"
+role = "co"
+seq = 7
+
+[[sponsors]]
+member_id = "scialabba"
+palegis_name = "SCIALABBA"
+role = "co"
+seq = 8
+
+[[sponsors]]
+member_id = "zimmerman"
+palegis_name = "ZIMMERMAN"
+role = "co"
+seq = 9

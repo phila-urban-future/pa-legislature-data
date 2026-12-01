@@ -1,0 +1,41 @@
+bill_id = "hb440"
+chamber = "house"
+outcome = "died"
+palegis_id = "20230HB0440"
+prime_sponsor = "flood"
+session_year = "2023"
+status = "Referred to CHILDREN AND YOUTH, March 15, 2023 [House]"
+title = "An Act amending Title 23 (Domestic Relations) of the Pennsylvania Consolidated Statutes, in child protective services, further providing for investigation of reports."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2023/hb440"
+
+[[actions]]
+action = "Referred to"
+body = "CHILDREN AND YOUTH"
+chamber = "house"
+date = "2023-03-15"
+full_action = "Referred to CHILDREN AND YOUTH, March 15, 2023 [House]"
+pn = "0407"
+seq = 1
+
+[[printers_numbers]]
+pn = "0407"
+seq = 1
+
+[[sponsors]]
+member_id = "flood"
+palegis_name = "FLOOD"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "mackenzie_h187"
+palegis_name = "R. MACKENZIE"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "heffley"
+palegis_name = "HEFFLEY"
+role = "co"
+seq = 2

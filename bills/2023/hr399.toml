@@ -1,0 +1,106 @@
+bill_id = "hr399"
+chamber = "house"
+outcome = "died"
+palegis_id = "20230HR0399"
+prime_sponsor = "warner"
+session_year = "2023"
+status = "Laid on the table (Pursuant to House Rule 71), June 25, 2024 [House]"
+title = 'A Resolution recognizing the week of May 12 through 18, 2024, as "Food Allergy Awareness Week" in Pennsylvania.'
+type = "House Resolution"
+url = "https://www.palegis.us/legislation/bills/2023/hr399"
+
+[[actions]]
+action = "Referred to"
+body = "AGRICULTURE AND RURAL AFFAIRS"
+chamber = "house"
+date = "2024-04-16"
+full_action = "Referred to AGRICULTURE AND RURAL AFFAIRS, April 16, 2024 [House]"
+pn = "2963"
+seq = 1
+
+[[actions]]
+action = "Reported as committed"
+body = "AGRICULTURE AND RURAL AFFAIRS"
+chamber = "house"
+date = "2024-04-30"
+full_action = "Reported as committed, April 30, 2024 [House]"
+pn = "2963"
+seq = 2
+
+[[actions]]
+action = "Laid on the table (Pursuant to House Rule 71)"
+chamber = "house"
+date = "2024-06-25"
+full_action = "Laid on the table (Pursuant to House Rule 71), June 25, 2024 [House]"
+pn = "2963"
+seq = 3
+
+[[printers_numbers]]
+pn = "2963"
+seq = 1
+
+[[sponsors]]
+member_id = "warner"
+palegis_name = "WARNER"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "bernstine"
+palegis_name = "BERNSTINE"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "ciresi"
+palegis_name = "CIRESI"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "daley"
+palegis_name = "DALEY"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "jozwiak"
+palegis_name = "JOZWIAK"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "mackenzie"
+palegis_name = "M. MACKENZIE"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "marcell"
+palegis_name = "MARCELL"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "neilson"
+palegis_name = "NEILSON"
+role = "co"
+seq = 7
+
+[[sponsors]]
+member_id = "pashinski"
+palegis_name = "PASHINSKI"
+role = "co"
+seq = 8
+
+[[sponsors]]
+member_id = "rowe"
+palegis_name = "ROWE"
+role = "co"
+seq = 9
+
+[[sponsors]]
+member_id = "venkat"
+palegis_name = "VENKAT"
+role = "co"
+seq = 10

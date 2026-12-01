@@ -1,0 +1,89 @@
+bill_id = "hb2459"
+chamber = "house"
+outcome = "died"
+palegis_id = "20230HB2459"
+prime_sponsor = "probst"
+session_year = "2023"
+status = "Referred to HEALTH, June 27, 2024 [House]"
+title = "An Act amending Title 23 (Domestic Relations) of the Pennsylvania Consolidated Statutes, in decrees and records, further providing for definitions and for original birth record."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2023/hb2459"
+
+[[actions]]
+action = "Referred to"
+body = "HEALTH"
+chamber = "house"
+date = "2024-06-27"
+full_action = "Referred to HEALTH, June 27, 2024 [House]"
+pn = "3431"
+seq = 1
+
+[[printers_numbers]]
+pn = "3431"
+seq = 1
+
+[[sponsors]]
+member_id = "probst"
+palegis_name = "PROBST"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "giral"
+palegis_name = "GIRAL"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "rabb"
+palegis_name = "RABB"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "steele"
+palegis_name = "STEELE"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "hohenstein"
+palegis_name = "HOHENSTEIN"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "haddock"
+palegis_name = "HADDOCK"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "rader"
+palegis_name = "RADER"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "cepeda_freytiz"
+palegis_name = "CEPEDA-FREYTIZ"
+role = "co"
+seq = 7
+
+[[sponsors]]
+member_id = "zimmerman"
+palegis_name = "ZIMMERMAN"
+role = "co"
+seq = 8
+
+[[sponsors]]
+member_id = "daley"
+palegis_name = "DALEY"
+role = "co"
+seq = 9
+
+[[sponsors]]
+member_id = "green"
+palegis_name = "GREEN"
+role = "co"
+seq = 10

@@ -1,0 +1,73 @@
+bill_id = "hr566"
+chamber = "house"
+outcome = "passed"
+palegis_id = "20230HR0566"
+prime_sponsor = "munroe"
+session_year = "2023"
+status = "(Remarks see House Journal Page ), Oct. 22, 2024 [House]"
+title = 'A Resolution designating August 4, 2025, as "BAPS Day" in Pennsylvania.'
+type = "House Resolution"
+url = "https://www.palegis.us/legislation/bills/2023/hr566"
+
+[[actions]]
+action = "Referred to"
+body = "APPROPRIATIONS"
+chamber = "house"
+date = "2024-10-20"
+full_action = "Referred to APPROPRIATIONS, Oct. 20, 2024 [House]"
+pn = "3766"
+seq = 1
+
+[[actions]]
+action = "Reported as committed"
+body = "APPROPRIATIONS"
+chamber = "house"
+date = "2024-10-21"
+full_action = "Reported as committed, Oct. 21, 2024 [House]"
+pn = "3766"
+seq = 2
+
+[[actions]]
+action = "Amended"
+chamber = "house"
+date = "2024-10-22"
+full_action = "Amended, Oct. 22, 2024 [House]"
+pn = "3789"
+seq = 3
+
+[[actions]]
+action = "Adopted"
+chamber = "house"
+date = "2024-10-22"
+full_action = "Adopted, Oct. 22, 2024 (150-52) [House]"
+pn = "3789"
+seq = 4
+tally = "150-52"
+
+[[actions]]
+action = "(Remarks see House Journal Page"
+chamber = "house"
+date = "2024-10-22"
+full_action = "(Remarks see House Journal Page ), Oct. 22, 2024 [House]"
+pn = "3789"
+seq = 5
+
+[[printers_numbers]]
+pn = "3789"
+seq = 1
+
+[[printers_numbers]]
+pn = "3766"
+seq = 2
+
+[[sponsors]]
+member_id = "munroe"
+palegis_name = "MUNROE"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "davis"
+palegis_name = "T. DAVIS"
+role = "co"
+seq = 1

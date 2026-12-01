@@ -1,0 +1,29 @@
+bill_id = "hr600"
+chamber = "house"
+outcome = "died"
+palegis_id = "20230HR0600"
+prime_sponsor = "kaufer"
+session_year = "2023"
+status = "Referred to RULES, Oct. 25, 2024 [House]"
+title = "A Resolution amending the Rules of the House of Representatives to provide for the seating of members."
+type = "House Resolution"
+url = "https://www.palegis.us/legislation/bills/2023/hr600"
+
+[[actions]]
+action = "Referred to"
+body = "RULES"
+chamber = "house"
+date = "2024-10-25"
+full_action = "Referred to RULES, Oct. 25, 2024 [House]"
+pn = "3807"
+seq = 1
+
+[[printers_numbers]]
+pn = "3807"
+seq = 1
+
+[[sponsors]]
+member_id = "kaufer"
+palegis_name = "KAUFER"
+role = "prime"
+seq = 0

@@ -1,0 +1,41 @@
+bill_id = "hb2368"
+chamber = "house"
+outcome = "died"
+palegis_id = "20230HB2368"
+prime_sponsor = "ortitay"
+session_year = "2023"
+status = "Referred to HEALTH, June 3, 2024 [House]"
+title = "An Act amending Title 35 (Health and Safety) of the Pennsylvania Consolidated Statutes, in Commonwealth services, providing for emergency stockpiles and medical countermeasures."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2023/hb2368"
+
+[[actions]]
+action = "Referred to"
+body = "HEALTH"
+chamber = "house"
+date = "2024-06-03"
+full_action = "Referred to HEALTH, June 3, 2024 [House]"
+pn = "3206"
+seq = 1
+
+[[printers_numbers]]
+pn = "3206"
+seq = 1
+
+[[sponsors]]
+member_id = "ortitay"
+palegis_name = "ORTITAY"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "james"
+palegis_name = "JAMES"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "stender"
+palegis_name = "STENDER"
+role = "co"
+seq = 2

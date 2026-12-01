@@ -1,0 +1,71 @@
+bill_id = "hb727"
+chamber = "house"
+outcome = "died"
+palegis_id = "20230HB0727"
+prime_sponsor = "rozzi"
+session_year = "2023"
+status = "Referred to APPROPRIATIONS, March 28, 2023 [House]"
+title = "An Act amending the act of March 10, 1949 (P.L.30, No.14), known as the Public School Code of 1949, in the State System of Higher Education, providing for equalization of appropriations."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2023/hb727"
+
+[[actions]]
+action = "Referred to"
+body = "APPROPRIATIONS"
+chamber = "house"
+date = "2023-03-28"
+full_action = "Referred to APPROPRIATIONS, March 28, 2023 [House]"
+pn = "0670"
+seq = 1
+
+[[printers_numbers]]
+pn = "0670"
+seq = 1
+
+[[sponsors]]
+member_id = "rozzi"
+palegis_name = "ROZZI"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "hill_evans"
+palegis_name = "HILL-EVANS"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "kinsey"
+palegis_name = "KINSEY"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "madden"
+palegis_name = "MADDEN"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "sanchez"
+palegis_name = "SANCHEZ"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "kinkead"
+palegis_name = "KINKEAD"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "conklin"
+palegis_name = "CONKLIN"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "green"
+palegis_name = "GREEN"
+role = "co"
+seq = 7

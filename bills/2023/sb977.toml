@@ -1,0 +1,159 @@
+bill_id = "sb977"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20230SB0977"
+prime_sponsor = "farry"
+session_year = "2023"
+status = "Referred to TRANSPORTATION, Dec. 12, 2023 [House]"
+title = "An Act amending Title 75 (Vehicles) of the Pennsylvania Consolidated Statutes, in miscellaneous provisions relating to operation of vehicles, providing for the offense of interference with operation or movement of a public transit vehicle."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2023/sb977"
+
+[[actions]]
+action = "Referred to"
+body = "TRANSPORTATION"
+chamber = "senate"
+date = "2023-11-13"
+full_action = "Referred to TRANSPORTATION, Nov. 13, 2023 [Senate]"
+pn = "1224"
+seq = 1
+
+[[actions]]
+action = "Reported as committed"
+body = "TRANSPORTATION"
+chamber = "senate"
+date = "2023-11-14"
+full_action = "Reported as committed, Nov. 14, 2023 [Senate]"
+pn = "1224"
+seq = 2
+
+[[actions]]
+action = "First consideration"
+chamber = "senate"
+date = "2023-11-14"
+full_action = "First consideration, Nov. 14, 2023 [Senate]"
+pn = "1224"
+seq = 3
+
+[[actions]]
+action = "Second consideration"
+chamber = "senate"
+date = "2023-11-15"
+full_action = "Second consideration, Nov. 15, 2023 [Senate]"
+pn = "1224"
+seq = 4
+
+[[actions]]
+action = "Third consideration and final passage"
+chamber = "senate"
+date = "2023-12-11"
+full_action = "Third consideration and final passage, Dec. 11, 2023 (47-1) [Senate]"
+pn = "1224"
+seq = 5
+tally = "47-1"
+
+[[actions]]
+action = "(Remarks see Senate Journal Page"
+chamber = "senate"
+date = "2023-12-11"
+full_action = "(Remarks see Senate Journal Page 1102-1104), Dec. 11, 2023 [Senate]"
+pn = "1224"
+seq = 6
+
+[[actions]]
+action = "In the House"
+chamber = "house"
+full_action = "In the House [House]"
+pn = "1224"
+seq = 7
+
+[[actions]]
+action = "Referred to"
+body = "TRANSPORTATION"
+chamber = "house"
+date = "2023-12-12"
+full_action = "Referred to TRANSPORTATION, Dec. 12, 2023 [House]"
+pn = "1224"
+seq = 8
+
+[[printers_numbers]]
+pn = "1224"
+seq = 1
+
+[[sponsors]]
+member_id = "farry"
+palegis_name = "FARRY"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "tartaglione"
+palegis_name = "TARTAGLIONE"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "langerholc"
+palegis_name = "LANGERHOLC"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "kane"
+palegis_name = "KANE"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "brewster"
+palegis_name = "BREWSTER"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "costa"
+palegis_name = "COSTA"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "pennycuick"
+palegis_name = "PENNYCUICK"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "argall"
+palegis_name = "ARGALL"
+role = "co"
+seq = 7
+
+[[sponsors]]
+member_id = "haywood"
+palegis_name = "HAYWOOD"
+role = "co"
+seq = 8
+
+[[sponsors]]
+member_id = "miller_nick"
+palegis_name = "MILLER"
+role = "co"
+seq = 9
+
+[[sponsors]]
+member_id = "dillon"
+palegis_name = "DILLON"
+role = "co"
+seq = 10
+
+[[sponsors]]
+member_id = "robinson"
+palegis_name = "ROBINSON"
+role = "co"
+seq = 11
+
+[[sponsors]]
+member_id = "dush"
+palegis_name = "DUSH"
+role = "co"
+seq = 12

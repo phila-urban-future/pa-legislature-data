@@ -1,0 +1,149 @@
+bill_id = "hb221"
+chamber = "house"
+outcome = "died"
+palegis_id = "20230HB0221"
+prime_sponsor = "smith"
+session_year = "2023"
+status = "Referred to LAW AND JUSTICE, Nov. 28, 2023 [Senate]"
+title = "An Act amending the act of April 12, 1951 (P.L.90, No.21), known as the Liquor Code, in Pennsylvania Liquor Control Board, further providing for enforcement."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2023/hb221"
+
+[[actions]]
+action = "Referred to"
+body = "LIQUOR CONTROL"
+chamber = "house"
+date = "2023-03-17"
+full_action = "Referred to LIQUOR CONTROL, March 17, 2023 [House]"
+pn = "0498"
+seq = 1
+
+[[actions]]
+action = "Reported as amended"
+body = "LIQUOR CONTROL"
+chamber = "house"
+date = "2023-10-30"
+full_action = "Reported as amended, Oct. 30, 2023 [House]"
+pn = "2220"
+seq = 2
+
+[[actions]]
+action = "First consideration"
+chamber = "house"
+date = "2023-10-30"
+full_action = "First consideration, Oct. 30, 2023 [House]"
+pn = "2220"
+seq = 3
+
+[[actions]]
+action = "Laid on the table"
+chamber = "house"
+date = "2023-10-30"
+full_action = "Laid on the table, Oct. 30, 2023 [House]"
+pn = "2220"
+seq = 4
+
+[[actions]]
+action = "Removed from table"
+chamber = "house"
+date = "2023-11-13"
+full_action = "Removed from table, Nov. 13, 2023 [House]"
+pn = "2220"
+seq = 5
+
+[[actions]]
+action = "Second consideration, with amendments"
+chamber = "house"
+date = "2023-11-14"
+full_action = "Second consideration, with amendments, Nov. 14, 2023 [House]"
+pn = "2308"
+seq = 6
+
+[[actions]]
+action = "Re-committed to"
+body = "APPROPRIATIONS"
+chamber = "house"
+date = "2023-11-14"
+full_action = "Re-committed to APPROPRIATIONS, Nov. 14, 2023 [House]"
+pn = "2308"
+seq = 7
+
+[[actions]]
+action = "(Remarks see House Journal Page"
+chamber = "house"
+date = "2023-11-14"
+full_action = "(Remarks see House Journal Page 1517), Nov. 14, 2023 [House]"
+pn = "2308"
+seq = 8
+
+[[actions]]
+action = "Re-reported as committed"
+body = "APPROPRIATIONS"
+chamber = "house"
+date = "2023-11-15"
+full_action = "Re-reported as committed, Nov. 15, 2023 [House]"
+pn = "2308"
+seq = 9
+
+[[actions]]
+action = "Third consideration and final passage"
+chamber = "house"
+date = "2023-11-15"
+full_action = "Third consideration and final passage, Nov. 15, 2023 (173-30) [House]"
+pn = "2308"
+seq = 10
+tally = "173-30"
+
+[[actions]]
+action = "(Remarks see House Journal Page"
+chamber = "house"
+date = "2023-11-15"
+full_action = "(Remarks see House Journal Page 1579), Nov. 15, 2023 [House]"
+pn = "2308"
+seq = 11
+
+[[actions]]
+action = "In the Senate"
+chamber = "senate"
+full_action = "In the Senate [Senate]"
+pn = "2308"
+seq = 12
+
+[[actions]]
+action = "Referred to"
+body = "LAW AND JUSTICE"
+chamber = "senate"
+date = "2023-11-28"
+full_action = "Referred to LAW AND JUSTICE, Nov. 28, 2023 [Senate]"
+pn = "2308"
+seq = 13
+
+[[printers_numbers]]
+pn = "2308"
+seq = 1
+
+[[printers_numbers]]
+pn = "2220"
+seq = 2
+
+[[printers_numbers]]
+pn = "0498"
+seq = 3
+
+[[sponsors]]
+member_id = "smith"
+palegis_name = "SMITH"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "neilson"
+palegis_name = "NEILSON"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "armanini"
+palegis_name = "ARMANINI"
+role = "co"
+seq = 2

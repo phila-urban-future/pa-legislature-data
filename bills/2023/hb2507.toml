@@ -1,0 +1,53 @@
+bill_id = "hb2507"
+chamber = "house"
+outcome = "died"
+palegis_id = "20230HB2507"
+prime_sponsor = "schlegel"
+session_year = "2023"
+status = "Referred to LOCAL GOVERNMENT, July 23, 2024 [House]"
+title = "An Act amending the act of August 31, 1971 (P.L.398, No.96), known as the County Pension Law, providing for County Employees' Defined Contribution Plan."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2023/hb2507"
+
+[[actions]]
+action = "Referred to"
+body = "LOCAL GOVERNMENT"
+chamber = "house"
+date = "2024-07-23"
+full_action = "Referred to LOCAL GOVERNMENT, July 23, 2024 [House]"
+pn = "3525"
+seq = 1
+
+[[printers_numbers]]
+pn = "3525"
+seq = 1
+
+[[sponsors]]
+member_id = "schlegel"
+palegis_name = "SCHLEGEL"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "diamond"
+palegis_name = "DIAMOND"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "jones_mike"
+palegis_name = "M. JONES"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "jones_tom"
+palegis_name = "T. JONES"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "zimmerman"
+palegis_name = "ZIMMERMAN"
+role = "co"
+seq = 4

@@ -1,0 +1,47 @@
+bill_id = "hr567"
+chamber = "house"
+outcome = "died"
+palegis_id = "20230HR0567"
+prime_sponsor = "mackenzie_h187"
+session_year = "2023"
+status = "Referred to HEALTH, Oct. 23, 2024 [House]"
+title = 'A Resolution designating the month of November 2024 as "Complex Regional Pain Syndrome Awareness Month" and recognizing November 4, 2024, as "Color the World Orange Day" in Pennsylvania.'
+type = "House Resolution"
+url = "https://www.palegis.us/legislation/bills/2023/hr567"
+
+[[actions]]
+action = "Referred to"
+body = "HEALTH"
+chamber = "house"
+date = "2024-10-23"
+full_action = "Referred to HEALTH, Oct. 23, 2024 [House]"
+pn = "3797"
+seq = 1
+
+[[printers_numbers]]
+pn = "3797"
+seq = 1
+
+[[sponsors]]
+member_id = "mackenzie_h187"
+palegis_name = "R. MACKENZIE"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "gallagher"
+palegis_name = "GALLAGHER"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "kenyatta"
+palegis_name = "KENYATTA"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "mackenzie"
+palegis_name = "M. MACKENZIE"
+role = "co"
+seq = 3

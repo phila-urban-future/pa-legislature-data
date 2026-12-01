@@ -1,0 +1,47 @@
+bill_id = "sr252"
+chamber = "senate"
+outcome = "passed"
+palegis_id = "20230SR0252"
+prime_sponsor = "martin"
+session_year = "2023"
+status = "Adopted, May 7, 2024 (48-2) [Senate]"
+title = "A Resolution adopting a temporary rule of the Senate relating solely to amendments to the General Appropriation Bill and other appropriation bills for the fiscal year beginning July 1, 2024, including any amendments offered to or for supplemental appropriations for prior fiscal years."
+type = "Senate Resolution"
+url = "https://www.palegis.us/legislation/bills/2023/sr252"
+
+[[actions]]
+action = "Referred to"
+body = "RULES AND EXECUTIVE NOMINATIONS"
+chamber = "senate"
+date = "2024-03-25"
+full_action = "Referred to RULES AND EXECUTIVE NOMINATIONS, March 25, 2024 [Senate]"
+pn = "1456"
+seq = 1
+
+[[actions]]
+action = "Reported as committed"
+body = "RULES AND EXECUTIVE NOMINATIONS"
+chamber = "senate"
+date = "2024-05-06"
+full_action = "Reported as committed, May 6, 2024 [Senate]"
+pn = "1456"
+seq = 2
+
+[[actions]]
+action = "Adopted"
+chamber = "senate"
+date = "2024-05-07"
+full_action = "Adopted, May 7, 2024 (48-2) [Senate]"
+pn = "1456"
+seq = 3
+tally = "48-2"
+
+[[printers_numbers]]
+pn = "1456"
+seq = 1
+
+[[sponsors]]
+member_id = "martin"
+palegis_name = "MARTIN"
+role = "prime"
+seq = 0

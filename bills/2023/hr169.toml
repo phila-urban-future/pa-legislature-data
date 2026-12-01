@@ -1,0 +1,45 @@
+bill_id = "hr169"
+chamber = "house"
+outcome = "passed"
+palegis_id = "20230HR0169"
+prime_sponsor = "stambaugh"
+session_year = "2023"
+status = "(Remarks see House Journal Page 995), June 30, 2023 [House]"
+title = "A Resolution celebrating the life and honoring the memory of Trooper Jacques F. Rougeau Jr., who gave his life in the line of duty on June 17, 2023."
+type = "House Resolution"
+url = "https://www.palegis.us/legislation/bills/2023/hr169"
+
+[[actions]]
+action = "INTRODUCED AS NONCONTROVERSIAL RESOLUTION UNDER RULE 35"
+chamber = "house"
+date = "2023-06-28"
+full_action = "INTRODUCED AS NONCONTROVERSIAL RESOLUTION UNDER RULE 35, June 28, 2023 [House]"
+pn = "1776"
+seq = 1
+
+[[actions]]
+action = "Adopted"
+chamber = "house"
+date = "2023-06-30"
+full_action = "Adopted, June 30, 2023 (203-0) [House]"
+pn = "1776"
+seq = 2
+tally = "203-0"
+
+[[actions]]
+action = "(Remarks see House Journal Page"
+chamber = "house"
+date = "2023-06-30"
+full_action = "(Remarks see House Journal Page 995), June 30, 2023 [House]"
+pn = "1776"
+seq = 3
+
+[[printers_numbers]]
+pn = "1776"
+seq = 1
+
+[[sponsors]]
+member_id = "stambaugh"
+palegis_name = "STAMBAUGH"
+role = "prime"
+seq = 0

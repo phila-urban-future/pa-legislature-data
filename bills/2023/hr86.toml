@@ -1,0 +1,77 @@
+bill_id = "hr86"
+chamber = "house"
+outcome = "died"
+palegis_id = "20230HR0086"
+prime_sponsor = "hamm"
+session_year = "2023"
+status = "Referred to STATE GOVERNMENT, April 25, 2023 [House]"
+title = 'A Resolution recognizing the month of April 2023 as "Faith Month" in Pennsylvania.'
+type = "House Resolution"
+url = "https://www.palegis.us/legislation/bills/2023/hr86"
+
+[[actions]]
+action = "Referred to"
+body = "STATE GOVERNMENT"
+chamber = "house"
+date = "2023-04-25"
+full_action = "Referred to STATE GOVERNMENT, April 25, 2023 [House]"
+pn = "1028"
+seq = 1
+
+[[printers_numbers]]
+pn = "1028"
+seq = 1
+
+[[sponsors]]
+member_id = "hamm"
+palegis_name = "HAMM"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "flick"
+palegis_name = "FLICK"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "rossi"
+palegis_name = "ROSSI"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "leadbeter"
+palegis_name = "LEADBETER"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "mackenzie"
+palegis_name = "M. MACKENZIE"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "kauffman"
+palegis_name = "KAUFFMAN"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "pickett"
+palegis_name = "PICKETT"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "moul"
+palegis_name = "MOUL"
+role = "co"
+seq = 7
+
+[[sponsors]]
+member_id = "zimmerman"
+palegis_name = "ZIMMERMAN"
+role = "co"
+seq = 8

@@ -1,0 +1,35 @@
+bill_id = "hb1860"
+chamber = "house"
+outcome = "died"
+palegis_id = "20230HB1860"
+prime_sponsor = "ortitay"
+session_year = "2023"
+status = "Referred to COMMERCE, Nov. 30, 2023 [House]"
+title = "An Act amending Title 15 (Corporations and Unincorporated Associations) of the Pennsylvania Consolidated Statutes, in corporate powers, duties and safeguards, further providing for transfer of securities and restrictions."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2023/hb1860"
+
+[[actions]]
+action = "Referred to"
+body = "COMMERCE"
+chamber = "house"
+date = "2023-11-30"
+full_action = "Referred to COMMERCE, Nov. 30, 2023 [House]"
+pn = "2338"
+seq = 1
+
+[[printers_numbers]]
+pn = "2338"
+seq = 1
+
+[[sponsors]]
+member_id = "ortitay"
+palegis_name = "ORTITAY"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "green"
+palegis_name = "GREEN"
+role = "co"
+seq = 1

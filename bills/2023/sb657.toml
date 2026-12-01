@@ -1,0 +1,41 @@
+bill_id = "sb657"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20230SB0657"
+prime_sponsor = "mastriano"
+session_year = "2023"
+status = "Referred to STATE GOVERNMENT, May 3, 2023 [Senate]"
+title = "An Act amending the act of February 14, 2008 (P.L.6, No.3), known as the Right-to-Know Law, in preliminary provisions, further providing for definitions; in requirements and prohibitions, providing for Pennsylvania Interscholastic Athletic Association; in access, further providing for open-records officer, for appeals officer, for regulations and policies, for requests and for retention of records; in procedure, further providing for requests, for written requests, for electronic access, for creation of record, for production of certain records and for exceptions for public records; in agency response, further providing for general rule and for extension of time; in appeal of agency determination, further providing for filing of appeal and for appeals officers; in judicial review, further providing for civil penalty and for Office of Open Records; and, in miscellaneous provisions, further providing for relation to other laws."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2023/sb657"
+
+[[actions]]
+action = "Referred to"
+body = "STATE GOVERNMENT"
+chamber = "senate"
+date = "2023-05-03"
+full_action = "Referred to STATE GOVERNMENT, May 3, 2023 [Senate]"
+pn = "0705"
+seq = 1
+
+[[printers_numbers]]
+pn = "0705"
+seq = 1
+
+[[sponsors]]
+member_id = "mastriano"
+palegis_name = "MASTRIANO"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "stefano"
+palegis_name = "STEFANO"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "baker"
+palegis_name = "BAKER"
+role = "co"
+seq = 2

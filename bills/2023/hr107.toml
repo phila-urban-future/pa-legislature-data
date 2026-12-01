@@ -1,0 +1,149 @@
+bill_id = "hr107"
+chamber = "house"
+outcome = "passed"
+palegis_id = "20230HR0107"
+prime_sponsor = "scott"
+session_year = "2023"
+status = "Adopted, May 24, 2023 201-0 [House]"
+title = 'A Resolution designating May 24, 2023, as "Emergency Medical Services for Children (EMSC) Day" in Pennsylvania.'
+type = "House Resolution"
+url = "https://www.palegis.us/legislation/bills/2023/hr107"
+
+[[actions]]
+action = "Referred to"
+body = "VETERANS AFFAIRS AND EMERGENCY PREPAREDNESS"
+chamber = "house"
+date = "2023-05-15"
+full_action = "Referred to VETERANS AFFAIRS AND EMERGENCY PREPAREDNESS, May 15, 2023 [House]"
+pn = "1211"
+seq = 1
+
+[[actions]]
+action = "Reported as committed"
+body = "VETERANS AFFAIRS AND EMERGENCY PREPAREDNESS"
+chamber = "house"
+date = "2023-05-23"
+full_action = "Reported as committed, May 23, 2023 [House]"
+pn = "1211"
+seq = 2
+
+[[actions]]
+action = "Adopted"
+chamber = "house"
+date = "2023-05-24"
+full_action = "Adopted, May 24, 2023 201-0 [House]"
+pn = "1211"
+seq = 3
+tally = "201-0"
+
+[[printers_numbers]]
+pn = "1211"
+seq = 1
+
+[[sponsors]]
+member_id = "scott"
+palegis_name = "SCOTT"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "ryncavage"
+palegis_name = "RYNCAVAGE"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "probst"
+palegis_name = "PROBST"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "kinsey"
+palegis_name = "KINSEY"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "madden"
+palegis_name = "MADDEN"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "venkat"
+palegis_name = "VENKAT"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "cerrato"
+palegis_name = "CERRATO"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "davis"
+palegis_name = "T. DAVIS"
+role = "co"
+seq = 7
+
+[[sponsors]]
+member_id = "hill_evans"
+palegis_name = "HILL-EVANS"
+role = "co"
+seq = 8
+
+[[sponsors]]
+member_id = "guenst"
+palegis_name = "GUENST"
+role = "co"
+seq = 9
+
+[[sponsors]]
+member_id = "sanchez"
+palegis_name = "SANCHEZ"
+role = "co"
+seq = 10
+
+[[sponsors]]
+member_id = "marcell"
+palegis_name = "MARCELL"
+role = "co"
+seq = 11
+
+[[sponsors]]
+member_id = "khan"
+palegis_name = "KHAN"
+role = "co"
+seq = 12
+
+[[sponsors]]
+member_id = "howard"
+palegis_name = "HOWARD"
+role = "co"
+seq = 13
+
+[[sponsors]]
+member_id = "neilson"
+palegis_name = "NEILSON"
+role = "co"
+seq = 14
+
+[[sponsors]]
+member_id = "warren"
+palegis_name = "WARREN"
+role = "co"
+seq = 15
+
+[[sponsors]]
+member_id = "innamorato"
+palegis_name = "INNAMORATO"
+role = "co"
+seq = 16
+
+[[sponsors]]
+member_id = "green"
+palegis_name = "GREEN"
+role = "co"
+seq = 17

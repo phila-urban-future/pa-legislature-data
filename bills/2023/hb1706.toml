@@ -1,0 +1,125 @@
+bill_id = "hb1706"
+chamber = "house"
+outcome = "died"
+palegis_id = "20230HB1706"
+prime_sponsor = "conklin"
+session_year = "2023"
+status = "Referred to STATE GOVERNMENT, Dec. 4, 2023 [Senate]"
+title = "An Act amending the act of April 9, 1929 (P.L.177, No.175), known as The Administrative Code of 1929, in Office of State Inspector General, further providing for definitions and for powers, purpose and duties."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2023/hb1706"
+
+[[actions]]
+action = "Referred to"
+body = "STATE GOVERNMENT"
+chamber = "house"
+date = "2023-09-22"
+full_action = "Referred to STATE GOVERNMENT, Sept. 22, 2023 [House]"
+pn = "2018"
+seq = 1
+
+[[actions]]
+action = "Reported as committed"
+body = "STATE GOVERNMENT"
+chamber = "house"
+date = "2023-10-31"
+full_action = "Reported as committed, Oct. 31, 2023 [House]"
+pn = "2018"
+seq = 2
+
+[[actions]]
+action = "First consideration"
+chamber = "house"
+date = "2023-10-31"
+full_action = "First consideration, Oct. 31, 2023 [House]"
+pn = "2018"
+seq = 3
+
+[[actions]]
+action = "Laid on the table"
+chamber = "house"
+date = "2023-10-31"
+full_action = "Laid on the table, Oct. 31, 2023 [House]"
+pn = "2018"
+seq = 4
+
+[[actions]]
+action = "Removed from table"
+chamber = "house"
+date = "2023-11-13"
+full_action = "Removed from table, Nov. 13, 2023 [House]"
+pn = "2018"
+seq = 5
+
+[[actions]]
+action = "Second consideration, with amendments"
+chamber = "house"
+date = "2023-11-14"
+full_action = "Second consideration, with amendments, Nov. 14, 2023 [House]"
+pn = "2309"
+seq = 6
+
+[[actions]]
+action = "Re-committed to"
+body = "APPROPRIATIONS"
+chamber = "house"
+date = "2023-11-14"
+full_action = "Re-committed to APPROPRIATIONS, Nov. 14, 2023 [House]"
+pn = "2309"
+seq = 7
+
+[[actions]]
+action = "(Remarks see House Journal Page"
+chamber = "house"
+date = "2023-11-14"
+full_action = "(Remarks see House Journal Page 1517-1521), Nov. 14, 2023 [House]"
+pn = "2309"
+seq = 8
+
+[[actions]]
+action = "Re-reported as committed"
+body = "APPROPRIATIONS"
+chamber = "house"
+date = "2023-11-15"
+full_action = "Re-reported as committed, Nov. 15, 2023 [House]"
+pn = "2309"
+seq = 9
+
+[[actions]]
+action = "Third consideration and final passage"
+chamber = "house"
+date = "2023-11-15"
+full_action = "Third consideration and final passage, Nov. 15, 2023 (201-2) [House]"
+pn = "2309"
+seq = 10
+tally = "201-2"
+
+[[actions]]
+action = "In the Senate"
+chamber = "senate"
+full_action = "In the Senate [Senate]"
+pn = "2309"
+seq = 11
+
+[[actions]]
+action = "Referred to"
+body = "STATE GOVERNMENT"
+chamber = "senate"
+date = "2023-12-04"
+full_action = "Referred to STATE GOVERNMENT, Dec. 4, 2023 [Senate]"
+pn = "2309"
+seq = 12
+
+[[printers_numbers]]
+pn = "2309"
+seq = 1
+
+[[printers_numbers]]
+pn = "2018"
+seq = 2
+
+[[sponsors]]
+member_id = "conklin"
+palegis_name = "CONKLIN"
+role = "prime"
+seq = 0

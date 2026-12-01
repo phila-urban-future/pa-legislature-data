@@ -1,0 +1,47 @@
+bill_id = "hb1616"
+chamber = "house"
+outcome = "died"
+palegis_id = "20230HB1616"
+prime_sponsor = "lawrence"
+session_year = "2023"
+status = "Referred to EDUCATION, Aug. 15, 2023 [House]"
+title = "An Act amending the act of March 10, 1949 (P.L.30, No.14), known as the Public School Code of 1949, in pupils and attendance, further providing for possession of weapons prohibited; and, in safe schools, further providing for sworn statement and for transfer of records."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2023/hb1616"
+
+[[actions]]
+action = "Referred to"
+body = "EDUCATION"
+chamber = "house"
+date = "2023-08-15"
+full_action = "Referred to EDUCATION, Aug. 15, 2023 [House]"
+pn = "1900"
+seq = 1
+
+[[printers_numbers]]
+pn = "1900"
+seq = 1
+
+[[sponsors]]
+member_id = "lawrence"
+palegis_name = "LAWRENCE"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "mackenzie"
+palegis_name = "M. MACKENZIE"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "zimmerman"
+palegis_name = "ZIMMERMAN"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "pielli"
+palegis_name = "PIELLI"
+role = "co"
+seq = 3

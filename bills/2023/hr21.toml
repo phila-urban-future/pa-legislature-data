@@ -1,0 +1,28 @@
+bill_id = "hr21"
+chamber = "house"
+outcome = "died"
+palegis_id = "20230HR0021"
+prime_sponsor = "cutler"
+session_year = "2023"
+status = "Introduced, Feb. 27, 2023 [House]"
+title = "A Resolution adopting permanent rules for the House of Representatives, further providing for questions of order, for supervision of Hall of the House and committee rooms, for members' and employees' expenses, for order of business, for general appropriation bill and non-preferred bills, for consideration of bills, for third consideration and final passage bills, for hospital and home appropriations or acquiring lands of the Commonwealth, for House and concurrent resolutions, for standing committees and subcommittees, for powers and duties of standing committees and subcommittees, for Committee on Rules, for discharge of committees, for lay on the table, for previous question, for members required to be present and vote and for financial interests in gaming entities, providing for vote by designation and further providing for Committee on Ethics."
+type = "House Resolution"
+url = "https://www.palegis.us/legislation/bills/2023/hr21"
+
+[[actions]]
+action = "Introduced"
+chamber = "house"
+date = "2023-02-27"
+full_action = "Introduced, Feb. 27, 2023 [House]"
+pn = "0001"
+seq = 1
+
+[[printers_numbers]]
+pn = "0001"
+seq = 1
+
+[[sponsors]]
+member_id = "cutler"
+palegis_name = "CUTLER"
+role = "prime"
+seq = 0

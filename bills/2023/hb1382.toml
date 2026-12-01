@@ -1,0 +1,65 @@
+bill_id = "hb1382"
+chamber = "house"
+outcome = "died"
+palegis_id = "20230HB1382"
+prime_sponsor = "rabb"
+session_year = "2023"
+status = "Referred to AGRICULTURE AND RURAL AFFAIRS, June 12, 2023 [House]"
+title = "An Act establishing the Natural Fiber Task Force; and imposing duties on the Department of Agriculture."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2023/hb1382"
+
+[[actions]]
+action = "Referred to"
+body = "AGRICULTURE AND RURAL AFFAIRS"
+chamber = "house"
+date = "2023-06-12"
+full_action = "Referred to AGRICULTURE AND RURAL AFFAIRS, June 12, 2023 [House]"
+pn = "1541"
+seq = 1
+
+[[printers_numbers]]
+pn = "1541"
+seq = 1
+
+[[sponsors]]
+member_id = "rabb"
+palegis_name = "RABB"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "sappey"
+palegis_name = "SAPPEY"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "sanchez"
+palegis_name = "SANCHEZ"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "hill_evans"
+palegis_name = "HILL-EVANS"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "howard"
+palegis_name = "HOWARD"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "green"
+palegis_name = "GREEN"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "khan"
+palegis_name = "KHAN"
+role = "co"
+seq = 6

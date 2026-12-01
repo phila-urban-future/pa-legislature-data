@@ -1,0 +1,29 @@
+bill_id = "hr506"
+chamber = "house"
+outcome = "died"
+palegis_id = "20230HR0506"
+prime_sponsor = "mercuri"
+session_year = "2023"
+status = "Referred to HEALTH, Aug. 12, 2024 [House]"
+title = 'A Resolution designating June 1, 2024, as "Idiopathic Hypersomnia Day" in Pennsylvania.'
+type = "House Resolution"
+url = "https://www.palegis.us/legislation/bills/2023/hr506"
+
+[[actions]]
+action = "Referred to"
+body = "HEALTH"
+chamber = "house"
+date = "2024-08-12"
+full_action = "Referred to HEALTH, Aug. 12, 2024 [House]"
+pn = "3561"
+seq = 1
+
+[[printers_numbers]]
+pn = "3561"
+seq = 1
+
+[[sponsors]]
+member_id = "mercuri"
+palegis_name = "MERCURI"
+role = "prime"
+seq = 0

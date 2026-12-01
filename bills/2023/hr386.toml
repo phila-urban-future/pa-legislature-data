@@ -1,0 +1,89 @@
+bill_id = "hr386"
+chamber = "house"
+outcome = "died"
+palegis_id = "20230HR0386"
+prime_sponsor = "deasy"
+session_year = "2023"
+status = "Referred to STATE GOVERNMENT, April 10, 2024 [House]"
+title = 'A Resolution recognizing April 15, 2024, as "Jim Leyland Day" in Pennsylvania.'
+type = "House Resolution"
+url = "https://www.palegis.us/legislation/bills/2023/hr386"
+
+[[actions]]
+action = "Referred to"
+body = "STATE GOVERNMENT"
+chamber = "house"
+date = "2024-04-10"
+full_action = "Referred to STATE GOVERNMENT, April 10, 2024 [House]"
+pn = "2919"
+seq = 1
+
+[[printers_numbers]]
+pn = "2919"
+seq = 1
+
+[[sponsors]]
+member_id = "deasy"
+palegis_name = "DEASY"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "greiner"
+palegis_name = "GREINER"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "khan"
+palegis_name = "KHAN"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "venkat"
+palegis_name = "VENKAT"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "hill_evans"
+palegis_name = "HILL-EVANS"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "giral"
+palegis_name = "GIRAL"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "bernstine"
+palegis_name = "BERNSTINE"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "kinsey"
+palegis_name = "KINSEY"
+role = "co"
+seq = 7
+
+[[sponsors]]
+member_id = "pisciottano_h38"
+palegis_name = "PISCIOTTANO"
+role = "co"
+seq = 8
+
+[[sponsors]]
+member_id = "neilson"
+palegis_name = "NEILSON"
+role = "co"
+seq = 9
+
+[[sponsors]]
+member_id = "green"
+palegis_name = "GREEN"
+role = "co"
+seq = 10

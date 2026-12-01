@@ -1,0 +1,73 @@
+bill_id = "sb538"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20230SB0538"
+prime_sponsor = "laughlin"
+session_year = "2023"
+status = "Re-referred to APPROPRIATIONS, June 26, 2023 [Senate]"
+title = "An Act amending the act of April 17, 2016 (P.L.84, No.16), known as the Medical Marijuana Act, in preliminary provisions, further providing for definitions; and, in program, further providing for lawful use of medical marijuana and for unlawful use of medical marijuana."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2023/sb538"
+
+[[actions]]
+action = "Referred to"
+body = "LAW AND JUSTICE"
+chamber = "senate"
+date = "2023-04-04"
+full_action = "Referred to LAW AND JUSTICE, April 4, 2023 [Senate]"
+pn = "0581"
+seq = 1
+
+[[actions]]
+action = "Reported as amended"
+body = "LAW AND JUSTICE"
+chamber = "senate"
+date = "2023-06-21"
+full_action = "Reported as amended, June 21, 2023 [Senate]"
+pn = "0936"
+seq = 2
+
+[[actions]]
+action = "First consideration"
+chamber = "senate"
+date = "2023-06-21"
+full_action = "First consideration, June 21, 2023 [Senate]"
+pn = "0936"
+seq = 3
+
+[[actions]]
+action = "Second consideration"
+chamber = "senate"
+date = "2023-06-22"
+full_action = "Second consideration, June 22, 2023 [Senate]"
+pn = "0936"
+seq = 4
+
+[[actions]]
+action = "Re-referred to"
+body = "APPROPRIATIONS"
+chamber = "senate"
+date = "2023-06-26"
+full_action = "Re-referred to APPROPRIATIONS, June 26, 2023 [Senate]"
+pn = "0936"
+seq = 5
+
+[[printers_numbers]]
+pn = "0936"
+seq = 1
+
+[[printers_numbers]]
+pn = "0581"
+seq = 2
+
+[[sponsors]]
+member_id = "laughlin"
+palegis_name = "LAUGHLIN"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "cappelletti"
+palegis_name = "CAPPELLETTI"
+role = "co"
+seq = 1

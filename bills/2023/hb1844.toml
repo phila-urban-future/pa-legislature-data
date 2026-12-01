@@ -1,0 +1,41 @@
+bill_id = "hb1844"
+chamber = "house"
+outcome = "died"
+palegis_id = "20230HB1844"
+prime_sponsor = "adams"
+session_year = "2023"
+status = "Referred to STATE GOVERNMENT, Nov. 13, 2023 [House]"
+title = "An Act amending Titles 24 (Education) and 71 (State Government) of the Pennsylvania Consolidated Statutes, in membership, contributions and benefits, providing for supplemental annuities commencing 2024; and, in benefits, providing for supplemental annuities commencing 2024."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2023/hb1844"
+
+[[actions]]
+action = "Referred to"
+body = "STATE GOVERNMENT"
+chamber = "house"
+date = "2023-11-13"
+full_action = "Referred to STATE GOVERNMENT, Nov. 13, 2023 [House]"
+pn = "2295"
+seq = 1
+
+[[printers_numbers]]
+pn = "2295"
+seq = 1
+
+[[sponsors]]
+member_id = "adams"
+palegis_name = "ADAMS"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "marshall"
+palegis_name = "MARSHALL"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "pickett"
+palegis_name = "PICKETT"
+role = "co"
+seq = 2

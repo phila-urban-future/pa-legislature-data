@@ -1,0 +1,35 @@
+bill_id = "hb455"
+chamber = "house"
+outcome = "died"
+palegis_id = "20230HB0455"
+prime_sponsor = "stambaugh"
+session_year = "2023"
+status = "Referred to EDUCATION, March 16, 2023 [House]"
+title = "An Act amending the act of July 5, 2012 (P.L.962, No.104), known as the Commonwealth Higher Education Modernization Act, in general provisions, further providing for definitions; and, in relations with private affiliated entities, further providing for scope of chapter and for applicability, providing for expenditure of funds and further providing for status."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2023/hb455"
+
+[[actions]]
+action = "Referred to"
+body = "EDUCATION"
+chamber = "house"
+date = "2023-03-16"
+full_action = "Referred to EDUCATION, March 16, 2023 [House]"
+pn = "0423"
+seq = 1
+
+[[printers_numbers]]
+pn = "0423"
+seq = 1
+
+[[sponsors]]
+member_id = "stambaugh"
+palegis_name = "STAMBAUGH"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "zimmerman"
+palegis_name = "ZIMMERMAN"
+role = "co"
+seq = 1

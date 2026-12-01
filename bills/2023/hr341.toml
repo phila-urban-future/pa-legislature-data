@@ -1,0 +1,121 @@
+bill_id = "hr341"
+chamber = "house"
+outcome = "passed"
+palegis_id = "20230HR0341"
+prime_sponsor = "deasy"
+session_year = "2023"
+status = "(Remarks see House Journal Page ), May 8, 2024 [House]"
+title = 'A Resolution recognizing May 17, 2024, as "Necrotizing Enterocolitis (NEC) Day" in Pennsylvania.'
+type = "House Resolution"
+url = "https://www.palegis.us/legislation/bills/2023/hr341"
+
+[[actions]]
+action = "Referred to"
+body = "HEALTH"
+chamber = "house"
+date = "2024-03-18"
+full_action = "Referred to HEALTH, March 18, 2024 [House]"
+pn = "2717"
+seq = 1
+
+[[actions]]
+action = "Reported as committed"
+body = "HEALTH"
+chamber = "house"
+date = "2024-03-27"
+full_action = "Reported as committed, March 27, 2024 [House]"
+pn = "2717"
+seq = 2
+
+[[actions]]
+action = "Adopted"
+chamber = "house"
+date = "2024-05-08"
+full_action = "Adopted, May 8, 2024 (199-1) [House]"
+pn = "2717"
+seq = 3
+tally = "199-1"
+
+[[actions]]
+action = "(Remarks see House Journal Page"
+chamber = "house"
+date = "2024-05-08"
+full_action = "(Remarks see House Journal Page ), May 8, 2024 [House]"
+pn = "2717"
+seq = 4
+
+[[printers_numbers]]
+pn = "2717"
+seq = 1
+
+[[sponsors]]
+member_id = "deasy"
+palegis_name = "DEASY"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "mcandrew"
+palegis_name = "McANDREW"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "merski"
+palegis_name = "MERSKI"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "giral"
+palegis_name = "GIRAL"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "kinsey"
+palegis_name = "KINSEY"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "malagari"
+palegis_name = "MALAGARI"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "khan"
+palegis_name = "KHAN"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "neilson"
+palegis_name = "NEILSON"
+role = "co"
+seq = 7
+
+[[sponsors]]
+member_id = "powell"
+palegis_name = "POWELL"
+role = "co"
+seq = 8
+
+[[sponsors]]
+member_id = "fleming"
+palegis_name = "FLEMING"
+role = "co"
+seq = 9
+
+[[sponsors]]
+member_id = "madsen"
+palegis_name = "MADSEN"
+role = "co"
+seq = 10
+
+[[sponsors]]
+member_id = "davis"
+palegis_name = "T. DAVIS"
+role = "co"
+seq = 11

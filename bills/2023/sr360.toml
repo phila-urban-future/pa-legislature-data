@@ -1,0 +1,29 @@
+bill_id = "sr360"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20230SR0360"
+prime_sponsor = "santarsiero"
+session_year = "2023"
+status = "Referred to RULES AND EXECUTIVE NOMINATIONS, Oct. 24, 2024 [Senate]"
+title = """A Resolution designating June 30, 2024, as "Mayor Elizabeth 'Libby' White Day" in Pennsylvania."""
+type = "Senate Resolution"
+url = "https://www.palegis.us/legislation/bills/2023/sr360"
+
+[[actions]]
+action = "Referred to"
+body = "RULES AND EXECUTIVE NOMINATIONS"
+chamber = "senate"
+date = "2024-10-24"
+full_action = "Referred to RULES AND EXECUTIVE NOMINATIONS, Oct. 24, 2024 [Senate]"
+pn = "1974"
+seq = 1
+
+[[printers_numbers]]
+pn = "1974"
+seq = 1
+
+[[sponsors]]
+member_id = "santarsiero"
+palegis_name = "SANTARSIERO"
+role = "prime"
+seq = 0

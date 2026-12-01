@@ -1,0 +1,250 @@
+act_number = 12
+bill_id = "hb1171"
+chamber = "house"
+outcome = "passed"
+palegis_id = "20230HB1171"
+prime_sponsor = "hill_evans"
+session_year = "2023"
+status = "Act No. 12 of 2023"
+title = "An Act amending the act of February 11, 1998 (P.L.58, No.15), known as the Combustible and Flammable Liquids Act, further providing for regulations."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2023/hb1171"
+
+[[actions]]
+action = "Referred to"
+body = "VETERANS AFFAIRS AND EMERGENCY PREPAREDNESS"
+chamber = "house"
+date = "2023-05-18"
+full_action = "Referred to VETERANS AFFAIRS AND EMERGENCY PREPAREDNESS, May 18, 2023 [House]"
+pn = "1236"
+seq = 1
+
+[[actions]]
+action = "Reported as committed"
+body = "VETERANS AFFAIRS AND EMERGENCY PREPAREDNESS"
+chamber = "house"
+date = "2023-06-14"
+full_action = "Reported as committed, June 14, 2023 [House]"
+pn = "1236"
+seq = 2
+
+[[actions]]
+action = "First consideration"
+chamber = "house"
+date = "2023-06-14"
+full_action = "First consideration, June 14, 2023 [House]"
+pn = "1236"
+seq = 3
+
+[[actions]]
+action = "Re-committed to"
+body = "RULES"
+chamber = "house"
+date = "2023-06-14"
+full_action = "Re-committed to RULES, June 14, 2023 [House]"
+pn = "1236"
+seq = 4
+
+[[actions]]
+action = "Re-reported as committed"
+body = "RULES"
+chamber = "house"
+date = "2023-06-21"
+full_action = "Re-reported as committed, June 21, 2023 [House]"
+pn = "1236"
+seq = 5
+
+[[actions]]
+action = "Second consideration"
+chamber = "house"
+date = "2023-06-21"
+full_action = "Second consideration, June 21, 2023 [House]"
+pn = "1236"
+seq = 6
+
+[[actions]]
+action = "Re-committed to"
+body = "APPROPRIATIONS"
+chamber = "house"
+date = "2023-06-21"
+full_action = "Re-committed to APPROPRIATIONS, June 21, 2023 [House]"
+pn = "1236"
+seq = 7
+
+[[actions]]
+action = "Re-reported as committed"
+body = "APPROPRIATIONS"
+chamber = "house"
+date = "2023-06-22"
+full_action = "Re-reported as committed, June 22, 2023 [House]"
+pn = "1236"
+seq = 8
+
+[[actions]]
+action = "Third consideration and final passage"
+chamber = "house"
+date = "2023-06-22"
+full_action = "Third consideration and final passage, June 22, 2023 (203-0) [House]"
+pn = "1236"
+seq = 9
+tally = "203-0"
+
+[[actions]]
+action = "In the Senate"
+chamber = "senate"
+full_action = "In the Senate [Senate]"
+pn = "1236"
+seq = 10
+
+[[actions]]
+action = "Referred to"
+body = "TRANSPORTATION"
+chamber = "senate"
+date = "2023-06-26"
+full_action = "Referred to TRANSPORTATION, June 26, 2023 [Senate]"
+pn = "1236"
+seq = 11
+
+[[actions]]
+action = "Reported as committed"
+body = "TRANSPORTATION"
+chamber = "senate"
+date = "2023-06-28"
+full_action = "Reported as committed, June 28, 2023 [Senate]"
+pn = "1236"
+seq = 12
+
+[[actions]]
+action = "First consideration"
+chamber = "senate"
+date = "2023-06-28"
+full_action = "First consideration, June 28, 2023 [Senate]"
+pn = "1236"
+seq = 13
+
+[[actions]]
+action = "Second consideration"
+chamber = "senate"
+date = "2023-06-29"
+full_action = "Second consideration, June 29, 2023 [Senate]"
+pn = "1236"
+seq = 14
+
+[[actions]]
+action = "Re-referred to"
+body = "APPROPRIATIONS"
+chamber = "senate"
+date = "2023-06-29"
+full_action = "Re-referred to APPROPRIATIONS, June 29, 2023 [Senate]"
+pn = "1236"
+seq = 15
+
+[[actions]]
+action = "Re-reported as committed"
+body = "APPROPRIATIONS"
+chamber = "senate"
+date = "2023-09-19"
+full_action = "Re-reported as committed, Sept. 19, 2023 [Senate]"
+pn = "1236"
+seq = 16
+
+[[actions]]
+action = "Third consideration and final passage"
+chamber = "senate"
+date = "2023-09-20"
+full_action = "Third consideration and final passage, Sept. 20, 2023 (47-0) [Senate]"
+pn = "1236"
+seq = 17
+tally = "47-0"
+
+[[actions]]
+action = "Signed in House"
+chamber = "house"
+date = "2023-09-26"
+full_action = "Signed in House, Sept. 26, 2023 [House]"
+pn = "1236"
+seq = 18
+
+[[actions]]
+action = "Signed in Senate"
+chamber = "senate"
+date = "2023-10-02"
+full_action = "Signed in Senate, Oct. 2, 2023 [Senate]"
+pn = "1236"
+seq = 19
+
+[[actions]]
+action = "Presented to the Governor"
+chamber = "governor"
+date = "2023-10-02"
+full_action = "Presented to the Governor, Oct. 2, 2023"
+pn = "1236"
+seq = 20
+
+[[actions]]
+action = "Approved by the Governor"
+chamber = "governor"
+date = "2023-10-11"
+full_action = "Approved by the Governor, Oct. 11, 2023"
+pn = "1236"
+seq = 21
+
+[[actions]]
+action = "Act No."
+chamber = "governor"
+date = "2023-10-11"
+full_action = "Act No. 12 of 2023, Oct. 11, 2023"
+pn = "1236"
+seq = 22
+
+[[printers_numbers]]
+pn = "1236"
+seq = 1
+
+[[sponsors]]
+member_id = "hill_evans"
+palegis_name = "HILL-EVANS"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "madden"
+palegis_name = "MADDEN"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "sanchez"
+palegis_name = "SANCHEZ"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "haddock"
+palegis_name = "HADDOCK"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "grove"
+palegis_name = "GROVE"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "topper"
+palegis_name = "TOPPER"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "green"
+palegis_name = "GREEN"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "webster"
+palegis_name = "WEBSTER"
+role = "co"
+seq = 7

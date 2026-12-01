@@ -1,0 +1,41 @@
+bill_id = "hb1643"
+chamber = "house"
+outcome = "died"
+palegis_id = "20230HB1643"
+prime_sponsor = "flick"
+session_year = "2023"
+status = "Referred to TRANSPORTATION, Aug. 29, 2023 [House]"
+title = "An Act amending Title 75 (Vehicles) of the Pennsylvania Consolidated Statutes, in inspection of vehicles, further providing for prohibition on expenditures for emission inspection program."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2023/hb1643"
+
+[[actions]]
+action = "Referred to"
+body = "TRANSPORTATION"
+chamber = "house"
+date = "2023-08-29"
+full_action = "Referred to TRANSPORTATION, Aug. 29, 2023 [House]"
+pn = "1927"
+seq = 1
+
+[[printers_numbers]]
+pn = "1927"
+seq = 1
+
+[[sponsors]]
+member_id = "flick"
+palegis_name = "FLICK"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "hamm"
+palegis_name = "HAMM"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "pickett"
+palegis_name = "PICKETT"
+role = "co"
+seq = 2

@@ -1,0 +1,65 @@
+bill_id = "hb2082"
+chamber = "house"
+outcome = "died"
+palegis_id = "20230HB2082"
+prime_sponsor = "warner"
+session_year = "2023"
+status = "Referred to HEALTH, March 5, 2024 [House]"
+title = "An Act providing for the treatment and prevention of anaphylaxis in child care centers."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2023/hb2082"
+
+[[actions]]
+action = "Referred to"
+body = "HEALTH"
+chamber = "house"
+date = "2024-03-05"
+full_action = "Referred to HEALTH, March 5, 2024 [House]"
+pn = "2658"
+seq = 1
+
+[[printers_numbers]]
+pn = "2658"
+seq = 1
+
+[[sponsors]]
+member_id = "warner"
+palegis_name = "WARNER"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "solomon"
+palegis_name = "SOLOMON"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "pashinski"
+palegis_name = "PASHINSKI"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "james"
+palegis_name = "JAMES"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "marcell"
+palegis_name = "MARCELL"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "davanzo"
+palegis_name = "DAVANZO"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "daley"
+palegis_name = "DALEY"
+role = "co"
+seq = 6

@@ -1,0 +1,147 @@
+bill_id = "sb819"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20230SB0819"
+prime_sponsor = "yaw"
+session_year = "2023"
+status = "Referred to JUDICIARY, April 10, 2024 [House]"
+title = "An Act amending Title 18 (Crimes and Offenses) of the Pennsylvania Consolidated Statutes, in burglary and other criminal intrusion, providing for offenses relating to critical infrastructure facilities; and imposing penalties."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2023/sb819"
+
+[[actions]]
+action = "Referred to"
+body = "JUDICIARY"
+chamber = "senate"
+date = "2023-06-20"
+full_action = "Referred to JUDICIARY, June 20, 2023 [Senate]"
+pn = "0928"
+seq = 1
+
+[[actions]]
+action = "Reported as committed"
+body = "JUDICIARY"
+chamber = "senate"
+date = "2024-03-19"
+full_action = "Reported as committed, March 19, 2024 [Senate]"
+pn = "0928"
+seq = 2
+
+[[actions]]
+action = "First consideration"
+chamber = "senate"
+date = "2024-03-19"
+full_action = "First consideration, March 19, 2024 [Senate]"
+pn = "0928"
+seq = 3
+
+[[actions]]
+action = "Second consideration"
+chamber = "senate"
+date = "2024-03-20"
+full_action = "Second consideration, March 20, 2024 [Senate]"
+pn = "0928"
+seq = 4
+
+[[actions]]
+action = "Re-referred to"
+body = "APPROPRIATIONS"
+chamber = "senate"
+date = "2024-04-08"
+full_action = "Re-referred to APPROPRIATIONS, April 8, 2024 [Senate]"
+pn = "0928"
+seq = 5
+
+[[actions]]
+action = "Re-reported as committed"
+body = "APPROPRIATIONS"
+chamber = "senate"
+date = "2024-04-08"
+full_action = "Re-reported as committed, April 8, 2024 [Senate]"
+pn = "0928"
+seq = 6
+
+[[actions]]
+action = "Third consideration and final passage"
+chamber = "senate"
+date = "2024-04-09"
+full_action = "Third consideration and final passage, April 9, 2024 (32-18) [Senate]"
+pn = "0928"
+seq = 7
+tally = "32-18"
+
+[[actions]]
+action = "(Remarks see Senate Journal Page"
+chamber = "senate"
+date = "2024-04-09"
+full_action = "(Remarks see Senate Journal Page 175), April 9, 2024 [Senate]"
+pn = "0928"
+seq = 8
+
+[[actions]]
+action = "In the House"
+chamber = "house"
+full_action = "In the House [House]"
+pn = "0928"
+seq = 9
+
+[[actions]]
+action = "Referred to"
+body = "JUDICIARY"
+chamber = "house"
+date = "2024-04-10"
+full_action = "Referred to JUDICIARY, April 10, 2024 [House]"
+pn = "0928"
+seq = 10
+
+[[printers_numbers]]
+pn = "0928"
+seq = 1
+
+[[sponsors]]
+member_id = "yaw"
+palegis_name = "YAW"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "langerholc"
+palegis_name = "LANGERHOLC"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "dush"
+palegis_name = "DUSH"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "martin"
+palegis_name = "MARTIN"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "vogel"
+palegis_name = "VOGEL"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "aument"
+palegis_name = "AUMENT"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "regan"
+palegis_name = "REGAN"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "ward_judy"
+palegis_name = "J. WARD"
+role = "co"
+seq = 7

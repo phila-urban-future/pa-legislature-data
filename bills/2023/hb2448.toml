@@ -1,0 +1,65 @@
+bill_id = "hb2448"
+chamber = "house"
+outcome = "died"
+palegis_id = "20230HB2448"
+prime_sponsor = "oberlander"
+session_year = "2023"
+status = "Referred to STATE GOVERNMENT, June 26, 2024 [House]"
+title = "An Act authorizing the Department of General Services, with the approval of the Governor and the Pennsylvania State System of Higher Education, to grant and convey to the Oil Region Alliance of Business, Industry and Tourism, a Pennsylvania nonprofit corporation, certain lands and improvements thereon situate in Oil City, Venango County."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2023/hb2448"
+
+[[actions]]
+action = "Referred to"
+body = "STATE GOVERNMENT"
+chamber = "house"
+date = "2024-06-26"
+full_action = "Referred to STATE GOVERNMENT, June 26, 2024 [House]"
+pn = "3399"
+seq = 1
+
+[[printers_numbers]]
+pn = "3399"
+seq = 1
+
+[[sponsors]]
+member_id = "oberlander"
+palegis_name = "OBERLANDER"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "cook"
+palegis_name = "COOK"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "rowe"
+palegis_name = "ROWE"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "roae"
+palegis_name = "ROAE"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "jozwiak"
+palegis_name = "JOZWIAK"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "daley"
+palegis_name = "DALEY"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "stender"
+palegis_name = "STENDER"
+role = "co"
+seq = 6

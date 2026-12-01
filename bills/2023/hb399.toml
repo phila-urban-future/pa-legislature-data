@@ -1,0 +1,47 @@
+bill_id = "hb399"
+chamber = "house"
+outcome = "died"
+palegis_id = "20230HB0399"
+prime_sponsor = "kauffman"
+session_year = "2023"
+status = "Referred to JUDICIARY, March 14, 2023 [House]"
+title = "An Act amending the act of October 9, 2008 (P.L.1408, No.113), known as the Scrap Material Theft Prevention Act, further providing for identification requirements for sale of scrap materials to scrap processors and recycling facility operators and for penalties."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2023/hb399"
+
+[[actions]]
+action = "Referred to"
+body = "JUDICIARY"
+chamber = "house"
+date = "2023-03-14"
+full_action = "Referred to JUDICIARY, March 14, 2023 [House]"
+pn = "0366"
+seq = 1
+
+[[printers_numbers]]
+pn = "0366"
+seq = 1
+
+[[sponsors]]
+member_id = "kauffman"
+palegis_name = "KAUFFMAN"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "jozwiak"
+palegis_name = "JOZWIAK"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "zimmerman"
+palegis_name = "ZIMMERMAN"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "gillen"
+palegis_name = "GILLEN"
+role = "co"
+seq = 3

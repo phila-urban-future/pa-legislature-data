@@ -1,0 +1,41 @@
+bill_id = "hb1544"
+chamber = "house"
+outcome = "died"
+palegis_id = "20230HB1544"
+prime_sponsor = "klunk"
+session_year = "2023"
+status = "Referred to JUDICIARY, June 29, 2023 [House]"
+title = "An Act amending Title 53 (Municipalities Generally) of the Pennsylvania Consolidated Statutes, in municipal police education and training, further providing for powers and duties of commission."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2023/hb1544"
+
+[[actions]]
+action = "Referred to"
+body = "JUDICIARY"
+chamber = "house"
+date = "2023-06-29"
+full_action = "Referred to JUDICIARY, June 29, 2023 [House]"
+pn = "1796"
+seq = 1
+
+[[printers_numbers]]
+pn = "1796"
+seq = 1
+
+[[sponsors]]
+member_id = "klunk"
+palegis_name = "KLUNK"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "james"
+palegis_name = "JAMES"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "conklin"
+palegis_name = "CONKLIN"
+role = "co"
+seq = 2

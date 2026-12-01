@@ -1,0 +1,65 @@
+bill_id = "hr178"
+chamber = "house"
+outcome = "passed"
+palegis_id = "20230HR0178"
+prime_sponsor = "kinsey"
+session_year = "2023"
+status = "Adopted, Sept. 27, 2023 (201-1) [House]"
+title = 'A Resolution designating the month of September 2023 as "Emergency Preparedness Month" in Pennsylvania.'
+type = "House Resolution"
+url = "https://www.palegis.us/legislation/bills/2023/hr178"
+
+[[actions]]
+action = "Referred to"
+body = "VETERANS AFFAIRS AND EMERGENCY PREPAREDNESS"
+chamber = "house"
+date = "2023-07-18"
+full_action = "Referred to VETERANS AFFAIRS AND EMERGENCY PREPAREDNESS, July 18, 2023 [House]"
+pn = "1862"
+seq = 1
+
+[[actions]]
+action = "Reported as committed"
+body = "VETERANS AFFAIRS AND EMERGENCY PREPAREDNESS"
+chamber = "house"
+date = "2023-09-26"
+full_action = "Reported as committed, Sept. 26, 2023 [House]"
+pn = "1862"
+seq = 2
+
+[[actions]]
+action = "Adopted"
+chamber = "house"
+date = "2023-09-27"
+full_action = "Adopted, Sept. 27, 2023 (201-1) [House]"
+pn = "1862"
+seq = 3
+tally = "201-1"
+
+[[printers_numbers]]
+pn = "1862"
+seq = 1
+
+[[sponsors]]
+member_id = "kinsey"
+palegis_name = "KINSEY"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "hill_evans"
+palegis_name = "HILL-EVANS"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "neilson"
+palegis_name = "NEILSON"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "green"
+palegis_name = "GREEN"
+role = "co"
+seq = 3

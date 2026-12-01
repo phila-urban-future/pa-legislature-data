@@ -1,0 +1,47 @@
+bill_id = "hb1916"
+chamber = "house"
+outcome = "died"
+palegis_id = "20230HB1916"
+prime_sponsor = "stambaugh"
+session_year = "2023"
+status = "Referred to VETERANS AFFAIRS AND EMERGENCY PREPAREDNESS, Dec. 12, 2023 [House]"
+title = "An Act amending Title 35 (Health and Safety) of the Pennsylvania Consolidated Statutes, in Commonwealth services, further providing for Pennsylvania Fire and Emergency Medical Services Loan Program."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2023/hb1916"
+
+[[actions]]
+action = "Referred to"
+body = "VETERANS AFFAIRS AND EMERGENCY PREPAREDNESS"
+chamber = "house"
+date = "2023-12-12"
+full_action = "Referred to VETERANS AFFAIRS AND EMERGENCY PREPAREDNESS, Dec. 12, 2023 [House]"
+pn = "2427"
+seq = 1
+
+[[printers_numbers]]
+pn = "2427"
+seq = 1
+
+[[sponsors]]
+member_id = "stambaugh"
+palegis_name = "STAMBAUGH"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "hamm"
+palegis_name = "HAMM"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "williams_dan"
+palegis_name = "D. WILLIAMS"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "zimmerman"
+palegis_name = "ZIMMERMAN"
+role = "co"
+seq = 3

@@ -1,0 +1,53 @@
+bill_id = "hb2042"
+chamber = "house"
+outcome = "died"
+palegis_id = "20230HB2042"
+prime_sponsor = "dunbar"
+session_year = "2023"
+status = "Referred to GAMING OVERSIGHT, Feb. 20, 2024 [House]"
+title = "An Act amending Titles 4 (Amusements) and 18 (Crimes and Offenses) of the Pennsylvania Consolidated Statutes, in revenues, providing for audits of Pennsylvania Race Horse Development Trust Fund; in administration and enforcement, further providing for investigations and enforcement; in general provisions, further providing for definitions; in administration, further providing for records and confidentiality of information; in application and licensure, further providing for establishment licenses, for license or permit prohibition, for issuance and renewal and for conditional licenses; in operation, further providing for testing and certification of terminals and for video gaming limitations, providing for hours of operation and further providing for terminal placement agreements and for compulsive and problem gambling; in enforcement, further providing for investigations and enforcement; in revenues, further providing for distribution of local share, for regulatory assessments and for transfers from Video Gaming Fund; in ethics, further providing for political influence; in riot, disorderly conduct and related offenses, further providing for the offense of gambling devices, gambling, etc.; providing for implementation; and making a repeal."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2023/hb2042"
+
+[[actions]]
+action = "Referred to"
+body = "GAMING OVERSIGHT"
+chamber = "house"
+date = "2024-02-20"
+full_action = "Referred to GAMING OVERSIGHT, Feb. 20, 2024 [House]"
+pn = "2604"
+seq = 1
+
+[[printers_numbers]]
+pn = "2604"
+seq = 1
+
+[[sponsors]]
+member_id = "dunbar"
+palegis_name = "DUNBAR"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "smith"
+palegis_name = "SMITH"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "jozwiak"
+palegis_name = "JOZWIAK"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "daley"
+palegis_name = "DALEY"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "green"
+palegis_name = "GREEN"
+role = "co"
+seq = 4

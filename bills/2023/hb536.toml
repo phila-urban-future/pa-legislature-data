@@ -1,0 +1,59 @@
+bill_id = "hb536"
+chamber = "house"
+outcome = "died"
+palegis_id = "20230HB0536"
+prime_sponsor = "mako"
+session_year = "2023"
+status = "Referred to CONSUMER PROTECTION, TECHNOLOGY AND UTILITIES, March 20, 2023 [House]"
+title = "An Act amending the act of October 31, 2006 (P.L.1210, No.133), known as the Price Gouging Act, further providing for definitions, for price gouging prohibited and for investigation."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2023/hb536"
+
+[[actions]]
+action = "Referred to"
+body = "CONSUMER PROTECTION, TECHNOLOGY AND UTILITIES"
+chamber = "house"
+date = "2023-03-20"
+full_action = "Referred to CONSUMER PROTECTION, TECHNOLOGY AND UTILITIES, March 20, 2023 [House]"
+pn = "0509"
+seq = 1
+
+[[printers_numbers]]
+pn = "0509"
+seq = 1
+
+[[sponsors]]
+member_id = "mako"
+palegis_name = "MAKO"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "pickett"
+palegis_name = "PICKETT"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "hamm"
+palegis_name = "HAMM"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "kauffman"
+palegis_name = "KAUFFMAN"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "moul"
+palegis_name = "MOUL"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "zimmerman"
+palegis_name = "ZIMMERMAN"
+role = "co"
+seq = 5

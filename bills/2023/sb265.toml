@@ -1,0 +1,54 @@
+bill_id = "sb265"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20230SB0265"
+prime_sponsor = "laughlin"
+session_year = "2023"
+status = "Laid on the table (Pursuant to Senate Rule 9), Feb. 7, 2024 [Senate]"
+title = "An Act amending the act of January 24, 1966 (1965 P.L.1535, No.537), known as the Pennsylvania Sewage Facilities Act, providing for garage drains; and abrogating regulations."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2023/sb265"
+
+[[actions]]
+action = "Referred to"
+body = "ENVIRONMENTAL RESOURCES AND ENERGY"
+chamber = "senate"
+date = "2023-01-31"
+full_action = "Referred to ENVIRONMENTAL RESOURCES AND ENERGY, Jan. 31, 2023 [Senate]"
+pn = "0228"
+seq = 1
+
+[[actions]]
+action = "Reported as committed"
+body = "ENVIRONMENTAL RESOURCES AND ENERGY"
+chamber = "senate"
+date = "2023-10-24"
+full_action = "Reported as committed, Oct. 24, 2023 [Senate]"
+pn = "0228"
+seq = 2
+
+[[actions]]
+action = "First consideration"
+chamber = "senate"
+date = "2023-10-24"
+full_action = "First consideration, Oct. 24, 2023 [Senate]"
+pn = "0228"
+seq = 3
+
+[[actions]]
+action = "Laid on the table (Pursuant to Senate Rule 9)"
+chamber = "senate"
+date = "2024-02-07"
+full_action = "Laid on the table (Pursuant to Senate Rule 9), Feb. 7, 2024 [Senate]"
+pn = "0228"
+seq = 4
+
+[[printers_numbers]]
+pn = "0228"
+seq = 1
+
+[[sponsors]]
+member_id = "laughlin"
+palegis_name = "LAUGHLIN"
+role = "prime"
+seq = 0

@@ -1,0 +1,41 @@
+bill_id = "sr149"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20230SR0149"
+prime_sponsor = "brown_rosemary"
+session_year = "2023"
+status = "Referred to BANKING AND INSURANCE, Aug. 16, 2023 [Senate]"
+title = "A Resolution directing the Legislative Budget and Finance Committee to conduct a study as to the feasibility of establishing a no-fault catastrophic loss fund to provide payment for claims brought as the result of birth-related neurological injuries in Pennsylvania."
+type = "Senate Resolution"
+url = "https://www.palegis.us/legislation/bills/2023/sr149"
+
+[[actions]]
+action = "Referred to"
+body = "BANKING AND INSURANCE"
+chamber = "senate"
+date = "2023-08-16"
+full_action = "Referred to BANKING AND INSURANCE, Aug. 16, 2023 [Senate]"
+pn = "1049"
+seq = 1
+
+[[printers_numbers]]
+pn = "1049"
+seq = 1
+
+[[sponsors]]
+member_id = "brown_rosemary"
+palegis_name = "BROWN"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "bartolotta"
+palegis_name = "BARTOLOTTA"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "schwank"
+palegis_name = "SCHWANK"
+role = "co"
+seq = 2

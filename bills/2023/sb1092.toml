@@ -1,0 +1,242 @@
+act_number = 62
+bill_id = "sb1092"
+chamber = "senate"
+outcome = "passed"
+palegis_id = "20230SB1092"
+prime_sponsor = "disanto"
+session_year = "2023"
+status = "Act No. 62 of 2024"
+title = "An Act amending Title 40 (Insurance) of the Pennsylvania Consolidated Statutes, in regulation of insurers and related persons generally, providing for rebates and inducements; and making repeals."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2023/sb1092"
+
+[[actions]]
+action = "Referred to"
+body = "BANKING AND INSURANCE"
+chamber = "senate"
+date = "2024-03-11"
+full_action = "Referred to BANKING AND INSURANCE, March 11, 2024 [Senate]"
+pn = "1405"
+seq = 1
+
+[[actions]]
+action = "Reported as committed"
+body = "BANKING AND INSURANCE"
+chamber = "senate"
+date = "2024-04-09"
+full_action = "Reported as committed, April 9, 2024 [Senate]"
+pn = "1405"
+seq = 2
+
+[[actions]]
+action = "First consideration"
+chamber = "senate"
+date = "2024-04-09"
+full_action = "First consideration, April 9, 2024 [Senate]"
+pn = "1405"
+seq = 3
+
+[[actions]]
+action = "Second consideration"
+chamber = "senate"
+date = "2024-04-10"
+full_action = "Second consideration, April 10, 2024 [Senate]"
+pn = "1405"
+seq = 4
+
+[[actions]]
+action = "Re-referred to"
+body = "APPROPRIATIONS"
+chamber = "senate"
+date = "2024-04-10"
+full_action = "Re-referred to APPROPRIATIONS, April 10, 2024 [Senate]"
+pn = "1405"
+seq = 5
+
+[[actions]]
+action = "Re-reported as committed"
+body = "APPROPRIATIONS"
+chamber = "senate"
+date = "2024-04-29"
+full_action = "Re-reported as committed, April 29, 2024 [Senate]"
+pn = "1405"
+seq = 6
+
+[[actions]]
+action = "Third consideration and final passage"
+chamber = "senate"
+date = "2024-04-29"
+full_action = "Third consideration and final passage, April 29, 2024 (49-0) [Senate]"
+pn = "1405"
+seq = 7
+tally = "49-0"
+
+[[actions]]
+action = "In the House"
+chamber = "house"
+full_action = "In the House [House]"
+pn = "1405"
+seq = 8
+
+[[actions]]
+action = "Referred to"
+body = "INSURANCE"
+chamber = "house"
+date = "2024-04-30"
+full_action = "Referred to INSURANCE, April 30, 2024 [House]"
+pn = "1405"
+seq = 9
+
+[[actions]]
+action = "Reported as committed"
+body = "INSURANCE"
+chamber = "house"
+date = "2024-06-03"
+full_action = "Reported as committed, June 3, 2024 [House]"
+pn = "1405"
+seq = 10
+
+[[actions]]
+action = "First consideration"
+chamber = "house"
+date = "2024-06-03"
+full_action = "First consideration, June 3, 2024 [House]"
+pn = "1405"
+seq = 11
+
+[[actions]]
+action = "Laid on the table"
+chamber = "house"
+date = "2024-06-03"
+full_action = "Laid on the table, June 3, 2024 [House]"
+pn = "1405"
+seq = 12
+
+[[actions]]
+action = "Removed from table"
+chamber = "house"
+date = "2024-07-01"
+full_action = "Removed from table, July 1, 2024 [House]"
+pn = "1405"
+seq = 13
+
+[[actions]]
+action = "Second consideration"
+chamber = "house"
+date = "2024-07-02"
+full_action = "Second consideration, July 2, 2024 [House]"
+pn = "1405"
+seq = 14
+
+[[actions]]
+action = "Re-referred to"
+body = "APPROPRIATIONS"
+chamber = "house"
+date = "2024-07-02"
+full_action = "Re-referred to APPROPRIATIONS, July 2, 2024 [House]"
+pn = "1405"
+seq = 15
+
+[[actions]]
+action = "Re-reported as committed"
+body = "APPROPRIATIONS"
+chamber = "house"
+date = "2024-07-03"
+full_action = "Re-reported as committed, July 3, 2024 [House]"
+pn = "1405"
+seq = 16
+
+[[actions]]
+action = "Third consideration and final passage"
+chamber = "house"
+date = "2024-07-03"
+full_action = "Third consideration and final passage, July 3, 2024 (202-0) [House]"
+pn = "1405"
+seq = 17
+tally = "202-0"
+
+[[actions]]
+action = "Signed in Senate"
+chamber = "senate"
+date = "2024-07-08"
+full_action = "Signed in Senate, July 8, 2024 [Senate]"
+pn = "1405"
+seq = 18
+
+[[actions]]
+action = "Signed in House"
+chamber = "house"
+date = "2024-07-09"
+full_action = "Signed in House, July 9, 2024 [House]"
+pn = "1405"
+seq = 19
+
+[[actions]]
+action = "Presented to the Governor"
+chamber = "governor"
+date = "2024-07-09"
+full_action = "Presented to the Governor, July 9, 2024"
+pn = "1405"
+seq = 20
+
+[[actions]]
+action = "Approved by the Governor"
+chamber = "governor"
+date = "2024-07-15"
+full_action = "Approved by the Governor, July 15, 2024"
+pn = "1405"
+seq = 21
+
+[[actions]]
+action = "Act No."
+chamber = "governor"
+date = "2024-07-15"
+full_action = "Act No. 62 of 2024, July 15, 2024"
+pn = "1405"
+seq = 22
+
+[[printers_numbers]]
+pn = "1405"
+seq = 1
+
+[[sponsors]]
+member_id = "disanto"
+palegis_name = "DiSANTO"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "street"
+palegis_name = "STREET"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "phillips_hill"
+palegis_name = "PHILLIPS-HILL"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "coleman"
+palegis_name = "COLEMAN"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "costa"
+palegis_name = "COSTA"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "baker"
+palegis_name = "BAKER"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "gebhard"
+palegis_name = "GEBHARD"
+role = "co"
+seq = 6

@@ -1,0 +1,41 @@
+bill_id = "hb1363"
+chamber = "house"
+outcome = "died"
+palegis_id = "20230HB1363"
+prime_sponsor = "heffley"
+session_year = "2023"
+status = "Referred to HOUSING AND COMMUNITY DEVELOPMENT, June 9, 2023 [House]"
+title = "An Act amending Title 68 (Real and Personal Property) of the Pennsylvania Consolidated Statutes, providing for short-term rental of residential property."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2023/hb1363"
+
+[[actions]]
+action = "Referred to"
+body = "HOUSING AND COMMUNITY DEVELOPMENT"
+chamber = "house"
+date = "2023-06-09"
+full_action = "Referred to HOUSING AND COMMUNITY DEVELOPMENT, June 9, 2023 [House]"
+pn = "1508"
+seq = 1
+
+[[printers_numbers]]
+pn = "1508"
+seq = 1
+
+[[sponsors]]
+member_id = "heffley"
+palegis_name = "HEFFLEY"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "kutz"
+palegis_name = "KUTZ"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "rader"
+palegis_name = "RADER"
+role = "co"
+seq = 2

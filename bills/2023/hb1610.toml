@@ -1,0 +1,71 @@
+bill_id = "hb1610"
+chamber = "house"
+outcome = "died"
+palegis_id = "20230HB1610"
+prime_sponsor = "d_orsie"
+session_year = "2023"
+status = "Referred to FINANCE, Aug. 8, 2023 [House]"
+title = "An Act amending the act of December 18, 1984 (P.L.1005, No.205), known as the Municipal Pension Plan Funding Standard and Recovery Act, in financially distressed municipal pension system recovery program, providing for disposition of money from sale or lease of municipal assets; and, in foreign fire insurance tax distribution, further providing for distribution formula."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2023/hb1610"
+
+[[actions]]
+action = "Referred to"
+body = "FINANCE"
+chamber = "house"
+date = "2023-08-08"
+full_action = "Referred to FINANCE, Aug. 8, 2023 [House]"
+pn = "1891"
+seq = 1
+
+[[printers_numbers]]
+pn = "1891"
+seq = 1
+
+[[sponsors]]
+member_id = "d_orsie"
+palegis_name = "D'ORSIE"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "keefer_h92"
+palegis_name = "KEEFER"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "fink"
+palegis_name = "FINK"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "bernstine"
+palegis_name = "BERNSTINE"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "zimmerman"
+palegis_name = "ZIMMERMAN"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "stehr"
+palegis_name = "STEHR"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "jones_mike"
+palegis_name = "M. JONES"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "grove"
+palegis_name = "GROVE"
+role = "co"
+seq = 7

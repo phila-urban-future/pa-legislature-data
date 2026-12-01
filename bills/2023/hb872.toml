@@ -1,0 +1,41 @@
+bill_id = "hb872"
+chamber = "house"
+outcome = "died"
+palegis_id = "20230HB0872"
+prime_sponsor = "heffley"
+session_year = "2023"
+status = "Referred to TRANSPORTATION, April 10, 2023 [House]"
+title = "An Act amending Title 74 (Transportation) of the Pennsylvania Consolidated Statutes, in public utility facilities, further providing for adjustment."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2023/hb872"
+
+[[actions]]
+action = "Referred to"
+body = "TRANSPORTATION"
+chamber = "house"
+date = "2023-04-10"
+full_action = "Referred to TRANSPORTATION, April 10, 2023 [House]"
+pn = "0848"
+seq = 1
+
+[[printers_numbers]]
+pn = "0848"
+seq = 1
+
+[[sponsors]]
+member_id = "heffley"
+palegis_name = "HEFFLEY"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "guenst"
+palegis_name = "GUENST"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "conklin"
+palegis_name = "CONKLIN"
+role = "co"
+seq = 2

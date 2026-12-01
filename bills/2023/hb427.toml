@@ -1,0 +1,53 @@
+bill_id = "hb427"
+chamber = "house"
+outcome = "died"
+palegis_id = "20230HB0427"
+prime_sponsor = "howard"
+session_year = "2023"
+status = "Referred to CONSUMER PROTECTION, TECHNOLOGY AND UTILITIES, March 15, 2023 [House]"
+title = "An Act providing for an index relating to diagnosis, maintenance and repair of digital electronic equipment and for enforcement by Attorney General."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2023/hb427"
+
+[[actions]]
+action = "Referred to"
+body = "CONSUMER PROTECTION, TECHNOLOGY AND UTILITIES"
+chamber = "house"
+date = "2023-03-15"
+full_action = "Referred to CONSUMER PROTECTION, TECHNOLOGY AND UTILITIES, March 15, 2023 [House]"
+pn = "0394"
+seq = 1
+
+[[printers_numbers]]
+pn = "0394"
+seq = 1
+
+[[sponsors]]
+member_id = "howard"
+palegis_name = "HOWARD"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "sanchez"
+palegis_name = "SANCHEZ"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "madden"
+palegis_name = "MADDEN"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "rabb"
+palegis_name = "RABB"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "probst"
+palegis_name = "PROBST"
+role = "co"
+seq = 4

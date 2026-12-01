@@ -1,0 +1,47 @@
+bill_id = "hb1970"
+chamber = "house"
+outcome = "died"
+palegis_id = "20230HB1970"
+prime_sponsor = "diamond"
+session_year = "2023"
+status = "Referred to TRANSPORTATION, Jan. 31, 2024 [House]"
+title = "An Act amending Title 75 (Vehicles) of the Pennsylvania Consolidated Statutes, in snowmobiles and all-terrain vehicles, further providing for operation by persons under age sixteen."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2023/hb1970"
+
+[[actions]]
+action = "Referred to"
+body = "TRANSPORTATION"
+chamber = "house"
+date = "2024-01-31"
+full_action = "Referred to TRANSPORTATION, Jan. 31, 2024 [House]"
+pn = "2505"
+seq = 1
+
+[[printers_numbers]]
+pn = "2505"
+seq = 1
+
+[[sponsors]]
+member_id = "diamond"
+palegis_name = "DIAMOND"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "james"
+palegis_name = "JAMES"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "staats"
+palegis_name = "STAATS"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "fleming"
+palegis_name = "FLEMING"
+role = "co"
+seq = 3

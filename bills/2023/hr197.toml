@@ -1,0 +1,111 @@
+bill_id = "hr197"
+chamber = "house"
+outcome = "passed"
+palegis_id = "20230HR0197"
+prime_sponsor = "gallagher"
+session_year = "2023"
+status = "Signed in Senate, Oct. 23, 2023 [Senate]"
+title = "A Concurrent Resolution extending in whole the disaster emergency declared on June 12, 2023, and extended in whole by the General Assembly until November 1, 2023, in response to the collapse of the northbound bridge and severe compromise of the southbound bridge on Interstate 95 in the City of Philadelphia, Philadelphia County."
+type = "House Resolution"
+url = "https://www.palegis.us/legislation/bills/2023/hr197"
+
+[[actions]]
+action = "Referred to"
+body = "TRANSPORTATION"
+chamber = "house"
+date = "2023-09-07"
+full_action = "Referred to TRANSPORTATION, Sept. 7, 2023 [House]"
+pn = "1966"
+seq = 1
+
+[[actions]]
+action = "Reported as committed"
+body = "TRANSPORTATION"
+chamber = "house"
+date = "2023-09-22"
+full_action = "Reported as committed, Sept. 22, 2023 [House]"
+pn = "1966"
+seq = 2
+
+[[actions]]
+action = "Adopted"
+chamber = "house"
+date = "2023-09-27"
+full_action = "Adopted, Sept. 27, 2023 (171-31) [House]"
+pn = "1966"
+seq = 3
+tally = "171-31"
+
+[[actions]]
+action = "In the Senate"
+chamber = "senate"
+full_action = "In the Senate [Senate]"
+pn = "1966"
+seq = 4
+
+[[actions]]
+action = "Referred to"
+body = "VETERANS AFFAIRS AND EMERGENCY PREPAREDNESS"
+chamber = "senate"
+date = "2023-09-29"
+full_action = "Referred to VETERANS AFFAIRS AND EMERGENCY PREPAREDNESS, Sept. 29, 2023 [Senate]"
+pn = "1966"
+seq = 5
+
+[[actions]]
+action = "Reported as committed"
+body = "VETERANS AFFAIRS AND EMERGENCY PREPAREDNESS"
+chamber = "senate"
+date = "2023-10-03"
+full_action = "Reported as committed, Oct. 3, 2023 [Senate]"
+pn = "1966"
+seq = 6
+
+[[actions]]
+action = "Adopted"
+chamber = "senate"
+date = "2023-10-23"
+full_action = "Adopted, Oct. 23, 2023 (50-0) [Senate]"
+pn = "1966"
+seq = 7
+tally = "50-0"
+
+[[actions]]
+action = "(Remarks see Senate Journal Page"
+chamber = "senate"
+date = "2023-10-23"
+full_action = "(Remarks see Senate Journal Page 948), Oct. 23, 2023 [Senate]"
+pn = "1966"
+seq = 8
+
+[[actions]]
+action = "Signed in House"
+chamber = "house"
+date = "2023-10-23"
+full_action = "Signed in House, Oct. 23, 2023 [House]"
+pn = "1966"
+seq = 9
+
+[[actions]]
+action = "Signed in Senate"
+chamber = "senate"
+date = "2023-10-23"
+full_action = "Signed in Senate, Oct. 23, 2023 [Senate]"
+pn = "1966"
+seq = 10
+
+[[printers_numbers]]
+pn = "1966"
+seq = 1
+
+[[sponsors]]
+member_id = "gallagher"
+palegis_name = "GALLAGHER"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "neilson"
+palegis_name = "NEILSON"
+role = "co"
+seq = 1
