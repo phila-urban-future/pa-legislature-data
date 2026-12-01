@@ -83,9 +83,11 @@ district. Its other inputs are:
 palegis's House and Senate committee list pages for the sessions it is
 given and writes one JSON record per committee.
 
-[`scripts/load.sh`](scripts/load.sh) loads the records with `gitsheets-axi
-upsert`, one partition at a time. A load stops before writing anything if
-a sheet would lose more than 25 records. CI runs
+[`scripts/load.py`](scripts/load.py) loads the records with the
+[gitsheets](https://github.com/JarvusInnovations/gitsheets) Python binding
+(`pip install -r requirements.txt`), one commit per sheet that changed, or one
+session at a time with `--partitions`. A load never deletes a member and stops
+before writing anything if another sheet would lose more than 25 records. CI runs
 [`scripts/check.sh`](scripts/check.sh) on every push, which checks that
 every record validates and is in canonical form.
 

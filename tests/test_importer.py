@@ -149,14 +149,8 @@ class ScopedPlan(unittest.TestCase):
             self.assertEqual([x for x in stale if not x.startswith("2025/")], [])
 
 
-class LoaderShell(unittest.TestCase):
-    """load.sh writes to the store, so it is not run here. These read it for the two rules a load depends on."""
-
-    def test_a_load_never_deletes_a_member_and_reads_only_the_planned_sheets(self):
-        text = (ROOT / "scripts" / "load.sh").read_text()
-        self.assertIn('[ "$sheet" = members ] && lim=0', text)
-        self.assertIn('sheets=$(cat "$plan/sheets.txt")', text)
-        self.assertIn('"${PARTITIONS:-}"', text)
+class ImporterOrder(unittest.TestCase):
+    """The importer's order of work, read from its source."""
 
     def test_roll_calls_are_read_before_the_bill_files(self):
         text = (ROOT / "scripts" / "import_palegis.py").read_text()

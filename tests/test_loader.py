@@ -1,0 +1,41 @@
+"""scripts/load.py: the parts that decide what a load may touch.
+
+Needs the gitsheets package (requirements.txt); a missing package is an error, not a skip.
+Run from the repository root: python -m unittest discover -s tests
+"""
+import sys
+import unittest
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent
+sys.path.insert(0, str(ROOT / "scripts"))
+import load as L  # noqa: E402
+
+
+RECS = [{"bill_id": "hb1", "session_year": "2025"}, {"bill_id": "hb1", "session_year": "2023"}]
+HAVE = {"2025/hb1": "a", "2025/hb2": "b", "2023/hb1": "c", "2021/hb9": "d"}
+
+
+class Scope(unittest.TestCase):
+    def test_one_session_loads_and_deletes_only_within_itself(self):
+        recs, have = L.scope("bills", RECS, HAVE, {"2025"})
+        self.assertEqual([r["session_year"] for r in recs], ["2025"])
+        self.assertEqual(sorted(have), ["2025/hb1", "2025/hb2"])
+
+    def test_no_partitions_means_everything(self):
+        self.assertEqual(L.scope("bills", RECS, HAVE, set()), (RECS, HAVE))
+
+    def test_other_sheets_are_never_scoped(self):
+        members = [{"member_id": "a"}]
+        self.assertEqual(L.scope("members", members, {"a": "x"}, {"2025"}), (members, {"a": "x"}))
+
+    def test_a_member_is_never_deleted_by_a_load(self):
+        self.assertIn("members", L.NEVER_DELETE)
+        self.assertNotIn("bills", L.NEVER_DELETE)
+
+    def test_only_this_repositorys_sheets_are_loaded(self):
+        self.assertEqual(L.SHEETS, ["members", "bills", "districts", "committees"])
+
+
+if __name__ == "__main__":
+    unittest.main()

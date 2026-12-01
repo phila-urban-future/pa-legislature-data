@@ -42,11 +42,10 @@ The harvester history is on the `import-harvester` branch, PR #1.
     temporary, and the full-session harvest replaces it.
 - **Raw caches go in release tarballs, not git.** Downloaded XML, HTML and
   PDFs are attached to GitHub releases, not committed.
-- **Load with the gitsheets Python binding** (`gitsheets==0.8.0`), once
-  `phl-council-data`'s `scripts/load.py` merges there. It writes the same
-  bytes as `gitsheets-axi` and is about 8× faster. Until then, this repo's
-  `scripts/load.sh` uses `gitsheets-axi@2.11.0`, the same as Philly's
-  `main`. `check.sh` stays on axi either way.
+- **Load with the gitsheets Python binding** (`gitsheets==0.8.0`): `scripts/load.py`,
+  copied from `phl-council-data` and adapted. It writes the same bytes as
+  `gitsheets-axi` (checked: it plans zero changes against records the axi loader
+  wrote) and is about 8× faster. `check.sh` stays on axi.
 - **Code and data will be public.** Write everything as if it already were.
   - No product plans, pricing, partner names or personal notes in commits,
     issues or docs.
@@ -99,11 +98,13 @@ table in section 4.
 ### Loading and checks
 
 `scripts/import_palegis.py` writes NDJSON to `build/ndjson/`.
-`scripts/load.sh` splits it with `plan_load.py` and upserts one partition
-at a time. Each partition that changed gets one commit.
+`scripts/load.py` plans every sheet without writing, then makes one commit per
+sheet that changed. `--partitions 2025` (or `PARTITIONS=2025`) loads one session
+and leaves the others, and their deletions, alone. `plan_load.py` remains the
+helper for `check.sh`.
 
-- A load **stops before writing anything** if a sheet would lose more than
-  25 records. A short export is far likelier to be a broken harvest than a
+- A load **never deletes a member record** (a `member_id` is permanent) and **stops before writing
+  anything** if another sheet would lose more than 25 records. A short export is far likelier to be a broken harvest than a
   real mass deletion.
 - A second load of unchanged input must make no commits.
 
@@ -282,7 +283,7 @@ would fit the same shape.
 4. A scheduled refresh for the current session. Daily is plenty, and it
    could run more often on session days.
 5. Backfill earlier sessions.
-6. Switch `load.sh` to the Python binding once Philly's `load.py` merges.
+6. Done: `load.sh` is replaced by the Python binding's `load.py`.
 
 ## Open questions (answer them here as you decide)
 

@@ -6,12 +6,12 @@
         --rollcalls ~/projects/pa-housing-votes/pipeline/data/rollcalls \
         --tfp-votes ~/projects/tfp-data/datasets/pennsylvania/transportation-votes-2025-26 \
         --boundaries ~/projects/tfp-data/datasets/pennsylvania/boundaries
-    scripts/load.sh build/ndjson "palegis import 2026-11-12"
+    python scripts/load.py build/ndjson --message "palegis import 2026-11-12"
 
 Add --all to take every bill in the history files instead of the bill list, and --no-districts to leave the
 district sheet as committed (then --boundaries is not needed).
 
-Writes build/ndjson/{bills,members,districts}.ndjson for scripts/load.sh,
+Writes build/ndjson/{bills,members,districts}.ndjson for scripts/load.py,
 which loads them into the gitsheets sheets declared in .gitsheets/, and
 writes district shapes straight to district_shapes/.
 
