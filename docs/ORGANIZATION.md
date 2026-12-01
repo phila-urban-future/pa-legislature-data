@@ -139,9 +139,11 @@ That way an analysis written against the Philly CSVs runs on PA unchanged.
 Quirks of the Bill History export are listed in
 [`DATA_NOTES.md`](DATA_NOTES.md).
 
-`~/projects/pa-housing-votes/pipeline/scripts/` (Jon's machine) already has
-working parsers for roll calls (`fetch_rollcall.py`) and rosters
-(`fetch_roster.py`). Ask Jon for them rather than starting from scratch.
+PA Housing Votes already has working parsers for roll calls
+([`fetch_rollcall.py`](https://github.com/jongeeting/pa-housing-votes/blob/main/pipeline/scripts/fetch_rollcall.py))
+and rosters
+([`fetch_roster.py`](https://github.com/jongeeting/pa-housing-votes/blob/main/pipeline/scripts/fetch_roster.py)).
+Start from those rather than from scratch.
 
 palegis rejects requests without a browser-style User-Agent. Requests still
 need to be polite:
