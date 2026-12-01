@@ -1,0 +1,47 @@
+bill_id = "sb1153"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20190SB1153"
+prime_sponsor = "williams_anthony"
+session_year = "2019"
+status = "Referred to FINANCE, May 21, 2020 [Senate]"
+title = "An Act amending the act of March 4, 1971 (P.L.6, No.2), known as the Tax Reform Code of 1971, in personal income tax, further providing for classes of income."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2019/sb1153"
+
+[[actions]]
+action = "Referred to"
+body = "FINANCE"
+chamber = "senate"
+date = "2020-05-21"
+full_action = "Referred to FINANCE, May 21, 2020 [Senate]"
+pn = "1705"
+seq = 1
+
+[[printers_numbers]]
+pn = "1705"
+seq = 1
+
+[[sponsors]]
+member_id = "williams_anthony"
+palegis_name = "A. WILLIAMS"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "street"
+palegis_name = "STREET"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "costa"
+palegis_name = "COSTA"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "kearney"
+palegis_name = "KEARNEY"
+role = "co"
+seq = 3

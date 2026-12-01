@@ -1,0 +1,83 @@
+bill_id = "hb1078"
+chamber = "house"
+outcome = "died"
+palegis_id = "20190HB1078"
+prime_sponsor = "marshall"
+session_year = "2019"
+status = "Referred to TRANSPORTATION, April 5, 2019 [House]"
+title = "An Act amending Title 75 (Vehicles) of the Pennsylvania Consolidated Statutes, in general provisions, further providing for definitions; and, in miscellaneous provisions, providing for autonomous vehicles and imposing a penalty."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2019/hb1078"
+
+[[actions]]
+action = "Referred to"
+body = "TRANSPORTATION"
+chamber = "house"
+date = "2019-04-05"
+full_action = "Referred to TRANSPORTATION, April 5, 2019 [House]"
+pn = "1238"
+seq = 1
+
+[[printers_numbers]]
+pn = "1238"
+seq = 1
+
+[[sponsors]]
+member_id = "marshall"
+palegis_name = "MARSHALL"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "masser"
+palegis_name = "MASSER"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "millard"
+palegis_name = "MILLARD"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "murt"
+palegis_name = "MURT"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "rothman_h87"
+palegis_name = "ROTHMAN"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "bernstine_h10"
+palegis_name = "BERNSTINE"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "schmitt"
+palegis_name = "SCHMITT"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "kim_h103"
+palegis_name = "KIM"
+role = "co"
+seq = 7
+
+[[sponsors]]
+member_id = "snyder"
+palegis_name = "SNYDER"
+role = "co"
+seq = 8
+
+[[sponsors]]
+member_id = "daley"
+palegis_name = "DALEY"
+role = "co"
+seq = 9

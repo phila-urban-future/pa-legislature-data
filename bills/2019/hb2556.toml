@@ -1,0 +1,59 @@
+bill_id = "hb2556"
+chamber = "house"
+outcome = "died"
+palegis_id = "20190HB2556"
+prime_sponsor = "puskaric"
+session_year = "2019"
+status = "Referred to TRANSPORTATION, May 28, 2020 [House]"
+title = "An Act amending Title 75 (Vehicles) of the Pennsylvania Consolidated Statutes, in turnpike extensions and improvements, providing for southern beltway projects."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2019/hb2556"
+
+[[actions]]
+action = "Referred to"
+body = "TRANSPORTATION"
+chamber = "house"
+date = "2020-05-28"
+full_action = "Referred to TRANSPORTATION, May 28, 2020 [House]"
+pn = "3869"
+seq = 1
+
+[[printers_numbers]]
+pn = "3869"
+seq = 1
+
+[[sponsors]]
+member_id = "puskaric"
+palegis_name = "PUSKARIC"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "dowling"
+palegis_name = "DOWLING"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "warner"
+palegis_name = "WARNER"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "dunbar"
+palegis_name = "DUNBAR"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "bernstine_h10"
+palegis_name = "BERNSTINE"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "ortitay"
+palegis_name = "ORTITAY"
+role = "co"
+seq = 5

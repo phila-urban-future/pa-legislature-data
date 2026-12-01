@@ -1,0 +1,71 @@
+bill_id = "hb2071"
+chamber = "house"
+outcome = "died"
+palegis_id = "20190HB2071"
+prime_sponsor = "grove"
+session_year = "2019"
+status = "Referred to APPROPRIATIONS, Nov. 19, 2019 [House]"
+title = "An Act amending Title 71 (State Government) of the Pennsylvania Consolidated Statutes, providing for Commonwealth employment; and establishing the Commonwealth Tax Accountability Program."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2019/hb2071"
+
+[[actions]]
+action = "Referred to"
+body = "APPROPRIATIONS"
+chamber = "house"
+date = "2019-11-19"
+full_action = "Referred to APPROPRIATIONS, Nov. 19, 2019 [House]"
+pn = "2912"
+seq = 1
+
+[[printers_numbers]]
+pn = "2912"
+seq = 1
+
+[[sponsors]]
+member_id = "grove"
+palegis_name = "GROVE"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "millard"
+palegis_name = "MILLARD"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "rothman_h87"
+palegis_name = "ROTHMAN"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "ryan"
+palegis_name = "RYAN"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "bernstine_h10"
+palegis_name = "BERNSTINE"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "barrar"
+palegis_name = "BARRAR"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "saylor"
+palegis_name = "SAYLOR"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "keefer_h92"
+palegis_name = "KEEFER"
+role = "co"
+seq = 7

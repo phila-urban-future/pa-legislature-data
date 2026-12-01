@@ -1,0 +1,115 @@
+bill_id = "hb2571"
+chamber = "house"
+outcome = "died"
+palegis_id = "20190HB2571"
+prime_sponsor = "kortz"
+session_year = "2019"
+status = "Referred to LOCAL GOVERNMENT, Aug. 10, 2020 [Senate]"
+title = "An Act amending Title 8 (Boroughs and Incorporated Towns) of the Pennsylvania Consolidated Statutes, in powers, duties and rights of appointed officers and employees, further providing for appointments and incompatible offices."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2019/hb2571"
+
+[[actions]]
+action = "Referred to"
+body = "LOCAL GOVERNMENT"
+chamber = "house"
+date = "2020-06-08"
+full_action = "Referred to LOCAL GOVERNMENT, June 8, 2020 [House]"
+pn = "3888"
+seq = 1
+
+[[actions]]
+action = "Reported as committed"
+body = "LOCAL GOVERNMENT"
+chamber = "house"
+date = "2020-06-23"
+full_action = "Reported as committed, June 23, 2020 [House]"
+pn = "3888"
+seq = 2
+
+[[actions]]
+action = "First consideration"
+chamber = "house"
+date = "2020-06-23"
+full_action = "First consideration, June 23, 2020 [House]"
+pn = "3888"
+seq = 3
+
+[[actions]]
+action = "Re-committed to"
+body = "RULES"
+chamber = "house"
+date = "2020-06-23"
+full_action = "Re-committed to RULES, June 23, 2020 [House]"
+pn = "3888"
+seq = 4
+
+[[actions]]
+action = "Re-reported as committed"
+body = "RULES"
+chamber = "house"
+date = "2020-07-08"
+full_action = "Re-reported as committed, July 8, 2020 [House]"
+pn = "3888"
+seq = 5
+
+[[actions]]
+action = "Second consideration"
+chamber = "house"
+date = "2020-07-08"
+full_action = "Second consideration, July 8, 2020 [House]"
+pn = "3888"
+seq = 6
+
+[[actions]]
+action = "Re-committed to"
+body = "APPROPRIATIONS"
+chamber = "house"
+date = "2020-07-08"
+full_action = "Re-committed to APPROPRIATIONS, July 8, 2020 [House]"
+pn = "3888"
+seq = 7
+
+[[actions]]
+action = "Re-reported as committed"
+body = "APPROPRIATIONS"
+chamber = "house"
+date = "2020-07-13"
+full_action = "Re-reported as committed, July 13, 2020 [House]"
+pn = "3888"
+seq = 8
+
+[[actions]]
+action = "Third consideration and final passage"
+chamber = "house"
+date = "2020-07-13"
+full_action = "Third consideration and final passage, July 13, 2020 (196-5) [House]"
+pn = "3888"
+seq = 9
+tally = "196-5"
+
+[[actions]]
+action = "In the Senate"
+chamber = "senate"
+full_action = "In the Senate [Senate]"
+pn = "3888"
+seq = 10
+
+[[actions]]
+action = "Referred to"
+body = "LOCAL GOVERNMENT"
+chamber = "senate"
+date = "2020-08-10"
+full_action = "Referred to LOCAL GOVERNMENT, Aug. 10, 2020 [Senate]"
+pn = "3888"
+seq = 11
+
+[[printers_numbers]]
+pn = "3888"
+seq = 1
+
+[[sponsors]]
+member_id = "kortz"
+palegis_name = "KORTZ"
+role = "prime"
+seq = 0

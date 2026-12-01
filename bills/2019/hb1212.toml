@@ -1,0 +1,77 @@
+bill_id = "hb1212"
+chamber = "house"
+outcome = "died"
+palegis_id = "20190HB1212"
+prime_sponsor = "cox"
+session_year = "2019"
+status = "Referred to STATE GOVERNMENT, April 9, 2019 [House]"
+title = "An Act amending the act of June 3, 1937 (P.L.1333, No.320), known as the Pennsylvania Election Code, in electronic voting systems, further providing for requirements of electronic voting systems."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2019/hb1212"
+
+[[actions]]
+action = "Referred to"
+body = "STATE GOVERNMENT"
+chamber = "house"
+date = "2019-04-09"
+full_action = "Referred to STATE GOVERNMENT, April 9, 2019 [House]"
+pn = "1350"
+seq = 1
+
+[[printers_numbers]]
+pn = "1350"
+seq = 1
+
+[[sponsors]]
+member_id = "cox"
+palegis_name = "COX"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "barrar"
+palegis_name = "BARRAR"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "freeman"
+palegis_name = "FREEMAN"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "rozzi"
+palegis_name = "ROZZI"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "sturla"
+palegis_name = "STURLA"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "ullman"
+palegis_name = "ULLMAN"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "sanchez"
+palegis_name = "SANCHEZ"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "moul"
+palegis_name = "MOUL"
+role = "co"
+seq = 7
+
+[[sponsors]]
+member_id = "gillen"
+palegis_name = "GILLEN"
+role = "co"
+seq = 8

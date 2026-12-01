@@ -1,0 +1,28 @@
+bill_id = "hr6"
+chamber = "house"
+outcome = "passed"
+palegis_id = "20190HR0006"
+prime_sponsor = "saylor"
+session_year = "2019"
+status = "Introduced and adopted, Jan. 28, 2019 [House]"
+title = "A Resolution providing for the appointment of members to the Standing Committees of the House of Representatives."
+type = "House Resolution"
+url = "https://www.palegis.us/legislation/bills/2019/hr6"
+
+[[actions]]
+action = "Introduced and adopted"
+chamber = "house"
+date = "2019-01-28"
+full_action = "Introduced and adopted, Jan. 28, 2019 [House]"
+pn = "0218"
+seq = 1
+
+[[printers_numbers]]
+pn = "0218"
+seq = 1
+
+[[sponsors]]
+member_id = "saylor"
+palegis_name = "SAYLOR"
+role = "prime"
+seq = 0

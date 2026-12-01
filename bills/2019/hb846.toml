@@ -1,0 +1,59 @@
+bill_id = "hb846"
+chamber = "house"
+outcome = "died"
+palegis_id = "20190HB0846"
+prime_sponsor = "murt"
+session_year = "2019"
+status = "Referred to LABOR AND INDUSTRY, March 14, 2019 [House]"
+title = "An Act amending the act of October 24, 2012 (P.L.1209, No.151), known as the Child Labor Act, further providing for employment of minors in a performance."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2019/hb846"
+
+[[actions]]
+action = "Referred to"
+body = "LABOR AND INDUSTRY"
+chamber = "house"
+date = "2019-03-14"
+full_action = "Referred to LABOR AND INDUSTRY, March 14, 2019 [House]"
+pn = "0946"
+seq = 1
+
+[[printers_numbers]]
+pn = "0946"
+seq = 1
+
+[[sponsors]]
+member_id = "murt"
+palegis_name = "MURT"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "neilson"
+palegis_name = "NEILSON"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "kinsey"
+palegis_name = "KINSEY"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "ciresi"
+palegis_name = "CIRESI"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "hill_evans"
+palegis_name = "HILL-EVANS"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "gillen"
+palegis_name = "GILLEN"
+role = "co"
+seq = 5

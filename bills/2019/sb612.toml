@@ -1,0 +1,65 @@
+bill_id = "sb612"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20190SB0612"
+prime_sponsor = "tartaglione"
+session_year = "2019"
+status = "Referred to TRANSPORTATION, May 1, 2019 [Senate]"
+title = "An Act providing for reimbursement of Pennsylvania Turnpike tolls for certain companies; establishing the Pennsylvania Turnpike-to- Port Freight Reimbursement Fund; and providing for duties of the Department of Transportation."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2019/sb612"
+
+[[actions]]
+action = "Referred to"
+body = "TRANSPORTATION"
+chamber = "senate"
+date = "2019-05-01"
+full_action = "Referred to TRANSPORTATION, May 1, 2019 [Senate]"
+pn = "0696"
+seq = 1
+
+[[printers_numbers]]
+pn = "0696"
+seq = 1
+
+[[sponsors]]
+member_id = "tartaglione"
+palegis_name = "TARTAGLIONE"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "kearney"
+palegis_name = "KEARNEY"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "farnese"
+palegis_name = "FARNESE"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "costa"
+palegis_name = "COSTA"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "yudichak"
+palegis_name = "YUDICHAK"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "sabatina_s5"
+palegis_name = "SABATINA"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "brewster"
+palegis_name = "BREWSTER"
+role = "co"
+seq = 6

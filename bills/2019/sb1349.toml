@@ -1,0 +1,47 @@
+bill_id = "sb1349"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20190SB1349"
+prime_sponsor = "dinniman"
+session_year = "2019"
+status = "Referred to TRANSPORTATION, Oct. 13, 2020 [Senate]"
+title = "An Act designating the portion of Youngsburg Road-State Road 3043 in South Coatesville Borough, from the intersection of Modena Road to the southern border of South Coatesville Borough, as the Zachariah Walker Memorial Road."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2019/sb1349"
+
+[[actions]]
+action = "Referred to"
+body = "TRANSPORTATION"
+chamber = "senate"
+date = "2020-10-13"
+full_action = "Referred to TRANSPORTATION, Oct. 13, 2020 [Senate]"
+pn = "2078"
+seq = 1
+
+[[printers_numbers]]
+pn = "2078"
+seq = 1
+
+[[sponsors]]
+member_id = "dinniman"
+palegis_name = "DINNIMAN"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "fontana"
+palegis_name = "FONTANA"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "muth"
+palegis_name = "MUTH"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "costa"
+palegis_name = "COSTA"
+role = "co"
+seq = 3

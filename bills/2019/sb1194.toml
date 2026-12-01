@@ -1,0 +1,59 @@
+bill_id = "sb1194"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20190SB1194"
+prime_sponsor = "stefano"
+session_year = "2019"
+status = "Referred to JUDICIARY, June 16, 2020 [Senate]"
+title = "An Act providing for certain civil immunity relating to COVID-19 exposure and for limitation of time to bring suit."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2019/sb1194"
+
+[[actions]]
+action = "Referred to"
+body = "JUDICIARY"
+chamber = "senate"
+date = "2020-06-16"
+full_action = "Referred to JUDICIARY, June 16, 2020 [Senate]"
+pn = "1777"
+seq = 1
+
+[[printers_numbers]]
+pn = "1777"
+seq = 1
+
+[[sponsors]]
+member_id = "stefano"
+palegis_name = "STEFANO"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "phillips_hill"
+palegis_name = "PHILLIPS-HILL"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "killion_s9"
+palegis_name = "KILLION"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "arnold"
+palegis_name = "ARNOLD"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "mastriano"
+palegis_name = "MASTRIANO"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "argall"
+palegis_name = "ARGALL"
+role = "co"
+seq = 5

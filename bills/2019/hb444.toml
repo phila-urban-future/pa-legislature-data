@@ -1,0 +1,83 @@
+bill_id = "hb444"
+chamber = "house"
+outcome = "died"
+palegis_id = "20190HB0444"
+prime_sponsor = "klunk"
+session_year = "2019"
+status = "Referred to CHILDREN AND YOUTH, June 29, 2020 [House]"
+title = "An Act providing for limitation on damages in actions against entities for children."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2019/hb444"
+
+[[actions]]
+action = "Referred to"
+body = "CHILDREN AND YOUTH"
+chamber = "house"
+date = "2020-06-29"
+full_action = "Referred to CHILDREN AND YOUTH, June 29, 2020 [House]"
+pn = "4027"
+seq = 1
+
+[[printers_numbers]]
+pn = "4027"
+seq = 1
+
+[[sponsors]]
+member_id = "klunk"
+palegis_name = "KLUNK"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "kauffman"
+palegis_name = "KAUFFMAN"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "pickett"
+palegis_name = "PICKETT"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "rader"
+palegis_name = "RADER"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "rigby"
+palegis_name = "RIGBY"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "rowe"
+palegis_name = "ROWE"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "bernstine_h10"
+palegis_name = "BERNSTINE"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "ullman"
+palegis_name = "ULLMAN"
+role = "co"
+seq = 7
+
+[[sponsors]]
+member_id = "rozzi"
+palegis_name = "ROZZI"
+role = "co"
+seq = 8
+
+[[sponsors]]
+member_id = "burgos"
+palegis_name = "BURGOS"
+role = "co"
+seq = 9

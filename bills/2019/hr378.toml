@@ -1,0 +1,37 @@
+bill_id = "hr378"
+chamber = "house"
+outcome = "died"
+palegis_id = "20190HR0378"
+prime_sponsor = "krueger"
+session_year = "2019"
+status = "Referred to RULES, June 17, 2019 [House]"
+title = "A Resolution commemorating the centennial of the ratification of the 19th Amendment on June 4, 2019, and recognizing the Justice Bell as a symbol of the suffrage cause."
+type = "House Resolution"
+url = "https://www.palegis.us/legislation/bills/2019/hr378"
+
+[[actions]]
+action = "INTRODUCED AS NONCONTROVERSIAL RESOLUTION UNDER RULE 35"
+chamber = "house"
+date = "2019-06-07"
+full_action = "INTRODUCED AS NONCONTROVERSIAL RESOLUTION UNDER RULE 35, June 7, 2019 [House]"
+pn = "2036"
+seq = 1
+
+[[actions]]
+action = "Referred to"
+body = "RULES"
+chamber = "house"
+date = "2019-06-17"
+full_action = "Referred to RULES, June 17, 2019 [House]"
+pn = "2036"
+seq = 2
+
+[[printers_numbers]]
+pn = "2036"
+seq = 1
+
+[[sponsors]]
+member_id = "krueger"
+palegis_name = "KRUEGER"
+role = "prime"
+seq = 0

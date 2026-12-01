@@ -1,0 +1,59 @@
+bill_id = "hr952"
+chamber = "house"
+outcome = "died"
+palegis_id = "20190HR0952"
+prime_sponsor = "howard"
+session_year = "2019"
+status = "Referred to EDUCATION, July 22, 2020 [House]"
+title = "A Resolution establishing a legislative task force on remote learning to study the effects of remote learning on educational outcomes, social-emotional health, mental health and overall student well-being and directing the Joint State Government Commission to establish an advisory committee to study and report on critical factors and barriers to successful implementation of remote learning, with special attention given to educational outcomes, social-emotional, mental and physical health and best practices that may inform future research, legislation and school policies."
+type = "House Resolution"
+url = "https://www.palegis.us/legislation/bills/2019/hr952"
+
+[[actions]]
+action = "Referred to"
+body = "EDUCATION"
+chamber = "house"
+date = "2020-07-22"
+full_action = "Referred to EDUCATION, July 22, 2020 [House]"
+pn = "4157"
+seq = 1
+
+[[printers_numbers]]
+pn = "4157"
+seq = 1
+
+[[sponsors]]
+member_id = "howard"
+palegis_name = "HOWARD"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "ryan"
+palegis_name = "RYAN"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "shusterman"
+palegis_name = "SHUSTERMAN"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "davis"
+palegis_name = "T. DAVIS"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "daley"
+palegis_name = "DALEY"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "neilson"
+palegis_name = "NEILSON"
+role = "co"
+seq = 5

@@ -1,0 +1,53 @@
+bill_id = "sr367"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20190SR0367"
+prime_sponsor = "farnese"
+session_year = "2019"
+status = "Referred to JUDICIARY, Sept. 21, 2020 [Senate]"
+title = "A Resolution encouraging the Supreme Court of Pennsylvania and the Board of Law Examiners to extend the right to practice law in this Commonwealth to the entirety of the graduating class of 2019-2020 if the graduate otherwise meets all criteria for fitness to practice law."
+type = "Senate Resolution"
+url = "https://www.palegis.us/legislation/bills/2019/sr367"
+
+[[actions]]
+action = "Referred to"
+body = "JUDICIARY"
+chamber = "senate"
+date = "2020-09-21"
+full_action = "Referred to JUDICIARY, Sept. 21, 2020 [Senate]"
+pn = "1998"
+seq = 1
+
+[[printers_numbers]]
+pn = "1998"
+seq = 1
+
+[[sponsors]]
+member_id = "farnese"
+palegis_name = "FARNESE"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "tartaglione"
+palegis_name = "TARTAGLIONE"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "phillips_hill"
+palegis_name = "PHILLIPS-HILL"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "muth"
+palegis_name = "MUTH"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "scavello"
+palegis_name = "SCAVELLO"
+role = "co"
+seq = 4

@@ -1,0 +1,71 @@
+bill_id = "hb2668"
+chamber = "house"
+outcome = "died"
+palegis_id = "20190HB2668"
+prime_sponsor = "isaacson"
+session_year = "2019"
+status = "Referred to STATE GOVERNMENT, July 8, 2020 [House]"
+title = "An Act authorizing the Department of General Services, with the concurrence of the Department of Environmental Protection, to lease to L-A Battery, QOZ, LLC land within the bed of the Delaware River within the City of Philadelphia."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2019/hb2668"
+
+[[actions]]
+action = "Referred to"
+body = "STATE GOVERNMENT"
+chamber = "house"
+date = "2020-07-08"
+full_action = "Referred to STATE GOVERNMENT, July 8, 2020 [House]"
+pn = "4094"
+seq = 1
+
+[[printers_numbers]]
+pn = "4094"
+seq = 1
+
+[[sponsors]]
+member_id = "isaacson"
+palegis_name = "ISAACSON"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "neilson"
+palegis_name = "NEILSON"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "millard"
+palegis_name = "MILLARD"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "sanchez"
+palegis_name = "SANCHEZ"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "hill_evans"
+palegis_name = "HILL-EVANS"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "delloso"
+palegis_name = "DELLOSO"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "driscoll"
+palegis_name = "DRISCOLL"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "harkins"
+palegis_name = "HARKINS"
+role = "co"
+seq = 7

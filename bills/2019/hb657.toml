@@ -1,0 +1,47 @@
+bill_id = "hb657"
+chamber = "house"
+outcome = "died"
+palegis_id = "20190HB0657"
+prime_sponsor = "murt"
+session_year = "2019"
+status = "Referred to GAMING OVERSIGHT, March 1, 2019 [House]"
+title = "An Act amending Title 18 (Crimes and Offenses) of the Pennsylvania Consolidated Statutes, in sports and amusements, providing for the offense of underage persons in licensed facilities and for the offense of underage gambling; and making an inconsistent repeal."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2019/hb657"
+
+[[actions]]
+action = "Referred to"
+body = "GAMING OVERSIGHT"
+chamber = "house"
+date = "2019-03-01"
+full_action = "Referred to GAMING OVERSIGHT, March 1, 2019 [House]"
+pn = "0670"
+seq = 1
+
+[[printers_numbers]]
+pn = "0670"
+seq = 1
+
+[[sponsors]]
+member_id = "murt"
+palegis_name = "MURT"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "hill_evans"
+palegis_name = "HILL-EVANS"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "lawrence"
+palegis_name = "LAWRENCE"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "neilson"
+palegis_name = "NEILSON"
+role = "co"
+seq = 3

@@ -1,0 +1,71 @@
+bill_id = "sb1263"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20190SB1263"
+prime_sponsor = "scavello"
+session_year = "2019"
+status = "Referred to FINANCE, Aug. 18, 2020 [Senate]"
+title = "An Act amending the act of March 4, 1971 (P.L.6, No.2), known as the Tax Reform Code of 1971, in sales and use tax, further providing for imposition of tax."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2019/sb1263"
+
+[[actions]]
+action = "Referred to"
+body = "FINANCE"
+chamber = "senate"
+date = "2020-08-18"
+full_action = "Referred to FINANCE, Aug. 18, 2020 [Senate]"
+pn = "1885"
+seq = 1
+
+[[printers_numbers]]
+pn = "1885"
+seq = 1
+
+[[sponsors]]
+member_id = "scavello"
+palegis_name = "SCAVELLO"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "browne"
+palegis_name = "BROWNE"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "collett"
+palegis_name = "COLLETT"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "mensch"
+palegis_name = "MENSCH"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "yudichak"
+palegis_name = "YUDICHAK"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "dinniman"
+palegis_name = "DINNIMAN"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "brewster"
+palegis_name = "BREWSTER"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "pittman"
+palegis_name = "PITTMAN"
+role = "co"
+seq = 7

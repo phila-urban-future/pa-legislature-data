@@ -1,0 +1,35 @@
+bill_id = "hb465"
+chamber = "house"
+outcome = "died"
+palegis_id = "20190HB0465"
+prime_sponsor = "cruz"
+session_year = "2019"
+status = "Referred to JUDICIARY, Feb. 11, 2019 [House]"
+title = "An Act amending Title 18 (Crimes and Offenses) of the Pennsylvania Consolidated Statutes, in nuisances, further providing for the offense of posting advertisements on property of another."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2019/hb465"
+
+[[actions]]
+action = "Referred to"
+body = "JUDICIARY"
+chamber = "house"
+date = "2019-02-11"
+full_action = "Referred to JUDICIARY, Feb. 11, 2019 [House]"
+pn = "0450"
+seq = 1
+
+[[printers_numbers]]
+pn = "0450"
+seq = 1
+
+[[sponsors]]
+member_id = "cruz"
+palegis_name = "CRUZ"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "murt"
+palegis_name = "MURT"
+role = "co"
+seq = 1

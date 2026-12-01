@@ -1,0 +1,149 @@
+bill_id = "hb2122"
+chamber = "house"
+outcome = "died"
+palegis_id = "20190HB2122"
+prime_sponsor = "moul"
+session_year = "2019"
+status = "Referred to LOCAL GOVERNMENT, Aug. 10, 2020 [Senate]"
+title = "An Act amending Title 8 (Boroughs and Incorporated Towns) of the Pennsylvania Consolidated Statutes, in associations and organizations, further providing for associations and organizations for mayors; in elections of officers, further providing for eligibility; in powers, duties and rights of appointed officers and employees, further providing for appointments and incompatible offices and for police serving under cooperative agreement or contract; in corporate powers, further providing for specific powers; in taxation and finance, further providing for investment of funds; providing for solid waste collection and disposition; and, in ordinances, further providing for ordinances and resolutions and for publication."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2019/hb2122"
+
+[[actions]]
+action = "Referred to"
+body = "LOCAL GOVERNMENT"
+chamber = "house"
+date = "2019-12-10"
+full_action = "Referred to LOCAL GOVERNMENT, Dec. 10, 2019 [House]"
+pn = "3012"
+seq = 1
+
+[[actions]]
+action = "Reported as committed"
+body = "LOCAL GOVERNMENT"
+chamber = "house"
+date = "2020-06-23"
+full_action = "Reported as committed, June 23, 2020 [House]"
+pn = "3012"
+seq = 2
+
+[[actions]]
+action = "First consideration"
+chamber = "house"
+date = "2020-06-23"
+full_action = "First consideration, June 23, 2020 [House]"
+pn = "3012"
+seq = 3
+
+[[actions]]
+action = "Re-committed to"
+body = "RULES"
+chamber = "house"
+date = "2020-06-23"
+full_action = "Re-committed to RULES, June 23, 2020 [House]"
+pn = "3012"
+seq = 4
+
+[[actions]]
+action = "Re-reported as committed"
+body = "RULES"
+chamber = "house"
+date = "2020-07-08"
+full_action = "Re-reported as committed, July 8, 2020 [House]"
+pn = "3012"
+seq = 5
+
+[[actions]]
+action = "Second consideration, with amendments"
+chamber = "house"
+date = "2020-07-08"
+full_action = "Second consideration, with amendments, July 8, 2020 [House]"
+pn = "4080"
+seq = 6
+
+[[actions]]
+action = "Re-committed to"
+body = "APPROPRIATIONS"
+chamber = "house"
+date = "2020-07-08"
+full_action = "Re-committed to APPROPRIATIONS, July 8, 2020 [House]"
+pn = "4080"
+seq = 7
+
+[[actions]]
+action = "Re-reported as committed"
+body = "APPROPRIATIONS"
+chamber = "house"
+date = "2020-07-13"
+full_action = "Re-reported as committed, July 13, 2020 [House]"
+pn = "4080"
+seq = 8
+
+[[actions]]
+action = "Third consideration and final passage"
+chamber = "house"
+date = "2020-07-13"
+full_action = "Third consideration and final passage, July 13, 2020 (201-0) [House]"
+pn = "4080"
+seq = 9
+tally = "201-0"
+
+[[actions]]
+action = "In the Senate"
+chamber = "senate"
+full_action = "In the Senate [Senate]"
+pn = "4080"
+seq = 10
+
+[[actions]]
+action = "Referred to"
+body = "LOCAL GOVERNMENT"
+chamber = "senate"
+date = "2020-08-10"
+full_action = "Referred to LOCAL GOVERNMENT, Aug. 10, 2020 [Senate]"
+pn = "4080"
+seq = 11
+
+[[printers_numbers]]
+pn = "4080"
+seq = 1
+
+[[printers_numbers]]
+pn = "3012"
+seq = 2
+
+[[sponsors]]
+member_id = "moul"
+palegis_name = "MOUL"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "james"
+palegis_name = "JAMES"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "everett"
+palegis_name = "EVERETT"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "freeman"
+palegis_name = "FREEMAN"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "sappey"
+palegis_name = "SAPPEY"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "kortz"
+palegis_name = "KORTZ"
+role = "co"
+seq = 5

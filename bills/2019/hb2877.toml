@@ -1,0 +1,29 @@
+bill_id = "hb2877"
+chamber = "house"
+outcome = "died"
+palegis_id = "20190HB2877"
+prime_sponsor = "grove"
+session_year = "2019"
+status = "Referred to HEALTH, Sept. 23, 2020 [House]"
+title = "An Act providing for direct primary care, medical service agreements and insurance, for medical service agreement requirements, for use of health savings accounts or flexible spending accounts and for use of other health care practitioners."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2019/hb2877"
+
+[[actions]]
+action = "Referred to"
+body = "HEALTH"
+chamber = "house"
+date = "2020-09-23"
+full_action = "Referred to HEALTH, Sept. 23, 2020 [House]"
+pn = "4406"
+seq = 1
+
+[[printers_numbers]]
+pn = "4406"
+seq = 1
+
+[[sponsors]]
+member_id = "grove"
+palegis_name = "GROVE"
+role = "prime"
+seq = 0

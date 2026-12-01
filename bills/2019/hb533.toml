@@ -1,0 +1,253 @@
+bill_id = "hb533"
+chamber = "house"
+outcome = "died"
+palegis_id = "20190HB0533"
+prime_sponsor = "owlett"
+session_year = "2019"
+status = "Referred to BANKING AND INSURANCE, Nov. 22, 2019 [Senate]"
+title = "An Act providing for the use of certain credentialing applications and for credentialing requirements for health insurers; imposing penalties; and conferring powers and imposing duties on the Insurance Department."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2019/hb533"
+
+[[actions]]
+action = "Referred to"
+body = "HEALTH"
+chamber = "house"
+date = "2019-02-19"
+full_action = "Referred to HEALTH, Feb. 19, 2019 [House]"
+pn = "0525"
+seq = 1
+
+[[actions]]
+action = "Reported as committed"
+body = "HEALTH"
+chamber = "house"
+date = "2019-09-18"
+full_action = "Reported as committed, Sept. 18, 2019 [House]"
+pn = "0525"
+seq = 2
+
+[[actions]]
+action = "First consideration"
+chamber = "house"
+date = "2019-09-18"
+full_action = "First consideration, Sept. 18, 2019 [House]"
+pn = "0525"
+seq = 3
+
+[[actions]]
+action = "Laid on the table"
+chamber = "house"
+date = "2019-09-18"
+full_action = "Laid on the table, Sept. 18, 2019 [House]"
+pn = "0525"
+seq = 4
+
+[[actions]]
+action = "Removed from table"
+chamber = "house"
+date = "2019-11-19"
+full_action = "Removed from table, Nov. 19, 2019 [House]"
+pn = "0525"
+seq = 5
+
+[[actions]]
+action = "Second consideration, with amendments"
+chamber = "house"
+date = "2019-11-20"
+full_action = "Second consideration, with amendments, Nov. 20, 2019 [House]"
+pn = "2936"
+seq = 6
+
+[[actions]]
+action = "Re-committed to"
+body = "APPROPRIATIONS"
+chamber = "house"
+date = "2019-11-20"
+full_action = "Re-committed to APPROPRIATIONS, Nov. 20, 2019 [House]"
+pn = "2936"
+seq = 7
+
+[[actions]]
+action = "(Remarks see House Journal Page"
+chamber = "house"
+date = "2019-11-20"
+full_action = "(Remarks see House Journal Page 1877), Nov. 20, 2019 [House]"
+pn = "2936"
+seq = 8
+
+[[actions]]
+action = "Re-reported as committed"
+body = "APPROPRIATIONS"
+chamber = "house"
+date = "2019-11-21"
+full_action = "Re-reported as committed, Nov. 21, 2019 [House]"
+pn = "2936"
+seq = 9
+
+[[actions]]
+action = "Third consideration and final passage"
+chamber = "house"
+date = "2019-11-21"
+full_action = "Third consideration and final passage, Nov. 21, 2019 (187-0) [House]"
+pn = "2936"
+seq = 10
+tally = "187-0"
+
+[[actions]]
+action = "(Remarks see House Journal Page"
+chamber = "house"
+date = "2019-11-21"
+full_action = "(Remarks see House Journal Page 1939), Nov. 21, 2019 [House]"
+pn = "2936"
+seq = 11
+
+[[actions]]
+action = "In the Senate"
+chamber = "senate"
+full_action = "In the Senate [Senate]"
+pn = "2936"
+seq = 12
+
+[[actions]]
+action = "Referred to"
+body = "BANKING AND INSURANCE"
+chamber = "senate"
+date = "2019-11-22"
+full_action = "Referred to BANKING AND INSURANCE, Nov. 22, 2019 [Senate]"
+pn = "2936"
+seq = 13
+
+[[printers_numbers]]
+pn = "2936"
+seq = 1
+
+[[printers_numbers]]
+pn = "0525"
+seq = 2
+
+[[sponsors]]
+member_id = "owlett"
+palegis_name = "OWLETT"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "pickett"
+palegis_name = "PICKETT"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "kaufer"
+palegis_name = "KAUFER"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "ryan"
+palegis_name = "RYAN"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "millard"
+palegis_name = "MILLARD"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "simmons"
+palegis_name = "SIMMONS"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "mentzer"
+palegis_name = "MENTZER"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "gregory"
+palegis_name = "GREGORY"
+role = "co"
+seq = 7
+
+[[sponsors]]
+member_id = "rothman_h87"
+palegis_name = "ROTHMAN"
+role = "co"
+seq = 8
+
+[[sponsors]]
+member_id = "heffley"
+palegis_name = "HEFFLEY"
+role = "co"
+seq = 9
+
+[[sponsors]]
+member_id = "james"
+palegis_name = "JAMES"
+role = "co"
+seq = 10
+
+[[sponsors]]
+member_id = "lawrence"
+palegis_name = "LAWRENCE"
+role = "co"
+seq = 11
+
+[[sponsors]]
+member_id = "deluca"
+palegis_name = "DeLUCA"
+role = "co"
+seq = 12
+
+[[sponsors]]
+member_id = "jones_mike"
+palegis_name = "JONES"
+role = "co"
+seq = 13
+
+[[sponsors]]
+member_id = "sturla"
+palegis_name = "STURLA"
+role = "co"
+seq = 14
+
+[[sponsors]]
+member_id = "wheeland"
+palegis_name = "WHEELAND"
+role = "co"
+seq = 15
+
+[[sponsors]]
+member_id = "snyder"
+palegis_name = "SNYDER"
+role = "co"
+seq = 16
+
+[[sponsors]]
+member_id = "boback"
+palegis_name = "BOBACK"
+role = "co"
+seq = 17
+
+[[sponsors]]
+member_id = "stephens"
+palegis_name = "STEPHENS"
+role = "co"
+seq = 18
+
+[[sponsors]]
+member_id = "quinn_h168"
+palegis_name = "QUINN"
+role = "co"
+seq = 19
+
+[[sponsors]]
+member_id = "davidson_h164"
+palegis_name = "DAVIDSON"
+role = "co"
+seq = 20

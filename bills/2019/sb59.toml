@@ -1,0 +1,71 @@
+bill_id = "sb59"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20190SB0059"
+prime_sponsor = "williams_anthony"
+session_year = "2019"
+status = "Referred to EDUCATION, Jan. 11, 2019 [Senate]"
+title = "An Act amending the act of March 10, 1949 (P.L.30, No.14), known as the Public School Code of 1949, in terms and courses of study, further providing for subjects of instruction and flag code and for economic education and personal financial literacy programs, providing for personal finance instruction and for capstone course in personal finance as graduation requirement; establishing the Personal Finance Education Fund; and making an appropriation."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2019/sb59"
+
+[[actions]]
+action = "Referred to"
+body = "EDUCATION"
+chamber = "senate"
+date = "2019-01-11"
+full_action = "Referred to EDUCATION, Jan. 11, 2019 [Senate]"
+pn = "0032"
+seq = 1
+
+[[printers_numbers]]
+pn = "0032"
+seq = 1
+
+[[sponsors]]
+member_id = "williams_anthony"
+palegis_name = "A. WILLIAMS"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "gordner"
+palegis_name = "GORDNER"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "browne"
+palegis_name = "BROWNE"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "yudichak"
+palegis_name = "YUDICHAK"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "tartaglione"
+palegis_name = "TARTAGLIONE"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "haywood"
+palegis_name = "HAYWOOD"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "brewster"
+palegis_name = "BREWSTER"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "aument"
+palegis_name = "AUMENT"
+role = "co"
+seq = 7

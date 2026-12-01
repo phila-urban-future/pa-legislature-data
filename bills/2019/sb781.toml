@@ -1,0 +1,47 @@
+bill_id = "sb781"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20190SB0781"
+prime_sponsor = "farnese"
+session_year = "2019"
+status = "Referred to JUDICIARY, June 21, 2019 [Senate]"
+title = "An Act amending Title 23 (Domestic Relations) of the Pennsylvania Consolidated Statutes, in child custody, further providing for factors to consider when awarding custody."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2019/sb781"
+
+[[actions]]
+action = "Referred to"
+body = "JUDICIARY"
+chamber = "senate"
+date = "2019-06-21"
+full_action = "Referred to JUDICIARY, June 21, 2019 [Senate]"
+pn = "1049"
+seq = 1
+
+[[printers_numbers]]
+pn = "1049"
+seq = 1
+
+[[sponsors]]
+member_id = "farnese"
+palegis_name = "FARNESE"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "tartaglione"
+palegis_name = "TARTAGLIONE"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "brewster"
+palegis_name = "BREWSTER"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "costa"
+palegis_name = "COSTA"
+role = "co"
+seq = 3

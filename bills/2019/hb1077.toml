@@ -1,0 +1,182 @@
+bill_id = "hb1077"
+chamber = "house"
+outcome = "died"
+palegis_id = "20190HB1077"
+prime_sponsor = "marshall"
+session_year = "2019"
+status = "Laid on the table, June 19, 2019 [Senate]"
+title = "An Act amending Title 75 (Vehicles) of the Pennsylvania Consolidated Statutes, in fees, further providing for annual hauling permits; and, in size, weight and load, further providing for conditions of permits and security for damages and for permit for movement during course of manufacture and providing for permit for movement of hot ingots or hot boxes."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2019/hb1077"
+
+[[actions]]
+action = "Referred to"
+body = "TRANSPORTATION"
+chamber = "house"
+date = "2019-04-05"
+full_action = "Referred to TRANSPORTATION, April 5, 2019 [House]"
+pn = "1237"
+seq = 1
+
+[[actions]]
+action = "Reported as amended"
+body = "TRANSPORTATION"
+chamber = "house"
+date = "2019-04-30"
+full_action = "Reported as amended, April 30, 2019 [House]"
+pn = "1628"
+seq = 2
+
+[[actions]]
+action = "First consideration"
+chamber = "house"
+date = "2019-04-30"
+full_action = "First consideration, April 30, 2019 [House]"
+pn = "1628"
+seq = 3
+
+[[actions]]
+action = "Laid on the table"
+chamber = "house"
+date = "2019-04-30"
+full_action = "Laid on the table, April 30, 2019 [House]"
+pn = "1628"
+seq = 4
+
+[[actions]]
+action = "Removed from table"
+chamber = "house"
+date = "2019-05-07"
+full_action = "Removed from table, May 7, 2019 [House]"
+pn = "1628"
+seq = 5
+
+[[actions]]
+action = "Second consideration"
+chamber = "house"
+date = "2019-05-08"
+full_action = "Second consideration, May 8, 2019 [House]"
+pn = "1628"
+seq = 6
+
+[[actions]]
+action = "Re-committed to"
+body = "APPROPRIATIONS"
+chamber = "house"
+date = "2019-05-08"
+full_action = "Re-committed to APPROPRIATIONS, May 8, 2019 [House]"
+pn = "1628"
+seq = 7
+
+[[actions]]
+action = "Re-reported as committed"
+body = "APPROPRIATIONS"
+chamber = "house"
+date = "2019-05-13"
+full_action = "Re-reported as committed, May 13, 2019 [House]"
+pn = "1628"
+seq = 8
+
+[[actions]]
+action = "Third consideration and final passage"
+chamber = "house"
+date = "2019-05-13"
+full_action = "Third consideration and final passage, May 13, 2019 (196-2) [House]"
+pn = "1628"
+seq = 9
+tally = "196-2"
+
+[[actions]]
+action = "In the Senate"
+chamber = "senate"
+full_action = "In the Senate [Senate]"
+pn = "1628"
+seq = 10
+
+[[actions]]
+action = "Referred to"
+body = "TRANSPORTATION"
+chamber = "senate"
+date = "2019-05-24"
+full_action = "Referred to TRANSPORTATION, May 24, 2019 [Senate]"
+pn = "1628"
+seq = 11
+
+[[actions]]
+action = "Reported as amended"
+body = "TRANSPORTATION"
+chamber = "senate"
+date = "2019-06-18"
+full_action = "Reported as amended, June 18, 2019 [Senate]"
+pn = "2180"
+seq = 12
+
+[[actions]]
+action = "First consideration"
+chamber = "senate"
+date = "2019-06-18"
+full_action = "First consideration, June 18, 2019 [Senate]"
+pn = "2180"
+seq = 13
+
+[[actions]]
+action = "Laid on the table"
+chamber = "senate"
+date = "2019-06-19"
+full_action = "Laid on the table, June 19, 2019 [Senate]"
+pn = "2180"
+seq = 14
+
+[[printers_numbers]]
+pn = "2180"
+seq = 1
+
+[[printers_numbers]]
+pn = "1628"
+seq = 2
+
+[[printers_numbers]]
+pn = "1237"
+seq = 3
+
+[[sponsors]]
+member_id = "marshall"
+palegis_name = "MARSHALL"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "turzai"
+palegis_name = "TURZAI"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "bernstine_h10"
+palegis_name = "BERNSTINE"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "masser"
+palegis_name = "MASSER"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "murt"
+palegis_name = "MURT"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "keefer_h92"
+palegis_name = "KEEFER"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "millard"
+palegis_name = "MILLARD"
+role = "co"
+seq = 6

@@ -1,0 +1,53 @@
+bill_id = "sr338"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20190SR0338"
+prime_sponsor = "boscola"
+session_year = "2019"
+status = "Referred to TRANSPORTATION, June 23, 2020 [Senate]"
+title = "A Resolution urging the Congress of the United States to establish a national infrastructure bank."
+type = "Senate Resolution"
+url = "https://www.palegis.us/legislation/bills/2019/sr338"
+
+[[actions]]
+action = "Referred to"
+body = "TRANSPORTATION"
+chamber = "senate"
+date = "2020-06-23"
+full_action = "Referred to TRANSPORTATION, June 23, 2020 [Senate]"
+pn = "1806"
+seq = 1
+
+[[printers_numbers]]
+pn = "1806"
+seq = 1
+
+[[sponsors]]
+member_id = "boscola"
+palegis_name = "BOSCOLA"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "costa"
+palegis_name = "COSTA"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "hughes"
+palegis_name = "HUGHES"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "schwank"
+palegis_name = "SCHWANK"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "yudichak"
+palegis_name = "YUDICHAK"
+role = "co"
+seq = 4

@@ -1,0 +1,78 @@
+bill_id = "hb2197"
+chamber = "house"
+outcome = "died"
+palegis_id = "20190HB2197"
+prime_sponsor = "dush_h66"
+session_year = "2019"
+status = "Laid on the table, Sept. 30, 2020 [House]"
+title = "An Act amending the act of November 23, 2010 (P.L.1083, No.108), known as the Covered Device Recycling Act, in preliminary provisions, further providing for definitions."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2019/hb2197"
+
+[[actions]]
+action = "Referred to"
+body = "ENVIRONMENTAL RESOURCES AND ENERGY"
+chamber = "house"
+date = "2020-01-10"
+full_action = "Referred to ENVIRONMENTAL RESOURCES AND ENERGY, Jan. 10, 2020 [House]"
+pn = "3105"
+seq = 1
+
+[[actions]]
+action = "Reported as committed"
+body = "ENVIRONMENTAL RESOURCES AND ENERGY"
+chamber = "house"
+date = "2020-09-30"
+full_action = "Reported as committed, Sept. 30, 2020 [House]"
+pn = "3105"
+seq = 2
+
+[[actions]]
+action = "First consideration"
+chamber = "house"
+date = "2020-09-30"
+full_action = "First consideration, Sept. 30, 2020 [House]"
+pn = "3105"
+seq = 3
+
+[[actions]]
+action = "Laid on the table"
+chamber = "house"
+date = "2020-09-30"
+full_action = "Laid on the table, Sept. 30, 2020 [House]"
+pn = "3105"
+seq = 4
+
+[[printers_numbers]]
+pn = "3105"
+seq = 1
+
+[[sponsors]]
+member_id = "dush_h66"
+palegis_name = "DUSH"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "pyle"
+palegis_name = "PYLE"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "brooks_h54"
+palegis_name = "BROOKS"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "james"
+palegis_name = "JAMES"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "zimmerman"
+palegis_name = "ZIMMERMAN"
+role = "co"
+seq = 4

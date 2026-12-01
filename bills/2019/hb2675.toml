@@ -1,0 +1,71 @@
+bill_id = "hb2675"
+chamber = "house"
+outcome = "died"
+palegis_id = "20190HB2675"
+prime_sponsor = "boback"
+session_year = "2019"
+status = "Referred to EDUCATION, July 8, 2020 [House]"
+title = "An Act establishing the Student Loan Forgiveness for Optometrists Program."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2019/hb2675"
+
+[[actions]]
+action = "Referred to"
+body = "EDUCATION"
+chamber = "house"
+date = "2020-07-08"
+full_action = "Referred to EDUCATION, July 8, 2020 [House]"
+pn = "4110"
+seq = 1
+
+[[printers_numbers]]
+pn = "4110"
+seq = 1
+
+[[sponsors]]
+member_id = "boback"
+palegis_name = "BOBACK"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "murt"
+palegis_name = "MURT"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "freeman"
+palegis_name = "FREEMAN"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "deluca"
+palegis_name = "DeLUCA"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "readshaw"
+palegis_name = "READSHAW"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "hill_evans"
+palegis_name = "HILL-EVANS"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "roebuck"
+palegis_name = "ROEBUCK"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "conklin"
+palegis_name = "CONKLIN"
+role = "co"
+seq = 7

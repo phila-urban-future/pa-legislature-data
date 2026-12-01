@@ -1,0 +1,44 @@
+bill_id = "sr65"
+chamber = "senate"
+outcome = "passed"
+palegis_id = "20190SR0065"
+prime_sponsor = "costa"
+session_year = "2019"
+status = "Transmitted as directed, April 4, 2019 [Senate]"
+title = """A Resolution designating the year 2019 as "Junior Achievement's 80th Anniversary in Pennsylvania" and "100th Centennial Anniversary" in the United States of America."""
+type = "Senate Resolution"
+url = "https://www.palegis.us/legislation/bills/2019/sr65"
+
+[[actions]]
+action = "Introduced and adopted"
+chamber = "senate"
+date = "2019-03-27"
+full_action = "Introduced and adopted, March 27, 2019 [Senate]"
+pn = "0511"
+seq = 1
+
+[[actions]]
+action = "(Remarks see Senate Journal Page"
+chamber = "senate"
+date = "2019-03-27"
+full_action = "(Remarks see Senate Journal Page 248), March 27, 2019 [Senate]"
+pn = "0511"
+seq = 2
+
+[[actions]]
+action = "Transmitted as directed"
+chamber = "senate"
+date = "2019-04-04"
+full_action = "Transmitted as directed, April 4, 2019 [Senate]"
+pn = "0511"
+seq = 3
+
+[[printers_numbers]]
+pn = "0511"
+seq = 1
+
+[[sponsors]]
+member_id = "costa"
+palegis_name = "COSTA"
+role = "prime"
+seq = 0

@@ -1,0 +1,65 @@
+bill_id = "sb1294"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20190SB1294"
+prime_sponsor = "farnese"
+session_year = "2019"
+status = "Referred to EDUCATION, Sept. 18, 2020 [Senate]"
+title = "A Joint Resolution proposing an amendment to the Constitution of the Commonwealth of Pennsylvania, in education, further providing for public school system."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2019/sb1294"
+
+[[actions]]
+action = "Referred to"
+body = "EDUCATION"
+chamber = "senate"
+date = "2020-09-18"
+full_action = "Referred to EDUCATION, Sept. 18, 2020 [Senate]"
+pn = "1955"
+seq = 1
+
+[[printers_numbers]]
+pn = "1955"
+seq = 1
+
+[[sponsors]]
+member_id = "farnese"
+palegis_name = "FARNESE"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "muth"
+palegis_name = "MUTH"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "hughes"
+palegis_name = "HUGHES"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "costa"
+palegis_name = "COSTA"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "brewster"
+palegis_name = "BREWSTER"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "tartaglione"
+palegis_name = "TARTAGLIONE"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "haywood"
+palegis_name = "HAYWOOD"
+role = "co"
+seq = 6

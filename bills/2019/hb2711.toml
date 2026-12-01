@@ -1,0 +1,29 @@
+bill_id = "hb2711"
+chamber = "house"
+outcome = "died"
+palegis_id = "20190HB2711"
+prime_sponsor = "warren"
+session_year = "2019"
+status = "Referred to INSURANCE, July 30, 2020 [House]"
+title = "An Act providing for an extension of preauthorization for health care service during disaster emergencies and for enforcement by the Insurance Department."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2019/hb2711"
+
+[[actions]]
+action = "Referred to"
+body = "INSURANCE"
+chamber = "house"
+date = "2020-07-30"
+full_action = "Referred to INSURANCE, July 30, 2020 [House]"
+pn = "4162"
+seq = 1
+
+[[printers_numbers]]
+pn = "4162"
+seq = 1
+
+[[sponsors]]
+member_id = "warren"
+palegis_name = "WARREN"
+role = "prime"
+seq = 0

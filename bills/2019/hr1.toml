@@ -1,0 +1,37 @@
+bill_id = "hr1"
+chamber = "house"
+outcome = "passed"
+palegis_id = "20190HR0001"
+prime_sponsor = "cutler"
+session_year = "2019"
+status = "(Remarks see House Journal Page 16-19), Jan. 1, 2019 [House]"
+title = "A Resolution adopting permanent rules for the House of Representatives, further providing for members' and employees' expenses, for order of business, for general appropriation bill and non-preferred bills, for consideration of bills, for third consideration and final passage bills, for bills amended by the Senate, for House and concurrent resolutions, for standing committees and subcommittees, for organization of standing committees and subcommittees and for powers and duties of standing committees and subcommittees; providing for Government Oversight Committee; further providing for status of members indicted or convicted of a crime, for members required to be present and vote, for financial interests in gaming entities, for suspending and changing rules, for Ethical Conduct Rules definitions and for conduct; providing for professional conduct; and further providing for Committee on Ethics."
+type = "House Resolution"
+url = "https://www.palegis.us/legislation/bills/2019/hr1"
+
+[[actions]]
+action = "Introduced and adopted"
+chamber = "house"
+date = "2019-01-01"
+full_action = "Introduced and adopted, Jan. 1, 2019 (142-58) [House]"
+pn = "0001"
+seq = 1
+tally = "142-58"
+
+[[actions]]
+action = "(Remarks see House Journal Page"
+chamber = "house"
+date = "2019-01-01"
+full_action = "(Remarks see House Journal Page 16-19), Jan. 1, 2019 [House]"
+pn = "0001"
+seq = 2
+
+[[printers_numbers]]
+pn = "0001"
+seq = 1
+
+[[sponsors]]
+member_id = "cutler"
+palegis_name = "CUTLER"
+role = "prime"
+seq = 0

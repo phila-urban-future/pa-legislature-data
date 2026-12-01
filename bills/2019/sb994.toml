@@ -1,0 +1,59 @@
+bill_id = "sb994"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20190SB0994"
+prime_sponsor = "scavello"
+session_year = "2019"
+status = "Referred to STATE GOVERNMENT, Jan. 23, 2020 [Senate]"
+title = "An Act selecting, designating and adopting the Pennsylvania March as the official march of the Commonwealth of Pennsylvania."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2019/sb994"
+
+[[actions]]
+action = "Referred to"
+body = "STATE GOVERNMENT"
+chamber = "senate"
+date = "2020-01-23"
+full_action = "Referred to STATE GOVERNMENT, Jan. 23, 2020 [Senate]"
+pn = "1459"
+seq = 1
+
+[[printers_numbers]]
+pn = "1459"
+seq = 1
+
+[[sponsors]]
+member_id = "scavello"
+palegis_name = "SCAVELLO"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "browne"
+palegis_name = "BROWNE"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "bartolotta"
+palegis_name = "BARTOLOTTA"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "dinniman"
+palegis_name = "DINNIMAN"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "ward_judy"
+palegis_name = "J. WARD"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "killion_s9"
+palegis_name = "KILLION"
+role = "co"
+seq = 5

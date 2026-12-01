@@ -1,0 +1,29 @@
+bill_id = "sb227"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20190SB0227"
+prime_sponsor = "white_s41"
+session_year = "2019"
+status = "Referred to TRANSPORTATION, Feb. 5, 2019 [Senate]"
+title = "An Act designating a bridge on that portion of Pennsylvania Route 56 over the Conemaugh River, Indiana County, as the Spc. Beverly S. Clark Memorial Bridge."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2019/sb227"
+
+[[actions]]
+action = "Referred to"
+body = "TRANSPORTATION"
+chamber = "senate"
+date = "2019-02-05"
+full_action = "Referred to TRANSPORTATION, Feb. 5, 2019 [Senate]"
+pn = "0189"
+seq = 1
+
+[[printers_numbers]]
+pn = "0189"
+seq = 1
+
+[[sponsors]]
+member_id = "white_s41"
+palegis_name = "WHITE"
+role = "prime"
+seq = 0

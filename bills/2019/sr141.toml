@@ -1,0 +1,36 @@
+bill_id = "sr141"
+chamber = "senate"
+outcome = "passed"
+palegis_id = "20190SR0141"
+prime_sponsor = "santarsiero"
+session_year = "2019"
+status = "(Remarks see Senate Journal Page 456-457), June 3, 2019 [Senate]"
+title = "A Resolution congratulating Jayson Stark, a resident of Newtown, Pennsylvania, who was elected the 2019 winner of the J.G. Taylor Spink Award in balloting by the Baseball Writers' Association of America."
+type = "Senate Resolution"
+url = "https://www.palegis.us/legislation/bills/2019/sr141"
+
+[[actions]]
+action = "Introduced and adopted"
+chamber = "senate"
+date = "2019-06-03"
+full_action = "Introduced and adopted, June 3, 2019 [Senate]"
+pn = "0848"
+seq = 1
+
+[[actions]]
+action = "(Remarks see Senate Journal Page"
+chamber = "senate"
+date = "2019-06-03"
+full_action = "(Remarks see Senate Journal Page 456-457), June 3, 2019 [Senate]"
+pn = "0848"
+seq = 2
+
+[[printers_numbers]]
+pn = "0848"
+seq = 1
+
+[[sponsors]]
+member_id = "santarsiero"
+palegis_name = "SANTARSIERO"
+role = "prime"
+seq = 0

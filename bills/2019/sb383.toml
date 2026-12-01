@@ -1,0 +1,59 @@
+bill_id = "sb383"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20190SB0383"
+prime_sponsor = "boscola"
+session_year = "2019"
+status = "Referred to FINANCE, March 4, 2019 [Senate]"
+title = "An Act amending Title 51 (Military Affairs) of the Pennsylvania Consolidated Statutes, in disabled veterans' real estate tax exemption, further providing for exemption from payment of real estate taxes."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2019/sb383"
+
+[[actions]]
+action = "Referred to"
+body = "FINANCE"
+chamber = "senate"
+date = "2019-03-04"
+full_action = "Referred to FINANCE, March 4, 2019 [Senate]"
+pn = "0367"
+seq = 1
+
+[[printers_numbers]]
+pn = "0367"
+seq = 1
+
+[[sponsors]]
+member_id = "boscola"
+palegis_name = "BOSCOLA"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "costa"
+palegis_name = "COSTA"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "blake"
+palegis_name = "BLAKE"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "brewster"
+palegis_name = "BREWSTER"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "hutchinson"
+palegis_name = "HUTCHINSON"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "ward_kim"
+palegis_name = "K. WARD"
+role = "co"
+seq = 5

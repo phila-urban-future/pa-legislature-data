@@ -1,0 +1,53 @@
+bill_id = "hb2312"
+chamber = "house"
+outcome = "died"
+palegis_id = "20190HB2312"
+prime_sponsor = "mullins"
+session_year = "2019"
+status = "Referred to ENVIRONMENTAL RESOURCES AND ENERGY, Feb. 24, 2020 [House]"
+title = "An Act providing for power plant host community benefit agreements between municipalities and owners of certain electric generating facilities, for power plant host community impact fees paid by affected facilities and fee uses; establishing public participation requirements; and providing for administrative fees and for duties of the Department of Environmental Protection."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2019/hb2312"
+
+[[actions]]
+action = "Referred to"
+body = "ENVIRONMENTAL RESOURCES AND ENERGY"
+chamber = "house"
+date = "2020-02-24"
+full_action = "Referred to ENVIRONMENTAL RESOURCES AND ENERGY, Feb. 24, 2020 [House]"
+pn = "3360"
+seq = 1
+
+[[printers_numbers]]
+pn = "3360"
+seq = 1
+
+[[sponsors]]
+member_id = "mullins"
+palegis_name = "MULLINS"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "youngblood"
+palegis_name = "YOUNGBLOOD"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "kinsey"
+palegis_name = "KINSEY"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "hill_evans"
+palegis_name = "HILL-EVANS"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "mcclinton"
+palegis_name = "McCLINTON"
+role = "co"
+seq = 4

@@ -1,0 +1,71 @@
+bill_id = "hb690"
+chamber = "house"
+outcome = "died"
+palegis_id = "20190HB0690"
+prime_sponsor = "kortz"
+session_year = "2019"
+status = "Referred to CONSUMER AFFAIRS, March 5, 2019 [House]"
+title = "An Act providing for restroom access for certain customers of retail establishments and imposing a penalty."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2019/hb690"
+
+[[actions]]
+action = "Referred to"
+body = "CONSUMER AFFAIRS"
+chamber = "house"
+date = "2019-03-05"
+full_action = "Referred to CONSUMER AFFAIRS, March 5, 2019 [House]"
+pn = "0716"
+seq = 1
+
+[[printers_numbers]]
+pn = "0716"
+seq = 1
+
+[[sponsors]]
+member_id = "kortz"
+palegis_name = "KORTZ"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "kinsey"
+palegis_name = "KINSEY"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "schlossberg"
+palegis_name = "SCHLOSSBERG"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "barrar"
+palegis_name = "BARRAR"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "hill_evans"
+palegis_name = "HILL-EVANS"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "caltagirone"
+palegis_name = "CALTAGIRONE"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "youngblood"
+palegis_name = "YOUNGBLOOD"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "mcclinton"
+palegis_name = "McCLINTON"
+role = "co"
+seq = 7

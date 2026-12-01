@@ -1,0 +1,65 @@
+bill_id = "hb2277"
+chamber = "house"
+outcome = "died"
+palegis_id = "20190HB2277"
+prime_sponsor = "sims"
+session_year = "2019"
+status = "Referred to JUDICIARY, Feb. 18, 2020 [House]"
+title = "An Act amending Title 42 (Judiciary and Judicial Procedure) of the Pennsylvania Consolidated Statutes, in matters affecting government units, further providing for limitations on damages."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2019/hb2277"
+
+[[actions]]
+action = "Referred to"
+body = "JUDICIARY"
+chamber = "house"
+date = "2020-02-18"
+full_action = "Referred to JUDICIARY, Feb. 18, 2020 [House]"
+pn = "3292"
+seq = 1
+
+[[printers_numbers]]
+pn = "3292"
+seq = 1
+
+[[sponsors]]
+member_id = "sims"
+palegis_name = "SIMS"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "hill_evans"
+palegis_name = "HILL-EVANS"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "freeman"
+palegis_name = "FREEMAN"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "caltagirone"
+palegis_name = "CALTAGIRONE"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "deluca"
+palegis_name = "DeLUCA"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "ciresi"
+palegis_name = "CIRESI"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "gillen"
+palegis_name = "GILLEN"
+role = "co"
+seq = 6

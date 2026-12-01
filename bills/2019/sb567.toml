@@ -1,0 +1,35 @@
+bill_id = "sb567"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20190SB0567"
+prime_sponsor = "leach"
+session_year = "2019"
+status = "Referred to EDUCATION, April 18, 2019 [Senate]"
+title = "An Act amending the act of March 10, 1949 (P.L.30, No.14), known as the Public School Code of 1949, in pupils and attendance, further providing for residence and right to free school privileges and for suspension and expulsion of pupils."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2019/sb567"
+
+[[actions]]
+action = "Referred to"
+body = "EDUCATION"
+chamber = "senate"
+date = "2019-04-18"
+full_action = "Referred to EDUCATION, April 18, 2019 [Senate]"
+pn = "0629"
+seq = 1
+
+[[printers_numbers]]
+pn = "0629"
+seq = 1
+
+[[sponsors]]
+member_id = "leach"
+palegis_name = "LEACH"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "haywood"
+palegis_name = "HAYWOOD"
+role = "co"
+seq = 1

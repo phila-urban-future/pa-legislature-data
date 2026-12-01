@@ -1,0 +1,83 @@
+bill_id = "hb566"
+chamber = "house"
+outcome = "died"
+palegis_id = "20190HB0566"
+prime_sponsor = "topper"
+session_year = "2019"
+status = "Referred to STATE GOVERNMENT, Feb. 25, 2019 [House]"
+title = "An Act amending the act of June 3, 1937 (P.L.1333, No.320), known as the Pennsylvania Election Code, in voting by qualified absentee electors, further providing for canvassing of official absentee ballots."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2019/hb566"
+
+[[actions]]
+action = "Referred to"
+body = "STATE GOVERNMENT"
+chamber = "house"
+date = "2019-02-25"
+full_action = "Referred to STATE GOVERNMENT, Feb. 25, 2019 [House]"
+pn = "0576"
+seq = 1
+
+[[printers_numbers]]
+pn = "0576"
+seq = 1
+
+[[sponsors]]
+member_id = "topper"
+palegis_name = "TOPPER"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "bernstine_h10"
+palegis_name = "BERNSTINE"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "dunbar"
+palegis_name = "DUNBAR"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "metzgar"
+palegis_name = "METZGAR"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "millard"
+palegis_name = "MILLARD"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "pyle"
+palegis_name = "PYLE"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "ryan"
+palegis_name = "RYAN"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "staats"
+palegis_name = "STAATS"
+role = "co"
+seq = 7
+
+[[sponsors]]
+member_id = "white"
+palegis_name = "WHITE"
+role = "co"
+seq = 8
+
+[[sponsors]]
+member_id = "irvin"
+palegis_name = "IRVIN"
+role = "co"
+seq = 9

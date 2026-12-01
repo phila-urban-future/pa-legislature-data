@@ -1,0 +1,65 @@
+bill_id = "sb713"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20190SB0713"
+prime_sponsor = "santarsiero"
+session_year = "2019"
+status = "Referred to JUDICIARY, June 6, 2019 [Senate]"
+title = "An Act amending Title 18 (Crimes and Offenses) of the Pennsylvania Consolidated Statutes, in forgery and fraudulent practices, providing for patient brokering."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2019/sb713"
+
+[[actions]]
+action = "Referred to"
+body = "JUDICIARY"
+chamber = "senate"
+date = "2019-06-06"
+full_action = "Referred to JUDICIARY, June 6, 2019 [Senate]"
+pn = "0901"
+seq = 1
+
+[[printers_numbers]]
+pn = "0901"
+seq = 1
+
+[[sponsors]]
+member_id = "santarsiero"
+palegis_name = "SANTARSIERO"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "fontana"
+palegis_name = "FONTANA"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "brewster"
+palegis_name = "BREWSTER"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "tartaglione"
+palegis_name = "TARTAGLIONE"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "hughes"
+palegis_name = "HUGHES"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "costa"
+palegis_name = "COSTA"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "collett"
+palegis_name = "COLLETT"
+role = "co"
+seq = 6

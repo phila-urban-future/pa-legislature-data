@@ -1,0 +1,53 @@
+bill_id = "hb1023"
+chamber = "house"
+outcome = "died"
+palegis_id = "20190HB1023"
+prime_sponsor = "kortz"
+session_year = "2019"
+status = "Referred to GAMING OVERSIGHT, April 2, 2019 [House]"
+title = "An Act amending Title 4 (Amusements) of the Pennsylvania Consolidated Statutes, in general provisions relating to gaming, further providing for definitions; in Pennsylvania Gaming Control Board, further providing for board minutes and records, for regulatory authority of the board and for number of slot machines; and in licensees, further providing for gaming service provider and for nongaming service provider and providing for slot machines in qualified airports."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2019/hb1023"
+
+[[actions]]
+action = "Referred to"
+body = "GAMING OVERSIGHT"
+chamber = "house"
+date = "2019-04-02"
+full_action = "Referred to GAMING OVERSIGHT, April 2, 2019 [House]"
+pn = "1172"
+seq = 1
+
+[[printers_numbers]]
+pn = "1172"
+seq = 1
+
+[[sponsors]]
+member_id = "kortz"
+palegis_name = "KORTZ"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "millard"
+palegis_name = "MILLARD"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "deluca"
+palegis_name = "DeLUCA"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "readshaw"
+palegis_name = "READSHAW"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "hill_evans"
+palegis_name = "HILL-EVANS"
+role = "co"
+seq = 4

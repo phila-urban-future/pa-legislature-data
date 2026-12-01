@@ -1,0 +1,47 @@
+bill_id = "hb178"
+chamber = "house"
+outcome = "died"
+palegis_id = "20190HB0178"
+prime_sponsor = "quinn_h168"
+session_year = "2019"
+status = "Referred to ENVIRONMENTAL RESOURCES AND ENERGY, Jan. 28, 2019 [House]"
+title = "An Act amending Title 58 (Oil and Gas) of the Pennsylvania Consolidated Statutes, in unconventional gas well fee, repealing expiration; and imposing a natural gas tax."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2019/hb178"
+
+[[actions]]
+action = "Referred to"
+body = "ENVIRONMENTAL RESOURCES AND ENERGY"
+chamber = "house"
+date = "2019-01-28"
+full_action = "Referred to ENVIRONMENTAL RESOURCES AND ENERGY, Jan. 28, 2019 [House]"
+pn = "0150"
+seq = 1
+
+[[printers_numbers]]
+pn = "0150"
+seq = 1
+
+[[sponsors]]
+member_id = "quinn_h168"
+palegis_name = "QUINN"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "barrar"
+palegis_name = "BARRAR"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "murt"
+palegis_name = "MURT"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "hill_evans"
+palegis_name = "HILL-EVANS"
+role = "co"
+seq = 3

@@ -1,0 +1,89 @@
+bill_id = "hb1041"
+chamber = "house"
+outcome = "died"
+palegis_id = "20190HB1041"
+prime_sponsor = "rigby"
+session_year = "2019"
+status = "Referred to APPROPRIATIONS, April 2, 2019 [House]"
+title = 'An Act repealing the act of March 30, 1811 (P.L.145, No.99), entitled "An act to amend and consolidate the several acts relating to the settlement of the public accounts and the payment of the public monies, and for other purposes."'
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2019/hb1041"
+
+[[actions]]
+action = "Referred to"
+body = "APPROPRIATIONS"
+chamber = "house"
+date = "2019-04-02"
+full_action = "Referred to APPROPRIATIONS, April 2, 2019 [House]"
+pn = "1182"
+seq = 1
+
+[[printers_numbers]]
+pn = "1182"
+seq = 1
+
+[[sponsors]]
+member_id = "rigby"
+palegis_name = "RIGBY"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "benninghoff"
+palegis_name = "BENNINGHOFF"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "bernstine_h10"
+palegis_name = "BERNSTINE"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "rothman_h87"
+palegis_name = "ROTHMAN"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "ryan"
+palegis_name = "RYAN"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "masser"
+palegis_name = "MASSER"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "pickett"
+palegis_name = "PICKETT"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "oberlander"
+palegis_name = "OBERLANDER"
+role = "co"
+seq = 7
+
+[[sponsors]]
+member_id = "neilson"
+palegis_name = "NEILSON"
+role = "co"
+seq = 8
+
+[[sponsors]]
+member_id = "heffley"
+palegis_name = "HEFFLEY"
+role = "co"
+seq = 9
+
+[[sponsors]]
+member_id = "gillen"
+palegis_name = "GILLEN"
+role = "co"
+seq = 10

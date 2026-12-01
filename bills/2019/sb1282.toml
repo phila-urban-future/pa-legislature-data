@@ -1,0 +1,83 @@
+bill_id = "sb1282"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20190SB1282"
+prime_sponsor = "stefano"
+session_year = "2019"
+status = "Referred to STATE GOVERNMENT, Sept. 8, 2020 [Senate]"
+title = "An Act amending the act of March 3, 1978 (P.L.6, No.3), known as the Steel Products Procurement Act, further providing for unidentified steel."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2019/sb1282"
+
+[[actions]]
+action = "Referred to"
+body = "STATE GOVERNMENT"
+chamber = "senate"
+date = "2020-09-08"
+full_action = "Referred to STATE GOVERNMENT, Sept. 8, 2020 [Senate]"
+pn = "1922"
+seq = 1
+
+[[printers_numbers]]
+pn = "1922"
+seq = 1
+
+[[sponsors]]
+member_id = "stefano"
+palegis_name = "STEFANO"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "mensch"
+palegis_name = "MENSCH"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "browne"
+palegis_name = "BROWNE"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "ward_judy"
+palegis_name = "J. WARD"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "pittman"
+palegis_name = "PITTMAN"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "mastriano"
+palegis_name = "MASTRIANO"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "phillips_hill"
+palegis_name = "PHILLIPS-HILL"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "martin"
+palegis_name = "MARTIN"
+role = "co"
+seq = 7
+
+[[sponsors]]
+member_id = "yudichak"
+palegis_name = "YUDICHAK"
+role = "co"
+seq = 8
+
+[[sponsors]]
+member_id = "disanto"
+palegis_name = "DiSANTO"
+role = "co"
+seq = 9

@@ -1,0 +1,47 @@
+bill_id = "hb1846"
+chamber = "house"
+outcome = "died"
+palegis_id = "20190HB1846"
+prime_sponsor = "murt"
+session_year = "2019"
+status = "Referred to LABOR AND INDUSTRY, Sept. 23, 2019 [House]"
+title = "An Act amending the act of November 10, 1999 (P.L.491, No.45), known as the Pennsylvania Construction Code Act, in training and certification of inspectors, further providing for training of inspectors."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2019/hb1846"
+
+[[actions]]
+action = "Referred to"
+body = "LABOR AND INDUSTRY"
+chamber = "house"
+date = "2019-09-23"
+full_action = "Referred to LABOR AND INDUSTRY, Sept. 23, 2019 [House]"
+pn = "2553"
+seq = 1
+
+[[printers_numbers]]
+pn = "2553"
+seq = 1
+
+[[sponsors]]
+member_id = "murt"
+palegis_name = "MURT"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "jones_mike"
+palegis_name = "JONES"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "caltagirone"
+palegis_name = "CALTAGIRONE"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "mackenzie_h134"
+palegis_name = "MACKENZIE"
+role = "co"
+seq = 3

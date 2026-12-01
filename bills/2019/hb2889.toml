@@ -1,0 +1,53 @@
+bill_id = "hb2889"
+chamber = "house"
+outcome = "died"
+palegis_id = "20190HB2889"
+prime_sponsor = "howard"
+session_year = "2019"
+status = "Referred to LABOR AND INDUSTRY, Sept. 23, 2020 [House]"
+title = "An Act prohibiting certain employee name tags; and providing for penalties."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2019/hb2889"
+
+[[actions]]
+action = "Referred to"
+body = "LABOR AND INDUSTRY"
+chamber = "house"
+date = "2020-09-23"
+full_action = "Referred to LABOR AND INDUSTRY, Sept. 23, 2020 [House]"
+pn = "4414"
+seq = 1
+
+[[printers_numbers]]
+pn = "4414"
+seq = 1
+
+[[sponsors]]
+member_id = "howard"
+palegis_name = "HOWARD"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "mcneill"
+palegis_name = "McNEILL"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "ullman"
+palegis_name = "ULLMAN"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "delloso"
+palegis_name = "DELLOSO"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "readshaw"
+palegis_name = "READSHAW"
+role = "co"
+seq = 4

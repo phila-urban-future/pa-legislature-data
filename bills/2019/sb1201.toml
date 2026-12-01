@@ -1,0 +1,35 @@
+bill_id = "sb1201"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20190SB1201"
+prime_sponsor = "schwank"
+session_year = "2019"
+status = "Referred to HEALTH AND HUMAN SERVICES, June 22, 2020 [Senate]"
+title = "An Act amending the act of June 13, 1967 (P.L.31, No.21), known as the Human Services Code, in public assistance, providing for child care payments during the pandemic of 2020."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2019/sb1201"
+
+[[actions]]
+action = "Referred to"
+body = "HEALTH AND HUMAN SERVICES"
+chamber = "senate"
+date = "2020-06-22"
+full_action = "Referred to HEALTH AND HUMAN SERVICES, June 22, 2020 [Senate]"
+pn = "1791"
+seq = 1
+
+[[printers_numbers]]
+pn = "1791"
+seq = 1
+
+[[sponsors]]
+member_id = "schwank"
+palegis_name = "SCHWANK"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "williams_lindsey"
+palegis_name = "L. WILLIAMS"
+role = "co"
+seq = 1

@@ -1,0 +1,65 @@
+bill_id = "hb266"
+chamber = "house"
+outcome = "died"
+palegis_id = "20190HB0266"
+prime_sponsor = "lawrence"
+session_year = "2019"
+status = "Referred to TRANSPORTATION, Jan. 29, 2019 [House]"
+title = "An Act amending Title 75 (Vehicles) of the Pennsylvania Consolidated Statutes, in inspection of vehicles, further providing for prohibition on expenditures for emission inspection program."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2019/hb266"
+
+[[actions]]
+action = "Referred to"
+body = "TRANSPORTATION"
+chamber = "house"
+date = "2019-01-29"
+full_action = "Referred to TRANSPORTATION, Jan. 29, 2019 [House]"
+pn = "0237"
+seq = 1
+
+[[printers_numbers]]
+pn = "0237"
+seq = 1
+
+[[sponsors]]
+member_id = "lawrence"
+palegis_name = "LAWRENCE"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "bernstine_h10"
+palegis_name = "BERNSTINE"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "dunbar"
+palegis_name = "DUNBAR"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "irvin"
+palegis_name = "IRVIN"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "readshaw"
+palegis_name = "READSHAW"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "snyder"
+palegis_name = "SNYDER"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "marshall"
+palegis_name = "MARSHALL"
+role = "co"
+seq = 6

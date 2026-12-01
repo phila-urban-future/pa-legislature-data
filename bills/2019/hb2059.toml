@@ -1,0 +1,70 @@
+bill_id = "hb2059"
+chamber = "house"
+outcome = "died"
+palegis_id = "20190HB2059"
+prime_sponsor = "rigby"
+session_year = "2019"
+status = "Laid on the table, March 16, 2020 [House]"
+title = "An Act amending the act of December 20, 2000 (P.L.724, No.99), known as the Municipal Code and Ordinance Compliance Act, further providing for definitions, for issuance of use and occupancy certificate, for applicability and for compliance requirement."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2019/hb2059"
+
+[[actions]]
+action = "Referred to"
+body = "URBAN AFFAIRS"
+chamber = "house"
+date = "2019-11-19"
+full_action = "Referred to URBAN AFFAIRS, Nov. 19, 2019 [House]"
+pn = "2910"
+seq = 1
+
+[[actions]]
+action = "Reported as committed"
+body = "URBAN AFFAIRS"
+chamber = "house"
+date = "2019-11-21"
+full_action = "Reported as committed, Nov. 21, 2019 [House]"
+pn = "2910"
+seq = 2
+
+[[actions]]
+action = "First consideration"
+chamber = "house"
+date = "2019-11-21"
+full_action = "First consideration, Nov. 21, 2019 [House]"
+pn = "2910"
+seq = 3
+
+[[actions]]
+action = "Laid on the table"
+chamber = "house"
+date = "2019-11-21"
+full_action = "Laid on the table, Nov. 21, 2019 [House]"
+pn = "2910"
+seq = 4
+
+[[actions]]
+action = "Removed from table"
+chamber = "house"
+date = "2020-03-16"
+full_action = "Removed from table, March 16, 2020 [House]"
+pn = "2910"
+seq = 5
+
+[[actions]]
+action = "Laid on the table"
+chamber = "house"
+date = "2020-03-16"
+full_action = "Laid on the table, March 16, 2020 [House]"
+pn = "2910"
+seq = 6
+
+[[printers_numbers]]
+pn = "2910"
+seq = 1
+
+[[sponsors]]
+member_id = "rigby"
+palegis_name = "RIGBY"
+role = "prime"
+seq = 0

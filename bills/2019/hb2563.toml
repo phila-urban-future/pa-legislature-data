@@ -1,0 +1,83 @@
+bill_id = "hb2563"
+chamber = "house"
+outcome = "died"
+palegis_id = "20190HB2563"
+prime_sponsor = "quinn_h168"
+session_year = "2019"
+status = "Referred to STATE GOVERNMENT, May 28, 2020 [House]"
+title = "An Act amending the act of June 3, 1937 (P.L.1333, No.320), known as the Pennsylvania Election Code, in emergency provisions for 2020 general primary election, providing for required mailing of application for official mail-in ballot."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2019/hb2563"
+
+[[actions]]
+action = "Referred to"
+body = "STATE GOVERNMENT"
+chamber = "house"
+date = "2020-05-28"
+full_action = "Referred to STATE GOVERNMENT, May 28, 2020 [House]"
+pn = "3875"
+seq = 1
+
+[[printers_numbers]]
+pn = "3875"
+seq = 1
+
+[[sponsors]]
+member_id = "quinn_h168"
+palegis_name = "QUINN"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "kinsey"
+palegis_name = "KINSEY"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "solomon"
+palegis_name = "SOLOMON"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "sappey"
+palegis_name = "SAPPEY"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "kenyatta"
+palegis_name = "KENYATTA"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "hill_evans"
+palegis_name = "HILL-EVANS"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "neilson"
+palegis_name = "NEILSON"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "rozzi"
+palegis_name = "ROZZI"
+role = "co"
+seq = 7
+
+[[sponsors]]
+member_id = "rabb"
+palegis_name = "RABB"
+role = "co"
+seq = 8
+
+[[sponsors]]
+member_id = "warren"
+palegis_name = "WARREN"
+role = "co"
+seq = 9

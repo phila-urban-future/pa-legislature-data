@@ -1,0 +1,114 @@
+bill_id = "hb1919"
+chamber = "house"
+outcome = "died"
+palegis_id = "20190HB1919"
+prime_sponsor = "murt"
+session_year = "2019"
+status = "Laid on the table, Oct. 20, 2020 [House]"
+title = "An Act amending the act of June 28, 2018 (P.L.455, No.69), known as the Hospice and Home Health Prescription Medication Disposal Act, further providing for disposal of unused prescription medication."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2019/hb1919"
+
+[[actions]]
+action = "Referred to"
+body = "HUMAN SERVICES"
+chamber = "house"
+date = "2020-03-04"
+full_action = "Referred to HUMAN SERVICES, March 4, 2020 [House]"
+pn = "3410"
+seq = 1
+
+[[actions]]
+action = "Reported as committed"
+body = "HUMAN SERVICES"
+chamber = "house"
+date = "2020-10-20"
+full_action = "Reported as committed, Oct. 20, 2020 [House]"
+pn = "3410"
+seq = 2
+
+[[actions]]
+action = "First consideration"
+chamber = "house"
+date = "2020-10-20"
+full_action = "First consideration, Oct. 20, 2020 [House]"
+pn = "3410"
+seq = 3
+
+[[actions]]
+action = "Laid on the table"
+chamber = "house"
+date = "2020-10-20"
+full_action = "Laid on the table, Oct. 20, 2020 [House]"
+pn = "3410"
+seq = 4
+
+[[printers_numbers]]
+pn = "3410"
+seq = 1
+
+[[sponsors]]
+member_id = "murt"
+palegis_name = "MURT"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "kinsey"
+palegis_name = "KINSEY"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "ullman"
+palegis_name = "ULLMAN"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "ciresi"
+palegis_name = "CIRESI"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "boback"
+palegis_name = "BOBACK"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "youngblood"
+palegis_name = "YOUNGBLOOD"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "freeman"
+palegis_name = "FREEMAN"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "pickett"
+palegis_name = "PICKETT"
+role = "co"
+seq = 7
+
+[[sponsors]]
+member_id = "mccarter"
+palegis_name = "McCARTER"
+role = "co"
+seq = 8
+
+[[sponsors]]
+member_id = "gainey"
+palegis_name = "GAINEY"
+role = "co"
+seq = 9
+
+[[sponsors]]
+member_id = "roebuck"
+palegis_name = "ROEBUCK"
+role = "co"
+seq = 10

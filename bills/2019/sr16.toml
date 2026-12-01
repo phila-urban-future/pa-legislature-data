@@ -1,0 +1,47 @@
+bill_id = "sr16"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20190SR0016"
+prime_sponsor = "hughes"
+session_year = "2019"
+status = "Referred to LAW AND JUSTICE, Feb. 1, 2019 [Senate]"
+title = "A Resolution establishing a task force on law enforcement practices and procedures used in response to large scale demonstrations, protests and other acts of civil disobedience."
+type = "Senate Resolution"
+url = "https://www.palegis.us/legislation/bills/2019/sr16"
+
+[[actions]]
+action = "Referred to"
+body = "LAW AND JUSTICE"
+chamber = "senate"
+date = "2019-02-01"
+full_action = "Referred to LAW AND JUSTICE, Feb. 1, 2019 [Senate]"
+pn = "0146"
+seq = 1
+
+[[printers_numbers]]
+pn = "0146"
+seq = 1
+
+[[sponsors]]
+member_id = "hughes"
+palegis_name = "HUGHES"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "farnese"
+palegis_name = "FARNESE"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "haywood"
+palegis_name = "HAYWOOD"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "leach"
+palegis_name = "LEACH"
+role = "co"
+seq = 3

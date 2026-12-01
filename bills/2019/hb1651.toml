@@ -1,0 +1,59 @@
+bill_id = "hb1651"
+chamber = "house"
+outcome = "died"
+palegis_id = "20190HB1651"
+prime_sponsor = "kortz"
+session_year = "2019"
+status = "Referred to STATE GOVERNMENT, June 19, 2019 [House]"
+title = "A Joint Resolution proposing an amendment to the Constitution of the Commonwealth of Pennsylvania, providing for recall of elected public officers."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2019/hb1651"
+
+[[actions]]
+action = "Referred to"
+body = "STATE GOVERNMENT"
+chamber = "house"
+date = "2019-06-19"
+full_action = "Referred to STATE GOVERNMENT, June 19, 2019 [House]"
+pn = "2196"
+seq = 1
+
+[[printers_numbers]]
+pn = "2196"
+seq = 1
+
+[[sponsors]]
+member_id = "kortz"
+palegis_name = "KORTZ"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "murt"
+palegis_name = "MURT"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "hill_evans"
+palegis_name = "HILL-EVANS"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "deluca"
+palegis_name = "DeLUCA"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "solomon"
+palegis_name = "SOLOMON"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "caltagirone"
+palegis_name = "CALTAGIRONE"
+role = "co"
+seq = 5

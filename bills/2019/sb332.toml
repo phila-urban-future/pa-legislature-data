@@ -1,0 +1,97 @@
+bill_id = "sb332"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20190SB0332"
+prime_sponsor = "stefano"
+session_year = "2019"
+status = "Referred to COMMERCE, Oct. 30, 2019 [House]"
+title = "An Act amending Title 18 (Crimes and Offenses) of the Pennsylvania Consolidated Statutes, in forgery and fraudulent practices, further providing for bad checks."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2019/sb332"
+
+[[actions]]
+action = "Referred to"
+body = "BANKING AND INSURANCE"
+chamber = "senate"
+date = "2019-02-26"
+full_action = "Referred to BANKING AND INSURANCE, Feb. 26, 2019 [Senate]"
+pn = "0314"
+seq = 1
+
+[[actions]]
+action = "Reported as committed"
+body = "BANKING AND INSURANCE"
+chamber = "senate"
+date = "2019-06-10"
+full_action = "Reported as committed, June 10, 2019 [Senate]"
+pn = "0314"
+seq = 2
+
+[[actions]]
+action = "First consideration"
+chamber = "senate"
+date = "2019-06-10"
+full_action = "First consideration, June 10, 2019 [Senate]"
+pn = "0314"
+seq = 3
+
+[[actions]]
+action = "Second consideration"
+chamber = "senate"
+date = "2019-06-17"
+full_action = "Second consideration, June 17, 2019 [Senate]"
+pn = "0314"
+seq = 4
+
+[[actions]]
+action = "Re-referred to"
+body = "APPROPRIATIONS"
+chamber = "senate"
+date = "2019-06-17"
+full_action = "Re-referred to APPROPRIATIONS, June 17, 2019 [Senate]"
+pn = "0314"
+seq = 5
+
+[[actions]]
+action = "Re-reported as committed"
+body = "APPROPRIATIONS"
+chamber = "senate"
+date = "2019-10-21"
+full_action = "Re-reported as committed, Oct. 21, 2019 [Senate]"
+pn = "0314"
+seq = 6
+
+[[actions]]
+action = "Third consideration and final passage"
+chamber = "senate"
+date = "2019-10-28"
+full_action = "Third consideration and final passage, Oct. 28, 2019 (49-0) [Senate]"
+pn = "0314"
+seq = 7
+tally = "49-0"
+
+[[actions]]
+action = "In the House"
+chamber = "house"
+full_action = "In the House [House]"
+pn = "0314"
+seq = 8
+
+[[actions]]
+action = "Referred to"
+body = "COMMERCE"
+chamber = "house"
+date = "2019-10-30"
+full_action = "Referred to COMMERCE, Oct. 30, 2019 [House]"
+pn = "0314"
+seq = 9
+
+[[printers_numbers]]
+pn = "0314"
+seq = 1
+
+[[sponsors]]
+member_id = "stefano"
+palegis_name = "STEFANO"
+role = "prime"
+seq = 0

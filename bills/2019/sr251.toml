@@ -1,0 +1,60 @@
+bill_id = "sr251"
+chamber = "senate"
+outcome = "passed"
+palegis_id = "20190SR0251"
+prime_sponsor = "killion_s9"
+session_year = "2019"
+status = "(Remarks see Senate Journal Page 937-938), Oct. 22, 2019 [Senate]"
+title = 'A Resolution designating November 12, 2019, the 550th anniversary of the birth of Guru Nanak, the founder of Sikhism, as "World Equality Day" in Pennsylvania.'
+type = "Senate Resolution"
+url = "https://www.palegis.us/legislation/bills/2019/sr251"
+
+[[actions]]
+action = "Introduced and adopted"
+chamber = "senate"
+date = "2019-10-22"
+full_action = "Introduced and adopted, Oct. 22, 2019 [Senate]"
+pn = "1293"
+seq = 1
+
+[[actions]]
+action = "(Remarks see Senate Journal Page"
+chamber = "senate"
+date = "2019-10-22"
+full_action = "(Remarks see Senate Journal Page 937-938), Oct. 22, 2019 [Senate]"
+pn = "1293"
+seq = 2
+
+[[printers_numbers]]
+pn = "1293"
+seq = 1
+
+[[sponsors]]
+member_id = "killion_s9"
+palegis_name = "KILLION"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "browne"
+palegis_name = "BROWNE"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "dinniman"
+palegis_name = "DINNIMAN"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "schwank"
+palegis_name = "SCHWANK"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "ward_judy"
+palegis_name = "J. WARD"
+role = "co"
+seq = 4

@@ -1,0 +1,47 @@
+bill_id = "sb542"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20190SB0542"
+prime_sponsor = "laughlin"
+session_year = "2019"
+status = "Referred to TRANSPORTATION, April 10, 2019 [Senate]"
+title = "An Act amending Title 75 (Vehicles) of the Pennsylvania Consolidated Statutes, in general provisions, further providing for definitions; in certificate of title and security interests, further providing for vehicles not requiring certificate of title; in registration of vehicles, further providing for vehicles exempt from registration; in rules of the road in general, further providing for prohibitions in specified places; in special vehicles and pedestrians, providing for electric low-speed scooters; in miscellaneous provisions, further providing for driving upon sidewalk; and, in powers of Department of Transportation and local authorities, further providing for specific powers of Department of Transportation and local authorities."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2019/sb542"
+
+[[actions]]
+action = "Referred to"
+body = "TRANSPORTATION"
+chamber = "senate"
+date = "2019-04-10"
+full_action = "Referred to TRANSPORTATION, April 10, 2019 [Senate]"
+pn = "0606"
+seq = 1
+
+[[printers_numbers]]
+pn = "0606"
+seq = 1
+
+[[sponsors]]
+member_id = "laughlin"
+palegis_name = "LAUGHLIN"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "bartolotta"
+palegis_name = "BARTOLOTTA"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "mensch"
+palegis_name = "MENSCH"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "tartaglione"
+palegis_name = "TARTAGLIONE"
+role = "co"
+seq = 3

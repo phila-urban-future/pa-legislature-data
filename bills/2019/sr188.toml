@@ -1,0 +1,89 @@
+bill_id = "sr188"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20190SR0188"
+prime_sponsor = "costa"
+session_year = "2019"
+status = "Referred to JUDICIARY, July 9, 2019 [Senate]"
+title = "A Resolution directing the Legislative Budget and Finance Committee to include additional topics regarding medical malpractice actions in its study provided under Senate Resolution No. 20, Printer's No. 155, adopted February 5, 2019."
+type = "Senate Resolution"
+url = "https://www.palegis.us/legislation/bills/2019/sr188"
+
+[[actions]]
+action = "Referred to"
+body = "JUDICIARY"
+chamber = "senate"
+date = "2019-07-09"
+full_action = "Referred to JUDICIARY, July 9, 2019 [Senate]"
+pn = "1103"
+seq = 1
+
+[[printers_numbers]]
+pn = "1103"
+seq = 1
+
+[[sponsors]]
+member_id = "costa"
+palegis_name = "COSTA"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "farnese"
+palegis_name = "FARNESE"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "leach"
+palegis_name = "LEACH"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "muth"
+palegis_name = "MUTH"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "fontana"
+palegis_name = "FONTANA"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "tartaglione"
+palegis_name = "TARTAGLIONE"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "hughes"
+palegis_name = "HUGHES"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "collett"
+palegis_name = "COLLETT"
+role = "co"
+seq = 7
+
+[[sponsors]]
+member_id = "blake"
+palegis_name = "BLAKE"
+role = "co"
+seq = 8
+
+[[sponsors]]
+member_id = "schwank"
+palegis_name = "SCHWANK"
+role = "co"
+seq = 9
+
+[[sponsors]]
+member_id = "brewster"
+palegis_name = "BREWSTER"
+role = "co"
+seq = 10
