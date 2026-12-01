@@ -57,6 +57,11 @@ npx -y gitsheets-axi query bills --filter session_year=2025 --filter outcome=pas
 npx -y gitsheets-axi read districts 2022/house-182
 ```
 
+To browse the records, see the site at
+[phila-urban-future.github.io/pa-legislature-data](https://phila-urban-future.github.io/pa-legislature-data/).
+It has a page for every bill, member and district, and maps of each roll
+call and sponsor list. It's built from this repository by [`site/`](site).
+
 Read [`docs/DATA_NOTES.md`](docs/DATA_NOTES.md) before drawing conclusions.
 It says what is and isn't covered yet.
 

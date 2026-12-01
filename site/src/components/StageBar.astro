@@ -1,0 +1,20 @@
+---
+import { type Bill, isResolution } from "../lib/data";
+import { STEP_LABELS_BILL, STEP_LABELS_RES, stageOf } from "../lib/stage";
+interface Props { bill: Bill }
+const { bill } = Astro.props;
+const s = stageOf(bill);
+const labels = isResolution(bill) ? STEP_LABELS_RES : STEP_LABELS_BILL;
+const step = isResolution(bill) ? Math.min(s.step, 3) : s.step;
+---
+<ol class={`stagebar ${s.tone === "dead" ? "is-dead" : ""}`} aria-label="Progress">
+  {labels.map((l, i) => <li class={i <= step ? "done" : ""} aria-current={i === step ? "step" : undefined}>{l}</li>)}
+</ol>
+<style>
+  .stagebar { display: flex; list-style: none; padding: 0; margin: 12px 0; gap: 4px; font-size: 0.75rem; }
+  .stagebar li { flex: 1; padding: 6px 6px 0; border-top: 5px solid var(--line); color: var(--muted); }
+  .stagebar li.done { border-color: var(--active); color: var(--ink); }
+  .stagebar.is-dead li.done { border-color: var(--dead); }
+  .stagebar li[aria-current] { font-weight: 700; }
+  @media (max-width: 560px) { .stagebar li:not([aria-current]) { font-size: 0; } }
+</style>

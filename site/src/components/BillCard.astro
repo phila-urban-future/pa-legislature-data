@@ -1,0 +1,40 @@
+---
+// Overview card for one bill, modeled on PA Housing Votes' bill cards:
+// label, stage chip, title, prime sponsor and co-sponsor count, last action.
+import { type Bill, billLabel, fmtDate, getStore, lastAction, sessionLabel, termFor } from "../lib/data";
+import { stageOf } from "../lib/stage";
+interface Props { bill: Bill; showSession?: boolean }
+const { bill, showSession } = Astro.props;
+const base = import.meta.env.BASE_URL.replace(/\/$/, "");
+const stage = stageOf(bill);
+const { members } = getStore();
+const prime = bill.prime_sponsor ? members.get(bill.prime_sponsor) : undefined;
+const primeTerm = termFor(prime, bill.session_year, bill.chamber);
+const coCount = (bill.sponsors ?? []).filter((s) => s.role === "co").length;
+const last = lastAction(bill);
+const rcCount = bill.roll_calls?.length ?? 0;
+---
+<article class="card">
+  <div class="card__top">
+    <a class="card__label" href={`${base}/bills/${bill.session_year}/${bill.bill_id}/`}>{billLabel(bill.bill_id)}</a>
+    {showSession && <span class="muted small">{sessionLabel(bill.session_year)}</span>}
+    <span class={`chip tone-${stage.tone}`}>{stage.label}</span>
+  </div>
+  <p class="card__title">{bill.title}</p>
+  <p class="card__meta small">
+    {prime && <>
+      <a href={`${base}/members/${prime.member_id}/`}>{prime.full_name}</a>
+      {primeTerm && <span class={`party-${primeTerm.party}`}> ({primeTerm.party}-{primeTerm.district})</span>}
+    </>}
+    {coCount > 0 && <span class="muted"> · {coCount} co-sponsor{coCount === 1 ? "" : "s"}</span>}
+    {rcCount > 0 && <span class="muted"> · {rcCount} roll call{rcCount === 1 ? "" : "s"}</span>}
+  </p>
+  {last && <p class="card__last small muted">{fmtDate(last.date)}: {last.full_action.replace(/,\s*[A-Z][a-z]+\.? \d{1,2}, \d{4}.*$/, "")}</p>}
+</article>
+<style>
+  .card { border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; background: #fff; display: flex; flex-direction: column; gap: 4px; }
+  .card__top { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+  .card__label { font-weight: 700; font-size: 1.05rem; margin-right: auto; }
+  .card__title { margin: 0; font-size: 0.9rem; display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
+  .card__meta, .card__last { margin: 0; }
+</style>
