@@ -1,0 +1,94 @@
+bill_id = "hb1990"
+chamber = "house"
+outcome = "died"
+palegis_id = "20170HB1990"
+prime_sponsor = "harper"
+session_year = "2017"
+status = "Laid on the table, June 6, 2018 [House]"
+title = "An Act amending Title 53 (Municipalities Generally) of the Pennsylvania Consolidated Statutes, in consolidated county assessment, further providing for definitions, for chief assessor, for notices, appeals and certification of values, for special provisions relating to countywide revisions of assessments, for board of assessment appeals and board of assessment revision, for regulations of board and for auxiliary appeal boards and alternates; and making editorial changes."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2017/hb1990"
+
+[[actions]]
+action = "Referred to"
+body = "LOCAL GOVERNMENT"
+chamber = "house"
+date = "2017-12-29"
+full_action = "Referred to LOCAL GOVERNMENT, Dec. 29, 2017 [House]"
+pn = "2852"
+seq = 1
+
+[[actions]]
+action = "Reported as committed"
+body = "LOCAL GOVERNMENT"
+chamber = "house"
+date = "2018-03-14"
+full_action = "Reported as committed, March 14, 2018 [House]"
+pn = "2852"
+seq = 2
+
+[[actions]]
+action = "First consideration"
+chamber = "house"
+date = "2018-03-14"
+full_action = "First consideration, March 14, 2018 [House]"
+pn = "2852"
+seq = 3
+
+[[actions]]
+action = "Laid on the table"
+chamber = "house"
+date = "2018-03-14"
+full_action = "Laid on the table, March 14, 2018 [House]"
+pn = "2852"
+seq = 4
+
+[[actions]]
+action = "Removed from table"
+chamber = "house"
+date = "2018-06-06"
+full_action = "Removed from table, June 6, 2018 [House]"
+pn = "2852"
+seq = 5
+
+[[actions]]
+action = "Laid on the table"
+chamber = "house"
+date = "2018-06-06"
+full_action = "Laid on the table, June 6, 2018 [House]"
+pn = "2852"
+seq = 6
+
+[[printers_numbers]]
+pn = "2852"
+seq = 1
+
+[[sponsors]]
+member_id = "harper"
+palegis_name = "HARPER"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "daley"
+palegis_name = "DALEY"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "kampf"
+palegis_name = "KAMPF"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "james"
+palegis_name = "JAMES"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "freeman"
+palegis_name = "FREEMAN"
+role = "co"
+seq = 4

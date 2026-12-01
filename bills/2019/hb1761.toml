@@ -1,0 +1,47 @@
+bill_id = "hb1761"
+chamber = "house"
+outcome = "died"
+palegis_id = "20190HB1761"
+prime_sponsor = "wheatley"
+session_year = "2019"
+status = "Referred to STATE GOVERNMENT, Aug. 16, 2019 [House]"
+title = "An Act amending Title 62 (Procurement) of the Pennsylvania Consolidated Statutes, in small and disadvantaged businesses, further providing for definitions, providing for authority to waive employee limit, for alternative certification, for contractor performance and general conditions, for mentor-protg program and for small business reserve program; establishing the Surety Bond Guarantee Program and the Surety Bond Guarantee Fund; and, in contracts for public works, further providing for contractors' and subcontractors' payment obligations."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2019/hb1761"
+
+[[actions]]
+action = "Referred to"
+body = "STATE GOVERNMENT"
+chamber = "house"
+date = "2019-08-16"
+full_action = "Referred to STATE GOVERNMENT, Aug. 16, 2019 [House]"
+pn = "2350"
+seq = 1
+
+[[printers_numbers]]
+pn = "2350"
+seq = 1
+
+[[sponsors]]
+member_id = "wheatley"
+palegis_name = "WHEATLEY"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "kinsey"
+palegis_name = "KINSEY"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "hill_evans"
+palegis_name = "HILL-EVANS"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "bullock"
+palegis_name = "BULLOCK"
+role = "co"
+seq = 3

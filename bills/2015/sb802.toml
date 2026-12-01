@@ -1,0 +1,53 @@
+bill_id = "sb802"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20150SB0802"
+prime_sponsor = "dinniman"
+session_year = "2015"
+status = "Referred to ENVIRONMENTAL RESOURCES AND ENERGY, May 14, 2015 [Senate]"
+title = "An Act amending the act of April 9, 1929 (P.L.177, No.175), known as The Administrative Code of 1929, in powers and duties of Department of Environmental Protection, further providing for cooperation with municipalities."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2015/sb802"
+
+[[actions]]
+action = "Referred to"
+body = "ENVIRONMENTAL RESOURCES AND ENERGY"
+chamber = "senate"
+date = "2015-05-14"
+full_action = "Referred to ENVIRONMENTAL RESOURCES AND ENERGY, May 14, 2015 [Senate]"
+pn = "0919"
+seq = 1
+
+[[printers_numbers]]
+pn = "0919"
+seq = 1
+
+[[sponsors]]
+member_id = "dinniman"
+palegis_name = "DINNIMAN"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "rafferty"
+palegis_name = "RAFFERTY"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "folmer"
+palegis_name = "FOLMER"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "schwank"
+palegis_name = "SCHWANK"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "hughes"
+palegis_name = "HUGHES"
+role = "co"
+seq = 4

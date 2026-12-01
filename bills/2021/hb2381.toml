@@ -1,0 +1,83 @@
+bill_id = "hb2381"
+chamber = "house"
+outcome = "died"
+palegis_id = "20210HB2381"
+prime_sponsor = "mackenzie"
+session_year = "2021"
+status = "Referred to CHILDREN AND YOUTH, March 8, 2022 [House]"
+title = "An Act amending Title 67 (Public Welfare) of the Pennsylvania Consolidated Statutes, in family finding and kinship care, further providing for definitions, for family finding required and for Kinship Care Program."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2021/hb2381"
+
+[[actions]]
+action = "Referred to"
+body = "CHILDREN AND YOUTH"
+chamber = "house"
+date = "2022-03-08"
+full_action = "Referred to CHILDREN AND YOUTH, March 8, 2022 [House]"
+pn = "2791"
+seq = 1
+
+[[printers_numbers]]
+pn = "2791"
+seq = 1
+
+[[sponsors]]
+member_id = "mackenzie"
+palegis_name = "M. MACKENZIE"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "mackenzie_h134"
+palegis_name = "R. MACKENZIE"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "bernstine_h10"
+palegis_name = "BERNSTINE"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "heffley"
+palegis_name = "HEFFLEY"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "hennessey"
+palegis_name = "HENNESSEY"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "keefer_h92"
+palegis_name = "KEEFER"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "rowe"
+palegis_name = "ROWE"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "ryan"
+palegis_name = "RYAN"
+role = "co"
+seq = 7
+
+[[sponsors]]
+member_id = "silvis"
+palegis_name = "SILVIS"
+role = "co"
+seq = 8
+
+[[sponsors]]
+member_id = "zimmerman"
+palegis_name = "ZIMMERMAN"
+role = "co"
+seq = 9

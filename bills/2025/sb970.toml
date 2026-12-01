@@ -1,0 +1,44 @@
+bill_id = "sb970"
+chamber = "senate"
+cosponsorship_memo_title = "Banning Toxic Oil and Gas Wastewater Injection Wells"
+cosponsorship_memo_url = "https://www.palegis.us/senate/co-sponsorship/memo?memoID=46703&document=SB970"
+outcome = "pending"
+palegis_id = "20250SB0970"
+prime_sponsor = "muth"
+session_year = "2025"
+status = "Referred to ENVIRONMENTAL RESOURCES AND ENERGY"
+title = "An Act amending Title 58 (Oil and Gas) of the Pennsylvania Consolidated Statutes, in development, further providing for well permits."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2025/sb970"
+
+[[actions]]
+action = "Referred to"
+body = "ENVIRONMENTAL RESOURCES AND ENERGY"
+chamber = "senate"
+date = "2025-08-15"
+full_action = "Referred to ENVIRONMENTAL RESOURCES AND ENERGY, Aug. 15, 2025"
+pn = "1111"
+seq = 1
+
+[[printers_numbers]]
+pdf_url = "https://www.palegis.us/legislation/bills/text/PDF/2025/0/SB0970/PN1111"
+pn = "1111"
+seq = 1
+
+[[sponsors]]
+member_id = "muth"
+palegis_name = "MUTH"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "fontana"
+palegis_name = "FONTANA"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "comitta"
+palegis_name = "COMITTA"
+role = "co"
+seq = 2

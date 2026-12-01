@@ -1,0 +1,53 @@
+bill_id = "hb228"
+chamber = "house"
+outcome = "died"
+palegis_id = "20210HB0228"
+prime_sponsor = "gaydos"
+session_year = "2021"
+status = "Referred to EDUCATION, Jan. 25, 2021 [House]"
+title = "An Act amending the act of March 10, 1949 (P.L.30, No.14), known as the Public School Code of 1949, in preliminary provisions, providing for report on academic impact of COVID-19 pandemic."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2021/hb228"
+
+[[actions]]
+action = "Referred to"
+body = "EDUCATION"
+chamber = "house"
+date = "2021-01-25"
+full_action = "Referred to EDUCATION, Jan. 25, 2021 [House]"
+pn = "0192"
+seq = 1
+
+[[printers_numbers]]
+pn = "0192"
+seq = 1
+
+[[sponsors]]
+member_id = "gaydos"
+palegis_name = "GAYDOS"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "hill_evans"
+palegis_name = "HILL-EVANS"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "driscoll"
+palegis_name = "DRISCOLL"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "gleim"
+palegis_name = "GLEIM"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "mentzer"
+palegis_name = "MENTZER"
+role = "co"
+seq = 4

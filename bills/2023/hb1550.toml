@@ -1,0 +1,41 @@
+bill_id = "hb1550"
+chamber = "house"
+outcome = "died"
+palegis_id = "20230HB1550"
+prime_sponsor = "friel"
+session_year = "2023"
+status = "Referred to FINANCE, June 28, 2023 [House]"
+title = "An Act amending the act of March 4, 1971 (P.L.6, No.2), known as the Tax Reform Code of 1971, in corporate net income tax, further providing for definitions, for imposition of tax, for reports and payment of tax and for consolidated reports; and, in general provisions, further providing for underpayment of estimated tax."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2023/hb1550"
+
+[[actions]]
+action = "Referred to"
+body = "FINANCE"
+chamber = "house"
+date = "2023-06-28"
+full_action = "Referred to FINANCE, June 28, 2023 [House]"
+pn = "1777"
+seq = 1
+
+[[printers_numbers]]
+pn = "1777"
+seq = 1
+
+[[sponsors]]
+member_id = "friel"
+palegis_name = "FRIEL"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "fiedler"
+palegis_name = "FIEDLER"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "samuelson"
+palegis_name = "SAMUELSON"
+role = "co"
+seq = 2

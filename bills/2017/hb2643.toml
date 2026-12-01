@@ -1,0 +1,47 @@
+bill_id = "hb2643"
+chamber = "house"
+outcome = "died"
+palegis_id = "20170HB2643"
+prime_sponsor = "murt"
+session_year = "2017"
+status = "Referred to ENVIRONMENTAL RESOURCES AND ENERGY, Sept. 14, 2018 [House]"
+title = "An Act amending the act of October 18, 1988 (P.L.756, No.108), known as the Hazardous Sites Cleanup Act, in preliminary provisions, further providing for definitions."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2017/hb2643"
+
+[[actions]]
+action = "Referred to"
+body = "ENVIRONMENTAL RESOURCES AND ENERGY"
+chamber = "house"
+date = "2018-09-14"
+full_action = "Referred to ENVIRONMENTAL RESOURCES AND ENERGY, Sept. 14, 2018 [House]"
+pn = "3993"
+seq = 1
+
+[[printers_numbers]]
+pn = "3993"
+seq = 1
+
+[[sponsors]]
+member_id = "murt"
+palegis_name = "MURT"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "millard"
+palegis_name = "MILLARD"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "stephens"
+palegis_name = "STEPHENS"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "mcneill"
+palegis_name = "J. McNEILL"
+role = "co"
+seq = 3

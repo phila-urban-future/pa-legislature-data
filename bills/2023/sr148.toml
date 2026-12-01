@@ -1,0 +1,77 @@
+bill_id = "sr148"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20230SR0148"
+prime_sponsor = "haywood"
+session_year = "2023"
+status = "Referred to RULES AND EXECUTIVE NOMINATIONS, July 27, 2023 [Senate]"
+title = 'A Resolution designating the month of August 2023 as "Civic Health Month" in Pennsylvania.'
+type = "Senate Resolution"
+url = "https://www.palegis.us/legislation/bills/2023/sr148"
+
+[[actions]]
+action = "Referred to"
+body = "RULES AND EXECUTIVE NOMINATIONS"
+chamber = "senate"
+date = "2023-07-27"
+full_action = "Referred to RULES AND EXECUTIVE NOMINATIONS, July 27, 2023 [Senate]"
+pn = "1030"
+seq = 1
+
+[[printers_numbers]]
+pn = "1030"
+seq = 1
+
+[[sponsors]]
+member_id = "haywood"
+palegis_name = "HAYWOOD"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "collett"
+palegis_name = "COLLETT"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "tartaglione"
+palegis_name = "TARTAGLIONE"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "fontana"
+palegis_name = "FONTANA"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "schwank"
+palegis_name = "SCHWANK"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "kane"
+palegis_name = "KANE"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "brewster"
+palegis_name = "BREWSTER"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "costa"
+palegis_name = "COSTA"
+role = "co"
+seq = 7
+
+[[sponsors]]
+member_id = "cappelletti"
+palegis_name = "CAPPELLETTI"
+role = "co"
+seq = 8

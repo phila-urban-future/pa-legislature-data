@@ -1,0 +1,291 @@
+bill_id = "hb1205"
+chamber = "house"
+outcome = "died"
+palegis_id = "20150HB1205"
+prime_sponsor = "dunbar"
+session_year = "2015"
+status = "Re-referred to APPROPRIATIONS, June 6, 2016 [Senate]"
+title = "An Act establishing the Results First Project; and providing for data collection and analysis by the Independent Fiscal Office."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2015/hb1205"
+
+[[actions]]
+action = "Referred to"
+body = "FINANCE"
+chamber = "house"
+date = "2015-06-12"
+full_action = "Referred to FINANCE, June 12, 2015 [House]"
+pn = "1791"
+seq = 1
+
+[[actions]]
+action = "Reported with request to re-refer to"
+body = "JUDICIARY"
+chamber = "house"
+date = "2015-06-16"
+full_action = "Reported with request to re-refer to JUDICIARY, June 16, 2015 [House]"
+pn = "1791"
+seq = 2
+
+[[actions]]
+action = "Re-referred to"
+body = "JUDICIARY"
+chamber = "house"
+date = "2015-06-16"
+full_action = "Re-referred to JUDICIARY, June 16, 2015 [House]"
+pn = "1791"
+seq = 3
+
+[[actions]]
+action = "Reported as amended"
+body = "JUDICIARY"
+chamber = "house"
+date = "2015-06-23"
+full_action = "Reported as amended, June 23, 2015 [House]"
+pn = "1863"
+seq = 4
+
+[[actions]]
+action = "First consideration"
+chamber = "house"
+date = "2015-06-23"
+full_action = "First consideration, June 23, 2015 [House]"
+pn = "1863"
+seq = 5
+
+[[actions]]
+action = "Re-committed to"
+body = "RULES"
+chamber = "house"
+date = "2015-06-23"
+full_action = "Re-committed to RULES, June 23, 2015 [House]"
+pn = "1863"
+seq = 6
+
+[[actions]]
+action = "Re-reported as committed"
+body = "RULES"
+chamber = "house"
+date = "2015-06-28"
+full_action = "Re-reported as committed, June 28, 2015 [House]"
+pn = "1863"
+seq = 7
+
+[[actions]]
+action = "Second consideration, with amendments"
+chamber = "house"
+date = "2015-06-28"
+full_action = "Second consideration, with amendments, June 28, 2015 [House]"
+pn = "1983"
+seq = 8
+
+[[actions]]
+action = "Re-committed to"
+body = "APPROPRIATIONS"
+chamber = "house"
+date = "2015-06-28"
+full_action = "Re-committed to APPROPRIATIONS, June 28, 2015 [House]"
+pn = "1983"
+seq = 9
+
+[[actions]]
+action = "(Remarks see House Journal Page"
+chamber = "house"
+date = "2015-06-28"
+full_action = "(Remarks see House Journal Page 1304-1306), June 28, 2015 [House]"
+pn = "1983"
+seq = 10
+
+[[actions]]
+action = "Re-reported as committed"
+body = "APPROPRIATIONS"
+chamber = "house"
+date = "2015-06-29"
+full_action = "Re-reported as committed, June 29, 2015 [House]"
+pn = "1983"
+seq = 11
+
+[[actions]]
+action = "Third consideration and final passage"
+chamber = "house"
+date = "2015-06-29"
+full_action = "Third consideration and final passage, June 29, 2015 (185-10) [House]"
+pn = "1983"
+seq = 12
+tally = "185-10"
+
+[[actions]]
+action = "(Remarks see House Journal Page"
+chamber = "house"
+date = "2015-06-29"
+full_action = "(Remarks see House Journal Page 1357-1358), June 29, 2015 [House]"
+pn = "1983"
+seq = 13
+
+[[actions]]
+action = "In the Senate"
+chamber = "senate"
+full_action = "In the Senate [Senate]"
+pn = "1983"
+seq = 14
+
+[[actions]]
+action = "Referred to"
+body = "STATE GOVERNMENT"
+chamber = "senate"
+date = "2015-07-10"
+full_action = "Referred to STATE GOVERNMENT, July 10, 2015 [Senate]"
+pn = "1983"
+seq = 15
+
+[[actions]]
+action = "Reported as committed"
+body = "STATE GOVERNMENT"
+chamber = "senate"
+date = "2016-05-10"
+full_action = "Reported as committed, May 10, 2016 [Senate]"
+pn = "1983"
+seq = 16
+
+[[actions]]
+action = "First consideration"
+chamber = "senate"
+date = "2016-05-10"
+full_action = "First consideration, May 10, 2016 [Senate]"
+pn = "1983"
+seq = 17
+
+[[actions]]
+action = "Re-referred to"
+body = "APPROPRIATIONS"
+chamber = "senate"
+date = "2016-06-06"
+full_action = "Re-referred to APPROPRIATIONS, June 6, 2016 [Senate]"
+pn = "1983"
+seq = 18
+
+[[printers_numbers]]
+pn = "1983"
+seq = 1
+
+[[printers_numbers]]
+pn = "1863"
+seq = 2
+
+[[printers_numbers]]
+pn = "1791"
+seq = 3
+
+[[sponsors]]
+member_id = "dunbar"
+palegis_name = "DUNBAR"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "baker_h68"
+palegis_name = "BAKER"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "bloom"
+palegis_name = "BLOOM"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "boback"
+palegis_name = "BOBACK"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "cutler"
+palegis_name = "CUTLER"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "fee"
+palegis_name = "FEE"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "greiner"
+palegis_name = "GREINER"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "grove"
+palegis_name = "GROVE"
+role = "co"
+seq = 7
+
+[[sponsors]]
+member_id = "kotik"
+palegis_name = "KOTIK"
+role = "co"
+seq = 8
+
+[[sponsors]]
+member_id = "mentzer"
+palegis_name = "MENTZER"
+role = "co"
+seq = 9
+
+[[sponsors]]
+member_id = "murt"
+palegis_name = "MURT"
+role = "co"
+seq = 10
+
+[[sponsors]]
+member_id = "reed"
+palegis_name = "REED"
+role = "co"
+seq = 11
+
+[[sponsors]]
+member_id = "stephens"
+palegis_name = "STEPHENS"
+role = "co"
+seq = 12
+
+[[sponsors]]
+member_id = "warner"
+palegis_name = "WARNER"
+role = "co"
+seq = 13
+
+[[sponsors]]
+member_id = "gabler"
+palegis_name = "GABLER"
+role = "co"
+seq = 14
+
+[[sponsors]]
+member_id = "watson"
+palegis_name = "WATSON"
+role = "co"
+seq = 15
+
+[[sponsors]]
+member_id = "cox"
+palegis_name = "COX"
+role = "co"
+seq = 16
+
+[[sponsors]]
+member_id = "miccarelli"
+palegis_name = "MICCARELLI"
+role = "co"
+seq = 17
+
+[[sponsors]]
+member_id = "daley"
+palegis_name = "M. DALEY"
+role = "co"
+seq = 18

@@ -1,0 +1,103 @@
+bill_id = "hr259"
+chamber = "house"
+outcome = "passed"
+palegis_id = "20190HR0259"
+prime_sponsor = "murt"
+session_year = "2019"
+status = "Adopted, May 13, 2019 (198-0) [House]"
+title = """A Resolution designating April 24, 2019, as "Pennsylvania's Day of Remembrance of the Armenian Genocide of 1915-1923.""""
+type = "House Resolution"
+url = "https://www.palegis.us/legislation/bills/2019/hr259"
+
+[[actions]]
+action = "INTRODUCED AS NONCONTROVERSIAL RESOLUTION UNDER RULE 35"
+chamber = "house"
+date = "2019-04-25"
+full_action = "INTRODUCED AS NONCONTROVERSIAL RESOLUTION UNDER RULE 35, April 25, 2019 [House]"
+pn = "1513"
+seq = 1
+
+[[actions]]
+action = "Adopted"
+chamber = "house"
+date = "2019-05-13"
+full_action = "Adopted, May 13, 2019 (198-0) [House]"
+pn = "1513"
+seq = 2
+tally = "198-0"
+
+[[printers_numbers]]
+pn = "1513"
+seq = 1
+
+[[sponsors]]
+member_id = "murt"
+palegis_name = "MURT"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "donatucci"
+palegis_name = "DONATUCCI"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "burns"
+palegis_name = "BURNS"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "youngblood"
+palegis_name = "YOUNGBLOOD"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "readshaw"
+palegis_name = "READSHAW"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "barrar"
+palegis_name = "BARRAR"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "millard"
+palegis_name = "MILLARD"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "kinsey"
+palegis_name = "KINSEY"
+role = "co"
+seq = 7
+
+[[sponsors]]
+member_id = "freeman"
+palegis_name = "FREEMAN"
+role = "co"
+seq = 8
+
+[[sponsors]]
+member_id = "neilson"
+palegis_name = "NEILSON"
+role = "co"
+seq = 9
+
+[[sponsors]]
+member_id = "gaydos"
+palegis_name = "GAYDOS"
+role = "co"
+seq = 10
+
+[[sponsors]]
+member_id = "malagari"
+palegis_name = "MALAGARI"
+role = "co"
+seq = 11

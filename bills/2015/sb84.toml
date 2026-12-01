@@ -1,0 +1,65 @@
+bill_id = "sb84"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20150SB0084"
+prime_sponsor = "greenleaf"
+session_year = "2015"
+status = "Referred to CONSUMER PROTECTION AND PROFESSIONAL LICENSURE, Jan. 14, 2015 [Senate]"
+title = "An Act imposing limitations on credit blocking by the retail industry and providers of travel services; establishing a ceiling amount on the amount of credit allowed to block; prescribing a fixed time period to block a certain amount in a consumer's account or line of credit; and providing for enforcement."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2015/sb84"
+
+[[actions]]
+action = "Referred to"
+body = "CONSUMER PROTECTION AND PROFESSIONAL LICENSURE"
+chamber = "senate"
+date = "2015-01-14"
+full_action = "Referred to CONSUMER PROTECTION AND PROFESSIONAL LICENSURE, Jan. 14, 2015 [Senate]"
+pn = "0060"
+seq = 1
+
+[[printers_numbers]]
+pn = "0060"
+seq = 1
+
+[[sponsors]]
+member_id = "greenleaf"
+palegis_name = "GREENLEAF"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "costa"
+palegis_name = "COSTA"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "tartaglione"
+palegis_name = "TARTAGLIONE"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "hughes"
+palegis_name = "HUGHES"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "schwank"
+palegis_name = "SCHWANK"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "rafferty"
+palegis_name = "RAFFERTY"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "browne"
+palegis_name = "BROWNE"
+role = "co"
+seq = 6

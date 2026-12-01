@@ -1,0 +1,65 @@
+bill_id = "hb697"
+chamber = "house"
+outcome = "died"
+palegis_id = "20150HB0697"
+prime_sponsor = "truitt"
+session_year = "2015"
+status = "Referred to EDUCATION, March 3, 2015 [House]"
+title = "An Act amending the act of March 10, 1949 (P.L.30, No.14), known as the Public School Code of 1949, in professional employees, further providing for definitions and for duty to employ."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2015/hb697"
+
+[[actions]]
+action = "Referred to"
+body = "EDUCATION"
+chamber = "house"
+date = "2015-03-03"
+full_action = "Referred to EDUCATION, March 3, 2015 [House]"
+pn = "0811"
+seq = 1
+
+[[printers_numbers]]
+pn = "0811"
+seq = 1
+
+[[sponsors]]
+member_id = "truitt"
+palegis_name = "TRUITT"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "pickett"
+palegis_name = "PICKETT"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "mcginnis"
+palegis_name = "McGINNIS"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "cox"
+palegis_name = "COX"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "lawrence"
+palegis_name = "LAWRENCE"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "tallman"
+palegis_name = "TALLMAN"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "moul"
+palegis_name = "MOUL"
+role = "co"
+seq = 6

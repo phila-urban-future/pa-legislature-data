@@ -1,0 +1,53 @@
+bill_id = "hb1943"
+chamber = "house"
+outcome = "died"
+palegis_id = "20150HB1943"
+prime_sponsor = "moul"
+session_year = "2015"
+status = "Referred to EDUCATION, April 1, 2016 [House]"
+title = "An Act amending the act of March 10, 1949 (P.L.30, No.14), known as the Public School Code of 1949, further providing for funding for charter schools and for establishment of cyber charter schools."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2015/hb1943"
+
+[[actions]]
+action = "Referred to"
+body = "EDUCATION"
+chamber = "house"
+date = "2016-04-01"
+full_action = "Referred to EDUCATION, April 1, 2016 [House]"
+pn = "3055"
+seq = 1
+
+[[printers_numbers]]
+pn = "3055"
+seq = 1
+
+[[sponsors]]
+member_id = "moul"
+palegis_name = "MOUL"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "matzie"
+palegis_name = "MATZIE"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "costa_h21"
+palegis_name = "D. COSTA"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "helm"
+palegis_name = "HELM"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "cohen"
+palegis_name = "COHEN"
+role = "co"
+seq = 4

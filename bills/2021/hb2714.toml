@@ -1,0 +1,47 @@
+bill_id = "hb2714"
+chamber = "house"
+outcome = "died"
+palegis_id = "20210HB2714"
+prime_sponsor = "wentling_h17"
+session_year = "2021"
+status = "Referred to LABOR AND INDUSTRY, June 30, 2022 [House]"
+title = "An Act amending the act of June 27, 1996 (P.L.403, No.58), known as the Community and Economic Development Enhancement Act, in transfers of functions, transferring functions, duties and entities to Department of Community and Economic Development; in restructuring of certain administrative entities, providing for State Apprenticeship and Training Council; and, in restructuring of certain memberships and participation, providing for membership on State Apprenticeship and Training Council."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2021/hb2714"
+
+[[actions]]
+action = "Referred to"
+body = "LABOR AND INDUSTRY"
+chamber = "house"
+date = "2022-06-30"
+full_action = "Referred to LABOR AND INDUSTRY, June 30, 2022 [House]"
+pn = "3346"
+seq = 1
+
+[[printers_numbers]]
+pn = "3346"
+seq = 1
+
+[[sponsors]]
+member_id = "wentling_h17"
+palegis_name = "WENTLING"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "bernstine_h10"
+palegis_name = "BERNSTINE"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "keefer_h92"
+palegis_name = "KEEFER"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "armanini"
+palegis_name = "ARMANINI"
+role = "co"
+seq = 3

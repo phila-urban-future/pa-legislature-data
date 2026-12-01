@@ -1,0 +1,65 @@
+bill_id = "hb1780"
+chamber = "house"
+outcome = "died"
+palegis_id = "20230HB1780"
+prime_sponsor = "jozwiak"
+session_year = "2023"
+status = "Referred to GAME AND FISHERIES, Oct. 24, 2023 [House]"
+title = "An Act amending Title 34 (Game) of the Pennsylvania Consolidated Statutes, in hunting and furtaking licenses, further providing for elk hunting licenses."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2023/hb1780"
+
+[[actions]]
+action = "Referred to"
+body = "GAME AND FISHERIES"
+chamber = "house"
+date = "2023-10-24"
+full_action = "Referred to GAME AND FISHERIES, Oct. 24, 2023 [House]"
+pn = "2190"
+seq = 1
+
+[[printers_numbers]]
+pn = "2190"
+seq = 1
+
+[[sponsors]]
+member_id = "jozwiak"
+palegis_name = "JOZWIAK"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "pickett"
+palegis_name = "PICKETT"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "kauffman"
+palegis_name = "KAUFFMAN"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "rowe"
+palegis_name = "ROWE"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "zimmerman"
+palegis_name = "ZIMMERMAN"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "smith"
+palegis_name = "SMITH"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "gillen"
+palegis_name = "GILLEN"
+role = "co"
+seq = 6

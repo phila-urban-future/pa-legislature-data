@@ -1,0 +1,35 @@
+bill_id = "hb1172"
+chamber = "house"
+outcome = "died"
+palegis_id = "20170HB1172"
+prime_sponsor = "caltagirone"
+session_year = "2017"
+status = "Referred to EDUCATION, April 12, 2017 [House]"
+title = "An Act requiring the Department of Education to manage collective bargaining for school district personnel and to prepare a plan for consolidation of school districts."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2017/hb1172"
+
+[[actions]]
+action = "Referred to"
+body = "EDUCATION"
+chamber = "house"
+date = "2017-04-12"
+full_action = "Referred to EDUCATION, April 12, 2017 [House]"
+pn = "1395"
+seq = 1
+
+[[printers_numbers]]
+pn = "1395"
+seq = 1
+
+[[sponsors]]
+member_id = "caltagirone"
+palegis_name = "CALTAGIRONE"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "mcginnis"
+palegis_name = "McGINNIS"
+role = "co"
+seq = 1

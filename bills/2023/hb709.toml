@@ -1,0 +1,53 @@
+bill_id = "hb709"
+chamber = "house"
+outcome = "died"
+palegis_id = "20230HB0709"
+prime_sponsor = "scheuren"
+session_year = "2023"
+status = "Referred to STATE GOVERNMENT, March 27, 2023 [House]"
+title = "An Act authorizing the release of Project 70 restrictions on certain land owned by Lower Salford Township, Montgomery County, in return for the development of a hiking trail and scenic viewing area in Lower Salford Township, Montgomery County."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2023/hb709"
+
+[[actions]]
+action = "Referred to"
+body = "STATE GOVERNMENT"
+chamber = "house"
+date = "2023-03-27"
+full_action = "Referred to STATE GOVERNMENT, March 27, 2023 [House]"
+pn = "0655"
+seq = 1
+
+[[printers_numbers]]
+pn = "0655"
+seq = 1
+
+[[sponsors]]
+member_id = "scheuren"
+palegis_name = "SCHEUREN"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "stehr"
+palegis_name = "STEHR"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "rozzi"
+palegis_name = "ROZZI"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "neilson"
+palegis_name = "NEILSON"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "jozwiak"
+palegis_name = "JOZWIAK"
+role = "co"
+seq = 4

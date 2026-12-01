@@ -1,0 +1,89 @@
+bill_id = "hb318"
+chamber = "house"
+outcome = "died"
+palegis_id = "20230HB0318"
+prime_sponsor = "ciresi"
+session_year = "2023"
+status = "Referred to TRANSPORTATION, March 13, 2023 [House]"
+title = "An Act amending Title 75 (Vehicles) of the Pennsylvania Consolidated Statutes, in registration of vehicles, further providing for vehicles exempt from registration."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2023/hb318"
+
+[[actions]]
+action = "Referred to"
+body = "TRANSPORTATION"
+chamber = "house"
+date = "2023-03-13"
+full_action = "Referred to TRANSPORTATION, March 13, 2023 [House]"
+pn = "0281"
+seq = 1
+
+[[printers_numbers]]
+pn = "0281"
+seq = 1
+
+[[sponsors]]
+member_id = "ciresi"
+palegis_name = "CIRESI"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "vitali"
+palegis_name = "VITALI"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "hohenstein"
+palegis_name = "HOHENSTEIN"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "malagari"
+palegis_name = "MALAGARI"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "sanchez"
+palegis_name = "SANCHEZ"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "madden"
+palegis_name = "MADDEN"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "hill_evans"
+palegis_name = "HILL-EVANS"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "nelson_napoleon"
+palegis_name = "N. NELSON"
+role = "co"
+seq = 7
+
+[[sponsors]]
+member_id = "cerrato"
+palegis_name = "CERRATO"
+role = "co"
+seq = 8
+
+[[sponsors]]
+member_id = "williams_dan"
+palegis_name = "D. WILLIAMS"
+role = "co"
+seq = 9
+
+[[sponsors]]
+member_id = "green"
+palegis_name = "GREEN"
+role = "co"
+seq = 10

@@ -1,0 +1,17 @@
+actions = []
+bill_id = "hb2345"
+chamber = "house"
+outcome = "died"
+palegis_id = "20170HB2345"
+prime_sponsor = "rabb"
+printers_numbers = []
+session_year = "2017"
+title = "An Act authorizing the Commonwealth of Pennsylvania to join the Agreement Among the States to Elect the President by National Popular Vote; and providing for the form of the agreement."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2017/hb2345"
+
+[[sponsors]]
+member_id = "rabb"
+palegis_name = "RABB"
+role = "prime"
+seq = 0

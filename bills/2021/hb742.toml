@@ -1,0 +1,65 @@
+bill_id = "hb742"
+chamber = "house"
+outcome = "died"
+palegis_id = "20210HB0742"
+prime_sponsor = "ortitay"
+session_year = "2021"
+status = "Referred to APPROPRIATIONS, March 3, 2021 [House]"
+title = 'A Supplement to the act of May 29, 2020 (P.L. , No.1A), entitled "An act to provide appropriations from the General Fund for the expenses of the Executive, Legislative and Judicial Departments of the Commonwealth, the public debt and the public schools for the fiscal year July 1, 2020, to June 30, 2021, and for the payment of bills incurred and remaining unpaid at the close of the fiscal year ending June 30, 2020; to provide appropriations from special funds and accounts to the Executive and Judicial Departments for the fiscal year July 1, 2020, to June 30, 2021, and for the payment of bills remaining unpaid at the close of the fiscal year ending June 30, 2020; to provide for the appropriation of Federal funds to the Executive and Judicial Departments for the fiscal year July 1, 2020, to June 30, 2021, and for the payment of bills remaining unpaid at the close of the fiscal year ending June 30, 2020; and to provide for the additional appropriation of Federal and State funds to the Executive and Judicial Departments for the fiscal year July 1, 2019, to June 30, 2020, and for the payment of bills incurred and remaining unpaid at the close of the fiscal year ending June 30, 2019," adding Federal appropriations to the Executive Department of the Commonwealth for the fiscal year July 1, 2020, to June 30, 2021.'
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2021/hb742"
+
+[[actions]]
+action = "Referred to"
+body = "APPROPRIATIONS"
+chamber = "house"
+date = "2021-03-03"
+full_action = "Referred to APPROPRIATIONS, March 3, 2021 [House]"
+pn = "0727"
+seq = 1
+
+[[printers_numbers]]
+pn = "0727"
+seq = 1
+
+[[sponsors]]
+member_id = "ortitay"
+palegis_name = "ORTITAY"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "kauffman"
+palegis_name = "KAUFFMAN"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "hennessey"
+palegis_name = "HENNESSEY"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "madden"
+palegis_name = "MADDEN"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "ciresi"
+palegis_name = "CIRESI"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "thomas_h178"
+palegis_name = "THOMAS"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "mercuri"
+palegis_name = "MERCURI"
+role = "co"
+seq = 6

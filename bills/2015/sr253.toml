@@ -1,0 +1,42 @@
+bill_id = "sr253"
+chamber = "senate"
+outcome = "passed"
+palegis_id = "20150SR0253"
+prime_sponsor = "brooks"
+session_year = "2015"
+status = "(Remarks see Senate Journal Page 1316), Nov. 24, 2015 [Senate]"
+title = """A Resolution designating the month of November 2015 as "Alzheimer's Disease Awareness Month" in Pennsylvania."""
+type = "Senate Resolution"
+url = "https://www.palegis.us/legislation/bills/2015/sr253"
+
+[[actions]]
+action = "Introduced and adopted"
+chamber = "senate"
+date = "2015-11-24"
+full_action = "Introduced and adopted, Nov. 24, 2015 [Senate]"
+pn = "1447"
+seq = 1
+
+[[actions]]
+action = "(Remarks see Senate Journal Page"
+chamber = "senate"
+date = "2015-11-24"
+full_action = "(Remarks see Senate Journal Page 1316), Nov. 24, 2015 [Senate]"
+pn = "1447"
+seq = 2
+
+[[printers_numbers]]
+pn = "1447"
+seq = 1
+
+[[sponsors]]
+member_id = "brooks"
+palegis_name = "BROOKS"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "haywood"
+palegis_name = "HAYWOOD"
+role = "co"
+seq = 1

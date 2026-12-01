@@ -1,0 +1,245 @@
+bill_id = "hb2195"
+chamber = "house"
+outcome = "died"
+palegis_id = "20190HB2195"
+prime_sponsor = "dush_h66"
+session_year = "2019"
+status = "Referred to TRANSPORTATION, Aug. 10, 2020 [Senate]"
+title = "An Act designating the bridge, identified as Bridge Key 57053, located over Dixon Run at the intersection of State Route 1012 to Pennsylvania Route 403 in Green Township, Indiana County, as the PVT William L. Hadden Memorial Bridge."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2019/hb2195"
+
+[[actions]]
+action = "Referred to"
+body = "TRANSPORTATION"
+chamber = "house"
+date = "2020-01-10"
+full_action = "Referred to TRANSPORTATION, Jan. 10, 2020 [House]"
+pn = "3103"
+seq = 1
+
+[[actions]]
+action = "Reported as committed"
+body = "TRANSPORTATION"
+chamber = "house"
+date = "2020-02-03"
+full_action = "Reported as committed, Feb. 3, 2020 [House]"
+pn = "3103"
+seq = 2
+
+[[actions]]
+action = "First consideration"
+chamber = "house"
+date = "2020-02-03"
+full_action = "First consideration, Feb. 3, 2020 [House]"
+pn = "3103"
+seq = 3
+
+[[actions]]
+action = "Laid on the table"
+chamber = "house"
+date = "2020-02-03"
+full_action = "Laid on the table, Feb. 3, 2020 [House]"
+pn = "3103"
+seq = 4
+
+[[actions]]
+action = "Removed from table"
+chamber = "house"
+date = "2020-02-05"
+full_action = "Removed from table, Feb. 5, 2020 [House]"
+pn = "3103"
+seq = 5
+
+[[actions]]
+action = "Second consideration"
+chamber = "house"
+date = "2020-04-07"
+full_action = "Second consideration, April 7, 2020 [House]"
+pn = "3103"
+seq = 6
+
+[[actions]]
+action = "Re-committed to"
+body = "APPROPRIATIONS"
+chamber = "house"
+date = "2020-04-07"
+full_action = "Re-committed to APPROPRIATIONS, April 7, 2020 [House]"
+pn = "3103"
+seq = 7
+
+[[actions]]
+action = "Re-reported as committed"
+body = "APPROPRIATIONS"
+chamber = "house"
+date = "2020-07-14"
+full_action = "Re-reported as committed, July 14, 2020 [House]"
+pn = "3103"
+seq = 8
+
+[[actions]]
+action = "Third consideration and final passage"
+chamber = "house"
+date = "2020-07-14"
+full_action = "Third consideration and final passage, July 14, 2020 (201-0) [House]"
+pn = "3103"
+seq = 9
+tally = "201-0"
+
+[[actions]]
+action = "In the Senate"
+chamber = "senate"
+full_action = "In the Senate [Senate]"
+pn = "3103"
+seq = 10
+
+[[actions]]
+action = "Referred to"
+body = "TRANSPORTATION"
+chamber = "senate"
+date = "2020-08-10"
+full_action = "Referred to TRANSPORTATION, Aug. 10, 2020 [Senate]"
+pn = "3103"
+seq = 11
+
+[[printers_numbers]]
+pn = "3103"
+seq = 1
+
+[[sponsors]]
+member_id = "dush_h66"
+palegis_name = "DUSH"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "hennessey"
+palegis_name = "HENNESSEY"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "hill_evans"
+palegis_name = "HILL-EVANS"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "cox"
+palegis_name = "COX"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "bernstine_h10"
+palegis_name = "BERNSTINE"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "sonney"
+palegis_name = "SONNEY"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "longietti"
+palegis_name = "LONGIETTI"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "causer"
+palegis_name = "CAUSER"
+role = "co"
+seq = 7
+
+[[sponsors]]
+member_id = "staats"
+palegis_name = "STAATS"
+role = "co"
+seq = 8
+
+[[sponsors]]
+member_id = "sainato"
+palegis_name = "SAINATO"
+role = "co"
+seq = 9
+
+[[sponsors]]
+member_id = "vitali"
+palegis_name = "VITALI"
+role = "co"
+seq = 10
+
+[[sponsors]]
+member_id = "moul"
+palegis_name = "MOUL"
+role = "co"
+seq = 11
+
+[[sponsors]]
+member_id = "deasy"
+palegis_name = "DEASY"
+role = "co"
+seq = 12
+
+[[sponsors]]
+member_id = "burns"
+palegis_name = "BURNS"
+role = "co"
+seq = 13
+
+[[sponsors]]
+member_id = "oberlander"
+palegis_name = "OBERLANDER"
+role = "co"
+seq = 14
+
+[[sponsors]]
+member_id = "schmitt"
+palegis_name = "SCHMITT"
+role = "co"
+seq = 15
+
+[[sponsors]]
+member_id = "grove"
+palegis_name = "GROVE"
+role = "co"
+seq = 16
+
+[[sponsors]]
+member_id = "heffley"
+palegis_name = "HEFFLEY"
+role = "co"
+seq = 17
+
+[[sponsors]]
+member_id = "millard"
+palegis_name = "MILLARD"
+role = "co"
+seq = 18
+
+[[sponsors]]
+member_id = "wheeland"
+palegis_name = "WHEELAND"
+role = "co"
+seq = 19
+
+[[sponsors]]
+member_id = "struzzi"
+palegis_name = "STRUZZI"
+role = "co"
+seq = 20
+
+[[sponsors]]
+member_id = "conklin"
+palegis_name = "CONKLIN"
+role = "co"
+seq = 21
+
+[[sponsors]]
+member_id = "kortz"
+palegis_name = "KORTZ"
+role = "co"
+seq = 22

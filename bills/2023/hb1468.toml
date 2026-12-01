@@ -1,0 +1,29 @@
+bill_id = "hb1468"
+chamber = "house"
+outcome = "died"
+palegis_id = "20230HB1468"
+prime_sponsor = "young"
+session_year = "2023"
+status = "Referred to STATE GOVERNMENT, June 21, 2023 [House]"
+title = "An Act authorizing the Department of General Services, with the approval of the Governor, to grant and convey to the City of Philadelphia, Philadelphia County, certain land, buildings and improvements situate in the 40th Ward of the City of Philadelphia, Philadelphia County; and making a repeal."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2023/hb1468"
+
+[[actions]]
+action = "Referred to"
+body = "STATE GOVERNMENT"
+chamber = "house"
+date = "2023-06-21"
+full_action = "Referred to STATE GOVERNMENT, June 21, 2023 [House]"
+pn = "1654"
+seq = 1
+
+[[printers_numbers]]
+pn = "1654"
+seq = 1
+
+[[sponsors]]
+member_id = "young"
+palegis_name = "YOUNG"
+role = "prime"
+seq = 0

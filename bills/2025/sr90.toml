@@ -1,0 +1,38 @@
+bill_id = "sr90"
+chamber = "senate"
+cosponsorship_memo_title = "Resolution Supporting Character and Merit-Based Initiatives"
+cosponsorship_memo_url = "https://www.palegis.us/senate/co-sponsorship/memo?memoID=46346&document=SR90"
+outcome = "pending"
+palegis_id = "20250SR0090"
+prime_sponsor = "mastriano"
+session_year = "2025"
+status = "Referred to RULES AND EXECUTIVE NOMINATIONS"
+title = "A Resolution encouraging initiatives that support individuals demonstrating character and merit."
+type = "Senate Resolution"
+url = "https://www.palegis.us/legislation/bills/2025/sr90"
+
+[[actions]]
+action = "Referred to"
+body = "RULES AND EXECUTIVE NOMINATIONS"
+chamber = "senate"
+date = "2025-04-28"
+full_action = "Referred to RULES AND EXECUTIVE NOMINATIONS, April 28, 2025"
+pn = "0670"
+seq = 1
+
+[[printers_numbers]]
+pdf_url = "https://www.palegis.us/legislation/bills/text/PDF/2025/0/SR0090/PN0670"
+pn = "0670"
+seq = 1
+
+[[sponsors]]
+member_id = "mastriano"
+palegis_name = "MASTRIANO"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "stefano"
+palegis_name = "STEFANO"
+role = "co"
+seq = 1

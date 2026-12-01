@@ -1,0 +1,136 @@
+bill_id = "sb781"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20170SB0781"
+prime_sponsor = "brooks"
+session_year = "2017"
+status = "Laid on the table (Pursuant to Senate Rule 9), Nov. 13, 2017 [Senate]"
+title = "An Act amending Title 75 (Vehicles) of the Pennsylvania Consolidated Statutes, in registration of vehicles, further providing for person with disability plate and placard."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2017/sb781"
+
+[[actions]]
+action = "Referred to"
+body = "TRANSPORTATION"
+chamber = "senate"
+date = "2017-06-19"
+full_action = "Referred to TRANSPORTATION, June 19, 2017 [Senate]"
+pn = "0977"
+seq = 1
+
+[[actions]]
+action = "Reported as amended"
+body = "TRANSPORTATION"
+chamber = "senate"
+date = "2017-06-30"
+full_action = "Reported as amended, June 30, 2017 [Senate]"
+pn = "1068"
+seq = 2
+
+[[actions]]
+action = "First consideration"
+chamber = "senate"
+date = "2017-06-30"
+full_action = "First consideration, June 30, 2017 [Senate]"
+pn = "1068"
+seq = 3
+
+[[actions]]
+action = "Second consideration"
+chamber = "senate"
+date = "2017-07-08"
+full_action = "Second consideration, July 8, 2017 [Senate]"
+pn = "1068"
+seq = 4
+
+[[actions]]
+action = "Re-referred to"
+body = "APPROPRIATIONS"
+chamber = "senate"
+date = "2017-07-08"
+full_action = "Re-referred to APPROPRIATIONS, July 8, 2017 [Senate]"
+pn = "1068"
+seq = 5
+
+[[actions]]
+action = "Re-reported as committed"
+body = "APPROPRIATIONS"
+chamber = "senate"
+date = "2017-07-08"
+full_action = "Re-reported as committed, July 8, 2017 [Senate]"
+pn = "1068"
+seq = 6
+
+[[actions]]
+action = "Laid on the table"
+chamber = "senate"
+date = "2017-09-20"
+full_action = "Laid on the table, Sept. 20, 2017 [Senate]"
+pn = "1068"
+seq = 7
+
+[[actions]]
+action = "Removed from table"
+chamber = "senate"
+date = "2017-09-20"
+full_action = "Removed from table, Sept. 20, 2017 [Senate]"
+pn = "1068"
+seq = 8
+
+[[actions]]
+action = "Laid on the table (Pursuant to Senate Rule 9)"
+chamber = "senate"
+date = "2017-11-13"
+full_action = "Laid on the table (Pursuant to Senate Rule 9), Nov. 13, 2017 [Senate]"
+pn = "1068"
+seq = 9
+
+[[printers_numbers]]
+pn = "1068"
+seq = 1
+
+[[printers_numbers]]
+pn = "0977"
+seq = 2
+
+[[sponsors]]
+member_id = "brooks"
+palegis_name = "BROOKS"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "hutchinson"
+palegis_name = "HUTCHINSON"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "greenleaf"
+palegis_name = "GREENLEAF"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "mcilhinney"
+palegis_name = "McILHINNEY"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "vulakovich"
+palegis_name = "VULAKOVICH"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "dinniman"
+palegis_name = "DINNIMAN"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "reschenthaler"
+palegis_name = "RESCHENTHALER"
+role = "co"
+seq = 6

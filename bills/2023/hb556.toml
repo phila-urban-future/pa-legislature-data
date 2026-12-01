@@ -1,0 +1,41 @@
+bill_id = "hb556"
+chamber = "house"
+outcome = "died"
+palegis_id = "20230HB0556"
+prime_sponsor = "zimmerman"
+session_year = "2023"
+status = "Referred to LABOR AND INDUSTRY, March 20, 2023 [House]"
+title = "An Act amending the act of April 9, 1929 (P.L.177, No.175), known as The Administrative Code of 1929, in administrative organization, further providing for work-hours and leaves."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2023/hb556"
+
+[[actions]]
+action = "Referred to"
+body = "LABOR AND INDUSTRY"
+chamber = "house"
+date = "2023-03-20"
+full_action = "Referred to LABOR AND INDUSTRY, March 20, 2023 [House]"
+pn = "0528"
+seq = 1
+
+[[printers_numbers]]
+pn = "0528"
+seq = 1
+
+[[sponsors]]
+member_id = "zimmerman"
+palegis_name = "ZIMMERMAN"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "rowe"
+palegis_name = "ROWE"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "leadbeter"
+palegis_name = "LEADBETER"
+role = "co"
+seq = 2

@@ -1,0 +1,35 @@
+bill_id = "hb2776"
+chamber = "house"
+outcome = "died"
+palegis_id = "20190HB2776"
+prime_sponsor = "kaufer"
+session_year = "2019"
+status = "Referred to HEALTH, Aug. 13, 2020 [House]"
+title = "An Act providing for requirements relating to administration of obstetrical ultrasound procedures."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2019/hb2776"
+
+[[actions]]
+action = "Referred to"
+body = "HEALTH"
+chamber = "house"
+date = "2020-08-13"
+full_action = "Referred to HEALTH, Aug. 13, 2020 [House]"
+pn = "4242"
+seq = 1
+
+[[printers_numbers]]
+pn = "4242"
+seq = 1
+
+[[sponsors]]
+member_id = "kaufer"
+palegis_name = "KAUFER"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "ryan"
+palegis_name = "RYAN"
+role = "co"
+seq = 1

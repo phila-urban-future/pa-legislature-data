@@ -1,0 +1,68 @@
+bill_id = "hr44"
+chamber = "house"
+outcome = "died"
+palegis_id = "20230HR0044"
+prime_sponsor = "twardzik"
+session_year = "2023"
+status = "Laid on the table (Pursuant to House Rule 71), Nov. 13, 2023 [House]"
+title = "A Resolution appointing and empowering the Judiciary Committee to conduct an investigation."
+type = "House Resolution"
+url = "https://www.palegis.us/legislation/bills/2023/hr44"
+
+[[actions]]
+action = "Referred to"
+body = "JUDICIARY"
+chamber = "house"
+date = "2023-03-23"
+full_action = "Referred to JUDICIARY, March 23, 2023 [House]"
+pn = "0633"
+seq = 1
+
+[[actions]]
+action = "Reported as amended"
+body = "JUDICIARY"
+chamber = "house"
+date = "2023-07-07"
+full_action = "Reported as amended, July 7, 2023 [House]"
+pn = "1831"
+seq = 2
+
+[[actions]]
+action = "Laid on the table (Pursuant to House Rule 71)"
+chamber = "house"
+date = "2023-11-13"
+full_action = "Laid on the table (Pursuant to House Rule 71), Nov. 13, 2023 [House]"
+pn = "1831"
+seq = 3
+
+[[printers_numbers]]
+pn = "1831"
+seq = 1
+
+[[printers_numbers]]
+pn = "0633"
+seq = 2
+
+[[sponsors]]
+member_id = "twardzik"
+palegis_name = "TWARDZIK"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "barton"
+palegis_name = "BARTON"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "stehr"
+palegis_name = "STEHR"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "watro"
+palegis_name = "WATRO"
+role = "co"
+seq = 3

@@ -1,0 +1,140 @@
+bill_id = "hb682"
+chamber = "house"
+outcome = "died"
+palegis_id = "20150HB0682"
+prime_sponsor = "murt"
+session_year = "2015"
+status = "Laid on the table, Dec. 9, 2015 [House]"
+title = "An Act amending the act of June 13, 2008 (P.L.182, No.27), known as the Clean Indoor Air Act, further providing for definitions; further prohibiting smoking in public places, for signage, for enforcement, for penalties and for administration; repealing provisions relating to preemption; providing for local ordinances; and making a related repeal of the Fire and Panic Act."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2015/hb682"
+
+[[actions]]
+action = "Referred to"
+body = "HEALTH"
+chamber = "house"
+date = "2015-03-04"
+full_action = "Referred to HEALTH, March 4, 2015 [House]"
+pn = "0823"
+seq = 1
+
+[[actions]]
+action = "Reported as amended"
+body = "HEALTH"
+chamber = "house"
+date = "2015-11-17"
+full_action = "Reported as amended, Nov. 17, 2015 [House]"
+pn = "2541"
+seq = 2
+
+[[actions]]
+action = "First consideration"
+chamber = "house"
+date = "2015-11-17"
+full_action = "First consideration, Nov. 17, 2015 [House]"
+pn = "2541"
+seq = 3
+
+[[actions]]
+action = "Laid on the table"
+chamber = "house"
+date = "2015-11-17"
+full_action = "Laid on the table, Nov. 17, 2015 [House]"
+pn = "2541"
+seq = 4
+
+[[actions]]
+action = "Removed from table"
+chamber = "house"
+date = "2015-12-09"
+full_action = "Removed from table, Dec. 9, 2015 [House]"
+pn = "2541"
+seq = 5
+
+[[actions]]
+action = "Laid on the table"
+chamber = "house"
+date = "2015-12-09"
+full_action = "Laid on the table, Dec. 9, 2015 [House]"
+pn = "2541"
+seq = 6
+
+[[printers_numbers]]
+pn = "2541"
+seq = 1
+
+[[printers_numbers]]
+pn = "0823"
+seq = 2
+
+[[sponsors]]
+member_id = "murt"
+palegis_name = "MURT"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "acosta"
+palegis_name = "ACOSTA"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "briggs"
+palegis_name = "BRIGGS"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "brown_h190"
+palegis_name = "V. BROWN"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "cohen"
+palegis_name = "COHEN"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "costa_h21"
+palegis_name = "D. COSTA"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "frankel"
+palegis_name = "FRANKEL"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "maher"
+palegis_name = "MAHER"
+role = "co"
+seq = 7
+
+[[sponsors]]
+member_id = "mccarter"
+palegis_name = "McCARTER"
+role = "co"
+seq = 8
+
+[[sponsors]]
+member_id = "kim_h103"
+palegis_name = "KIM"
+role = "co"
+seq = 9
+
+[[sponsors]]
+member_id = "delissio"
+palegis_name = "DeLISSIO"
+role = "co"
+seq = 10
+
+[[sponsors]]
+member_id = "parker_h115"
+palegis_name = "D. PARKER"
+role = "co"
+seq = 11

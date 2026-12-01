@@ -1,0 +1,44 @@
+bill_id = "sr37"
+chamber = "senate"
+cosponsorship_memo_title = '2025 "Sunshine Week" Resolution'
+cosponsorship_memo_url = "https://www.palegis.us/senate/co-sponsorship/memo?memoID=45682&document=SR37"
+outcome = "pending"
+palegis_id = "20250SR0037"
+prime_sponsor = "dush"
+session_year = "2025"
+status = "Referred to RULES AND EXECUTIVE NOMINATIONS"
+title = 'A Resolution designating the week of March 16 through 22, 2025, as "Sunshine Week" in Pennsylvania.'
+type = "Senate Resolution"
+url = "https://www.palegis.us/legislation/bills/2025/sr37"
+
+[[actions]]
+action = "Referred to"
+body = "RULES AND EXECUTIVE NOMINATIONS"
+chamber = "senate"
+date = "2025-03-10"
+full_action = "Referred to RULES AND EXECUTIVE NOMINATIONS, March 10, 2025"
+pn = "0358"
+seq = 1
+
+[[printers_numbers]]
+pdf_url = "https://www.palegis.us/legislation/bills/text/PDF/2025/0/SR0037/PN0358"
+pn = "0358"
+seq = 1
+
+[[sponsors]]
+member_id = "dush"
+palegis_name = "DUSH"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "stefano"
+palegis_name = "STEFANO"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "culver"
+palegis_name = "CULVER"
+role = "co"
+seq = 2

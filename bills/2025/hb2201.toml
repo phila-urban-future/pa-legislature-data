@@ -1,0 +1,56 @@
+bill_id = "hb2201"
+chamber = "house"
+cosponsorship_memo_title = "Establishing the Pennsylvania Physical Health Improvement Tax Credit (PA PHIT Credit)"
+cosponsorship_memo_url = "https://www.palegis.us/house/co-sponsorship/memo?memoID=47349&document=HB2201"
+outcome = "pending"
+palegis_id = "20250HB2201"
+prime_sponsor = "hogan"
+session_year = "2025"
+status = "Referred to FINANCE"
+title = "An Act amending the act of March 4, 1971 (P.L.6, No.2), known as the Tax Reform Code of 1971, in personal income tax, further providing for definitions and providing for physical health improvement tax credit."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2025/hb2201"
+
+[[actions]]
+action = "Referred to"
+body = "FINANCE"
+chamber = "house"
+date = "2026-02-09"
+full_action = "Referred to FINANCE, Feb. 9, 2026"
+pn = "2894"
+seq = 1
+
+[[printers_numbers]]
+pdf_url = "https://www.palegis.us/legislation/bills/text/PDF/2025/0/HB2201/PN2894"
+pn = "2894"
+seq = 1
+
+[[sponsors]]
+member_id = "hogan"
+palegis_name = "HOGAN"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "brown_marla"
+palegis_name = "M. BROWN"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "ciresi"
+palegis_name = "CIRESI"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "rowe"
+palegis_name = "ROWE"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "kutz"
+palegis_name = "KUTZ"
+role = "co"
+seq = 4

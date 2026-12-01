@@ -1,0 +1,41 @@
+bill_id = "sr276"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20150SR0276"
+prime_sponsor = "eichelberger"
+session_year = "2015"
+status = "Referred to STATE GOVERNMENT, Feb. 8, 2016 [Senate]"
+title = "A Concurrent Resolution petitioning the Congress of the United States to call a convention of states limited to proposing a regulation freedom amendment to the Constitution of the United States."
+type = "Senate Resolution"
+url = "https://www.palegis.us/legislation/bills/2015/sr276"
+
+[[actions]]
+action = "Referred to"
+body = "STATE GOVERNMENT"
+chamber = "senate"
+date = "2016-02-08"
+full_action = "Referred to STATE GOVERNMENT, Feb. 8, 2016 [Senate]"
+pn = "1549"
+seq = 1
+
+[[printers_numbers]]
+pn = "1549"
+seq = 1
+
+[[sponsors]]
+member_id = "eichelberger"
+palegis_name = "EICHELBERGER"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "ward_kim"
+palegis_name = "WARD"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "wagner"
+palegis_name = "WAGNER"
+role = "co"
+seq = 2

@@ -1,0 +1,29 @@
+bill_id = "hb2221"
+chamber = "house"
+outcome = "died"
+palegis_id = "20170HB2221"
+prime_sponsor = "causer"
+session_year = "2017"
+status = "Referred to TRANSPORTATION, April 4, 2018 [House]"
+title = "An Act designating a portion of Pennsylvania Route 44 in Potter County as the Highway to the Stars."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2017/hb2221"
+
+[[actions]]
+action = "Referred to"
+body = "TRANSPORTATION"
+chamber = "house"
+date = "2018-04-04"
+full_action = "Referred to TRANSPORTATION, April 4, 2018 [House]"
+pn = "3253"
+seq = 1
+
+[[printers_numbers]]
+pn = "3253"
+seq = 1
+
+[[sponsors]]
+member_id = "causer"
+palegis_name = "CAUSER"
+role = "prime"
+seq = 0

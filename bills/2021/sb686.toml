@@ -1,0 +1,83 @@
+bill_id = "sb686"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20210SB0686"
+prime_sponsor = "muth"
+session_year = "2021"
+status = "Referred to JUDICIARY, Aug. 11, 2021 [Senate]"
+title = "An Act amending Title 61 (Prisons and Parole) of the Pennsylvania Consolidated Statutes, providing for solitary confinement."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2021/sb686"
+
+[[actions]]
+action = "Referred to"
+body = "JUDICIARY"
+chamber = "senate"
+date = "2021-08-11"
+full_action = "Referred to JUDICIARY, Aug. 11, 2021 [Senate]"
+pn = "1018"
+seq = 1
+
+[[printers_numbers]]
+pn = "1018"
+seq = 1
+
+[[sponsors]]
+member_id = "muth"
+palegis_name = "MUTH"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "kane"
+palegis_name = "KANE"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "comitta"
+palegis_name = "COMITTA"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "fontana"
+palegis_name = "FONTANA"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "saval"
+palegis_name = "SAVAL"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "kearney"
+palegis_name = "KEARNEY"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "cappelletti"
+palegis_name = "CAPPELLETTI"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "brewster"
+palegis_name = "BREWSTER"
+role = "co"
+seq = 7
+
+[[sponsors]]
+member_id = "tartaglione"
+palegis_name = "TARTAGLIONE"
+role = "co"
+seq = 8
+
+[[sponsors]]
+member_id = "street"
+palegis_name = "STREET"
+role = "co"
+seq = 9

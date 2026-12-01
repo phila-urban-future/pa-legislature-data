@@ -1,0 +1,65 @@
+bill_id = "hb310"
+chamber = "house"
+outcome = "died"
+palegis_id = "20210HB0310"
+prime_sponsor = "deluca"
+session_year = "2021"
+status = "Referred to INSURANCE, Jan. 28, 2021 [House]"
+title = "An Act amending the act of May 17, 1921 (P.L.682, No.284), known as The Insurance Company Law of 1921, in automobile insurance issuance, renewal, cancellation and refusal, further providing for policy premium increases."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2021/hb310"
+
+[[actions]]
+action = "Referred to"
+body = "INSURANCE"
+chamber = "house"
+date = "2021-01-28"
+full_action = "Referred to INSURANCE, Jan. 28, 2021 [House]"
+pn = "0284"
+seq = 1
+
+[[printers_numbers]]
+pn = "0284"
+seq = 1
+
+[[sponsors]]
+member_id = "deluca"
+palegis_name = "DeLUCA"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "ciresi"
+palegis_name = "CIRESI"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "boback"
+palegis_name = "BOBACK"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "freeman"
+palegis_name = "FREEMAN"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "hill_evans"
+palegis_name = "HILL-EVANS"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "sanchez"
+palegis_name = "SANCHEZ"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "deasy"
+palegis_name = "DEASY"
+role = "co"
+seq = 6

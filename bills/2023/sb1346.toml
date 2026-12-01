@@ -1,0 +1,53 @@
+bill_id = "sb1346"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20230SB1346"
+prime_sponsor = "bartolotta"
+session_year = "2023"
+status = "Referred to ENVIRONMENTAL RESOURCES AND ENERGY, Nov. 7, 2024 [Senate]"
+title = "An Act amending Title 58 (Oil and Gas) of the Pennsylvania Consolidated Statutes, in unconventional gas well fee, further providing for distribution of fee."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2023/sb1346"
+
+[[actions]]
+action = "Referred to"
+body = "ENVIRONMENTAL RESOURCES AND ENERGY"
+chamber = "senate"
+date = "2024-11-07"
+full_action = "Referred to ENVIRONMENTAL RESOURCES AND ENERGY, Nov. 7, 2024 [Senate]"
+pn = "1980"
+seq = 1
+
+[[printers_numbers]]
+pn = "1980"
+seq = 1
+
+[[sponsors]]
+member_id = "bartolotta"
+palegis_name = "BARTOLOTTA"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "yaw"
+palegis_name = "YAW"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "langerholc"
+palegis_name = "LANGERHOLC"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "phillips_hill"
+palegis_name = "PHILLIPS-HILL"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "dush"
+palegis_name = "DUSH"
+role = "co"
+seq = 4

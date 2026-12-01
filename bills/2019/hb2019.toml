@@ -1,0 +1,29 @@
+bill_id = "hb2019"
+chamber = "house"
+outcome = "died"
+palegis_id = "20190HB2019"
+prime_sponsor = "saylor"
+session_year = "2019"
+status = "Referred to APPROPRIATIONS, Nov. 4, 2019 [House]"
+title = "An Act amending the act of April 9, 1929 (P.L.343, No.176), known as The Fiscal Code, in general budget implementation, further providing for Department of Human Services."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2019/hb2019"
+
+[[actions]]
+action = "Referred to"
+body = "APPROPRIATIONS"
+chamber = "house"
+date = "2019-11-04"
+full_action = "Referred to APPROPRIATIONS, Nov. 4, 2019 [House]"
+pn = "2835"
+seq = 1
+
+[[printers_numbers]]
+pn = "2835"
+seq = 1
+
+[[sponsors]]
+member_id = "saylor"
+palegis_name = "SAYLOR"
+role = "prime"
+seq = 0

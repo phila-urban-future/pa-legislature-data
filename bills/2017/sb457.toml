@@ -1,0 +1,47 @@
+bill_id = "sb457"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20170SB0457"
+prime_sponsor = "brewster"
+session_year = "2017"
+status = "Referred to LAW AND JUSTICE, March 3, 2017 [Senate]"
+title = "An Act amending Titles 53 (Municipalities Generally) and 75 (Vehicles) of the Pennsylvania Consolidated Statutes, in employees, providing for the Municipal Police Recruitment and Retention Program and establishing the Municipal Police Recruitment and Retention Program Fund; and, in penalties and disposition of fines, providing for law enforcement enhancement surcharge."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2017/sb457"
+
+[[actions]]
+action = "Referred to"
+body = "LAW AND JUSTICE"
+chamber = "senate"
+date = "2017-03-03"
+full_action = "Referred to LAW AND JUSTICE, March 3, 2017 [Senate]"
+pn = "0483"
+seq = 1
+
+[[printers_numbers]]
+pn = "0483"
+seq = 1
+
+[[sponsors]]
+member_id = "brewster"
+palegis_name = "BREWSTER"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "blake"
+palegis_name = "BLAKE"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "costa"
+palegis_name = "COSTA"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "haywood"
+palegis_name = "HAYWOOD"
+role = "co"
+seq = 3

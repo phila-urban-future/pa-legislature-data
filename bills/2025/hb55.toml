@@ -1,0 +1,62 @@
+bill_id = "hb55"
+chamber = "house"
+cosponsorship_memo_title = "Small Business Exemption Fee"
+cosponsorship_memo_url = "https://www.palegis.us/house/co-sponsorship/memo?memoID=43811&document=HB55"
+outcome = "pending"
+palegis_id = "20250HB0055"
+prime_sponsor = "brown_marla"
+session_year = "2025"
+status = "Referred to INTERGOVERNMENTAL AFFAIRS AND OPERATIONS"
+title = "An Act providing for small business fee exemption."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2025/hb55"
+
+[[actions]]
+action = "Referred to"
+body = "INTERGOVERNMENTAL AFFAIRS AND OPERATIONS"
+chamber = "house"
+date = "2025-01-14"
+full_action = "Referred to INTERGOVERNMENTAL AFFAIRS AND OPERATIONS, Jan. 14, 2025"
+pn = "0045"
+seq = 1
+
+[[printers_numbers]]
+pdf_url = "https://www.palegis.us/legislation/bills/text/PDF/2025/0/HB0055/PN0045"
+pn = "0045"
+seq = 1
+
+[[sponsors]]
+member_id = "brown_marla"
+palegis_name = "M. BROWN"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "venkat"
+palegis_name = "VENKAT"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "sanchez"
+palegis_name = "SANCHEZ"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "khan"
+palegis_name = "KHAN"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "inglis"
+palegis_name = "INGLIS"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "green"
+palegis_name = "GREEN"
+role = "co"
+seq = 5

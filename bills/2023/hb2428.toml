@@ -1,0 +1,76 @@
+bill_id = "hb2428"
+chamber = "house"
+outcome = "died"
+palegis_id = "20230HB2428"
+prime_sponsor = "neilson"
+session_year = "2023"
+status = "Laid on the table, Sept. 23, 2024 [House]"
+title = "An Act amending Title 75 (Vehicles) of the Pennsylvania Consolidated Statutes, in general provisions, further providing for definitions; in registration of vehicles, further providing for registration card to be signed and exhibited on demand; and, in licensing of drivers, further providing for issuance and content of driver's license and for carrying and exhibiting driver's license on demand."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2023/hb2428"
+
+[[actions]]
+action = "Referred to"
+body = "TRANSPORTATION"
+chamber = "house"
+date = "2024-06-20"
+full_action = "Referred to TRANSPORTATION, June 20, 2024 [House]"
+pn = "3342"
+seq = 1
+
+[[actions]]
+action = "Reported as amended"
+body = "TRANSPORTATION"
+chamber = "house"
+date = "2024-06-24"
+full_action = "Reported as amended, June 24, 2024 [House]"
+pn = "3365"
+seq = 2
+
+[[actions]]
+action = "First consideration"
+chamber = "house"
+date = "2024-06-24"
+full_action = "First consideration, June 24, 2024 [House]"
+pn = "3365"
+seq = 3
+
+[[actions]]
+action = "Re-committed to"
+body = "RULES"
+chamber = "house"
+date = "2024-06-24"
+full_action = "Re-committed to RULES, June 24, 2024 [House]"
+pn = "3365"
+seq = 4
+
+[[actions]]
+action = "Re-reported as committed"
+body = "RULES"
+chamber = "house"
+date = "2024-09-23"
+full_action = "Re-reported as committed, Sept. 23, 2024 [House]"
+pn = "3365"
+seq = 5
+
+[[actions]]
+action = "Laid on the table"
+chamber = "house"
+date = "2024-09-23"
+full_action = "Laid on the table, Sept. 23, 2024 [House]"
+pn = "3365"
+seq = 6
+
+[[printers_numbers]]
+pn = "3365"
+seq = 1
+
+[[printers_numbers]]
+pn = "3342"
+seq = 2
+
+[[sponsors]]
+member_id = "neilson"
+palegis_name = "NEILSON"
+role = "prime"
+seq = 0

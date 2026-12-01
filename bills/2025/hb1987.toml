@@ -1,0 +1,38 @@
+bill_id = "hb1987"
+chamber = "house"
+cosponsorship_memo_title = "Banning Native American Mascots in Schools"
+cosponsorship_memo_url = "https://www.palegis.us/house/co-sponsorship/memo?memoID=47531&document=HB1987"
+outcome = "pending"
+palegis_id = "20250HB1987"
+prime_sponsor = "rabb"
+session_year = "2025"
+status = "Referred to EDUCATION"
+title = "An Act amending the act of March 10, 1949 (P.L.30, No.14), known as the Public School Code of 1949, in preliminary provisions, providing for limitation on school mascots."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2025/hb1987"
+
+[[actions]]
+action = "Referred to"
+body = "EDUCATION"
+chamber = "house"
+date = "2025-10-23"
+full_action = "Referred to EDUCATION, Oct. 23, 2025"
+pn = "2506"
+seq = 1
+
+[[printers_numbers]]
+pdf_url = "https://www.palegis.us/legislation/bills/text/PDF/2025/0/HB1987/PN2506"
+pn = "2506"
+seq = 1
+
+[[sponsors]]
+member_id = "rabb"
+palegis_name = "RABB"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "rivera"
+palegis_name = "RIVERA"
+role = "co"
+seq = 1

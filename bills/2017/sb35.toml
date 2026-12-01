@@ -1,0 +1,77 @@
+bill_id = "sb35"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20170SB0035"
+prime_sponsor = "hutchinson"
+session_year = "2017"
+status = "Referred to EDUCATION, Jan. 12, 2017 [Senate]"
+title = "An Act amending the act of March 10, 1949 (P.L.30, No.14), known as the Public School Code of 1949, in safe schools, further providing for Office for Safe Schools; and, in terms and courses of study, further providing for fire and emergency evacuation drills."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2017/sb35"
+
+[[actions]]
+action = "Referred to"
+body = "EDUCATION"
+chamber = "senate"
+date = "2017-01-12"
+full_action = "Referred to EDUCATION, Jan. 12, 2017 [Senate]"
+pn = "0016"
+seq = 1
+
+[[printers_numbers]]
+pn = "0016"
+seq = 1
+
+[[sponsors]]
+member_id = "hutchinson"
+palegis_name = "HUTCHINSON"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "scarnati"
+palegis_name = "SCARNATI"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "fontana"
+palegis_name = "FONTANA"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "langerholc"
+palegis_name = "LANGERHOLC"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "vulakovich"
+palegis_name = "VULAKOVICH"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "yudichak"
+palegis_name = "YUDICHAK"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "browne"
+palegis_name = "BROWNE"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "mensch"
+palegis_name = "MENSCH"
+role = "co"
+seq = 7
+
+[[sponsors]]
+member_id = "regan"
+palegis_name = "REGAN"
+role = "co"
+seq = 8

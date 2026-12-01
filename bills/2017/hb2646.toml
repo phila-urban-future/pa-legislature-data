@@ -1,0 +1,47 @@
+bill_id = "hb2646"
+chamber = "house"
+outcome = "died"
+palegis_id = "20170HB2646"
+prime_sponsor = "conklin"
+session_year = "2017"
+status = "Referred to JUDICIARY, Sept. 17, 2018 [House]"
+title = "An Act amending Title 23 (Domestic Relations) of the Pennsylvania Consolidated Statutes, in child protective services, further providing for penalties."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2017/hb2646"
+
+[[actions]]
+action = "Referred to"
+body = "JUDICIARY"
+chamber = "house"
+date = "2018-09-17"
+full_action = "Referred to JUDICIARY, Sept. 17, 2018 [House]"
+pn = "4007"
+seq = 1
+
+[[printers_numbers]]
+pn = "4007"
+seq = 1
+
+[[sponsors]]
+member_id = "conklin"
+palegis_name = "CONKLIN"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "murt"
+palegis_name = "MURT"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "burns"
+palegis_name = "BURNS"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "harkins"
+palegis_name = "HARKINS"
+role = "co"
+seq = 3

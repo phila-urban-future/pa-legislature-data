@@ -1,0 +1,83 @@
+bill_id = "hb792"
+chamber = "house"
+outcome = "died"
+palegis_id = "20230HB0792"
+prime_sponsor = "rossi"
+session_year = "2023"
+status = "Referred to FINANCE, April 3, 2023 [House]"
+title = "An Act amending the act of April 9, 1929 (P.L.343, No.176), known as The Fiscal Code, in disposition of abandoned and unclaimed property, further providing for notice and publication of lists of property subject to custody and control of the Commonwealth under this article."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2023/hb792"
+
+[[actions]]
+action = "Referred to"
+body = "FINANCE"
+chamber = "house"
+date = "2023-04-03"
+full_action = "Referred to FINANCE, April 3, 2023 [House]"
+pn = "0752"
+seq = 1
+
+[[printers_numbers]]
+pn = "0752"
+seq = 1
+
+[[sponsors]]
+member_id = "rossi"
+palegis_name = "ROSSI"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "ciresi"
+palegis_name = "CIRESI"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "hill_evans"
+palegis_name = "HILL-EVANS"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "staats"
+palegis_name = "STAATS"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "kauffman"
+palegis_name = "KAUFFMAN"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "twardzik"
+palegis_name = "TWARDZIK"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "neilson"
+palegis_name = "NEILSON"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "burgos"
+palegis_name = "BURGOS"
+role = "co"
+seq = 7
+
+[[sponsors]]
+member_id = "rabb"
+palegis_name = "RABB"
+role = "co"
+seq = 8
+
+[[sponsors]]
+member_id = "leadbeter"
+palegis_name = "LEADBETER"
+role = "co"
+seq = 9

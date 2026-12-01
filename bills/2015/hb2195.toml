@@ -1,0 +1,65 @@
+bill_id = "hb2195"
+chamber = "house"
+outcome = "died"
+palegis_id = "20150HB2195"
+prime_sponsor = "murt"
+session_year = "2015"
+status = "Referred to INSURANCE, June 22, 2016 [House]"
+title = "An Act providing for enforceability of certain indemnity provisions in snow removal and ice control services contracts."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2015/hb2195"
+
+[[actions]]
+action = "Referred to"
+body = "INSURANCE"
+chamber = "house"
+date = "2016-06-22"
+full_action = "Referred to INSURANCE, June 22, 2016 [House]"
+pn = "3595"
+seq = 1
+
+[[printers_numbers]]
+pn = "3595"
+seq = 1
+
+[[sponsors]]
+member_id = "murt"
+palegis_name = "MURT"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "pickett"
+palegis_name = "PICKETT"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "driscoll"
+palegis_name = "DRISCOLL"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "o_neill"
+palegis_name = "O'NEILL"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "rozzi"
+palegis_name = "ROZZI"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "davis"
+palegis_name = "DAVIS"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "cutler"
+palegis_name = "CUTLER"
+role = "co"
+seq = 6

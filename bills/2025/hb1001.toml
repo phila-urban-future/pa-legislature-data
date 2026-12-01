@@ -1,0 +1,61 @@
+bill_id = "hb1001"
+chamber = "house"
+outcome = "pending"
+palegis_id = "20250HB1001"
+prime_sponsor = "solomon"
+session_year = "2025"
+status = "Laid on the table"
+title = "An Act amending the act of March 4, 1971 (P.L.6, No.2), known as the Tax Reform Code of 1971, in personal income tax, further providing for classes of income."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2025/hb1001"
+
+[[actions]]
+action = "Referred to"
+body = "VETERANS AFFAIRS AND EMERGENCY PREPAREDNESS"
+chamber = "house"
+date = "2025-03-24"
+full_action = "Referred to VETERANS AFFAIRS AND EMERGENCY PREPAREDNESS, March 24, 2025"
+pn = "1088"
+seq = 1
+
+[[actions]]
+action = "Reported as committed"
+body = "VETERANS AFFAIRS AND EMERGENCY PREPAREDNESS"
+chamber = "house"
+date = "2025-03-25"
+full_action = "Reported as committed, March 25, 2025"
+pn = "1088"
+seq = 2
+
+[[actions]]
+action = "First consideration"
+chamber = "house"
+date = "2025-03-25"
+full_action = "First consideration, March 25, 2025"
+pn = "1088"
+seq = 3
+
+[[actions]]
+action = "Laid on the table"
+chamber = "house"
+date = "2025-03-25"
+full_action = "Laid on the table, March 25, 2025"
+pn = "1088"
+seq = 4
+
+[[printers_numbers]]
+pdf_url = "https://www.palegis.us/legislation/bills/text/PDF/2025/0/HB1001/PN1088"
+pn = "1088"
+seq = 1
+
+[[sponsors]]
+member_id = "solomon"
+palegis_name = "SOLOMON"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "neilson"
+palegis_name = "NEILSON"
+role = "co"
+seq = 1

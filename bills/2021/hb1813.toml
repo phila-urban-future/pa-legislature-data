@@ -1,0 +1,229 @@
+bill_id = "hb1813"
+chamber = "house"
+outcome = "died"
+palegis_id = "20210HB1813"
+prime_sponsor = "mackenzie"
+session_year = "2021"
+status = "Re-referred to APPROPRIATIONS, Oct. 24, 2022 [Senate]"
+title = "An Act amending the act of March 10, 1949 (P.L.30, No.14), known as the Public School Code of 1949, in pupils and attendance, providing for military child advance enrollment."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2021/hb1813"
+
+[[actions]]
+action = "Referred to"
+body = "EDUCATION"
+chamber = "house"
+date = "2021-08-31"
+full_action = "Referred to EDUCATION, Aug. 31, 2021 [House]"
+pn = "2057"
+seq = 1
+
+[[actions]]
+action = "Reported as amended"
+body = "EDUCATION"
+chamber = "house"
+date = "2022-06-20"
+full_action = "Reported as amended, June 20, 2022 [House]"
+pn = "3269"
+seq = 2
+
+[[actions]]
+action = "First consideration"
+chamber = "house"
+date = "2022-06-20"
+full_action = "First consideration, June 20, 2022 [House]"
+pn = "3269"
+seq = 3
+
+[[actions]]
+action = "Re-committed to"
+body = "RULES"
+chamber = "house"
+date = "2022-06-20"
+full_action = "Re-committed to RULES, June 20, 2022 [House]"
+pn = "3269"
+seq = 4
+
+[[actions]]
+action = "Re-reported as committed"
+body = "RULES"
+chamber = "house"
+date = "2022-06-28"
+full_action = "Re-reported as committed, June 28, 2022 [House]"
+pn = "3269"
+seq = 5
+
+[[actions]]
+action = "Second consideration, with amendments"
+chamber = "house"
+date = "2022-06-28"
+full_action = "Second consideration, with amendments, June 28, 2022 [House]"
+pn = "3321"
+seq = 6
+
+[[actions]]
+action = "Re-committed to"
+body = "APPROPRIATIONS"
+chamber = "house"
+date = "2022-06-28"
+full_action = "Re-committed to APPROPRIATIONS, June 28, 2022 [House]"
+pn = "3321"
+seq = 7
+
+[[actions]]
+action = "Re-reported as committed"
+body = "APPROPRIATIONS"
+chamber = "house"
+date = "2022-06-29"
+full_action = "Re-reported as committed, June 29, 2022 [House]"
+pn = "3321"
+seq = 8
+
+[[actions]]
+action = "Third consideration and final passage"
+chamber = "house"
+date = "2022-06-29"
+full_action = "Third consideration and final passage, June 29, 2022 (200-0) [House]"
+pn = "3321"
+seq = 9
+tally = "200-0"
+
+[[actions]]
+action = "In the Senate"
+chamber = "senate"
+full_action = "In the Senate [Senate]"
+pn = "3321"
+seq = 10
+
+[[actions]]
+action = "Referred to"
+body = "EDUCATION"
+chamber = "senate"
+date = "2022-06-30"
+full_action = "Referred to EDUCATION, June 30, 2022 [Senate]"
+pn = "3321"
+seq = 11
+
+[[actions]]
+action = "Reported as committed"
+body = "EDUCATION"
+chamber = "senate"
+date = "2022-09-20"
+full_action = "Reported as committed, Sept. 20, 2022 [Senate]"
+pn = "3321"
+seq = 12
+
+[[actions]]
+action = "First consideration"
+chamber = "senate"
+date = "2022-09-20"
+full_action = "First consideration, Sept. 20, 2022 [Senate]"
+pn = "3321"
+seq = 13
+
+[[actions]]
+action = "Second consideration"
+chamber = "senate"
+date = "2022-10-24"
+full_action = "Second consideration, Oct. 24, 2022 [Senate]"
+pn = "3321"
+seq = 14
+
+[[actions]]
+action = "Re-referred to"
+body = "APPROPRIATIONS"
+chamber = "senate"
+date = "2022-10-24"
+full_action = "Re-referred to APPROPRIATIONS, Oct. 24, 2022 [Senate]"
+pn = "3321"
+seq = 15
+
+[[printers_numbers]]
+pn = "3321"
+seq = 1
+
+[[printers_numbers]]
+pn = "3269"
+seq = 2
+
+[[printers_numbers]]
+pn = "2057"
+seq = 3
+
+[[sponsors]]
+member_id = "mackenzie"
+palegis_name = "M. MACKENZIE"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "boback"
+palegis_name = "BOBACK"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "culver_schlegel"
+palegis_name = "SCHLEGEL CULVER"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "delrosso"
+palegis_name = "LEWIS DELROSSO"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "james"
+palegis_name = "JAMES"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "mackenzie_h134"
+palegis_name = "R. MACKENZIE"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "mizgorski"
+palegis_name = "MIZGORSKI"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "rowe"
+palegis_name = "ROWE"
+role = "co"
+seq = 7
+
+[[sponsors]]
+member_id = "ryan"
+palegis_name = "RYAN"
+role = "co"
+seq = 8
+
+[[sponsors]]
+member_id = "nelson_napoleon"
+palegis_name = "N. NELSON"
+role = "co"
+seq = 9
+
+[[sponsors]]
+member_id = "innamorato"
+palegis_name = "INNAMORATO"
+role = "co"
+seq = 10
+
+[[sponsors]]
+member_id = "ciresi"
+palegis_name = "CIRESI"
+role = "co"
+seq = 11
+
+[[sponsors]]
+member_id = "webster"
+palegis_name = "WEBSTER"
+role = "co"
+seq = 12

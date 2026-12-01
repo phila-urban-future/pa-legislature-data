@@ -1,0 +1,37 @@
+bill_id = "hr908"
+chamber = "house"
+outcome = "passed"
+palegis_id = "20190HR0908"
+prime_sponsor = "cutler"
+session_year = "2019"
+status = "(Remarks see House Journal Page 876-877), June 9, 2020 [House]"
+title = "A Resolution adopting temporary Rules of the House of Representatives relating to roll call votes, to voting meetings of committees, to consideration of bills, to third consideration and final passage bills, to conference committee reports and to members' and employees' expenses; and repealing the temporary Rule adopted March 16, 2020."
+type = "House Resolution"
+url = "https://www.palegis.us/legislation/bills/2019/hr908"
+
+[[actions]]
+action = "Introduced and adopted"
+chamber = "house"
+date = "2020-06-09"
+full_action = "Introduced and adopted, June 9, 2020 (109-93) [House]"
+pn = "3916"
+seq = 1
+tally = "109-93"
+
+[[actions]]
+action = "(Remarks see House Journal Page"
+chamber = "house"
+date = "2020-06-09"
+full_action = "(Remarks see House Journal Page 876-877), June 9, 2020 [House]"
+pn = "3916"
+seq = 2
+
+[[printers_numbers]]
+pn = "3916"
+seq = 1
+
+[[sponsors]]
+member_id = "cutler"
+palegis_name = "CUTLER"
+role = "prime"
+seq = 0

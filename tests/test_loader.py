@@ -34,7 +34,7 @@ class Scope(unittest.TestCase):
         self.assertNotIn("bills", L.NEVER_DELETE)
 
     def test_only_this_repositorys_sheets_are_loaded(self):
-        self.assertEqual(L.SHEETS, ["members", "bills", "districts"])
+        self.assertEqual(L.SHEETS, ["members", "bills", "districts", "committees"])
 
 
 if __name__ == "__main__":

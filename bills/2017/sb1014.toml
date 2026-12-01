@@ -1,0 +1,35 @@
+bill_id = "sb1014"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20170SB1014"
+prime_sponsor = "haywood"
+session_year = "2017"
+status = "Referred to BANKING AND INSURANCE, Feb. 9, 2018 [Senate]"
+title = "An Act providing for a Statewide comprehensive health care system; establishing the Pennsylvania Health Care Plan and providing for eligibility, services, coverages, subrogation, participating and nonparticipating providers, cost containment, quality assurance and for transitional support and training; establishing the Pennsylvania Health Care Board, the Pennsylvania Health Care Agency, the Office of Health Care Ombudsman and the Pennsylvania Health Care Trust Fund; and imposing a payroll tax and an additional personal income tax."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2017/sb1014"
+
+[[actions]]
+action = "Referred to"
+body = "BANKING AND INSURANCE"
+chamber = "senate"
+date = "2018-02-09"
+full_action = "Referred to BANKING AND INSURANCE, Feb. 9, 2018 [Senate]"
+pn = "1470"
+seq = 1
+
+[[printers_numbers]]
+pn = "1470"
+seq = 1
+
+[[sponsors]]
+member_id = "haywood"
+palegis_name = "HAYWOOD"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "leach"
+palegis_name = "LEACH"
+role = "co"
+seq = 1

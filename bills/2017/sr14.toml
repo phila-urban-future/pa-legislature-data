@@ -1,0 +1,29 @@
+bill_id = "sr14"
+chamber = "senate"
+outcome = "passed"
+palegis_id = "20170SR0014"
+prime_sponsor = "tomlinson_s6"
+session_year = "2017"
+status = "Introduced and adopted, Jan. 30, 2017 (48-0) [Senate]"
+title = 'A Resolution designating the week of January 29 through February 4, 2017, as "Physician Anesthesiologist Week" in Pennsylvania.'
+type = "Senate Resolution"
+url = "https://www.palegis.us/legislation/bills/2017/sr14"
+
+[[actions]]
+action = "Introduced and adopted"
+chamber = "senate"
+date = "2017-01-30"
+full_action = "Introduced and adopted, Jan. 30, 2017 (48-0) [Senate]"
+pn = "0248"
+seq = 1
+tally = "48-0"
+
+[[printers_numbers]]
+pn = "0248"
+seq = 1
+
+[[sponsors]]
+member_id = "tomlinson_s6"
+palegis_name = "TOMLINSON"
+role = "prime"
+seq = 0

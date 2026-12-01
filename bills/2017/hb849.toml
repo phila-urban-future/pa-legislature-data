@@ -1,0 +1,47 @@
+bill_id = "hb849"
+chamber = "house"
+outcome = "died"
+palegis_id = "20170HB0849"
+prime_sponsor = "murt"
+session_year = "2017"
+status = "Referred to PROFESSIONAL LICENSURE, March 13, 2017 [House]"
+title = "An Act amending Title 5 (Athletics and Sports) of the Pennsylvania Consolidated Statutes, in regulation of professional wrestling contests and exhibitions, further providing for physician to be in attendance."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2017/hb849"
+
+[[actions]]
+action = "Referred to"
+body = "PROFESSIONAL LICENSURE"
+chamber = "house"
+date = "2017-03-13"
+full_action = "Referred to PROFESSIONAL LICENSURE, March 13, 2017 [House]"
+pn = "0931"
+seq = 1
+
+[[printers_numbers]]
+pn = "0931"
+seq = 1
+
+[[sponsors]]
+member_id = "murt"
+palegis_name = "MURT"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "brown_h190"
+palegis_name = "V. BROWN"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "costa_h21"
+palegis_name = "D. COSTA"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "quigley"
+palegis_name = "QUIGLEY"
+role = "co"
+seq = 3

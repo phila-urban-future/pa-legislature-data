@@ -1,0 +1,16 @@
+{
+  "name": "pa-legislature-data-site",
+  "private": true,
+  "type": "module",
+  "version": "0.0.1",
+  "scripts": {
+    "dev": "astro dev",
+    "build": "astro build",
+    "preview": "astro preview"
+  },
+  "dependencies": {
+    "astro": "5.16.0",
+    "maplibre-gl": "5.6.0",
+    "smol-toml": "1.4.2"
+  }
+}

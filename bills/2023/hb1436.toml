@@ -1,0 +1,96 @@
+bill_id = "hb1436"
+chamber = "house"
+outcome = "died"
+palegis_id = "20230HB1436"
+prime_sponsor = "kutz"
+session_year = "2023"
+status = "Laid on the table, Oct. 7, 2024 [House]"
+title = "An Act amending Title 75 (Vehicles) of the Pennsylvania Consolidated Statutes, in inspection of vehicles, further providing for inspection by police or Commonwealth personnel."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2023/hb1436"
+
+[[actions]]
+action = "Referred to"
+body = "TRANSPORTATION"
+chamber = "house"
+date = "2023-06-20"
+full_action = "Referred to TRANSPORTATION, June 20, 2023 [House]"
+pn = "1621"
+seq = 1
+
+[[actions]]
+action = "Reported as committed"
+body = "TRANSPORTATION"
+chamber = "house"
+date = "2024-10-07"
+full_action = "Reported as committed, Oct. 7, 2024 [House]"
+pn = "1621"
+seq = 2
+
+[[actions]]
+action = "First consideration"
+chamber = "house"
+date = "2024-10-07"
+full_action = "First consideration, Oct. 7, 2024 [House]"
+pn = "1621"
+seq = 3
+
+[[actions]]
+action = "Laid on the table"
+chamber = "house"
+date = "2024-10-07"
+full_action = "Laid on the table, Oct. 7, 2024 [House]"
+pn = "1621"
+seq = 4
+
+[[printers_numbers]]
+pn = "1621"
+seq = 1
+
+[[sponsors]]
+member_id = "kutz"
+palegis_name = "KUTZ"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "burgos"
+palegis_name = "BURGOS"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "gaydos"
+palegis_name = "GAYDOS"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "james"
+palegis_name = "JAMES"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "khan"
+palegis_name = "KHAN"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "metzgar"
+palegis_name = "METZGAR"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "pickett"
+palegis_name = "PICKETT"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "rowe"
+palegis_name = "ROWE"
+role = "co"
+seq = 7

@@ -1,0 +1,47 @@
+bill_id = "sb246"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20210SB0246"
+prime_sponsor = "phillips_hill"
+session_year = "2021"
+status = "Referred to STATE GOVERNMENT, Feb. 18, 2021 [Senate]"
+title = "A Joint Resolution proposing an amendment to the Constitution of the Commonwealth of Pennsylvania, providing for proposal of amendments by constitutional conventions."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2021/sb246"
+
+[[actions]]
+action = "Referred to"
+body = "STATE GOVERNMENT"
+chamber = "senate"
+date = "2021-02-18"
+full_action = "Referred to STATE GOVERNMENT, Feb. 18, 2021 [Senate]"
+pn = "0214"
+seq = 1
+
+[[printers_numbers]]
+pn = "0214"
+seq = 1
+
+[[sponsors]]
+member_id = "phillips_hill"
+palegis_name = "PHILLIPS-HILL"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "disanto"
+palegis_name = "DiSANTO"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "regan"
+palegis_name = "REGAN"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "mastriano"
+palegis_name = "MASTRIANO"
+role = "co"
+seq = 3

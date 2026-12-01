@@ -1,0 +1,29 @@
+bill_id = "hb2707"
+chamber = "house"
+outcome = "died"
+palegis_id = "20210HB2707"
+prime_sponsor = "oberlander"
+session_year = "2021"
+status = "Referred to FINANCE, June 24, 2022 [House]"
+title = "An Act amending the act of March 4, 1971 (P.L.6, No.2), known as the Tax Reform Code of 1971, in Computer Data Center Equipment Incentive Program, further providing for definitions, for sales and use tax exemption, for eligibility requirements and for revocation of certification."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2021/hb2707"
+
+[[actions]]
+action = "Referred to"
+body = "FINANCE"
+chamber = "house"
+date = "2022-06-24"
+full_action = "Referred to FINANCE, June 24, 2022 [House]"
+pn = "3306"
+seq = 1
+
+[[printers_numbers]]
+pn = "3306"
+seq = 1
+
+[[sponsors]]
+member_id = "oberlander"
+palegis_name = "OBERLANDER"
+role = "prime"
+seq = 0

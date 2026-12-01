@@ -1,0 +1,47 @@
+bill_id = "sb1333"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20150SB1333"
+prime_sponsor = "dinniman"
+session_year = "2015"
+status = "Referred to CONSUMER PROTECTION AND PROFESSIONAL LICENSURE, June 28, 2016 [Senate]"
+title = "An Act amending the act of July 20, 1974 (P.L.564, No.193), known as the Peer Review Protection Act, further providing for definitions."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2015/sb1333"
+
+[[actions]]
+action = "Referred to"
+body = "CONSUMER PROTECTION AND PROFESSIONAL LICENSURE"
+chamber = "senate"
+date = "2016-06-28"
+full_action = "Referred to CONSUMER PROTECTION AND PROFESSIONAL LICENSURE, June 28, 2016 [Senate]"
+pn = "1991"
+seq = 1
+
+[[printers_numbers]]
+pn = "1991"
+seq = 1
+
+[[sponsors]]
+member_id = "dinniman"
+palegis_name = "DINNIMAN"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "bartolotta"
+palegis_name = "BARTOLOTTA"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "vulakovich"
+palegis_name = "VULAKOVICH"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "schwank"
+palegis_name = "SCHWANK"
+role = "co"
+seq = 3

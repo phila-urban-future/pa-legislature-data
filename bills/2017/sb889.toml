@@ -1,0 +1,59 @@
+bill_id = "sb889"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20170SB0889"
+prime_sponsor = "dinniman"
+session_year = "2017"
+status = "Referred to LABOR AND INDUSTRY, Sept. 26, 2017 [Senate]"
+title = "An Act amending the act of June 28, 1935 (P.L.477, No.193), referred to as the Enforcement Officer Disability Benefits Law, further providing for disability benefits."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2017/sb889"
+
+[[actions]]
+action = "Referred to"
+body = "LABOR AND INDUSTRY"
+chamber = "senate"
+date = "2017-09-26"
+full_action = "Referred to LABOR AND INDUSTRY, Sept. 26, 2017 [Senate]"
+pn = "1202"
+seq = 1
+
+[[printers_numbers]]
+pn = "1202"
+seq = 1
+
+[[sponsors]]
+member_id = "dinniman"
+palegis_name = "DINNIMAN"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "rafferty"
+palegis_name = "RAFFERTY"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "costa"
+palegis_name = "COSTA"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "tartaglione"
+palegis_name = "TARTAGLIONE"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "ward_kim"
+palegis_name = "WARD"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "stefano"
+palegis_name = "STEFANO"
+role = "co"
+seq = 5

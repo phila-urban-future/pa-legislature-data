@@ -1,7 +1,31 @@
 full_name = "Mary Jo Daley"
 member_id = "daley"
 palegis_bio_id = "1622"
-palegis_names = ["DALEY", "Mary Jo Daley"]
+palegis_names = ["DALEY", "Mary Jo Daley", "M. DALEY"]
+
+[[terms]]
+chamber = "house"
+district = "148"
+party = "D"
+session_year = "2015"
+
+[[terms]]
+chamber = "house"
+district = "148"
+party = "D"
+session_year = "2017"
+
+[[terms]]
+chamber = "house"
+district = "148"
+party = "D"
+session_year = "2019"
+
+[[terms]]
+chamber = "house"
+district = "148"
+party = "D"
+session_year = "2021"
 
 [[terms]]
 chamber = "house"

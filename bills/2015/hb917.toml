@@ -1,0 +1,41 @@
+actions = []
+bill_id = "hb917"
+chamber = "house"
+outcome = "died"
+palegis_id = "20150HB0917"
+prime_sponsor = "harper"
+printers_numbers = []
+session_year = "2015"
+title = "An Act amending Title 42 (Judiciary and Judicial Procedure) of the Pennsylvania Consolidated Statutes, in budget and finance, further providing for the Criminal Justice Enhancement Account."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2015/hb917"
+
+[[sponsors]]
+member_id = "harper"
+palegis_name = "HARPER"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "gingrich"
+palegis_name = "GINGRICH"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "ross"
+palegis_name = "ROSS"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "freeman"
+palegis_name = "FREEMAN"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "daley"
+palegis_name = "M. DALEY"
+role = "co"
+seq = 4

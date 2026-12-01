@@ -1,0 +1,77 @@
+bill_id = "hb799"
+chamber = "house"
+outcome = "died"
+palegis_id = "20210HB0799"
+prime_sponsor = "mercuri"
+session_year = "2021"
+status = "Referred to APPROPRIATIONS, April 12, 2021 [House]"
+title = "An Act amending the act of April 9, 1929 (P.L.343, No.176), known as The Fiscal Code, in special funds, further providing for funding relating to Budget Stabilization Reserve Fund."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2021/hb799"
+
+[[actions]]
+action = "Referred to"
+body = "APPROPRIATIONS"
+chamber = "house"
+date = "2021-04-12"
+full_action = "Referred to APPROPRIATIONS, April 12, 2021 [House]"
+pn = "1211"
+seq = 1
+
+[[printers_numbers]]
+pn = "1211"
+seq = 1
+
+[[sponsors]]
+member_id = "mercuri"
+palegis_name = "MERCURI"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "gleim"
+palegis_name = "GLEIM"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "hershey"
+palegis_name = "HERSHEY"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "jones_mike"
+palegis_name = "JONES"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "kauffman"
+palegis_name = "KAUFFMAN"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "peifer"
+palegis_name = "PEIFER"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "rowe"
+palegis_name = "ROWE"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "ryan"
+palegis_name = "RYAN"
+role = "co"
+seq = 7
+
+[[sponsors]]
+member_id = "saylor"
+palegis_name = "SAYLOR"
+role = "co"
+seq = 8

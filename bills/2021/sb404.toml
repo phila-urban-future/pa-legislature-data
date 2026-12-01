@@ -1,0 +1,53 @@
+bill_id = "sb404"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20210SB0404"
+prime_sponsor = "boscola"
+session_year = "2021"
+status = "Referred to STATE GOVERNMENT, March 11, 2021 [Senate]"
+title = "An Act amending the act of June 3, 1937 (P.L.1333, No.320), known as the Pennsylvania Election Code, in preliminary provisions, providing for voter's bill of rights; and, in election districts and polling places, further providing for public buildings to be used where possible and portable polling places."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2021/sb404"
+
+[[actions]]
+action = "Referred to"
+body = "STATE GOVERNMENT"
+chamber = "senate"
+date = "2021-03-11"
+full_action = "Referred to STATE GOVERNMENT, March 11, 2021 [Senate]"
+pn = "0395"
+seq = 1
+
+[[printers_numbers]]
+pn = "0395"
+seq = 1
+
+[[sponsors]]
+member_id = "boscola"
+palegis_name = "BOSCOLA"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "costa"
+palegis_name = "COSTA"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "fontana"
+palegis_name = "FONTANA"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "cappelletti"
+palegis_name = "CAPPELLETTI"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "haywood"
+palegis_name = "HAYWOOD"
+role = "co"
+seq = 4

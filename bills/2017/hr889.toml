@@ -1,0 +1,23 @@
+actions = []
+bill_id = "hr889"
+chamber = "house"
+outcome = "died"
+palegis_id = "20170HR0889"
+prime_sponsor = "vazquez"
+printers_numbers = []
+session_year = "2017"
+title = "A Resolution urging the President and the Congress of the United States to make emergency financial resources available to assist Puerto Rico and its residents in recovering from Hurricane Maria."
+type = "House Resolution"
+url = "https://www.palegis.us/legislation/bills/2017/hr889"
+
+[[sponsors]]
+member_id = "vazquez"
+palegis_name = "VAZQUEZ"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "roebuck"
+palegis_name = "ROEBUCK"
+role = "co"
+seq = 1

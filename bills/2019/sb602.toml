@@ -1,0 +1,35 @@
+bill_id = "sb602"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20190SB0602"
+prime_sponsor = "williams_anthony"
+session_year = "2019"
+status = "Referred to STATE GOVERNMENT, April 30, 2019 [Senate]"
+title = "An Act amending the act of June 3, 1937 (P.L.1333, No.320), known as the Pennsylvania Election Code, in ballots, further providing for form of ballots, printing ballots, stubs and numbers; in voting machines, further providing for form of ballot labels on voting machines; and, in electronic voting systems, further providing for forms."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2019/sb602"
+
+[[actions]]
+action = "Referred to"
+body = "STATE GOVERNMENT"
+chamber = "senate"
+date = "2019-04-30"
+full_action = "Referred to STATE GOVERNMENT, April 30, 2019 [Senate]"
+pn = "0671"
+seq = 1
+
+[[printers_numbers]]
+pn = "0671"
+seq = 1
+
+[[sponsors]]
+member_id = "williams_anthony"
+palegis_name = "A. WILLIAMS"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "leach"
+palegis_name = "LEACH"
+role = "co"
+seq = 1

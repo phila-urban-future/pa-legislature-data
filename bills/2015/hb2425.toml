@@ -1,0 +1,29 @@
+bill_id = "hb2425"
+chamber = "house"
+outcome = "died"
+palegis_id = "20150HB2425"
+prime_sponsor = "kinsey"
+session_year = "2015"
+status = "Referred to JUDICIARY, Oct. 24, 2016 [House]"
+title = "An Act amending Title 44 (Law and Justice) of the Pennsylvania Consolidated Statutes, providing for recordings by body-worn cameras."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2015/hb2425"
+
+[[actions]]
+action = "Referred to"
+body = "JUDICIARY"
+chamber = "house"
+date = "2016-10-24"
+full_action = "Referred to JUDICIARY, Oct. 24, 2016 [House]"
+pn = "4102"
+seq = 1
+
+[[printers_numbers]]
+pn = "4102"
+seq = 1
+
+[[sponsors]]
+member_id = "kinsey"
+palegis_name = "KINSEY"
+role = "prime"
+seq = 0

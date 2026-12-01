@@ -1,0 +1,77 @@
+bill_id = "sb1104"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20190SB1104"
+prime_sponsor = "brewster"
+session_year = "2019"
+status = "Referred to FINANCE, April 3, 2020 [Senate]"
+title = "An Act amending the act of April 9, 1929 (P.L.343, No.176), known as The Fiscal Code, in emergency finance and tax provisions, providing for exemption from taxation."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2019/sb1104"
+
+[[actions]]
+action = "Referred to"
+body = "FINANCE"
+chamber = "senate"
+date = "2020-04-03"
+full_action = "Referred to FINANCE, April 3, 2020 [Senate]"
+pn = "1617"
+seq = 1
+
+[[printers_numbers]]
+pn = "1617"
+seq = 1
+
+[[sponsors]]
+member_id = "brewster"
+palegis_name = "BREWSTER"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "williams_anthony"
+palegis_name = "A. WILLIAMS"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "blake"
+palegis_name = "BLAKE"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "iovino"
+palegis_name = "IOVINO"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "farnese"
+palegis_name = "FARNESE"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "fontana"
+palegis_name = "FONTANA"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "hughes"
+palegis_name = "HUGHES"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "stefano"
+palegis_name = "STEFANO"
+role = "co"
+seq = 7
+
+[[sponsors]]
+member_id = "costa"
+palegis_name = "COSTA"
+role = "co"
+seq = 8

@@ -1,0 +1,101 @@
+bill_id = "hb73"
+chamber = "house"
+outcome = "died"
+palegis_id = "20170HB0073"
+prime_sponsor = "godshall"
+session_year = "2017"
+status = "Re-referred to TOURISM AND RECREATIONAL DEVELOPMENT, Feb. 6, 2017 [House]"
+title = "An Act amending the act of March 10, 1949 (P.L.30, No.14), known as the Public School Code of 1949, in terms and courses of study, further providing for dates and times of school terms, sessions and commencement."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2017/hb73"
+
+[[actions]]
+action = "Referred to"
+body = "EDUCATION"
+chamber = "house"
+date = "2017-01-23"
+full_action = "Referred to EDUCATION, Jan. 23, 2017 [House]"
+pn = "0068"
+seq = 1
+
+[[actions]]
+action = "Reported with request to re-refer to"
+body = "TOURISM AND RECREATIONAL DEVELOPMENT"
+chamber = "house"
+date = "2017-02-06"
+full_action = "Reported with request to re-refer to TOURISM AND RECREATIONAL DEVELOPMENT, Feb. 6, 2017 [House]"
+pn = "0068"
+seq = 2
+
+[[actions]]
+action = "Re-referred to"
+body = "TOURISM AND RECREATIONAL DEVELOPMENT"
+chamber = "house"
+date = "2017-02-06"
+full_action = "Re-referred to TOURISM AND RECREATIONAL DEVELOPMENT, Feb. 6, 2017 [House]"
+pn = "0068"
+seq = 3
+
+[[printers_numbers]]
+pn = "0068"
+seq = 1
+
+[[sponsors]]
+member_id = "godshall"
+palegis_name = "GODSHALL"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "costa_h21"
+palegis_name = "D. COSTA"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "diamond"
+palegis_name = "DIAMOND"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "marshall"
+palegis_name = "MARSHALL"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "moul"
+palegis_name = "MOUL"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "o_brien"
+palegis_name = "O'BRIEN"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "peifer"
+palegis_name = "PEIFER"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "rothman_h87"
+palegis_name = "ROTHMAN"
+role = "co"
+seq = 7
+
+[[sponsors]]
+member_id = "watson"
+palegis_name = "WATSON"
+role = "co"
+seq = 8
+
+[[sponsors]]
+member_id = "deluca"
+palegis_name = "DeLUCA"
+role = "co"
+seq = 9

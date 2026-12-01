@@ -1,0 +1,36 @@
+bill_id = "sr435"
+chamber = "senate"
+outcome = "passed"
+palegis_id = "20170SR0435"
+prime_sponsor = "costa"
+session_year = "2017"
+status = "(Remarks see Senate Journal Page 855), Sept. 25, 2018 [Senate]"
+title = 'A Resolution designating the week of October 21 through 27, 2018, as "Pro Bono Week" in Pennsylvania.'
+type = "Senate Resolution"
+url = "https://www.palegis.us/legislation/bills/2017/sr435"
+
+[[actions]]
+action = "Introduced and adopted"
+chamber = "senate"
+date = "2018-09-25"
+full_action = "Introduced and adopted, Sept. 25, 2018 [Senate]"
+pn = "2034"
+seq = 1
+
+[[actions]]
+action = "(Remarks see Senate Journal Page"
+chamber = "senate"
+date = "2018-09-25"
+full_action = "(Remarks see Senate Journal Page 855), Sept. 25, 2018 [Senate]"
+pn = "2034"
+seq = 2
+
+[[printers_numbers]]
+pn = "2034"
+seq = 1
+
+[[sponsors]]
+member_id = "costa"
+palegis_name = "COSTA"
+role = "prime"
+seq = 0

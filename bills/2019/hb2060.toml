@@ -1,0 +1,77 @@
+bill_id = "hb2060"
+chamber = "house"
+outcome = "died"
+palegis_id = "20190HB2060"
+prime_sponsor = "mizgorski"
+session_year = "2019"
+status = "Referred to TRANSPORTATION, Feb. 24, 2020 [House]"
+title = "An Act amending Titles 74 (Transportation) and 75 (Vehicles) of the Pennsylvania Consolidated Statutes, in sustainable mobility options, further providing for Public Transportation Trust Fund; and, in Pennsylvania Turnpike, further providing for definitions."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2019/hb2060"
+
+[[actions]]
+action = "Referred to"
+body = "TRANSPORTATION"
+chamber = "house"
+date = "2020-02-24"
+full_action = "Referred to TRANSPORTATION, Feb. 24, 2020 [House]"
+pn = "3336"
+seq = 1
+
+[[printers_numbers]]
+pn = "3336"
+seq = 1
+
+[[sponsors]]
+member_id = "mizgorski"
+palegis_name = "MIZGORSKI"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "delozier"
+palegis_name = "DELOZIER"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "dunbar"
+palegis_name = "DUNBAR"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "culver_schlegel"
+palegis_name = "SCHLEGEL CULVER"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "barrar"
+palegis_name = "BARRAR"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "hennessey"
+palegis_name = "HENNESSEY"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "turzai"
+palegis_name = "TURZAI"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "zimmerman"
+palegis_name = "ZIMMERMAN"
+role = "co"
+seq = 7
+
+[[sponsors]]
+member_id = "topper"
+palegis_name = "TOPPER"
+role = "co"
+seq = 8

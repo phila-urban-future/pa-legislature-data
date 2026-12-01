@@ -1,0 +1,106 @@
+bill_id = "hb1-ss1"
+chamber = "house"
+outcome = "died"
+palegis_id = "20231HB0001"
+prime_sponsor = "gregory"
+session_year = "2023"
+special_session = 1
+status = "(Remarks see House Journal Page 52-58), Feb. 24, 2023 [House]"
+title = "A Joint Resolution proposing an amendment to the Constitution of the Commonwealth of Pennsylvania, further providing for courts to be open and suits against the Commonwealth."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2023/hb1-ss1"
+
+[[actions]]
+action = "Referred to"
+body = "THE COMMITTEE TO PROVIDE JUSTICE TO OTHERWISE BARRED VICTIMS OF CHILDHOOD SEXUAL ABUSE"
+chamber = "house"
+date = "2023-02-21"
+full_action = "Referred to THE COMMITTEE TO PROVIDE JUSTICE TO OTHERWISE BARRED VICTIMS OF CHILDHOOD SEXUAL ABUSE, Feb. 21, 2023 [House]"
+pn = "0006"
+seq = 1
+
+[[actions]]
+action = "Reported as committed"
+body = "THE COMMITTEE TO PROVIDE JUSTICE TO OTHERWISE BARRED VICTIMS OF CHILDHOOD SEXUAL ABUSE"
+chamber = "house"
+date = "2023-02-21"
+full_action = "Reported as committed, Feb. 21, 2023 [House]"
+pn = "0006"
+seq = 2
+
+[[actions]]
+action = "First consideration"
+chamber = "house"
+date = "2023-02-21"
+full_action = "First consideration, Feb. 21, 2023 [House]"
+pn = "0006"
+seq = 3
+
+[[actions]]
+action = "Laid on the table"
+chamber = "house"
+date = "2023-02-21"
+full_action = "Laid on the table, Feb. 21, 2023 [House]"
+pn = "0006"
+seq = 4
+
+[[actions]]
+action = "Second consideration"
+chamber = "house"
+date = "2023-02-23"
+full_action = "Second consideration, Feb. 23, 2023 [House]"
+pn = "0006"
+seq = 5
+
+[[actions]]
+action = "(Remarks see House Journal Page"
+chamber = "house"
+date = "2023-02-23"
+full_action = "(Remarks see House Journal Page 41-42), Feb. 23, 2023 [House]"
+pn = "0006"
+seq = 6
+
+[[actions]]
+action = "Third consideration and final passage"
+chamber = "house"
+date = "2023-02-24"
+full_action = "Third consideration and final passage, Feb. 24, 2023 (161-40) [House]"
+pn = "0006"
+seq = 7
+tally = "161-40"
+
+[[actions]]
+action = "(Remarks see House Journal Page"
+chamber = "house"
+date = "2023-02-24"
+full_action = "(Remarks see House Journal Page 52-58), Feb. 24, 2023 [House]"
+pn = "0006"
+seq = 8
+
+[[printers_numbers]]
+pn = "0006"
+seq = 1
+
+[[sponsors]]
+member_id = "gregory"
+palegis_name = "GREGORY"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "rozzi"
+palegis_name = "ROZZI"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "nelson_napoleon"
+palegis_name = "N. NELSON"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "briggs"
+palegis_name = "BRIGGS"
+role = "co"
+seq = 3

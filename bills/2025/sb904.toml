@@ -1,0 +1,56 @@
+bill_id = "sb904"
+chamber = "senate"
+cosponsorship_memo_title = "Improving Pennsylvania's Drug and Alcohol Addiction Recovery System"
+cosponsorship_memo_url = "https://www.palegis.us/senate/co-sponsorship/memo?memoID=46585&document=SB904"
+outcome = "pending"
+palegis_id = "20250SB0904"
+prime_sponsor = "tartaglione"
+session_year = "2025"
+status = "Referred to BANKING AND INSURANCE"
+title = "An Act amending Title 40 (Insurance) of the Pennsylvania Consolidated Statutes, in mental health parity and access to addiction treatment, further providing for scope of chapter, for definitions and for annual attestation."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2025/sb904"
+
+[[actions]]
+action = "Referred to"
+body = "BANKING AND INSURANCE"
+chamber = "senate"
+date = "2025-06-30"
+full_action = "Referred to BANKING AND INSURANCE, June 30, 2025"
+pn = "1024"
+seq = 1
+
+[[printers_numbers]]
+pdf_url = "https://www.palegis.us/legislation/bills/text/PDF/2025/0/SB0904/PN1024"
+pn = "1024"
+seq = 1
+
+[[sponsors]]
+member_id = "tartaglione"
+palegis_name = "TARTAGLIONE"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "kane"
+palegis_name = "KANE"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "costa"
+palegis_name = "COSTA"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "santarsiero"
+palegis_name = "SANTARSIERO"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "schwank"
+palegis_name = "SCHWANK"
+role = "co"
+seq = 4

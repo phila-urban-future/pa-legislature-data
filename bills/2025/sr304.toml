@@ -1,0 +1,45 @@
+bill_id = "sr304"
+chamber = "senate"
+outcome = "passed"
+palegis_id = "20250SR0304"
+prime_sponsor = "ward_kim"
+session_year = "2025"
+status = "Transmitted as directed"
+title = "A Resolution celebrating the momentous and historic occasion of the United States Semiquincentennial."
+type = "Senate Resolution"
+url = "https://www.palegis.us/legislation/bills/2025/sr304"
+
+[[actions]]
+action = "Introduced and adopted"
+chamber = "senate"
+date = "2026-05-04"
+full_action = "Introduced and adopted, May 4, 2026"
+pn = "1683"
+seq = 1
+
+[[actions]]
+action = "(Remarks see Senate Journal Page"
+chamber = "senate"
+date = "2026-07-01"
+full_action = "(Remarks see Senate Journal Page 246-247), May 5, 2026"
+pn = "1683"
+seq = 2
+
+[[actions]]
+action = "Transmitted as directed"
+chamber = "senate"
+date = "2026-05-13"
+full_action = "Transmitted as directed, May 5, 2026"
+pn = "1683"
+seq = 3
+
+[[printers_numbers]]
+pdf_url = "https://www.palegis.us/legislation/bills/text/PDF/2025/0/SR0304/PN1683"
+pn = "1683"
+seq = 1
+
+[[sponsors]]
+member_id = "ward_kim"
+palegis_name = "K. WARD"
+role = "prime"
+seq = 0

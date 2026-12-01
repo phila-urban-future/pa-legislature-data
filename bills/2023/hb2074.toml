@@ -1,0 +1,77 @@
+bill_id = "hb2074"
+chamber = "house"
+outcome = "died"
+palegis_id = "20230HB2074"
+prime_sponsor = "probst"
+session_year = "2023"
+status = "Referred to FINANCE, Feb. 28, 2024 [House]"
+title = "An Act amending the act of May 25, 1945 (P.L.1050, No.394), known as the Local Tax Collection Law, further providing for discounts, penalties and notice."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2023/hb2074"
+
+[[actions]]
+action = "Referred to"
+body = "FINANCE"
+chamber = "house"
+date = "2024-02-28"
+full_action = "Referred to FINANCE, Feb. 28, 2024 [House]"
+pn = "2648"
+seq = 1
+
+[[printers_numbers]]
+pn = "2648"
+seq = 1
+
+[[sponsors]]
+member_id = "probst"
+palegis_name = "PROBST"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "donahue"
+palegis_name = "DONAHUE"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "parker"
+palegis_name = "PARKER"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "sanchez"
+palegis_name = "SANCHEZ"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "hill_evans"
+palegis_name = "HILL-EVANS"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "kazeem"
+palegis_name = "KAZEEM"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "williams_dan"
+palegis_name = "D. WILLIAMS"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "conklin"
+palegis_name = "CONKLIN"
+role = "co"
+seq = 7
+
+[[sponsors]]
+member_id = "green"
+palegis_name = "GREEN"
+role = "co"
+seq = 8

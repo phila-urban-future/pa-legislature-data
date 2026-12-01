@@ -1,0 +1,137 @@
+bill_id = "sb1181"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20170SB1181"
+prime_sponsor = "reschenthaler"
+session_year = "2017"
+status = "Referred to EDUCATION, Oct. 1, 2018 [House]"
+title = "An Act amending the act of March 10, 1949 (P.L.30, No.14), known as the Public School Code of 1949, in school health services, providing for early intervention depression screening."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2017/sb1181"
+
+[[actions]]
+action = "Referred to"
+body = "EDUCATION"
+chamber = "senate"
+date = "2018-05-30"
+full_action = "Referred to EDUCATION, May 30, 2018 [Senate]"
+pn = "1803"
+seq = 1
+
+[[actions]]
+action = "Reported as amended"
+body = "EDUCATION"
+chamber = "senate"
+date = "2018-06-12"
+full_action = "Reported as amended, June 12, 2018 [Senate]"
+pn = "1863"
+seq = 2
+
+[[actions]]
+action = "First consideration"
+chamber = "senate"
+date = "2018-06-12"
+full_action = "First consideration, June 12, 2018 [Senate]"
+pn = "1863"
+seq = 3
+
+[[actions]]
+action = "Second consideration"
+chamber = "senate"
+date = "2018-06-13"
+full_action = "Second consideration, June 13, 2018 [Senate]"
+pn = "1863"
+seq = 4
+
+[[actions]]
+action = "Re-referred to"
+body = "APPROPRIATIONS"
+chamber = "senate"
+date = "2018-06-13"
+full_action = "Re-referred to APPROPRIATIONS, June 13, 2018 [Senate]"
+pn = "1863"
+seq = 5
+
+[[actions]]
+action = "Re-reported as committed"
+body = "APPROPRIATIONS"
+chamber = "senate"
+date = "2018-09-24"
+full_action = "Re-reported as committed, Sept. 24, 2018 [Senate]"
+pn = "1863"
+seq = 6
+
+[[actions]]
+action = "Amended on third consideration"
+chamber = "senate"
+date = "2018-09-25"
+full_action = "Amended on third consideration, Sept. 25, 2018 [Senate]"
+pn = "2031"
+seq = 7
+
+[[actions]]
+action = "Third consideration and final passage"
+chamber = "senate"
+date = "2018-09-26"
+full_action = "Third consideration and final passage, Sept. 26, 2018 (48-0) [Senate]"
+pn = "2031"
+seq = 8
+tally = "48-0"
+
+[[actions]]
+action = "In the House"
+chamber = "house"
+full_action = "In the House [House]"
+pn = "2031"
+seq = 9
+
+[[actions]]
+action = "Referred to"
+body = "EDUCATION"
+chamber = "house"
+date = "2018-10-01"
+full_action = "Referred to EDUCATION, Oct. 1, 2018 [House]"
+pn = "2031"
+seq = 10
+
+[[printers_numbers]]
+pn = "2031"
+seq = 1
+
+[[printers_numbers]]
+pn = "1863"
+seq = 2
+
+[[printers_numbers]]
+pn = "1803"
+seq = 3
+
+[[sponsors]]
+member_id = "reschenthaler"
+palegis_name = "RESCHENTHALER"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "argall"
+palegis_name = "ARGALL"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "vulakovich"
+palegis_name = "VULAKOVICH"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "boscola"
+palegis_name = "BOSCOLA"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "regan"
+palegis_name = "REGAN"
+role = "co"
+seq = 4

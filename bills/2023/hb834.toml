@@ -1,0 +1,83 @@
+bill_id = "hb834"
+chamber = "house"
+outcome = "died"
+palegis_id = "20230HB0834"
+prime_sponsor = "keefer_h92"
+session_year = "2023"
+status = "Referred to LABOR AND INDUSTRY, April 4, 2023 [House]"
+title = "An Act amending the act of July 23, 1970 (P.L.563, No.195), known as the Public Employe Relations Act, in employee rights, providing for conditions of collective bargaining agreement; and, in scope of bargaining, further providing for maintenance of membership."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2023/hb834"
+
+[[actions]]
+action = "Referred to"
+body = "LABOR AND INDUSTRY"
+chamber = "house"
+date = "2023-04-04"
+full_action = "Referred to LABOR AND INDUSTRY, April 4, 2023 [House]"
+pn = "0807"
+seq = 1
+
+[[printers_numbers]]
+pn = "0807"
+seq = 1
+
+[[sponsors]]
+member_id = "keefer_h92"
+palegis_name = "KEEFER"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "hamm"
+palegis_name = "HAMM"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "moul"
+palegis_name = "MOUL"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "kauffman"
+palegis_name = "KAUFFMAN"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "mentzer"
+palegis_name = "MENTZER"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "jones_mike"
+palegis_name = "M. JONES"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "rowe"
+palegis_name = "ROWE"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "zimmerman"
+palegis_name = "ZIMMERMAN"
+role = "co"
+seq = 7
+
+[[sponsors]]
+member_id = "leadbeter"
+palegis_name = "LEADBETER"
+role = "co"
+seq = 8
+
+[[sponsors]]
+member_id = "jones_tom"
+palegis_name = "T. JONES"
+role = "co"
+seq = 9

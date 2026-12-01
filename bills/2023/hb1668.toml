@@ -1,0 +1,65 @@
+bill_id = "hb1668"
+chamber = "house"
+outcome = "died"
+palegis_id = "20230HB1668"
+prime_sponsor = "mercuri"
+session_year = "2023"
+status = "Referred to TRANSPORTATION, Sept. 12, 2023 [House]"
+title = "An Act amending Title 75 (Vehicles) of the Pennsylvania Consolidated Statutes, in licensing of drivers, further providing for issuance and content of driver's license."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2023/hb1668"
+
+[[actions]]
+action = "Referred to"
+body = "TRANSPORTATION"
+chamber = "house"
+date = "2023-09-12"
+full_action = "Referred to TRANSPORTATION, Sept. 12, 2023 [House]"
+pn = "1972"
+seq = 1
+
+[[printers_numbers]]
+pn = "1972"
+seq = 1
+
+[[sponsors]]
+member_id = "mercuri"
+palegis_name = "MERCURI"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "banta"
+palegis_name = "BANTA"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "flick"
+palegis_name = "FLICK"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "owlett"
+palegis_name = "OWLETT"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "smith"
+palegis_name = "SMITH"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "samuelson"
+palegis_name = "SAMUELSON"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "o_neal"
+palegis_name = "O'NEAL"
+role = "co"
+seq = 6

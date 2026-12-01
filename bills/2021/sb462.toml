@@ -1,0 +1,59 @@
+bill_id = "sb462"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20210SB0462"
+prime_sponsor = "baker"
+session_year = "2021"
+status = "Referred to LAW AND JUSTICE, March 19, 2021 [Senate]"
+title = 'An Act amending the act of June 3, 1919 (P.L.366, No.179), entitled "An act reorganizing the Department of State Police; creating therein a Bureau of Fire Protection; providing for a State Police Force, and defining the powers and duties of the same, including the enforcement of laws relating to game, fish, forestry, and water supply, and certain other laws, and including the collection of information useful for the detection of crime, and the apprehension of criminals; providing for the equipment, maintenance, and transportation of such police; providing for barracks and substations therefor; and prescribing penalties," further providing for the Commissioner of Pennsylvania State Police.'
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2021/sb462"
+
+[[actions]]
+action = "Referred to"
+body = "LAW AND JUSTICE"
+chamber = "senate"
+date = "2021-03-19"
+full_action = "Referred to LAW AND JUSTICE, March 19, 2021 [Senate]"
+pn = "0470"
+seq = 1
+
+[[printers_numbers]]
+pn = "0470"
+seq = 1
+
+[[sponsors]]
+member_id = "baker"
+palegis_name = "BAKER"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "bartolotta"
+palegis_name = "BARTOLOTTA"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "mensch"
+palegis_name = "MENSCH"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "martin"
+palegis_name = "MARTIN"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "pittman"
+palegis_name = "PITTMAN"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "gordner"
+palegis_name = "GORDNER"
+role = "co"
+seq = 5

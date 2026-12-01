@@ -1,0 +1,104 @@
+bill_id = "hr375"
+chamber = "house"
+cosponsorship_memo_title = 'Designating October 18, 2025 as "Willie Thrower Day"'
+cosponsorship_memo_url = "https://www.palegis.us/house/co-sponsorship/memo?memoID=43637&document=HR375"
+outcome = "passed"
+palegis_id = "20250HR0375"
+prime_sponsor = "cooper"
+session_year = "2025"
+status = "(Remarks see House Journal Page )"
+title = 'A Resolution recognizing October 18, 2026, as "Willie Thrower Day" in Pennsylvania.'
+type = "House Resolution"
+url = "https://www.palegis.us/legislation/bills/2025/hr375"
+
+[[actions]]
+action = "Referred to"
+body = "INTERGOVERNMENTAL AFFAIRS AND OPERATIONS"
+chamber = "house"
+date = "2025-12-03"
+full_action = "Referred to INTERGOVERNMENTAL AFFAIRS AND OPERATIONS, Dec. 3, 2025"
+pn = "2664"
+seq = 1
+
+[[actions]]
+action = "Reported as amended"
+body = "INTERGOVERNMENTAL AFFAIRS AND OPERATIONS"
+chamber = "house"
+date = "2026-03-23"
+full_action = "Reported as amended, March 23, 2026"
+pn = "3050"
+seq = 2
+
+[[actions]]
+action = "Laid on the table (Pursuant to House Rule 71)"
+chamber = "house"
+date = "2026-06-08"
+full_action = "Laid on the table (Pursuant to House Rule 71), June 8, 2026"
+pn = "3050"
+seq = 3
+
+[[actions]]
+action = "Removed from table"
+chamber = "house"
+date = "2026-10-06"
+full_action = "Removed from table, Oct. 6, 2026"
+pn = "3050"
+seq = 4
+
+[[actions]]
+action = "Adopted"
+chamber = "house"
+date = "2026-10-07"
+full_action = "Adopted, Oct. 7, 2026 (202-1)"
+pn = "3050"
+seq = 5
+tally = "202-1"
+
+[[actions]]
+action = "(Remarks see House Journal Page"
+chamber = "house"
+date = "2026-10-07"
+full_action = "(Remarks see House Journal Page ), Oct. 7, 2026"
+pn = "3050"
+seq = 6
+
+[[amendments]]
+amends_pn = "2664"
+chamber = "house"
+date = "2026-03-23"
+number = "A02602"
+url = "https://www.palegis.us/legislation/amendments/text/2025/0/A02602"
+
+[[printers_numbers]]
+pdf_url = "https://www.palegis.us/legislation/bills/text/PDF/2025/0/HR0375/PN3050"
+pn = "3050"
+seq = 1
+
+[[printers_numbers]]
+pdf_url = "https://www.palegis.us/legislation/bills/text/PDF/2025/0/HR0375/PN2664"
+pn = "2664"
+seq = 2
+
+[[sponsors]]
+member_id = "cooper"
+palegis_name = "COOPER"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "neilson"
+palegis_name = "NEILSON"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "venkat"
+palegis_name = "VENKAT"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "haddock"
+palegis_name = "HADDOCK"
+role = "co"
+seq = 3

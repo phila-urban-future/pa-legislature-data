@@ -1,0 +1,71 @@
+bill_id = "hb1011"
+chamber = "house"
+outcome = "died"
+palegis_id = "20210HB1011"
+prime_sponsor = "quinn_h168"
+session_year = "2021"
+status = "Referred to HEALTH, March 24, 2021 [House]"
+title = "An Act providing for retaining health care innovations during the COVID-19 pandemic and imposing duties on the Joint State Government Commission."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2021/hb1011"
+
+[[actions]]
+action = "Referred to"
+body = "HEALTH"
+chamber = "house"
+date = "2021-03-24"
+full_action = "Referred to HEALTH, March 24, 2021 [House]"
+pn = "1042"
+seq = 1
+
+[[printers_numbers]]
+pn = "1042"
+seq = 1
+
+[[sponsors]]
+member_id = "quinn_h168"
+palegis_name = "QUINN"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "millard"
+palegis_name = "MILLARD"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "saylor"
+palegis_name = "SAYLOR"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "thomas_h178"
+palegis_name = "THOMAS"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "culver_schlegel"
+palegis_name = "SCHLEGEL CULVER"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "hill_evans"
+palegis_name = "HILL-EVANS"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "struzzi"
+palegis_name = "STRUZZI"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "bernstine_h10"
+palegis_name = "BERNSTINE"
+role = "co"
+seq = 7

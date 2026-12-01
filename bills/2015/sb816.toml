@@ -1,0 +1,192 @@
+act_number = 4
+bill_id = "sb816"
+chamber = "senate"
+outcome = "passed"
+palegis_id = "20150SB0816"
+prime_sponsor = "hughes"
+session_year = "2015"
+status = "Act No. 4A"
+title = "An Act making an appropriation from the Public School Employees' Retirement Fund to provide for expenses of the Public School Employees' Retirement Board for the fiscal year July 1, 2015, to June 30, 2016, and for the payment of bills incurred and remaining unpaid at the close of the fiscal year ending June 30, 2015."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2015/sb816"
+
+[[actions]]
+action = "Referred to"
+body = "APPROPRIATIONS"
+chamber = "senate"
+date = "2015-05-08"
+full_action = "Referred to APPROPRIATIONS, May 8, 2015 [Senate]"
+pn = "0875"
+seq = 1
+
+[[actions]]
+action = "Reported as amended"
+body = "APPROPRIATIONS"
+chamber = "senate"
+date = "2015-06-22"
+full_action = "Reported as amended, June 22, 2015 [Senate]"
+pn = "1081"
+seq = 2
+
+[[actions]]
+action = "First consideration"
+chamber = "senate"
+date = "2015-06-22"
+full_action = "First consideration, June 22, 2015 [Senate]"
+pn = "1081"
+seq = 3
+
+[[actions]]
+action = "Second consideration"
+chamber = "senate"
+date = "2015-06-24"
+full_action = "Second consideration, June 24, 2015 [Senate]"
+pn = "1081"
+seq = 4
+
+[[actions]]
+action = "Third consideration and final passage"
+chamber = "senate"
+date = "2015-06-25"
+full_action = "Third consideration and final passage, June 25, 2015 (49-0) [Senate]"
+pn = "1081"
+seq = 5
+tally = "49-0"
+
+[[actions]]
+action = "In the House"
+chamber = "house"
+full_action = "In the House [House]"
+pn = "1081"
+seq = 6
+
+[[actions]]
+action = "Referred to"
+body = "APPROPRIATIONS"
+chamber = "house"
+date = "2015-06-26"
+full_action = "Referred to APPROPRIATIONS, June 26, 2015 [House]"
+pn = "1081"
+seq = 7
+
+[[actions]]
+action = "Reported as committed"
+body = "APPROPRIATIONS"
+chamber = "house"
+date = "2015-06-27"
+full_action = "Reported as committed, June 27, 2015 [House]"
+pn = "1081"
+seq = 8
+
+[[actions]]
+action = "First consideration"
+chamber = "house"
+date = "2015-06-27"
+full_action = "First consideration, June 27, 2015 [House]"
+pn = "1081"
+seq = 9
+
+[[actions]]
+action = "Laid on the table"
+chamber = "house"
+date = "2015-06-27"
+full_action = "Laid on the table, June 27, 2015 [House]"
+pn = "1081"
+seq = 10
+
+[[actions]]
+action = "Removed from table"
+chamber = "house"
+date = "2015-06-28"
+full_action = "Removed from table, June 28, 2015 [House]"
+pn = "1081"
+seq = 11
+
+[[actions]]
+action = "Second consideration"
+chamber = "house"
+date = "2015-06-29"
+full_action = "Second consideration, June 29, 2015 [House]"
+pn = "1081"
+seq = 12
+
+[[actions]]
+action = "Re-committed to"
+body = "APPROPRIATIONS"
+chamber = "house"
+date = "2015-06-29"
+full_action = "Re-committed to APPROPRIATIONS, June 29, 2015 [House]"
+pn = "1081"
+seq = 13
+
+[[actions]]
+action = "Re-reported as committed"
+body = "APPROPRIATIONS"
+chamber = "house"
+date = "2015-06-30"
+full_action = "Re-reported as committed, June 30, 2015 [House]"
+pn = "1081"
+seq = 14
+
+[[actions]]
+action = "Third consideration and final passage"
+chamber = "house"
+date = "2015-06-30"
+full_action = "Third consideration and final passage, June 30, 2015 (195-0) [House]"
+pn = "1081"
+seq = 15
+tally = "195-0"
+
+[[actions]]
+action = "Signed in Senate"
+chamber = "senate"
+date = "2015-06-30"
+full_action = "Signed in Senate, June 30, 2015 [Senate]"
+pn = "1081"
+seq = 16
+
+[[actions]]
+action = "Signed in House"
+chamber = "house"
+date = "2015-06-30"
+full_action = "Signed in House, June 30, 2015 [House]"
+pn = "1081"
+seq = 17
+
+[[actions]]
+action = "Presented to the Governor"
+chamber = "governor"
+date = "2015-06-30"
+full_action = "Presented to the Governor, June 30, 2015"
+pn = "1081"
+seq = 18
+
+[[actions]]
+action = "Approved by the Governor"
+chamber = "governor"
+date = "2015-07-02"
+full_action = "Approved by the Governor, July 2, 2015"
+pn = "1081"
+seq = 19
+
+[[actions]]
+action = "Act No."
+chamber = "governor"
+date = "2015-07-02"
+full_action = "Act No. 4A"
+pn = "1081"
+seq = 20
+
+[[printers_numbers]]
+pn = "1081"
+seq = 1
+
+[[printers_numbers]]
+pn = "0875"
+seq = 2
+
+[[sponsors]]
+member_id = "hughes"
+palegis_name = "HUGHES"
+role = "prime"
+seq = 0

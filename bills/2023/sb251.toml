@@ -1,0 +1,71 @@
+bill_id = "sb251"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20230SB0251"
+prime_sponsor = "argall"
+session_year = "2023"
+status = "Referred to FINANCE, Jan. 31, 2023 [Senate]"
+title = "An Act amending the act of March 4, 1971 (P.L.6, No.2), known as the Tax Reform Code of 1971, in historic preservation incentive tax credit, further providing for definitions."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2023/sb251"
+
+[[actions]]
+action = "Referred to"
+body = "FINANCE"
+chamber = "senate"
+date = "2023-01-31"
+full_action = "Referred to FINANCE, Jan. 31, 2023 [Senate]"
+pn = "0214"
+seq = 1
+
+[[printers_numbers]]
+pn = "0214"
+seq = 1
+
+[[sponsors]]
+member_id = "argall"
+palegis_name = "ARGALL"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "schwank"
+palegis_name = "SCHWANK"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "stefano"
+palegis_name = "STEFANO"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "kane"
+palegis_name = "KANE"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "brewster"
+palegis_name = "BREWSTER"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "aument"
+palegis_name = "AUMENT"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "mastriano"
+palegis_name = "MASTRIANO"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "fontana"
+palegis_name = "FONTANA"
+role = "co"
+seq = 7

@@ -1,0 +1,59 @@
+bill_id = "hb695"
+chamber = "house"
+outcome = "died"
+palegis_id = "20150HB0695"
+prime_sponsor = "miccarelli"
+session_year = "2015"
+status = "Referred to GAMING OVERSIGHT, March 3, 2015 [House]"
+title = "An Act amending Title 4 (Amusements) of the Pennsylvania Consolidated Statutes, providing for authorized interactive gaming and for duties of Pennsylvania Gaming Control Board and Department of Health; imposing an interactive gaming tax; and prescribing penalties."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2015/hb695"
+
+[[actions]]
+action = "Referred to"
+body = "GAMING OVERSIGHT"
+chamber = "house"
+date = "2015-03-03"
+full_action = "Referred to GAMING OVERSIGHT, March 3, 2015 [House]"
+pn = "0809"
+seq = 1
+
+[[printers_numbers]]
+pn = "0809"
+seq = 1
+
+[[sponsors]]
+member_id = "miccarelli"
+palegis_name = "MICCARELLI"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "diamond"
+palegis_name = "DIAMOND"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "barrar"
+palegis_name = "BARRAR"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "cohen"
+palegis_name = "COHEN"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "deluca"
+palegis_name = "DeLUCA"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "donatucci"
+palegis_name = "DONATUCCI"
+role = "co"
+seq = 5

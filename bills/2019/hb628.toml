@@ -1,0 +1,119 @@
+bill_id = "hb628"
+chamber = "house"
+outcome = "died"
+palegis_id = "20190HB0628"
+prime_sponsor = "kaufer"
+session_year = "2019"
+status = "Re-committed to APPROPRIATIONS, March 20, 2019 [House]"
+title = "An Act amending the act of April 9, 1929 (P.L.343, No.176), known as The Fiscal Code, in Treasury Department, further providing for investment of moneys."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2019/hb628"
+
+[[actions]]
+action = "Referred to"
+body = "FINANCE"
+chamber = "house"
+date = "2019-02-28"
+full_action = "Referred to FINANCE, Feb. 28, 2019 [House]"
+pn = "0623"
+seq = 1
+
+[[actions]]
+action = "Reported as amended"
+body = "FINANCE"
+chamber = "house"
+date = "2019-03-13"
+full_action = "Reported as amended, March 13, 2019 [House]"
+pn = "0884"
+seq = 2
+
+[[actions]]
+action = "First consideration"
+chamber = "house"
+date = "2019-03-13"
+full_action = "First consideration, March 13, 2019 [House]"
+pn = "0884"
+seq = 3
+
+[[actions]]
+action = "Laid on the table"
+chamber = "house"
+date = "2019-03-13"
+full_action = "Laid on the table, March 13, 2019 [House]"
+pn = "0884"
+seq = 4
+
+[[actions]]
+action = "Removed from table"
+chamber = "house"
+date = "2019-03-19"
+full_action = "Removed from table, March 19, 2019 [House]"
+pn = "0884"
+seq = 5
+
+[[actions]]
+action = "Second consideration"
+chamber = "house"
+date = "2019-03-20"
+full_action = "Second consideration, March 20, 2019 [House]"
+pn = "0884"
+seq = 6
+
+[[actions]]
+action = "Re-committed to"
+body = "APPROPRIATIONS"
+chamber = "house"
+date = "2019-03-20"
+full_action = "Re-committed to APPROPRIATIONS, March 20, 2019 [House]"
+pn = "0884"
+seq = 7
+
+[[printers_numbers]]
+pn = "0884"
+seq = 1
+
+[[printers_numbers]]
+pn = "0623"
+seq = 2
+
+[[sponsors]]
+member_id = "kaufer"
+palegis_name = "KAUFER"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "readshaw"
+palegis_name = "READSHAW"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "ryan"
+palegis_name = "RYAN"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "millard"
+palegis_name = "MILLARD"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "pyle"
+palegis_name = "PYLE"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "saylor"
+palegis_name = "SAYLOR"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "miller_brett"
+palegis_name = "B. MILLER"
+role = "co"
+seq = 6

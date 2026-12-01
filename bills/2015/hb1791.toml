@@ -1,0 +1,71 @@
+bill_id = "hb1791"
+chamber = "house"
+outcome = "died"
+palegis_id = "20150HB1791"
+prime_sponsor = "kampf"
+session_year = "2015"
+status = "Referred to FINANCE, Jan. 21, 2016 [House]"
+title = "An Act amending the act of March 4, 1971 (P.L.6, No.2), known as the Tax Reform Code of 1971, providing for the basic needs services tax credit."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2015/hb1791"
+
+[[actions]]
+action = "Referred to"
+body = "FINANCE"
+chamber = "house"
+date = "2016-01-21"
+full_action = "Referred to FINANCE, Jan. 21, 2016 [House]"
+pn = "2737"
+seq = 1
+
+[[printers_numbers]]
+pn = "2737"
+seq = 1
+
+[[sponsors]]
+member_id = "kampf"
+palegis_name = "KAMPF"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "james"
+palegis_name = "JAMES"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "baker_h68"
+palegis_name = "BAKER"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "murt"
+palegis_name = "MURT"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "boback"
+palegis_name = "BOBACK"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "thomas"
+palegis_name = "THOMAS"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "zimmerman"
+palegis_name = "ZIMMERMAN"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "ward_h80"
+palegis_name = "WARD"
+role = "co"
+seq = 7

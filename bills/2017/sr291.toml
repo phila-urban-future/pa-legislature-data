@@ -1,0 +1,47 @@
+bill_id = "sr291"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20170SR0291"
+prime_sponsor = "farnese"
+session_year = "2017"
+status = "Referred to JUDICIARY, March 28, 2018 [Senate]"
+title = "A Resolution requesting that the Congress of the United States repeal the Dickey Amendment and supporting Federal funding for gun violence research at the Centers for Disease Control and Prevention."
+type = "Senate Resolution"
+url = "https://www.palegis.us/legislation/bills/2017/sr291"
+
+[[actions]]
+action = "Referred to"
+body = "JUDICIARY"
+chamber = "senate"
+date = "2018-03-28"
+full_action = "Referred to JUDICIARY, March 28, 2018 [Senate]"
+pn = "1614"
+seq = 1
+
+[[printers_numbers]]
+pn = "1614"
+seq = 1
+
+[[sponsors]]
+member_id = "farnese"
+palegis_name = "FARNESE"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "hughes"
+palegis_name = "HUGHES"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "schwank"
+palegis_name = "SCHWANK"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "leach"
+palegis_name = "LEACH"
+role = "co"
+seq = 3

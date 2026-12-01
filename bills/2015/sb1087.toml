@@ -1,0 +1,77 @@
+bill_id = "sb1087"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20150SB1087"
+prime_sponsor = "wozniak"
+session_year = "2015"
+status = "Referred to STATE GOVERNMENT, Dec. 11, 2015 [Senate]"
+title = "An Act amending Title 65 (Public Officers) of the Pennsylvania Consolidated Statutes, in ethics standards and financial disclosure, further providing for definitions and for restricted activities."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2015/sb1087"
+
+[[actions]]
+action = "Referred to"
+body = "STATE GOVERNMENT"
+chamber = "senate"
+date = "2015-12-11"
+full_action = "Referred to STATE GOVERNMENT, Dec. 11, 2015 [Senate]"
+pn = "1472"
+seq = 1
+
+[[printers_numbers]]
+pn = "1472"
+seq = 1
+
+[[sponsors]]
+member_id = "wozniak"
+palegis_name = "WOZNIAK"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "pileggi"
+palegis_name = "PILEGGI"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "folmer"
+palegis_name = "FOLMER"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "schwank"
+palegis_name = "SCHWANK"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "haywood"
+palegis_name = "HAYWOOD"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "stefano"
+palegis_name = "STEFANO"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "browne"
+palegis_name = "BROWNE"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "ward_kim"
+palegis_name = "WARD"
+role = "co"
+seq = 7
+
+[[sponsors]]
+member_id = "williams_anthony"
+palegis_name = "WILLIAMS"
+role = "co"
+seq = 8

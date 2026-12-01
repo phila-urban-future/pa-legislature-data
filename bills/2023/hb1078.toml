@@ -1,0 +1,83 @@
+bill_id = "hb1078"
+chamber = "house"
+outcome = "died"
+palegis_id = "20230HB1078"
+prime_sponsor = "delloso"
+session_year = "2023"
+status = "Referred to JUDICIARY, May 2, 2023 [House]"
+title = "An Act amending Title 18 (Crimes and Offenses) of the Pennsylvania Consolidated Statutes, in other offenses, providing for the offense of failure to report death."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2023/hb1078"
+
+[[actions]]
+action = "Referred to"
+body = "JUDICIARY"
+chamber = "house"
+date = "2023-05-02"
+full_action = "Referred to JUDICIARY, May 2, 2023 [House]"
+pn = "1105"
+seq = 1
+
+[[printers_numbers]]
+pn = "1105"
+seq = 1
+
+[[sponsors]]
+member_id = "delloso"
+palegis_name = "DELLOSO"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "madden"
+palegis_name = "MADDEN"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "nelson_napoleon"
+palegis_name = "N. NELSON"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "sanchez"
+palegis_name = "SANCHEZ"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "jozwiak"
+palegis_name = "JOZWIAK"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "ciresi"
+palegis_name = "CIRESI"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "williams_dan"
+palegis_name = "D. WILLIAMS"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "parker"
+palegis_name = "PARKER"
+role = "co"
+seq = 7
+
+[[sponsors]]
+member_id = "conklin"
+palegis_name = "CONKLIN"
+role = "co"
+seq = 8
+
+[[sponsors]]
+member_id = "haddock"
+palegis_name = "HADDOCK"
+role = "co"
+seq = 9

@@ -1,0 +1,65 @@
+bill_id = "hb69"
+chamber = "house"
+outcome = "died"
+palegis_id = "20150HB0069"
+prime_sponsor = "godshall"
+session_year = "2015"
+status = "Referred to EDUCATION, Jan. 21, 2015 [House]"
+title = "An Act amending the act of March 10, 1949 (P.L.30, No.14), known as the Public School Code of 1949, in school directors, further providing for filling of vacancies."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2015/hb69"
+
+[[actions]]
+action = "Referred to"
+body = "EDUCATION"
+chamber = "house"
+date = "2015-01-21"
+full_action = "Referred to EDUCATION, Jan. 21, 2015 [House]"
+pn = "0060"
+seq = 1
+
+[[printers_numbers]]
+pn = "0060"
+seq = 1
+
+[[sponsors]]
+member_id = "godshall"
+palegis_name = "GODSHALL"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "kortz"
+palegis_name = "KORTZ"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "barrar"
+palegis_name = "BARRAR"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "everett"
+palegis_name = "EVERETT"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "murt"
+palegis_name = "MURT"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "harris_h82"
+palegis_name = "A. HARRIS"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "farry_h142"
+palegis_name = "FARRY"
+role = "co"
+seq = 6

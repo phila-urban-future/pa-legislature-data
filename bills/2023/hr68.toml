@@ -1,0 +1,83 @@
+bill_id = "hr68"
+chamber = "house"
+outcome = "died"
+palegis_id = "20230HR0068"
+prime_sponsor = "shusterman"
+session_year = "2023"
+status = "Referred to STATE GOVERNMENT, April 10, 2023 [House]"
+title = 'A Resolution recognizing October 10, 2023, as "Taiwan National Day" in Pennsylvania.'
+type = "House Resolution"
+url = "https://www.palegis.us/legislation/bills/2023/hr68"
+
+[[actions]]
+action = "Referred to"
+body = "STATE GOVERNMENT"
+chamber = "house"
+date = "2023-04-10"
+full_action = "Referred to STATE GOVERNMENT, April 10, 2023 [House]"
+pn = "0869"
+seq = 1
+
+[[printers_numbers]]
+pn = "0869"
+seq = 1
+
+[[sponsors]]
+member_id = "shusterman"
+palegis_name = "SHUSTERMAN"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "hill_evans"
+palegis_name = "HILL-EVANS"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "madden"
+palegis_name = "MADDEN"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "sanchez"
+palegis_name = "SANCHEZ"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "khan"
+palegis_name = "KHAN"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "kinsey"
+palegis_name = "KINSEY"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "flick"
+palegis_name = "FLICK"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "green"
+palegis_name = "GREEN"
+role = "co"
+seq = 7
+
+[[sponsors]]
+member_id = "o_mara"
+palegis_name = "O'MARA"
+role = "co"
+seq = 8
+
+[[sponsors]]
+member_id = "gillen"
+palegis_name = "GILLEN"
+role = "co"
+seq = 9

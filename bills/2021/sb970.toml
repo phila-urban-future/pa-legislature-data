@@ -1,0 +1,93 @@
+bill_id = "sb970"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20210SB0970"
+prime_sponsor = "brooks"
+session_year = "2021"
+status = "Re-referred to APPROPRIATIONS, Jan. 19, 2022 [Senate]"
+title = "An Act amending the act of November 29, 2006 (P.L.1471, No.165), known as the Sexual Assault Testing and Evidence Collection Act, further providing for definitions and for sexual assault evidence collection program; and providing for noncompliance."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2021/sb970"
+
+[[actions]]
+action = "Referred to"
+body = "HEALTH AND HUMAN SERVICES"
+chamber = "senate"
+date = "2021-12-10"
+full_action = "Referred to HEALTH AND HUMAN SERVICES, Dec. 10, 2021 [Senate]"
+pn = "1265"
+seq = 1
+
+[[actions]]
+action = "Reported as committed"
+body = "HEALTH AND HUMAN SERVICES"
+chamber = "senate"
+date = "2021-12-14"
+full_action = "Reported as committed, Dec. 14, 2021 [Senate]"
+pn = "1265"
+seq = 2
+
+[[actions]]
+action = "First consideration"
+chamber = "senate"
+date = "2021-12-14"
+full_action = "First consideration, Dec. 14, 2021 [Senate]"
+pn = "1265"
+seq = 3
+
+[[actions]]
+action = "Second consideration"
+chamber = "senate"
+date = "2022-01-19"
+full_action = "Second consideration, Jan. 19, 2022 [Senate]"
+pn = "1265"
+seq = 4
+
+[[actions]]
+action = "Re-referred to"
+body = "APPROPRIATIONS"
+chamber = "senate"
+date = "2022-01-19"
+full_action = "Re-referred to APPROPRIATIONS, Jan. 19, 2022 [Senate]"
+pn = "1265"
+seq = 5
+
+[[printers_numbers]]
+pn = "1265"
+seq = 1
+
+[[sponsors]]
+member_id = "brooks"
+palegis_name = "BROOKS"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "martin"
+palegis_name = "MARTIN"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "mensch"
+palegis_name = "MENSCH"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "ward_judy"
+palegis_name = "J. WARD"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "scavello"
+palegis_name = "SCAVELLO"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "stefano"
+palegis_name = "STEFANO"
+role = "co"
+seq = 5

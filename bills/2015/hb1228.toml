@@ -1,0 +1,53 @@
+bill_id = "hb1228"
+chamber = "house"
+outcome = "died"
+palegis_id = "20150HB1228"
+prime_sponsor = "gingrich"
+session_year = "2015"
+status = "Referred to LOCAL GOVERNMENT, May 18, 2015 [House]"
+title = "An Act amending the act of June 24, 1931 (P.L.1206, No.331), known as The First Class Township Code, in corporate powers, further providing for the corporate power of first class townships vested in the board of township commissioners."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2015/hb1228"
+
+[[actions]]
+action = "Referred to"
+body = "LOCAL GOVERNMENT"
+chamber = "house"
+date = "2015-05-18"
+full_action = "Referred to LOCAL GOVERNMENT, May 18, 2015 [House]"
+pn = "1613"
+seq = 1
+
+[[printers_numbers]]
+pn = "1613"
+seq = 1
+
+[[sponsors]]
+member_id = "gingrich"
+palegis_name = "GINGRICH"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "ross"
+palegis_name = "ROSS"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "harper"
+palegis_name = "HARPER"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "freeman"
+palegis_name = "FREEMAN"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "daley"
+palegis_name = "M. DALEY"
+role = "co"
+seq = 4

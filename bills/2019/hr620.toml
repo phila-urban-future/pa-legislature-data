@@ -1,0 +1,89 @@
+bill_id = "hr620"
+chamber = "house"
+outcome = "passed"
+palegis_id = "20190HR0620"
+prime_sponsor = "jozwiak"
+session_year = "2019"
+status = "Adopted, Dec. 17, 2019 (195-0) [House]"
+title = "A Resolution directing the Joint State Government Commission to conduct a study regarding identifying and evaluating all categories of individuals in this Commonwealth authorized to exercise arrest or other police powers."
+type = "House Resolution"
+url = "https://www.palegis.us/legislation/bills/2019/hr620"
+
+[[actions]]
+action = "Referred to"
+body = "JUDICIARY"
+chamber = "house"
+date = "2019-11-22"
+full_action = "Referred to JUDICIARY, Nov. 22, 2019 [House]"
+pn = "2948"
+seq = 1
+
+[[actions]]
+action = "Reported as committed"
+body = "JUDICIARY"
+chamber = "house"
+date = "2019-12-09"
+full_action = "Reported as committed, Dec. 9, 2019 [House]"
+pn = "2948"
+seq = 2
+
+[[actions]]
+action = "Adopted"
+chamber = "house"
+date = "2019-12-17"
+full_action = "Adopted, Dec. 17, 2019 (195-0) [House]"
+pn = "2948"
+seq = 3
+tally = "195-0"
+
+[[printers_numbers]]
+pn = "2948"
+seq = 1
+
+[[sponsors]]
+member_id = "jozwiak"
+palegis_name = "JOZWIAK"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "james"
+palegis_name = "JAMES"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "kauffman"
+palegis_name = "KAUFFMAN"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "deluca"
+palegis_name = "DeLUCA"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "zabel"
+palegis_name = "ZABEL"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "gillen"
+palegis_name = "GILLEN"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "davis"
+palegis_name = "T. DAVIS"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "kortz"
+palegis_name = "KORTZ"
+role = "co"
+seq = 7

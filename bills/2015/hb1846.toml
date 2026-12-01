@@ -1,0 +1,35 @@
+bill_id = "hb1846"
+chamber = "house"
+outcome = "died"
+palegis_id = "20150HB1846"
+prime_sponsor = "petri"
+session_year = "2015"
+status = "Referred to ENVIRONMENTAL RESOURCES AND ENERGY, Feb. 9, 2016 [House]"
+title = "An Act amending Title 58 (Oil and Gas) of the Pennsylvania Consolidated Statutes, in development, further providing for well permits, for general gas storage reservoir operations and for regulations."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2015/hb1846"
+
+[[actions]]
+action = "Referred to"
+body = "ENVIRONMENTAL RESOURCES AND ENERGY"
+chamber = "house"
+date = "2016-02-09"
+full_action = "Referred to ENVIRONMENTAL RESOURCES AND ENERGY, Feb. 9, 2016 [House]"
+pn = "2843"
+seq = 1
+
+[[printers_numbers]]
+pn = "2843"
+seq = 1
+
+[[sponsors]]
+member_id = "petri"
+palegis_name = "PETRI"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "kaufer"
+palegis_name = "KAUFER"
+role = "co"
+seq = 1

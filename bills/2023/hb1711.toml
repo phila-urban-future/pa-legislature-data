@@ -1,0 +1,59 @@
+bill_id = "hb1711"
+chamber = "house"
+outcome = "died"
+palegis_id = "20230HB1711"
+prime_sponsor = "hogan"
+session_year = "2023"
+status = "Referred to TRANSPORTATION, Sept. 25, 2023 [House]"
+title = "An Act designating a bridge, identified as Bridge Key 7178, carrying State Route 2018 over I-295 in Middletown Township, Bucks County, as the Staff Sgt. Jae S. Moon Memorial Bridge."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2023/hb1711"
+
+[[actions]]
+action = "Referred to"
+body = "TRANSPORTATION"
+chamber = "house"
+date = "2023-09-25"
+full_action = "Referred to TRANSPORTATION, Sept. 25, 2023 [House]"
+pn = "2028"
+seq = 1
+
+[[printers_numbers]]
+pn = "2028"
+seq = 1
+
+[[sponsors]]
+member_id = "hogan"
+palegis_name = "HOGAN"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "marcell"
+palegis_name = "MARCELL"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "warren"
+palegis_name = "WARREN"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "gillen"
+palegis_name = "GILLEN"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "rowe"
+palegis_name = "ROWE"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "neilson"
+palegis_name = "NEILSON"
+role = "co"
+seq = 5

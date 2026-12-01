@@ -1,0 +1,41 @@
+bill_id = "sb165"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20150SB0165"
+prime_sponsor = "greenleaf"
+session_year = "2015"
+status = "Referred to JUDICIARY, Jan. 15, 2015 [Senate]"
+title = "An Act amending Title 42 (Judiciary and Judicial Procedure) of the Pennsylvania Consolidated Statutes, providing for court reporting contracts."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2015/sb165"
+
+[[actions]]
+action = "Referred to"
+body = "JUDICIARY"
+chamber = "senate"
+date = "2015-01-15"
+full_action = "Referred to JUDICIARY, Jan. 15, 2015 [Senate]"
+pn = "0101"
+seq = 1
+
+[[printers_numbers]]
+pn = "0101"
+seq = 1
+
+[[sponsors]]
+member_id = "greenleaf"
+palegis_name = "GREENLEAF"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "costa"
+palegis_name = "COSTA"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "tartaglione"
+palegis_name = "TARTAGLIONE"
+role = "co"
+seq = 2

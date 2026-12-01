@@ -1,0 +1,66 @@
+---
+// One roll call: label, tally, map, and the per-member list grouped by vote.
+import { type Bill, type RollCall, cap, countVotes, getStore, rollCallId, rollCallLabel, termFor } from "../lib/data";
+import { VOTE_COLORS, voteMap } from "../lib/maps";
+import DistrictMap from "./DistrictMap.astro";
+interface Props { bill: Bill; rc: RollCall }
+const { bill, rc } = Astro.props;
+const base = import.meta.env.BASE_URL.replace(/\/$/, "");
+const { members } = getStore();
+const counts = countVotes(rc);
+const spec = voteMap(bill, rc);
+const groups = (["Ayes", "Nays", "Excused", "Not voting"] as const).map((v) => ({
+  v,
+  rows: Object.entries(rc.votes).filter(([, x]) => x === v).map(([id]) => {
+    const m = members.get(id);
+    const t = termFor(m, bill.session_year, rc.chamber);
+    return { id, name: m?.full_name ?? id, party: t?.party, district: t?.district };
+  }).sort((a, b) => a.name.localeCompare(b.name)),
+})).filter((g) => g.rows.length);
+// Party split, the first thing a reader asks about a contested vote.
+const split: Record<string, Record<string, number>> = {};
+for (const g of groups) for (const r of g.rows) {
+  const p = r.party ?? "?";
+  split[p] ??= {}; split[p][g.v] = (split[p][g.v] ?? 0) + 1;
+}
+---
+<section class="rc" id={rollCallId(rc)}>
+  <header class="rc__head">
+    <h3>{rollCallLabel(bill, rc)}</h3>
+    <span class="rc__tally"><b style="color:var(--ayes)">{counts.Ayes}</b>–<b style="color:var(--nays)">{counts.Nays}</b></span>
+    <a class="small" href={rc.url}>palegis roll call</a>
+  </header>
+  {rc.motion && <p class="small rc__motion">{rc.motion}</p>}
+  <p class="small muted">
+    {Object.entries(split).map(([p, c]) => <span class="rc__split"><b class={`party-${p}`}>{p}</b> {c.Ayes ?? 0}–{c.Nays ?? 0}</span>)}
+    {(counts.Excused + counts["Not voting"]) > 0 && <span> · {counts.Excused} excused, {counts["Not voting"]} not voting</span>}
+  </p>
+  {rc.note && <p class="note small">{rc.note}</p>}
+  <DistrictMap spec={spec} height={rc.chamber === "senate" ? 320 : 380}
+    legend={[{ color: VOTE_COLORS.Ayes, label: "Aye" }, { color: VOTE_COLORS.Nays, label: "Nay" }, { color: VOTE_COLORS.Excused, label: "Excused / not voting" }, { color: "#e5e7eb", label: rc.kind === "committee" ? "Not on committee" : "No vote recorded" }]} />
+  <details>
+    <summary class="small">Every member&rsquo;s vote</summary>
+    <div class="rc__cols">
+      {groups.map((g) => (
+        <div>
+          <h4 style={`color:${VOTE_COLORS[g.v]}`}>{g.v} ({g.rows.length})</h4>
+          <ul class="small">
+            {g.rows.map((r) => <li><a href={`${base}/members/${r.id}/`}>{r.name}</a> <span class={`party-${r.party}`}>{r.party}{r.district ? `-${r.district}` : ""}</span></li>)}
+          </ul>
+        </div>
+      ))}
+    </div>
+  </details>
+</section>
+<style>
+  .rc { border-top: 1px solid var(--line); padding-top: 8px; margin-top: 16px; }
+  .rc__head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 12px; }
+  .rc__head h3 { margin: 8px 0 0; }
+  .rc__tally { font-size: 1.15rem; }
+  .rc__motion { margin: 4px 0; }
+  .rc__split { margin-right: 10px; }
+  .rc__cols { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 8px 16px; }
+  .rc__cols h4 { margin: 8px 0 4px; font-size: 0.85rem; }
+  .rc__cols ul { list-style: none; padding: 0; margin: 0; columns: 1; }
+  summary { cursor: pointer; color: var(--link); }
+</style>

@@ -1,0 +1,311 @@
+bill_id = "hb2116"
+chamber = "house"
+outcome = "died"
+palegis_id = "20190HB2116"
+prime_sponsor = "dowling"
+session_year = "2019"
+status = "Referred to TRANSPORTATION, Jan. 24, 2020 [Senate]"
+title = "An Act designating the bridge, identified as Bridge Key 48976, on that portion of Pennsylvania Route 669 that crosses the Casselman River at the west end of Ord Street, Salisbury Borough, Somerset County, as the Sergeant Stephen M. Minick&#160;Memorial Bridge."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2019/hb2116"
+
+[[actions]]
+action = "Referred to"
+body = "TRANSPORTATION"
+chamber = "house"
+date = "2019-12-09"
+full_action = "Referred to TRANSPORTATION, Dec. 9, 2019 [House]"
+pn = "3001"
+seq = 1
+
+[[actions]]
+action = "Reported as committed"
+body = "TRANSPORTATION"
+chamber = "house"
+date = "2019-12-16"
+full_action = "Reported as committed, Dec. 16, 2019 [House]"
+pn = "3001"
+seq = 2
+
+[[actions]]
+action = "First consideration"
+chamber = "house"
+date = "2019-12-16"
+full_action = "First consideration, Dec. 16, 2019 [House]"
+pn = "3001"
+seq = 3
+
+[[actions]]
+action = "Laid on the table"
+chamber = "house"
+date = "2019-12-16"
+full_action = "Laid on the table, Dec. 16, 2019 [House]"
+pn = "3001"
+seq = 4
+
+[[actions]]
+action = "Removed from table"
+chamber = "house"
+date = "2020-01-14"
+full_action = "Removed from table, Jan. 14, 2020 [House]"
+pn = "3001"
+seq = 5
+
+[[actions]]
+action = "Second consideration"
+chamber = "house"
+date = "2020-01-15"
+full_action = "Second consideration, Jan. 15, 2020 [House]"
+pn = "3001"
+seq = 6
+
+[[actions]]
+action = "Re-committed to"
+body = "APPROPRIATIONS"
+chamber = "house"
+date = "2020-01-15"
+full_action = "Re-committed to APPROPRIATIONS, Jan. 15, 2020 [House]"
+pn = "3001"
+seq = 7
+
+[[actions]]
+action = "Re-reported as committed"
+body = "APPROPRIATIONS"
+chamber = "house"
+date = "2020-01-21"
+full_action = "Re-reported as committed, Jan. 21, 2020 [House]"
+pn = "3001"
+seq = 8
+
+[[actions]]
+action = "Third consideration and final passage"
+chamber = "house"
+date = "2020-01-21"
+full_action = "Third consideration and final passage, Jan. 21, 2020 (192-0) [House]"
+pn = "3001"
+seq = 9
+tally = "192-0"
+
+[[actions]]
+action = "In the Senate"
+chamber = "senate"
+full_action = "In the Senate [Senate]"
+pn = "3001"
+seq = 10
+
+[[actions]]
+action = "Referred to"
+body = "TRANSPORTATION"
+chamber = "senate"
+date = "2020-01-24"
+full_action = "Referred to TRANSPORTATION, Jan. 24, 2020 [Senate]"
+pn = "3001"
+seq = 11
+
+[[printers_numbers]]
+pn = "3001"
+seq = 1
+
+[[sponsors]]
+member_id = "dowling"
+palegis_name = "DOWLING"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "metzgar"
+palegis_name = "METZGAR"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "reese"
+palegis_name = "REESE"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "warner"
+palegis_name = "WARNER"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "rigby"
+palegis_name = "RIGBY"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "topper"
+palegis_name = "TOPPER"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "greiner"
+palegis_name = "GREINER"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "hill_evans"
+palegis_name = "HILL-EVANS"
+role = "co"
+seq = 7
+
+[[sponsors]]
+member_id = "hennessey"
+palegis_name = "HENNESSEY"
+role = "co"
+seq = 8
+
+[[sponsors]]
+member_id = "james"
+palegis_name = "JAMES"
+role = "co"
+seq = 9
+
+[[sponsors]]
+member_id = "kortz"
+palegis_name = "KORTZ"
+role = "co"
+seq = 10
+
+[[sponsors]]
+member_id = "sainato"
+palegis_name = "SAINATO"
+role = "co"
+seq = 11
+
+[[sponsors]]
+member_id = "bernstine_h10"
+palegis_name = "BERNSTINE"
+role = "co"
+seq = 12
+
+[[sponsors]]
+member_id = "ryan"
+palegis_name = "RYAN"
+role = "co"
+seq = 13
+
+[[sponsors]]
+member_id = "cox"
+palegis_name = "COX"
+role = "co"
+seq = 14
+
+[[sponsors]]
+member_id = "schmitt"
+palegis_name = "SCHMITT"
+role = "co"
+seq = 15
+
+[[sponsors]]
+member_id = "grove"
+palegis_name = "GROVE"
+role = "co"
+seq = 16
+
+[[sponsors]]
+member_id = "longietti"
+palegis_name = "LONGIETTI"
+role = "co"
+seq = 17
+
+[[sponsors]]
+member_id = "staats"
+palegis_name = "STAATS"
+role = "co"
+seq = 18
+
+[[sponsors]]
+member_id = "kinsey"
+palegis_name = "KINSEY"
+role = "co"
+seq = 19
+
+[[sponsors]]
+member_id = "causer"
+palegis_name = "CAUSER"
+role = "co"
+seq = 20
+
+[[sponsors]]
+member_id = "pashinski"
+palegis_name = "PASHINSKI"
+role = "co"
+seq = 21
+
+[[sponsors]]
+member_id = "sonney"
+palegis_name = "SONNEY"
+role = "co"
+seq = 22
+
+[[sponsors]]
+member_id = "neilson"
+palegis_name = "NEILSON"
+role = "co"
+seq = 23
+
+[[sponsors]]
+member_id = "owlett"
+palegis_name = "OWLETT"
+role = "co"
+seq = 24
+
+[[sponsors]]
+member_id = "moul"
+palegis_name = "MOUL"
+role = "co"
+seq = 25
+
+[[sponsors]]
+member_id = "deasy"
+palegis_name = "DEASY"
+role = "co"
+seq = 26
+
+[[sponsors]]
+member_id = "burns"
+palegis_name = "BURNS"
+role = "co"
+seq = 27
+
+[[sponsors]]
+member_id = "heffley"
+palegis_name = "HEFFLEY"
+role = "co"
+seq = 28
+
+[[sponsors]]
+member_id = "millard"
+palegis_name = "MILLARD"
+role = "co"
+seq = 29
+
+[[sponsors]]
+member_id = "wheeland"
+palegis_name = "WHEELAND"
+role = "co"
+seq = 30
+
+[[sponsors]]
+member_id = "struzzi"
+palegis_name = "STRUZZI"
+role = "co"
+seq = 31
+
+[[sponsors]]
+member_id = "conklin"
+palegis_name = "CONKLIN"
+role = "co"
+seq = 32
+
+[[sponsors]]
+member_id = "gillen"
+palegis_name = "GILLEN"
+role = "co"
+seq = 33

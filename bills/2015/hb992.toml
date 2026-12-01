@@ -1,0 +1,53 @@
+bill_id = "hb992"
+chamber = "house"
+outcome = "died"
+palegis_id = "20150HB0992"
+prime_sponsor = "murt"
+session_year = "2015"
+status = "Referred to STATE GOVERNMENT, April 20, 2015 [House]"
+title = "An Act amending the act of April 9, 1929 (P.L.177, No.175), known as The Administrative Code of 1929, in Commonwealth agency fees, further providing for Department of State."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2015/hb992"
+
+[[actions]]
+action = "Referred to"
+body = "STATE GOVERNMENT"
+chamber = "house"
+date = "2015-04-20"
+full_action = "Referred to STATE GOVERNMENT, April 20, 2015 [House]"
+pn = "1277"
+seq = 1
+
+[[printers_numbers]]
+pn = "1277"
+seq = 1
+
+[[sponsors]]
+member_id = "murt"
+palegis_name = "MURT"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "cohen"
+palegis_name = "COHEN"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "millard"
+palegis_name = "MILLARD"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "pashinski"
+palegis_name = "PASHINSKI"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "pickett"
+palegis_name = "PICKETT"
+role = "co"
+seq = 4

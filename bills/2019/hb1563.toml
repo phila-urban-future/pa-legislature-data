@@ -1,0 +1,131 @@
+bill_id = "hb1563"
+chamber = "house"
+outcome = "died"
+palegis_id = "20190HB1563"
+prime_sponsor = "moul"
+session_year = "2019"
+status = "Referred to LOCAL GOVERNMENT, July 8, 2019 [Senate]"
+title = "An Act amending Title 53 (Municipalities Generally) of the Pennsylvania Consolidated Statutes, in municipal authorities, further providing for purposes and powers."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2019/hb1563"
+
+[[actions]]
+action = "Referred to"
+body = "LOCAL GOVERNMENT"
+chamber = "house"
+date = "2019-06-04"
+full_action = "Referred to LOCAL GOVERNMENT, June 4, 2019 [House]"
+pn = "1986"
+seq = 1
+
+[[actions]]
+action = "Reported as amended"
+body = "LOCAL GOVERNMENT"
+chamber = "house"
+date = "2019-06-12"
+full_action = "Reported as amended, June 12, 2019 [House]"
+pn = "2128"
+seq = 2
+
+[[actions]]
+action = "First consideration"
+chamber = "house"
+date = "2019-06-12"
+full_action = "First consideration, June 12, 2019 [House]"
+pn = "2128"
+seq = 3
+
+[[actions]]
+action = "Re-committed to"
+body = "RULES"
+chamber = "house"
+date = "2019-06-12"
+full_action = "Re-committed to RULES, June 12, 2019 [House]"
+pn = "2128"
+seq = 4
+
+[[actions]]
+action = "Re-reported as committed"
+body = "RULES"
+chamber = "house"
+date = "2019-06-25"
+full_action = "Re-reported as committed, June 25, 2019 [House]"
+pn = "2128"
+seq = 5
+
+[[actions]]
+action = "Second consideration"
+chamber = "house"
+date = "2019-06-25"
+full_action = "Second consideration, June 25, 2019 [House]"
+pn = "2128"
+seq = 6
+
+[[actions]]
+action = "Re-committed to"
+body = "APPROPRIATIONS"
+chamber = "house"
+date = "2019-06-25"
+full_action = "Re-committed to APPROPRIATIONS, June 25, 2019 [House]"
+pn = "2128"
+seq = 7
+
+[[actions]]
+action = "Re-reported as committed"
+body = "APPROPRIATIONS"
+chamber = "house"
+date = "2019-06-26"
+full_action = "Re-reported as committed, June 26, 2019 [House]"
+pn = "2128"
+seq = 8
+
+[[actions]]
+action = "Third consideration and final passage"
+chamber = "house"
+date = "2019-06-26"
+full_action = "Third consideration and final passage, June 26, 2019 (197-4) [House]"
+pn = "2128"
+seq = 9
+tally = "197-4"
+
+[[actions]]
+action = "In the Senate"
+chamber = "senate"
+full_action = "In the Senate [Senate]"
+pn = "2128"
+seq = 10
+
+[[actions]]
+action = "Referred to"
+body = "LOCAL GOVERNMENT"
+chamber = "senate"
+date = "2019-07-08"
+full_action = "Referred to LOCAL GOVERNMENT, July 8, 2019 [Senate]"
+pn = "2128"
+seq = 11
+
+[[printers_numbers]]
+pn = "2128"
+seq = 1
+
+[[printers_numbers]]
+pn = "1986"
+seq = 2
+
+[[sponsors]]
+member_id = "moul"
+palegis_name = "MOUL"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "schmitt"
+palegis_name = "SCHMITT"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "ciresi"
+palegis_name = "CIRESI"
+role = "co"
+seq = 2

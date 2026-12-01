@@ -1,0 +1,119 @@
+bill_id = "sr223"
+chamber = "senate"
+outcome = "passed"
+palegis_id = "20230SR0223"
+prime_sponsor = "baker"
+session_year = "2023"
+status = "(Remarks see Senate Journal Page 327), May 8, 2024 [Senate]"
+title = "A Resolution urging the Federal Communications Commission and the National Highway Traffic Safety Administration to make a rule requiring automakers to maintain free, broadcast AM radio in all vehicles."
+type = "Senate Resolution"
+url = "https://www.palegis.us/legislation/bills/2023/sr223"
+
+[[actions]]
+action = "Referred to"
+body = "COMMUNICATIONS AND TECHNOLOGY"
+chamber = "senate"
+date = "2024-02-12"
+full_action = "Referred to COMMUNICATIONS AND TECHNOLOGY, Feb. 12, 2024 [Senate]"
+pn = "1370"
+seq = 1
+
+[[actions]]
+action = "Reported as amended"
+body = "COMMUNICATIONS AND TECHNOLOGY"
+chamber = "senate"
+date = "2024-04-30"
+full_action = "Reported as amended, April 30, 2024 [Senate]"
+pn = "1563"
+seq = 2
+
+[[actions]]
+action = "Adopted"
+chamber = "senate"
+date = "2024-05-08"
+full_action = "Adopted, May 8, 2024 (47-1) [Senate]"
+pn = "1563"
+seq = 3
+tally = "47-1"
+
+[[actions]]
+action = "(Remarks see Senate Journal Page"
+chamber = "senate"
+date = "2024-05-08"
+full_action = "(Remarks see Senate Journal Page 327), May 8, 2024 [Senate]"
+pn = "1563"
+seq = 4
+
+[[printers_numbers]]
+pn = "1563"
+seq = 1
+
+[[printers_numbers]]
+pn = "1370"
+seq = 2
+
+[[sponsors]]
+member_id = "baker"
+palegis_name = "BAKER"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "dush"
+palegis_name = "DUSH"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "rothman"
+palegis_name = "ROTHMAN"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "costa"
+palegis_name = "COSTA"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "kane"
+palegis_name = "KANE"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "cappelletti"
+palegis_name = "CAPPELLETTI"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "brewster"
+palegis_name = "BREWSTER"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "culver"
+palegis_name = "CULVER"
+role = "co"
+seq = 7
+
+[[sponsors]]
+member_id = "dillon"
+palegis_name = "DILLON"
+role = "co"
+seq = 8
+
+[[sponsors]]
+member_id = "schwank"
+palegis_name = "SCHWANK"
+role = "co"
+seq = 9
+
+[[sponsors]]
+member_id = "ward_judy"
+palegis_name = "J. WARD"
+role = "co"
+seq = 10

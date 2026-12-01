@@ -1,0 +1,65 @@
+bill_id = "hb1547"
+chamber = "house"
+outcome = "died"
+palegis_id = "20150HB1547"
+prime_sponsor = "dush_h66"
+session_year = "2015"
+status = "Referred to CHILDREN AND YOUTH, Sept. 29, 2015 [House]"
+title = "An Act amending Title 23 (Domestic Relations) of the Pennsylvania Consolidated Statutes, in child protective services, further providing for employees having contact with children and adoptive and foster parents."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2015/hb1547"
+
+[[actions]]
+action = "Referred to"
+body = "CHILDREN AND YOUTH"
+chamber = "house"
+date = "2015-09-29"
+full_action = "Referred to CHILDREN AND YOUTH, Sept. 29, 2015 [House]"
+pn = "2230"
+seq = 1
+
+[[printers_numbers]]
+pn = "2230"
+seq = 1
+
+[[sponsors]]
+member_id = "dush_h66"
+palegis_name = "DUSH"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "jozwiak"
+palegis_name = "JOZWIAK"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "kauffman"
+palegis_name = "KAUFFMAN"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "millard"
+palegis_name = "MILLARD"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "thomas"
+palegis_name = "THOMAS"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "ward_h80"
+palegis_name = "WARD"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "gabler"
+palegis_name = "GABLER"
+role = "co"
+seq = 6

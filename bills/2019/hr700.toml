@@ -1,0 +1,29 @@
+bill_id = "hr700"
+chamber = "house"
+outcome = "died"
+palegis_id = "20190HR0700"
+prime_sponsor = "bradford"
+session_year = "2019"
+status = "Referred to COMMERCE, Jan. 30, 2020 [House]"
+title = "A Resolution urging the President of the United States to sign the revised United States-Mexico-Canada Agreement on trade and enforce the agreement to ensure that the agreement benefits workers, enforces stronger environmental protections, improves agricultural prospects and provides safe working conditions for all workers."
+type = "House Resolution"
+url = "https://www.palegis.us/legislation/bills/2019/hr700"
+
+[[actions]]
+action = "Referred to"
+body = "COMMERCE"
+chamber = "house"
+date = "2020-01-30"
+full_action = "Referred to COMMERCE, Jan. 30, 2020 [House]"
+pn = "3218"
+seq = 1
+
+[[printers_numbers]]
+pn = "3218"
+seq = 1
+
+[[sponsors]]
+member_id = "bradford"
+palegis_name = "BRADFORD"
+role = "prime"
+seq = 0

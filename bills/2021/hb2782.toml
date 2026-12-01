@@ -1,0 +1,41 @@
+bill_id = "hb2782"
+chamber = "house"
+outcome = "died"
+palegis_id = "20210HB2782"
+prime_sponsor = "neilson"
+session_year = "2021"
+status = "Referred to JUDICIARY, Aug. 22, 2022 [House]"
+title = "An Act amending Title 61 (Prisons and Parole) of the Pennsylvania Consolidated Statutes, in Pennsylvania Board of Probation and Parole, further providing for parole power."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2021/hb2782"
+
+[[actions]]
+action = "Referred to"
+body = "JUDICIARY"
+chamber = "house"
+date = "2022-08-22"
+full_action = "Referred to JUDICIARY, Aug. 22, 2022 [House]"
+pn = "3421"
+seq = 1
+
+[[printers_numbers]]
+pn = "3421"
+seq = 1
+
+[[sponsors]]
+member_id = "neilson"
+palegis_name = "NEILSON"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "kulik"
+palegis_name = "KULIK"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "guenst"
+palegis_name = "GUENST"
+role = "co"
+seq = 2

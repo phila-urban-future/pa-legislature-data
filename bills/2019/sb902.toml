@@ -1,0 +1,218 @@
+act_number = 78
+bill_id = "sb902"
+chamber = "senate"
+outcome = "passed"
+palegis_id = "20190SB0902"
+prime_sponsor = "baker"
+session_year = "2019"
+status = "Act No. 78"
+title = "An Act amending the act of August 9, 1955 (P.L.323, No.130), known as The County Code, in district attorney, assistants and detectives, further providing for filling of vacancies."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2019/sb902"
+
+[[actions]]
+action = "Referred to"
+body = "JUDICIARY"
+chamber = "senate"
+date = "2019-10-25"
+full_action = "Referred to JUDICIARY, Oct. 25, 2019 [Senate]"
+pn = "1315"
+seq = 1
+
+[[actions]]
+action = "Reported as committed"
+body = "JUDICIARY"
+chamber = "senate"
+date = "2019-10-29"
+full_action = "Reported as committed, Oct. 29, 2019 [Senate]"
+pn = "1315"
+seq = 2
+
+[[actions]]
+action = "First consideration"
+chamber = "senate"
+date = "2019-10-29"
+full_action = "First consideration, Oct. 29, 2019 [Senate]"
+pn = "1315"
+seq = 3
+
+[[actions]]
+action = "Second consideration"
+chamber = "senate"
+date = "2019-11-18"
+full_action = "Second consideration, Nov. 18, 2019 [Senate]"
+pn = "1315"
+seq = 4
+
+[[actions]]
+action = "Third consideration and final passage"
+chamber = "senate"
+date = "2019-11-20"
+full_action = "Third consideration and final passage, Nov. 20, 2019 (48-0) [Senate]"
+pn = "1315"
+seq = 5
+tally = "48-0"
+
+[[actions]]
+action = "In the House"
+chamber = "house"
+full_action = "In the House [House]"
+pn = "1315"
+seq = 6
+
+[[actions]]
+action = "Referred to"
+body = "JUDICIARY"
+chamber = "house"
+date = "2019-11-22"
+full_action = "Referred to JUDICIARY, Nov. 22, 2019 [House]"
+pn = "1315"
+seq = 7
+
+[[actions]]
+action = "Reported as committed"
+body = "JUDICIARY"
+chamber = "house"
+date = "2020-05-04"
+full_action = "Reported as committed, May 4, 2020 [House]"
+pn = "1315"
+seq = 8
+
+[[actions]]
+action = "First consideration"
+chamber = "house"
+date = "2020-05-04"
+full_action = "First consideration, May 4, 2020 [House]"
+pn = "1315"
+seq = 9
+
+[[actions]]
+action = "Laid on the table"
+chamber = "house"
+date = "2020-05-04"
+full_action = "Laid on the table, May 4, 2020 [House]"
+pn = "1315"
+seq = 10
+
+[[actions]]
+action = "Removed from table"
+chamber = "house"
+date = "2020-05-19"
+full_action = "Removed from table, May 19, 2020 [House]"
+pn = "1315"
+seq = 11
+
+[[actions]]
+action = "Second consideration"
+chamber = "house"
+date = "2020-05-20"
+full_action = "Second consideration, May 20, 2020 [House]"
+pn = "1315"
+seq = 12
+
+[[actions]]
+action = "Re-referred to"
+body = "APPROPRIATIONS"
+chamber = "house"
+date = "2020-05-20"
+full_action = "Re-referred to APPROPRIATIONS, May 20, 2020 [House]"
+pn = "1315"
+seq = 13
+
+[[actions]]
+action = "Re-reported as committed"
+body = "APPROPRIATIONS"
+chamber = "house"
+date = "2020-09-17"
+full_action = "Re-reported as committed, Sept. 17, 2020 [House]"
+pn = "1315"
+seq = 14
+
+[[actions]]
+action = "Third consideration and final passage"
+chamber = "house"
+date = "2020-09-17"
+full_action = "Third consideration and final passage, Sept. 17, 2020 (202-0) [House]"
+pn = "1315"
+seq = 15
+tally = "202-0"
+
+[[actions]]
+action = "Signed in Senate"
+chamber = "senate"
+date = "2020-09-21"
+full_action = "Signed in Senate, Sept. 21, 2020 [Senate]"
+pn = "1315"
+seq = 16
+
+[[actions]]
+action = "Signed in House"
+chamber = "house"
+date = "2020-09-23"
+full_action = "Signed in House, Sept. 23, 2020 [House]"
+pn = "1315"
+seq = 17
+
+[[actions]]
+action = "Presented to the Governor"
+chamber = "governor"
+date = "2020-09-24"
+full_action = "Presented to the Governor, Sept. 24, 2020"
+pn = "1315"
+seq = 18
+
+[[actions]]
+action = "Approved by the Governor"
+chamber = "governor"
+date = "2020-09-28"
+full_action = "Approved by the Governor, Sept. 28, 2020"
+pn = "1315"
+seq = 19
+
+[[actions]]
+action = "Act No."
+chamber = "governor"
+date = "2020-09-28"
+full_action = "Act No. 78"
+pn = "1315"
+seq = 20
+
+[[printers_numbers]]
+pn = "1315"
+seq = 1
+
+[[sponsors]]
+member_id = "baker"
+palegis_name = "BAKER"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "scavello"
+palegis_name = "SCAVELLO"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "martin"
+palegis_name = "MARTIN"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "mastriano"
+palegis_name = "MASTRIANO"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "mensch"
+palegis_name = "MENSCH"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "pittman"
+palegis_name = "PITTMAN"
+role = "co"
+seq = 5

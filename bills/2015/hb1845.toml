@@ -1,0 +1,35 @@
+bill_id = "hb1845"
+chamber = "house"
+outcome = "died"
+palegis_id = "20150HB1845"
+prime_sponsor = "petri"
+session_year = "2015"
+status = "Referred to TRANSPORTATION, Feb. 9, 2016 [House]"
+title = "An Act amending Title 74 (Transportation) of the Pennsylvania Consolidated Statutes, in turnpike, providing for gas transmission line right-of-way."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2015/hb1845"
+
+[[actions]]
+action = "Referred to"
+body = "TRANSPORTATION"
+chamber = "house"
+date = "2016-02-09"
+full_action = "Referred to TRANSPORTATION, Feb. 9, 2016 [House]"
+pn = "2842"
+seq = 1
+
+[[printers_numbers]]
+pn = "2842"
+seq = 1
+
+[[sponsors]]
+member_id = "petri"
+palegis_name = "PETRI"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "kaufer"
+palegis_name = "KAUFER"
+role = "co"
+seq = 1

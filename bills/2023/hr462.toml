@@ -1,0 +1,88 @@
+bill_id = "hr462"
+chamber = "house"
+outcome = "died"
+palegis_id = "20230HR0462"
+prime_sponsor = "cepeda_freytiz"
+session_year = "2023"
+status = "Laid on the table (Pursuant to House Rule 71), July 10, 2024 [House]"
+title = 'A Resolution designating June 24, 2024, as "Universal Day of the Romanian Blouse" in Pennsylvania.'
+type = "House Resolution"
+url = "https://www.palegis.us/legislation/bills/2023/hr462"
+
+[[actions]]
+action = "Referred to"
+body = "TOURISM AND ECONOMIC AND RECREATIONAL DEVELOPMENT"
+chamber = "house"
+date = "2024-06-04"
+full_action = "Referred to TOURISM AND ECONOMIC AND RECREATIONAL DEVELOPMENT, June 4, 2024 [House]"
+pn = "3222"
+seq = 1
+
+[[actions]]
+action = "Reported as committed"
+body = "TOURISM AND ECONOMIC AND RECREATIONAL DEVELOPMENT"
+chamber = "house"
+date = "2024-06-05"
+full_action = "Reported as committed, June 5, 2024 [House]"
+pn = "3222"
+seq = 2
+
+[[actions]]
+action = "Laid on the table (Pursuant to House Rule 71)"
+chamber = "house"
+date = "2024-07-10"
+full_action = "Laid on the table (Pursuant to House Rule 71), July 10, 2024 [House]"
+pn = "3222"
+seq = 3
+
+[[printers_numbers]]
+pn = "3222"
+seq = 1
+
+[[sponsors]]
+member_id = "cepeda_freytiz"
+palegis_name = "CEPEDA-FREYTIZ"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "hill_evans"
+palegis_name = "HILL-EVANS"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "khan"
+palegis_name = "KHAN"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "sanchez"
+palegis_name = "SANCHEZ"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "giral"
+palegis_name = "GIRAL"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "rozzi"
+palegis_name = "ROZZI"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "williams_dan"
+palegis_name = "D. WILLIAMS"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "green"
+palegis_name = "GREEN"
+role = "co"
+seq = 7

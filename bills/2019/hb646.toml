@@ -1,0 +1,41 @@
+bill_id = "hb646"
+chamber = "house"
+outcome = "died"
+palegis_id = "20190HB0646"
+prime_sponsor = "moul"
+session_year = "2019"
+status = "Referred to CONSUMER AFFAIRS, March 1, 2019 [House]"
+title = "An Act amending the act of October 9, 2008 (P.L.1408, No.113), known as the Scrap Material Theft Prevention Act, further providing for title of act, for findings, for short title and for definitions; providing for identification requirements for sale of second-hand goods to second-hand dealers; and further providing for law enforcement, for penalties and for preemption."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2019/hb646"
+
+[[actions]]
+action = "Referred to"
+body = "CONSUMER AFFAIRS"
+chamber = "house"
+date = "2019-03-01"
+full_action = "Referred to CONSUMER AFFAIRS, March 1, 2019 [House]"
+pn = "0659"
+seq = 1
+
+[[printers_numbers]]
+pn = "0659"
+seq = 1
+
+[[sponsors]]
+member_id = "moul"
+palegis_name = "MOUL"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "zimmerman"
+palegis_name = "ZIMMERMAN"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "rothman_h87"
+palegis_name = "ROTHMAN"
+role = "co"
+seq = 2

@@ -1,0 +1,80 @@
+bill_id = "sr238"
+chamber = "senate"
+cosponsorship_memo_title = "LBFC Study on Reimbursement Rates for Pediatric and Adult Shift Nursing"
+cosponsorship_memo_url = "https://www.palegis.us/senate/co-sponsorship/memo?memoID=47914&document=SR238"
+outcome = "passed"
+palegis_id = "20250SR0238"
+prime_sponsor = "farry"
+session_year = "2025"
+status = "Adopted, Oct. 20, 2026 (50-0)"
+title = "A Resolution directing the Legislative Budget and Finance Committee to conduct a study and issue a report on reimbursement rates and workforce issues for shift nursing services provided to individuals under Pennsylvania's Medical Assistance program."
+type = "Senate Resolution"
+url = "https://www.palegis.us/legislation/bills/2025/sr238"
+
+[[actions]]
+action = "Referred to"
+body = "HEALTH AND HUMAN SERVICES"
+chamber = "senate"
+date = "2026-04-01"
+full_action = "Referred to HEALTH AND HUMAN SERVICES, April 1, 2026"
+pn = "1558"
+seq = 1
+
+[[actions]]
+action = "Reported as committed"
+body = "HEALTH AND HUMAN SERVICES"
+chamber = "senate"
+date = "2026-10-19"
+full_action = "Reported as committed, Oct. 19, 2026"
+pn = "1558"
+seq = 2
+
+[[actions]]
+action = "Adopted"
+chamber = "senate"
+date = "2026-10-20"
+full_action = "Adopted, Oct. 20, 2026 (50-0)"
+pn = "1558"
+seq = 3
+tally = "50-0"
+
+[[printers_numbers]]
+pdf_url = "https://www.palegis.us/legislation/bills/text/PDF/2025/0/SR0238/PN1558"
+pn = "1558"
+seq = 1
+
+[[sponsors]]
+member_id = "farry"
+palegis_name = "FARRY"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "pennycuick"
+palegis_name = "PENNYCUICK"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "kearney"
+palegis_name = "KEARNEY"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "fontana"
+palegis_name = "FONTANA"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "ward_judy"
+palegis_name = "J. WARD"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "vogel"
+palegis_name = "VOGEL"
+role = "co"
+seq = 5

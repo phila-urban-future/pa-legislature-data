@@ -1,0 +1,53 @@
+bill_id = "hb2102"
+chamber = "house"
+outcome = "died"
+palegis_id = "20210HB2102"
+prime_sponsor = "shusterman"
+session_year = "2021"
+status = "Referred to EDUCATION, Nov. 23, 2021 [House]"
+title = "An Act amending the act of March 10, 1949 (P.L.30, No.14), known as the Public School Code of 1949, providing for free school media."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2021/hb2102"
+
+[[actions]]
+action = "Referred to"
+body = "EDUCATION"
+chamber = "house"
+date = "2021-11-23"
+full_action = "Referred to EDUCATION, Nov. 23, 2021 [House]"
+pn = "2441"
+seq = 1
+
+[[printers_numbers]]
+pn = "2441"
+seq = 1
+
+[[sponsors]]
+member_id = "shusterman"
+palegis_name = "SHUSTERMAN"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "kinsey"
+palegis_name = "KINSEY"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "hill_evans"
+palegis_name = "HILL-EVANS"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "davis"
+palegis_name = "T. DAVIS"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "williams_dan"
+palegis_name = "D. WILLIAMS"
+role = "co"
+seq = 4

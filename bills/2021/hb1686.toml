@@ -1,0 +1,41 @@
+bill_id = "hb1686"
+chamber = "house"
+outcome = "died"
+palegis_id = "20210HB1686"
+prime_sponsor = "thomas_h178"
+session_year = "2021"
+status = "Referred to FINANCE, June 23, 2021 [House]"
+title = "An Act providing for process for petition for refund of tax overpayment, for form of petition for refund of tax overpayment, for submission of petition for refund of tax overpayment, for refund of tax overpayment, for time period for refund of tax overpayment and for jurisdiction; and imposing penalties."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2021/hb1686"
+
+[[actions]]
+action = "Referred to"
+body = "FINANCE"
+chamber = "house"
+date = "2021-06-23"
+full_action = "Referred to FINANCE, June 23, 2021 [House]"
+pn = "1905"
+seq = 1
+
+[[printers_numbers]]
+pn = "1905"
+seq = 1
+
+[[sponsors]]
+member_id = "thomas_h178"
+palegis_name = "THOMAS"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "farry_h142"
+palegis_name = "FARRY"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "stephens"
+palegis_name = "STEPHENS"
+role = "co"
+seq = 2

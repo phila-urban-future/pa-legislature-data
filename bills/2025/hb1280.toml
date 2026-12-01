@@ -1,0 +1,56 @@
+bill_id = "hb1280"
+chamber = "house"
+cosponsorship_memo_title = "Reducing Medication Errors and Improving Patient Safety"
+cosponsorship_memo_url = "https://www.palegis.us/house/co-sponsorship/memo?memoID=46371&document=HB1280"
+outcome = "pending"
+palegis_id = "20250HB1280"
+prime_sponsor = "guzman"
+session_year = "2025"
+status = "Referred to HEALTH"
+title = "An Act amending the act of September 27, 1961 (P.L.1700, No.699), known as the Pharmacy Act, providing for medication error prevention training."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2025/hb1280"
+
+[[actions]]
+action = "Referred to"
+body = "HEALTH"
+chamber = "house"
+date = "2025-04-22"
+full_action = "Referred to HEALTH, April 22, 2025"
+pn = "1452"
+seq = 1
+
+[[printers_numbers]]
+pdf_url = "https://www.palegis.us/legislation/bills/text/PDF/2025/0/HB1280/PN1452"
+pn = "1452"
+seq = 1
+
+[[sponsors]]
+member_id = "guzman"
+palegis_name = "GUZMAN"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "hill_evans"
+palegis_name = "HILL-EVANS"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "sanchez"
+palegis_name = "SANCHEZ"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "rivera"
+palegis_name = "RIVERA"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "cepeda_freytiz"
+palegis_name = "CEPEDA-FREYTIZ"
+role = "co"
+seq = 4

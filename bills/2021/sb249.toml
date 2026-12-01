@@ -1,0 +1,59 @@
+bill_id = "sb249"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20210SB0249"
+prime_sponsor = "tartaglione"
+session_year = "2021"
+status = "Referred to JUDICIARY, Feb. 22, 2021 [Senate]"
+title = "An Act amending the act of April 14, 1972 (P.L.233, No.64), known as The Controlled Substance, Drug, Device and Cosmetic Act, further providing for prohibited acts and penalties."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2021/sb249"
+
+[[actions]]
+action = "Referred to"
+body = "JUDICIARY"
+chamber = "senate"
+date = "2021-02-22"
+full_action = "Referred to JUDICIARY, Feb. 22, 2021 [Senate]"
+pn = "0224"
+seq = 1
+
+[[printers_numbers]]
+pn = "0224"
+seq = 1
+
+[[sponsors]]
+member_id = "tartaglione"
+palegis_name = "TARTAGLIONE"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "sabatina_s5"
+palegis_name = "SABATINA"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "gordner"
+palegis_name = "GORDNER"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "baker"
+palegis_name = "BAKER"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "mensch"
+palegis_name = "MENSCH"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "stefano"
+palegis_name = "STEFANO"
+role = "co"
+seq = 5

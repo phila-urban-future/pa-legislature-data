@@ -1,0 +1,59 @@
+bill_id = "hb1912"
+chamber = "house"
+outcome = "died"
+palegis_id = "20230HB1912"
+prime_sponsor = "cabell"
+session_year = "2023"
+status = "Referred to TRANSPORTATION, Dec. 12, 2023 [House]"
+title = "An Act amending the act of April 9, 1929 (P.L.343, No.176), known as The Fiscal Code, in general budget implementation, further providing for Multimodal Transportation Fund."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2023/hb1912"
+
+[[actions]]
+action = "Referred to"
+body = "TRANSPORTATION"
+chamber = "house"
+date = "2023-12-12"
+full_action = "Referred to TRANSPORTATION, Dec. 12, 2023 [House]"
+pn = "2423"
+seq = 1
+
+[[printers_numbers]]
+pn = "2423"
+seq = 1
+
+[[sponsors]]
+member_id = "cabell"
+palegis_name = "CABELL"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "flick"
+palegis_name = "FLICK"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "watro"
+palegis_name = "WATRO"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "kutz"
+palegis_name = "KUTZ"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "rowe"
+palegis_name = "ROWE"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "oberlander"
+palegis_name = "OBERLANDER"
+role = "co"
+seq = 5

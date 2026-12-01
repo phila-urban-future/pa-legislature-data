@@ -1,0 +1,28 @@
+---
+import Layout from "../../layouts/Layout.astro";
+import { billLabel, cap, committeeName, rollCallId, sessionLabel } from "../../lib/data";
+import { allRollCalls, partySplit } from "../../lib/votes";
+const base = import.meta.env.BASE_URL.replace(/\/$/, "");
+const rcs = allRollCalls();
+---
+<Layout title="Roll calls">
+  <h1>Roll calls</h1>
+  <p class="muted">{rcs.length} floor and committee roll calls with each member&rsquo;s vote. Committee roll calls carry no date on palegis.</p>
+  <div class="table-scroll">
+    <table class="list">
+      <thead><tr><th>Date</th><th>Session</th><th>Bill</th><th>Where</th><th>Tally</th><th>By party</th></tr></thead>
+      <tbody>
+        {rcs.map(({ bill, rc }) => (
+          <tr>
+            <td style="white-space:nowrap">{rc.date ?? "—"}</td>
+            <td>{sessionLabel(bill.session_year)}</td>
+            <td><a href={`${base}/bills/${bill.session_year}/${bill.bill_id}/#${rollCallId(rc)}`}><b>{billLabel(bill.bill_id)}</b></a></td>
+            <td>{rc.kind === "floor" ? `${cap(rc.chamber)} floor` : `${cap(rc.chamber)} ${committeeName(rc.chamber, rc.committee_code, bill.session_year)}`}</td>
+            <td>{rc.tally.split(",")[0]}</td>
+            <td class="small">{Object.entries(partySplit(bill, rc)).map(([p, s]) => <span style="margin-right:8px"><b class={`party-${p}`}>{p}</b> {s.Ayes}–{s.Nays}</span>)}</td>
+          </tr>
+        ))}
+      </tbody>
+    </table>
+  </div>
+</Layout>

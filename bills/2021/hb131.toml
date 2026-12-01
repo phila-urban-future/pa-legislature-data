@@ -1,0 +1,41 @@
+bill_id = "hb131"
+chamber = "house"
+outcome = "died"
+palegis_id = "20210HB0131"
+prime_sponsor = "rothman_h87"
+session_year = "2021"
+status = "Referred to PROFESSIONAL LICENSURE, Jan. 12, 2021 [House]"
+title = "An Act amending Title 63 (Professions and Occupations (State Licensed)) of the Pennsylvania Consolidated Statutes, in powers and duties, further providing for hearing examiners."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2021/hb131"
+
+[[actions]]
+action = "Referred to"
+body = "PROFESSIONAL LICENSURE"
+chamber = "house"
+date = "2021-01-12"
+full_action = "Referred to PROFESSIONAL LICENSURE, Jan. 12, 2021 [House]"
+pn = "0097"
+seq = 1
+
+[[printers_numbers]]
+pn = "0097"
+seq = 1
+
+[[sponsors]]
+member_id = "rothman_h87"
+palegis_name = "ROTHMAN"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "mullins"
+palegis_name = "MULLINS"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "ciresi"
+palegis_name = "CIRESI"
+role = "co"
+seq = 2

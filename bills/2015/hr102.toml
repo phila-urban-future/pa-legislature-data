@@ -1,0 +1,71 @@
+bill_id = "hr102"
+chamber = "house"
+outcome = "passed"
+palegis_id = "20150HR0102"
+prime_sponsor = "saylor"
+session_year = "2015"
+status = "Adopted, March 3, 2015 (199-0) [House]"
+title = "A Resolution establishing the select subcommittee on Technical Education and Career Readiness to investigate, review and make recommendations concerning career training programs to ensure that every student has the opportunity to pursue a meaningful career."
+type = "House Resolution"
+url = "https://www.palegis.us/legislation/bills/2015/hr102"
+
+[[actions]]
+action = "Referred to"
+body = "EDUCATION"
+chamber = "house"
+date = "2015-02-18"
+full_action = "Referred to EDUCATION, Feb. 18, 2015 [House]"
+pn = "0567"
+seq = 1
+
+[[actions]]
+action = "Reported as committed"
+body = "EDUCATION"
+chamber = "house"
+date = "2015-02-25"
+full_action = "Reported as committed, Feb. 25, 2015 [House]"
+pn = "0567"
+seq = 2
+
+[[actions]]
+action = "Adopted"
+chamber = "house"
+date = "2015-03-03"
+full_action = "Adopted, March 3, 2015 (199-0) [House]"
+pn = "0567"
+seq = 3
+tally = "199-0"
+
+[[printers_numbers]]
+pn = "0567"
+seq = 1
+
+[[sponsors]]
+member_id = "saylor"
+palegis_name = "SAYLOR"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "roebuck"
+palegis_name = "ROEBUCK"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "mackenzie_h134"
+palegis_name = "MACKENZIE"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "kortz"
+palegis_name = "KORTZ"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "davis"
+palegis_name = "DAVIS"
+role = "co"
+seq = 4

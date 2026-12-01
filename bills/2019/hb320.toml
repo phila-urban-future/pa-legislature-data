@@ -1,0 +1,110 @@
+bill_id = "hb320"
+chamber = "house"
+outcome = "died"
+palegis_id = "20190HB0320"
+prime_sponsor = "ryan"
+session_year = "2019"
+status = "Laid on the table, June 10, 2019 [House]"
+title = "An Act amending Title 53 (Municipalities Generally) of the Pennsylvania Consolidated Statutes, in general provisions, further providing for definitions; in miscellaneous provisions, repealing provisions relating to qualified interest rate management agreements, further providing for financial reporting, providing for application of subchapter, for definitions, for qualified interest rate management agreements and for interest rate risk and interest cost management in first class cities and counties; and making editorial changes."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2019/hb320"
+
+[[actions]]
+action = "Referred to"
+body = "LOCAL GOVERNMENT"
+chamber = "house"
+date = "2019-02-01"
+full_action = "Referred to LOCAL GOVERNMENT, Feb. 1, 2019 [House]"
+pn = "0299"
+seq = 1
+
+[[actions]]
+action = "Reported as amended"
+body = "LOCAL GOVERNMENT"
+chamber = "house"
+date = "2019-04-17"
+full_action = "Reported as amended, April 17, 2019 [House]"
+pn = "1494"
+seq = 2
+
+[[actions]]
+action = "First consideration"
+chamber = "house"
+date = "2019-04-17"
+full_action = "First consideration, April 17, 2019 [House]"
+pn = "1494"
+seq = 3
+
+[[actions]]
+action = "Laid on the table"
+chamber = "house"
+date = "2019-04-17"
+full_action = "Laid on the table, April 17, 2019 [House]"
+pn = "1494"
+seq = 4
+
+[[actions]]
+action = "Removed from table"
+chamber = "house"
+date = "2019-06-10"
+full_action = "Removed from table, June 10, 2019 [House]"
+pn = "1494"
+seq = 5
+
+[[actions]]
+action = "Laid on the table"
+chamber = "house"
+date = "2019-06-10"
+full_action = "Laid on the table, June 10, 2019 [House]"
+pn = "1494"
+seq = 6
+
+[[printers_numbers]]
+pn = "1494"
+seq = 1
+
+[[printers_numbers]]
+pn = "0299"
+seq = 2
+
+[[sponsors]]
+member_id = "ryan"
+palegis_name = "RYAN"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "keefer_h92"
+palegis_name = "KEEFER"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "pickett"
+palegis_name = "PICKETT"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "rothman_h87"
+palegis_name = "ROTHMAN"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "gleim"
+palegis_name = "GLEIM"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "mullins"
+palegis_name = "MULLINS"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "wheeland"
+palegis_name = "WHEELAND"
+role = "co"
+seq = 6

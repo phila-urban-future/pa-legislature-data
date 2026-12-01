@@ -1,0 +1,44 @@
+bill_id = "hb340"
+chamber = "house"
+cosponsorship_memo_title = "Conewago Township Road in York County Transfer to State Highway"
+cosponsorship_memo_url = "https://www.palegis.us/house/co-sponsorship/memo?memoID=43804&document=HB340"
+outcome = "pending"
+palegis_id = "20250HB0340"
+prime_sponsor = "d_orsie"
+session_year = "2025"
+status = "Referred to TRANSPORTATION"
+title = "An Act amending the act of June 22, 1931 (P.L.594, No.203), referred to as the Township State Highway Law, adding a route in York County."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2025/hb340"
+
+[[actions]]
+action = "Referred to"
+body = "TRANSPORTATION"
+chamber = "house"
+date = "2025-01-27"
+full_action = "Referred to TRANSPORTATION, Jan. 27, 2025"
+pn = "0295"
+seq = 1
+
+[[printers_numbers]]
+pdf_url = "https://www.palegis.us/legislation/bills/text/PDF/2025/0/HB0340/PN0295"
+pn = "0295"
+seq = 1
+
+[[sponsors]]
+member_id = "d_orsie"
+palegis_name = "D'ORSIE"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "jones_mike"
+palegis_name = "M. JONES"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "rowe"
+palegis_name = "ROWE"
+role = "co"
+seq = 2

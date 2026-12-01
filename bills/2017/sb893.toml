@@ -1,0 +1,35 @@
+bill_id = "sb893"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20170SB0893"
+prime_sponsor = "dinniman"
+session_year = "2017"
+status = "Referred to TRANSPORTATION, Sept. 26, 2017 [Senate]"
+title = "An Act amending the act of December 15, 1971 (P.L.596, No.160), known as the Outdoor Advertising Control Act of 1971, further providing for control criteria for size, spacing and lighting."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2017/sb893"
+
+[[actions]]
+action = "Referred to"
+body = "TRANSPORTATION"
+chamber = "senate"
+date = "2017-09-26"
+full_action = "Referred to TRANSPORTATION, Sept. 26, 2017 [Senate]"
+pn = "1204"
+seq = 1
+
+[[printers_numbers]]
+pn = "1204"
+seq = 1
+
+[[sponsors]]
+member_id = "dinniman"
+palegis_name = "DINNIMAN"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "yudichak"
+palegis_name = "YUDICHAK"
+role = "co"
+seq = 1

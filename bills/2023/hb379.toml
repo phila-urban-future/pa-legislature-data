@@ -1,0 +1,53 @@
+bill_id = "hb379"
+chamber = "house"
+outcome = "died"
+palegis_id = "20230HB0379"
+prime_sponsor = "isaacson"
+session_year = "2023"
+status = "Referred to HOUSING AND COMMUNITY DEVELOPMENT, March 14, 2023 [House]"
+title = "An Act amending the act of November 10, 1999 (P.L.491, No.45), known as the Pennsylvania Construction Code Act, providing for deconstruction standards; and imposing penalties."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2023/hb379"
+
+[[actions]]
+action = "Referred to"
+body = "HOUSING AND COMMUNITY DEVELOPMENT"
+chamber = "house"
+date = "2023-03-14"
+full_action = "Referred to HOUSING AND COMMUNITY DEVELOPMENT, March 14, 2023 [House]"
+pn = "0346"
+seq = 1
+
+[[printers_numbers]]
+pn = "0346"
+seq = 1
+
+[[sponsors]]
+member_id = "isaacson"
+palegis_name = "ISAACSON"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "neilson"
+palegis_name = "NEILSON"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "giral"
+palegis_name = "GIRAL"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "madden"
+palegis_name = "MADDEN"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "sanchez"
+palegis_name = "SANCHEZ"
+role = "co"
+seq = 4

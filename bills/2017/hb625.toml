@@ -1,0 +1,65 @@
+bill_id = "hb625"
+chamber = "house"
+outcome = "died"
+palegis_id = "20170HB0625"
+prime_sponsor = "murt"
+session_year = "2017"
+status = "Referred to FINANCE, Feb. 24, 2017 [House]"
+title = "An Act amending the act of March 4, 1971 (P.L.6, No.2), known as the Tax Reform Code of 1971, in insurance premiums tax, further providing for definitions, for imposition of tax and for credits for assessments paid; and making editorial changes."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2017/hb625"
+
+[[actions]]
+action = "Referred to"
+body = "FINANCE"
+chamber = "house"
+date = "2017-02-24"
+full_action = "Referred to FINANCE, Feb. 24, 2017 [House]"
+pn = "0662"
+seq = 1
+
+[[printers_numbers]]
+pn = "0662"
+seq = 1
+
+[[sponsors]]
+member_id = "murt"
+palegis_name = "MURT"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "bullock"
+palegis_name = "BULLOCK"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "dean"
+palegis_name = "DEAN"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "gainey"
+palegis_name = "GAINEY"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "mcneill"
+palegis_name = "McNEILL"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "rozzi"
+palegis_name = "ROZZI"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "kinsey"
+palegis_name = "KINSEY"
+role = "co"
+seq = 6

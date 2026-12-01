@@ -1,0 +1,51 @@
+bill_id = "hr546"
+chamber = "house"
+outcome = "passed"
+palegis_id = "20230HR0546"
+prime_sponsor = "mako"
+session_year = "2023"
+status = "(Remarks see House Journal Page ), Sept. 30, 2024 [House]"
+title = "A Resolution honoring the life and service of the Honorable Frank W. Yandrisevits, a former member from Northampton, who died May 20, 2024, at 69 years of age."
+type = "House Resolution"
+url = "https://www.palegis.us/legislation/bills/2023/hr546"
+
+[[actions]]
+action = "INTRODUCED AS NONCONTROVERSIAL RESOLUTION UNDER RULE 35"
+chamber = "house"
+date = "2024-09-27"
+full_action = "INTRODUCED AS NONCONTROVERSIAL RESOLUTION UNDER RULE 35, Sept. 27, 2024 [House]"
+pn = "3656"
+seq = 1
+
+[[actions]]
+action = "Adopted"
+chamber = "house"
+date = "2024-09-30"
+full_action = "Adopted, Sept. 30, 2024 (202-0) [House]"
+pn = "3656"
+seq = 2
+tally = "202-0"
+
+[[actions]]
+action = "(Remarks see House Journal Page"
+chamber = "house"
+date = "2024-09-30"
+full_action = "(Remarks see House Journal Page ), Sept. 30, 2024 [House]"
+pn = "3656"
+seq = 3
+
+[[printers_numbers]]
+pn = "3656"
+seq = 1
+
+[[sponsors]]
+member_id = "mako"
+palegis_name = "MAKO"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "flood"
+palegis_name = "FLOOD"
+role = "co"
+seq = 1

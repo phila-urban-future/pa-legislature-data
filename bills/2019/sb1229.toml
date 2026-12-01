@@ -1,0 +1,80 @@
+bill_id = "sb1229"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20190SB1229"
+prime_sponsor = "laughlin"
+session_year = "2019"
+status = "First consideration, Oct. 21, 2020 [Senate]"
+title = "An Act amending the act of May 17, 1921 (P.L.682, No.284), known as The Insurance Company Law of 1921, in general provisions relating to insurance companies, associations and exchanges, further providing for service contract exclusion."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2019/sb1229"
+
+[[actions]]
+action = "Referred to"
+body = "BANKING AND INSURANCE"
+chamber = "senate"
+date = "2020-07-13"
+full_action = "Referred to BANKING AND INSURANCE, July 13, 2020 [Senate]"
+pn = "1847"
+seq = 1
+
+[[actions]]
+action = "Reported as amended"
+body = "BANKING AND INSURANCE"
+chamber = "senate"
+date = "2020-10-21"
+full_action = "Reported as amended, Oct. 21, 2020 [Senate]"
+pn = "2109"
+seq = 2
+
+[[actions]]
+action = "First consideration"
+chamber = "senate"
+date = "2020-10-21"
+full_action = "First consideration, Oct. 21, 2020 [Senate]"
+pn = "2109"
+seq = 3
+
+[[printers_numbers]]
+pn = "2109"
+seq = 1
+
+[[printers_numbers]]
+pn = "1847"
+seq = 2
+
+[[sponsors]]
+member_id = "laughlin"
+palegis_name = "LAUGHLIN"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "tartaglione"
+palegis_name = "TARTAGLIONE"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "pittman"
+palegis_name = "PITTMAN"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "mensch"
+palegis_name = "MENSCH"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "hutchinson"
+palegis_name = "HUTCHINSON"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "aument"
+palegis_name = "AUMENT"
+role = "co"
+seq = 5

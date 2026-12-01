@@ -1,0 +1,41 @@
+bill_id = "sb29"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20170SB0029"
+prime_sponsor = "farnese"
+session_year = "2017"
+status = "Referred to JUDICIARY, Jan. 12, 2017 [Senate]"
+title = "An Act amending Title 18 (Crimes and Offenses) of the Pennsylvania Consolidated Statutes, in firearms and other dangerous articles, further providing for the offense of persons not to possess, use, manufacture, control, sell or transfer firearms."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2017/sb29"
+
+[[actions]]
+action = "Referred to"
+body = "JUDICIARY"
+chamber = "senate"
+date = "2017-01-12"
+full_action = "Referred to JUDICIARY, Jan. 12, 2017 [Senate]"
+pn = "0010"
+seq = 1
+
+[[printers_numbers]]
+pn = "0010"
+seq = 1
+
+[[sponsors]]
+member_id = "farnese"
+palegis_name = "FARNESE"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "hughes"
+palegis_name = "HUGHES"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "williams_anthony"
+palegis_name = "WILLIAMS"
+role = "co"
+seq = 2

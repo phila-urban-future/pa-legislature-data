@@ -1,0 +1,32 @@
+bill_id = "sb1010"
+chamber = "senate"
+cosponsorship_memo_title = "A Two-Year Budget"
+cosponsorship_memo_url = "https://www.palegis.us/senate/co-sponsorship/memo?memoID=47050&document=SB1010"
+outcome = "pending"
+palegis_id = "20250SB1010"
+prime_sponsor = "boscola"
+session_year = "2025"
+status = "Referred to STATE GOVERNMENT"
+title = "A Joint Resolution proposing integrated amendments to the Constitution of the Commonwealth of Pennsylvania, changing the Commonwealth's fiscal period from one year to two years."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2025/sb1010"
+
+[[actions]]
+action = "Referred to"
+body = "STATE GOVERNMENT"
+chamber = "senate"
+date = "2025-11-24"
+full_action = "Referred to STATE GOVERNMENT, Nov. 24, 2025"
+pn = "1324"
+seq = 1
+
+[[printers_numbers]]
+pdf_url = "https://www.palegis.us/legislation/bills/text/PDF/2025/0/SB1010/PN1324"
+pn = "1324"
+seq = 1
+
+[[sponsors]]
+member_id = "boscola"
+palegis_name = "BOSCOLA"
+role = "prime"
+seq = 0

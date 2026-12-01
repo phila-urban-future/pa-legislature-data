@@ -1,0 +1,36 @@
+bill_id = "sr464"
+chamber = "senate"
+outcome = "passed"
+palegis_id = "20150SR0464"
+prime_sponsor = "mcilhinney"
+session_year = "2015"
+status = "(Remarks see Senate Journal Page 917), Oct. 18, 2016 [Senate]"
+title = 'A Resolution designating the month of October 2016 as "Lewy Body Dementia Awareness Month" in Pennsylvania.'
+type = "Senate Resolution"
+url = "https://www.palegis.us/legislation/bills/2015/sr464"
+
+[[actions]]
+action = "Introduced and adopted"
+chamber = "senate"
+date = "2016-10-18"
+full_action = "Introduced and adopted, Oct. 18, 2016 [Senate]"
+pn = "2173"
+seq = 1
+
+[[actions]]
+action = "(Remarks see Senate Journal Page"
+chamber = "senate"
+date = "2016-10-18"
+full_action = "(Remarks see Senate Journal Page 917), Oct. 18, 2016 [Senate]"
+pn = "2173"
+seq = 2
+
+[[printers_numbers]]
+pn = "2173"
+seq = 1
+
+[[sponsors]]
+member_id = "mcilhinney"
+palegis_name = "McILHINNEY"
+role = "prime"
+seq = 0

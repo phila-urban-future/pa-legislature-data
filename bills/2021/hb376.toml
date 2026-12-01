@@ -1,0 +1,88 @@
+bill_id = "hb376"
+chamber = "house"
+outcome = "died"
+palegis_id = "20210HB0376"
+prime_sponsor = "davis_h35"
+session_year = "2021"
+status = "Laid on the table, June 16, 2021 [House]"
+title = "An Act amending Title 66 (Public Utilities) of the Pennsylvania Consolidated Statutes, in service and facilities, further providing for definitions."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2021/hb376"
+
+[[actions]]
+action = "Referred to"
+body = "CONSUMER AFFAIRS"
+chamber = "house"
+date = "2021-02-03"
+full_action = "Referred to CONSUMER AFFAIRS, Feb. 3, 2021 [House]"
+pn = "0348"
+seq = 1
+
+[[actions]]
+action = "Reported as committed"
+body = "CONSUMER AFFAIRS"
+chamber = "house"
+date = "2021-04-19"
+full_action = "Reported as committed, April 19, 2021 [House]"
+pn = "0348"
+seq = 2
+
+[[actions]]
+action = "First consideration"
+chamber = "house"
+date = "2021-04-19"
+full_action = "First consideration, April 19, 2021 [House]"
+pn = "0348"
+seq = 3
+
+[[actions]]
+action = "Laid on the table"
+chamber = "house"
+date = "2021-04-19"
+full_action = "Laid on the table, April 19, 2021 [House]"
+pn = "0348"
+seq = 4
+
+[[actions]]
+action = "Removed from table"
+chamber = "house"
+date = "2021-06-16"
+full_action = "Removed from table, June 16, 2021 [House]"
+pn = "0348"
+seq = 5
+
+[[actions]]
+action = "Laid on the table"
+chamber = "house"
+date = "2021-06-16"
+full_action = "Laid on the table, June 16, 2021 [House]"
+pn = "0348"
+seq = 6
+
+[[printers_numbers]]
+pn = "0348"
+seq = 1
+
+[[sponsors]]
+member_id = "davis_h35"
+palegis_name = "A. DAVIS"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "burgos"
+palegis_name = "BURGOS"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "snyder"
+palegis_name = "SNYDER"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "ciresi"
+palegis_name = "CIRESI"
+role = "co"
+seq = 3

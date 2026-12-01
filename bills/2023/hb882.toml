@@ -1,0 +1,59 @@
+bill_id = "hb882"
+chamber = "house"
+outcome = "died"
+palegis_id = "20230HB0882"
+prime_sponsor = "mackenzie_h187"
+session_year = "2023"
+status = "Referred to LABOR AND INDUSTRY, April 10, 2023 [House]"
+title = "An Act providing for school-to-work programs; establishing the CareerBound program; providing for a tax credit; and conferring powers and imposing duties on the Department of Community and Economic Development and the Department of Labor and Industry."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2023/hb882"
+
+[[actions]]
+action = "Referred to"
+body = "LABOR AND INDUSTRY"
+chamber = "house"
+date = "2023-04-10"
+full_action = "Referred to LABOR AND INDUSTRY, April 10, 2023 [House]"
+pn = "0858"
+seq = 1
+
+[[printers_numbers]]
+pn = "0858"
+seq = 1
+
+[[sponsors]]
+member_id = "mackenzie_h187"
+palegis_name = "R. MACKENZIE"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "mackenzie"
+palegis_name = "M. MACKENZIE"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "marcell"
+palegis_name = "MARCELL"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "scheuren"
+palegis_name = "SCHEUREN"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "solomon"
+palegis_name = "SOLOMON"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "staats"
+palegis_name = "STAATS"
+role = "co"
+seq = 5

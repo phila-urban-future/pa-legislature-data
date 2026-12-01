@@ -1,0 +1,47 @@
+bill_id = "hb2004"
+chamber = "house"
+outcome = "died"
+palegis_id = "20170HB2004"
+prime_sponsor = "boback"
+session_year = "2017"
+status = "Referred to ENVIRONMENTAL RESOURCES AND ENERGY, Jan. 9, 2018 [House]"
+title = "An Act providing for the erosion and sedimentation program to be administered by delegation agreements between the Department of Environmental Protection and conservation districts."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2017/hb2004"
+
+[[actions]]
+action = "Referred to"
+body = "ENVIRONMENTAL RESOURCES AND ENERGY"
+chamber = "house"
+date = "2018-01-09"
+full_action = "Referred to ENVIRONMENTAL RESOURCES AND ENERGY, Jan. 9, 2018 [House]"
+pn = "2872"
+seq = 1
+
+[[printers_numbers]]
+pn = "2872"
+seq = 1
+
+[[sponsors]]
+member_id = "boback"
+palegis_name = "BOBACK"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "millard"
+palegis_name = "MILLARD"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "murt"
+palegis_name = "MURT"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "helm"
+palegis_name = "HELM"
+role = "co"
+seq = 3

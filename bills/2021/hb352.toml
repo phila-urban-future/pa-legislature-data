@@ -1,0 +1,53 @@
+bill_id = "hb352"
+chamber = "house"
+outcome = "died"
+palegis_id = "20210HB0352"
+prime_sponsor = "isaacson"
+session_year = "2021"
+status = "Referred to JUDICIARY, Feb. 3, 2021 [House]"
+title = "An Act amending Title 18 (Crimes and Offenses) of the Pennsylvania Consolidated Statutes, in sexual offenses, providing for the offense of unsolicited dissemination of intimate image."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2021/hb352"
+
+[[actions]]
+action = "Referred to"
+body = "JUDICIARY"
+chamber = "house"
+date = "2021-02-03"
+full_action = "Referred to JUDICIARY, Feb. 3, 2021 [House]"
+pn = "0326"
+seq = 1
+
+[[printers_numbers]]
+pn = "0326"
+seq = 1
+
+[[sponsors]]
+member_id = "isaacson"
+palegis_name = "ISAACSON"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "galloway"
+palegis_name = "GALLOWAY"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "hohenstein"
+palegis_name = "HOHENSTEIN"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "schweyer_h22"
+palegis_name = "SCHWEYER"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "shusterman"
+palegis_name = "SHUSTERMAN"
+role = "co"
+seq = 4

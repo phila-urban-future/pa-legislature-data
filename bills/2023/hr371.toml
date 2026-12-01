@@ -1,0 +1,53 @@
+bill_id = "hr371"
+chamber = "house"
+outcome = "died"
+palegis_id = "20230HR0371"
+prime_sponsor = "schlegel"
+session_year = "2023"
+status = "Referred to FINANCE, April 3, 2024 [House]"
+title = 'A Resolution designating May 29, 2024, as "College and Career Savings Day" in Pennsylvania.'
+type = "House Resolution"
+url = "https://www.palegis.us/legislation/bills/2023/hr371"
+
+[[actions]]
+action = "Referred to"
+body = "FINANCE"
+chamber = "house"
+date = "2024-04-03"
+full_action = "Referred to FINANCE, April 3, 2024 [House]"
+pn = "2853"
+seq = 1
+
+[[printers_numbers]]
+pn = "2853"
+seq = 1
+
+[[sponsors]]
+member_id = "schlegel"
+palegis_name = "SCHLEGEL"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "flick"
+palegis_name = "FLICK"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "kinsey"
+palegis_name = "KINSEY"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "rowe"
+palegis_name = "ROWE"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "zimmerman"
+palegis_name = "ZIMMERMAN"
+role = "co"
+seq = 4

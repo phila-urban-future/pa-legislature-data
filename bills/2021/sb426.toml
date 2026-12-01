@@ -1,0 +1,127 @@
+bill_id = "sb426"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20210SB0426"
+prime_sponsor = "gordner"
+session_year = "2021"
+status = "Referred to STATE GOVERNMENT, May 26, 2021 [House]"
+title = "An Act amending the act of June 25, 1982 (P.L.633, No.181), known as the Regulatory Review Act, further providing for definitions, for proposed regulations and procedures for review, for final-form regulations and final-omitted regulations and procedures for review and for procedures for subsequent review of disapproved final-form or final-omitted regulations."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2021/sb426"
+
+[[actions]]
+action = "Referred to"
+body = "INTERGOVERNMENTAL OPERATIONS"
+chamber = "senate"
+date = "2021-03-15"
+full_action = "Referred to INTERGOVERNMENTAL OPERATIONS, March 15, 2021 [Senate]"
+pn = "0430"
+seq = 1
+
+[[actions]]
+action = "Reported as committed"
+body = "INTERGOVERNMENTAL OPERATIONS"
+chamber = "senate"
+date = "2021-04-27"
+full_action = "Reported as committed, April 27, 2021 [Senate]"
+pn = "0430"
+seq = 2
+
+[[actions]]
+action = "First consideration"
+chamber = "senate"
+date = "2021-04-27"
+full_action = "First consideration, April 27, 2021 [Senate]"
+pn = "0430"
+seq = 3
+
+[[actions]]
+action = "Second consideration"
+chamber = "senate"
+date = "2021-04-28"
+full_action = "Second consideration, April 28, 2021 [Senate]"
+pn = "0430"
+seq = 4
+
+[[actions]]
+action = "Third consideration and final passage"
+chamber = "senate"
+date = "2021-05-25"
+full_action = "Third consideration and final passage, May 25, 2021 (27-20) [Senate]"
+pn = "0430"
+seq = 5
+tally = "27-20"
+
+[[actions]]
+action = "In the House"
+chamber = "house"
+full_action = "In the House [House]"
+pn = "0430"
+seq = 6
+
+[[actions]]
+action = "Referred to"
+body = "STATE GOVERNMENT"
+chamber = "house"
+date = "2021-05-26"
+full_action = "Referred to STATE GOVERNMENT, May 26, 2021 [House]"
+pn = "0430"
+seq = 7
+
+[[printers_numbers]]
+pn = "0430"
+seq = 1
+
+[[sponsors]]
+member_id = "gordner"
+palegis_name = "GORDNER"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "mensch"
+palegis_name = "MENSCH"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "martin"
+palegis_name = "MARTIN"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "ward_judy"
+palegis_name = "J. WARD"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "brooks"
+palegis_name = "BROOKS"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "scavello"
+palegis_name = "SCAVELLO"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "yudichak"
+palegis_name = "YUDICHAK"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "stefano"
+palegis_name = "STEFANO"
+role = "co"
+seq = 7
+
+[[sponsors]]
+member_id = "pittman"
+palegis_name = "PITTMAN"
+role = "co"
+seq = 8

@@ -1,0 +1,49 @@
+---
+import Layout from "../../../layouts/Layout.astro";
+import DistrictMap from "../../../components/DistrictMap.astro";
+import { type District, cap, getStore, mapForSession, sessionLabel } from "../../../lib/data";
+
+export function getStaticPaths() {
+  return [...getStore().districts.values()].map((d) => ({ params: { map: d.map, id: d.district_id }, props: { d } }));
+}
+interface Props { d: District }
+const { d } = Astro.props;
+const base = import.meta.env.BASE_URL.replace(/\/$/, "");
+const { members } = getStore();
+const holders = [...members.values()].flatMap((m) => m.terms
+  .filter((t) => t.chamber === d.chamber && t.district === d.district && (t.map ?? mapForSession(t.session_year)) === d.map)
+  .map((t) => ({ m, t }))).sort((a, b) => b.t.session_year.localeCompare(a.t.session_year));
+const pct = (x?: number) => (x == null ? "—" : `${Math.round(x * 100)}%`);
+const money = (x?: number) => (x == null ? "—" : `$${x.toLocaleString()}`);
+const f = d.facts ?? {};
+const other = d.chamber === "house" ? "Senate" : "House";
+---
+<Layout title={`${cap(d.chamber)} District ${d.district}`}>
+  <p class="small muted"><a href={`${base}/districts/`}>Districts</a> › {d.map} map</p>
+  <h1>{cap(d.chamber)} District {d.district}</h1>
+  <p>{holders.map(({ m, t }, i) => <>{i > 0 && " · "}<a href={`${base}/members/${m.member_id}/`}>{m.full_name}</a> <span class={`party-${t.party}`}>({t.party})</span> <span class="muted small">{sessionLabel(t.session_year)}</span></>)}</p>
+  <DistrictMap spec={{ chamber: d.chamber, map: d.map, entries: {}, unplaced: [] }} highlight={d.district} height={300} />
+  <div class="cols">
+    <dl class="facts small">
+      <dt>Population</dt><dd>{d.population?.toLocaleString() ?? "—"}</dd>
+      <dt>Land area</dt><dd>{d.land_area_sq_mi ?? "—"} sq mi</dd>
+      <dt>Counties</dt><dd>{d.top_counties?.map((c) => `${c.name} (${pct(c.population_share)})`).join(", ")}</dd>
+      <dt>Municipalities</dt><dd>{d.top_municipalities?.map((c) => `${c.name} (${pct(c.population_share)})`).join(", ")}</dd>
+      <dt>Median household income</dt><dd>{money(f.median_household_income)}</dd>
+      <dt>Median home value</dt><dd>{money(f.median_home_value)}</dd>
+      <dt>Renters cost-burdened</dt><dd>{f.rent_burdened_pct ?? "—"}%</dd>
+      <dt>Homes permitted per 1,000 residents a year</dt><dd>{f.permits_per_1k_per_year ?? "—"}</dd>
+      <dt>Population change 2020–24</dt><dd>{f.pop_change_2020_to_2024_pct ?? "—"}%</dd>
+    </dl>
+    <div>
+      <h3>Overlapping {other} districts</h3>
+      <ul class="small">
+        {(d.overlapping_districts ?? []).map((o) => (
+          <li><a href={`${base}/districts/${d.map}/${o.chamber}-${o.district}/`}>{cap(o.chamber)} {o.district}</a>:
+            {pct(o.share_of_house_district)} of the House district, {pct(o.share_of_senate_district)} of the Senate district</li>))}
+      </ul>
+    </div>
+  </div>
+  {d.facts_source && <p class="small muted">Sources: {d.facts_source}</p>}
+</Layout>
+<style>.cols { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 24px; }</style>

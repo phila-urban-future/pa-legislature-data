@@ -1,0 +1,59 @@
+bill_id = "sb965"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20170SB0965"
+prime_sponsor = "farnese"
+session_year = "2017"
+status = "Referred to LOCAL GOVERNMENT, Nov. 29, 2017 [Senate]"
+title = "An Act amending Title 53 (Municipalities Generally) of the Pennsylvania Consolidated Statutes, in parking authorities, further providing for purposes and powers, for bonds, for money of authority and for management of authority funds in cities of the first class."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2017/sb965"
+
+[[actions]]
+action = "Referred to"
+body = "LOCAL GOVERNMENT"
+chamber = "senate"
+date = "2017-11-29"
+full_action = "Referred to LOCAL GOVERNMENT, Nov. 29, 2017 [Senate]"
+pn = "1354"
+seq = 1
+
+[[printers_numbers]]
+pn = "1354"
+seq = 1
+
+[[sponsors]]
+member_id = "farnese"
+palegis_name = "FARNESE"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "street"
+palegis_name = "STREET"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "hughes"
+palegis_name = "HUGHES"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "haywood"
+palegis_name = "HAYWOOD"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "costa"
+palegis_name = "COSTA"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "tartaglione"
+palegis_name = "TARTAGLIONE"
+role = "co"
+seq = 5

@@ -1,0 +1,64 @@
+bill_id = "hr360"
+chamber = "house"
+outcome = "passed"
+palegis_id = "20250HR0360"
+prime_sponsor = "miller_brett"
+session_year = "2025"
+status = "(Remarks see House Journal Page 1498-1500)"
+title = 'A Resolution noting with sadness the death of the Honorable Katherine "Katie" True, former eight-term member of the House of Representatives from Lancaster County, who died October 7, 2025.'
+type = "House Resolution"
+url = "https://www.palegis.us/legislation/bills/2025/hr360"
+
+[[actions]]
+action = "INTRODUCED AS NONCONTROVERSIAL RESOLUTION UNDER RULE 35"
+chamber = "house"
+date = "2026-02-19"
+full_action = "INTRODUCED AS NONCONTROVERSIAL RESOLUTION UNDER RULE 35, Oct. 27, 2025"
+pn = "2529"
+seq = 1
+
+[[actions]]
+action = "Adopted"
+chamber = "house"
+date = "2025-10-28"
+full_action = "Adopted, Oct. 28, 2025 (203-0)"
+pn = "2529"
+seq = 2
+tally = "203-0"
+
+[[actions]]
+action = "(Remarks see House Journal Page"
+chamber = "house"
+date = "2026-06-05"
+full_action = "(Remarks see House Journal Page 1498-1500), Oct. 28, 2025"
+pn = "2529"
+seq = 3
+
+[[printers_numbers]]
+pdf_url = "https://www.palegis.us/legislation/bills/text/PDF/2025/0/HR0360/PN2529"
+pn = "2529"
+seq = 1
+
+[[sponsors]]
+member_id = "miller_brett"
+palegis_name = "B. MILLER"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "fee"
+palegis_name = "FEE"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "cutler"
+palegis_name = "CUTLER"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "davidson"
+palegis_name = "DAVIDSON"
+role = "co"
+seq = 3

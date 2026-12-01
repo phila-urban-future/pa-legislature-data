@@ -1,0 +1,41 @@
+bill_id = "hb836"
+chamber = "house"
+outcome = "died"
+palegis_id = "20170HB0836"
+prime_sponsor = "murt"
+session_year = "2017"
+status = "Referred to EDUCATION, March 13, 2017 [House]"
+title = "An Act amending the act of March 10, 1949 (P.L.30, No.14), known as the Public School Code of 1949, in the State System of Higher Education, further providing for project contracts."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2017/hb836"
+
+[[actions]]
+action = "Referred to"
+body = "EDUCATION"
+chamber = "house"
+date = "2017-03-13"
+full_action = "Referred to EDUCATION, March 13, 2017 [House]"
+pn = "0918"
+seq = 1
+
+[[printers_numbers]]
+pn = "0918"
+seq = 1
+
+[[sponsors]]
+member_id = "murt"
+palegis_name = "MURT"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "baker_h68"
+palegis_name = "BAKER"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "millard"
+palegis_name = "MILLARD"
+role = "co"
+seq = 2

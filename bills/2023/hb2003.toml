@@ -1,0 +1,59 @@
+bill_id = "hb2003"
+chamber = "house"
+outcome = "died"
+palegis_id = "20230HB2003"
+prime_sponsor = "kaufer"
+session_year = "2023"
+status = "Referred to FINANCE, Feb. 1, 2024 [House]"
+title = "An Act amending the act of April 9, 1929 (P.L.343, No.176), known as The Fiscal Code, in Treasury Department, further providing for investment of moneys."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2023/hb2003"
+
+[[actions]]
+action = "Referred to"
+body = "FINANCE"
+chamber = "house"
+date = "2024-02-01"
+full_action = "Referred to FINANCE, Feb. 1, 2024 [House]"
+pn = "2558"
+seq = 1
+
+[[printers_numbers]]
+pn = "2558"
+seq = 1
+
+[[sponsors]]
+member_id = "kaufer"
+palegis_name = "KAUFER"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "greiner"
+palegis_name = "GREINER"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "adams"
+palegis_name = "ADAMS"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "neilson"
+palegis_name = "NEILSON"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "brennan"
+palegis_name = "BRENNAN"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "daley"
+palegis_name = "DALEY"
+role = "co"
+seq = 5

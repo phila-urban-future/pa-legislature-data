@@ -1,0 +1,57 @@
+bill_id = "hr317"
+chamber = "house"
+outcome = "passed"
+palegis_id = "20150HR0317"
+prime_sponsor = "markosek"
+session_year = "2015"
+status = "(Remarks see House Journal Page 707-708), May 6, 2015 [House]"
+title = "A Resolution honoring the life and service of the Reverend Theodore M. Hesburgh, who led the University of Notre Dame as university president, and extending condolences to those whose lives were positively impacted by him."
+type = "House Resolution"
+url = "https://www.palegis.us/legislation/bills/2015/hr317"
+
+[[actions]]
+action = "INTRODUCED AS NONCONTROVERSIAL RESOLUTION UNDER RULE 35"
+chamber = "house"
+date = "2015-05-05"
+full_action = "INTRODUCED AS NONCONTROVERSIAL RESOLUTION UNDER RULE 35, May 5, 2015 [House]"
+pn = "1434"
+seq = 1
+
+[[actions]]
+action = "Adopted"
+chamber = "house"
+date = "2015-05-06"
+full_action = "Adopted, May 6, 2015 (197-0) [House]"
+pn = "1434"
+seq = 2
+tally = "197-0"
+
+[[actions]]
+action = "(Remarks see House Journal Page"
+chamber = "house"
+date = "2015-05-06"
+full_action = "(Remarks see House Journal Page 707-708), May 6, 2015 [House]"
+pn = "1434"
+seq = 3
+
+[[printers_numbers]]
+pn = "1434"
+seq = 1
+
+[[sponsors]]
+member_id = "markosek"
+palegis_name = "MARKOSEK"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "turzai"
+palegis_name = "TURZAI"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "mcginnis"
+palegis_name = "McGINNIS"
+role = "co"
+seq = 2

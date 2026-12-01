@@ -1,0 +1,59 @@
+bill_id = "hb793"
+chamber = "house"
+outcome = "died"
+palegis_id = "20190HB0793"
+prime_sponsor = "greiner"
+session_year = "2019"
+status = "Referred to FINANCE, March 12, 2019 [House]"
+title = "An Act amending the act of May 25, 1945 (P.L.1050, No.394), known as the Local Tax Collection Law, further providing for bonds of tax collectors; and providing for optional alternative tax collection agreements."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2019/hb793"
+
+[[actions]]
+action = "Referred to"
+body = "FINANCE"
+chamber = "house"
+date = "2019-03-12"
+full_action = "Referred to FINANCE, March 12, 2019 [House]"
+pn = "0873"
+seq = 1
+
+[[printers_numbers]]
+pn = "0873"
+seq = 1
+
+[[sponsors]]
+member_id = "greiner"
+palegis_name = "GREINER"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "mentzer"
+palegis_name = "MENTZER"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "fee"
+palegis_name = "FEE"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "ryan"
+palegis_name = "RYAN"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "grove"
+palegis_name = "GROVE"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "bernstine_h10"
+palegis_name = "BERNSTINE"
+role = "co"
+seq = 5

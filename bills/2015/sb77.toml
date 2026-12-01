@@ -1,0 +1,206 @@
+act_number = 65
+bill_id = "sb77"
+chamber = "senate"
+outcome = "passed"
+palegis_id = "20150SB0077"
+prime_sponsor = "alloway"
+session_year = "2015"
+status = "Act No. 65"
+title = "An Act amending Title 34 (Game) of the Pennsylvania Consolidated Statutes, in special licenses and permits, further providing for dog training areas."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2015/sb77"
+
+[[actions]]
+action = "Referred to"
+body = "GAME AND FISHERIES"
+chamber = "senate"
+date = "2015-01-14"
+full_action = "Referred to GAME AND FISHERIES, Jan. 14, 2015 [Senate]"
+pn = "0053"
+seq = 1
+
+[[actions]]
+action = "Reported as committed"
+body = "GAME AND FISHERIES"
+chamber = "senate"
+date = "2015-06-16"
+full_action = "Reported as committed, June 16, 2015 [Senate]"
+pn = "0053"
+seq = 2
+
+[[actions]]
+action = "First consideration"
+chamber = "senate"
+date = "2015-06-16"
+full_action = "First consideration, June 16, 2015 [Senate]"
+pn = "0053"
+seq = 3
+
+[[actions]]
+action = "Second consideration"
+chamber = "senate"
+date = "2015-06-25"
+full_action = "Second consideration, June 25, 2015 [Senate]"
+pn = "0053"
+seq = 4
+
+[[actions]]
+action = "Third consideration and final passage"
+chamber = "senate"
+date = "2015-06-26"
+full_action = "Third consideration and final passage, June 26, 2015 (49-0) [Senate]"
+pn = "0053"
+seq = 5
+tally = "49-0"
+
+[[actions]]
+action = "In the House"
+chamber = "house"
+full_action = "In the House [House]"
+pn = "0053"
+seq = 6
+
+[[actions]]
+action = "Referred to"
+body = "GAME AND FISHERIES"
+chamber = "house"
+date = "2015-06-28"
+full_action = "Referred to GAME AND FISHERIES, June 28, 2015 [House]"
+pn = "0053"
+seq = 7
+
+[[actions]]
+action = "Reported as committed"
+body = "GAME AND FISHERIES"
+chamber = "house"
+date = "2015-10-20"
+full_action = "Reported as committed, Oct. 20, 2015 [House]"
+pn = "0053"
+seq = 8
+
+[[actions]]
+action = "First consideration"
+chamber = "house"
+date = "2015-10-20"
+full_action = "First consideration, Oct. 20, 2015 [House]"
+pn = "0053"
+seq = 9
+
+[[actions]]
+action = "Laid on the table"
+chamber = "house"
+date = "2015-10-20"
+full_action = "Laid on the table, Oct. 20, 2015 [House]"
+pn = "0053"
+seq = 10
+
+[[actions]]
+action = "Removed from table"
+chamber = "house"
+date = "2015-10-26"
+full_action = "Removed from table, Oct. 26, 2015 [House]"
+pn = "0053"
+seq = 11
+
+[[actions]]
+action = "Second consideration"
+chamber = "house"
+date = "2015-10-27"
+full_action = "Second consideration, Oct. 27, 2015 [House]"
+pn = "0053"
+seq = 12
+
+[[actions]]
+action = "Re-referred to"
+body = "APPROPRIATIONS"
+chamber = "house"
+date = "2015-10-27"
+full_action = "Re-referred to APPROPRIATIONS, Oct. 27, 2015 [House]"
+pn = "0053"
+seq = 13
+
+[[actions]]
+action = "Re-reported as committed"
+body = "APPROPRIATIONS"
+chamber = "house"
+date = "2015-10-28"
+full_action = "Re-reported as committed, Oct. 28, 2015 [House]"
+pn = "0053"
+seq = 14
+
+[[actions]]
+action = "Third consideration and final passage"
+chamber = "house"
+date = "2015-10-28"
+full_action = "Third consideration and final passage, Oct. 28, 2015 (197-0) [House]"
+pn = "0053"
+seq = 15
+tally = "197-0"
+
+[[actions]]
+action = "Signed in Senate"
+chamber = "senate"
+date = "2015-11-16"
+full_action = "Signed in Senate, Nov. 16, 2015 [Senate]"
+pn = "0053"
+seq = 16
+
+[[actions]]
+action = "Signed in House"
+chamber = "house"
+date = "2015-11-16"
+full_action = "Signed in House, Nov. 16, 2015 [House]"
+pn = "0053"
+seq = 17
+
+[[actions]]
+action = "Presented to the Governor"
+chamber = "governor"
+date = "2015-11-17"
+full_action = "Presented to the Governor, Nov. 17, 2015"
+pn = "0053"
+seq = 18
+
+[[actions]]
+action = "Approved by the Governor"
+chamber = "governor"
+date = "2015-11-24"
+full_action = "Approved by the Governor, Nov. 24, 2015"
+pn = "0053"
+seq = 19
+
+[[actions]]
+action = "Act No."
+chamber = "governor"
+date = "2015-11-24"
+full_action = "Act No. 65"
+pn = "0053"
+seq = 20
+
+[[printers_numbers]]
+pn = "0053"
+seq = 1
+
+[[sponsors]]
+member_id = "alloway"
+palegis_name = "ALLOWAY"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "browne"
+palegis_name = "BROWNE"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "scarnati"
+palegis_name = "SCARNATI"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "folmer"
+palegis_name = "FOLMER"
+role = "co"
+seq = 3

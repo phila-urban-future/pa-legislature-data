@@ -1,0 +1,41 @@
+bill_id = "sb227"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20230SB0227"
+prime_sponsor = "phillips_hill"
+session_year = "2023"
+status = "Referred to STATE GOVERNMENT, Jan. 31, 2023 [Senate]"
+title = "A Joint Resolution proposing an amendment to the Constitution of the Commonwealth of Pennsylvania, prohibiting the passage of unfunded directives from the General Assembly concerning education passed through legislation."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2023/sb227"
+
+[[actions]]
+action = "Referred to"
+body = "STATE GOVERNMENT"
+chamber = "senate"
+date = "2023-01-31"
+full_action = "Referred to STATE GOVERNMENT, Jan. 31, 2023 [Senate]"
+pn = "0196"
+seq = 1
+
+[[printers_numbers]]
+pn = "0196"
+seq = 1
+
+[[sponsors]]
+member_id = "phillips_hill"
+palegis_name = "PHILLIPS-HILL"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "dush"
+palegis_name = "DUSH"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "mastriano"
+palegis_name = "MASTRIANO"
+role = "co"
+seq = 2

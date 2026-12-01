@@ -1,0 +1,63 @@
+bill_id = "sb244"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20190SB0244"
+prime_sponsor = "browne"
+session_year = "2019"
+status = "Re-committed to APPROPRIATIONS, March 20, 2019 [Senate]"
+title = 'A Supplement to the act of April 1, 1863 (P.L.213, No.227), entitled "An act to accept the grant of Public Lands, by the United States, to the several states, for the endowment of Agricultural Colleges," making appropriations for carrying the same into effect; providing for a basis for payments of such appropriations, for a method of accounting for the funds appropriated and for certain fiscal information disclosure; and making an appropriation from a restricted account within the Agricultural College Land Scrip Fund.'
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2019/sb244"
+
+[[actions]]
+action = "Referred to"
+body = "APPROPRIATIONS"
+chamber = "senate"
+date = "2019-02-07"
+full_action = "Referred to APPROPRIATIONS, Feb. 7, 2019 [Senate]"
+pn = "0208"
+seq = 1
+
+[[actions]]
+action = "Reported as committed"
+body = "APPROPRIATIONS"
+chamber = "senate"
+date = "2019-03-18"
+full_action = "Reported as committed, March 18, 2019 [Senate]"
+pn = "0208"
+seq = 2
+
+[[actions]]
+action = "First consideration"
+chamber = "senate"
+date = "2019-03-18"
+full_action = "First consideration, March 18, 2019 [Senate]"
+pn = "0208"
+seq = 3
+
+[[actions]]
+action = "Second consideration"
+chamber = "senate"
+date = "2019-03-19"
+full_action = "Second consideration, March 19, 2019 [Senate]"
+pn = "0208"
+seq = 4
+
+[[actions]]
+action = "Re-committed to"
+body = "APPROPRIATIONS"
+chamber = "senate"
+date = "2019-03-20"
+full_action = "Re-committed to APPROPRIATIONS, March 20, 2019 [Senate]"
+pn = "0208"
+seq = 5
+
+[[printers_numbers]]
+pn = "0208"
+seq = 1
+
+[[sponsors]]
+member_id = "browne"
+palegis_name = "BROWNE"
+role = "prime"
+seq = 0

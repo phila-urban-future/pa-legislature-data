@@ -1,0 +1,29 @@
+bill_id = "hb778"
+chamber = "house"
+outcome = "died"
+palegis_id = "20230HB0778"
+prime_sponsor = "conklin"
+session_year = "2023"
+status = "Referred to STATE GOVERNMENT, March 30, 2023 [House]"
+title = "An Act amending Title 71 (State Government) of the Pennsylvania Consolidated Statutes, in administration, funds, accounts and general provisions, further providing for stress test of system."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2023/hb778"
+
+[[actions]]
+action = "Referred to"
+body = "STATE GOVERNMENT"
+chamber = "house"
+date = "2023-03-30"
+full_action = "Referred to STATE GOVERNMENT, March 30, 2023 [House]"
+pn = "0727"
+seq = 1
+
+[[printers_numbers]]
+pn = "0727"
+seq = 1
+
+[[sponsors]]
+member_id = "conklin"
+palegis_name = "CONKLIN"
+role = "prime"
+seq = 0

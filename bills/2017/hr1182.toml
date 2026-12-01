@@ -1,0 +1,109 @@
+bill_id = "hr1182"
+chamber = "house"
+outcome = "passed"
+palegis_id = "20170HR1182"
+prime_sponsor = "kinsey"
+session_year = "2017"
+status = "Adopted, Nov. 13, 2018 (189-0) [House]"
+title = 'A Resolution recognizing November 15, 2018, as "Ohtahara Syndrome Awareness Day" in Pennsylvania.'
+type = "House Resolution"
+url = "https://www.palegis.us/legislation/bills/2017/hr1182"
+
+[[actions]]
+action = "INTRODUCED AS NONCONTROVERSIAL RESOLUTION UNDER RULE 35"
+chamber = "house"
+date = "2018-11-02"
+full_action = "INTRODUCED AS NONCONTROVERSIAL RESOLUTION UNDER RULE 35, Nov. 2, 2018 [House]"
+pn = "4320"
+seq = 1
+
+[[actions]]
+action = "Adopted"
+chamber = "house"
+date = "2018-11-13"
+full_action = "Adopted, Nov. 13, 2018 (189-0) [House]"
+pn = "4320"
+seq = 2
+tally = "189-0"
+
+[[printers_numbers]]
+pn = "4320"
+seq = 1
+
+[[sponsors]]
+member_id = "kinsey"
+palegis_name = "KINSEY"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "madden"
+palegis_name = "MADDEN"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "readshaw"
+palegis_name = "READSHAW"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "hill_evans"
+palegis_name = "HILL-EVANS"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "bizzarro"
+palegis_name = "BIZZARRO"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "millard"
+palegis_name = "MILLARD"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "ryan"
+palegis_name = "RYAN"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "digirolamo"
+palegis_name = "DiGIROLAMO"
+role = "co"
+seq = 7
+
+[[sponsors]]
+member_id = "longietti"
+palegis_name = "LONGIETTI"
+role = "co"
+seq = 8
+
+[[sponsors]]
+member_id = "mcneill"
+palegis_name = "J. McNEILL"
+role = "co"
+seq = 9
+
+[[sponsors]]
+member_id = "neilson"
+palegis_name = "NEILSON"
+role = "co"
+seq = 10
+
+[[sponsors]]
+member_id = "thomas"
+palegis_name = "THOMAS"
+role = "co"
+seq = 11
+
+[[sponsors]]
+member_id = "burns"
+palegis_name = "BURNS"
+role = "co"
+seq = 12

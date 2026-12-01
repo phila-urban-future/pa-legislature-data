@@ -1,0 +1,29 @@
+bill_id = "hb1775"
+chamber = "house"
+outcome = "died"
+palegis_id = "20230HB1775"
+prime_sponsor = "pickett"
+session_year = "2023"
+status = "Referred to STATE GOVERNMENT, Oct. 19, 2023 [House]"
+title = "An Act authorizing the release of Project 70 restrictions on certain land owned by the Pennsylvania Fish and Boat Commission in Overfield Township, Wyoming County."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2023/hb1775"
+
+[[actions]]
+action = "Referred to"
+body = "STATE GOVERNMENT"
+chamber = "house"
+date = "2023-10-19"
+full_action = "Referred to STATE GOVERNMENT, Oct. 19, 2023 [House]"
+pn = "2180"
+seq = 1
+
+[[printers_numbers]]
+pn = "2180"
+seq = 1
+
+[[sponsors]]
+member_id = "pickett"
+palegis_name = "PICKETT"
+role = "prime"
+seq = 0

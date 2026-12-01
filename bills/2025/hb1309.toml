@@ -1,0 +1,44 @@
+bill_id = "hb1309"
+chamber = "house"
+cosponsorship_memo_title = "Electronic Monitoring of Home Care Services"
+cosponsorship_memo_url = "https://www.palegis.us/house/co-sponsorship/memo?memoID=46325&document=HB1309"
+outcome = "pending"
+palegis_id = "20250HB1309"
+prime_sponsor = "ortitay"
+session_year = "2025"
+status = "Referred to JUDICIARY"
+title = "An Act amending the act of June 13, 1967 (P.L.31, No.21), known as the Human Services Code, providing for electronic monitoring of in-home supportive care; and making editorial changes."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2025/hb1309"
+
+[[actions]]
+action = "Referred to"
+body = "JUDICIARY"
+chamber = "house"
+date = "2025-04-28"
+full_action = "Referred to JUDICIARY, April 28, 2025"
+pn = "1503"
+seq = 1
+
+[[printers_numbers]]
+pdf_url = "https://www.palegis.us/legislation/bills/text/PDF/2025/0/HB1309/PN1503"
+pn = "1503"
+seq = 1
+
+[[sponsors]]
+member_id = "ortitay"
+palegis_name = "ORTITAY"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "rowe"
+palegis_name = "ROWE"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "neilson"
+palegis_name = "NEILSON"
+role = "co"
+seq = 2

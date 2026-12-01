@@ -1,0 +1,36 @@
+bill_id = "sr366"
+chamber = "senate"
+outcome = "passed"
+palegis_id = "20150SR0366"
+prime_sponsor = "leach"
+session_year = "2015"
+status = "(Remarks see Senate Journal Page 436), May 16, 2016 [Senate]"
+title = """A Resolution designating April 24, 2016, as "Pennsylvania's Day of Remembrance of the Armenian Genocide of 1915-1923.""""
+type = "Senate Resolution"
+url = "https://www.palegis.us/legislation/bills/2015/sr366"
+
+[[actions]]
+action = "Introduced and adopted"
+chamber = "senate"
+date = "2016-05-16"
+full_action = "Introduced and adopted, May 16, 2016 [Senate]"
+pn = "1809"
+seq = 1
+
+[[actions]]
+action = "(Remarks see Senate Journal Page"
+chamber = "senate"
+date = "2016-05-16"
+full_action = "(Remarks see Senate Journal Page 436), May 16, 2016 [Senate]"
+pn = "1809"
+seq = 2
+
+[[printers_numbers]]
+pn = "1809"
+seq = 1
+
+[[sponsors]]
+member_id = "leach"
+palegis_name = "LEACH"
+role = "prime"
+seq = 0

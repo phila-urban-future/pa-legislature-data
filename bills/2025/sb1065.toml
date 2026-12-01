@@ -1,0 +1,44 @@
+bill_id = "sb1065"
+chamber = "senate"
+cosponsorship_memo_title = "Modernizing Title 15"
+cosponsorship_memo_url = "https://www.palegis.us/senate/co-sponsorship/memo?memoID=47203&document=SB1065"
+outcome = "pending"
+palegis_id = "20250SB1065"
+prime_sponsor = "cappelletti"
+session_year = "2025"
+status = "Referred to STATE GOVERNMENT"
+title = "An Act amending Title 15 (Corporations and Unincorporated Associations) of the Pennsylvania Consolidated Statutes, in entities generally, further providing for requirements for names generally; and abrogating a regulation."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2025/sb1065"
+
+[[actions]]
+action = "Referred to"
+body = "STATE GOVERNMENT"
+chamber = "senate"
+date = "2025-10-17"
+full_action = "Referred to STATE GOVERNMENT, Oct. 17, 2025"
+pn = "1256"
+seq = 1
+
+[[printers_numbers]]
+pdf_url = "https://www.palegis.us/legislation/bills/text/PDF/2025/0/SB1065/PN1256"
+pn = "1256"
+seq = 1
+
+[[sponsors]]
+member_id = "cappelletti"
+palegis_name = "CAPPELLETTI"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "saval"
+palegis_name = "SAVAL"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "schwank"
+palegis_name = "SCHWANK"
+role = "co"
+seq = 2

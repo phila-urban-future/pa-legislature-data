@@ -1,0 +1,35 @@
+bill_id = "sb134"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20230SB0134"
+prime_sponsor = "mastriano"
+session_year = "2023"
+status = "Referred to LOCAL GOVERNMENT, Jan. 19, 2023 [Senate]"
+title = "An Act amending Title 53 (Municipalities Generally) of the Pennsylvania Consolidated Statutes, in public improvements, utilities and services, providing for public notices, public meetings and consent."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2023/sb134"
+
+[[actions]]
+action = "Referred to"
+body = "LOCAL GOVERNMENT"
+chamber = "senate"
+date = "2023-01-19"
+full_action = "Referred to LOCAL GOVERNMENT, Jan. 19, 2023 [Senate]"
+pn = "0115"
+seq = 1
+
+[[printers_numbers]]
+pn = "0115"
+seq = 1
+
+[[sponsors]]
+member_id = "mastriano"
+palegis_name = "MASTRIANO"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "schwank"
+palegis_name = "SCHWANK"
+role = "co"
+seq = 1

@@ -1,0 +1,47 @@
+bill_id = "hb13"
+chamber = "house"
+outcome = "died"
+palegis_id = "20210HB0013"
+prime_sponsor = "ryan"
+session_year = "2021"
+status = "Referred to FINANCE, Feb. 24, 2022 [House]"
+title = "An Act amending Titles 53 (Municipalities Generally) and 72 (Taxation and Fiscal Affairs) of the Pennsylvania Consolidated Statutes, eliminating school district property taxes; imposing county and school district taxes; establishing the School District Emergency Fund and the School District Property Tax Elimination Fund; consolidating Articles II and III of the Tax Reform Code of 1971; in preliminary provisions relating to sales and use tax, providing for definitions; in taxation generally relating to sales and use tax, providing for exclusions and for transfer to county sales and use tax accounts; and, in preliminary provisions relating to personal income tax, providing for definitions; and making related repeals."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2021/hb13"
+
+[[actions]]
+action = "Referred to"
+body = "FINANCE"
+chamber = "house"
+date = "2022-02-24"
+full_action = "Referred to FINANCE, Feb. 24, 2022 [House]"
+pn = "2742"
+seq = 1
+
+[[printers_numbers]]
+pn = "2742"
+seq = 1
+
+[[sponsors]]
+member_id = "ryan"
+palegis_name = "RYAN"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "cook_h49"
+palegis_name = "COOK"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "pennycuick_h147"
+palegis_name = "PENNYCUICK"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "welby"
+palegis_name = "WELBY"
+role = "co"
+seq = 3

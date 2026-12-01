@@ -1,0 +1,83 @@
+bill_id = "sb1117"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20210SB1117"
+prime_sponsor = "cappelletti"
+session_year = "2021"
+status = "Referred to TRANSPORTATION, Feb. 28, 2022 [Senate]"
+title = "An Act designating a portion of State Route 3001 from the intersection with Walton Road to the intersection with South Valley Forge Road in Montgomery County as the Dr. Jean Griswold Memorial Highway."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2021/sb1117"
+
+[[actions]]
+action = "Referred to"
+body = "TRANSPORTATION"
+chamber = "senate"
+date = "2022-02-28"
+full_action = "Referred to TRANSPORTATION, Feb. 28, 2022 [Senate]"
+pn = "1453"
+seq = 1
+
+[[printers_numbers]]
+pn = "1453"
+seq = 1
+
+[[sponsors]]
+member_id = "cappelletti"
+palegis_name = "CAPPELLETTI"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "fontana"
+palegis_name = "FONTANA"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "schwank"
+palegis_name = "SCHWANK"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "mensch"
+palegis_name = "MENSCH"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "williams_lindsey"
+palegis_name = "L. WILLIAMS"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "collett"
+palegis_name = "COLLETT"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "saval"
+palegis_name = "SAVAL"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "costa"
+palegis_name = "COSTA"
+role = "co"
+seq = 7
+
+[[sponsors]]
+member_id = "bartolotta"
+palegis_name = "BARTOLOTTA"
+role = "co"
+seq = 8
+
+[[sponsors]]
+member_id = "muth"
+palegis_name = "MUTH"
+role = "co"
+seq = 9

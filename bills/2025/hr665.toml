@@ -1,0 +1,38 @@
+bill_id = "hr665"
+chamber = "house"
+outcome = "passed"
+palegis_id = "20250HR0665"
+prime_sponsor = "kinkead"
+session_year = "2025"
+status = "Adopted, Oct. 20, 2026 (203-0)"
+title = "A Resolution honoring the memory of the late Honorable Barbara Ann Burns, former member of the House of Representatives from the 20th District, Allegheny County."
+type = "House Resolution"
+url = "https://www.palegis.us/legislation/bills/2025/hr665"
+
+[[actions]]
+action = "INTRODUCED AS NONCONTROVERSIAL RESOLUTION UNDER RULE 35"
+chamber = "house"
+date = "2026-10-19"
+full_action = "INTRODUCED AS NONCONTROVERSIAL RESOLUTION UNDER RULE 35, Oct. 19, 2026"
+pn = "4066"
+seq = 1
+
+[[actions]]
+action = "Adopted"
+chamber = "house"
+date = "2026-10-20"
+full_action = "Adopted, Oct. 20, 2026 (203-0)"
+pn = "4066"
+seq = 2
+tally = "203-0"
+
+[[printers_numbers]]
+pdf_url = "https://www.palegis.us/legislation/bills/text/PDF/2025/0/HR0665/PN4066"
+pn = "4066"
+seq = 1
+
+[[sponsors]]
+member_id = "kinkead"
+palegis_name = "KINKEAD"
+role = "prime"
+seq = 0

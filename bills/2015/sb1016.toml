@@ -1,0 +1,59 @@
+bill_id = "sb1016"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20150SB1016"
+prime_sponsor = "stefano"
+session_year = "2015"
+status = "Referred to STATE GOVERNMENT, Sept. 25, 2015 [Senate]"
+title = "An Act amending the act of April 9, 1929 (P.L.177, No.175), known as The Administrative Code of 1929, in administrative organization, further providing for qualifications of employees."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2015/sb1016"
+
+[[actions]]
+action = "Referred to"
+body = "STATE GOVERNMENT"
+chamber = "senate"
+date = "2015-09-25"
+full_action = "Referred to STATE GOVERNMENT, Sept. 25, 2015 [Senate]"
+pn = "1274"
+seq = 1
+
+[[printers_numbers]]
+pn = "1274"
+seq = 1
+
+[[sponsors]]
+member_id = "stefano"
+palegis_name = "STEFANO"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "browne"
+palegis_name = "BROWNE"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "white_s41"
+palegis_name = "WHITE"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "ward_kim"
+palegis_name = "WARD"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "wagner"
+palegis_name = "WAGNER"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "vulakovich"
+palegis_name = "VULAKOVICH"
+role = "co"
+seq = 5

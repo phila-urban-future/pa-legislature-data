@@ -1,0 +1,44 @@
+bill_id = "hb2027"
+chamber = "house"
+cosponsorship_memo_title = "Safety Equipment Purchase"
+cosponsorship_memo_url = "https://www.palegis.us/house/co-sponsorship/memo?memoID=46828&document=HB2027"
+outcome = "pending"
+palegis_id = "20250HB2027"
+prime_sponsor = "grove"
+session_year = "2025"
+status = "Referred to APPROPRIATIONS"
+title = "An Act amending the act of April 9, 1929 (P.L.343, No.176), known as The Fiscal Code, in general budget implementation, further providing for executive offices."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2025/hb2027"
+
+[[actions]]
+action = "Referred to"
+body = "APPROPRIATIONS"
+chamber = "house"
+date = "2025-11-12"
+full_action = "Referred to APPROPRIATIONS, Nov. 12, 2025"
+pn = "2585"
+seq = 1
+
+[[printers_numbers]]
+pdf_url = "https://www.palegis.us/legislation/bills/text/PDF/2025/0/HB2027/PN2585"
+pn = "2585"
+seq = 1
+
+[[sponsors]]
+member_id = "grove"
+palegis_name = "GROVE"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "kuzma"
+palegis_name = "KUZMA"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "james"
+palegis_name = "JAMES"
+role = "co"
+seq = 2

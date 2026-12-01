@@ -1,0 +1,59 @@
+bill_id = "hb1910"
+chamber = "house"
+outcome = "died"
+palegis_id = "20150HB1910"
+prime_sponsor = "thomas"
+session_year = "2015"
+status = "Referred to COMMERCE, April 8, 2016 [House]"
+title = "An Act amending the act of December 22, 2005 (P.L.474, No.94), known as the Breach of Personal Information Notification Act, further providing for definitions."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2015/hb1910"
+
+[[actions]]
+action = "Referred to"
+body = "COMMERCE"
+chamber = "house"
+date = "2016-04-08"
+full_action = "Referred to COMMERCE, April 8, 2016 [House]"
+pn = "3131"
+seq = 1
+
+[[printers_numbers]]
+pn = "3131"
+seq = 1
+
+[[sponsors]]
+member_id = "thomas"
+palegis_name = "THOMAS"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "schlossberg"
+palegis_name = "SCHLOSSBERG"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "brown_h190"
+palegis_name = "V. BROWN"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "rozzi"
+palegis_name = "ROZZI"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "harris_h82"
+palegis_name = "A. HARRIS"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "cohen"
+palegis_name = "COHEN"
+role = "co"
+seq = 5

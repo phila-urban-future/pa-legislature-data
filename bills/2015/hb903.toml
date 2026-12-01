@@ -1,0 +1,151 @@
+bill_id = "hb903"
+chamber = "house"
+outcome = "died"
+palegis_id = "20150HB0903"
+prime_sponsor = "gingrich"
+session_year = "2015"
+status = "Referred to LOCAL GOVERNMENT, June 19, 2015 [Senate]"
+title = "An Act amending the act of May 1, 1933 (P.L.103, No.69), known as The Second Class Township Code, in corporate powers, further providing for building and housing regulations and repealing provisions relating to building and housing inspectors; and providing for Uniform Construction Code, property maintenance code and reserved powers."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2015/hb903"
+
+[[actions]]
+action = "Referred to"
+body = "LOCAL GOVERNMENT"
+chamber = "house"
+date = "2015-04-08"
+full_action = "Referred to LOCAL GOVERNMENT, April 8, 2015 [House]"
+pn = "1123"
+seq = 1
+
+[[actions]]
+action = "Reported as committed"
+body = "LOCAL GOVERNMENT"
+chamber = "house"
+date = "2015-06-03"
+full_action = "Reported as committed, June 3, 2015 [House]"
+pn = "1123"
+seq = 2
+
+[[actions]]
+action = "First consideration"
+chamber = "house"
+date = "2015-06-03"
+full_action = "First consideration, June 3, 2015 [House]"
+pn = "1123"
+seq = 3
+
+[[actions]]
+action = "Re-committed to"
+body = "RULES"
+chamber = "house"
+date = "2015-06-03"
+full_action = "Re-committed to RULES, June 3, 2015 [House]"
+pn = "1123"
+seq = 4
+
+[[actions]]
+action = "Re-reported as committed"
+body = "RULES"
+chamber = "house"
+date = "2015-06-16"
+full_action = "Re-reported as committed, June 16, 2015 [House]"
+pn = "1123"
+seq = 5
+
+[[actions]]
+action = "Second consideration, with amendments"
+chamber = "house"
+date = "2015-06-16"
+full_action = "Second consideration, with amendments, June 16, 2015 [House]"
+pn = "1830"
+seq = 6
+
+[[actions]]
+action = "Re-committed to"
+body = "APPROPRIATIONS"
+chamber = "house"
+date = "2015-06-16"
+full_action = "Re-committed to APPROPRIATIONS, June 16, 2015 [House]"
+pn = "1830"
+seq = 7
+
+[[actions]]
+action = "(Remarks see House Journal Page"
+chamber = "house"
+date = "2015-06-16"
+full_action = "(Remarks see House Journal Page 1038), June 16, 2015 [House]"
+pn = "1830"
+seq = 8
+
+[[actions]]
+action = "Re-reported as committed"
+body = "APPROPRIATIONS"
+chamber = "house"
+date = "2015-06-17"
+full_action = "Re-reported as committed, June 17, 2015 [House]"
+pn = "1830"
+seq = 9
+
+[[actions]]
+action = "Third consideration and final passage"
+chamber = "house"
+date = "2015-06-17"
+full_action = "Third consideration and final passage, June 17, 2015 (189-0) [House]"
+pn = "1830"
+seq = 10
+tally = "189-0"
+
+[[actions]]
+action = "In the Senate"
+chamber = "senate"
+full_action = "In the Senate [Senate]"
+pn = "1830"
+seq = 11
+
+[[actions]]
+action = "Referred to"
+body = "LOCAL GOVERNMENT"
+chamber = "senate"
+date = "2015-06-19"
+full_action = "Referred to LOCAL GOVERNMENT, June 19, 2015 [Senate]"
+pn = "1830"
+seq = 12
+
+[[printers_numbers]]
+pn = "1830"
+seq = 1
+
+[[printers_numbers]]
+pn = "1123"
+seq = 2
+
+[[sponsors]]
+member_id = "gingrich"
+palegis_name = "GINGRICH"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "ross"
+palegis_name = "ROSS"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "harper"
+palegis_name = "HARPER"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "freeman"
+palegis_name = "FREEMAN"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "daley"
+palegis_name = "M. DALEY"
+role = "co"
+seq = 4

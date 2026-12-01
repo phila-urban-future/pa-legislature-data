@@ -1,0 +1,147 @@
+bill_id = "hb2024"
+chamber = "house"
+outcome = "died"
+palegis_id = "20210HB2024"
+prime_sponsor = "kaufer"
+session_year = "2021"
+status = "Referred to EDUCATION, June 15, 2022 [Senate]"
+title = "An Act amending the act of March 10, 1949 (P.L.30, No.14), known as the Public School Code of 1949, in terms and courses of study, providing for mental health instruction study."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2021/hb2024"
+
+[[actions]]
+action = "Referred to"
+body = "EDUCATION"
+chamber = "house"
+date = "2022-03-09"
+full_action = "Referred to EDUCATION, March 9, 2022 [House]"
+pn = "2812"
+seq = 1
+
+[[actions]]
+action = "Reported as amended"
+body = "EDUCATION"
+chamber = "house"
+date = "2022-04-25"
+full_action = "Reported as amended, April 25, 2022 [House]"
+pn = "3018"
+seq = 2
+
+[[actions]]
+action = "First consideration"
+chamber = "house"
+date = "2022-04-25"
+full_action = "First consideration, April 25, 2022 [House]"
+pn = "3018"
+seq = 3
+
+[[actions]]
+action = "Laid on the table"
+chamber = "house"
+date = "2022-04-25"
+full_action = "Laid on the table, April 25, 2022 [House]"
+pn = "3018"
+seq = 4
+
+[[actions]]
+action = "Removed from table"
+chamber = "house"
+date = "2022-06-08"
+full_action = "Removed from table, June 8, 2022 [House]"
+pn = "3018"
+seq = 5
+
+[[actions]]
+action = "Second consideration"
+chamber = "house"
+date = "2022-06-13"
+full_action = "Second consideration, June 13, 2022 [House]"
+pn = "3018"
+seq = 6
+
+[[actions]]
+action = "Re-committed to"
+body = "APPROPRIATIONS"
+chamber = "house"
+date = "2022-06-13"
+full_action = "Re-committed to APPROPRIATIONS, June 13, 2022 [House]"
+pn = "3018"
+seq = 7
+
+[[actions]]
+action = "Re-reported as committed"
+body = "APPROPRIATIONS"
+chamber = "house"
+date = "2022-06-14"
+full_action = "Re-reported as committed, June 14, 2022 [House]"
+pn = "3018"
+seq = 8
+
+[[actions]]
+action = "Third consideration and final passage"
+chamber = "house"
+date = "2022-06-14"
+full_action = "Third consideration and final passage, June 14, 2022 (199-1) [House]"
+pn = "3018"
+seq = 9
+tally = "199-1"
+
+[[actions]]
+action = "In the Senate"
+chamber = "senate"
+full_action = "In the Senate [Senate]"
+pn = "3018"
+seq = 10
+
+[[actions]]
+action = "Referred to"
+body = "EDUCATION"
+chamber = "senate"
+date = "2022-06-15"
+full_action = "Referred to EDUCATION, June 15, 2022 [Senate]"
+pn = "3018"
+seq = 11
+
+[[printers_numbers]]
+pn = "3018"
+seq = 1
+
+[[printers_numbers]]
+pn = "2812"
+seq = 2
+
+[[sponsors]]
+member_id = "kaufer"
+palegis_name = "KAUFER"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "schlossberg"
+palegis_name = "SCHLOSSBERG"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "ciresi"
+palegis_name = "CIRESI"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "otten"
+palegis_name = "OTTEN"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "boyle"
+palegis_name = "BOYLE"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "webster"
+palegis_name = "WEBSTER"
+role = "co"
+seq = 5

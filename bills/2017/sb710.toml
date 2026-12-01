@@ -1,0 +1,65 @@
+bill_id = "sb710"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20170SB0710"
+prime_sponsor = "brewster"
+session_year = "2017"
+status = "Referred to JUDICIARY, May 19, 2017 [Senate]"
+title = "An Act amending Title 42 (Judiciary and Judicial Procedure) of the Pennsylvania Consolidated Statutes, in court-ordered involuntary treatment of certain sexually violent persons, providing for court-ordered involuntary treatment of certain persons for controlled substance addiction; and making editorial changes."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2017/sb710"
+
+[[actions]]
+action = "Referred to"
+body = "JUDICIARY"
+chamber = "senate"
+date = "2017-05-19"
+full_action = "Referred to JUDICIARY, May 19, 2017 [Senate]"
+pn = "0855"
+seq = 1
+
+[[printers_numbers]]
+pn = "0855"
+seq = 1
+
+[[sponsors]]
+member_id = "brewster"
+palegis_name = "BREWSTER"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "fontana"
+palegis_name = "FONTANA"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "hughes"
+palegis_name = "HUGHES"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "langerholc"
+palegis_name = "LANGERHOLC"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "vulakovich"
+palegis_name = "VULAKOVICH"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "costa"
+palegis_name = "COSTA"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "reschenthaler"
+palegis_name = "RESCHENTHALER"
+role = "co"
+seq = 6

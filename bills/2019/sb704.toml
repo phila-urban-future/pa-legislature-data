@@ -1,0 +1,41 @@
+bill_id = "sb704"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20190SB0704"
+prime_sponsor = "disanto"
+session_year = "2019"
+status = "Referred to LOCAL GOVERNMENT, June 6, 2019 [Senate]"
+title = "An Act providing for electric generation facility cessation mitigation; establishing the Electric Generation Facility Cessation Mitigation Program; and providing for eligibility of grants and for grant funding relating to tax loss for a qualifying event."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2019/sb704"
+
+[[actions]]
+action = "Referred to"
+body = "LOCAL GOVERNMENT"
+chamber = "senate"
+date = "2019-06-06"
+full_action = "Referred to LOCAL GOVERNMENT, June 6, 2019 [Senate]"
+pn = "0900"
+seq = 1
+
+[[printers_numbers]]
+pn = "0900"
+seq = 1
+
+[[sponsors]]
+member_id = "disanto"
+palegis_name = "DiSANTO"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "folmer"
+palegis_name = "FOLMER"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "yudichak"
+palegis_name = "YUDICHAK"
+role = "co"
+seq = 2

@@ -1,0 +1,29 @@
+bill_id = "sb47"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20190SB0047"
+prime_sponsor = "hutchinson"
+session_year = "2019"
+status = "Referred to EDUCATION, Jan. 11, 2019 [Senate]"
+title = "An Act amending the act of March 10, 1949 (P.L.30, No.14), known as the Public School Code of 1949, in Safe2Say Program, further providing for school entity procedures."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2019/sb47"
+
+[[actions]]
+action = "Referred to"
+body = "EDUCATION"
+chamber = "senate"
+date = "2019-01-11"
+full_action = "Referred to EDUCATION, Jan. 11, 2019 [Senate]"
+pn = "0023"
+seq = 1
+
+[[printers_numbers]]
+pn = "0023"
+seq = 1
+
+[[sponsors]]
+member_id = "hutchinson"
+palegis_name = "HUTCHINSON"
+role = "prime"
+seq = 0

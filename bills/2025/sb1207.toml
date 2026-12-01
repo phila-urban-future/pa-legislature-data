@@ -1,0 +1,50 @@
+bill_id = "sb1207"
+chamber = "senate"
+cosponsorship_memo_title = "Vice Presidential Service Badge License Plate"
+cosponsorship_memo_url = "https://www.palegis.us/senate/co-sponsorship/memo?memoID=48130&document=SB1207"
+outcome = "pending"
+palegis_id = "20250SB1207"
+prime_sponsor = "pisciottano"
+session_year = "2025"
+status = "Referred to TRANSPORTATION"
+title = "An Act amending Title 75 (Vehicles) of the Pennsylvania Consolidated Statutes, in registration of vehicles, further providing for special plates for recipients of Presidential Service Badge and providing for special plates for recipients of Vice Presidential Service Badge."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2025/sb1207"
+
+[[actions]]
+action = "Referred to"
+body = "TRANSPORTATION"
+chamber = "senate"
+date = "2026-03-03"
+full_action = "Referred to TRANSPORTATION, March 3, 2026"
+pn = "1484"
+seq = 1
+
+[[printers_numbers]]
+pdf_url = "https://www.palegis.us/legislation/bills/text/PDF/2025/0/SB1207/PN1484"
+pn = "1484"
+seq = 1
+
+[[sponsors]]
+member_id = "pisciottano"
+palegis_name = "PISCIOTTANO"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "costa"
+palegis_name = "COSTA"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "vogel"
+palegis_name = "VOGEL"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "kim"
+palegis_name = "KIM"
+role = "co"
+seq = 3

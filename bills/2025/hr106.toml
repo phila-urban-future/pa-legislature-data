@@ -1,0 +1,44 @@
+bill_id = "hr106"
+chamber = "house"
+cosponsorship_memo_title = "Start Impeach Proceedings on York Couty Common Pleas Court Judge Steven Stambaugh"
+cosponsorship_memo_url = "https://www.palegis.us/house/co-sponsorship/memo?memoID=44379&document=HR106"
+outcome = "pending"
+palegis_id = "20250HR0106"
+prime_sponsor = "grove"
+session_year = "2025"
+status = "Referred to JUDICIARY"
+title = "A Resolution appointing and empowering a committee to investigate the conduct of the Honorable Steven D. Stambaugh, Court of Common Pleas Judge for the 19th District of York County."
+type = "House Resolution"
+url = "https://www.palegis.us/legislation/bills/2025/hr106"
+
+[[actions]]
+action = "Referred to"
+body = "JUDICIARY"
+chamber = "house"
+date = "2025-03-10"
+full_action = "Referred to JUDICIARY, March 10, 2025"
+pn = "0888"
+seq = 1
+
+[[printers_numbers]]
+pdf_url = "https://www.palegis.us/legislation/bills/text/PDF/2025/0/HR0106/PN0888"
+pn = "0888"
+seq = 1
+
+[[sponsors]]
+member_id = "grove"
+palegis_name = "GROVE"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "d_orsie"
+palegis_name = "D'ORSIE"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "jones_mike"
+palegis_name = "M. JONES"
+role = "co"
+seq = 2

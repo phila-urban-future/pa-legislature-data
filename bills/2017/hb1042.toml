@@ -1,0 +1,77 @@
+bill_id = "hb1042"
+chamber = "house"
+outcome = "died"
+palegis_id = "20170HB1042"
+prime_sponsor = "schweyer_h22"
+session_year = "2017"
+status = "Referred to EDUCATION, April 3, 2017 [House]"
+title = "An Act providing for in-State tuition rates and access to financial aid for certain students."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2017/hb1042"
+
+[[actions]]
+action = "Referred to"
+body = "EDUCATION"
+chamber = "house"
+date = "2017-04-03"
+full_action = "Referred to EDUCATION, April 3, 2017 [House]"
+pn = "1214"
+seq = 1
+
+[[printers_numbers]]
+pn = "1214"
+seq = 1
+
+[[sponsors]]
+member_id = "schweyer_h22"
+palegis_name = "SCHWEYER"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "mcneill"
+palegis_name = "McNEILL"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "schlossberg"
+palegis_name = "SCHLOSSBERG"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "solomon"
+palegis_name = "SOLOMON"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "bullock"
+palegis_name = "BULLOCK"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "brown_h190"
+palegis_name = "V. BROWN"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "mcclinton"
+palegis_name = "McCLINTON"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "costa_h21"
+palegis_name = "D. COSTA"
+role = "co"
+seq = 7
+
+[[sponsors]]
+member_id = "rozzi"
+palegis_name = "ROZZI"
+role = "co"
+seq = 8

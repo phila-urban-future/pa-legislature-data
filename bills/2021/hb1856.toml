@@ -1,0 +1,59 @@
+bill_id = "hb1856"
+chamber = "house"
+outcome = "died"
+palegis_id = "20210HB1856"
+prime_sponsor = "hohenstein"
+session_year = "2021"
+status = "Referred to LABOR AND INDUSTRY, Sept. 13, 2021 [House]"
+title = "An Act providing for the Adjacent Neighbors' Bill of Rights."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2021/hb1856"
+
+[[actions]]
+action = "Referred to"
+body = "LABOR AND INDUSTRY"
+chamber = "house"
+date = "2021-09-13"
+full_action = "Referred to LABOR AND INDUSTRY, Sept. 13, 2021 [House]"
+pn = "2101"
+seq = 1
+
+[[printers_numbers]]
+pn = "2101"
+seq = 1
+
+[[sponsors]]
+member_id = "hohenstein"
+palegis_name = "HOHENSTEIN"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "isaacson"
+palegis_name = "ISAACSON"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "sanchez"
+palegis_name = "SANCHEZ"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "kinsey"
+palegis_name = "KINSEY"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "driscoll"
+palegis_name = "DRISCOLL"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "herrin"
+palegis_name = "HERRIN"
+role = "co"
+seq = 5

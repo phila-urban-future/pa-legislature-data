@@ -1,0 +1,98 @@
+bill_id = "sb217"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20190SB0217"
+prime_sponsor = "farnese"
+session_year = "2019"
+status = "Laid on the table (Pursuant to Senate Rule 9), Oct. 29, 2019 [Senate]"
+title = "An Act amending the act of April 16, 1992 (P.L.155, No.28), known as the Assessors Certification Act, repealing provisions relating to nonapplicability; and providing for assessors in counties of the first class."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2019/sb217"
+
+[[actions]]
+action = "Referred to"
+body = "CONSUMER PROTECTION AND PROFESSIONAL LICENSURE"
+chamber = "senate"
+date = "2019-02-04"
+full_action = "Referred to CONSUMER PROTECTION AND PROFESSIONAL LICENSURE, Feb. 4, 2019 [Senate]"
+pn = "0165"
+seq = 1
+
+[[actions]]
+action = "Reported as committed"
+body = "CONSUMER PROTECTION AND PROFESSIONAL LICENSURE"
+chamber = "senate"
+date = "2019-03-27"
+full_action = "Reported as committed, March 27, 2019 [Senate]"
+pn = "0165"
+seq = 2
+
+[[actions]]
+action = "First consideration"
+chamber = "senate"
+date = "2019-03-27"
+full_action = "First consideration, March 27, 2019 [Senate]"
+pn = "0165"
+seq = 3
+
+[[actions]]
+action = "Laid on the table"
+chamber = "senate"
+date = "2019-06-03"
+full_action = "Laid on the table, June 3, 2019 [Senate]"
+pn = "0165"
+seq = 4
+
+[[actions]]
+action = "Removed from table"
+chamber = "senate"
+date = "2019-06-03"
+full_action = "Removed from table, June 3, 2019 [Senate]"
+pn = "0165"
+seq = 5
+
+[[actions]]
+action = "Laid on the table"
+chamber = "senate"
+date = "2019-06-25"
+full_action = "Laid on the table, June 25, 2019 [Senate]"
+pn = "0165"
+seq = 6
+
+[[actions]]
+action = "Removed from table"
+chamber = "senate"
+date = "2019-06-25"
+full_action = "Removed from table, June 25, 2019 [Senate]"
+pn = "0165"
+seq = 7
+
+[[actions]]
+action = "Laid on the table (Pursuant to Senate Rule 9)"
+chamber = "senate"
+date = "2019-10-29"
+full_action = "Laid on the table (Pursuant to Senate Rule 9), Oct. 29, 2019 [Senate]"
+pn = "0165"
+seq = 8
+
+[[printers_numbers]]
+pn = "0165"
+seq = 1
+
+[[sponsors]]
+member_id = "farnese"
+palegis_name = "FARNESE"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "costa"
+palegis_name = "COSTA"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "haywood"
+palegis_name = "HAYWOOD"
+role = "co"
+seq = 2

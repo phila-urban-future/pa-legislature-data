@@ -1,0 +1,29 @@
+bill_id = "sb925"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20190SB0925"
+prime_sponsor = "stefano"
+session_year = "2019"
+status = "Referred to TRANSPORTATION, Oct. 25, 2019 [Senate]"
+title = "An Act designating a bridge, identified by Bridge Key 31377, on that portion of State Route 2047 over the Flaugherty Creek, Meyersdale Borough, Somerset County, as the Harry Beal Bridge."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2019/sb925"
+
+[[actions]]
+action = "Referred to"
+body = "TRANSPORTATION"
+chamber = "senate"
+date = "2019-10-25"
+full_action = "Referred to TRANSPORTATION, Oct. 25, 2019 [Senate]"
+pn = "1318"
+seq = 1
+
+[[printers_numbers]]
+pn = "1318"
+seq = 1
+
+[[sponsors]]
+member_id = "stefano"
+palegis_name = "STEFANO"
+role = "prime"
+seq = 0

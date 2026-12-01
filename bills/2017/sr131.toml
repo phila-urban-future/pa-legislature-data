@@ -1,0 +1,36 @@
+bill_id = "sr131"
+chamber = "senate"
+outcome = "passed"
+palegis_id = "20170SR0131"
+prime_sponsor = "alloway"
+session_year = "2017"
+status = "(Remarks see Senate Journal Page 559), May 24, 2017 [Senate]"
+title = 'A Resolution designating the week of June 4 through 10, 2017, as "Chesapeake Bay Awareness Week" in Pennsylvania.'
+type = "Senate Resolution"
+url = "https://www.palegis.us/legislation/bills/2017/sr131"
+
+[[actions]]
+action = "Introduced and adopted"
+chamber = "senate"
+date = "2017-05-24"
+full_action = "Introduced and adopted, May 24, 2017 [Senate]"
+pn = "0890"
+seq = 1
+
+[[actions]]
+action = "(Remarks see Senate Journal Page"
+chamber = "senate"
+date = "2017-05-24"
+full_action = "(Remarks see Senate Journal Page 559), May 24, 2017 [Senate]"
+pn = "0890"
+seq = 2
+
+[[printers_numbers]]
+pn = "0890"
+seq = 1
+
+[[sponsors]]
+member_id = "alloway"
+palegis_name = "ALLOWAY"
+role = "prime"
+seq = 0

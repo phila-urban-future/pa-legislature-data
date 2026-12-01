@@ -1,0 +1,35 @@
+bill_id = "sb738"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20150SB0738"
+prime_sponsor = "leach"
+session_year = "2015"
+status = "Referred to GAME AND FISHERIES, April 16, 2015 [Senate]"
+title = "An Act amending Title 34 (Game) of the Pennsylvania Consolidated Statutes, in hunting and furtaking, further providing for unlawful taking or possession of game or wildlife."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2015/sb738"
+
+[[actions]]
+action = "Referred to"
+body = "GAME AND FISHERIES"
+chamber = "senate"
+date = "2015-04-16"
+full_action = "Referred to GAME AND FISHERIES, April 16, 2015 [Senate]"
+pn = "0764"
+seq = 1
+
+[[printers_numbers]]
+pn = "0764"
+seq = 1
+
+[[sponsors]]
+member_id = "leach"
+palegis_name = "LEACH"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "costa"
+palegis_name = "COSTA"
+role = "co"
+seq = 1

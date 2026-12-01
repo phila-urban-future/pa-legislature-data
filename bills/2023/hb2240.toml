@@ -1,0 +1,96 @@
+bill_id = "hb2240"
+chamber = "house"
+outcome = "died"
+palegis_id = "20230HB2240"
+prime_sponsor = "brennan"
+session_year = "2023"
+status = "Laid on the table, Sept. 30, 2024 [House]"
+title = "An Act amending Title 68 (Real and Personal Property) of the Pennsylvania Consolidated Statutes, in general provisions regarding condominiums, further providing for applicability of local ordinances, regulations and building codes; in creation, alteration and termination of condominiums, further providing for creation of condominium; in general provisions regarding cooperatives, further providing for applicability of local ordinances, regulations and building codes; in creation, alteration and termination of cooperatives, further providing for creation of cooperative ownership; in general provisions regarding planned communities, further providing for applicability of local ordinances, regulations and building codes; and, in creation, alteration and termination of planned communities, further providing for creation of planned community."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2023/hb2240"
+
+[[actions]]
+action = "Referred to"
+body = "LOCAL GOVERNMENT"
+chamber = "house"
+date = "2024-04-29"
+full_action = "Referred to LOCAL GOVERNMENT, April 29, 2024 [House]"
+pn = "3000"
+seq = 1
+
+[[actions]]
+action = "Reported as committed"
+body = "LOCAL GOVERNMENT"
+chamber = "house"
+date = "2024-09-30"
+full_action = "Reported as committed, Sept. 30, 2024 [House]"
+pn = "3000"
+seq = 2
+
+[[actions]]
+action = "First consideration"
+chamber = "house"
+date = "2024-09-30"
+full_action = "First consideration, Sept. 30, 2024 [House]"
+pn = "3000"
+seq = 3
+
+[[actions]]
+action = "Laid on the table"
+chamber = "house"
+date = "2024-09-30"
+full_action = "Laid on the table, Sept. 30, 2024 [House]"
+pn = "3000"
+seq = 4
+
+[[printers_numbers]]
+pn = "3000"
+seq = 1
+
+[[sponsors]]
+member_id = "brennan"
+palegis_name = "BRENNAN"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "hill_evans"
+palegis_name = "HILL-EVANS"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "sanchez"
+palegis_name = "SANCHEZ"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "borowski"
+palegis_name = "BOROWSKI"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "ciresi"
+palegis_name = "CIRESI"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "o_mara"
+palegis_name = "O'MARA"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "daley"
+palegis_name = "DALEY"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "green"
+palegis_name = "GREEN"
+role = "co"
+seq = 7

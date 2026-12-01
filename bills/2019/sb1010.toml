@@ -1,0 +1,29 @@
+bill_id = "sb1010"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20190SB1010"
+prime_sponsor = "hughes"
+session_year = "2019"
+status = "Referred to APPROPRIATIONS, March 9, 2020 [Senate]"
+title = 'A Supplement to the act of April 1, 1863 (P.L.213, No.227), entitled "An act to accept the grant of Public Lands, by the United States, to the several states, for the endowment of Agricultural Colleges," making appropriations for carrying the same into effect; providing for a basis for payments of such appropriations, for a method of accounting for the funds appropriated and for certain fiscal information disclosure; and making an appropriation from a restricted account within the Agricultural College Land Scrip Fund.'
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2019/sb1010"
+
+[[actions]]
+action = "Referred to"
+body = "APPROPRIATIONS"
+chamber = "senate"
+date = "2020-03-09"
+full_action = "Referred to APPROPRIATIONS, March 9, 2020 [Senate]"
+pn = "1572"
+seq = 1
+
+[[printers_numbers]]
+pn = "1572"
+seq = 1
+
+[[sponsors]]
+member_id = "hughes"
+palegis_name = "HUGHES"
+role = "prime"
+seq = 0

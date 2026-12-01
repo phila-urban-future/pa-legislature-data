@@ -1,0 +1,45 @@
+bill_id = "hr85"
+chamber = "house"
+outcome = "passed"
+palegis_id = "20150HR0085"
+prime_sponsor = "matzie"
+session_year = "2015"
+status = "(Remarks see House Journal Page 166), Feb. 11, 2015 [House]"
+title = "A Resolution honoring the life and public service of Donn R. Wuycik and expressing condolences on his passing."
+type = "House Resolution"
+url = "https://www.palegis.us/legislation/bills/2015/hr85"
+
+[[actions]]
+action = "INTRODUCED AS NONCONTROVERSIAL RESOLUTION UNDER RULE 35"
+chamber = "house"
+date = "2015-02-10"
+full_action = "INTRODUCED AS NONCONTROVERSIAL RESOLUTION UNDER RULE 35, Feb. 10, 2015 [House]"
+pn = "0484"
+seq = 1
+
+[[actions]]
+action = "Adopted"
+chamber = "house"
+date = "2015-02-11"
+full_action = "Adopted, Feb. 11, 2015 (196-0) [House]"
+pn = "0484"
+seq = 2
+tally = "196-0"
+
+[[actions]]
+action = "(Remarks see House Journal Page"
+chamber = "house"
+date = "2015-02-11"
+full_action = "(Remarks see House Journal Page 166), Feb. 11, 2015 [House]"
+pn = "0484"
+seq = 3
+
+[[printers_numbers]]
+pn = "0484"
+seq = 1
+
+[[sponsors]]
+member_id = "matzie"
+palegis_name = "MATZIE"
+role = "prime"
+seq = 0

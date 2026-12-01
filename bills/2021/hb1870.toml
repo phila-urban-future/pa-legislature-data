@@ -1,0 +1,59 @@
+bill_id = "hb1870"
+chamber = "house"
+outcome = "died"
+palegis_id = "20210HB1870"
+prime_sponsor = "mentzer"
+session_year = "2021"
+status = "Referred to HEALTH, Sept. 16, 2021 [House]"
+title = "An Act amending Title 35 (Health and Safety) of the Pennsylvania Consolidated Statutes, in COVID-19 disaster emergency, establishing the COVID-19 Antibody Testing Pilot Program."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2021/hb1870"
+
+[[actions]]
+action = "Referred to"
+body = "HEALTH"
+chamber = "house"
+date = "2021-09-16"
+full_action = "Referred to HEALTH, Sept. 16, 2021 [House]"
+pn = "2119"
+seq = 1
+
+[[printers_numbers]]
+pn = "2119"
+seq = 1
+
+[[sponsors]]
+member_id = "mentzer"
+palegis_name = "MENTZER"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "greiner"
+palegis_name = "GREINER"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "kauffman"
+palegis_name = "KAUFFMAN"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "driscoll"
+palegis_name = "DRISCOLL"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "zimmerman"
+palegis_name = "ZIMMERMAN"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "brown_h189"
+palegis_name = "R. BROWN"
+role = "co"
+seq = 5

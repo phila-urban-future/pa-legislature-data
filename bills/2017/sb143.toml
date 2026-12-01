@@ -1,0 +1,115 @@
+bill_id = "sb143"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20170SB0143"
+prime_sponsor = "yaw"
+session_year = "2017"
+status = "Referred to ENVIRONMENTAL RESOURCES AND ENERGY, May 19, 2017 [House]"
+title = "An Act amending the act of July 6, 1989 (P.L.169, No.32), known as the Storage Tank and Spill Prevention Act, in financial provisions, further providing for Underground Storage Tank Indemnification Board."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2017/sb143"
+
+[[actions]]
+action = "Referred to"
+body = "BANKING AND INSURANCE"
+chamber = "senate"
+date = "2017-01-19"
+full_action = "Referred to BANKING AND INSURANCE, Jan. 19, 2017 [Senate]"
+pn = "0095"
+seq = 1
+
+[[actions]]
+action = "Reported as committed"
+body = "BANKING AND INSURANCE"
+chamber = "senate"
+date = "2017-04-25"
+full_action = "Reported as committed, April 25, 2017 [Senate]"
+pn = "0095"
+seq = 2
+
+[[actions]]
+action = "First consideration"
+chamber = "senate"
+date = "2017-04-25"
+full_action = "First consideration, April 25, 2017 [Senate]"
+pn = "0095"
+seq = 3
+
+[[actions]]
+action = "Second consideration"
+chamber = "senate"
+date = "2017-04-26"
+full_action = "Second consideration, April 26, 2017 [Senate]"
+pn = "0095"
+seq = 4
+
+[[actions]]
+action = "Third consideration and final passage"
+chamber = "senate"
+date = "2017-05-09"
+full_action = "Third consideration and final passage, May 9, 2017 (50-0) [Senate]"
+pn = "0095"
+seq = 5
+tally = "50-0"
+
+[[actions]]
+action = "In the House"
+chamber = "house"
+full_action = "In the House [House]"
+pn = "0095"
+seq = 6
+
+[[actions]]
+action = "Referred to"
+body = "ENVIRONMENTAL RESOURCES AND ENERGY"
+chamber = "house"
+date = "2017-05-19"
+full_action = "Referred to ENVIRONMENTAL RESOURCES AND ENERGY, May 19, 2017 [House]"
+pn = "0095"
+seq = 7
+
+[[printers_numbers]]
+pn = "0095"
+seq = 1
+
+[[sponsors]]
+member_id = "yaw"
+palegis_name = "YAW"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "yudichak"
+palegis_name = "YUDICHAK"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "vogel"
+palegis_name = "VOGEL"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "white_s41"
+palegis_name = "WHITE"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "rafferty"
+palegis_name = "RAFFERTY"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "scarnati"
+palegis_name = "SCARNATI"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "hutchinson"
+palegis_name = "HUTCHINSON"
+role = "co"
+seq = 6

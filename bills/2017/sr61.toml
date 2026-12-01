@@ -1,0 +1,37 @@
+bill_id = "sr61"
+chamber = "senate"
+outcome = "passed"
+palegis_id = "20170SR0061"
+prime_sponsor = "stefano"
+session_year = "2017"
+status = "(Remarks see Senate Journal Page 287), March 28, 2017 [Senate]"
+title = 'A Resolution designating the month of March 2017 as "Spread the Word to End the Word Month" in Pennsylvania.'
+type = "Senate Resolution"
+url = "https://www.palegis.us/legislation/bills/2017/sr61"
+
+[[actions]]
+action = "Introduced and adopted"
+chamber = "senate"
+date = "2017-03-28"
+full_action = "Introduced and adopted, March 28, 2017 (49-0) [Senate]"
+pn = "0616"
+seq = 1
+tally = "49-0"
+
+[[actions]]
+action = "(Remarks see Senate Journal Page"
+chamber = "senate"
+date = "2017-03-28"
+full_action = "(Remarks see Senate Journal Page 287), March 28, 2017 [Senate]"
+pn = "0616"
+seq = 2
+
+[[printers_numbers]]
+pn = "0616"
+seq = 1
+
+[[sponsors]]
+member_id = "stefano"
+palegis_name = "STEFANO"
+role = "prime"
+seq = 0

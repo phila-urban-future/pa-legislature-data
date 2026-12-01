@@ -1,0 +1,83 @@
+bill_id = "hb1027"
+chamber = "house"
+outcome = "died"
+palegis_id = "20170HB1027"
+prime_sponsor = "neuman"
+session_year = "2017"
+status = "Referred to JUDICIARY, March 30, 2017 [House]"
+title = "An Act amending the act of June 13, 1967 (P.L.31, No.21), known as the Human Services Code, providing for liability for false claims, for adoption of congressional intent of the Federal False Claims Act, for treble damages, costs and civil penalties, for powers of Attorney General and for qui tam actions; and establishing the Fraud Prevention and Recovery Account."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2017/hb1027"
+
+[[actions]]
+action = "Referred to"
+body = "JUDICIARY"
+chamber = "house"
+date = "2017-03-30"
+full_action = "Referred to JUDICIARY, March 30, 2017 [House]"
+pn = "1186"
+seq = 1
+
+[[printers_numbers]]
+pn = "1186"
+seq = 1
+
+[[sponsors]]
+member_id = "neuman"
+palegis_name = "NEUMAN"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "snyder"
+palegis_name = "SNYDER"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "cutler"
+palegis_name = "CUTLER"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "james"
+palegis_name = "JAMES"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "keller"
+palegis_name = "W. KELLER"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "caltagirone"
+palegis_name = "CALTAGIRONE"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "solomon"
+palegis_name = "SOLOMON"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "grove"
+palegis_name = "GROVE"
+role = "co"
+seq = 7
+
+[[sponsors]]
+member_id = "neilson"
+palegis_name = "NEILSON"
+role = "co"
+seq = 8
+
+[[sponsors]]
+member_id = "saylor"
+palegis_name = "SAYLOR"
+role = "co"
+seq = 9

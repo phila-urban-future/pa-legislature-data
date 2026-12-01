@@ -1,0 +1,35 @@
+bill_id = "hb1042"
+chamber = "house"
+outcome = "died"
+palegis_id = "20230HB1042"
+prime_sponsor = "rigby"
+session_year = "2023"
+status = "Referred to HEALTH, April 28, 2023 [House]"
+title = "An Act amending the act of April 17, 2016 (P.L.84, No.16), known as the Medical Marijuana Act, in preliminary provisions, further providing for definitions; and, in medical marijuana organizations, further providing for limitations on permits and providing for additional dispensary permits and for application and issuance of additional dispensary permits."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2023/hb1042"
+
+[[actions]]
+action = "Referred to"
+body = "HEALTH"
+chamber = "house"
+date = "2023-04-28"
+full_action = "Referred to HEALTH, April 28, 2023 [House]"
+pn = "1056"
+seq = 1
+
+[[printers_numbers]]
+pn = "1056"
+seq = 1
+
+[[sponsors]]
+member_id = "rigby"
+palegis_name = "RIGBY"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "solomon"
+palegis_name = "SOLOMON"
+role = "co"
+seq = 1

@@ -1,0 +1,35 @@
+bill_id = "sb1267"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20170SB1267"
+prime_sponsor = "boscola"
+session_year = "2017"
+status = "Referred to STATE GOVERNMENT, Oct. 25, 2018 [Senate]"
+title = "A Joint Resolution proposing an amendment to the Constitution of the Commonwealth of Pennsylvania, authorizing the use of initiative and referendum as powers reserved to the people."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2017/sb1267"
+
+[[actions]]
+action = "Referred to"
+body = "STATE GOVERNMENT"
+chamber = "senate"
+date = "2018-10-25"
+full_action = "Referred to STATE GOVERNMENT, Oct. 25, 2018 [Senate]"
+pn = "2133"
+seq = 1
+
+[[printers_numbers]]
+pn = "2133"
+seq = 1
+
+[[sponsors]]
+member_id = "boscola"
+palegis_name = "BOSCOLA"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "schwank"
+palegis_name = "SCHWANK"
+role = "co"
+seq = 1

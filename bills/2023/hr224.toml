@@ -1,0 +1,97 @@
+bill_id = "hr224"
+chamber = "house"
+outcome = "passed"
+palegis_id = "20230HR0224"
+prime_sponsor = "rabb"
+session_year = "2023"
+status = "(Remarks see House Journal Page 1640-1643), Dec. 12, 2023 [House]"
+title = "A Resolution directing the Joint State Government Commission to conduct a study and establish an advisory committee to review and analyze the opportunities for and benefits of agrivoltaic farming systems in this Commonwealth."
+type = "House Resolution"
+url = "https://www.palegis.us/legislation/bills/2023/hr224"
+
+[[actions]]
+action = "Referred to"
+body = "LOCAL GOVERNMENT"
+chamber = "house"
+date = "2023-09-29"
+full_action = "Referred to LOCAL GOVERNMENT, Sept. 29, 2023 [House]"
+pn = "2061"
+seq = 1
+
+[[actions]]
+action = "Reported as committed"
+body = "LOCAL GOVERNMENT"
+chamber = "house"
+date = "2023-11-15"
+full_action = "Reported as committed, Nov. 15, 2023 [House]"
+pn = "2061"
+seq = 2
+
+[[actions]]
+action = "Adopted"
+chamber = "house"
+date = "2023-12-12"
+full_action = "Adopted, Dec. 12, 2023 (102-101) [House]"
+pn = "2061"
+seq = 3
+tally = "102-101"
+
+[[actions]]
+action = "(Remarks see House Journal Page"
+chamber = "house"
+date = "2023-12-12"
+full_action = "(Remarks see House Journal Page 1640-1643), Dec. 12, 2023 [House]"
+pn = "2061"
+seq = 4
+
+[[printers_numbers]]
+pn = "2061"
+seq = 1
+
+[[sponsors]]
+member_id = "rabb"
+palegis_name = "RABB"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "malagari"
+palegis_name = "MALAGARI"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "madden"
+palegis_name = "MADDEN"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "hill_evans"
+palegis_name = "HILL-EVANS"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "sanchez"
+palegis_name = "SANCHEZ"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "khan"
+palegis_name = "KHAN"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "otten"
+palegis_name = "OTTEN"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "kenyatta"
+palegis_name = "KENYATTA"
+role = "co"
+seq = 7

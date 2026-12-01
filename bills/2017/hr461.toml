@@ -1,0 +1,41 @@
+bill_id = "hr461"
+chamber = "house"
+outcome = "died"
+palegis_id = "20170HR0461"
+prime_sponsor = "ortitay"
+session_year = "2017"
+status = "Referred to TRANSPORTATION, Sept. 5, 2017 [House]"
+title = "A Resolution directing the Legislative Budget and Finance Committee to study the merits of consolidating Department of Transportation districts."
+type = "House Resolution"
+url = "https://www.palegis.us/legislation/bills/2017/hr461"
+
+[[actions]]
+action = "Referred to"
+body = "TRANSPORTATION"
+chamber = "house"
+date = "2017-09-05"
+full_action = "Referred to TRANSPORTATION, Sept. 5, 2017 [House]"
+pn = "2352"
+seq = 1
+
+[[printers_numbers]]
+pn = "2352"
+seq = 1
+
+[[sponsors]]
+member_id = "ortitay"
+palegis_name = "ORTITAY"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "grove"
+palegis_name = "GROVE"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "lawrence"
+palegis_name = "LAWRENCE"
+role = "co"
+seq = 2

@@ -1,0 +1,53 @@
+bill_id = "hr547"
+chamber = "house"
+outcome = "passed"
+palegis_id = "20230HR0547"
+prime_sponsor = "powell"
+session_year = "2023"
+status = "Adopted, Oct. 21, 2024 (200-2) [House]"
+title = 'A Resolution designating October 17, 2024, as "Chuck Tanner Day" in Pennsylvania.'
+type = "House Resolution"
+url = "https://www.palegis.us/legislation/bills/2023/hr547"
+
+[[actions]]
+action = "Referred to"
+body = "STATE GOVERNMENT"
+chamber = "house"
+date = "2024-09-30"
+full_action = "Referred to STATE GOVERNMENT, Sept. 30, 2024 [House]"
+pn = "3687"
+seq = 1
+
+[[actions]]
+action = "Reported as committed"
+body = "STATE GOVERNMENT"
+chamber = "house"
+date = "2024-10-01"
+full_action = "Reported as committed, Oct. 1, 2024 [House]"
+pn = "3687"
+seq = 2
+
+[[actions]]
+action = "Adopted"
+chamber = "house"
+date = "2024-10-21"
+full_action = "Adopted, Oct. 21, 2024 (200-2) [House]"
+pn = "3687"
+seq = 3
+tally = "200-2"
+
+[[printers_numbers]]
+pn = "3687"
+seq = 1
+
+[[sponsors]]
+member_id = "powell"
+palegis_name = "POWELL"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "khan"
+palegis_name = "KHAN"
+role = "co"
+seq = 1

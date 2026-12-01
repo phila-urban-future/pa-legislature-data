@@ -1,0 +1,35 @@
+bill_id = "hb2524"
+chamber = "house"
+outcome = "died"
+palegis_id = "20190HB2524"
+prime_sponsor = "mentzer"
+session_year = "2019"
+status = "Referred to HEALTH, May 14, 2020 [House]"
+title = "An Act amending Title 35 (Health and Safety) of the Pennsylvania Consolidated Statutes, in COVID-19 disaster emergency, establishing the COVID-19 Antibody Testing Pilot Program."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2019/hb2524"
+
+[[actions]]
+action = "Referred to"
+body = "HEALTH"
+chamber = "house"
+date = "2020-05-14"
+full_action = "Referred to HEALTH, May 14, 2020 [House]"
+pn = "3766"
+seq = 1
+
+[[printers_numbers]]
+pn = "3766"
+seq = 1
+
+[[sponsors]]
+member_id = "mentzer"
+palegis_name = "MENTZER"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "greiner"
+palegis_name = "GREINER"
+role = "co"
+seq = 1

@@ -1,0 +1,41 @@
+bill_id = "hb2957"
+chamber = "house"
+outcome = "died"
+palegis_id = "20190HB2957"
+prime_sponsor = "rabb"
+session_year = "2019"
+status = "Referred to JUDICIARY, Nov. 5, 2020 [House]"
+title = "An Act amending Titles 18 (Crimes and Offenses) and 35 (Health and Safety) of the Pennsylvania Consolidated Statutes, in firearms and other dangerous articles, providing for sale or transfer of high-power firearm ammunition; and, in Commonwealth services, further providing for intrastate mutual aid and providing for the PennCorps State defense force."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2019/hb2957"
+
+[[actions]]
+action = "Referred to"
+body = "JUDICIARY"
+chamber = "house"
+date = "2020-11-05"
+full_action = "Referred to JUDICIARY, Nov. 5, 2020 [House]"
+pn = "4591"
+seq = 1
+
+[[printers_numbers]]
+pn = "4591"
+seq = 1
+
+[[sponsors]]
+member_id = "rabb"
+palegis_name = "RABB"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "bullock"
+palegis_name = "BULLOCK"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "madden"
+palegis_name = "MADDEN"
+role = "co"
+seq = 2

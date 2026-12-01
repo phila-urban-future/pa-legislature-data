@@ -1,0 +1,47 @@
+bill_id = "sb39"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20170SB0039"
+prime_sponsor = "hutchinson"
+session_year = "2017"
+status = "Referred to TRANSPORTATION, Jan. 12, 2017 [Senate]"
+title = "An Act amending the act of April 9, 1929 (P.L.177, No.175), known as The Administrative Code of 1929, in powers and duties of the Department of Transportation, further providing for deputy secretaries, establishing the Bureau of Toll Administration within the Department of Transportation; providing for the assumption by the Department of Transportation of the functions of the Pennsylvania Turnpike Commission, for assumption by the Commonwealth of the financing functions of the commission, for transfer to the Department of Transportation and State Treasurer of land, buildings, personal property and employees of the commission, for the abolition of the commission and the office of Turnpike Commissioner; and making inconsistent repeals of various acts relating to the Pennsylvania Turnpike."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2017/sb39"
+
+[[actions]]
+action = "Referred to"
+body = "TRANSPORTATION"
+chamber = "senate"
+date = "2017-01-12"
+full_action = "Referred to TRANSPORTATION, Jan. 12, 2017 [Senate]"
+pn = "0020"
+seq = 1
+
+[[printers_numbers]]
+pn = "0020"
+seq = 1
+
+[[sponsors]]
+member_id = "hutchinson"
+palegis_name = "HUTCHINSON"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "eichelberger"
+palegis_name = "EICHELBERGER"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "laughlin"
+palegis_name = "LAUGHLIN"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "martin"
+palegis_name = "MARTIN"
+role = "co"
+seq = 3

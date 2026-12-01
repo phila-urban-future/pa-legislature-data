@@ -1,0 +1,42 @@
+bill_id = "sr387"
+chamber = "senate"
+outcome = "passed"
+palegis_id = "20170SR0387"
+prime_sponsor = "martin"
+session_year = "2017"
+status = "(Remarks see Senate Journal Page 583), June 12, 2018 [Senate]"
+title = "A Resolution congratulating The Pennsylvania State University wrestling team on its seventh National Collegiate Athletic Association Division I Wrestling Championship in the past eight years."
+type = "Senate Resolution"
+url = "https://www.palegis.us/legislation/bills/2017/sr387"
+
+[[actions]]
+action = "Introduced and adopted"
+chamber = "senate"
+date = "2018-06-12"
+full_action = "Introduced and adopted, June 12, 2018 [Senate]"
+pn = "1869"
+seq = 1
+
+[[actions]]
+action = "(Remarks see Senate Journal Page"
+chamber = "senate"
+date = "2018-06-12"
+full_action = "(Remarks see Senate Journal Page 583), June 12, 2018 [Senate]"
+pn = "1869"
+seq = 2
+
+[[printers_numbers]]
+pn = "1869"
+seq = 1
+
+[[sponsors]]
+member_id = "martin"
+palegis_name = "MARTIN"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "corman"
+palegis_name = "CORMAN"
+role = "co"
+seq = 1

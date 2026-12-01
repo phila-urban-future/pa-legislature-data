@@ -1,0 +1,53 @@
+bill_id = "hb798"
+chamber = "house"
+outcome = "died"
+palegis_id = "20230HB0798"
+prime_sponsor = "mercuri"
+session_year = "2023"
+status = "Referred to EDUCATION, April 3, 2023 [House]"
+title = "An Act amending the act of March 10, 1949 (P.L.30, No.14), known as the Public School Code of 1949, in certification of teachers, further providing for continuing professional development; providing for access to advanced placement courses for all students; establishing the Advanced Placement Teacher Training Program; and imposing duties on the Department of Education and on school entities."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2023/hb798"
+
+[[actions]]
+action = "Referred to"
+body = "EDUCATION"
+chamber = "house"
+date = "2023-04-03"
+full_action = "Referred to EDUCATION, April 3, 2023 [House]"
+pn = "0758"
+seq = 1
+
+[[printers_numbers]]
+pn = "0758"
+seq = 1
+
+[[sponsors]]
+member_id = "mercuri"
+palegis_name = "MERCURI"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "culver_schlegel"
+palegis_name = "SCHLEGEL CULVER"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "pickett"
+palegis_name = "PICKETT"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "rozzi"
+palegis_name = "ROZZI"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "kutz"
+palegis_name = "KUTZ"
+role = "co"
+seq = 4

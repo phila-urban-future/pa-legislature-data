@@ -1,0 +1,89 @@
+bill_id = "hb2349"
+chamber = "house"
+outcome = "died"
+palegis_id = "20210HB2349"
+prime_sponsor = "kinsey"
+session_year = "2021"
+status = "Referred to JUDICIARY, March 8, 2022 [House]"
+title = "An Act amending Title 42 (Judiciary and Judicial Procedure) of the Pennsylvania Consolidated Statutes, in commencement of proceedings, further providing for arrest without warrant."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2021/hb2349"
+
+[[actions]]
+action = "Referred to"
+body = "JUDICIARY"
+chamber = "house"
+date = "2022-03-08"
+full_action = "Referred to JUDICIARY, March 8, 2022 [House]"
+pn = "2764"
+seq = 1
+
+[[printers_numbers]]
+pn = "2764"
+seq = 1
+
+[[sponsors]]
+member_id = "kinsey"
+palegis_name = "KINSEY"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "sanchez"
+palegis_name = "SANCHEZ"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "frankel"
+palegis_name = "FRANKEL"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "mcneill"
+palegis_name = "McNEILL"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "kim_h103"
+palegis_name = "KIM"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "bullock"
+palegis_name = "BULLOCK"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "young"
+palegis_name = "YOUNG"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "hohenstein"
+palegis_name = "HOHENSTEIN"
+role = "co"
+seq = 7
+
+[[sponsors]]
+member_id = "herrin"
+palegis_name = "HERRIN"
+role = "co"
+seq = 8
+
+[[sponsors]]
+member_id = "sims"
+palegis_name = "SIMS"
+role = "co"
+seq = 9
+
+[[sponsors]]
+member_id = "williams_dan"
+palegis_name = "D. WILLIAMS"
+role = "co"
+seq = 10

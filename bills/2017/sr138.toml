@@ -1,0 +1,54 @@
+bill_id = "sr138"
+chamber = "senate"
+outcome = "passed"
+palegis_id = "20170SR0138"
+prime_sponsor = "schwank"
+session_year = "2017"
+status = "(Remarks see Senate Journal Page 609), June 6, 2017 [Senate]"
+title = "A Resolution commemorating the 50th anniversary of the Reunification of the City of Jerusalem."
+type = "Senate Resolution"
+url = "https://www.palegis.us/legislation/bills/2017/sr138"
+
+[[actions]]
+action = "Introduced and adopted"
+chamber = "senate"
+date = "2017-06-06"
+full_action = "Introduced and adopted, June 6, 2017 [Senate]"
+pn = "0920"
+seq = 1
+
+[[actions]]
+action = "(Remarks see Senate Journal Page"
+chamber = "senate"
+date = "2017-06-06"
+full_action = "(Remarks see Senate Journal Page 609), June 6, 2017 [Senate]"
+pn = "0920"
+seq = 2
+
+[[printers_numbers]]
+pn = "0920"
+seq = 1
+
+[[sponsors]]
+member_id = "schwank"
+palegis_name = "SCHWANK"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "dinniman"
+palegis_name = "DINNIMAN"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "leach"
+palegis_name = "LEACH"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "costa"
+palegis_name = "COSTA"
+role = "co"
+seq = 3

@@ -1,0 +1,35 @@
+bill_id = "sb796"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20230SB0796"
+prime_sponsor = "boscola"
+session_year = "2023"
+status = "Referred to STATE GOVERNMENT, June 14, 2023 [Senate]"
+title = 'An Act amending the act of April 13, 1887 (P.L.21, No.18), entitled "An act for the establishment of a uniform standard of time throughout the Commonwealth," providing for atlantic standard time; and prohibiting the use of daylight saving time.'
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2023/sb796"
+
+[[actions]]
+action = "Referred to"
+body = "STATE GOVERNMENT"
+chamber = "senate"
+date = "2023-06-14"
+full_action = "Referred to STATE GOVERNMENT, June 14, 2023 [Senate]"
+pn = "0891"
+seq = 1
+
+[[printers_numbers]]
+pn = "0891"
+seq = 1
+
+[[sponsors]]
+member_id = "boscola"
+palegis_name = "BOSCOLA"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "saval"
+palegis_name = "SAVAL"
+role = "co"
+seq = 1

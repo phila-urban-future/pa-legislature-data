@@ -1,0 +1,133 @@
+bill_id = "sb675"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20190SB0675"
+prime_sponsor = "brooks"
+session_year = "2019"
+status = "Referred to HUMAN SERVICES, June 18, 2019 [House]"
+title = "An Act providing for certification of buprenorphine office-based prescribers; limiting the use of buprenorphine; and imposing powers and duties on the Department of Drug and Alcohol Programs."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2019/sb675"
+
+[[actions]]
+action = "Referred to"
+body = "HEALTH AND HUMAN SERVICES"
+chamber = "senate"
+date = "2019-05-28"
+full_action = "Referred to HEALTH AND HUMAN SERVICES, May 28, 2019 [Senate]"
+pn = "0820"
+seq = 1
+
+[[actions]]
+action = "Reported as committed"
+body = "HEALTH AND HUMAN SERVICES"
+chamber = "senate"
+date = "2019-06-04"
+full_action = "Reported as committed, June 4, 2019 [Senate]"
+pn = "0820"
+seq = 2
+
+[[actions]]
+action = "First consideration"
+chamber = "senate"
+date = "2019-06-04"
+full_action = "First consideration, June 4, 2019 [Senate]"
+pn = "0820"
+seq = 3
+
+[[actions]]
+action = "Second consideration"
+chamber = "senate"
+date = "2019-06-05"
+full_action = "Second consideration, June 5, 2019 [Senate]"
+pn = "0820"
+seq = 4
+
+[[actions]]
+action = "Re-referred to"
+body = "APPROPRIATIONS"
+chamber = "senate"
+date = "2019-06-05"
+full_action = "Re-referred to APPROPRIATIONS, June 5, 2019 [Senate]"
+pn = "0820"
+seq = 5
+
+[[actions]]
+action = "Re-reported as committed"
+body = "APPROPRIATIONS"
+chamber = "senate"
+date = "2019-06-10"
+full_action = "Re-reported as committed, June 10, 2019 [Senate]"
+pn = "0820"
+seq = 6
+
+[[actions]]
+action = "Third consideration and final passage"
+chamber = "senate"
+date = "2019-06-17"
+full_action = "Third consideration and final passage, June 17, 2019 (41-9) [Senate]"
+pn = "0820"
+seq = 7
+tally = "41-9"
+
+[[actions]]
+action = "In the House"
+chamber = "house"
+full_action = "In the House [House]"
+pn = "0820"
+seq = 8
+
+[[actions]]
+action = "Referred to"
+body = "HUMAN SERVICES"
+chamber = "house"
+date = "2019-06-18"
+full_action = "Referred to HUMAN SERVICES, June 18, 2019 [House]"
+pn = "0820"
+seq = 9
+
+[[printers_numbers]]
+pn = "0820"
+seq = 1
+
+[[sponsors]]
+member_id = "brooks"
+palegis_name = "BROOKS"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "browne"
+palegis_name = "BROWNE"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "hutchinson"
+palegis_name = "HUTCHINSON"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "stefano"
+palegis_name = "STEFANO"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "ward_kim"
+palegis_name = "K. WARD"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "killion_s9"
+palegis_name = "KILLION"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "folmer"
+palegis_name = "FOLMER"
+role = "co"
+seq = 6

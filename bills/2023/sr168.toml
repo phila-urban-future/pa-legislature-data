@@ -1,0 +1,73 @@
+bill_id = "sr168"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20230SR0168"
+prime_sponsor = "dillon"
+session_year = "2023"
+status = "(Remarks see Senate Journal Page 948), Oct. 23, 2023 [Senate]"
+title = "A Concurrent Resolution extending in whole until March 1, 2024, the disaster emergency declared on June 12, 2023, in response to the collapse of the northbound bridge and severe compromise of the southbound bridge on Interstate 95 in the City of Philadelphia, Philadelphia County."
+type = "Senate Resolution"
+url = "https://www.palegis.us/legislation/bills/2023/sr168"
+
+[[actions]]
+action = "Referred to"
+body = "VETERANS AFFAIRS AND EMERGENCY PREPAREDNESS"
+chamber = "senate"
+date = "2023-09-29"
+full_action = "Referred to VETERANS AFFAIRS AND EMERGENCY PREPAREDNESS, Sept. 29, 2023 [Senate]"
+pn = "1127"
+seq = 1
+
+[[actions]]
+action = "(Remarks see Senate Journal Page"
+chamber = "senate"
+date = "2023-10-23"
+full_action = "(Remarks see Senate Journal Page 948), Oct. 23, 2023 [Senate]"
+pn = "1127"
+seq = 2
+
+[[printers_numbers]]
+pn = "1127"
+seq = 1
+
+[[sponsors]]
+member_id = "dillon"
+palegis_name = "DILLON"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "farry"
+palegis_name = "FARRY"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "tartaglione"
+palegis_name = "TARTAGLIONE"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "fontana"
+palegis_name = "FONTANA"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "kane"
+palegis_name = "KANE"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "brewster"
+palegis_name = "BREWSTER"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "costa"
+palegis_name = "COSTA"
+role = "co"
+seq = 6

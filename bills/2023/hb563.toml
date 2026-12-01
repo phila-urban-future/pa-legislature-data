@@ -1,0 +1,47 @@
+bill_id = "hb563"
+chamber = "house"
+outcome = "died"
+palegis_id = "20230HB0563"
+prime_sponsor = "zimmerman"
+session_year = "2023"
+status = "Referred to HEALTH, March 20, 2023 [House]"
+title = "An Act amending the act of April 23, 1956 (1955 P.L.1510, No.500), known as the Disease Prevention and Control Law of 1955, further providing for confidentiality of reports and records."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2023/hb563"
+
+[[actions]]
+action = "Referred to"
+body = "HEALTH"
+chamber = "house"
+date = "2023-03-20"
+full_action = "Referred to HEALTH, March 20, 2023 [House]"
+pn = "0535"
+seq = 1
+
+[[printers_numbers]]
+pn = "0535"
+seq = 1
+
+[[sponsors]]
+member_id = "zimmerman"
+palegis_name = "ZIMMERMAN"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "greiner"
+palegis_name = "GREINER"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "rowe"
+palegis_name = "ROWE"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "leadbeter"
+palegis_name = "LEADBETER"
+role = "co"
+seq = 3

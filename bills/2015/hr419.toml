@@ -1,0 +1,37 @@
+bill_id = "hr419"
+chamber = "house"
+outcome = "passed"
+palegis_id = "20150HR0419"
+prime_sponsor = "boback"
+session_year = "2015"
+status = "Adopted, July 21, 2015 (181-0) [House]"
+title = 'A Resolution recognizing the weekend of July 24 through 26, 2015, as "Harveys Lake Fest Weekend" in Pennsylvania.'
+type = "House Resolution"
+url = "https://www.palegis.us/legislation/bills/2015/hr419"
+
+[[actions]]
+action = "INTRODUCED AS NONCONTROVERSIAL RESOLUTION UNDER RULE 35"
+chamber = "house"
+date = "2015-07-01"
+full_action = "INTRODUCED AS NONCONTROVERSIAL RESOLUTION UNDER RULE 35, July 1, 2015 [House]"
+pn = "2015"
+seq = 1
+
+[[actions]]
+action = "Adopted"
+chamber = "house"
+date = "2015-07-21"
+full_action = "Adopted, July 21, 2015 (181-0) [House]"
+pn = "2015"
+seq = 2
+tally = "181-0"
+
+[[printers_numbers]]
+pn = "2015"
+seq = 1
+
+[[sponsors]]
+member_id = "boback"
+palegis_name = "BOBACK"
+role = "prime"
+seq = 0

@@ -1,0 +1,59 @@
+actions = []
+bill_id = "hb998"
+chamber = "house"
+outcome = "died"
+palegis_id = "20150HB0998"
+prime_sponsor = "murt"
+printers_numbers = []
+session_year = "2015"
+title = "An Act amending the act of August 11, 1941 (P.L.900, No.344), known as the Unfair Sales Act, further providing for nonapplicability."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2015/hb998"
+
+[[sponsors]]
+member_id = "murt"
+palegis_name = "MURT"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "cohen"
+palegis_name = "COHEN"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "kinsey"
+palegis_name = "KINSEY"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "kortz"
+palegis_name = "KORTZ"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "mccarter"
+palegis_name = "McCARTER"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "millard"
+palegis_name = "MILLARD"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "pashinski"
+palegis_name = "PASHINSKI"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "truitt"
+palegis_name = "TRUITT"
+role = "co"
+seq = 7

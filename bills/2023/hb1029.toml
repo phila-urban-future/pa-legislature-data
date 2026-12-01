@@ -1,0 +1,71 @@
+bill_id = "hb1029"
+chamber = "house"
+outcome = "died"
+palegis_id = "20230HB1029"
+prime_sponsor = "jozwiak"
+session_year = "2023"
+status = "Referred to LABOR AND INDUSTRY, April 25, 2023 [House]"
+title = "An Act amending the act of June 23, 1978 (P.L.537, No.93), known as the Seasonal Farm Labor Act, in wages and hours, further providing for hours of labor."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2023/hb1029"
+
+[[actions]]
+action = "Referred to"
+body = "LABOR AND INDUSTRY"
+chamber = "house"
+date = "2023-04-25"
+full_action = "Referred to LABOR AND INDUSTRY, April 25, 2023 [House]"
+pn = "1026"
+seq = 1
+
+[[printers_numbers]]
+pn = "1026"
+seq = 1
+
+[[sponsors]]
+member_id = "jozwiak"
+palegis_name = "JOZWIAK"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "pickett"
+palegis_name = "PICKETT"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "flick"
+palegis_name = "FLICK"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "gleim"
+palegis_name = "GLEIM"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "ecker"
+palegis_name = "ECKER"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "zimmerman"
+palegis_name = "ZIMMERMAN"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "leadbeter"
+palegis_name = "LEADBETER"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "stender"
+palegis_name = "STENDER"
+role = "co"
+seq = 7

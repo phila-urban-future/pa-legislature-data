@@ -1,0 +1,50 @@
+bill_id = "sb607"
+chamber = "senate"
+cosponsorship_memo_title = "Fuel Tax Transparency Act"
+cosponsorship_memo_url = "https://www.palegis.us/senate/co-sponsorship/memo?memoID=44537&document=SB607"
+outcome = "pending"
+palegis_id = "20250SB0607"
+prime_sponsor = "brooks"
+session_year = "2025"
+status = "Referred to AGRICULTURE AND RURAL AFFAIRS"
+title = "An Act amending Title 3 (Agriculture) of the Pennsylvania Consolidated Statutes, in weights and measures, providing for fuel and diesel fuel tax transparency."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2025/sb607"
+
+[[actions]]
+action = "Referred to"
+body = "AGRICULTURE AND RURAL AFFAIRS"
+chamber = "senate"
+date = "2025-04-11"
+full_action = "Referred to AGRICULTURE AND RURAL AFFAIRS, April 11, 2025"
+pn = "0624"
+seq = 1
+
+[[printers_numbers]]
+pdf_url = "https://www.palegis.us/legislation/bills/text/PDF/2025/0/SB0607/PN0624"
+pn = "0624"
+seq = 1
+
+[[sponsors]]
+member_id = "brooks"
+palegis_name = "BROOKS"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "coleman"
+palegis_name = "COLEMAN"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "pennycuick"
+palegis_name = "PENNYCUICK"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "dush"
+palegis_name = "DUSH"
+role = "co"
+seq = 3

@@ -1,0 +1,35 @@
+bill_id = "hb2027"
+chamber = "house"
+outcome = "died"
+palegis_id = "20230HB2027"
+prime_sponsor = "hogan"
+session_year = "2023"
+status = "Referred to CONSUMER PROTECTION, TECHNOLOGY AND UTILITIES, Feb. 9, 2024 [House]"
+title = "An Act amending Title 66 (Public Utilities) of the Pennsylvania Consolidated Statutes, in natural gas competition, providing for do-not-switch list; and, in restructuring of electric utility industry, providing for do-not-switch list."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2023/hb2027"
+
+[[actions]]
+action = "Referred to"
+body = "CONSUMER PROTECTION, TECHNOLOGY AND UTILITIES"
+chamber = "house"
+date = "2024-02-09"
+full_action = "Referred to CONSUMER PROTECTION, TECHNOLOGY AND UTILITIES, Feb. 9, 2024 [House]"
+pn = "2591"
+seq = 1
+
+[[printers_numbers]]
+pn = "2591"
+seq = 1
+
+[[sponsors]]
+member_id = "hogan"
+palegis_name = "HOGAN"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "moul"
+palegis_name = "MOUL"
+role = "co"
+seq = 1

@@ -1,0 +1,41 @@
+bill_id = "hb1545"
+chamber = "house"
+outcome = "died"
+palegis_id = "20230HB1545"
+prime_sponsor = "hogan"
+session_year = "2023"
+status = "Referred to EDUCATION, June 29, 2023 [House]"
+title = "An Act amending the act of March 10, 1949 (P.L.30, No.14), known as the Public School Code of 1949, providing for Digital Mental Health Services Pilot Program."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2023/hb1545"
+
+[[actions]]
+action = "Referred to"
+body = "EDUCATION"
+chamber = "house"
+date = "2023-06-29"
+full_action = "Referred to EDUCATION, June 29, 2023 [House]"
+pn = "1797"
+seq = 1
+
+[[printers_numbers]]
+pn = "1797"
+seq = 1
+
+[[sponsors]]
+member_id = "hogan"
+palegis_name = "HOGAN"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "marshall"
+palegis_name = "MARSHALL"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "otten"
+palegis_name = "OTTEN"
+role = "co"
+seq = 2

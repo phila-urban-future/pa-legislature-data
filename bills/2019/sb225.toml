@@ -1,0 +1,53 @@
+bill_id = "sb225"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20190SB0225"
+prime_sponsor = "killion_s9"
+session_year = "2019"
+status = "Referred to FINANCE, Feb. 8, 2019 [Senate]"
+title = "An Act amending the act of March 4, 1971 (P.L.6, No.2), known as the Tax Reform Code of 1971, in entertainment production tax credit, further providing for carryover, carryback and assignment of credit."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2019/sb225"
+
+[[actions]]
+action = "Referred to"
+body = "FINANCE"
+chamber = "senate"
+date = "2019-02-08"
+full_action = "Referred to FINANCE, Feb. 8, 2019 [Senate]"
+pn = "0241"
+seq = 1
+
+[[printers_numbers]]
+pn = "0241"
+seq = 1
+
+[[sponsors]]
+member_id = "killion_s9"
+palegis_name = "KILLION"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "bartolotta"
+palegis_name = "BARTOLOTTA"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "browne"
+palegis_name = "BROWNE"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "ward_kim"
+palegis_name = "K. WARD"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "brewster"
+palegis_name = "BREWSTER"
+role = "co"
+seq = 4

@@ -1,0 +1,30 @@
+bill_id = "hr102"
+chamber = "house"
+outcome = "pending"
+palegis_id = "20250HR0102"
+prime_sponsor = "mihalek"
+session_year = "2025"
+status = "Referred to HUMAN SERVICES"
+title = 'A Resolution designating the month of March 2025 as "Colorectal Cancer Awareness Month" in Pennsylvania.'
+type = "House Resolution"
+url = "https://www.palegis.us/legislation/bills/2025/hr102"
+
+[[actions]]
+action = "Referred to"
+body = "HUMAN SERVICES"
+chamber = "house"
+date = "2025-03-10"
+full_action = "Referred to HUMAN SERVICES, March 10, 2025"
+pn = "0884"
+seq = 1
+
+[[printers_numbers]]
+pdf_url = "https://www.palegis.us/legislation/bills/text/PDF/2025/0/HR0102/PN0884"
+pn = "0884"
+seq = 1
+
+[[sponsors]]
+member_id = "mihalek"
+palegis_name = "MIHALEK"
+role = "prime"
+seq = 0

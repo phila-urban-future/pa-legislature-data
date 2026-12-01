@@ -1,0 +1,47 @@
+bill_id = "hb1513"
+chamber = "house"
+outcome = "died"
+palegis_id = "20170HB1513"
+prime_sponsor = "marshall"
+session_year = "2017"
+status = "Referred to FINANCE, June 7, 2017 [House]"
+title = "An Act amending Titles 24 (Education) and 71 (State Government) of the Pennsylvania Consolidated Statutes, in retirement for school employees, providing for supplemental annuity commencing 2017; and, in retirement for State employees and officers, providing for supplemental annuity commencing 2017."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2017/hb1513"
+
+[[actions]]
+action = "Referred to"
+body = "FINANCE"
+chamber = "house"
+date = "2017-06-07"
+full_action = "Referred to FINANCE, June 7, 2017 [House]"
+pn = "1938"
+seq = 1
+
+[[printers_numbers]]
+pn = "1938"
+seq = 1
+
+[[sponsors]]
+member_id = "marshall"
+palegis_name = "MARSHALL"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "helm"
+palegis_name = "HELM"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "murt"
+palegis_name = "MURT"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "heffley"
+palegis_name = "HEFFLEY"
+role = "co"
+seq = 3

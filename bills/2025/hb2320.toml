@@ -1,0 +1,79 @@
+bill_id = "hb2320"
+chamber = "house"
+outcome = "pending"
+palegis_id = "20250HB2320"
+prime_sponsor = "miller_brett"
+session_year = "2025"
+status = "Laid on the table"
+title = "An Act amending Titles 8 (Boroughs and Incorporated Towns) and 11 (Cities) of the Pennsylvania Consolidated Statutes, in elections of officers, further providing for officers elected; and, in elected officers and elections, providing for newly elected officer training."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2025/hb2320"
+
+[[actions]]
+action = "Referred to"
+body = "LOCAL GOVERNMENT"
+chamber = "house"
+date = "2026-03-26"
+full_action = "Referred to LOCAL GOVERNMENT, March 26, 2026"
+pn = "3094"
+seq = 1
+
+[[actions]]
+action = "Reported as committed"
+body = "LOCAL GOVERNMENT"
+chamber = "house"
+date = "2026-04-29"
+full_action = "Reported as committed, April 29, 2026"
+pn = "3094"
+seq = 2
+
+[[actions]]
+action = "First consideration"
+chamber = "house"
+date = "2026-04-29"
+full_action = "First consideration, April 29, 2026"
+pn = "3094"
+seq = 3
+
+[[actions]]
+action = "Laid on the table"
+chamber = "house"
+date = "2026-04-29"
+full_action = "Laid on the table, April 29, 2026"
+pn = "3094"
+seq = 4
+
+[[printers_numbers]]
+pdf_url = "https://www.palegis.us/legislation/bills/text/PDF/2025/0/HB2320/PN3094"
+pn = "3094"
+seq = 1
+
+[[sponsors]]
+member_id = "miller_brett"
+palegis_name = "B. MILLER"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "freeman"
+palegis_name = "FREEMAN"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "sappey"
+palegis_name = "SAPPEY"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "smith_wade_el"
+palegis_name = "SMITH-WADE-EL"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "james"
+palegis_name = "JAMES"
+role = "co"
+seq = 4

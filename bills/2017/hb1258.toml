@@ -1,0 +1,83 @@
+bill_id = "hb1258"
+chamber = "house"
+outcome = "died"
+palegis_id = "20170HB1258"
+prime_sponsor = "freeman"
+session_year = "2017"
+status = "Referred to STATE GOVERNMENT, April 20, 2017 [House]"
+title = "A Joint Resolution proposing an amendment to the Constitution of the Commonwealth of Pennsylvania, providing for audit of accounts of the General Assembly."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2017/hb1258"
+
+[[actions]]
+action = "Referred to"
+body = "STATE GOVERNMENT"
+chamber = "house"
+date = "2017-04-20"
+full_action = "Referred to STATE GOVERNMENT, April 20, 2017 [House]"
+pn = "1510"
+seq = 1
+
+[[printers_numbers]]
+pn = "1510"
+seq = 1
+
+[[sponsors]]
+member_id = "freeman"
+palegis_name = "FREEMAN"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "rozzi"
+palegis_name = "ROZZI"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "kim_h103"
+palegis_name = "KIM"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "samuelson"
+palegis_name = "SAMUELSON"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "flynn_h113"
+palegis_name = "FLYNN"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "mcneill"
+palegis_name = "McNEILL"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "deluca"
+palegis_name = "DeLUCA"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "solomon"
+palegis_name = "SOLOMON"
+role = "co"
+seq = 7
+
+[[sponsors]]
+member_id = "deasy"
+palegis_name = "DEASY"
+role = "co"
+seq = 8
+
+[[sponsors]]
+member_id = "gillen"
+palegis_name = "GILLEN"
+role = "co"
+seq = 9

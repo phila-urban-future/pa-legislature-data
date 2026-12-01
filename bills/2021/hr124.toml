@@ -1,0 +1,71 @@
+bill_id = "hr124"
+chamber = "house"
+outcome = "died"
+palegis_id = "20210HR0124"
+prime_sponsor = "howard"
+session_year = "2021"
+status = "Referred to GAME AND FISHERIES, July 30, 2021 [House]"
+title = "A Resolution directing the Joint State Government Commission to conduct a study on the current status of bat species located in this Commonwealth and management and conservation efforts that have been undertaken to protect and bolster bat populations and to issue a report of its findings and recommendations to the General Assembly."
+type = "House Resolution"
+url = "https://www.palegis.us/legislation/bills/2021/hr124"
+
+[[actions]]
+action = "Referred to"
+body = "GAME AND FISHERIES"
+chamber = "house"
+date = "2021-07-30"
+full_action = "Referred to GAME AND FISHERIES, July 30, 2021 [House]"
+pn = "1990"
+seq = 1
+
+[[printers_numbers]]
+pn = "1990"
+seq = 1
+
+[[sponsors]]
+member_id = "howard"
+palegis_name = "HOWARD"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "boback"
+palegis_name = "BOBACK"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "sappey"
+palegis_name = "SAPPEY"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "schlossberg"
+palegis_name = "SCHLOSSBERG"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "samuelson"
+palegis_name = "SAMUELSON"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "sanchez"
+palegis_name = "SANCHEZ"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "hohenstein"
+palegis_name = "HOHENSTEIN"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "delloso"
+palegis_name = "DELLOSO"
+role = "co"
+seq = 7

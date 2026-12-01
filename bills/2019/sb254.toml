@@ -1,0 +1,41 @@
+bill_id = "sb254"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20190SB0254"
+prime_sponsor = "phillips_hill"
+session_year = "2019"
+status = "Referred to EDUCATION, June 7, 2019 [Senate]"
+title = "A Joint Resolution proposing an amendment to the Constitution of the Commonwealth of Pennsylvania, in procedure relating to legislation, prohibiting the passage of unfunded directives from the General Assembly concerning education passed through legislation."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2019/sb254"
+
+[[actions]]
+action = "Referred to"
+body = "EDUCATION"
+chamber = "senate"
+date = "2019-06-07"
+full_action = "Referred to EDUCATION, June 7, 2019 [Senate]"
+pn = "0908"
+seq = 1
+
+[[printers_numbers]]
+pn = "0908"
+seq = 1
+
+[[sponsors]]
+member_id = "phillips_hill"
+palegis_name = "PHILLIPS-HILL"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "folmer"
+palegis_name = "FOLMER"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "brewster"
+palegis_name = "BREWSTER"
+role = "co"
+seq = 2

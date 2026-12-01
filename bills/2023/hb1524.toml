@@ -1,0 +1,35 @@
+bill_id = "hb1524"
+chamber = "house"
+outcome = "died"
+palegis_id = "20230HB1524"
+prime_sponsor = "delozier"
+session_year = "2023"
+status = "Referred to JUDICIARY, June 27, 2023 [House]"
+title = "An Act amending Title 23 (Domestic Relations) of the Pennsylvania Consolidated Statutes, in alimony and support, further providing for alimony pendente lite, counsel fees and expenses."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2023/hb1524"
+
+[[actions]]
+action = "Referred to"
+body = "JUDICIARY"
+chamber = "house"
+date = "2023-06-27"
+full_action = "Referred to JUDICIARY, June 27, 2023 [House]"
+pn = "1747"
+seq = 1
+
+[[printers_numbers]]
+pn = "1747"
+seq = 1
+
+[[sponsors]]
+member_id = "delozier"
+palegis_name = "DELOZIER"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "flick"
+palegis_name = "FLICK"
+role = "co"
+seq = 1

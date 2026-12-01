@@ -1,0 +1,65 @@
+bill_id = "sr405"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20190SR0405"
+prime_sponsor = "dinniman"
+session_year = "2019"
+status = "Referred to EDUCATION, Oct. 19, 2020 [Senate]"
+title = "A Resolution directing the Legislative Budget and Finance Committee to study the impact of COVID-19 on education in this Commonwealth and to issue a report."
+type = "Senate Resolution"
+url = "https://www.palegis.us/legislation/bills/2019/sr405"
+
+[[actions]]
+action = "Referred to"
+body = "EDUCATION"
+chamber = "senate"
+date = "2020-10-19"
+full_action = "Referred to EDUCATION, Oct. 19, 2020 [Senate]"
+pn = "2098"
+seq = 1
+
+[[printers_numbers]]
+pn = "2098"
+seq = 1
+
+[[sponsors]]
+member_id = "dinniman"
+palegis_name = "DINNIMAN"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "farnese"
+palegis_name = "FARNESE"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "arnold"
+palegis_name = "ARNOLD"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "costa"
+palegis_name = "COSTA"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "yudichak"
+palegis_name = "YUDICHAK"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "muth"
+palegis_name = "MUTH"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "aument"
+palegis_name = "AUMENT"
+role = "co"
+seq = 6

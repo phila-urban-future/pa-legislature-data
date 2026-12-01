@@ -1,0 +1,100 @@
+bill_id = "sb977"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20210SB0977"
+prime_sponsor = "boscola"
+session_year = "2021"
+status = "Laid on the table (Pursuant to Senate Rule 9), April 4, 2022 [Senate]"
+title = "An Act amending Title 64 (Public Authorities and Quasi-Public Corporations) of the Pennsylvania Consolidated Statutes, in Commonwealth Financing Authority, providing for Economic Recovery Grant Program; imposing a duty to report to the General Assembly; and making an appropriation."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2021/sb977"
+
+[[actions]]
+action = "Referred to"
+body = "COMMUNITY, ECONOMIC AND RECREATIONAL DEVELOPMENT"
+chamber = "senate"
+date = "2021-12-07"
+full_action = "Referred to COMMUNITY, ECONOMIC AND RECREATIONAL DEVELOPMENT, Dec. 7, 2021 [Senate]"
+pn = "1257"
+seq = 1
+
+[[actions]]
+action = "Reported as amended"
+body = "COMMUNITY, ECONOMIC AND RECREATIONAL DEVELOPMENT"
+chamber = "senate"
+date = "2021-12-15"
+full_action = "Reported as amended, Dec. 15, 2021 [Senate]"
+pn = "1284"
+seq = 2
+
+[[actions]]
+action = "First consideration"
+chamber = "senate"
+date = "2021-12-15"
+full_action = "First consideration, Dec. 15, 2021 [Senate]"
+pn = "1284"
+seq = 3
+
+[[actions]]
+action = "Laid on the table (Pursuant to Senate Rule 9)"
+chamber = "senate"
+date = "2022-04-04"
+full_action = "Laid on the table (Pursuant to Senate Rule 9), April 4, 2022 [Senate]"
+pn = "1284"
+seq = 4
+
+[[printers_numbers]]
+pn = "1284"
+seq = 1
+
+[[printers_numbers]]
+pn = "1257"
+seq = 2
+
+[[sponsors]]
+member_id = "boscola"
+palegis_name = "BOSCOLA"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "yudichak"
+palegis_name = "YUDICHAK"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "langerholc"
+palegis_name = "LANGERHOLC"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "fontana"
+palegis_name = "FONTANA"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "baker"
+palegis_name = "BAKER"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "pittman"
+palegis_name = "PITTMAN"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "robinson"
+palegis_name = "ROBINSON"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "stefano"
+palegis_name = "STEFANO"
+role = "co"
+seq = 7

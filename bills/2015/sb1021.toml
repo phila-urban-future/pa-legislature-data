@@ -1,0 +1,41 @@
+bill_id = "sb1021"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20150SB1021"
+prime_sponsor = "yudichak"
+session_year = "2015"
+status = "Referred to CONSUMER PROTECTION AND PROFESSIONAL LICENSURE, Oct. 9, 2015 [Senate]"
+title = "An Act providing for the registration of interior designers; and imposing powers and duties on the Bureau of Consumer Protection."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2015/sb1021"
+
+[[actions]]
+action = "Referred to"
+body = "CONSUMER PROTECTION AND PROFESSIONAL LICENSURE"
+chamber = "senate"
+date = "2015-10-09"
+full_action = "Referred to CONSUMER PROTECTION AND PROFESSIONAL LICENSURE, Oct. 9, 2015 [Senate]"
+pn = "1310"
+seq = 1
+
+[[printers_numbers]]
+pn = "1310"
+seq = 1
+
+[[sponsors]]
+member_id = "yudichak"
+palegis_name = "YUDICHAK"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "ward_kim"
+palegis_name = "WARD"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "fontana"
+palegis_name = "FONTANA"
+role = "co"
+seq = 2

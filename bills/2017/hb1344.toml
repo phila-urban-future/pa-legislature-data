@@ -1,0 +1,53 @@
+bill_id = "hb1344"
+chamber = "house"
+outcome = "died"
+palegis_id = "20170HB1344"
+prime_sponsor = "readshaw"
+session_year = "2017"
+status = "Referred to PROFESSIONAL LICENSURE, May 5, 2017 [House]"
+title = "An Act regulating medical physicists; establishing the State Board of Medical Physicists; providing for funds, for licensure, for disciplinary action, for remedies, for penalties and for preemption."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2017/hb1344"
+
+[[actions]]
+action = "Referred to"
+body = "PROFESSIONAL LICENSURE"
+chamber = "house"
+date = "2017-05-05"
+full_action = "Referred to PROFESSIONAL LICENSURE, May 5, 2017 [House]"
+pn = "1663"
+seq = 1
+
+[[printers_numbers]]
+pn = "1663"
+seq = 1
+
+[[sponsors]]
+member_id = "readshaw"
+palegis_name = "READSHAW"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "caltagirone"
+palegis_name = "CALTAGIRONE"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "costa_h21"
+palegis_name = "D. COSTA"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "thomas"
+palegis_name = "THOMAS"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "kortz"
+palegis_name = "KORTZ"
+role = "co"
+seq = 4

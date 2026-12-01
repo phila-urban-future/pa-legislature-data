@@ -1,0 +1,77 @@
+bill_id = "hb51"
+chamber = "house"
+outcome = "died"
+palegis_id = "20150HB0051"
+prime_sponsor = "payne"
+session_year = "2015"
+status = "Referred to TRANSPORTATION, Jan. 21, 2015 [House]"
+title = "An Act amending Titles 18 (Crimes and Offenses) and 75 (Vehicles) of the Pennsylvania Consolidated Statutes, in other offenses, repealing provisions relating to violation of governmental rules regarding traffic; and, in rules of the road in general, further providing for prohibitions in specified places."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2015/hb51"
+
+[[actions]]
+action = "Referred to"
+body = "TRANSPORTATION"
+chamber = "house"
+date = "2015-01-21"
+full_action = "Referred to TRANSPORTATION, Jan. 21, 2015 [House]"
+pn = "0044"
+seq = 1
+
+[[printers_numbers]]
+pn = "0044"
+seq = 1
+
+[[sponsors]]
+member_id = "payne"
+palegis_name = "PAYNE"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "cohen"
+palegis_name = "COHEN"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "costa_h21"
+palegis_name = "D. COSTA"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "james"
+palegis_name = "JAMES"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "kortz"
+palegis_name = "KORTZ"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "millard"
+palegis_name = "MILLARD"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "gibbons"
+palegis_name = "GIBBONS"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "roebuck"
+palegis_name = "ROEBUCK"
+role = "co"
+seq = 7
+
+[[sponsors]]
+member_id = "rozzi"
+palegis_name = "ROZZI"
+role = "co"
+seq = 8

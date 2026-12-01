@@ -1,0 +1,78 @@
+bill_id = "hb1588"
+chamber = "house"
+outcome = "died"
+palegis_id = "20230HB1588"
+prime_sponsor = "james"
+session_year = "2023"
+status = "Laid on the table, Oct. 18, 2023 [House]"
+title = "An Act amending Title 11 (Cities) of the Pennsylvania Consolidated Statutes, providing for city classification; making a repeal; and making editorial changes."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2023/hb1588"
+
+[[actions]]
+action = "Referred to"
+body = "LOCAL GOVERNMENT"
+chamber = "house"
+date = "2023-07-25"
+full_action = "Referred to LOCAL GOVERNMENT, July 25, 2023 [House]"
+pn = "1868"
+seq = 1
+
+[[actions]]
+action = "Reported as committed"
+body = "LOCAL GOVERNMENT"
+chamber = "house"
+date = "2023-10-18"
+full_action = "Reported as committed, Oct. 18, 2023 [House]"
+pn = "1868"
+seq = 2
+
+[[actions]]
+action = "First consideration"
+chamber = "house"
+date = "2023-10-18"
+full_action = "First consideration, Oct. 18, 2023 [House]"
+pn = "1868"
+seq = 3
+
+[[actions]]
+action = "Laid on the table"
+chamber = "house"
+date = "2023-10-18"
+full_action = "Laid on the table, Oct. 18, 2023 [House]"
+pn = "1868"
+seq = 4
+
+[[printers_numbers]]
+pn = "1868"
+seq = 1
+
+[[sponsors]]
+member_id = "james"
+palegis_name = "JAMES"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "freeman"
+palegis_name = "FREEMAN"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "sappey"
+palegis_name = "SAPPEY"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "smith_wade_el"
+palegis_name = "SMITH-WADE-EL"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "moul"
+palegis_name = "MOUL"
+role = "co"
+seq = 4

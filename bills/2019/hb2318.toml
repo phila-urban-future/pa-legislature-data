@@ -1,0 +1,77 @@
+bill_id = "hb2318"
+chamber = "house"
+outcome = "died"
+palegis_id = "20190HB2318"
+prime_sponsor = "rowe"
+session_year = "2019"
+status = "Corrective Reprint, Printer's No. 3532, April 6, 2020 [House]"
+title = "An Act amending the act of May 16, 1923 (P.L.207, No.153), referred to as the Municipal Claim and Tax Lien Law, further providing for tax liens and for municipal claims; and making inconsistent repeals."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2019/hb2318"
+
+[[actions]]
+action = "Referred to"
+body = "FINANCE"
+chamber = "house"
+date = "2020-04-03"
+full_action = "Referred to FINANCE, April 3, 2020 [House]"
+pn = "3506"
+seq = 1
+
+[[actions]]
+action = "Corrective Reprint, Printer's No."
+chamber = "house"
+date = "2020-04-06"
+full_action = "Corrective Reprint, Printer's No. 3532, April 6, 2020 [House]"
+pn = "3532"
+seq = 2
+
+[[printers_numbers]]
+pn = "3532"
+seq = 1
+
+[[printers_numbers]]
+pn = "3506"
+seq = 2
+
+[[sponsors]]
+member_id = "rowe"
+palegis_name = "ROWE"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "ryan"
+palegis_name = "RYAN"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "gleim"
+palegis_name = "GLEIM"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "o_neal"
+palegis_name = "O'NEAL"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "rothman_h87"
+palegis_name = "ROTHMAN"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "moul"
+palegis_name = "MOUL"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "keefer_h92"
+palegis_name = "KEEFER"
+role = "co"
+seq = 6

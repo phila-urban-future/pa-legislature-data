@@ -1,0 +1,38 @@
+bill_id = "sb446"
+chamber = "senate"
+cosponsorship_memo_title = "Constitutional Amendment for Direct Ballot Initiative"
+cosponsorship_memo_url = "https://www.palegis.us/senate/co-sponsorship/memo?memoID=43468&document=SB446"
+outcome = "pending"
+palegis_id = "20250SB0446"
+prime_sponsor = "boscola"
+session_year = "2025"
+status = "Referred to STATE GOVERNMENT"
+title = "A Joint Resolution proposing an amendment to the Constitution of the Commonwealth of Pennsylvania, providing for powers reserved to the people."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2025/sb446"
+
+[[actions]]
+action = "Referred to"
+body = "STATE GOVERNMENT"
+chamber = "senate"
+date = "2025-03-14"
+full_action = "Referred to STATE GOVERNMENT, March 14, 2025"
+pn = "0375"
+seq = 1
+
+[[printers_numbers]]
+pdf_url = "https://www.palegis.us/legislation/bills/text/PDF/2025/0/SB0446/PN0375"
+pn = "0375"
+seq = 1
+
+[[sponsors]]
+member_id = "boscola"
+palegis_name = "BOSCOLA"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "fontana"
+palegis_name = "FONTANA"
+role = "co"
+seq = 1

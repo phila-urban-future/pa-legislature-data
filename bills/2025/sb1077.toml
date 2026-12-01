@@ -1,0 +1,50 @@
+bill_id = "sb1077"
+chamber = "senate"
+cosponsorship_memo_title = "The Jetsons Act"
+cosponsorship_memo_url = "https://www.palegis.us/senate/co-sponsorship/memo?memoID=44782&document=SB1077"
+outcome = "pending"
+palegis_id = "20250SB1077"
+prime_sponsor = "flynn"
+session_year = "2025"
+status = "Referred to TRANSPORTATION"
+title = "An Act amending Title 75 (Vehicles) of the Pennsylvania Consolidated Statutes, in general provisions, further providing for definitions; in registration of vehicles, providing for issuance of roadable aircraft registration plates; in special vehicles and pedestrians, providing for roadable aircraft; in inspection of vehicles, further providing for requirement for periodic inspection of vehicles and providing for specific vehicle inspection; and, in snowmobiles and all-terrain vehicles, further providing for definitions."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2025/sb1077"
+
+[[actions]]
+action = "Referred to"
+body = "TRANSPORTATION"
+chamber = "senate"
+date = "2025-11-05"
+full_action = "Referred to TRANSPORTATION, Nov. 5, 2025"
+pn = "1291"
+seq = 1
+
+[[printers_numbers]]
+pdf_url = "https://www.palegis.us/legislation/bills/text/PDF/2025/0/SB1077/PN1291"
+pn = "1291"
+seq = 1
+
+[[sponsors]]
+member_id = "flynn"
+palegis_name = "FLYNN"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "boscola"
+palegis_name = "BOSCOLA"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "miller_nick"
+palegis_name = "MILLER"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "rothman"
+palegis_name = "ROTHMAN"
+role = "co"
+seq = 3

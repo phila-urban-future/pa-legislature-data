@@ -1,0 +1,71 @@
+bill_id = "sb1010"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20150SB1010"
+prime_sponsor = "teplitz"
+session_year = "2015"
+status = "Referred to FINANCE, Sept. 25, 2015 [Senate]"
+title = "An Act amending the act of June 27, 2006 (1st Sp.Sess., P.L.1873, No.1), known as the Taxpayer Relief Act, in taxation by school districts, further providing for reimbursement, for homestead and farmstead applications and for school district tax notices, and providing for duties of the Department of Revenue; in State funds formula, further providing for definitions and for State property tax reduction allocation; in school district choice and voter participation, further providing for definitions and for school district choice; and, in miscellaneous provisions, further providing for regulations."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2015/sb1010"
+
+[[actions]]
+action = "Referred to"
+body = "FINANCE"
+chamber = "senate"
+date = "2015-09-25"
+full_action = "Referred to FINANCE, Sept. 25, 2015 [Senate]"
+pn = "1270"
+seq = 1
+
+[[printers_numbers]]
+pn = "1270"
+seq = 1
+
+[[sponsors]]
+member_id = "teplitz"
+palegis_name = "TEPLITZ"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "schwank"
+palegis_name = "SCHWANK"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "boscola"
+palegis_name = "BOSCOLA"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "tartaglione"
+palegis_name = "TARTAGLIONE"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "brewster"
+palegis_name = "BREWSTER"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "rafferty"
+palegis_name = "RAFFERTY"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "yudichak"
+palegis_name = "YUDICHAK"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "browne"
+palegis_name = "BROWNE"
+role = "co"
+seq = 7

@@ -1,0 +1,140 @@
+bill_id = "sb527"
+chamber = "senate"
+cosponsorship_memo_title = "Sterling Act Reimbursement"
+cosponsorship_memo_url = "https://www.palegis.us/senate/co-sponsorship/memo?memoID=43401&document=SB527"
+outcome = "pending"
+palegis_id = "20250SB0527"
+prime_sponsor = "farry"
+session_year = "2025"
+status = "Referred to FINANCE"
+title = "An Act amending the act of December 31, 1965 (P.L.1257, No.511), known as The Local Tax Enabling Act, further providing for title of act; providing for local taxes in cities of the first class, for prohibition of tax on certain individuals and for reimbursement of taxes; and making repeals."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2025/sb527"
+
+[[actions]]
+action = "Referred to"
+body = "FINANCE"
+chamber = "senate"
+date = "2025-03-26"
+full_action = "Referred to FINANCE, March 26, 2025"
+pn = "0500"
+seq = 1
+
+[[actions]]
+action = "Reported as committed"
+body = "FINANCE"
+chamber = "senate"
+date = "2025-06-10"
+full_action = "Reported as committed, June 10, 2025"
+pn = "0500"
+seq = 2
+
+[[actions]]
+action = "First consideration"
+chamber = "senate"
+date = "2025-06-10"
+full_action = "First consideration, June 10, 2025"
+pn = "0500"
+seq = 3
+
+[[actions]]
+action = "Second consideration"
+chamber = "senate"
+date = "2025-06-11"
+full_action = "Second consideration, June 11, 2025"
+pn = "0500"
+seq = 4
+
+[[actions]]
+action = "Re-referred to"
+body = "APPROPRIATIONS"
+chamber = "senate"
+date = "2025-06-11"
+full_action = "Re-referred to APPROPRIATIONS, June 11, 2025"
+pn = "0500"
+seq = 5
+
+[[actions]]
+action = "Re-reported as committed"
+body = "APPROPRIATIONS"
+chamber = "senate"
+date = "2025-06-23"
+full_action = "Re-reported as committed, June 23, 2025"
+pn = "0500"
+seq = 6
+
+[[actions]]
+action = "Third consideration and final passage"
+chamber = "senate"
+date = "2025-06-23"
+full_action = "Third consideration and final passage, June 23, 2025 (29-21)"
+pn = "0500"
+seq = 7
+tally = "29-21"
+
+[[actions]]
+action = "(Remarks see Senate Journal Page"
+chamber = "senate"
+date = "2025-10-15"
+full_action = "(Remarks see Senate Journal Page 585-587), June 23, 2025"
+pn = "0500"
+seq = 8
+
+[[actions]]
+action = "In the House"
+chamber = "house"
+date = "2025-06-24"
+full_action = "In the House"
+pn = "0500"
+seq = 9
+
+[[actions]]
+action = "Referred to"
+body = "FINANCE"
+chamber = "house"
+date = "2025-06-24"
+full_action = "Referred to FINANCE, June 24, 2025"
+pn = "0500"
+seq = 10
+
+[[amendments]]
+amends_pn = "0500"
+chamber = "senate"
+date = "2025-06-23"
+number = "A01248"
+url = "https://www.palegis.us/legislation/amendments/text/2025/0/A01248"
+
+[[printers_numbers]]
+pdf_url = "https://www.palegis.us/legislation/bills/text/PDF/2025/0/SB0527/PN0500"
+pn = "0500"
+seq = 1
+
+[[sponsors]]
+member_id = "farry"
+palegis_name = "FARRY"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "pennycuick"
+palegis_name = "PENNYCUICK"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "rothman"
+palegis_name = "ROTHMAN"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "laughlin"
+palegis_name = "LAUGHLIN"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "martin"
+palegis_name = "MARTIN"
+role = "co"
+seq = 4

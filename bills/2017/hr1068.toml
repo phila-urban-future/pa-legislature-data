@@ -1,0 +1,53 @@
+bill_id = "hr1068"
+chamber = "house"
+outcome = "died"
+palegis_id = "20170HR1068"
+prime_sponsor = "culver_schlegel"
+session_year = "2017"
+status = "Referred to LABOR AND INDUSTRY, Sept. 19, 2018 [House]"
+title = "A Resolution directing the Department of Labor and Industry to conduct a study of the fire codes and standards adopted and enforced by each municipality in this Commonwealth."
+type = "House Resolution"
+url = "https://www.palegis.us/legislation/bills/2017/hr1068"
+
+[[actions]]
+action = "Referred to"
+body = "LABOR AND INDUSTRY"
+chamber = "house"
+date = "2018-09-19"
+full_action = "Referred to LABOR AND INDUSTRY, Sept. 19, 2018 [House]"
+pn = "4013"
+seq = 1
+
+[[printers_numbers]]
+pn = "4013"
+seq = 1
+
+[[sponsors]]
+member_id = "culver_schlegel"
+palegis_name = "SCHLEGEL CULVER"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "ward_h80"
+palegis_name = "WARD"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "pickett"
+palegis_name = "PICKETT"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "farry_h142"
+palegis_name = "FARRY"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "james"
+palegis_name = "JAMES"
+role = "co"
+seq = 4

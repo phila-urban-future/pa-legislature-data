@@ -1,0 +1,71 @@
+bill_id = "hb516"
+chamber = "house"
+outcome = "died"
+palegis_id = "20230HB0516"
+prime_sponsor = "neilson"
+session_year = "2023"
+status = "Referred to TRANSPORTATION, March 17, 2023 [House]"
+title = "An Act amending Title 74 (Transportation) of the Pennsylvania Consolidated Statutes, in turnpike, further providing for collection and disposition of tolls and other revenue."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2023/hb516"
+
+[[actions]]
+action = "Referred to"
+body = "TRANSPORTATION"
+chamber = "house"
+date = "2023-03-17"
+full_action = "Referred to TRANSPORTATION, March 17, 2023 [House]"
+pn = "0485"
+seq = 1
+
+[[printers_numbers]]
+pn = "0485"
+seq = 1
+
+[[sponsors]]
+member_id = "neilson"
+palegis_name = "NEILSON"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "isaacson"
+palegis_name = "ISAACSON"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "probst"
+palegis_name = "PROBST"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "mcneill"
+palegis_name = "McNEILL"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "delloso"
+palegis_name = "DELLOSO"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "cepeda_freytiz"
+palegis_name = "CEPEDA-FREYTIZ"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "keefer_h92"
+palegis_name = "KEEFER"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "green"
+palegis_name = "GREEN"
+role = "co"
+seq = 7

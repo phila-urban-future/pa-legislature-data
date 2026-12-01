@@ -1,0 +1,194 @@
+act_number = 4
+bill_id = "sb79"
+chamber = "senate"
+outcome = "passed"
+palegis_id = "20150SB0079"
+prime_sponsor = "stefano"
+session_year = "2015"
+status = "Act No. 4"
+title = 'An Act amending the act of July 2, 2014 (P.L.876, No.98), entitled "An act designating a bridge on that portion of State Route 15 over the Yellow Breeches Creek, Carroll Township, York County, as the Glenn Bowers Memorial Bridge; designating a bridge on that portion of 17th Street over the 10th Avenue Expressway, City of Altoona, Blair County, as the Blair County Veterans Memorial Bridge; designating a bridge on that portion of State Route 764 over 31st Street, City of Altoona, Blair County, as the Alvin E. Morrison Memorial Bridge; designating West Erie Avenue from its intersection with North Second Street in Philadelphia City, Philadelphia County, to the point where it meets North Front Street in Philadelphia City, Philadelphia County, as Roberto Clemente Way; designating the interchange at the crossing of State Route 33 and Main Street (State Route 1022) in Palmer Township, Northampton County, as the Charles Chrin Interchange; designating the interchange between the portion of State Route 3009 and State Route 119 in South Union Township, Fayette County, as the Fred L. Lebder Interchange; and designating a bridge on that portion of State Route 711 over the Youghiogheny River in the City of Connellsville, Fayette County, as the Officer Robb McCray Memorial Bridge," further providing for Officer Robb McCray Memorial Bridge.'
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2015/sb79"
+
+[[actions]]
+action = "Referred to"
+body = "TRANSPORTATION"
+chamber = "senate"
+date = "2015-01-14"
+full_action = "Referred to TRANSPORTATION, Jan. 14, 2015 [Senate]"
+pn = "0055"
+seq = 1
+
+[[actions]]
+action = "Reported as committed"
+body = "TRANSPORTATION"
+chamber = "senate"
+date = "2015-01-21"
+full_action = "Reported as committed, Jan. 21, 2015 [Senate]"
+pn = "0055"
+seq = 2
+
+[[actions]]
+action = "First consideration"
+chamber = "senate"
+date = "2015-01-21"
+full_action = "First consideration, Jan. 21, 2015 [Senate]"
+pn = "0055"
+seq = 3
+
+[[actions]]
+action = "Second consideration"
+chamber = "senate"
+date = "2015-01-22"
+full_action = "Second consideration, Jan. 22, 2015 [Senate]"
+pn = "0055"
+seq = 4
+
+[[actions]]
+action = "Third consideration and final passage"
+chamber = "senate"
+date = "2015-01-27"
+full_action = "Third consideration and final passage, Jan. 27, 2015 (48-0) [Senate]"
+pn = "0055"
+seq = 5
+tally = "48-0"
+
+[[actions]]
+action = "In the House"
+chamber = "house"
+full_action = "In the House [House]"
+pn = "0055"
+seq = 6
+
+[[actions]]
+action = "Referred to"
+body = "TRANSPORTATION"
+chamber = "house"
+date = "2015-02-02"
+full_action = "Referred to TRANSPORTATION, Feb. 2, 2015 [House]"
+pn = "0055"
+seq = 7
+
+[[actions]]
+action = "Reported as committed"
+body = "TRANSPORTATION"
+chamber = "house"
+date = "2015-04-14"
+full_action = "Reported as committed, April 14, 2015 [House]"
+pn = "0055"
+seq = 8
+
+[[actions]]
+action = "First consideration"
+chamber = "house"
+date = "2015-04-14"
+full_action = "First consideration, April 14, 2015 [House]"
+pn = "0055"
+seq = 9
+
+[[actions]]
+action = "Laid on the table"
+chamber = "house"
+date = "2015-04-14"
+full_action = "Laid on the table, April 14, 2015 [House]"
+pn = "0055"
+seq = 10
+
+[[actions]]
+action = "Removed from table"
+chamber = "house"
+date = "2015-04-15"
+full_action = "Removed from table, April 15, 2015 [House]"
+pn = "0055"
+seq = 11
+
+[[actions]]
+action = "Second consideration"
+chamber = "house"
+date = "2015-04-22"
+full_action = "Second consideration, April 22, 2015 [House]"
+pn = "0055"
+seq = 12
+
+[[actions]]
+action = "Re-referred to"
+body = "APPROPRIATIONS"
+chamber = "house"
+date = "2015-04-22"
+full_action = "Re-referred to APPROPRIATIONS, April 22, 2015 [House]"
+pn = "0055"
+seq = 13
+
+[[actions]]
+action = "Re-reported as committed"
+body = "APPROPRIATIONS"
+chamber = "house"
+date = "2015-05-04"
+full_action = "Re-reported as committed, May 4, 2015 [House]"
+pn = "0055"
+seq = 14
+
+[[actions]]
+action = "Third consideration and final passage"
+chamber = "house"
+date = "2015-05-04"
+full_action = "Third consideration and final passage, May 4, 2015 (194-0) [House]"
+pn = "0055"
+seq = 15
+tally = "194-0"
+
+[[actions]]
+action = "Signed in Senate"
+chamber = "senate"
+date = "2015-05-05"
+full_action = "Signed in Senate, May 5, 2015 [Senate]"
+pn = "0055"
+seq = 16
+
+[[actions]]
+action = "Signed in House"
+chamber = "house"
+date = "2015-05-05"
+full_action = "Signed in House, May 5, 2015 [House]"
+pn = "0055"
+seq = 17
+
+[[actions]]
+action = "Presented to the Governor"
+chamber = "governor"
+date = "2015-05-06"
+full_action = "Presented to the Governor, May 6, 2015"
+pn = "0055"
+seq = 18
+
+[[actions]]
+action = "Approved by the Governor"
+chamber = "governor"
+date = "2015-05-13"
+full_action = "Approved by the Governor, May 13, 2015"
+pn = "0055"
+seq = 19
+
+[[actions]]
+action = "Act No."
+chamber = "governor"
+date = "2015-05-13"
+full_action = "Act No. 4"
+pn = "0055"
+seq = 20
+
+[[printers_numbers]]
+pn = "0055"
+seq = 1
+
+[[sponsors]]
+member_id = "stefano"
+palegis_name = "STEFANO"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "rafferty"
+palegis_name = "RAFFERTY"
+role = "co"
+seq = 1

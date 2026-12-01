@@ -1,0 +1,38 @@
+bill_id = "sb1511"
+chamber = "senate"
+cosponsorship_memo_title = "Expanding Open Enrollment in Pennsylvania Public Schools"
+cosponsorship_memo_url = "https://www.palegis.us/senate/co-sponsorship/memo?memoID=49373&document=SB1511"
+outcome = "pending"
+palegis_id = "20250SB1511"
+prime_sponsor = "williams_anthony"
+session_year = "2025"
+status = "Referred to EDUCATION"
+title = "An Act amending the act of March 10, 1949 (P.L.30, No.14), known as the Public School Code of 1949, in pupils and attendance, further providing for assignment of pupils to schools, for attendance in other districts and for permitting attendance of non-resident pupils."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2025/sb1511"
+
+[[actions]]
+action = "Referred to"
+body = "EDUCATION"
+chamber = "senate"
+date = "2026-11-06"
+full_action = "Referred to EDUCATION, Nov. 6, 2026"
+pn = "2087"
+seq = 1
+
+[[printers_numbers]]
+pdf_url = "https://www.palegis.us/legislation/bills/text/PDF/2025/0/SB1511/PN2087"
+pn = "2087"
+seq = 1
+
+[[sponsors]]
+member_id = "williams_anthony"
+palegis_name = "A. WILLIAMS"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "coleman"
+palegis_name = "COLEMAN"
+role = "co"
+seq = 1

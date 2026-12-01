@@ -1,0 +1,53 @@
+bill_id = "hb2333"
+chamber = "house"
+outcome = "died"
+palegis_id = "20210HB2333"
+prime_sponsor = "kaufer"
+session_year = "2021"
+status = "Referred to COMMERCE, Feb. 9, 2022 [House]"
+title = "An Act amending Title 12 (Commerce and Trade) of the Pennsylvania Consolidated Statutes, providing for Commonwealth Economic Development Action Team."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2021/hb2333"
+
+[[actions]]
+action = "Referred to"
+body = "COMMERCE"
+chamber = "house"
+date = "2022-02-09"
+full_action = "Referred to COMMERCE, Feb. 9, 2022 [House]"
+pn = "2727"
+seq = 1
+
+[[printers_numbers]]
+pn = "2727"
+seq = 1
+
+[[sponsors]]
+member_id = "kaufer"
+palegis_name = "KAUFER"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "thomas_h178"
+palegis_name = "THOMAS"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "cook_h49"
+palegis_name = "COOK"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "rothman_h87"
+palegis_name = "ROTHMAN"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "pickett"
+palegis_name = "PICKETT"
+role = "co"
+seq = 4

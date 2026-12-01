@@ -1,0 +1,44 @@
+bill_id = "sr465"
+chamber = "senate"
+outcome = "passed"
+palegis_id = "20150SR0465"
+prime_sponsor = "eichelberger"
+session_year = "2015"
+status = "Transmitted as directed, Oct. 20, 2016 [Senate]"
+title = 'A Resolution designating the week of October 16 through 22, 2016, as "Credit Union Week" in Pennsylvania.'
+type = "Senate Resolution"
+url = "https://www.palegis.us/legislation/bills/2015/sr465"
+
+[[actions]]
+action = "Introduced and adopted"
+chamber = "senate"
+date = "2016-10-18"
+full_action = "Introduced and adopted, Oct. 18, 2016 [Senate]"
+pn = "2174"
+seq = 1
+
+[[actions]]
+action = "(Remarks see Senate Journal Page"
+chamber = "senate"
+date = "2016-10-18"
+full_action = "(Remarks see Senate Journal Page 918), Oct. 18, 2016 [Senate]"
+pn = "2174"
+seq = 2
+
+[[actions]]
+action = "Transmitted as directed"
+chamber = "senate"
+date = "2016-10-20"
+full_action = "Transmitted as directed, Oct. 20, 2016 [Senate]"
+pn = "2174"
+seq = 3
+
+[[printers_numbers]]
+pn = "2174"
+seq = 1
+
+[[sponsors]]
+member_id = "eichelberger"
+palegis_name = "EICHELBERGER"
+role = "prime"
+seq = 0

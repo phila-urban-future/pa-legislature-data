@@ -1,0 +1,47 @@
+bill_id = "sb1115"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20170SB1115"
+prime_sponsor = "browne"
+session_year = "2017"
+status = "Referred to JUDICIARY, Oct. 17, 2018 [Senate]"
+title = "An Act amending Title 20 (Decedents, Estates and Fiduciaries) of the Pennsylvania Consolidated Statutes, in administration and personal representatives, providing for different duties and liabilities of personal representatives; in incapacitated persons, further providing for provisions concerning powers, duties and liabilities; in powers of attorney, further providing for durable powers of attorney and for liability for refusal to accept power of attorney and providing for judicial relief; in limitations on exercise of trustee powers and powers of beneficiaries to appoint trustees, further providing for certain trustee powers not exercisable; in powers of appointment, providing for creditors' rights; and, in trusts, further providing for cotrustees - UTC 703, for powers to direct - UTC 808 and for duty to inform and report."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2017/sb1115"
+
+[[actions]]
+action = "Referred to"
+body = "JUDICIARY"
+chamber = "senate"
+date = "2018-10-17"
+full_action = "Referred to JUDICIARY, Oct. 17, 2018 [Senate]"
+pn = "2123"
+seq = 1
+
+[[printers_numbers]]
+pn = "2123"
+seq = 1
+
+[[sponsors]]
+member_id = "browne"
+palegis_name = "BROWNE"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "killion_s9"
+palegis_name = "KILLION"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "mensch"
+palegis_name = "MENSCH"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "costa"
+palegis_name = "COSTA"
+role = "co"
+seq = 3

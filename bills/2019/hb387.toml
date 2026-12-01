@@ -1,0 +1,127 @@
+bill_id = "hb387"
+chamber = "house"
+outcome = "died"
+palegis_id = "20190HB0387"
+prime_sponsor = "otten"
+session_year = "2019"
+status = "Referred to STATE GOVERNMENT, March 18, 2019 [Senate]"
+title = "An Act authorizing the release of Project 70 restrictions on certain lands owned by the Commonwealth of Pennsylvania, acting by and through the Department of Conservation and Natural Resources, in exchange for the imposition of Project 70 restrictions on other lands to be acquired by the Commonwealth of Pennsylvania, acting by and through the Department of Conservation and Natural Resources."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2019/hb387"
+
+[[actions]]
+action = "Referred to"
+body = "STATE GOVERNMENT"
+chamber = "house"
+date = "2019-02-06"
+full_action = "Referred to STATE GOVERNMENT, Feb. 6, 2019 [House]"
+pn = "0371"
+seq = 1
+
+[[actions]]
+action = "Reported as committed"
+body = "STATE GOVERNMENT"
+chamber = "house"
+date = "2019-02-21"
+full_action = "Reported as committed, Feb. 21, 2019 [House]"
+pn = "0371"
+seq = 2
+
+[[actions]]
+action = "First consideration"
+chamber = "house"
+date = "2019-02-21"
+full_action = "First consideration, Feb. 21, 2019 [House]"
+pn = "0371"
+seq = 3
+
+[[actions]]
+action = "Laid on the table"
+chamber = "house"
+date = "2019-02-21"
+full_action = "Laid on the table, Feb. 21, 2019 [House]"
+pn = "0371"
+seq = 4
+
+[[actions]]
+action = "Removed from table"
+chamber = "house"
+date = "2019-03-11"
+full_action = "Removed from table, March 11, 2019 [House]"
+pn = "0371"
+seq = 5
+
+[[actions]]
+action = "Second consideration"
+chamber = "house"
+date = "2019-03-12"
+full_action = "Second consideration, March 12, 2019 [House]"
+pn = "0371"
+seq = 6
+
+[[actions]]
+action = "Re-committed to"
+body = "APPROPRIATIONS"
+chamber = "house"
+date = "2019-03-12"
+full_action = "Re-committed to APPROPRIATIONS, March 12, 2019 [House]"
+pn = "0371"
+seq = 7
+
+[[actions]]
+action = "Re-reported as committed"
+body = "APPROPRIATIONS"
+chamber = "house"
+date = "2019-03-13"
+full_action = "Re-reported as committed, March 13, 2019 [House]"
+pn = "0371"
+seq = 8
+
+[[actions]]
+action = "Third consideration and final passage"
+chamber = "house"
+date = "2019-03-13"
+full_action = "Third consideration and final passage, March 13, 2019 (190-0) [House]"
+pn = "0371"
+seq = 9
+tally = "190-0"
+
+[[actions]]
+action = "(Remarks see House Journal Page"
+chamber = "house"
+date = "2019-03-13"
+full_action = "(Remarks see House Journal Page 278), March 13, 2019 [House]"
+pn = "0371"
+seq = 10
+
+[[actions]]
+action = "In the Senate"
+chamber = "senate"
+full_action = "In the Senate [Senate]"
+pn = "0371"
+seq = 11
+
+[[actions]]
+action = "Referred to"
+body = "STATE GOVERNMENT"
+chamber = "senate"
+date = "2019-03-18"
+full_action = "Referred to STATE GOVERNMENT, March 18, 2019 [Senate]"
+pn = "0371"
+seq = 12
+
+[[printers_numbers]]
+pn = "0371"
+seq = 1
+
+[[sponsors]]
+member_id = "otten"
+palegis_name = "OTTEN"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "kortz"
+palegis_name = "KORTZ"
+role = "co"
+seq = 1

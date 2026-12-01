@@ -1,0 +1,59 @@
+bill_id = "hr865"
+chamber = "house"
+outcome = "died"
+palegis_id = "20150HR0865"
+prime_sponsor = "acosta"
+session_year = "2015"
+status = "Referred to CHILDREN AND YOUTH, May 9, 2016 [House]"
+title = "A Resolution urging the Congress of the United States to implement a medical exception for children that have serious medical conditions, are 13 years of age or older and are in foster care so that they may be eligible for Another Planned Permanent Living Arrangement (APPLA)."
+type = "House Resolution"
+url = "https://www.palegis.us/legislation/bills/2015/hr865"
+
+[[actions]]
+action = "Referred to"
+body = "CHILDREN AND YOUTH"
+chamber = "house"
+date = "2016-05-09"
+full_action = "Referred to CHILDREN AND YOUTH, May 9, 2016 [House]"
+pn = "3293"
+seq = 1
+
+[[printers_numbers]]
+pn = "3293"
+seq = 1
+
+[[sponsors]]
+member_id = "acosta"
+palegis_name = "ACOSTA"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "kirkland"
+palegis_name = "KIRKLAND"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "grove"
+palegis_name = "GROVE"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "brown_h190"
+palegis_name = "V. BROWN"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "davis"
+palegis_name = "DAVIS"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "mcclinton"
+palegis_name = "MCCLINTON"
+role = "co"
+seq = 5

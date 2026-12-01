@@ -1,0 +1,59 @@
+bill_id = "hr236"
+chamber = "house"
+outcome = "died"
+palegis_id = "20210HR0236"
+prime_sponsor = "rabb"
+session_year = "2021"
+status = "Referred to ENVIRONMENTAL RESOURCES AND ENERGY, Oct. 17, 2022 [House]"
+title = "A Resolution directing the Joint State Government Commission to conduct a study on the feasibility of constructing geothermal systems in densely populated locations of this Commonwealth and to issue a report of its findings and recommendations to the General Assembly."
+type = "House Resolution"
+url = "https://www.palegis.us/legislation/bills/2021/hr236"
+
+[[actions]]
+action = "Referred to"
+body = "ENVIRONMENTAL RESOURCES AND ENERGY"
+chamber = "house"
+date = "2022-10-17"
+full_action = "Referred to ENVIRONMENTAL RESOURCES AND ENERGY, Oct. 17, 2022 [House]"
+pn = "3557"
+seq = 1
+
+[[printers_numbers]]
+pn = "3557"
+seq = 1
+
+[[sponsors]]
+member_id = "rabb"
+palegis_name = "RABB"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "hohenstein"
+palegis_name = "HOHENSTEIN"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "sanchez"
+palegis_name = "SANCHEZ"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "herrin"
+palegis_name = "HERRIN"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "webster"
+palegis_name = "WEBSTER"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "ciresi"
+palegis_name = "CIRESI"
+role = "co"
+seq = 5

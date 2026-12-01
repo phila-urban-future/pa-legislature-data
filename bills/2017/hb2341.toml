@@ -1,0 +1,23 @@
+actions = []
+bill_id = "hb2341"
+chamber = "house"
+outcome = "died"
+palegis_id = "20170HB2341"
+prime_sponsor = "frankel"
+printers_numbers = []
+session_year = "2017"
+title = "An Act amending the act of October 27, 1955 (P.L.744, No.222), known as the Pennsylvania Human Relations Act, further providing for the title of the act, for findings and declaration of policy, for right to freedom from discrimination in employment, housing and public accommodation, for definitions, for unlawful discriminatory practices and for prohibition of certain real estate practices; providing for protection of religious exercise; and further providing for powers and duties of commission, for educational program and for construction and exclusiveness of remedy."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2017/hb2341"
+
+[[sponsors]]
+member_id = "frankel"
+palegis_name = "FRANKEL"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "roebuck"
+palegis_name = "ROEBUCK"
+role = "co"
+seq = 1

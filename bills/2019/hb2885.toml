@@ -1,0 +1,65 @@
+bill_id = "hb2885"
+chamber = "house"
+outcome = "died"
+palegis_id = "20190HB2885"
+prime_sponsor = "moul"
+session_year = "2019"
+status = "Referred to LOCAL GOVERNMENT, Sept. 23, 2020 [House]"
+title = "An Act amending Title 53 (Municipalities Generally) of the Pennsylvania Consolidated Statutes, in consolidated county assessment, further providing for regulations and training of boards."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2019/hb2885"
+
+[[actions]]
+action = "Referred to"
+body = "LOCAL GOVERNMENT"
+chamber = "house"
+date = "2020-09-23"
+full_action = "Referred to LOCAL GOVERNMENT, Sept. 23, 2020 [House]"
+pn = "4411"
+seq = 1
+
+[[printers_numbers]]
+pn = "4411"
+seq = 1
+
+[[sponsors]]
+member_id = "moul"
+palegis_name = "MOUL"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "ryan"
+palegis_name = "RYAN"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "pickett"
+palegis_name = "PICKETT"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "hill_evans"
+palegis_name = "HILL-EVANS"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "schmitt"
+palegis_name = "SCHMITT"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "brown_h189"
+palegis_name = "BROWN"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "millard"
+palegis_name = "MILLARD"
+role = "co"
+seq = 6

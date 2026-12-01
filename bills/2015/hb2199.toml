@@ -1,0 +1,53 @@
+bill_id = "hb2199"
+chamber = "house"
+outcome = "died"
+palegis_id = "20150HB2199"
+prime_sponsor = "cruz"
+session_year = "2015"
+status = "Referred to HEALTH, June 21, 2016 [House]"
+title = "An Act providing for the safe disposal of hypodermic needles and syringes; requiring educational materials; limiting the operation of syringe exchange programs within a city of the first class; and providing for penalties."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2015/hb2199"
+
+[[actions]]
+action = "Referred to"
+body = "HEALTH"
+chamber = "house"
+date = "2016-06-21"
+full_action = "Referred to HEALTH, June 21, 2016 [House]"
+pn = "3586"
+seq = 1
+
+[[printers_numbers]]
+pn = "3586"
+seq = 1
+
+[[sponsors]]
+member_id = "cruz"
+palegis_name = "CRUZ"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "costa_h21"
+palegis_name = "D. COSTA"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "heffley"
+palegis_name = "HEFFLEY"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "cook_artis"
+palegis_name = "COOK-ARTIS"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "youngblood"
+palegis_name = "YOUNGBLOOD"
+role = "co"
+seq = 4

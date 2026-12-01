@@ -1,0 +1,28 @@
+bill_id = "sr3"
+chamber = "senate"
+outcome = "passed"
+palegis_id = "20150SR0003"
+prime_sponsor = "corman"
+session_year = "2015"
+status = "Introduced and adopted, Jan. 6, 2015 [Senate]"
+title = "A Resolution adopting the Rules of the Senate for the 199th and 200th Regular Session."
+type = "Senate Resolution"
+url = "https://www.palegis.us/legislation/bills/2015/sr3"
+
+[[actions]]
+action = "Introduced and adopted"
+chamber = "senate"
+date = "2015-01-06"
+full_action = "Introduced and adopted, Jan. 6, 2015 [Senate]"
+pn = "0003"
+seq = 1
+
+[[printers_numbers]]
+pn = "0003"
+seq = 1
+
+[[sponsors]]
+member_id = "corman"
+palegis_name = "CORMAN"
+role = "prime"
+seq = 0

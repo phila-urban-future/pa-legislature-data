@@ -1,0 +1,29 @@
+bill_id = "sb1301"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20210SB1301"
+prime_sponsor = "hutchinson"
+session_year = "2021"
+status = "Referred to FINANCE, June 28, 2022 [Senate]"
+title = "An Act amending the act of March 4, 1971 (P.L.6, No.2), known as the Tax Reform Code of 1971, in Computer Data Center Equipment Incentive Program, further providing for definitions, for sales and use tax exemption, for eligibility requirements and for revocation of certification."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2021/sb1301"
+
+[[actions]]
+action = "Referred to"
+body = "FINANCE"
+chamber = "senate"
+date = "2022-06-28"
+full_action = "Referred to FINANCE, June 28, 2022 [Senate]"
+pn = "1828"
+seq = 1
+
+[[printers_numbers]]
+pn = "1828"
+seq = 1
+
+[[sponsors]]
+member_id = "hutchinson"
+palegis_name = "HUTCHINSON"
+role = "prime"
+seq = 0

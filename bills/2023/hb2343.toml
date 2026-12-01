@@ -1,0 +1,59 @@
+bill_id = "hb2343"
+chamber = "house"
+outcome = "died"
+palegis_id = "20230HB2343"
+prime_sponsor = "kutz"
+session_year = "2023"
+status = "Referred to LABOR AND INDUSTRY, May 28, 2024 [House]"
+title = "An Act amending the act of July 1, 1937 (P.L.2532, No.470), known as the Workers' Compensation Security Fund Act, providing for a refund of a 2009 assessment by the Insurance Department."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2023/hb2343"
+
+[[actions]]
+action = "Referred to"
+body = "LABOR AND INDUSTRY"
+chamber = "house"
+date = "2024-05-28"
+full_action = "Referred to LABOR AND INDUSTRY, May 28, 2024 [House]"
+pn = "3176"
+seq = 1
+
+[[printers_numbers]]
+pn = "3176"
+seq = 1
+
+[[sponsors]]
+member_id = "kutz"
+palegis_name = "KUTZ"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "stender"
+palegis_name = "STENDER"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "rowe"
+palegis_name = "ROWE"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "ecker"
+palegis_name = "ECKER"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "pickett"
+palegis_name = "PICKETT"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "grove"
+palegis_name = "GROVE"
+role = "co"
+seq = 5

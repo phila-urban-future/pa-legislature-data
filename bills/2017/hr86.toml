@@ -1,0 +1,37 @@
+bill_id = "hr86"
+chamber = "house"
+outcome = "passed"
+palegis_id = "20170HR0086"
+prime_sponsor = "davis"
+session_year = "2017"
+status = "Adopted, March 21, 2017 (197-0) [House]"
+title = 'A Resolution designating January 15, 2017, as "Krabbe Disease Awareness Day" in Pennsylvania.'
+type = "House Resolution"
+url = "https://www.palegis.us/legislation/bills/2017/hr86"
+
+[[actions]]
+action = "INTRODUCED AS NONCONTROVERSIAL RESOLUTION UNDER RULE 35"
+chamber = "house"
+date = "2017-02-14"
+full_action = "INTRODUCED AS NONCONTROVERSIAL RESOLUTION UNDER RULE 35, Feb. 14, 2017 [House]"
+pn = "0499"
+seq = 1
+
+[[actions]]
+action = "Adopted"
+chamber = "house"
+date = "2017-03-21"
+full_action = "Adopted, March 21, 2017 (197-0) [House]"
+pn = "0499"
+seq = 2
+tally = "197-0"
+
+[[printers_numbers]]
+pn = "0499"
+seq = 1
+
+[[sponsors]]
+member_id = "davis"
+palegis_name = "DAVIS"
+role = "prime"
+seq = 0

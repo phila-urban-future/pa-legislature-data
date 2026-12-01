@@ -1,0 +1,88 @@
+bill_id = "hr241"
+chamber = "house"
+outcome = "died"
+palegis_id = "20230HR0241"
+prime_sponsor = "kinsey"
+session_year = "2023"
+status = "Laid on the table (Pursuant to House Rule 71), March 19, 2024 [House]"
+title = 'A Resolution designating October 17, 2023, as "Kappa Alpha Psi Day" in Pennsylvania.'
+type = "House Resolution"
+url = "https://www.palegis.us/legislation/bills/2023/hr241"
+
+[[actions]]
+action = "Referred to"
+body = "EDUCATION"
+chamber = "house"
+date = "2023-10-16"
+full_action = "Referred to EDUCATION, Oct. 16, 2023 [House]"
+pn = "2138"
+seq = 1
+
+[[actions]]
+action = "Reported as committed"
+body = "EDUCATION"
+chamber = "house"
+date = "2023-10-17"
+full_action = "Reported as committed, Oct. 17, 2023 [House]"
+pn = "2138"
+seq = 2
+
+[[actions]]
+action = "Laid on the table (Pursuant to House Rule 71)"
+chamber = "house"
+date = "2024-03-19"
+full_action = "Laid on the table (Pursuant to House Rule 71), March 19, 2024 [House]"
+pn = "2138"
+seq = 3
+
+[[printers_numbers]]
+pn = "2138"
+seq = 1
+
+[[sponsors]]
+member_id = "kinsey"
+palegis_name = "KINSEY"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "bellmon"
+palegis_name = "BELLMON"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "madden"
+palegis_name = "MADDEN"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "hill_evans"
+palegis_name = "HILL-EVANS"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "neilson"
+palegis_name = "NEILSON"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "williams_dan"
+palegis_name = "D. WILLIAMS"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "khan"
+palegis_name = "KHAN"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "green"
+palegis_name = "GREEN"
+role = "co"
+seq = 7

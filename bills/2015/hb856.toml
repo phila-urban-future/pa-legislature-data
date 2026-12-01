@@ -1,0 +1,47 @@
+bill_id = "hb856"
+chamber = "house"
+outcome = "died"
+palegis_id = "20150HB0856"
+prime_sponsor = "heffley"
+session_year = "2015"
+status = "Referred to TRANSPORTATION, March 31, 2015 [House]"
+title = "An Act amending Title 74 (Transportation) of the Pennsylvania Consolidated Statutes, in administrative practice and procedure, providing for annual limitation on expenditure from Motor License Fund; and establishing the Pennsylvania State Police Fund."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2015/hb856"
+
+[[actions]]
+action = "Referred to"
+body = "TRANSPORTATION"
+chamber = "house"
+date = "2015-03-31"
+full_action = "Referred to TRANSPORTATION, March 31, 2015 [House]"
+pn = "1045"
+seq = 1
+
+[[printers_numbers]]
+pn = "1045"
+seq = 1
+
+[[sponsors]]
+member_id = "heffley"
+palegis_name = "HEFFLEY"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "knowles"
+palegis_name = "KNOWLES"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "grell"
+palegis_name = "GRELL"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "murt"
+palegis_name = "MURT"
+role = "co"
+seq = 3

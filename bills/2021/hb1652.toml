@@ -1,0 +1,47 @@
+bill_id = "hb1652"
+chamber = "house"
+outcome = "died"
+palegis_id = "20210HB1652"
+prime_sponsor = "o_neal"
+session_year = "2021"
+status = "Referred to APPROPRIATIONS, June 16, 2021 [House]"
+title = "An Act amending the act of April 9, 1929 (P.L.177, No.175), known as The Administrative Code of 1929, in Department of Aging, providing for Federal funding."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2021/hb1652"
+
+[[actions]]
+action = "Referred to"
+body = "APPROPRIATIONS"
+chamber = "house"
+date = "2021-06-16"
+full_action = "Referred to APPROPRIATIONS, June 16, 2021 [House]"
+pn = "1839"
+seq = 1
+
+[[printers_numbers]]
+pn = "1839"
+seq = 1
+
+[[sponsors]]
+member_id = "o_neal"
+palegis_name = "O'NEAL"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "culver_schlegel"
+palegis_name = "SCHLEGEL CULVER"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "millard"
+palegis_name = "MILLARD"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "gillen"
+palegis_name = "GILLEN"
+role = "co"
+seq = 3

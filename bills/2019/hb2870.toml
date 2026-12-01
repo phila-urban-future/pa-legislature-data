@@ -1,0 +1,41 @@
+bill_id = "hb2870"
+chamber = "house"
+outcome = "died"
+palegis_id = "20190HB2870"
+prime_sponsor = "schmitt"
+session_year = "2019"
+status = "Referred to TRANSPORTATION, Sept. 17, 2020 [House]"
+title = "An Act amending Title 75 (Vehicles) of the Pennsylvania Consolidated Statutes, in general provisions, further providing for definitions; and, in abandoned vehicles and cargos, further providing for authorization of salvors, for reports to department of possession of abandoned vehicles, for reports and removal of abandoned vehicles within the boundaries of a city of the first class or second class and for reports by private property owners of abandoned vehicles and providing for abandoned vehicles at wholesale vehicle auctions."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2019/hb2870"
+
+[[actions]]
+action = "Referred to"
+body = "TRANSPORTATION"
+chamber = "house"
+date = "2020-09-17"
+full_action = "Referred to TRANSPORTATION, Sept. 17, 2020 [House]"
+pn = "4387"
+seq = 1
+
+[[printers_numbers]]
+pn = "4387"
+seq = 1
+
+[[sponsors]]
+member_id = "schmitt"
+palegis_name = "SCHMITT"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "millard"
+palegis_name = "MILLARD"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "youngblood"
+palegis_name = "YOUNGBLOOD"
+role = "co"
+seq = 2

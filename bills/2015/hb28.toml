@@ -1,0 +1,29 @@
+bill_id = "hb28"
+chamber = "house"
+outcome = "died"
+palegis_id = "20150HB0028"
+prime_sponsor = "thomas"
+session_year = "2015"
+status = "Referred to COMMERCE, Jan. 21, 2015 [House]"
+title = "An Act providing guidelines for preauthorized electronic funds transfers for financial institutions."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2015/hb28"
+
+[[actions]]
+action = "Referred to"
+body = "COMMERCE"
+chamber = "house"
+date = "2015-01-21"
+full_action = "Referred to COMMERCE, Jan. 21, 2015 [House]"
+pn = "0033"
+seq = 1
+
+[[printers_numbers]]
+pn = "0033"
+seq = 1
+
+[[sponsors]]
+member_id = "thomas"
+palegis_name = "THOMAS"
+role = "prime"
+seq = 0

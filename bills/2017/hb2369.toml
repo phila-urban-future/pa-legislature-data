@@ -1,0 +1,17 @@
+actions = []
+bill_id = "hb2369"
+chamber = "house"
+outcome = "died"
+palegis_id = "20170HB2369"
+prime_sponsor = "sims"
+printers_numbers = []
+session_year = "2017"
+title = "An Act amending Title 25 (Elections) of the Pennsylvania Consolidated Statutes, in voting procedures, further providing for application for absentee ballots."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2017/hb2369"
+
+[[sponsors]]
+member_id = "sims"
+palegis_name = "SIMS"
+role = "prime"
+seq = 0

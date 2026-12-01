@@ -1,0 +1,43 @@
+bill_id = "hr930"
+chamber = "house"
+outcome = "passed"
+palegis_id = "20150HR0930"
+prime_sponsor = "taylor"
+session_year = "2015"
+status = "Adopted, June 20, 2016 (193-0) [House]"
+title = 'A Resolution designating the month of June 2016 as "Milkweed for Monarchs Month" in Pennsylvania.'
+type = "House Resolution"
+url = "https://www.palegis.us/legislation/bills/2015/hr930"
+
+[[actions]]
+action = "INTRODUCED AS NONCONTROVERSIAL RESOLUTION UNDER RULE 35"
+chamber = "house"
+date = "2016-06-16"
+full_action = "INTRODUCED AS NONCONTROVERSIAL RESOLUTION UNDER RULE 35, June 16, 2016 [House]"
+pn = "3539"
+seq = 1
+
+[[actions]]
+action = "Adopted"
+chamber = "house"
+date = "2016-06-20"
+full_action = "Adopted, June 20, 2016 (193-0) [House]"
+pn = "3539"
+seq = 2
+tally = "193-0"
+
+[[printers_numbers]]
+pn = "3539"
+seq = 1
+
+[[sponsors]]
+member_id = "taylor"
+palegis_name = "TAYLOR"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "boyle"
+palegis_name = "BOYLE"
+role = "co"
+seq = 1

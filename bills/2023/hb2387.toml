@@ -1,0 +1,53 @@
+bill_id = "hb2387"
+chamber = "house"
+outcome = "died"
+palegis_id = "20230HB2387"
+prime_sponsor = "marcell"
+session_year = "2023"
+status = "Referred to COMMERCE, June 5, 2024 [House]"
+title = "An Act amending the act of December 3, 1959 (P.L.1688, No.621), known as the Housing Finance Agency Law, in the agency, further providing for agency audits and reports."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2023/hb2387"
+
+[[actions]]
+action = "Referred to"
+body = "COMMERCE"
+chamber = "house"
+date = "2024-06-05"
+full_action = "Referred to COMMERCE, June 5, 2024 [House]"
+pn = "3249"
+seq = 1
+
+[[printers_numbers]]
+pn = "3249"
+seq = 1
+
+[[sponsors]]
+member_id = "marcell"
+palegis_name = "MARCELL"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "pickett"
+palegis_name = "PICKETT"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "grove"
+palegis_name = "GROVE"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "mercuri"
+palegis_name = "MERCURI"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "gillen"
+palegis_name = "GILLEN"
+role = "co"
+seq = 4

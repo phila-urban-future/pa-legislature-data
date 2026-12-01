@@ -1,0 +1,109 @@
+bill_id = "sb646"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20230SB0646"
+prime_sponsor = "regan"
+session_year = "2023"
+status = "Re-referred to APPROPRIATIONS, Oct. 23, 2023 [Senate]"
+title = "An Act amending Title 71 (State Government) of the Pennsylvania Consolidated Statutes, in benefits, providing for supplemental annuities for certain State Police officers commencing 2023."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2023/sb646"
+
+[[actions]]
+action = "Referred to"
+body = "LAW AND JUSTICE"
+chamber = "senate"
+date = "2023-05-01"
+full_action = "Referred to LAW AND JUSTICE, May 1, 2023 [Senate]"
+pn = "0682"
+seq = 1
+
+[[actions]]
+action = "Reported as committed"
+body = "LAW AND JUSTICE"
+chamber = "senate"
+date = "2023-10-17"
+full_action = "Reported as committed, Oct. 17, 2023 [Senate]"
+pn = "0682"
+seq = 2
+
+[[actions]]
+action = "First consideration"
+chamber = "senate"
+date = "2023-10-17"
+full_action = "First consideration, Oct. 17, 2023 [Senate]"
+pn = "0682"
+seq = 3
+
+[[actions]]
+action = "Re-referred to"
+body = "APPROPRIATIONS"
+chamber = "senate"
+date = "2023-10-23"
+full_action = "Re-referred to APPROPRIATIONS, Oct. 23, 2023 [Senate]"
+pn = "0682"
+seq = 4
+
+[[printers_numbers]]
+pn = "0682"
+seq = 1
+
+[[sponsors]]
+member_id = "regan"
+palegis_name = "REGAN"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "robinson"
+palegis_name = "ROBINSON"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "miller_nick"
+palegis_name = "MILLER"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "brewster"
+palegis_name = "BREWSTER"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "farry"
+palegis_name = "FARRY"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "costa"
+palegis_name = "COSTA"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "mastriano"
+palegis_name = "MASTRIANO"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "pennycuick"
+palegis_name = "PENNYCUICK"
+role = "co"
+seq = 7
+
+[[sponsors]]
+member_id = "bartolotta"
+palegis_name = "BARTOLOTTA"
+role = "co"
+seq = 8
+
+[[sponsors]]
+member_id = "muth"
+palegis_name = "MUTH"
+role = "co"
+seq = 9

@@ -1,0 +1,98 @@
+bill_id = "sr27"
+chamber = "senate"
+cosponsorship_memo_title = "Neurological Injured Infant Fund"
+cosponsorship_memo_url = "https://www.palegis.us/senate/co-sponsorship/memo?memoID=43832&document=SR27"
+outcome = "passed"
+palegis_id = "20250SR0027"
+prime_sponsor = "brown_rosemary"
+session_year = "2025"
+status = "(Remarks see Senate Journal Page 478)"
+title = "A Resolution directing the Legislative Budget and Finance Committee to conduct a study as to the feasibility of establishing a no-fault catastrophic loss fund to provide payment for claims brought as the result of birth-related neurological injuries in Pennsylvania."
+type = "Senate Resolution"
+url = "https://www.palegis.us/legislation/bills/2025/sr27"
+
+[[actions]]
+action = "Referred to"
+body = "BANKING AND INSURANCE"
+chamber = "senate"
+date = "2025-02-26"
+full_action = "Referred to BANKING AND INSURANCE, Feb. 26, 2025"
+pn = "0290"
+seq = 1
+
+[[actions]]
+action = "Reported as committed"
+body = "BANKING AND INSURANCE"
+chamber = "senate"
+date = "2025-05-13"
+full_action = "Reported as committed, May 13, 2025"
+pn = "0290"
+seq = 2
+
+[[actions]]
+action = "Amended"
+chamber = "senate"
+date = "2025-06-03"
+full_action = "Amended, June 3, 2025"
+pn = "0866"
+seq = 3
+
+[[actions]]
+action = "(Remarks see Senate Journal Page"
+chamber = "senate"
+date = "2025-09-15"
+full_action = "(Remarks see Senate Journal Page 466-467), June 3, 2025"
+pn = "0866"
+seq = 4
+
+[[actions]]
+action = "Adopted"
+chamber = "senate"
+date = "2025-06-04"
+full_action = "Adopted, June 4, 2025 (49-0)"
+pn = "0866"
+seq = 5
+tally = "49-0"
+
+[[actions]]
+action = "(Remarks see Senate Journal Page"
+chamber = "senate"
+date = "2025-09-15"
+full_action = "(Remarks see Senate Journal Page 478), June 4, 2025"
+pn = "0866"
+seq = 6
+
+[[amendments]]
+amends_pn = "0290"
+chamber = "senate"
+date = "2025-06-03"
+number = "A00884"
+url = "https://www.palegis.us/legislation/amendments/text/2025/0/A00884"
+
+[[printers_numbers]]
+pdf_url = "https://www.palegis.us/legislation/bills/text/PDF/2025/0/SR0027/PN0866"
+pn = "0866"
+seq = 1
+
+[[printers_numbers]]
+pdf_url = "https://www.palegis.us/legislation/bills/text/PDF/2025/0/SR0027/PN0290"
+pn = "0290"
+seq = 2
+
+[[sponsors]]
+member_id = "brown_rosemary"
+palegis_name = "BROWN"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "fontana"
+palegis_name = "FONTANA"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "schwank"
+palegis_name = "SCHWANK"
+role = "co"
+seq = 2

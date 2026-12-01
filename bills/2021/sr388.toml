@@ -1,0 +1,69 @@
+bill_id = "sr388"
+chamber = "senate"
+outcome = "passed"
+palegis_id = "20210SR0388"
+prime_sponsor = "pittman"
+session_year = "2021"
+status = "(Remarks see Senate Journal Page ....), Nov. 30, 2022 [Senate]"
+title = "A Resolution directing a Writ of Impeachment Summons to be issued to the Honorable Lawrence Samuel Krasner, District Attorney of Philadelphia."
+type = "Senate Resolution"
+url = "https://www.palegis.us/legislation/bills/2021/sr388"
+
+[[actions]]
+action = "Introduced"
+chamber = "senate"
+date = "2022-11-30"
+full_action = "Introduced, Nov. 30, 2022 [Senate]"
+pn = "2023"
+seq = 1
+
+[[actions]]
+action = "Undefined Action"
+chamber = "senate"
+date = "2022-11-30"
+full_action = "Considered, not withstanding Senate Rule 29, Nov. 30, 2022 (28-20) [Senate]"
+pn = "2023"
+seq = 2
+tally = "28-20"
+
+[[actions]]
+action = "Undefined Action"
+chamber = "senate"
+date = "2022-11-30"
+full_action = "Motion to table Resolution, Nov. 30, 2022 (20-28) [Senate]"
+pn = "2023"
+seq = 3
+tally = "20-28"
+
+[[actions]]
+action = "Adopted"
+chamber = "senate"
+date = "2022-11-30"
+full_action = "Adopted, Nov. 30, 2022 (29-19) [Senate]"
+pn = "2023"
+seq = 4
+tally = "29-19"
+
+[[actions]]
+action = "(Remarks see Senate Journal Page"
+chamber = "senate"
+date = "2022-11-30"
+full_action = "(Remarks see Senate Journal Page ....), Nov. 30, 2022 [Senate]"
+pn = "2023"
+seq = 5
+
+[[printers_numbers]]
+pn = "2023"
+seq = 1
+
+[[sponsors]]
+member_id = "pittman"
+palegis_name = "PITTMAN"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "baker"
+palegis_name = "BAKER"
+role = "co"
+seq = 1

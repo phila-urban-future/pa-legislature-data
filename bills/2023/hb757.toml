@@ -1,0 +1,53 @@
+bill_id = "hb757"
+chamber = "house"
+outcome = "died"
+palegis_id = "20230HB0757"
+prime_sponsor = "keefer_h92"
+session_year = "2023"
+status = "Referred to LABOR AND INDUSTRY, March 30, 2023 [House]"
+title = "An Act amending the act of October 13, 2010 (P.L.506, No.72), known as the Construction Workplace Misclassification Act, further providing for independent contractors."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2023/hb757"
+
+[[actions]]
+action = "Referred to"
+body = "LABOR AND INDUSTRY"
+chamber = "house"
+date = "2023-03-30"
+full_action = "Referred to LABOR AND INDUSTRY, March 30, 2023 [House]"
+pn = "0706"
+seq = 1
+
+[[printers_numbers]]
+pn = "0706"
+seq = 1
+
+[[sponsors]]
+member_id = "keefer_h92"
+palegis_name = "KEEFER"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "kauffman"
+palegis_name = "KAUFFMAN"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "rowe"
+palegis_name = "ROWE"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "zimmerman"
+palegis_name = "ZIMMERMAN"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "leadbeter"
+palegis_name = "LEADBETER"
+role = "co"
+seq = 4

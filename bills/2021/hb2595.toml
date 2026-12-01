@@ -1,0 +1,59 @@
+bill_id = "hb2595"
+chamber = "house"
+outcome = "died"
+palegis_id = "20210HB2595"
+prime_sponsor = "farry_h142"
+session_year = "2021"
+status = "Referred to TRANSPORTATION, May 13, 2022 [House]"
+title = "An Act amending Title 75 (Vehicles) of the Pennsylvania Consolidated Statutes, in penalties and disposition of fines, further providing for subsequent convictions of certain offenses."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2021/hb2595"
+
+[[actions]]
+action = "Referred to"
+body = "TRANSPORTATION"
+chamber = "house"
+date = "2022-05-13"
+full_action = "Referred to TRANSPORTATION, May 13, 2022 [House]"
+pn = "3110"
+seq = 1
+
+[[printers_numbers]]
+pn = "3110"
+seq = 1
+
+[[sponsors]]
+member_id = "farry_h142"
+palegis_name = "FARRY"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "hill_evans"
+palegis_name = "HILL-EVANS"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "davis"
+palegis_name = "T. DAVIS"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "ciresi"
+palegis_name = "CIRESI"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "stambaugh"
+palegis_name = "STAMBAUGH"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "neilson"
+palegis_name = "NEILSON"
+role = "co"
+seq = 5

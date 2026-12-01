@@ -1,0 +1,50 @@
+bill_id = "sb85"
+chamber = "senate"
+cosponsorship_memo_title = "Establishing a Uniform Timeframe for the Distribution of SNAP Benefits in Pennsylvania"
+cosponsorship_memo_url = "https://www.palegis.us/senate/co-sponsorship/memo?memoID=43701&document=SB85"
+outcome = "pending"
+palegis_id = "20250SB0085"
+prime_sponsor = "argall"
+session_year = "2025"
+status = "Referred to HEALTH AND HUMAN SERVICES"
+title = "An Act amending the act of June 13, 1967 (P.L.31, No.21), known as the Human Services Code, in fiscal provisions relating to public assistance, providing for distribution of SNAP benefits."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2025/sb85"
+
+[[actions]]
+action = "Referred to"
+body = "HEALTH AND HUMAN SERVICES"
+chamber = "senate"
+date = "2025-01-22"
+full_action = "Referred to HEALTH AND HUMAN SERVICES, Jan. 22, 2025"
+pn = "0040"
+seq = 1
+
+[[printers_numbers]]
+pdf_url = "https://www.palegis.us/legislation/bills/text/PDF/2025/0/SB0085/PN0040"
+pn = "0040"
+seq = 1
+
+[[sponsors]]
+member_id = "argall"
+palegis_name = "ARGALL"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "stefano"
+palegis_name = "STEFANO"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "phillips_hill"
+palegis_name = "PHILLIPS-HILL"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "yaw"
+palegis_name = "YAW"
+role = "co"
+seq = 3

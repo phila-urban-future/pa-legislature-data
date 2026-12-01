@@ -1,0 +1,59 @@
+bill_id = "hb1212"
+chamber = "house"
+outcome = "died"
+palegis_id = "20210HB1212"
+prime_sponsor = "masser"
+session_year = "2021"
+status = "Referred to TRANSPORTATION, April 27, 2021 [House]"
+title = "An Act amending Titles 42 (Judiciary and Judicial Procedure) and 75 (Vehicles) of the Pennsylvania Consolidated Statutes, in budget and finance, further providing for municipal corporation portion of fines, etc. and establishing the Municipal Law Enforcement Accreditation Account; in rules of the road in general, further providing for speed timing devices; and, in powers of department and local authorities, further providing for specific powers of department and local authorities."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2021/hb1212"
+
+[[actions]]
+action = "Referred to"
+body = "TRANSPORTATION"
+chamber = "house"
+date = "2021-04-27"
+full_action = "Referred to TRANSPORTATION, April 27, 2021 [House]"
+pn = "1375"
+seq = 1
+
+[[printers_numbers]]
+pn = "1375"
+seq = 1
+
+[[sponsors]]
+member_id = "masser"
+palegis_name = "MASSER"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "sturla"
+palegis_name = "STURLA"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "freeman"
+palegis_name = "FREEMAN"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "ciresi"
+palegis_name = "CIRESI"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "wheeland"
+palegis_name = "WHEELAND"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "mizgorski"
+palegis_name = "MIZGORSKI"
+role = "co"
+seq = 5

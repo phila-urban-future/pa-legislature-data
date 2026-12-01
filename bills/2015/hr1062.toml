@@ -1,0 +1,45 @@
+bill_id = "hr1062"
+chamber = "house"
+outcome = "passed"
+palegis_id = "20150HR1062"
+prime_sponsor = "warner"
+session_year = "2015"
+status = "(Remarks see House Journal Page 1940-1941), Oct. 19, 2016 [House]"
+title = "A Resolution honoring the life and expressing condolences upon the passing of Police Officer Richard Champion whose life was lost in the line of duty on December 14, 2014."
+type = "House Resolution"
+url = "https://www.palegis.us/legislation/bills/2015/hr1062"
+
+[[actions]]
+action = "INTRODUCED AS NONCONTROVERSIAL RESOLUTION UNDER RULE 35"
+chamber = "house"
+date = "2016-10-07"
+full_action = "INTRODUCED AS NONCONTROVERSIAL RESOLUTION UNDER RULE 35, Oct. 7, 2016 [House]"
+pn = "4004"
+seq = 1
+
+[[actions]]
+action = "Adopted"
+chamber = "house"
+date = "2016-10-19"
+full_action = "Adopted, Oct. 19, 2016 (186-0) [House]"
+pn = "4004"
+seq = 2
+tally = "186-0"
+
+[[actions]]
+action = "(Remarks see House Journal Page"
+chamber = "house"
+date = "2016-10-19"
+full_action = "(Remarks see House Journal Page 1940-1941), Oct. 19, 2016 [House]"
+pn = "4004"
+seq = 3
+
+[[printers_numbers]]
+pn = "4004"
+seq = 1
+
+[[sponsors]]
+member_id = "warner"
+palegis_name = "WARNER"
+role = "prime"
+seq = 0

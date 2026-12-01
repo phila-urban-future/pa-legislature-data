@@ -1,0 +1,47 @@
+bill_id = "hb1651"
+chamber = "house"
+outcome = "died"
+palegis_id = "20170HB1651"
+prime_sponsor = "sankey"
+session_year = "2017"
+status = "Referred to EDUCATION, July 8, 2017 [House]"
+title = "An Act amending the act of April 9, 1929 (P.L.343, No.176), known as The Fiscal Code, in procedure for disbursement of money from the State Treasury, providing for withholding payments to certain institutions of higher education."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2017/hb1651"
+
+[[actions]]
+action = "Referred to"
+body = "EDUCATION"
+chamber = "house"
+date = "2017-07-08"
+full_action = "Referred to EDUCATION, July 8, 2017 [House]"
+pn = "2212"
+seq = 1
+
+[[printers_numbers]]
+pn = "2212"
+seq = 1
+
+[[sponsors]]
+member_id = "sankey"
+palegis_name = "SANKEY"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "diamond"
+palegis_name = "DIAMOND"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "zimmerman"
+palegis_name = "ZIMMERMAN"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "gabler"
+palegis_name = "GABLER"
+role = "co"
+seq = 3

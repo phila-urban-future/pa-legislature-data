@@ -1,0 +1,29 @@
+bill_id = "hr1114"
+chamber = "house"
+outcome = "died"
+palegis_id = "20150HR1114"
+prime_sponsor = "neilson"
+session_year = "2015"
+status = "Referred to TRANSPORTATION, Nov. 3, 2016 [House]"
+title = "A Resolution urging the Department of Transportation to implement all necessary and permissible security standards to meet Federal requirements under the REAL ID Act of 2005."
+type = "House Resolution"
+url = "https://www.palegis.us/legislation/bills/2015/hr1114"
+
+[[actions]]
+action = "Referred to"
+body = "TRANSPORTATION"
+chamber = "house"
+date = "2016-11-03"
+full_action = "Referred to TRANSPORTATION, Nov. 3, 2016 [House]"
+pn = "4147"
+seq = 1
+
+[[printers_numbers]]
+pn = "4147"
+seq = 1
+
+[[sponsors]]
+member_id = "neilson"
+palegis_name = "NEILSON"
+role = "prime"
+seq = 0

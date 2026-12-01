@@ -1,0 +1,47 @@
+bill_id = "hb2404"
+chamber = "house"
+outcome = "died"
+palegis_id = "20150HB2404"
+prime_sponsor = "toohil"
+session_year = "2015"
+status = "Referred to HEALTH, Oct. 17, 2016 [House]"
+title = "An Act amending the act of June 13, 1967 (P.L.31, No.21), known as the Human Services Code, in fiscal provisions relating to public assistance, providing for distribution of SNAP benefits."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2015/hb2404"
+
+[[actions]]
+action = "Referred to"
+body = "HEALTH"
+chamber = "house"
+date = "2016-10-17"
+full_action = "Referred to HEALTH, Oct. 17, 2016 [House]"
+pn = "4024"
+seq = 1
+
+[[printers_numbers]]
+pn = "4024"
+seq = 1
+
+[[sponsors]]
+member_id = "toohil"
+palegis_name = "TOOHIL"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "costa_h21"
+palegis_name = "D. COSTA"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "mackenzie_h134"
+palegis_name = "MACKENZIE"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "pickett"
+palegis_name = "PICKETT"
+role = "co"
+seq = 3

@@ -1,0 +1,35 @@
+bill_id = "hb2661"
+chamber = "house"
+outcome = "died"
+palegis_id = "20190HB2661"
+prime_sponsor = "puskaric"
+session_year = "2019"
+status = "Referred to JUDICIARY, July 8, 2020 [House]"
+title = "An Act amending Title 42 (Judiciary and Judicial Procedure) of the Pennsylvania Consolidated Statutes, in particular rights and immunities, providing for immunity for regulatory compliance."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2019/hb2661"
+
+[[actions]]
+action = "Referred to"
+body = "JUDICIARY"
+chamber = "house"
+date = "2020-07-08"
+full_action = "Referred to JUDICIARY, July 8, 2020 [House]"
+pn = "4087"
+seq = 1
+
+[[printers_numbers]]
+pn = "4087"
+seq = 1
+
+[[sponsors]]
+member_id = "puskaric"
+palegis_name = "PUSKARIC"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "zimmerman"
+palegis_name = "ZIMMERMAN"
+role = "co"
+seq = 1

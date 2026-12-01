@@ -1,0 +1,59 @@
+bill_id = "sb271"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20210SB0271"
+prime_sponsor = "street"
+session_year = "2021"
+status = "Referred to FINANCE, Feb. 22, 2021 [Senate]"
+title = "An Act amending the act of March 4, 1971 (P.L.6, No.2), known as the Tax Reform Code of 1971, in research and development tax credit, further providing for limitation on credits; and providing for Angel Investment Tax Credit."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2021/sb271"
+
+[[actions]]
+action = "Referred to"
+body = "FINANCE"
+chamber = "senate"
+date = "2021-02-22"
+full_action = "Referred to FINANCE, Feb. 22, 2021 [Senate]"
+pn = "0249"
+seq = 1
+
+[[printers_numbers]]
+pn = "0249"
+seq = 1
+
+[[sponsors]]
+member_id = "street"
+palegis_name = "STREET"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "fontana"
+palegis_name = "FONTANA"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "santarsiero"
+palegis_name = "SANTARSIERO"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "blake"
+palegis_name = "BLAKE"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "costa"
+palegis_name = "COSTA"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "kane"
+palegis_name = "KANE"
+role = "co"
+seq = 5

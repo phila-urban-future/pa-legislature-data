@@ -1,0 +1,29 @@
+bill_id = "hb2365"
+chamber = "house"
+outcome = "died"
+palegis_id = "20170HB2365"
+prime_sponsor = "daley"
+session_year = "2017"
+status = "Referred to RULES, June 7, 2018 [House]"
+title = "An Act providing for legislative reapportionment and for the powers and duties of the Legislative Reapportionment Commission."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2017/hb2365"
+
+[[actions]]
+action = "Referred to"
+body = "RULES"
+chamber = "house"
+date = "2018-06-07"
+full_action = "Referred to RULES, June 7, 2018 [House]"
+pn = "3645"
+seq = 1
+
+[[printers_numbers]]
+pn = "3645"
+seq = 1
+
+[[sponsors]]
+member_id = "daley"
+palegis_name = "DALEY"
+role = "prime"
+seq = 0

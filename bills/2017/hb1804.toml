@@ -1,0 +1,71 @@
+bill_id = "hb1804"
+chamber = "house"
+outcome = "died"
+palegis_id = "20170HB1804"
+prime_sponsor = "dawkins"
+session_year = "2017"
+status = "Referred to JUDICIARY, Sept. 21, 2017 [House]"
+title = "An Act amending Title 18 (Crimes and Offenses) of the Pennsylvania Consolidated Statutes, providing for mental health evaluations."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2017/hb1804"
+
+[[actions]]
+action = "Referred to"
+body = "JUDICIARY"
+chamber = "house"
+date = "2017-09-21"
+full_action = "Referred to JUDICIARY, Sept. 21, 2017 [House]"
+pn = "2452"
+seq = 1
+
+[[printers_numbers]]
+pn = "2452"
+seq = 1
+
+[[sponsors]]
+member_id = "dawkins"
+palegis_name = "DAWKINS"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "harris_jordan"
+palegis_name = "J. HARRIS"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "rabb"
+palegis_name = "RABB"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "vazquez"
+palegis_name = "VAZQUEZ"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "daley"
+palegis_name = "DALEY"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "thomas"
+palegis_name = "THOMAS"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "costa_h21"
+palegis_name = "D. COSTA"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "mcclinton"
+palegis_name = "McCLINTON"
+role = "co"
+seq = 7

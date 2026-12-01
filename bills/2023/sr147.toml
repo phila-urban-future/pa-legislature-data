@@ -1,0 +1,53 @@
+bill_id = "sr147"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20230SR0147"
+prime_sponsor = "rothman"
+session_year = "2023"
+status = "Referred to TRANSPORTATION, July 27, 2023 [Senate]"
+title = "A Resolution directing the Legislative Budget and Finance Committee to conduct a study on the regulations impacting the cost and duration of road and bridge construction and repair in this Commonwealth, identifying the regulations waived for the Philadelphia I-95 repair project, to consider if the regulations might be streamlined in the future for nonemergency construction and repair projects and to issue a report of its findings and recommendations to the Senate."
+type = "Senate Resolution"
+url = "https://www.palegis.us/legislation/bills/2023/sr147"
+
+[[actions]]
+action = "Referred to"
+body = "TRANSPORTATION"
+chamber = "senate"
+date = "2023-07-27"
+full_action = "Referred to TRANSPORTATION, July 27, 2023 [Senate]"
+pn = "1029"
+seq = 1
+
+[[printers_numbers]]
+pn = "1029"
+seq = 1
+
+[[sponsors]]
+member_id = "rothman"
+palegis_name = "ROTHMAN"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "phillips_hill"
+palegis_name = "PHILLIPS-HILL"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "hutchinson"
+palegis_name = "HUTCHINSON"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "brewster"
+palegis_name = "BREWSTER"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "mastriano"
+palegis_name = "MASTRIANO"
+role = "co"
+seq = 4

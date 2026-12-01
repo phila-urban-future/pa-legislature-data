@@ -1,0 +1,175 @@
+bill_id = "sb1001"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20170SB1001"
+prime_sponsor = "costa"
+session_year = "2017"
+status = "Referred to HEALTH, June 21, 2018 [House]"
+title = "An Act providing for the declaration of a public health emergency, for duties of the Department of Health, for temporary regulations and for immunity from liability."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2017/sb1001"
+
+[[actions]]
+action = "Referred to"
+body = "HEALTH AND HUMAN SERVICES"
+chamber = "senate"
+date = "2018-04-18"
+full_action = "Referred to HEALTH AND HUMAN SERVICES, April 18, 2018 [Senate]"
+pn = "1672"
+seq = 1
+
+[[actions]]
+action = "Reported as amended"
+body = "HEALTH AND HUMAN SERVICES"
+chamber = "senate"
+date = "2018-05-22"
+full_action = "Reported as amended, May 22, 2018 [Senate]"
+pn = "1775"
+seq = 2
+
+[[actions]]
+action = "First consideration"
+chamber = "senate"
+date = "2018-05-22"
+full_action = "First consideration, May 22, 2018 [Senate]"
+pn = "1775"
+seq = 3
+
+[[actions]]
+action = "Second consideration"
+chamber = "senate"
+date = "2018-06-04"
+full_action = "Second consideration, June 4, 2018 [Senate]"
+pn = "1775"
+seq = 4
+
+[[actions]]
+action = "Re-referred to"
+body = "APPROPRIATIONS"
+chamber = "senate"
+date = "2018-06-04"
+full_action = "Re-referred to APPROPRIATIONS, June 4, 2018 [Senate]"
+pn = "1775"
+seq = 5
+
+[[actions]]
+action = "Re-reported as committed"
+body = "APPROPRIATIONS"
+chamber = "senate"
+date = "2018-06-18"
+full_action = "Re-reported as committed, June 18, 2018 [Senate]"
+pn = "1775"
+seq = 6
+
+[[actions]]
+action = "Amended on third consideration"
+chamber = "senate"
+date = "2018-06-19"
+full_action = "Amended on third consideration, June 19, 2018 [Senate]"
+pn = "1892"
+seq = 7
+
+[[actions]]
+action = "Third consideration and final passage"
+chamber = "senate"
+date = "2018-06-20"
+full_action = "Third consideration and final passage, June 20, 2018 (49-0) [Senate]"
+pn = "1892"
+seq = 8
+tally = "49-0"
+
+[[actions]]
+action = "(Remarks see Senate Journal Page"
+chamber = "senate"
+date = "2018-06-20"
+full_action = "(Remarks see Senate Journal Page 703-704), June 20, 2018 [Senate]"
+pn = "1892"
+seq = 9
+
+[[actions]]
+action = "In the House"
+chamber = "house"
+full_action = "In the House [House]"
+pn = "1892"
+seq = 10
+
+[[actions]]
+action = "Referred to"
+body = "HEALTH"
+chamber = "house"
+date = "2018-06-21"
+full_action = "Referred to HEALTH, June 21, 2018 [House]"
+pn = "1892"
+seq = 11
+
+[[printers_numbers]]
+pn = "1892"
+seq = 1
+
+[[printers_numbers]]
+pn = "1775"
+seq = 2
+
+[[printers_numbers]]
+pn = "1672"
+seq = 3
+
+[[sponsors]]
+member_id = "costa"
+palegis_name = "COSTA"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "fontana"
+palegis_name = "FONTANA"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "schwank"
+palegis_name = "SCHWANK"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "brewster"
+palegis_name = "BREWSTER"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "yaw"
+palegis_name = "YAW"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "sabatina_s5"
+palegis_name = "SABATINA"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "hughes"
+palegis_name = "HUGHES"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "baker"
+palegis_name = "BAKER"
+role = "co"
+seq = 7
+
+[[sponsors]]
+member_id = "yudichak"
+palegis_name = "YUDICHAK"
+role = "co"
+seq = 8
+
+[[sponsors]]
+member_id = "bartolotta"
+palegis_name = "BARTOLOTTA"
+role = "co"
+seq = 9

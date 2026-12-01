@@ -1,0 +1,101 @@
+bill_id = "sr169"
+chamber = "senate"
+outcome = "passed"
+palegis_id = "20230SR0169"
+prime_sponsor = "coleman"
+session_year = "2023"
+status = "Transmitted as directed, Dec. 14, 2023 [Senate]"
+title = "A Resolution directing the Legislative Budget and Finance Committee to conduct a study evaluating the effectiveness and efficiency of the various workforce development programs administered by Commonwealth agencies."
+type = "Senate Resolution"
+url = "https://www.palegis.us/legislation/bills/2023/sr169"
+
+[[actions]]
+action = "Referred to"
+body = "INTERGOVERNMENTAL OPERATIONS"
+chamber = "senate"
+date = "2023-10-04"
+full_action = "Referred to INTERGOVERNMENTAL OPERATIONS, Oct. 4, 2023 [Senate]"
+pn = "1153"
+seq = 1
+
+[[actions]]
+action = "Reported as committed"
+body = "INTERGOVERNMENTAL OPERATIONS"
+chamber = "senate"
+date = "2023-11-13"
+full_action = "Reported as committed, Nov. 13, 2023 [Senate]"
+pn = "1153"
+seq = 2
+
+[[actions]]
+action = "Amended"
+chamber = "senate"
+date = "2023-12-11"
+full_action = "Amended, Dec. 11, 2023 [Senate]"
+pn = "1272"
+seq = 3
+
+[[actions]]
+action = "(Remarks see Senate Journal Page"
+chamber = "senate"
+date = "2023-12-11"
+full_action = "(Remarks see Senate Journal Page 1106), Dec. 11, 2023 [Senate]"
+pn = "1272"
+seq = 4
+
+[[actions]]
+action = "Adopted"
+chamber = "senate"
+date = "2023-12-12"
+full_action = "Adopted, Dec. 12, 2023 (50-0) [Senate]"
+pn = "1272"
+seq = 5
+tally = "50-0"
+
+[[actions]]
+action = "(Remarks see Senate Journal Page"
+chamber = "senate"
+date = "2023-12-12"
+full_action = "(Remarks see Senate Journal Page 1121), Dec. 12, 2023 [Senate]"
+pn = "1272"
+seq = 6
+
+[[actions]]
+action = "Transmitted as directed"
+chamber = "senate"
+date = "2023-12-14"
+full_action = "Transmitted as directed, Dec. 14, 2023 [Senate]"
+pn = "1272"
+seq = 7
+
+[[printers_numbers]]
+pn = "1272"
+seq = 1
+
+[[printers_numbers]]
+pn = "1153"
+seq = 2
+
+[[sponsors]]
+member_id = "coleman"
+palegis_name = "COLEMAN"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "rothman"
+palegis_name = "ROTHMAN"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "mastriano"
+palegis_name = "MASTRIANO"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "dush"
+palegis_name = "DUSH"
+role = "co"
+seq = 3

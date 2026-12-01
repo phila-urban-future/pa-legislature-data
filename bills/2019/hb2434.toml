@@ -1,0 +1,71 @@
+bill_id = "hb2434"
+chamber = "house"
+outcome = "died"
+palegis_id = "20190HB2434"
+prime_sponsor = "thomas_h178"
+session_year = "2019"
+status = "Referred to INSURANCE, April 28, 2020 [House]"
+title = "An Act amending Title 40 (Insurance) of the Pennsylvania Consolidated Statutes, providing for on-exchange insurers."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2019/hb2434"
+
+[[actions]]
+action = "Referred to"
+body = "INSURANCE"
+chamber = "house"
+date = "2020-04-28"
+full_action = "Referred to INSURANCE, April 28, 2020 [House]"
+pn = "3648"
+seq = 1
+
+[[printers_numbers]]
+pn = "3648"
+seq = 1
+
+[[sponsors]]
+member_id = "thomas_h178"
+palegis_name = "THOMAS"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "ciresi"
+palegis_name = "CIRESI"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "hill_evans"
+palegis_name = "HILL-EVANS"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "readshaw"
+palegis_name = "READSHAW"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "schweyer_h22"
+palegis_name = "SCHWEYER"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "tomlinson"
+palegis_name = "TOMLINSON"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "polinchock"
+palegis_name = "POLINCHOCK"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "schroeder"
+palegis_name = "SCHROEDER"
+role = "co"
+seq = 7

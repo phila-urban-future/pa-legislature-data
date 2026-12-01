@@ -1,0 +1,47 @@
+bill_id = "hb1987"
+chamber = "house"
+outcome = "died"
+palegis_id = "20230HB1987"
+prime_sponsor = "ryncavage"
+session_year = "2023"
+status = "Referred to EDUCATION, Jan. 31, 2024 [House]"
+title = "An Act amending the act of March 10, 1949 (P.L.30, No.14), known as the Public School Code of 1949, in preliminary provisions, providing for student data security."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2023/hb1987"
+
+[[actions]]
+action = "Referred to"
+body = "EDUCATION"
+chamber = "house"
+date = "2024-01-31"
+full_action = "Referred to EDUCATION, Jan. 31, 2024 [House]"
+pn = "2522"
+seq = 1
+
+[[printers_numbers]]
+pn = "2522"
+seq = 1
+
+[[sponsors]]
+member_id = "ryncavage"
+palegis_name = "RYNCAVAGE"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "nelson_napoleon"
+palegis_name = "N. NELSON"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "kenyatta"
+palegis_name = "KENYATTA"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "daley"
+palegis_name = "DALEY"
+role = "co"
+seq = 3

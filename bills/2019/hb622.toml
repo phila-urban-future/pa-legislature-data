@@ -1,0 +1,59 @@
+bill_id = "hb622"
+chamber = "house"
+outcome = "died"
+palegis_id = "20190HB0622"
+prime_sponsor = "keller_h85"
+session_year = "2019"
+status = "Referred to LABOR AND INDUSTRY, Feb. 28, 2019 [House]"
+title = "An Act amending the act of June 2, 1915 (P.L.736, No.338), known as the Workers' Compensation Act, in liability and compensation, providing for registration of status as independent contractor."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2019/hb622"
+
+[[actions]]
+action = "Referred to"
+body = "LABOR AND INDUSTRY"
+chamber = "house"
+date = "2019-02-28"
+full_action = "Referred to LABOR AND INDUSTRY, Feb. 28, 2019 [House]"
+pn = "0617"
+seq = 1
+
+[[printers_numbers]]
+pn = "0617"
+seq = 1
+
+[[sponsors]]
+member_id = "keller_h85"
+palegis_name = "F. KELLER"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "bernstine_h10"
+palegis_name = "BERNSTINE"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "cox"
+palegis_name = "COX"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "irvin"
+palegis_name = "IRVIN"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "kauffman"
+palegis_name = "KAUFFMAN"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "millard"
+palegis_name = "MILLARD"
+role = "co"
+seq = 5

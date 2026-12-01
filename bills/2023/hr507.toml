@@ -1,0 +1,89 @@
+bill_id = "hr507"
+chamber = "house"
+outcome = "died"
+palegis_id = "20230HR0507"
+prime_sponsor = "tomlinson"
+session_year = "2023"
+status = "Referred to LABOR AND INDUSTRY, Aug. 12, 2024 [House]"
+title = "A Resolution honoring and recognizing the contributions of workers on Labor Day."
+type = "House Resolution"
+url = "https://www.palegis.us/legislation/bills/2023/hr507"
+
+[[actions]]
+action = "Referred to"
+body = "LABOR AND INDUSTRY"
+chamber = "house"
+date = "2024-08-12"
+full_action = "Referred to LABOR AND INDUSTRY, Aug. 12, 2024 [House]"
+pn = "3562"
+seq = 1
+
+[[printers_numbers]]
+pn = "3562"
+seq = 1
+
+[[sponsors]]
+member_id = "tomlinson"
+palegis_name = "TOMLINSON"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "hogan"
+palegis_name = "HOGAN"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "kinsey"
+palegis_name = "KINSEY"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "white"
+palegis_name = "WHITE"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "labs"
+palegis_name = "LABS"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "armanini"
+palegis_name = "ARMANINI"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "gallagher"
+palegis_name = "GALLAGHER"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "jozwiak"
+palegis_name = "JOZWIAK"
+role = "co"
+seq = 7
+
+[[sponsors]]
+member_id = "ciresi"
+palegis_name = "CIRESI"
+role = "co"
+seq = 8
+
+[[sponsors]]
+member_id = "neilson"
+palegis_name = "NEILSON"
+role = "co"
+seq = 9
+
+[[sponsors]]
+member_id = "warren"
+palegis_name = "WARREN"
+role = "co"
+seq = 10

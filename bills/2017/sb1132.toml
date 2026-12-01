@@ -1,0 +1,121 @@
+bill_id = "sb1132"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20170SB1132"
+prime_sponsor = "greenleaf"
+session_year = "2017"
+status = "Referred to JUDICIARY, June 21, 2018 [House]"
+title = "An Act amending Title 44 (Law and Justice) of the Pennsylvania Consolidated Statutes, in other officers, establishing the Pennsylvania Alternative Dispute Resolution Commission, providing for its powers and duties and establishing the Alternative Dispute Resolution Fund."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2017/sb1132"
+
+[[actions]]
+action = "Referred to"
+body = "JUDICIARY"
+chamber = "senate"
+date = "2018-04-13"
+full_action = "Referred to JUDICIARY, April 13, 2018 [Senate]"
+pn = "1644"
+seq = 1
+
+[[actions]]
+action = "Reported as committed"
+body = "JUDICIARY"
+chamber = "senate"
+date = "2018-04-17"
+full_action = "Reported as committed, April 17, 2018 [Senate]"
+pn = "1644"
+seq = 2
+
+[[actions]]
+action = "First consideration"
+chamber = "senate"
+date = "2018-04-17"
+full_action = "First consideration, April 17, 2018 [Senate]"
+pn = "1644"
+seq = 3
+
+[[actions]]
+action = "Second consideration"
+chamber = "senate"
+date = "2018-04-18"
+full_action = "Second consideration, April 18, 2018 [Senate]"
+pn = "1644"
+seq = 4
+
+[[actions]]
+action = "Re-referred to"
+body = "APPROPRIATIONS"
+chamber = "senate"
+date = "2018-04-18"
+full_action = "Re-referred to APPROPRIATIONS, April 18, 2018 [Senate]"
+pn = "1644"
+seq = 5
+
+[[actions]]
+action = "Re-reported as committed"
+body = "APPROPRIATIONS"
+chamber = "senate"
+date = "2018-06-04"
+full_action = "Re-reported as committed, June 4, 2018 [Senate]"
+pn = "1644"
+seq = 6
+
+[[actions]]
+action = "Third consideration and final passage"
+chamber = "senate"
+date = "2018-06-19"
+full_action = "Third consideration and final passage, June 19, 2018 (45-3) [Senate]"
+pn = "1644"
+seq = 7
+tally = "45-3"
+
+[[actions]]
+action = "In the House"
+chamber = "house"
+full_action = "In the House [House]"
+pn = "1644"
+seq = 8
+
+[[actions]]
+action = "Referred to"
+body = "JUDICIARY"
+chamber = "house"
+date = "2018-06-21"
+full_action = "Referred to JUDICIARY, June 21, 2018 [House]"
+pn = "1644"
+seq = 9
+
+[[printers_numbers]]
+pn = "1644"
+seq = 1
+
+[[sponsors]]
+member_id = "greenleaf"
+palegis_name = "GREENLEAF"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "leach"
+palegis_name = "LEACH"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "schwank"
+palegis_name = "SCHWANK"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "mensch"
+palegis_name = "MENSCH"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "browne"
+palegis_name = "BROWNE"
+role = "co"
+seq = 4

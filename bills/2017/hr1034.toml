@@ -1,0 +1,65 @@
+bill_id = "hr1034"
+chamber = "house"
+outcome = "died"
+palegis_id = "20170HR1034"
+prime_sponsor = "quinn_h168"
+session_year = "2017"
+status = "Referred to ENVIRONMENTAL RESOURCES AND ENERGY, Sept. 5, 2018 [House]"
+title = "A Resolution calling for safe pipeline infrastructure expansion and directing the Department of Environmental Protection and the Pennsylvania Public Utility Commission to prepare a comprehensive risk assessment of the Sunoco Pipeline L.P. Mariner East 2 natural gas liquids pipeline project impacting 17 counties throughout this Commonwealth and make a report."
+type = "House Resolution"
+url = "https://www.palegis.us/legislation/bills/2017/hr1034"
+
+[[actions]]
+action = "Referred to"
+body = "ENVIRONMENTAL RESOURCES AND ENERGY"
+chamber = "house"
+date = "2018-09-05"
+full_action = "Referred to ENVIRONMENTAL RESOURCES AND ENERGY, Sept. 5, 2018 [House]"
+pn = "3927"
+seq = 1
+
+[[printers_numbers]]
+pn = "3927"
+seq = 1
+
+[[sponsors]]
+member_id = "quinn_h168"
+palegis_name = "C. QUINN"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "dean"
+palegis_name = "DEAN"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "hennessey"
+palegis_name = "HENNESSEY"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "barrar"
+palegis_name = "BARRAR"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "corbin"
+palegis_name = "CORBIN"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "neilson"
+palegis_name = "NEILSON"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "watson"
+palegis_name = "WATSON"
+role = "co"
+seq = 6

@@ -1,0 +1,53 @@
+bill_id = "sb348"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20230SB0348"
+prime_sponsor = "ward_judy"
+session_year = "2023"
+status = "Referred to BANKING AND INSURANCE, Feb. 10, 2023 [Senate]"
+title = "An Act amending the act of July 22, 1974 (P.L.589, No.205), known as the Unfair Insurance Practices Act, further providing for unfair methods of competition and unfair or deceptive acts or practices defined."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2023/sb348"
+
+[[actions]]
+action = "Referred to"
+body = "BANKING AND INSURANCE"
+chamber = "senate"
+date = "2023-02-10"
+full_action = "Referred to BANKING AND INSURANCE, Feb. 10, 2023 [Senate]"
+pn = "0279"
+seq = 1
+
+[[printers_numbers]]
+pn = "0279"
+seq = 1
+
+[[sponsors]]
+member_id = "ward_judy"
+palegis_name = "J. WARD"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "brewster"
+palegis_name = "BREWSTER"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "collett"
+palegis_name = "COLLETT"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "hutchinson"
+palegis_name = "HUTCHINSON"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "santarsiero"
+palegis_name = "SANTARSIERO"
+role = "co"
+seq = 4

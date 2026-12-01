@@ -1,0 +1,41 @@
+bill_id = "hr186"
+chamber = "house"
+outcome = "died"
+palegis_id = "20230HR0186"
+prime_sponsor = "kinsey"
+session_year = "2023"
+status = "Referred to HEALTH, Aug. 29, 2023 [House]"
+title = "A Resolution ensuring greater access to sickle cell disease treatments and designating the Department of Health to conduct a comprehensive and coordinated data collection effort to better understand and quantify the scope and impact of sickle cell disease on patients, communities and states throughout the United States."
+type = "House Resolution"
+url = "https://www.palegis.us/legislation/bills/2023/hr186"
+
+[[actions]]
+action = "Referred to"
+body = "HEALTH"
+chamber = "house"
+date = "2023-08-29"
+full_action = "Referred to HEALTH, Aug. 29, 2023 [House]"
+pn = "1933"
+seq = 1
+
+[[printers_numbers]]
+pn = "1933"
+seq = 1
+
+[[sponsors]]
+member_id = "kinsey"
+palegis_name = "KINSEY"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "bullock"
+palegis_name = "BULLOCK"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "green"
+palegis_name = "GREEN"
+role = "co"
+seq = 2

@@ -1,0 +1,35 @@
+bill_id = "hb2279"
+chamber = "house"
+outcome = "died"
+palegis_id = "20170HB2279"
+prime_sponsor = "tobash"
+session_year = "2017"
+status = "Referred to TRANSPORTATION, April 19, 2018 [House]"
+title = "An Act designating a bridge on U.S. Route 209 over the West Branch Schuylkill River in Pottsville, Schuylkill County, as the Captain David A. Boris Memorial Bridge."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2017/hb2279"
+
+[[actions]]
+action = "Referred to"
+body = "TRANSPORTATION"
+chamber = "house"
+date = "2018-04-19"
+full_action = "Referred to TRANSPORTATION, April 19, 2018 [House]"
+pn = "3403"
+seq = 1
+
+[[printers_numbers]]
+pn = "3403"
+seq = 1
+
+[[sponsors]]
+member_id = "tobash"
+palegis_name = "TOBASH"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "goodman"
+palegis_name = "GOODMAN"
+role = "co"
+seq = 1

@@ -1,0 +1,71 @@
+bill_id = "sr215"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20210SR0215"
+prime_sponsor = "haywood"
+session_year = "2021"
+status = "Referred to RULES AND EXECUTIVE NOMINATIONS, Jan. 11, 2022 [Senate]"
+title = 'A Resolution designating January 6, 2022, as "1/6 Day" in Pennsylvania to honor the law enforcement officers who defended our nation against the insurrection at the United States Capitol and the members of the Congress of the United States who proceeded to vote despite threats to their personal safety, on the one-year anniversary of the January 6, 2021, insurrection.'
+type = "Senate Resolution"
+url = "https://www.palegis.us/legislation/bills/2021/sr215"
+
+[[actions]]
+action = "Referred to"
+body = "RULES AND EXECUTIVE NOMINATIONS"
+chamber = "senate"
+date = "2022-01-11"
+full_action = "Referred to RULES AND EXECUTIVE NOMINATIONS, Jan. 11, 2022 [Senate]"
+pn = "1312"
+seq = 1
+
+[[printers_numbers]]
+pn = "1312"
+seq = 1
+
+[[sponsors]]
+member_id = "haywood"
+palegis_name = "HAYWOOD"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "hughes"
+palegis_name = "HUGHES"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "costa"
+palegis_name = "COSTA"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "fontana"
+palegis_name = "FONTANA"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "collett"
+palegis_name = "COLLETT"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "kane"
+palegis_name = "KANE"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "tartaglione"
+palegis_name = "TARTAGLIONE"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "kearney"
+palegis_name = "KEARNEY"
+role = "co"
+seq = 7

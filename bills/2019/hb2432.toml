@@ -1,0 +1,65 @@
+bill_id = "hb2432"
+chamber = "house"
+outcome = "died"
+palegis_id = "20190HB2432"
+prime_sponsor = "millard"
+session_year = "2019"
+status = "Referred to JUDICIARY, April 24, 2020 [House]"
+title = "An Act amending Title 42 (Judiciary and Judicial Procedure) of the Pennsylvania Consolidated Statutes, in organization and jurisdiction of courts of common pleas, further providing for courts of common pleas."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2019/hb2432"
+
+[[actions]]
+action = "Referred to"
+body = "JUDICIARY"
+chamber = "house"
+date = "2020-04-24"
+full_action = "Referred to JUDICIARY, April 24, 2020 [House]"
+pn = "3609"
+seq = 1
+
+[[printers_numbers]]
+pn = "3609"
+seq = 1
+
+[[sponsors]]
+member_id = "millard"
+palegis_name = "MILLARD"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "masser"
+palegis_name = "MASSER"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "pickett"
+palegis_name = "PICKETT"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "mcneill"
+palegis_name = "McNEILL"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "toohil"
+palegis_name = "TOOHIL"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "stephens"
+palegis_name = "STEPHENS"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "longietti"
+palegis_name = "LONGIETTI"
+role = "co"
+seq = 6

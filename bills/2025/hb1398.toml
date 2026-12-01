@@ -1,0 +1,44 @@
+bill_id = "hb1398"
+chamber = "house"
+cosponsorship_memo_title = 'Prohibiting "No-Zero" Grading Policies'
+cosponsorship_memo_url = "https://www.palegis.us/house/co-sponsorship/memo?memoID=45572&document=HB1398"
+outcome = "pending"
+palegis_id = "20250HB1398"
+prime_sponsor = "gaydos"
+session_year = "2025"
+status = "Referred to EDUCATION"
+title = "An Act amending the act of March 10, 1949 (P.L.30, No.14), known as the Public School Code of 1949, in terms and courses of study, further providing for grading, classification and promotion of pupils."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2025/hb1398"
+
+[[actions]]
+action = "Referred to"
+body = "EDUCATION"
+chamber = "house"
+date = "2025-05-06"
+full_action = "Referred to EDUCATION, May 6, 2025"
+pn = "1606"
+seq = 1
+
+[[printers_numbers]]
+pdf_url = "https://www.palegis.us/legislation/bills/text/PDF/2025/0/HB1398/PN1606"
+pn = "1606"
+seq = 1
+
+[[sponsors]]
+member_id = "gaydos"
+palegis_name = "GAYDOS"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "jones_mike"
+palegis_name = "M. JONES"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "zimmerman"
+palegis_name = "ZIMMERMAN"
+role = "co"
+seq = 2

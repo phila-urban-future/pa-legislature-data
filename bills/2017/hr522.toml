@@ -1,0 +1,141 @@
+bill_id = "hr522"
+chamber = "house"
+outcome = "passed"
+palegis_id = "20170HR0522"
+prime_sponsor = "ryan"
+session_year = "2017"
+status = "Referred to FINANCE, Jan. 2, 2018 [Senate]"
+title = "A Concurrent Resolution urging the Treasurer of Pennsylvania to petition the Federal Reserve to remit $24 billion to the Commonwealth to reimburse State and municipal pension plans for lost earnings due to quantitative easing."
+type = "House Resolution"
+url = "https://www.palegis.us/legislation/bills/2017/hr522"
+
+[[actions]]
+action = "Referred to"
+body = "STATE GOVERNMENT"
+chamber = "house"
+date = "2017-09-27"
+full_action = "Referred to STATE GOVERNMENT, Sept. 27, 2017 [House]"
+pn = "2487"
+seq = 1
+
+[[actions]]
+action = "Reported as committed"
+body = "STATE GOVERNMENT"
+chamber = "house"
+date = "2017-10-17"
+full_action = "Reported as committed, Oct. 17, 2017 [House]"
+pn = "2487"
+seq = 2
+
+[[actions]]
+action = "Adopted"
+chamber = "house"
+date = "2017-12-11"
+full_action = "Adopted, Dec. 11, 2017 (126-61) [House]"
+pn = "2487"
+seq = 3
+tally = "126-61"
+
+[[actions]]
+action = "In the Senate"
+chamber = "senate"
+full_action = "In the Senate [Senate]"
+pn = "2487"
+seq = 4
+
+[[actions]]
+action = "Referred to"
+body = "FINANCE"
+chamber = "senate"
+date = "2018-01-02"
+full_action = "Referred to FINANCE, Jan. 2, 2018 [Senate]"
+pn = "2487"
+seq = 5
+
+[[printers_numbers]]
+pn = "2487"
+seq = 1
+
+[[sponsors]]
+member_id = "ryan"
+palegis_name = "RYAN"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "grove"
+palegis_name = "GROVE"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "english"
+palegis_name = "ENGLISH"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "phillips_hill_h93"
+palegis_name = "PHILLIPS-HILL"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "kaufer"
+palegis_name = "KAUFER"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "knowles"
+palegis_name = "KNOWLES"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "miller_dan"
+palegis_name = "D. MILLER"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "readshaw"
+palegis_name = "READSHAW"
+role = "co"
+seq = 7
+
+[[sponsors]]
+member_id = "rothman_h87"
+palegis_name = "ROTHMAN"
+role = "co"
+seq = 8
+
+[[sponsors]]
+member_id = "saylor"
+palegis_name = "SAYLOR"
+role = "co"
+seq = 9
+
+[[sponsors]]
+member_id = "wheeland"
+palegis_name = "WHEELAND"
+role = "co"
+seq = 10
+
+[[sponsors]]
+member_id = "keefer_h92"
+palegis_name = "KEEFER"
+role = "co"
+seq = 11
+
+[[sponsors]]
+member_id = "kortz"
+palegis_name = "KORTZ"
+role = "co"
+seq = 12
+
+[[sponsors]]
+member_id = "moul"
+palegis_name = "MOUL"
+role = "co"
+seq = 13

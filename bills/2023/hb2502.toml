@@ -1,0 +1,59 @@
+bill_id = "hb2502"
+chamber = "house"
+outcome = "died"
+palegis_id = "20230HB2502"
+prime_sponsor = "mako"
+session_year = "2023"
+status = "Referred to LOCAL GOVERNMENT, July 23, 2024 [House]"
+title = "An Act amending the act of May 25, 1945 (P.L.1050, No.394), known as the Local Tax Collection Law, further providing for installment payment of taxes."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2023/hb2502"
+
+[[actions]]
+action = "Referred to"
+body = "LOCAL GOVERNMENT"
+chamber = "house"
+date = "2024-07-23"
+full_action = "Referred to LOCAL GOVERNMENT, July 23, 2024 [House]"
+pn = "3520"
+seq = 1
+
+[[printers_numbers]]
+pn = "3520"
+seq = 1
+
+[[sponsors]]
+member_id = "mako"
+palegis_name = "MAKO"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "mackenzie"
+palegis_name = "M. MACKENZIE"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "marcell"
+palegis_name = "MARCELL"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "gallagher"
+palegis_name = "GALLAGHER"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "daley"
+palegis_name = "DALEY"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "jones_tom"
+palegis_name = "T. JONES"
+role = "co"
+seq = 5

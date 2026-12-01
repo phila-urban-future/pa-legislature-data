@@ -35,7 +35,7 @@ import tomllib
 
 import gitsheets
 
-SHEETS = ["members", "bills", "districts"]
+SHEETS = ["members", "bills", "districts", "committees"]
 # A member_id is permanent, so a load never deletes a member record, whatever --max-deletes says.
 NEVER_DELETE = {"members"}
 MAX_ISSUES = 20

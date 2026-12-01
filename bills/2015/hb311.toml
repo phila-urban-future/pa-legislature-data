@@ -1,0 +1,65 @@
+bill_id = "hb311"
+chamber = "house"
+outcome = "died"
+palegis_id = "20150HB0311"
+prime_sponsor = "thomas"
+session_year = "2015"
+status = "Referred to EDUCATION, Feb. 4, 2015 [House]"
+title = "An Act amending the act of March 10, 1949 (P.L.30, No.14), known as the Public School Code of 1949, further providing for public hearing prior to closing school."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2015/hb311"
+
+[[actions]]
+action = "Referred to"
+body = "EDUCATION"
+chamber = "house"
+date = "2015-02-04"
+full_action = "Referred to EDUCATION, Feb. 4, 2015 [House]"
+pn = "0336"
+seq = 1
+
+[[printers_numbers]]
+pn = "0336"
+seq = 1
+
+[[sponsors]]
+member_id = "thomas"
+palegis_name = "THOMAS"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "youngblood"
+palegis_name = "YOUNGBLOOD"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "cohen"
+palegis_name = "COHEN"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "murt"
+palegis_name = "MURT"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "brownlee"
+palegis_name = "BROWNLEE"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "mahoney"
+palegis_name = "MAHONEY"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "mccarter"
+palegis_name = "McCARTER"
+role = "co"
+seq = 6

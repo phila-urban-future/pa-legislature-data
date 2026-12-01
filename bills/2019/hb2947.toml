@@ -1,0 +1,35 @@
+bill_id = "hb2947"
+chamber = "house"
+outcome = "died"
+palegis_id = "20190HB2947"
+prime_sponsor = "schweyer_h22"
+session_year = "2019"
+status = "Referred to EDUCATION, Oct. 19, 2020 [House]"
+title = "An Act amending the act of March 10, 1949 (P.L.30, No.14), known as the Public School Code of 1949, in terms and courses of study, further providing for pandemic of 2020."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2019/hb2947"
+
+[[actions]]
+action = "Referred to"
+body = "EDUCATION"
+chamber = "house"
+date = "2020-10-19"
+full_action = "Referred to EDUCATION, Oct. 19, 2020 [House]"
+pn = "4552"
+seq = 1
+
+[[printers_numbers]]
+pn = "4552"
+seq = 1
+
+[[sponsors]]
+member_id = "schweyer_h22"
+palegis_name = "SCHWEYER"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "schlossberg"
+palegis_name = "SCHLOSSBERG"
+role = "co"
+seq = 1

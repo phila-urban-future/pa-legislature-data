@@ -1,0 +1,117 @@
+bill_id = "hb828"
+chamber = "house"
+cosponsorship_memo_title = '"Dead License Auctions"'
+cosponsorship_memo_url = "https://www.palegis.us/house/co-sponsorship/memo?memoID=45478&document=HB828"
+outcome = "pending"
+palegis_id = "20250HB0828"
+prime_sponsor = "fee"
+session_year = "2025"
+status = "Laid on the table"
+title = "An Act amending the act of April 12, 1951 (P.L.90, No.21), known as the Liquor Code, in licenses and regulations for liquor, alcohol and malt and brewed beverages, further providing for license auction."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2025/hb828"
+
+[[actions]]
+action = "Referred to"
+body = "LIQUOR CONTROL"
+chamber = "house"
+date = "2025-03-10"
+full_action = "Referred to LIQUOR CONTROL, March 10, 2025"
+pn = "0859"
+seq = 1
+
+[[actions]]
+action = "Reported as amended"
+body = "LIQUOR CONTROL"
+chamber = "house"
+date = "2025-07-09"
+full_action = "Reported as amended, July 9, 2025"
+pn = "2105"
+seq = 2
+
+[[actions]]
+action = "First consideration"
+chamber = "house"
+date = "2025-07-09"
+full_action = "First consideration, July 9, 2025"
+pn = "2105"
+seq = 3
+
+[[actions]]
+action = "Re-committed to"
+body = "RULES"
+chamber = "house"
+date = "2025-07-09"
+full_action = "Re-committed to RULES, July 9, 2025"
+pn = "2105"
+seq = 4
+
+[[actions]]
+action = "Re-reported as committed"
+body = "RULES"
+chamber = "house"
+date = "2025-09-10"
+full_action = "Re-reported as committed, Sept. 10, 2025"
+pn = "2105"
+seq = 5
+
+[[actions]]
+action = "Laid on the table"
+chamber = "house"
+date = "2025-09-10"
+full_action = "Laid on the table, Sept. 10, 2025"
+pn = "2105"
+seq = 6
+
+[[amendments]]
+amends_pn = "0859"
+chamber = "house"
+date = "2025-07-09"
+number = "A01488"
+url = "https://www.palegis.us/legislation/amendments/text/2025/0/A01488"
+
+[[printers_numbers]]
+pdf_url = "https://www.palegis.us/legislation/bills/text/PDF/2025/0/HB0828/PN2105"
+pn = "2105"
+seq = 1
+
+[[printers_numbers]]
+pdf_url = "https://www.palegis.us/legislation/bills/text/PDF/2025/0/HB0828/PN0859"
+pn = "0859"
+seq = 2
+
+[[sponsors]]
+member_id = "fee"
+palegis_name = "FEE"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "rowe"
+palegis_name = "ROWE"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "staats"
+palegis_name = "STAATS"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "brown_marla"
+palegis_name = "M. BROWN"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "smith"
+palegis_name = "SMITH"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "mentzer"
+palegis_name = "MENTZER"
+role = "co"
+seq = 5

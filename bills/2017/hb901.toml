@@ -1,0 +1,138 @@
+bill_id = "hb901"
+chamber = "house"
+outcome = "died"
+palegis_id = "20170HB0901"
+prime_sponsor = "taylor"
+session_year = "2017"
+status = "Laid on the table, Sept. 25, 2018 [House]"
+title = "An Act amending Title 18 (Crimes and Offenses) of the Pennsylvania Consolidated Statutes, in assault, further providing for the offense of aggravated assault."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2017/hb901"
+
+[[actions]]
+action = "Referred to"
+body = "JUDICIARY"
+chamber = "house"
+date = "2017-03-20"
+full_action = "Referred to JUDICIARY, March 20, 2017 [House]"
+pn = "1022"
+seq = 1
+
+[[actions]]
+action = "Reported as committed"
+body = "JUDICIARY"
+chamber = "house"
+date = "2018-09-25"
+full_action = "Reported as committed, Sept. 25, 2018 [House]"
+pn = "1022"
+seq = 2
+
+[[actions]]
+action = "First consideration"
+chamber = "house"
+date = "2018-09-25"
+full_action = "First consideration, Sept. 25, 2018 [House]"
+pn = "1022"
+seq = 3
+
+[[actions]]
+action = "Laid on the table"
+chamber = "house"
+date = "2018-09-25"
+full_action = "Laid on the table, Sept. 25, 2018 [House]"
+pn = "1022"
+seq = 4
+
+[[printers_numbers]]
+pn = "1022"
+seq = 1
+
+[[sponsors]]
+member_id = "taylor"
+palegis_name = "TAYLOR"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "driscoll"
+palegis_name = "DRISCOLL"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "murt"
+palegis_name = "MURT"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "toepel"
+palegis_name = "TOEPEL"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "keller"
+palegis_name = "W. KELLER"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "millard"
+palegis_name = "MILLARD"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "sainato"
+palegis_name = "SAINATO"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "harris_h82"
+palegis_name = "A. HARRIS"
+role = "co"
+seq = 7
+
+[[sponsors]]
+member_id = "neilson"
+palegis_name = "NEILSON"
+role = "co"
+seq = 8
+
+[[sponsors]]
+member_id = "gillen"
+palegis_name = "GILLEN"
+role = "co"
+seq = 9
+
+[[sponsors]]
+member_id = "hill_evans"
+palegis_name = "HILL-EVANS"
+role = "co"
+seq = 10
+
+[[sponsors]]
+member_id = "deluca"
+palegis_name = "DeLUCA"
+role = "co"
+seq = 11
+
+[[sponsors]]
+member_id = "wheeland"
+palegis_name = "WHEELAND"
+role = "co"
+seq = 12
+
+[[sponsors]]
+member_id = "farry_h142"
+palegis_name = "FARRY"
+role = "co"
+seq = 13
+
+[[sponsors]]
+member_id = "solomon"
+palegis_name = "SOLOMON"
+role = "co"
+seq = 14

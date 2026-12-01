@@ -1,0 +1,37 @@
+bill_id = "hr986"
+chamber = "house"
+outcome = "passed"
+palegis_id = "20170HR0986"
+prime_sponsor = "donatucci"
+session_year = "2017"
+status = "Adopted, June 20, 2018 (197-0) [House]"
+title = 'A Resolution recognizing August 19, 2018, as "Aviation Day" in Pennsylvania.'
+type = "House Resolution"
+url = "https://www.palegis.us/legislation/bills/2017/hr986"
+
+[[actions]]
+action = "INTRODUCED AS NONCONTROVERSIAL RESOLUTION UNDER RULE 35"
+chamber = "house"
+date = "2018-06-18"
+full_action = "INTRODUCED AS NONCONTROVERSIAL RESOLUTION UNDER RULE 35, June 18, 2018 [House]"
+pn = "3704"
+seq = 1
+
+[[actions]]
+action = "Adopted"
+chamber = "house"
+date = "2018-06-20"
+full_action = "Adopted, June 20, 2018 (197-0) [House]"
+pn = "3704"
+seq = 2
+tally = "197-0"
+
+[[printers_numbers]]
+pn = "3704"
+seq = 1
+
+[[sponsors]]
+member_id = "donatucci"
+palegis_name = "DONATUCCI"
+role = "prime"
+seq = 0

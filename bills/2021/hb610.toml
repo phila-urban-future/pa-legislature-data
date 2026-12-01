@@ -1,0 +1,94 @@
+bill_id = "hb610"
+chamber = "house"
+outcome = "died"
+palegis_id = "20210HB0610"
+prime_sponsor = "davis_h35"
+session_year = "2021"
+status = "Laid on the table, Sept. 20, 2021 [House]"
+title = "An Act amending the act of May 19, 1995 (P.L.33, No.3), known as the Economic Development Agency, Fiduciary and Lender Environmental Liability Protection Act, further providing for definitions."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2021/hb610"
+
+[[actions]]
+action = "Referred to"
+body = "URBAN AFFAIRS"
+chamber = "house"
+date = "2021-03-01"
+full_action = "Referred to URBAN AFFAIRS, March 1, 2021 [House]"
+pn = "0665"
+seq = 1
+
+[[actions]]
+action = "Reported as committed"
+body = "URBAN AFFAIRS"
+chamber = "house"
+date = "2021-05-25"
+full_action = "Reported as committed, May 25, 2021 [House]"
+pn = "0665"
+seq = 2
+
+[[actions]]
+action = "First consideration"
+chamber = "house"
+date = "2021-05-25"
+full_action = "First consideration, May 25, 2021 [House]"
+pn = "0665"
+seq = 3
+
+[[actions]]
+action = "Laid on the table"
+chamber = "house"
+date = "2021-05-25"
+full_action = "Laid on the table, May 25, 2021 [House]"
+pn = "0665"
+seq = 4
+
+[[actions]]
+action = "Removed from table"
+chamber = "house"
+date = "2021-09-20"
+full_action = "Removed from table, Sept. 20, 2021 [House]"
+pn = "0665"
+seq = 5
+
+[[actions]]
+action = "Laid on the table"
+chamber = "house"
+date = "2021-09-20"
+full_action = "Laid on the table, Sept. 20, 2021 [House]"
+pn = "0665"
+seq = 6
+
+[[printers_numbers]]
+pn = "0665"
+seq = 1
+
+[[sponsors]]
+member_id = "davis_h35"
+palegis_name = "A. DAVIS"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "longietti"
+palegis_name = "LONGIETTI"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "gleim"
+palegis_name = "GLEIM"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "lee"
+palegis_name = "LEE"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "pisciottano_h38"
+palegis_name = "PISCIOTTANO"
+role = "co"
+seq = 4

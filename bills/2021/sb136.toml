@@ -1,0 +1,47 @@
+bill_id = "sb136"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20210SB0136"
+prime_sponsor = "hutchinson"
+session_year = "2021"
+status = "Referred to STATE GOVERNMENT, Jan. 27, 2021 [Senate]"
+title = "An Act establishing the number of signatures required for nomination petitions during the COVID-19 pandemic."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2021/sb136"
+
+[[actions]]
+action = "Referred to"
+body = "STATE GOVERNMENT"
+chamber = "senate"
+date = "2021-01-27"
+full_action = "Referred to STATE GOVERNMENT, Jan. 27, 2021 [Senate]"
+pn = "0109"
+seq = 1
+
+[[printers_numbers]]
+pn = "0109"
+seq = 1
+
+[[sponsors]]
+member_id = "hutchinson"
+palegis_name = "HUTCHINSON"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "pittman"
+palegis_name = "PITTMAN"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "blake"
+palegis_name = "BLAKE"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "mensch"
+palegis_name = "MENSCH"
+role = "co"
+seq = 3

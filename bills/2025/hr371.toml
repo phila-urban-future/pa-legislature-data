@@ -1,0 +1,62 @@
+bill_id = "hr371"
+chamber = "house"
+cosponsorship_memo_title = "Law Enforcement Legislation"
+cosponsorship_memo_url = "https://www.palegis.us/house/co-sponsorship/memo?memoID=47546&document=HR371"
+outcome = "pending"
+palegis_id = "20250HR0371"
+prime_sponsor = "grove"
+session_year = "2025"
+status = "Referred to JUDICIARY"
+title = "A Resolution directing the Joint State Government Commission to conduct a thorough and comprehensive study on the feasibility of the establishment by the Pennsylvania National Guard and the Pennsylvania State Police of a joint police and tactical unit training facility at Fort Indiantown Gap and issue a report containing findings and recommendations."
+type = "House Resolution"
+url = "https://www.palegis.us/legislation/bills/2025/hr371"
+
+[[actions]]
+action = "Referred to"
+body = "JUDICIARY"
+chamber = "house"
+date = "2025-11-19"
+full_action = "Referred to JUDICIARY, Nov. 19, 2025"
+pn = "2636"
+seq = 1
+
+[[printers_numbers]]
+pdf_url = "https://www.palegis.us/legislation/bills/text/PDF/2025/0/HR0371/PN2636"
+pn = "2636"
+seq = 1
+
+[[sponsors]]
+member_id = "grove"
+palegis_name = "GROVE"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "james"
+palegis_name = "JAMES"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "pickett"
+palegis_name = "PICKETT"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "anderson"
+palegis_name = "ANDERSON"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "bernstine"
+palegis_name = "BERNSTINE"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "watro"
+palegis_name = "WATRO"
+role = "co"
+seq = 5

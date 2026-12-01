@@ -1,0 +1,47 @@
+bill_id = "sr310"
+chamber = "senate"
+outcome = "passed"
+palegis_id = "20190SR0310"
+prime_sponsor = "browne"
+session_year = "2019"
+status = "Adopted, May 27, 2020 (50-0) [Senate]"
+title = "A Resolution adopting a temporary rule of the Senate relating solely to amendments to the General Appropriation Bill and other appropriation bills for the fiscal year beginning July 1, 2020, including any amendments offered to or for supplemental appropriations for prior fiscal years."
+type = "Senate Resolution"
+url = "https://www.palegis.us/legislation/bills/2019/sr310"
+
+[[actions]]
+action = "Referred to"
+body = "RULES AND EXECUTIVE NOMINATIONS"
+chamber = "senate"
+date = "2020-02-06"
+full_action = "Referred to RULES AND EXECUTIVE NOMINATIONS, Feb. 6, 2020 [Senate]"
+pn = "1517"
+seq = 1
+
+[[actions]]
+action = "Reported as committed"
+body = "RULES AND EXECUTIVE NOMINATIONS"
+chamber = "senate"
+date = "2020-05-26"
+full_action = "Reported as committed, May 26, 2020 [Senate]"
+pn = "1517"
+seq = 2
+
+[[actions]]
+action = "Adopted"
+chamber = "senate"
+date = "2020-05-27"
+full_action = "Adopted, May 27, 2020 (50-0) [Senate]"
+pn = "1517"
+seq = 3
+tally = "50-0"
+
+[[printers_numbers]]
+pn = "1517"
+seq = 1
+
+[[sponsors]]
+member_id = "browne"
+palegis_name = "BROWNE"
+role = "prime"
+seq = 0

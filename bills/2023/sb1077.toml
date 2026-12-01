@@ -1,0 +1,53 @@
+bill_id = "sb1077"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20230SB1077"
+prime_sponsor = "haywood"
+session_year = "2023"
+status = "Referred to COMMUNICATIONS AND TECHNOLOGY, Feb. 12, 2024 [Senate]"
+title = "An Act amending Title 12 (Commerce and Trade) of the Pennsylvania Consolidated Statutes, providing for social media hate speech accountability."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2023/sb1077"
+
+[[actions]]
+action = "Referred to"
+body = "COMMUNICATIONS AND TECHNOLOGY"
+chamber = "senate"
+date = "2024-02-12"
+full_action = "Referred to COMMUNICATIONS AND TECHNOLOGY, Feb. 12, 2024 [Senate]"
+pn = "1375"
+seq = 1
+
+[[printers_numbers]]
+pn = "1375"
+seq = 1
+
+[[sponsors]]
+member_id = "haywood"
+palegis_name = "HAYWOOD"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "fontana"
+palegis_name = "FONTANA"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "costa"
+palegis_name = "COSTA"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "kane"
+palegis_name = "KANE"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "street"
+palegis_name = "STREET"
+role = "co"
+seq = 4

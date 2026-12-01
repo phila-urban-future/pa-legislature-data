@@ -1,0 +1,65 @@
+bill_id = "sb917"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20230SB0917"
+prime_sponsor = "langerholc"
+session_year = "2023"
+status = "Referred to GAME AND FISHERIES, Aug. 20, 2024 [Senate]"
+title = "An Act amending Titles 30 (Fish) and 34 (Game) of the Pennsylvania Consolidated Statutes, in fishing licenses, providing for law enforcement; and, in hunting and furtaking licenses, further providing for resident license and fee exemptions and for license costs and fees."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2023/sb917"
+
+[[actions]]
+action = "Referred to"
+body = "GAME AND FISHERIES"
+chamber = "senate"
+date = "2024-08-20"
+full_action = "Referred to GAME AND FISHERIES, Aug. 20, 2024 [Senate]"
+pn = "1849"
+seq = 1
+
+[[printers_numbers]]
+pn = "1849"
+seq = 1
+
+[[sponsors]]
+member_id = "langerholc"
+palegis_name = "LANGERHOLC"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "bartolotta"
+palegis_name = "BARTOLOTTA"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "pennycuick"
+palegis_name = "PENNYCUICK"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "costa"
+palegis_name = "COSTA"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "vogel"
+palegis_name = "VOGEL"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "farry"
+palegis_name = "FARRY"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "miller_nick"
+palegis_name = "MILLER"
+role = "co"
+seq = 6

@@ -1,0 +1,97 @@
+bill_id = "sb568"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20150SB0568"
+prime_sponsor = "greenleaf"
+session_year = "2015"
+status = "Referred to JUDICIARY, Feb. 10, 2016 [House]"
+title = "An Act amending Title 20 (Decedents, Estates and Fiduciaries) of the Pennsylvania Consolidated Statutes, in orphans' court divisions, further providing for appointment and purpose and for compensation; and, in incapacitated persons, providing for venue and for confidentiality and disclosure of information, further providing for petition and hearing and independent evaluation, repealing provisions relating to county of appointment and qualifications, further providing for review hearing, providing for affidavit in uncontested termination matters and for counsel, further providing for emergency guardian, repealing provisions relating to provisions similar to other estates, providing for removal and discharge of guardian, for appointment of guardian in conveyance and for bond, further providing for evidence of incapacity, for cross-examination of witnesses and for provisions concerning powers, duties and liabilities, providing for protection of person dealing with guardian, and further providing for when accounting filed, for distributions of income and principal during incapacity and for guardianship services."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2015/sb568"
+
+[[actions]]
+action = "Referred to"
+body = "JUDICIARY"
+chamber = "senate"
+date = "2015-02-25"
+full_action = "Referred to JUDICIARY, Feb. 25, 2015 [Senate]"
+pn = "0541"
+seq = 1
+
+[[actions]]
+action = "Reported as committed"
+body = "JUDICIARY"
+chamber = "senate"
+date = "2016-01-19"
+full_action = "Reported as committed, Jan. 19, 2016 [Senate]"
+pn = "0541"
+seq = 2
+
+[[actions]]
+action = "First consideration"
+chamber = "senate"
+date = "2016-01-19"
+full_action = "First consideration, Jan. 19, 2016 [Senate]"
+pn = "0541"
+seq = 3
+
+[[actions]]
+action = "Second consideration"
+chamber = "senate"
+date = "2016-01-27"
+full_action = "Second consideration, Jan. 27, 2016 [Senate]"
+pn = "0541"
+seq = 4
+
+[[actions]]
+action = "Third consideration and final passage"
+chamber = "senate"
+date = "2016-02-08"
+full_action = "Third consideration and final passage, Feb. 8, 2016 (47-0) [Senate]"
+pn = "0541"
+seq = 5
+tally = "47-0"
+
+[[actions]]
+action = "In the House"
+chamber = "house"
+full_action = "In the House [House]"
+pn = "0541"
+seq = 6
+
+[[actions]]
+action = "Referred to"
+body = "JUDICIARY"
+chamber = "house"
+date = "2016-02-10"
+full_action = "Referred to JUDICIARY, Feb. 10, 2016 [House]"
+pn = "0541"
+seq = 7
+
+[[printers_numbers]]
+pn = "0541"
+seq = 1
+
+[[sponsors]]
+member_id = "greenleaf"
+palegis_name = "GREENLEAF"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "hughes"
+palegis_name = "HUGHES"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "pileggi"
+palegis_name = "PILEGGI"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "browne"
+palegis_name = "BROWNE"
+role = "co"
+seq = 3

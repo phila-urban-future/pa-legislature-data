@@ -1,0 +1,192 @@
+act_number = 12
+bill_id = "hb2471"
+chamber = "house"
+outcome = "passed"
+palegis_id = "20190HB2471"
+prime_sponsor = "saylor"
+session_year = "2019"
+status = "Act No. 12A"
+title = "An Act making appropriations from the Public School Employees' Retirement Fund and from the PSERS Defined Contribution Fund to provide for expenses of the Public School Employees' Retirement Board for the fiscal year July 1, 2020, to June 30, 2021, and for the payment of bills incurred and remaining unpaid at the close of the fiscal year ending June 30, 2020."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2019/hb2471"
+
+[[actions]]
+action = "Referred to"
+body = "APPROPRIATIONS"
+chamber = "house"
+date = "2020-04-30"
+full_action = "Referred to APPROPRIATIONS, April 30, 2020 [House]"
+pn = "3684"
+seq = 1
+
+[[actions]]
+action = "Reported as committed"
+body = "APPROPRIATIONS"
+chamber = "house"
+date = "2020-05-04"
+full_action = "Reported as committed, May 4, 2020 [House]"
+pn = "3684"
+seq = 2
+
+[[actions]]
+action = "First consideration"
+chamber = "house"
+date = "2020-05-04"
+full_action = "First consideration, May 4, 2020 [House]"
+pn = "3684"
+seq = 3
+
+[[actions]]
+action = "Laid on the table"
+chamber = "house"
+date = "2020-05-04"
+full_action = "Laid on the table, May 4, 2020 [House]"
+pn = "3684"
+seq = 4
+
+[[actions]]
+action = "Removed from table"
+chamber = "house"
+date = "2020-05-05"
+full_action = "Removed from table, May 5, 2020 [House]"
+pn = "3684"
+seq = 5
+
+[[actions]]
+action = "Second consideration"
+chamber = "house"
+date = "2020-05-14"
+full_action = "Second consideration, May 14, 2020 [House]"
+pn = "3684"
+seq = 6
+
+[[actions]]
+action = "Re-committed to"
+body = "APPROPRIATIONS"
+chamber = "house"
+date = "2020-05-14"
+full_action = "Re-committed to APPROPRIATIONS, May 14, 2020 [House]"
+pn = "3684"
+seq = 7
+
+[[actions]]
+action = "Re-reported as amended"
+body = "APPROPRIATIONS"
+chamber = "house"
+date = "2020-05-26"
+full_action = "Re-reported as amended, May 26, 2020 [House]"
+pn = "3842"
+seq = 8
+
+[[actions]]
+action = "Third consideration and final passage"
+chamber = "house"
+date = "2020-05-26"
+full_action = "Third consideration and final passage, May 26, 2020 (199-3) [House]"
+pn = "3842"
+seq = 9
+tally = "199-3"
+
+[[actions]]
+action = "In the Senate"
+chamber = "senate"
+full_action = "In the Senate [Senate]"
+pn = "3842"
+seq = 10
+
+[[actions]]
+action = "Referred to"
+body = "APPROPRIATIONS"
+chamber = "senate"
+date = "2020-05-26"
+full_action = "Referred to APPROPRIATIONS, May 26, 2020 [Senate]"
+pn = "3842"
+seq = 11
+
+[[actions]]
+action = "Reported as committed"
+body = "APPROPRIATIONS"
+chamber = "senate"
+date = "2020-05-26"
+full_action = "Reported as committed, May 26, 2020 [Senate]"
+pn = "3842"
+seq = 12
+
+[[actions]]
+action = "First consideration"
+chamber = "senate"
+date = "2020-05-26"
+full_action = "First consideration, May 26, 2020 [Senate]"
+pn = "3842"
+seq = 13
+
+[[actions]]
+action = "Second consideration"
+chamber = "senate"
+date = "2020-05-27"
+full_action = "Second consideration, May 27, 2020 [Senate]"
+pn = "3842"
+seq = 14
+
+[[actions]]
+action = "Third consideration and final passage"
+chamber = "senate"
+date = "2020-05-28"
+full_action = "Third consideration and final passage, May 28, 2020 (50-0) [Senate]"
+pn = "3842"
+seq = 15
+tally = "50-0"
+
+[[actions]]
+action = "Signed in House"
+chamber = "house"
+date = "2020-05-28"
+full_action = "Signed in House, May 28, 2020 [House]"
+pn = "3842"
+seq = 16
+
+[[actions]]
+action = "Signed in Senate"
+chamber = "senate"
+date = "2020-05-28"
+full_action = "Signed in Senate, May 28, 2020 [Senate]"
+pn = "3842"
+seq = 17
+
+[[actions]]
+action = "Presented to the Governor"
+chamber = "governor"
+date = "2020-05-28"
+full_action = "Presented to the Governor, May 28, 2020"
+pn = "3842"
+seq = 18
+
+[[actions]]
+action = "Approved by the Governor"
+chamber = "governor"
+date = "2020-05-29"
+full_action = "Approved by the Governor, May 29, 2020"
+pn = "3842"
+seq = 19
+
+[[actions]]
+action = "Act No."
+chamber = "governor"
+date = "2020-05-29"
+full_action = "Act No. 12A"
+pn = "3842"
+seq = 20
+
+[[printers_numbers]]
+pn = "3842"
+seq = 1
+
+[[printers_numbers]]
+pn = "3684"
+seq = 2
+
+[[sponsors]]
+member_id = "saylor"
+palegis_name = "SAYLOR"
+role = "prime"
+seq = 0

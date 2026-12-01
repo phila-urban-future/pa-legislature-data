@@ -1,0 +1,29 @@
+bill_id = "hb2402"
+chamber = "house"
+outcome = "died"
+palegis_id = "20210HB2402"
+prime_sponsor = "grove"
+session_year = "2021"
+status = "Referred to HEALTH, March 16, 2022 [House]"
+title = "An Act amending the act of June 13, 1967 (P.L.31, No.21), known as the Human Services Code, in public assistance, providing for hospital presumptive eligibility."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2021/hb2402"
+
+[[actions]]
+action = "Referred to"
+body = "HEALTH"
+chamber = "house"
+date = "2022-03-16"
+full_action = "Referred to HEALTH, March 16, 2022 [House]"
+pn = "2823"
+seq = 1
+
+[[printers_numbers]]
+pn = "2823"
+seq = 1
+
+[[sponsors]]
+member_id = "grove"
+palegis_name = "GROVE"
+role = "prime"
+seq = 0

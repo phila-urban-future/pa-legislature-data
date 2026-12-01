@@ -1,0 +1,53 @@
+bill_id = "hb362"
+chamber = "house"
+outcome = "died"
+palegis_id = "20230HB0362"
+prime_sponsor = "pisciottano_h38"
+session_year = "2023"
+status = "Referred to VETERANS AFFAIRS AND EMERGENCY PREPAREDNESS, March 14, 2023 [House]"
+title = "An Act providing for marina health and safety."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2023/hb362"
+
+[[actions]]
+action = "Referred to"
+body = "VETERANS AFFAIRS AND EMERGENCY PREPAREDNESS"
+chamber = "house"
+date = "2023-03-14"
+full_action = "Referred to VETERANS AFFAIRS AND EMERGENCY PREPAREDNESS, March 14, 2023 [House]"
+pn = "0329"
+seq = 1
+
+[[printers_numbers]]
+pn = "0329"
+seq = 1
+
+[[sponsors]]
+member_id = "pisciottano_h38"
+palegis_name = "PISCIOTTANO"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "madden"
+palegis_name = "MADDEN"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "markosek"
+palegis_name = "MARKOSEK"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "sanchez"
+palegis_name = "SANCHEZ"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "hill_evans"
+palegis_name = "HILL-EVANS"
+role = "co"
+seq = 4

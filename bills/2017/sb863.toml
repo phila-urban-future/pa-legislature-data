@@ -1,0 +1,47 @@
+bill_id = "sb863"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20170SB0863"
+prime_sponsor = "farnese"
+session_year = "2017"
+status = "Referred to LAW AND JUSTICE, Aug. 29, 2017 [Senate]"
+title = "An Act amending the act of April 12, 1951 (P.L.90, No.21), known as the Liquor Code, in licenses and regulations and liquor, alcohol and malt and brewed beverages, further providing for applicants to provide State tax identification numbers and statement of State tax status, waiver of confidentiality of information in the possession of the Department of Revenue and other departments and review of State tax status."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2017/sb863"
+
+[[actions]]
+action = "Referred to"
+body = "LAW AND JUSTICE"
+chamber = "senate"
+date = "2017-08-29"
+full_action = "Referred to LAW AND JUSTICE, Aug. 29, 2017 [Senate]"
+pn = "1131"
+seq = 1
+
+[[printers_numbers]]
+pn = "1131"
+seq = 1
+
+[[sponsors]]
+member_id = "farnese"
+palegis_name = "FARNESE"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "hughes"
+palegis_name = "HUGHES"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "tartaglione"
+palegis_name = "TARTAGLIONE"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "costa"
+palegis_name = "COSTA"
+role = "co"
+seq = 3

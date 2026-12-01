@@ -1,0 +1,137 @@
+bill_id = "sb23"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20150SB0023"
+prime_sponsor = "greenleaf"
+session_year = "2015"
+status = "Re-referred to APPROPRIATIONS, June 28, 2015 [Senate]"
+title = "An Act amending Title 75 (Vehicles) of the Pennsylvania Consolidated Statutes, in registration of vehicles, providing for multiple-war veteran plate; and, in fees, further providing for exemption of persons, entities and vehicles from fees."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2015/sb23"
+
+[[actions]]
+action = "Referred to"
+body = "TRANSPORTATION"
+chamber = "senate"
+date = "2015-01-14"
+full_action = "Referred to TRANSPORTATION, Jan. 14, 2015 [Senate]"
+pn = "0008"
+seq = 1
+
+[[actions]]
+action = "Reported as amended"
+body = "TRANSPORTATION"
+chamber = "senate"
+date = "2015-06-24"
+full_action = "Reported as amended, June 24, 2015 [Senate]"
+pn = "1104"
+seq = 2
+
+[[actions]]
+action = "First consideration"
+chamber = "senate"
+date = "2015-06-24"
+full_action = "First consideration, June 24, 2015 [Senate]"
+pn = "1104"
+seq = 3
+
+[[actions]]
+action = "Re-referred to"
+body = "APPROPRIATIONS"
+chamber = "senate"
+date = "2015-06-28"
+full_action = "Re-referred to APPROPRIATIONS, June 28, 2015 [Senate]"
+pn = "1104"
+seq = 4
+
+[[printers_numbers]]
+pn = "1104"
+seq = 1
+
+[[printers_numbers]]
+pn = "0008"
+seq = 2
+
+[[sponsors]]
+member_id = "greenleaf"
+palegis_name = "GREENLEAF"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "brewster"
+palegis_name = "BREWSTER"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "teplitz"
+palegis_name = "TEPLITZ"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "fontana"
+palegis_name = "FONTANA"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "stack"
+palegis_name = "STACK"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "schwank"
+palegis_name = "SCHWANK"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "costa"
+palegis_name = "COSTA"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "boscola"
+palegis_name = "BOSCOLA"
+role = "co"
+seq = 7
+
+[[sponsors]]
+member_id = "smith_s37"
+palegis_name = "SMITH"
+role = "co"
+seq = 8
+
+[[sponsors]]
+member_id = "wiley"
+palegis_name = "WILEY"
+role = "co"
+seq = 9
+
+[[sponsors]]
+member_id = "farnese"
+palegis_name = "FARNESE"
+role = "co"
+seq = 10
+
+[[sponsors]]
+member_id = "rafferty"
+palegis_name = "RAFFERTY"
+role = "co"
+seq = 11
+
+[[sponsors]]
+member_id = "yudichak"
+palegis_name = "YUDICHAK"
+role = "co"
+seq = 12
+
+[[sponsors]]
+member_id = "browne"
+palegis_name = "BROWNE"
+role = "co"
+seq = 13

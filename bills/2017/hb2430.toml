@@ -1,0 +1,47 @@
+bill_id = "hb2430"
+chamber = "house"
+outcome = "died"
+palegis_id = "20170HB2430"
+prime_sponsor = "dush_h66"
+session_year = "2017"
+status = "Referred to JUDICIARY, May 23, 2018 [House]"
+title = "An Act amending Title 1 (General Provisions) of the Pennsylvania Consolidated Statutes, in rules of construction, further providing for definitions."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2017/hb2430"
+
+[[actions]]
+action = "Referred to"
+body = "JUDICIARY"
+chamber = "house"
+date = "2018-05-23"
+full_action = "Referred to JUDICIARY, May 23, 2018 [House]"
+pn = "3563"
+seq = 1
+
+[[printers_numbers]]
+pn = "3563"
+seq = 1
+
+[[sponsors]]
+member_id = "dush_h66"
+palegis_name = "DUSH"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "daley"
+palegis_name = "DALEY"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "sturla"
+palegis_name = "STURLA"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "watson"
+palegis_name = "WATSON"
+role = "co"
+seq = 3

@@ -1,0 +1,53 @@
+bill_id = "hb2016"
+chamber = "house"
+outcome = "died"
+palegis_id = "20150HB2016"
+prime_sponsor = "harper"
+session_year = "2015"
+status = "Referred to TRANSPORTATION, April 22, 2016 [House]"
+title = "An Act amending Title 75 (Vehicles) of the Pennsylvania Consolidated Statutes, in miscellaneous provisions, further providing for duty to give information and render aid."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2015/hb2016"
+
+[[actions]]
+action = "Referred to"
+body = "TRANSPORTATION"
+chamber = "house"
+date = "2016-04-22"
+full_action = "Referred to TRANSPORTATION, April 22, 2016 [House]"
+pn = "3223"
+seq = 1
+
+[[printers_numbers]]
+pn = "3223"
+seq = 1
+
+[[sponsors]]
+member_id = "harper"
+palegis_name = "HARPER"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "briggs"
+palegis_name = "BRIGGS"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "murt"
+palegis_name = "MURT"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "gillen"
+palegis_name = "GILLEN"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "readshaw"
+palegis_name = "READSHAW"
+role = "co"
+seq = 4

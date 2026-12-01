@@ -1,0 +1,109 @@
+bill_id = "sb1113"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20230SB1113"
+prime_sponsor = "stefano"
+session_year = "2023"
+status = "Re-referred to APPROPRIATIONS, Oct. 21, 2024 [Senate]"
+title = "An Act amending Title 75 (Vehicles) of the Pennsylvania Consolidated Statutes, in registration of vehicles, providing for vendor-designed registration plates."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2023/sb1113"
+
+[[actions]]
+action = "Referred to"
+body = "TRANSPORTATION"
+chamber = "senate"
+date = "2024-03-28"
+full_action = "Referred to TRANSPORTATION, March 28, 2024 [Senate]"
+pn = "1463"
+seq = 1
+
+[[actions]]
+action = "Reported as amended"
+body = "TRANSPORTATION"
+chamber = "senate"
+date = "2024-10-09"
+full_action = "Reported as amended, Oct. 9, 2024 [Senate]"
+pn = "1952"
+seq = 2
+
+[[actions]]
+action = "First consideration"
+chamber = "senate"
+date = "2024-10-09"
+full_action = "First consideration, Oct. 9, 2024 [Senate]"
+pn = "1952"
+seq = 3
+
+[[actions]]
+action = "Second consideration"
+chamber = "senate"
+date = "2024-10-21"
+full_action = "Second consideration, Oct. 21, 2024 [Senate]"
+pn = "1952"
+seq = 4
+
+[[actions]]
+action = "Re-referred to"
+body = "APPROPRIATIONS"
+chamber = "senate"
+date = "2024-10-21"
+full_action = "Re-referred to APPROPRIATIONS, Oct. 21, 2024 [Senate]"
+pn = "1952"
+seq = 5
+
+[[printers_numbers]]
+pn = "1952"
+seq = 1
+
+[[printers_numbers]]
+pn = "1463"
+seq = 2
+
+[[sponsors]]
+member_id = "stefano"
+palegis_name = "STEFANO"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "brewster"
+palegis_name = "BREWSTER"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "vogel"
+palegis_name = "VOGEL"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "phillips_hill"
+palegis_name = "PHILLIPS-HILL"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "hutchinson"
+palegis_name = "HUTCHINSON"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "gebhard"
+palegis_name = "GEBHARD"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "pennycuick"
+palegis_name = "PENNYCUICK"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "yaw"
+palegis_name = "YAW"
+role = "co"
+seq = 7

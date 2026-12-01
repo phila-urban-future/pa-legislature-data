@@ -1,0 +1,53 @@
+bill_id = "sb736"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20190SB0736"
+prime_sponsor = "tomlinson_s6"
+session_year = "2019"
+status = "Referred to EDUCATION, June 10, 2019 [Senate]"
+title = "An Act amending the act of March 10, 1949 (P.L.30, No.14), known as the Public School Code of 1949, in charter schools, further providing for funding for charter schools."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2019/sb736"
+
+[[actions]]
+action = "Referred to"
+body = "EDUCATION"
+chamber = "senate"
+date = "2019-06-10"
+full_action = "Referred to EDUCATION, June 10, 2019 [Senate]"
+pn = "0915"
+seq = 1
+
+[[printers_numbers]]
+pn = "0915"
+seq = 1
+
+[[sponsors]]
+member_id = "tomlinson_s6"
+palegis_name = "TOMLINSON"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "killion_s9"
+palegis_name = "KILLION"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "dinniman"
+palegis_name = "DINNIMAN"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "boscola"
+palegis_name = "BOSCOLA"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "stefano"
+palegis_name = "STEFANO"
+role = "co"
+seq = 4

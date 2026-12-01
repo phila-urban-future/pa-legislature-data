@@ -1,0 +1,47 @@
+bill_id = "hb2780"
+chamber = "house"
+outcome = "died"
+palegis_id = "20210HB2780"
+prime_sponsor = "neilson"
+session_year = "2021"
+status = "Referred to EDUCATION, Aug. 22, 2022 [House]"
+title = "An Act amending the act of March 10, 1949 (P.L.30, No.14), known as the Public School Code of 1949, in certification of teachers, further providing for continuing professional development and for program of continuing professional education."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2021/hb2780"
+
+[[actions]]
+action = "Referred to"
+body = "EDUCATION"
+chamber = "house"
+date = "2022-08-22"
+full_action = "Referred to EDUCATION, Aug. 22, 2022 [House]"
+pn = "3419"
+seq = 1
+
+[[printers_numbers]]
+pn = "3419"
+seq = 1
+
+[[sponsors]]
+member_id = "neilson"
+palegis_name = "NEILSON"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "sanchez"
+palegis_name = "SANCHEZ"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "hill_evans"
+palegis_name = "HILL-EVANS"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "kenyatta"
+palegis_name = "KENYATTA"
+role = "co"
+seq = 3

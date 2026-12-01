@@ -1,0 +1,114 @@
+bill_id = "sb1051"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20210SB1051"
+prime_sponsor = "flynn"
+session_year = "2021"
+status = "Laid on the table (Pursuant to Senate Rule 9), May 23, 2022 [Senate]"
+title = "An Act amending Title 74 (Transportation) of the Pennsylvania Consolidated Statutes, in turnpike, further providing for annual hearing."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2021/sb1051"
+
+[[actions]]
+action = "Referred to"
+body = "TRANSPORTATION"
+chamber = "senate"
+date = "2022-02-03"
+full_action = "Referred to TRANSPORTATION, Feb. 3, 2022 [Senate]"
+pn = "1369"
+seq = 1
+
+[[actions]]
+action = "Reported as committed"
+body = "TRANSPORTATION"
+chamber = "senate"
+date = "2022-02-07"
+full_action = "Reported as committed, Feb. 7, 2022 [Senate]"
+pn = "1369"
+seq = 2
+
+[[actions]]
+action = "First consideration"
+chamber = "senate"
+date = "2022-02-07"
+full_action = "First consideration, Feb. 7, 2022 [Senate]"
+pn = "1369"
+seq = 3
+
+[[actions]]
+action = "Laid on the table (Pursuant to Senate Rule 9)"
+chamber = "senate"
+date = "2022-05-23"
+full_action = "Laid on the table (Pursuant to Senate Rule 9), May 23, 2022 [Senate]"
+pn = "1369"
+seq = 4
+
+[[printers_numbers]]
+pn = "1369"
+seq = 1
+
+[[sponsors]]
+member_id = "flynn"
+palegis_name = "FLYNN"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "fontana"
+palegis_name = "FONTANA"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "kane"
+palegis_name = "KANE"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "gebhard"
+palegis_name = "GEBHARD"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "cappelletti"
+palegis_name = "CAPPELLETTI"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "kearney"
+palegis_name = "KEARNEY"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "yudichak"
+palegis_name = "YUDICHAK"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "schwank"
+palegis_name = "SCHWANK"
+role = "co"
+seq = 7
+
+[[sponsors]]
+member_id = "costa"
+palegis_name = "COSTA"
+role = "co"
+seq = 8
+
+[[sponsors]]
+member_id = "vogel"
+palegis_name = "VOGEL"
+role = "co"
+seq = 9
+
+[[sponsors]]
+member_id = "williams_lindsey"
+palegis_name = "L. WILLIAMS"
+role = "co"
+seq = 10

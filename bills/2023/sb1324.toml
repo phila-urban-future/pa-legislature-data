@@ -1,0 +1,71 @@
+bill_id = "sb1324"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20230SB1324"
+prime_sponsor = "dillon"
+session_year = "2023"
+status = "Referred to FINANCE, Sept. 27, 2024 [Senate]"
+title = "An Act amending the act of June 27, 2006 (1st Sp.Sess., P.L.1873, No.1), known as the Taxpayer Relief Act, in senior citizens property tax and rent rebate assistance, further providing for definitions."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2023/sb1324"
+
+[[actions]]
+action = "Referred to"
+body = "FINANCE"
+chamber = "senate"
+date = "2024-09-27"
+full_action = "Referred to FINANCE, Sept. 27, 2024 [Senate]"
+pn = "1897"
+seq = 1
+
+[[printers_numbers]]
+pn = "1897"
+seq = 1
+
+[[sponsors]]
+member_id = "dillon"
+palegis_name = "DILLON"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "fontana"
+palegis_name = "FONTANA"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "kane"
+palegis_name = "KANE"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "tartaglione"
+palegis_name = "TARTAGLIONE"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "saval"
+palegis_name = "SAVAL"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "schwank"
+palegis_name = "SCHWANK"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "miller_nick"
+palegis_name = "MILLER"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "costa"
+palegis_name = "COSTA"
+role = "co"
+seq = 7

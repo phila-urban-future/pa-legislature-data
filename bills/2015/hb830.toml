@@ -1,0 +1,65 @@
+bill_id = "hb830"
+chamber = "house"
+outcome = "died"
+palegis_id = "20150HB0830"
+prime_sponsor = "daley_h49"
+session_year = "2015"
+status = "Referred to LOCAL GOVERNMENT, March 24, 2015 [House]"
+title = "An Act amending the act of May 25, 1945 (P.L.1050, No.394), known as the Local Tax Collection Law, further providing for collection by legal representatives of deceased tax collectors."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2015/hb830"
+
+[[actions]]
+action = "Referred to"
+body = "LOCAL GOVERNMENT"
+chamber = "house"
+date = "2015-03-24"
+full_action = "Referred to LOCAL GOVERNMENT, March 24, 2015 [House]"
+pn = "0998"
+seq = 1
+
+[[printers_numbers]]
+pn = "0998"
+seq = 1
+
+[[sponsors]]
+member_id = "daley_h49"
+palegis_name = "P. DALEY"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "thomas"
+palegis_name = "THOMAS"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "schemel"
+palegis_name = "SCHEMEL"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "cohen"
+palegis_name = "COHEN"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "caltagirone"
+palegis_name = "CALTAGIRONE"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "mentzer"
+palegis_name = "MENTZER"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "murt"
+palegis_name = "MURT"
+role = "co"
+seq = 6

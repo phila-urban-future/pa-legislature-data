@@ -1,0 +1,29 @@
+bill_id = "hb2707"
+chamber = "house"
+outcome = "died"
+palegis_id = "20170HB2707"
+prime_sponsor = "farry_h142"
+session_year = "2017"
+status = "Referred to TRANSPORTATION, Oct. 12, 2018 [House]"
+title = "An Act amending Title 75 (Vehicles) of the Pennsylvania Consolidated Statutes, in miscellaneous provisions, further providing for the offenses of homicide by vehicle, aggravated assault by vehicle, homicide by vehicle while driving under influence and aggravated assault by vehicle while driving under the influence."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2017/hb2707"
+
+[[actions]]
+action = "Referred to"
+body = "TRANSPORTATION"
+chamber = "house"
+date = "2018-10-12"
+full_action = "Referred to TRANSPORTATION, Oct. 12, 2018 [House]"
+pn = "4224"
+seq = 1
+
+[[printers_numbers]]
+pn = "4224"
+seq = 1
+
+[[sponsors]]
+member_id = "farry_h142"
+palegis_name = "FARRY"
+role = "prime"
+seq = 0

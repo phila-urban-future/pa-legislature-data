@@ -1,0 +1,41 @@
+bill_id = "hb1913"
+chamber = "house"
+outcome = "died"
+palegis_id = "20170HB1913"
+prime_sponsor = "murt"
+session_year = "2017"
+status = "Referred to COMMERCE, Nov. 14, 2017 [House]"
+title = "An Act amending Titles 12 (Commerce and Trade) and 42 (Judiciary and Judicial Procedure) of the Pennsylvania Consolidated Statutes, providing for fair franchises; and, in limitation of time, further providing for one year limitation and for four year limitation."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2017/hb1913"
+
+[[actions]]
+action = "Referred to"
+body = "COMMERCE"
+chamber = "house"
+date = "2017-11-14"
+full_action = "Referred to COMMERCE, Nov. 14, 2017 [House]"
+pn = "2705"
+seq = 1
+
+[[printers_numbers]]
+pn = "2705"
+seq = 1
+
+[[sponsors]]
+member_id = "murt"
+palegis_name = "MURT"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "hennessey"
+palegis_name = "HENNESSEY"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "kinsey"
+palegis_name = "KINSEY"
+role = "co"
+seq = 2

@@ -1,0 +1,95 @@
+bill_id = "hb955"
+chamber = "house"
+outcome = "died"
+palegis_id = "20190HB0955"
+prime_sponsor = "fitzgerald"
+session_year = "2019"
+status = "Corrective Reprint, Printer's No. 3014, Dec. 10, 2019 [House]"
+title = "An Act providing for the rights and privileges of homeless persons."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2019/hb955"
+
+[[actions]]
+action = "Referred to"
+body = "URBAN AFFAIRS"
+chamber = "house"
+date = "2019-03-25"
+full_action = "Referred to URBAN AFFAIRS, March 25, 2019 [House]"
+pn = "1080"
+seq = 1
+
+[[actions]]
+action = "Corrective Reprint, Printer's No."
+chamber = "house"
+date = "2019-12-10"
+full_action = "Corrective Reprint, Printer's No. 3014, Dec. 10, 2019 [House]"
+pn = "3014"
+seq = 2
+
+[[printers_numbers]]
+pn = "3014"
+seq = 1
+
+[[printers_numbers]]
+pn = "1080"
+seq = 2
+
+[[sponsors]]
+member_id = "fitzgerald"
+palegis_name = "FITZGERALD"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "murt"
+palegis_name = "MURT"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "mcneill"
+palegis_name = "McNEILL"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "zabel"
+palegis_name = "ZABEL"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "kenyatta"
+palegis_name = "KENYATTA"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "caltagirone"
+palegis_name = "CALTAGIRONE"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "freeman"
+palegis_name = "FREEMAN"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "solomon"
+palegis_name = "SOLOMON"
+role = "co"
+seq = 7
+
+[[sponsors]]
+member_id = "hill_evans"
+palegis_name = "HILL-EVANS"
+role = "co"
+seq = 8
+
+[[sponsors]]
+member_id = "mcclinton"
+palegis_name = "McCLINTON"
+role = "co"
+seq = 9

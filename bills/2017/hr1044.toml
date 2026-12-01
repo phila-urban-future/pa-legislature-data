@@ -1,0 +1,51 @@
+bill_id = "hr1044"
+chamber = "house"
+outcome = "passed"
+palegis_id = "20170HR1044"
+prime_sponsor = "neilson"
+session_year = "2017"
+status = "(Remarks see House Journal Page 1139), Sept. 25, 2018 [House]"
+title = 'A Resolution designating the month of October 2018 as "Dyslexia Awareness Month" in Pennsylvania.'
+type = "House Resolution"
+url = "https://www.palegis.us/legislation/bills/2017/hr1044"
+
+[[actions]]
+action = "INTRODUCED AS NONCONTROVERSIAL RESOLUTION UNDER RULE 35"
+chamber = "house"
+date = "2018-09-11"
+full_action = "INTRODUCED AS NONCONTROVERSIAL RESOLUTION UNDER RULE 35, Sept. 11, 2018 [House]"
+pn = "3969"
+seq = 1
+
+[[actions]]
+action = "Adopted"
+chamber = "house"
+date = "2018-09-25"
+full_action = "Adopted, Sept. 25, 2018 (194-0) [House]"
+pn = "3969"
+seq = 2
+tally = "194-0"
+
+[[actions]]
+action = "(Remarks see House Journal Page"
+chamber = "house"
+date = "2018-09-25"
+full_action = "(Remarks see House Journal Page 1139), Sept. 25, 2018 [House]"
+pn = "3969"
+seq = 3
+
+[[printers_numbers]]
+pn = "3969"
+seq = 1
+
+[[sponsors]]
+member_id = "neilson"
+palegis_name = "NEILSON"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "hahn"
+palegis_name = "HAHN"
+role = "co"
+seq = 1

@@ -1,0 +1,89 @@
+bill_id = "sr106"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20190SR0106"
+prime_sponsor = "baker"
+session_year = "2019"
+status = "Referred to TRANSPORTATION, May 10, 2019 [Senate]"
+title = "A Resolution directing the Legislative Budget and Finance Committee to conduct a study and issue a report, by December 31, 2019, on the Pennsylvania Department of Transportation's highway maintenance funding."
+type = "Senate Resolution"
+url = "https://www.palegis.us/legislation/bills/2019/sr106"
+
+[[actions]]
+action = "Referred to"
+body = "TRANSPORTATION"
+chamber = "senate"
+date = "2019-05-10"
+full_action = "Referred to TRANSPORTATION, May 10, 2019 [Senate]"
+pn = "0772"
+seq = 1
+
+[[printers_numbers]]
+pn = "0772"
+seq = 1
+
+[[sponsors]]
+member_id = "baker"
+palegis_name = "BAKER"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "martin"
+palegis_name = "MARTIN"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "argall"
+palegis_name = "ARGALL"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "vogel"
+palegis_name = "VOGEL"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "folmer"
+palegis_name = "FOLMER"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "ward_kim"
+palegis_name = "K. WARD"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "mensch"
+palegis_name = "MENSCH"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "yudichak"
+palegis_name = "YUDICHAK"
+role = "co"
+seq = 7
+
+[[sponsors]]
+member_id = "ward_judy"
+palegis_name = "J. WARD"
+role = "co"
+seq = 8
+
+[[sponsors]]
+member_id = "browne"
+palegis_name = "BROWNE"
+role = "co"
+seq = 9
+
+[[sponsors]]
+member_id = "bartolotta"
+palegis_name = "BARTOLOTTA"
+role = "co"
+seq = 10

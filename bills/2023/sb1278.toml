@@ -1,0 +1,69 @@
+bill_id = "sb1278"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20230SB1278"
+prime_sponsor = "stefano"
+session_year = "2023"
+status = "Re-referred to APPROPRIATIONS, Oct. 7, 2024 [Senate]"
+title = "An Act amending Title 35 (Health and Safety) of the Pennsylvania Consolidated Statutes, repealing provisions relating to COVID-19 enforcement officer disability benefits; and providing for COVID-19 emergency responder and law enforcement officer death benefits."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2023/sb1278"
+
+[[actions]]
+action = "Referred to"
+body = "VETERANS AFFAIRS AND EMERGENCY PREPAREDNESS"
+chamber = "senate"
+date = "2024-06-30"
+full_action = "Referred to VETERANS AFFAIRS AND EMERGENCY PREPAREDNESS, June 30, 2024 [Senate]"
+pn = "1796"
+seq = 1
+
+[[actions]]
+action = "Reported as committed"
+body = "VETERANS AFFAIRS AND EMERGENCY PREPAREDNESS"
+chamber = "senate"
+date = "2024-09-17"
+full_action = "Reported as committed, Sept. 17, 2024 [Senate]"
+pn = "1796"
+seq = 2
+
+[[actions]]
+action = "First consideration"
+chamber = "senate"
+date = "2024-09-17"
+full_action = "First consideration, Sept. 17, 2024 [Senate]"
+pn = "1796"
+seq = 3
+
+[[actions]]
+action = "Second consideration"
+chamber = "senate"
+date = "2024-09-18"
+full_action = "Second consideration, Sept. 18, 2024 [Senate]"
+pn = "1796"
+seq = 4
+
+[[actions]]
+action = "Re-referred to"
+body = "APPROPRIATIONS"
+chamber = "senate"
+date = "2024-10-07"
+full_action = "Re-referred to APPROPRIATIONS, Oct. 7, 2024 [Senate]"
+pn = "1796"
+seq = 5
+
+[[printers_numbers]]
+pn = "1796"
+seq = 1
+
+[[sponsors]]
+member_id = "stefano"
+palegis_name = "STEFANO"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "langerholc"
+palegis_name = "LANGERHOLC"
+role = "co"
+seq = 1

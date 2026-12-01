@@ -1,0 +1,81 @@
+bill_id = "sb1019"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20230SB1019"
+prime_sponsor = "stefano"
+session_year = "2023"
+status = "Re-referred to APPROPRIATIONS, Feb. 5, 2024 [Senate]"
+title = 'An Act amending the act of July 9, 1987 (P.L.220, No.39), known as the Social Workers, Marriage and Family Therapists and Professional Counselors Act, further providing for definitions, for license required, for State Board of Social Workers, Marriage and Family Therapists and Professional Counselors, for powers and functions of board, for qualifications for license, for procedures for licensing, for reciprocity, for endorsement of out-of-State licenses and for reinstatement of license; providing for restrictions on use of title "Licensed Associate Marriage and Family Therapist" and for restrictions on the use of title "Licensed Associate Professional Counselor"; further providing for license renewal and records and fees and for unlawful practice; and providing for effect of associate licensure.'
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2023/sb1019"
+
+[[actions]]
+action = "Referred to"
+body = "CONSUMER PROTECTION AND PROFESSIONAL LICENSURE"
+chamber = "senate"
+date = "2023-12-11"
+full_action = "Referred to CONSUMER PROTECTION AND PROFESSIONAL LICENSURE, Dec. 11, 2023 [Senate]"
+pn = "1269"
+seq = 1
+
+[[actions]]
+action = "Reported as committed"
+body = "CONSUMER PROTECTION AND PROFESSIONAL LICENSURE"
+chamber = "senate"
+date = "2023-12-13"
+full_action = "Reported as committed, Dec. 13, 2023 [Senate]"
+pn = "1269"
+seq = 2
+
+[[actions]]
+action = "First consideration"
+chamber = "senate"
+date = "2023-12-13"
+full_action = "First consideration, Dec. 13, 2023 [Senate]"
+pn = "1269"
+seq = 3
+
+[[actions]]
+action = "Second consideration"
+chamber = "senate"
+date = "2024-02-05"
+full_action = "Second consideration, Feb. 5, 2024 [Senate]"
+pn = "1269"
+seq = 4
+
+[[actions]]
+action = "Re-referred to"
+body = "APPROPRIATIONS"
+chamber = "senate"
+date = "2024-02-05"
+full_action = "Re-referred to APPROPRIATIONS, Feb. 5, 2024 [Senate]"
+pn = "1269"
+seq = 5
+
+[[printers_numbers]]
+pn = "1269"
+seq = 1
+
+[[sponsors]]
+member_id = "stefano"
+palegis_name = "STEFANO"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "dillon"
+palegis_name = "DILLON"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "pennycuick"
+palegis_name = "PENNYCUICK"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "brown_rosemary"
+palegis_name = "BROWN"
+role = "co"
+seq = 3

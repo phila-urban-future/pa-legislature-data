@@ -1,0 +1,59 @@
+bill_id = "hr184"
+chamber = "house"
+outcome = "died"
+palegis_id = "20210HR0184"
+prime_sponsor = "puskaric"
+session_year = "2021"
+status = "Referred to STATE GOVERNMENT, March 16, 2022 [House]"
+title = "A Resolution urging all Commonwealth agencies to remove social media accounts from social networking platforms that censor content."
+type = "House Resolution"
+url = "https://www.palegis.us/legislation/bills/2021/hr184"
+
+[[actions]]
+action = "Referred to"
+body = "STATE GOVERNMENT"
+chamber = "house"
+date = "2022-03-16"
+full_action = "Referred to STATE GOVERNMENT, March 16, 2022 [House]"
+pn = "2840"
+seq = 1
+
+[[printers_numbers]]
+pn = "2840"
+seq = 1
+
+[[sponsors]]
+member_id = "puskaric"
+palegis_name = "PUSKARIC"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "millard"
+palegis_name = "MILLARD"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "rowe"
+palegis_name = "ROWE"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "keefer_h92"
+palegis_name = "KEEFER"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "hamm"
+palegis_name = "HAMM"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "zimmerman"
+palegis_name = "ZIMMERMAN"
+role = "co"
+seq = 5

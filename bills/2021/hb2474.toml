@@ -1,0 +1,41 @@
+bill_id = "hb2474"
+chamber = "house"
+outcome = "died"
+palegis_id = "20210HB2474"
+prime_sponsor = "cruz"
+session_year = "2021"
+status = "Referred to STATE GOVERNMENT, April 4, 2022 [House]"
+title = "An Act amending Title 65 (Public Officers) of the Pennsylvania Consolidated Statutes, providing for use of government property."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2021/hb2474"
+
+[[actions]]
+action = "Referred to"
+body = "STATE GOVERNMENT"
+chamber = "house"
+date = "2022-04-04"
+full_action = "Referred to STATE GOVERNMENT, April 4, 2022 [House]"
+pn = "2919"
+seq = 1
+
+[[printers_numbers]]
+pn = "2919"
+seq = 1
+
+[[sponsors]]
+member_id = "cruz"
+palegis_name = "CRUZ"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "neilson"
+palegis_name = "NEILSON"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "millard"
+palegis_name = "MILLARD"
+role = "co"
+seq = 2

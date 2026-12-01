@@ -1,0 +1,161 @@
+bill_id = "sb6"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20150SB0006"
+prime_sponsor = "smucker"
+session_year = "2015"
+status = "Referred to EDUCATION, June 30, 2015 [House]"
+title = "An Act amending the act of March 10, 1949 (P.L.30, No.14), known as the Public School Code of 1949, providing for the establishment of the Achievement School District and for its powers and duties."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2015/sb6"
+
+[[actions]]
+action = "Referred to"
+body = "EDUCATION"
+chamber = "senate"
+date = "2015-05-12"
+full_action = "Referred to EDUCATION, May 12, 2015 [Senate]"
+pn = "0893"
+seq = 1
+
+[[actions]]
+action = "Reported as amended"
+body = "EDUCATION"
+chamber = "senate"
+date = "2015-06-09"
+full_action = "Reported as amended, June 9, 2015 [Senate]"
+pn = "1026"
+seq = 2
+
+[[actions]]
+action = "First consideration"
+chamber = "senate"
+date = "2015-06-09"
+full_action = "First consideration, June 9, 2015 [Senate]"
+pn = "1026"
+seq = 3
+
+[[actions]]
+action = "Re-referred to"
+body = "APPROPRIATIONS"
+chamber = "senate"
+date = "2015-06-15"
+full_action = "Re-referred to APPROPRIATIONS, June 15, 2015 [Senate]"
+pn = "1026"
+seq = 4
+
+[[actions]]
+action = "Re-reported as amended"
+body = "APPROPRIATIONS"
+chamber = "senate"
+date = "2015-06-26"
+full_action = "Re-reported as amended, June 26, 2015 [Senate]"
+pn = "1124"
+seq = 5
+
+[[actions]]
+action = "Second consideration"
+chamber = "senate"
+date = "2015-06-26"
+full_action = "Second consideration, June 26, 2015 [Senate]"
+pn = "1124"
+seq = 6
+
+[[actions]]
+action = "Third consideration and final passage"
+chamber = "senate"
+date = "2015-06-28"
+full_action = "Third consideration and final passage, June 28, 2015 (27-22) [Senate]"
+pn = "1124"
+seq = 7
+tally = "27-22"
+
+[[actions]]
+action = "(Remarks see Senate Journal Page"
+chamber = "senate"
+date = "2015-06-28"
+full_action = "(Remarks see Senate Journal Page 772), June 28, 2015 [Senate]"
+pn = "1124"
+seq = 8
+
+[[actions]]
+action = "In the House"
+chamber = "house"
+full_action = "In the House [House]"
+pn = "1124"
+seq = 9
+
+[[actions]]
+action = "Referred to"
+body = "EDUCATION"
+chamber = "house"
+date = "2015-06-30"
+full_action = "Referred to EDUCATION, June 30, 2015 [House]"
+pn = "1124"
+seq = 10
+
+[[printers_numbers]]
+pn = "1124"
+seq = 1
+
+[[printers_numbers]]
+pn = "1026"
+seq = 2
+
+[[printers_numbers]]
+pn = "0893"
+seq = 3
+
+[[sponsors]]
+member_id = "smucker"
+palegis_name = "SMUCKER"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "scarnati"
+palegis_name = "SCARNATI"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "aument"
+palegis_name = "AUMENT"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "white_s41"
+palegis_name = "WHITE"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "folmer"
+palegis_name = "FOLMER"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "corman"
+palegis_name = "CORMAN"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "ward_kim"
+palegis_name = "WARD"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "mcgarrigle"
+palegis_name = "McGARRIGLE"
+role = "co"
+seq = 7
+
+[[sponsors]]
+member_id = "mensch"
+palegis_name = "MENSCH"
+role = "co"
+seq = 8

@@ -1,0 +1,47 @@
+bill_id = "sb1151"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20170SB1151"
+prime_sponsor = "brewster"
+session_year = "2017"
+status = "Referred to STATE GOVERNMENT, April 24, 2018 [Senate]"
+title = "An Act amending Title 65 (Public Officers) of the Pennsylvania Consolidated Statutes, in lobbying disclosure, further providing for registration, for prohibited activities and for penalties."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2017/sb1151"
+
+[[actions]]
+action = "Referred to"
+body = "STATE GOVERNMENT"
+chamber = "senate"
+date = "2018-04-24"
+full_action = "Referred to STATE GOVERNMENT, April 24, 2018 [Senate]"
+pn = "1701"
+seq = 1
+
+[[printers_numbers]]
+pn = "1701"
+seq = 1
+
+[[sponsors]]
+member_id = "brewster"
+palegis_name = "BREWSTER"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "fontana"
+palegis_name = "FONTANA"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "farnese"
+palegis_name = "FARNESE"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "costa"
+palegis_name = "COSTA"
+role = "co"
+seq = 3

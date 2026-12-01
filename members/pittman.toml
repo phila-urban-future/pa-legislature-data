@@ -1,7 +1,19 @@
 full_name = "Joe Pittman"
 member_id = "pittman"
 palegis_bio_id = "1870"
-palegis_names = ["Joe Pittman"]
+palegis_names = ["Joe Pittman", "PITTMAN"]
+
+[[terms]]
+chamber = "senate"
+district = "41"
+party = "R"
+session_year = "2019"
+
+[[terms]]
+chamber = "senate"
+district = "41"
+party = "R"
+session_year = "2021"
 
 [[terms]]
 chamber = "senate"

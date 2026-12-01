@@ -1,0 +1,97 @@
+bill_id = "sb1054"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20170SB1054"
+prime_sponsor = "brooks"
+session_year = "2017"
+status = "Re-referred to APPROPRIATIONS, May 23, 2018 [Senate]"
+title = "An Act providing for certification of buprenorphine office-based prescribers; limiting the use of buprenorphine; and imposing powers and duties on the Department of Drug and Alcohol Programs."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2017/sb1054"
+
+[[actions]]
+action = "Referred to"
+body = "HEALTH AND HUMAN SERVICES"
+chamber = "senate"
+date = "2018-02-16"
+full_action = "Referred to HEALTH AND HUMAN SERVICES, Feb. 16, 2018 [Senate]"
+pn = "1489"
+seq = 1
+
+[[actions]]
+action = "Reported as amended"
+body = "HEALTH AND HUMAN SERVICES"
+chamber = "senate"
+date = "2018-05-22"
+full_action = "Reported as amended, May 22, 2018 [Senate]"
+pn = "1773"
+seq = 2
+
+[[actions]]
+action = "First consideration"
+chamber = "senate"
+date = "2018-05-22"
+full_action = "First consideration, May 22, 2018 [Senate]"
+pn = "1773"
+seq = 3
+
+[[actions]]
+action = "Second consideration"
+chamber = "senate"
+date = "2018-05-23"
+full_action = "Second consideration, May 23, 2018 [Senate]"
+pn = "1773"
+seq = 4
+
+[[actions]]
+action = "Re-referred to"
+body = "APPROPRIATIONS"
+chamber = "senate"
+date = "2018-05-23"
+full_action = "Re-referred to APPROPRIATIONS, May 23, 2018 [Senate]"
+pn = "1773"
+seq = 5
+
+[[printers_numbers]]
+pn = "1773"
+seq = 1
+
+[[printers_numbers]]
+pn = "1489"
+seq = 2
+
+[[sponsors]]
+member_id = "brooks"
+palegis_name = "BROOKS"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "reschenthaler"
+palegis_name = "RESCHENTHALER"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "rafferty"
+palegis_name = "RAFFERTY"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "stefano"
+palegis_name = "STEFANO"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "ward_kim"
+palegis_name = "WARD"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "hutchinson"
+palegis_name = "HUTCHINSON"
+role = "co"
+seq = 5

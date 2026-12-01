@@ -1,0 +1,179 @@
+bill_id = "hb1335"
+chamber = "house"
+outcome = "died"
+palegis_id = "20190HB1335"
+prime_sponsor = "gabler"
+session_year = "2019"
+status = "Referred to TRANSPORTATION, May 24, 2019 [Senate]"
+title = 'An Act repealing in part the act of June 13, 1836 (P.L.551, No.169), entitled "An act relating to roads, highways and bridges."'
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2019/hb1335"
+
+[[actions]]
+action = "Referred to"
+body = "TRANSPORTATION"
+chamber = "house"
+date = "2019-04-26"
+full_action = "Referred to TRANSPORTATION, April 26, 2019 [House]"
+pn = "1571"
+seq = 1
+
+[[actions]]
+action = "Reported as committed"
+body = "TRANSPORTATION"
+chamber = "house"
+date = "2019-05-07"
+full_action = "Reported as committed, May 7, 2019 [House]"
+pn = "1571"
+seq = 2
+
+[[actions]]
+action = "First consideration"
+chamber = "house"
+date = "2019-05-07"
+full_action = "First consideration, May 7, 2019 [House]"
+pn = "1571"
+seq = 3
+
+[[actions]]
+action = "Laid on the table"
+chamber = "house"
+date = "2019-05-07"
+full_action = "Laid on the table, May 7, 2019 [House]"
+pn = "1571"
+seq = 4
+
+[[actions]]
+action = "Removed from table"
+chamber = "house"
+date = "2019-05-08"
+full_action = "Removed from table, May 8, 2019 [House]"
+pn = "1571"
+seq = 5
+
+[[actions]]
+action = "Second consideration"
+chamber = "house"
+date = "2019-05-13"
+full_action = "Second consideration, May 13, 2019 [House]"
+pn = "1571"
+seq = 6
+
+[[actions]]
+action = "Re-committed to"
+body = "APPROPRIATIONS"
+chamber = "house"
+date = "2019-05-13"
+full_action = "Re-committed to APPROPRIATIONS, May 13, 2019 [House]"
+pn = "1571"
+seq = 7
+
+[[actions]]
+action = "Re-reported as committed"
+body = "APPROPRIATIONS"
+chamber = "house"
+date = "2019-05-14"
+full_action = "Re-reported as committed, May 14, 2019 [House]"
+pn = "1571"
+seq = 8
+
+[[actions]]
+action = "Third consideration and final passage"
+chamber = "house"
+date = "2019-05-14"
+full_action = "Third consideration and final passage, May 14, 2019 (195-0) [House]"
+pn = "1571"
+seq = 9
+tally = "195-0"
+
+[[actions]]
+action = "In the Senate"
+chamber = "senate"
+full_action = "In the Senate [Senate]"
+pn = "1571"
+seq = 10
+
+[[actions]]
+action = "Referred to"
+body = "TRANSPORTATION"
+chamber = "senate"
+date = "2019-05-24"
+full_action = "Referred to TRANSPORTATION, May 24, 2019 [Senate]"
+pn = "1571"
+seq = 11
+
+[[printers_numbers]]
+pn = "1571"
+seq = 1
+
+[[sponsors]]
+member_id = "gabler"
+palegis_name = "GABLER"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "culver_schlegel"
+palegis_name = "SCHLEGEL CULVER"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "grove"
+palegis_name = "GROVE"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "jozwiak"
+palegis_name = "JOZWIAK"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "millard"
+palegis_name = "MILLARD"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "neilson"
+palegis_name = "NEILSON"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "oberlander"
+palegis_name = "OBERLANDER"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "ryan"
+palegis_name = "RYAN"
+role = "co"
+seq = 7
+
+[[sponsors]]
+member_id = "schmitt"
+palegis_name = "SCHMITT"
+role = "co"
+seq = 8
+
+[[sponsors]]
+member_id = "zimmerman"
+palegis_name = "ZIMMERMAN"
+role = "co"
+seq = 9
+
+[[sponsors]]
+member_id = "kortz"
+palegis_name = "KORTZ"
+role = "co"
+seq = 10
+
+[[sponsors]]
+member_id = "webster"
+palegis_name = "WEBSTER"
+role = "co"
+seq = 11

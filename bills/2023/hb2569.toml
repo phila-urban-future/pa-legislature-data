@@ -1,0 +1,71 @@
+bill_id = "hb2569"
+chamber = "house"
+outcome = "died"
+palegis_id = "20230HB2569"
+prime_sponsor = "o_mara"
+session_year = "2023"
+status = "Referred to LOCAL GOVERNMENT, Sept. 19, 2024 [House]"
+title = "An Act amending the act of March 1, 1974 (P.L.90, No.24), known as the Pennsylvania Pesticide Control Act of 1973, further providing for delegation of duties and exclusion of local laws and regulations."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2023/hb2569"
+
+[[actions]]
+action = "Referred to"
+body = "LOCAL GOVERNMENT"
+chamber = "house"
+date = "2024-09-19"
+full_action = "Referred to LOCAL GOVERNMENT, Sept. 19, 2024 [House]"
+pn = "3620"
+seq = 1
+
+[[printers_numbers]]
+pn = "3620"
+seq = 1
+
+[[sponsors]]
+member_id = "o_mara"
+palegis_name = "O'MARA"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "sanchez"
+palegis_name = "SANCHEZ"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "borowski"
+palegis_name = "BOROWSKI"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "guenst"
+palegis_name = "GUENST"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "hill_evans"
+palegis_name = "HILL-EVANS"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "giral"
+palegis_name = "GIRAL"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "daley"
+palegis_name = "DALEY"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "green"
+palegis_name = "GREEN"
+role = "co"
+seq = 7

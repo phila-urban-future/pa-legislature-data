@@ -1,0 +1,116 @@
+bill_id = "hb2344"
+chamber = "house"
+outcome = "died"
+palegis_id = "20210HB2344"
+prime_sponsor = "stephens"
+session_year = "2021"
+status = "Laid on the table, July 6, 2022 [House]"
+title = "An Act amending Titles 18 (Crimes and Offenses) and 61 (Prisons and Parole) of the Pennsylvania Consolidated Statutes, in wiretapping and electronic surveillance, further providing for definitions; and, in Pennsylvania Board of Probation and Parole, providing for exception to prohibition of interception and disclosure of communications."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2021/hb2344"
+
+[[actions]]
+action = "Referred to"
+body = "JUDICIARY"
+chamber = "house"
+date = "2022-02-11"
+full_action = "Referred to JUDICIARY, Feb. 11, 2022 [House]"
+pn = "2741"
+seq = 1
+
+[[actions]]
+action = "Reported as amended"
+body = "JUDICIARY"
+chamber = "house"
+date = "2022-05-24"
+full_action = "Reported as amended, May 24, 2022 [House]"
+pn = "3149"
+seq = 2
+
+[[actions]]
+action = "First consideration"
+chamber = "house"
+date = "2022-05-24"
+full_action = "First consideration, May 24, 2022 [House]"
+pn = "3149"
+seq = 3
+
+[[actions]]
+action = "Laid on the table"
+chamber = "house"
+date = "2022-05-24"
+full_action = "Laid on the table, May 24, 2022 [House]"
+pn = "3149"
+seq = 4
+
+[[actions]]
+action = "Removed from table"
+chamber = "house"
+date = "2022-07-06"
+full_action = "Removed from table, July 6, 2022 [House]"
+pn = "3149"
+seq = 5
+
+[[actions]]
+action = "Laid on the table"
+chamber = "house"
+date = "2022-07-06"
+full_action = "Laid on the table, July 6, 2022 [House]"
+pn = "3149"
+seq = 6
+
+[[printers_numbers]]
+pn = "3149"
+seq = 1
+
+[[printers_numbers]]
+pn = "2741"
+seq = 2
+
+[[sponsors]]
+member_id = "stephens"
+palegis_name = "STEPHENS"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "bonner_h8"
+palegis_name = "BONNER"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "deluca"
+palegis_name = "DeLUCA"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "zimmerman"
+palegis_name = "ZIMMERMAN"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "owlett"
+palegis_name = "OWLETT"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "moul"
+palegis_name = "MOUL"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "heffley"
+palegis_name = "HEFFLEY"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "gillen"
+palegis_name = "GILLEN"
+role = "co"
+seq = 7

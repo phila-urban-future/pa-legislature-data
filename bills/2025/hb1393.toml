@@ -1,0 +1,44 @@
+bill_id = "hb1393"
+chamber = "house"
+cosponsorship_memo_title = "PA Family and Medical Leave Tax Credit (Prior HB2000)"
+cosponsorship_memo_url = "https://www.palegis.us/house/co-sponsorship/memo?memoID=44512&document=HB1393"
+outcome = "pending"
+palegis_id = "20250HB1393"
+prime_sponsor = "marcell"
+session_year = "2025"
+status = "Referred to FINANCE"
+title = "An Act amending the act of March 4, 1971 (P.L.6, No.2), known as the Tax Reform Code of 1971, in tax credit and tax benefit administration, further providing for definitions; providing for paid family and medical leave tax credit; and establishing the Family and Medical Leave Tax Credit Program."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2025/hb1393"
+
+[[actions]]
+action = "Referred to"
+body = "FINANCE"
+chamber = "house"
+date = "2025-05-05"
+full_action = "Referred to FINANCE, May 5, 2025"
+pn = "1588"
+seq = 1
+
+[[printers_numbers]]
+pdf_url = "https://www.palegis.us/legislation/bills/text/PDF/2025/0/HB1393/PN1588"
+pn = "1588"
+seq = 1
+
+[[sponsors]]
+member_id = "marcell"
+palegis_name = "MARCELL"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "mackenzie"
+palegis_name = "M. MACKENZIE"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "gaydos"
+palegis_name = "GAYDOS"
+role = "co"
+seq = 2

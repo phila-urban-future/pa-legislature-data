@@ -1,0 +1,17 @@
+actions = []
+bill_id = "hb2350"
+chamber = "house"
+outcome = "died"
+palegis_id = "20170HB2350"
+prime_sponsor = "schlossberg"
+printers_numbers = []
+session_year = "2017"
+title = 'An Act designating the "shelter pet" as the official pet of the Commonwealth of Pennsylvania.'
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2017/hb2350"
+
+[[sponsors]]
+member_id = "schlossberg"
+palegis_name = "SCHLOSSBERG"
+role = "prime"
+seq = 0

@@ -1,0 +1,236 @@
+bill_id = "hb234"
+chamber = "house"
+outcome = "died"
+palegis_id = "20170HB0234"
+prime_sponsor = "costa_h21"
+session_year = "2017"
+status = "Laid on the table (Pursuant to Senate Rule 9), Sept. 20, 2017 [Senate]"
+title = "An Act amending Title 42 (Judiciary and Judicial Procedure) of the Pennsylvania Consolidated Statutes, in sentencing, further providing for collection of restitution, reparation, fees, costs, fines and penalties."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2017/hb234"
+
+[[actions]]
+action = "Referred to"
+body = "JUDICIARY"
+chamber = "house"
+date = "2017-01-31"
+full_action = "Referred to JUDICIARY, Jan. 31, 2017 [House]"
+pn = "0200"
+seq = 1
+
+[[actions]]
+action = "Reported as committed"
+body = "JUDICIARY"
+chamber = "house"
+date = "2017-02-07"
+full_action = "Reported as committed, Feb. 7, 2017 [House]"
+pn = "0200"
+seq = 2
+
+[[actions]]
+action = "First consideration"
+chamber = "house"
+date = "2017-02-07"
+full_action = "First consideration, Feb. 7, 2017 [House]"
+pn = "0200"
+seq = 3
+
+[[actions]]
+action = "Laid on the table"
+chamber = "house"
+date = "2017-02-07"
+full_action = "Laid on the table, Feb. 7, 2017 [House]"
+pn = "0200"
+seq = 4
+
+[[actions]]
+action = "Removed from table"
+chamber = "house"
+date = "2017-02-08"
+full_action = "Removed from table, Feb. 8, 2017 [House]"
+pn = "0200"
+seq = 5
+
+[[actions]]
+action = "Second consideration"
+chamber = "house"
+date = "2017-03-13"
+full_action = "Second consideration, March 13, 2017 [House]"
+pn = "0200"
+seq = 6
+
+[[actions]]
+action = "Re-committed to"
+body = "APPROPRIATIONS"
+chamber = "house"
+date = "2017-03-13"
+full_action = "Re-committed to APPROPRIATIONS, March 13, 2017 [House]"
+pn = "0200"
+seq = 7
+
+[[actions]]
+action = "Re-reported as committed"
+body = "APPROPRIATIONS"
+chamber = "house"
+date = "2017-03-20"
+full_action = "Re-reported as committed, March 20, 2017 [House]"
+pn = "0200"
+seq = 8
+
+[[actions]]
+action = "Third consideration and final passage"
+chamber = "house"
+date = "2017-03-20"
+full_action = "Third consideration and final passage, March 20, 2017 (192-4) [House]"
+pn = "0200"
+seq = 9
+tally = "192-4"
+
+[[actions]]
+action = "In the Senate"
+chamber = "senate"
+full_action = "In the Senate [Senate]"
+pn = "0200"
+seq = 10
+
+[[actions]]
+action = "Referred to"
+body = "JUDICIARY"
+chamber = "senate"
+date = "2017-03-24"
+full_action = "Referred to JUDICIARY, March 24, 2017 [Senate]"
+pn = "0200"
+seq = 11
+
+[[actions]]
+action = "Reported as committed"
+body = "JUDICIARY"
+chamber = "senate"
+date = "2017-06-30"
+full_action = "Reported as committed, June 30, 2017 [Senate]"
+pn = "0200"
+seq = 12
+
+[[actions]]
+action = "First consideration"
+chamber = "senate"
+date = "2017-06-30"
+full_action = "First consideration, June 30, 2017 [Senate]"
+pn = "0200"
+seq = 13
+
+[[actions]]
+action = "Second consideration"
+chamber = "senate"
+date = "2017-07-08"
+full_action = "Second consideration, July 8, 2017 [Senate]"
+pn = "0200"
+seq = 14
+
+[[actions]]
+action = "Re-referred to"
+body = "APPROPRIATIONS"
+chamber = "senate"
+date = "2017-07-08"
+full_action = "Re-referred to APPROPRIATIONS, July 8, 2017 [Senate]"
+pn = "0200"
+seq = 15
+
+[[actions]]
+action = "Re-reported as committed"
+body = "APPROPRIATIONS"
+chamber = "senate"
+date = "2017-07-08"
+full_action = "Re-reported as committed, July 8, 2017 [Senate]"
+pn = "0200"
+seq = 16
+
+[[actions]]
+action = "Laid on the table (Pursuant to Senate Rule 9)"
+chamber = "senate"
+date = "2017-09-20"
+full_action = "Laid on the table (Pursuant to Senate Rule 9), Sept. 20, 2017 [Senate]"
+pn = "0200"
+seq = 17
+
+[[printers_numbers]]
+pn = "0200"
+seq = 1
+
+[[sponsors]]
+member_id = "costa_h21"
+palegis_name = "D. COSTA"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "murt"
+palegis_name = "MURT"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "readshaw"
+palegis_name = "READSHAW"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "toepel"
+palegis_name = "TOEPEL"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "baker_h68"
+palegis_name = "BAKER"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "millard"
+palegis_name = "MILLARD"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "mcneill"
+palegis_name = "McNEILL"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "deluca"
+palegis_name = "DeLUCA"
+role = "co"
+seq = 7
+
+[[sponsors]]
+member_id = "kortz"
+palegis_name = "KORTZ"
+role = "co"
+seq = 8
+
+[[sponsors]]
+member_id = "deasy"
+palegis_name = "DEASY"
+role = "co"
+seq = 9
+
+[[sponsors]]
+member_id = "benninghoff"
+palegis_name = "BENNINGHOFF"
+role = "co"
+seq = 10
+
+[[sponsors]]
+member_id = "jozwiak"
+palegis_name = "JOZWIAK"
+role = "co"
+seq = 11
+
+[[sponsors]]
+member_id = "barbin"
+palegis_name = "BARBIN"
+role = "co"
+seq = 12

@@ -1,0 +1,63 @@
+bill_id = "hr1"
+chamber = "house"
+outcome = "passed"
+palegis_id = "20230HR0001"
+prime_sponsor = "rozzi"
+session_year = "2023"
+status = "(Remarks see House Journal Page 40-44), March 1, 2023 [House]"
+title = "A Resolution adopting permanent rules for the House of Representatives."
+type = "House Resolution"
+url = "https://www.palegis.us/legislation/bills/2023/hr1"
+
+[[actions]]
+action = "Introduced"
+chamber = "house"
+date = "2023-03-01"
+full_action = "Introduced, March 1, 2023 [House]"
+pn = "0002"
+seq = 1
+
+[[actions]]
+action = "Adopted"
+chamber = "house"
+date = "2023-03-01"
+full_action = "Adopted, March 1, 2023 (102-100) [House]"
+pn = "0002"
+seq = 2
+tally = "102-100"
+
+[[actions]]
+action = "(Remarks see House Journal Page"
+chamber = "house"
+date = "2023-03-01"
+full_action = "(Remarks see House Journal Page 40-44), March 1, 2023 [House]"
+pn = "0002"
+seq = 3
+
+[[printers_numbers]]
+pn = "0002"
+seq = 1
+
+[[sponsors]]
+member_id = "rozzi"
+palegis_name = "ROZZI"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "briggs"
+palegis_name = "BRIGGS"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "cephas"
+palegis_name = "CEPHAS"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "schweyer"
+palegis_name = "SCHWEYER"
+role = "co"
+seq = 3

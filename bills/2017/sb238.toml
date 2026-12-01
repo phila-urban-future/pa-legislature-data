@@ -1,0 +1,35 @@
+bill_id = "sb238"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20170SB0238"
+prime_sponsor = "leach"
+session_year = "2017"
+status = "Referred to JUDICIARY, Jan. 26, 2017 [Senate]"
+title = "An Act amending Title 20 (Decedents, Estates and Fiduciaries) of the Pennsylvania Consolidated Statutes, providing for procedures regarding the request and dispensation of lethal medication to patients seeking to die in a dignified and humane manner, for duties of attending physicians, for duties of consulting physicians and for insurance or annuity policies; imposing duties on the Department of Health; providing for immunities and for attorney fees; and imposing penalties."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2017/sb238"
+
+[[actions]]
+action = "Referred to"
+body = "JUDICIARY"
+chamber = "senate"
+date = "2017-01-26"
+full_action = "Referred to JUDICIARY, Jan. 26, 2017 [Senate]"
+pn = "0220"
+seq = 1
+
+[[printers_numbers]]
+pn = "0220"
+seq = 1
+
+[[sponsors]]
+member_id = "leach"
+palegis_name = "LEACH"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "boscola"
+palegis_name = "BOSCOLA"
+role = "co"
+seq = 1

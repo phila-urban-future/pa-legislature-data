@@ -1,0 +1,53 @@
+bill_id = "hb1056"
+chamber = "house"
+outcome = "died"
+palegis_id = "20190HB1056"
+prime_sponsor = "briggs"
+session_year = "2019"
+status = "Referred to HEALTH, April 5, 2019 [House]"
+title = "An Act amending the act of June 23, 1931 (P.L.899, No.299), known as the Public Bathing Law, further providing for powers and authority of department."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2019/hb1056"
+
+[[actions]]
+action = "Referred to"
+body = "HEALTH"
+chamber = "house"
+date = "2019-04-05"
+full_action = "Referred to HEALTH, April 5, 2019 [House]"
+pn = "1218"
+seq = 1
+
+[[printers_numbers]]
+pn = "1218"
+seq = 1
+
+[[sponsors]]
+member_id = "briggs"
+palegis_name = "BRIGGS"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "otten"
+palegis_name = "OTTEN"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "caltagirone"
+palegis_name = "CALTAGIRONE"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "hill_evans"
+palegis_name = "HILL-EVANS"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "murt"
+palegis_name = "MURT"
+role = "co"
+seq = 4

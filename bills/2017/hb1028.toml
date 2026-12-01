@@ -1,0 +1,65 @@
+bill_id = "hb1028"
+chamber = "house"
+outcome = "died"
+palegis_id = "20170HB1028"
+prime_sponsor = "moul"
+session_year = "2017"
+status = "Referred to CHILDREN AND YOUTH, March 30, 2017 [House]"
+title = "An Act amending the act of June 13, 1967 (P.L.31, No.21), known as the Human Services Code, providing for family conferencing."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2017/hb1028"
+
+[[actions]]
+action = "Referred to"
+body = "CHILDREN AND YOUTH"
+chamber = "house"
+date = "2017-03-30"
+full_action = "Referred to CHILDREN AND YOUTH, March 30, 2017 [House]"
+pn = "1187"
+seq = 1
+
+[[printers_numbers]]
+pn = "1187"
+seq = 1
+
+[[sponsors]]
+member_id = "moul"
+palegis_name = "MOUL"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "neilson"
+palegis_name = "NEILSON"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "bullock"
+palegis_name = "BULLOCK"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "pickett"
+palegis_name = "PICKETT"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "watson"
+palegis_name = "WATSON"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "harris_h82"
+palegis_name = "A. HARRIS"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "zimmerman"
+palegis_name = "ZIMMERMAN"
+role = "co"
+seq = 6

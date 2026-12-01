@@ -1,0 +1,97 @@
+bill_id = "sb641"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20230SB0641"
+prime_sponsor = "kane"
+session_year = "2023"
+status = "(Remarks see Senate Journal Page 419), June 5, 2024 [Senate]"
+title = "An Act providing for individuals to voluntarily register for the Pennsylvania Do-Not-Sell List maintained by the Pennsylvania State Police, for firearms not to be in the possession of a registrant and for advertising by the Department of Health; and imposing penalties."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2023/sb641"
+
+[[actions]]
+action = "Referred to"
+body = "JUDICIARY"
+chamber = "senate"
+date = "2023-05-01"
+full_action = "Referred to JUDICIARY, May 1, 2023 [Senate]"
+pn = "0680"
+seq = 1
+
+[[actions]]
+action = "(Remarks see Senate Journal Page"
+chamber = "senate"
+date = "2024-06-05"
+full_action = "(Remarks see Senate Journal Page 419), June 5, 2024 [Senate]"
+pn = "0680"
+seq = 2
+
+[[printers_numbers]]
+pn = "0680"
+seq = 1
+
+[[sponsors]]
+member_id = "kane"
+palegis_name = "KANE"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "santarsiero"
+palegis_name = "SANTARSIERO"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "dillon"
+palegis_name = "DILLON"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "cappelletti"
+palegis_name = "CAPPELLETTI"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "kearney"
+palegis_name = "KEARNEY"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "williams_lindsey"
+palegis_name = "L. WILLIAMS"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "haywood"
+palegis_name = "HAYWOOD"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "tartaglione"
+palegis_name = "TARTAGLIONE"
+role = "co"
+seq = 7
+
+[[sponsors]]
+member_id = "saval"
+palegis_name = "SAVAL"
+role = "co"
+seq = 8
+
+[[sponsors]]
+member_id = "costa"
+palegis_name = "COSTA"
+role = "co"
+seq = 9
+
+[[sponsors]]
+member_id = "collett"
+palegis_name = "COLLETT"
+role = "co"
+seq = 10

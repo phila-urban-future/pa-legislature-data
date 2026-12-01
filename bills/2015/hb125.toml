@@ -1,0 +1,47 @@
+bill_id = "hb125"
+chamber = "house"
+outcome = "died"
+palegis_id = "20150HB0125"
+prime_sponsor = "delozier"
+session_year = "2015"
+status = "Referred to STATE GOVERNMENT, Jan. 21, 2015 [House]"
+title = "An Act amending Title 62 (Procurement) of the Pennsylvania Consolidated Statutes, in contracts for public works, providing for specifications for contracts."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2015/hb125"
+
+[[actions]]
+action = "Referred to"
+body = "STATE GOVERNMENT"
+chamber = "house"
+date = "2015-01-21"
+full_action = "Referred to STATE GOVERNMENT, Jan. 21, 2015 [House]"
+pn = "0110"
+seq = 1
+
+[[printers_numbers]]
+pn = "0110"
+seq = 1
+
+[[sponsors]]
+member_id = "delozier"
+palegis_name = "DELOZIER"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "keller_h86"
+palegis_name = "M. K. KELLER"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "saylor"
+palegis_name = "SAYLOR"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "truitt"
+palegis_name = "TRUITT"
+role = "co"
+seq = 3

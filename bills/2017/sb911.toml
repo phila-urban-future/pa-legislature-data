@@ -1,0 +1,71 @@
+bill_id = "sb911"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20170SB0911"
+prime_sponsor = "haywood"
+session_year = "2017"
+status = "Referred to JUDICIARY, Sept. 29, 2017 [Senate]"
+title = "An Act amending the act of November 24, 1998 (P.L.882, No.111), known as the Crime Victims Act, in preliminary provisions, further providing for definitions."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2017/sb911"
+
+[[actions]]
+action = "Referred to"
+body = "JUDICIARY"
+chamber = "senate"
+date = "2017-09-29"
+full_action = "Referred to JUDICIARY, Sept. 29, 2017 [Senate]"
+pn = "1216"
+seq = 1
+
+[[printers_numbers]]
+pn = "1216"
+seq = 1
+
+[[sponsors]]
+member_id = "haywood"
+palegis_name = "HAYWOOD"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "leach"
+palegis_name = "LEACH"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "williams_anthony"
+palegis_name = "WILLIAMS"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "costa"
+palegis_name = "COSTA"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "schwank"
+palegis_name = "SCHWANK"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "browne"
+palegis_name = "BROWNE"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "hughes"
+palegis_name = "HUGHES"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "tartaglione"
+palegis_name = "TARTAGLIONE"
+role = "co"
+seq = 7

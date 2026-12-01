@@ -1,0 +1,47 @@
+bill_id = "hr525"
+chamber = "house"
+outcome = "passed"
+palegis_id = "20190HR0525"
+prime_sponsor = "rapp"
+session_year = "2019"
+status = "Adopted, Sept. 25, 2019 (198-0) [House]"
+title = 'A Resolution designating September 24, 2019, as the day to commemorate "United States National Health IT Week-September 23, 2019, to September 27, 2019" in Pennsylvania.'
+type = "House Resolution"
+url = "https://www.palegis.us/legislation/bills/2019/hr525"
+
+[[actions]]
+action = "Referred to"
+body = "HEALTH"
+chamber = "house"
+date = "2019-09-23"
+full_action = "Referred to HEALTH, Sept. 23, 2019 [House]"
+pn = "2549"
+seq = 1
+
+[[actions]]
+action = "Reported as committed"
+body = "HEALTH"
+chamber = "house"
+date = "2019-09-23"
+full_action = "Reported as committed, Sept. 23, 2019 [House]"
+pn = "2549"
+seq = 2
+
+[[actions]]
+action = "Adopted"
+chamber = "house"
+date = "2019-09-25"
+full_action = "Adopted, Sept. 25, 2019 (198-0) [House]"
+pn = "2549"
+seq = 3
+tally = "198-0"
+
+[[printers_numbers]]
+pn = "2549"
+seq = 1
+
+[[sponsors]]
+member_id = "rapp"
+palegis_name = "RAPP"
+role = "prime"
+seq = 0

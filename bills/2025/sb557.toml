@@ -1,0 +1,44 @@
+bill_id = "sb557"
+chamber = "senate"
+cosponsorship_memo_title = "Anti Court Deference"
+cosponsorship_memo_url = "https://www.palegis.us/senate/co-sponsorship/memo?memoID=44646&document=SB557"
+outcome = "pending"
+palegis_id = "20250SB0557"
+prime_sponsor = "dush"
+session_year = "2025"
+status = "Referred to STATE GOVERNMENT"
+title = "An Act amending Title 1 (General Provisions) of the Pennsylvania Consolidated Statutes, in rules of construction, further providing for legislative intent controls."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2025/sb557"
+
+[[actions]]
+action = "Referred to"
+body = "STATE GOVERNMENT"
+chamber = "senate"
+date = "2025-04-09"
+full_action = "Referred to STATE GOVERNMENT, April 9, 2025"
+pn = "0584"
+seq = 1
+
+[[printers_numbers]]
+pdf_url = "https://www.palegis.us/legislation/bills/text/PDF/2025/0/SB0557/PN0584"
+pn = "0584"
+seq = 1
+
+[[sponsors]]
+member_id = "dush"
+palegis_name = "DUSH"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "coleman"
+palegis_name = "COLEMAN"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "phillips_hill"
+palegis_name = "PHILLIPS-HILL"
+role = "co"
+seq = 2

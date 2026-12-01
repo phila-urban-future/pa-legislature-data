@@ -1,0 +1,102 @@
+bill_id = "sb1074"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20190SB1074"
+prime_sponsor = "brewster"
+session_year = "2019"
+status = "Laid on the table (Pursuant to Senate Rule 9), July 13, 2020 [Senate]"
+title = "An Act amending Title 30 (Fish) of the Pennsylvania Consolidated Statutes, in fishing licenses, further providing for form and expiration of licenses."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2019/sb1074"
+
+[[actions]]
+action = "Referred to"
+body = "GAME AND FISHERIES"
+chamber = "senate"
+date = "2020-03-05"
+full_action = "Referred to GAME AND FISHERIES, March 5, 2020 [Senate]"
+pn = "1559"
+seq = 1
+
+[[actions]]
+action = "Reported as committed"
+body = "GAME AND FISHERIES"
+chamber = "senate"
+date = "2020-05-27"
+full_action = "Reported as committed, May 27, 2020 [Senate]"
+pn = "1559"
+seq = 2
+
+[[actions]]
+action = "First consideration"
+chamber = "senate"
+date = "2020-05-27"
+full_action = "First consideration, May 27, 2020 [Senate]"
+pn = "1559"
+seq = 3
+
+[[actions]]
+action = "Laid on the table (Pursuant to Senate Rule 9)"
+chamber = "senate"
+date = "2020-07-13"
+full_action = "Laid on the table (Pursuant to Senate Rule 9), July 13, 2020 [Senate]"
+pn = "1559"
+seq = 4
+
+[[printers_numbers]]
+pn = "1559"
+seq = 1
+
+[[sponsors]]
+member_id = "brewster"
+palegis_name = "BREWSTER"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "laughlin"
+palegis_name = "LAUGHLIN"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "costa"
+palegis_name = "COSTA"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "stefano"
+palegis_name = "STEFANO"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "baker"
+palegis_name = "BAKER"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "schwank"
+palegis_name = "SCHWANK"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "yudichak"
+palegis_name = "YUDICHAK"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "scavello"
+palegis_name = "SCAVELLO"
+role = "co"
+seq = 7
+
+[[sponsors]]
+member_id = "boscola"
+palegis_name = "BOSCOLA"
+role = "co"
+seq = 8

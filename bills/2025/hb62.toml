@@ -1,0 +1,50 @@
+bill_id = "hb62"
+chamber = "house"
+cosponsorship_memo_title = "Social Media Censorship"
+cosponsorship_memo_url = "https://www.palegis.us/house/co-sponsorship/memo?memoID=44157&document=HB62"
+outcome = "pending"
+palegis_id = "20250HB0062"
+prime_sponsor = "brown_marla"
+session_year = "2025"
+status = "Referred to COMMUNICATIONS AND TECHNOLOGY"
+title = "An Act providing for social media platforms and for limiting censorship."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2025/hb62"
+
+[[actions]]
+action = "Referred to"
+body = "COMMUNICATIONS AND TECHNOLOGY"
+chamber = "house"
+date = "2025-01-14"
+full_action = "Referred to COMMUNICATIONS AND TECHNOLOGY, Jan. 14, 2025"
+pn = "0051"
+seq = 1
+
+[[printers_numbers]]
+pdf_url = "https://www.palegis.us/legislation/bills/text/PDF/2025/0/HB0062/PN0051"
+pn = "0051"
+seq = 1
+
+[[sponsors]]
+member_id = "brown_marla"
+palegis_name = "M. BROWN"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "kauffman"
+palegis_name = "KAUFFMAN"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "banta"
+palegis_name = "BANTA"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "kuzma"
+palegis_name = "KUZMA"
+role = "co"
+seq = 3

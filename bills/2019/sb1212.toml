@@ -1,0 +1,71 @@
+bill_id = "sb1212"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20190SB1212"
+prime_sponsor = "pittman"
+session_year = "2019"
+status = "Referred to BANKING AND INSURANCE, June 23, 2020 [Senate]"
+title = "An Act amending Title 75 (Vehicles) of the Pennsylvania Consolidated Statutes, in financial responsibility, further providing for request for lower limits of coverage, for coverages in excess of required amounts, for stacking of uninsured and underinsured benefits and option to waive, for notice of available benefits and limits and for availability of uninsured, underinsured, bodily injury liability and property damage coverages and mandatory deductibles."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2019/sb1212"
+
+[[actions]]
+action = "Referred to"
+body = "BANKING AND INSURANCE"
+chamber = "senate"
+date = "2020-06-23"
+full_action = "Referred to BANKING AND INSURANCE, June 23, 2020 [Senate]"
+pn = "1812"
+seq = 1
+
+[[printers_numbers]]
+pn = "1812"
+seq = 1
+
+[[sponsors]]
+member_id = "pittman"
+palegis_name = "PITTMAN"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "scavello"
+palegis_name = "SCAVELLO"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "mastriano"
+palegis_name = "MASTRIANO"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "martin"
+palegis_name = "MARTIN"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "mensch"
+palegis_name = "MENSCH"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "baker"
+palegis_name = "BAKER"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "disanto"
+palegis_name = "DiSANTO"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "arnold"
+palegis_name = "ARNOLD"
+role = "co"
+seq = 7

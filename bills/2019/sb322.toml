@@ -1,0 +1,59 @@
+bill_id = "sb322"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20190SB0322"
+prime_sponsor = "martin"
+session_year = "2019"
+status = "Referred to HEALTH AND HUMAN SERVICES, Feb. 22, 2019 [Senate]"
+title = "An Act amending the act of June 13, 1967 (P.L.31, No.21), known as the Human Services Code, in public assistance, providing for total population Medicaid Decision System health initiative."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2019/sb322"
+
+[[actions]]
+action = "Referred to"
+body = "HEALTH AND HUMAN SERVICES"
+chamber = "senate"
+date = "2019-02-22"
+full_action = "Referred to HEALTH AND HUMAN SERVICES, Feb. 22, 2019 [Senate]"
+pn = "0299"
+seq = 1
+
+[[printers_numbers]]
+pn = "0299"
+seq = 1
+
+[[sponsors]]
+member_id = "martin"
+palegis_name = "MARTIN"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "scarnati"
+palegis_name = "SCARNATI"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "mensch"
+palegis_name = "MENSCH"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "aument"
+palegis_name = "AUMENT"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "stefano"
+palegis_name = "STEFANO"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "alloway"
+palegis_name = "ALLOWAY"
+role = "co"
+seq = 5

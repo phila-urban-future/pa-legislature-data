@@ -1,0 +1,77 @@
+bill_id = "hr612"
+chamber = "house"
+outcome = "died"
+palegis_id = "20170HR0612"
+prime_sponsor = "dermody"
+session_year = "2017"
+status = "Referred to RULES, Nov. 20, 2017 [House]"
+title = "A Resolution amending the Ethical Conduct Rules of the House of Representatives, further providing for Committee on Ethics."
+type = "House Resolution"
+url = "https://www.palegis.us/legislation/bills/2017/hr612"
+
+[[actions]]
+action = "Referred to"
+body = "RULES"
+chamber = "house"
+date = "2017-11-20"
+full_action = "Referred to RULES, Nov. 20, 2017 [House]"
+pn = "2728"
+seq = 1
+
+[[printers_numbers]]
+pn = "2728"
+seq = 1
+
+[[sponsors]]
+member_id = "dermody"
+palegis_name = "DERMODY"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "frankel"
+palegis_name = "FRANKEL"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "goodman"
+palegis_name = "GOODMAN"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "hanna"
+palegis_name = "HANNA"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "markosek"
+palegis_name = "MARKOSEK"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "sturla"
+palegis_name = "STURLA"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "youngblood"
+palegis_name = "YOUNGBLOOD"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "samuelson"
+palegis_name = "SAMUELSON"
+role = "co"
+seq = 7
+
+[[sponsors]]
+member_id = "mccarter"
+palegis_name = "McCARTER"
+role = "co"
+seq = 8

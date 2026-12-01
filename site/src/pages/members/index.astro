@@ -1,0 +1,29 @@
+---
+import Layout from "../../layouts/Layout.astro";
+import { districtPath, cap, getStore, sessionLabel } from "../../lib/data";
+const base = import.meta.env.BASE_URL.replace(/\/$/, "");
+const { members, sponsoredBy, votesBy, sessions } = getStore();
+const rows = [...members.values()].map((m) => {
+  const t = m.terms[m.terms.length - 1];
+  return { m, t, sp: sponsoredBy.get(m.member_id)?.length ?? 0, v: votesBy.get(m.member_id)?.length ?? 0 };
+}).sort((a, b) => (b.t.session_year.localeCompare(a.t.session_year)) || a.t.chamber.localeCompare(b.t.chamber) || Number(a.t.district ?? 0) - Number(b.t.district ?? 0));
+---
+<Layout title="Members">
+  <h1>Members</h1>
+  <p class="muted">{members.size} legislators who sponsored or voted on a bill in the record, by their most recent seat.</p>
+  <div class="table-scroll">
+    <table class="list">
+      <thead><tr><th>Name</th><th>Seat</th><th>Session</th><th>Bills sponsored</th><th>Votes recorded</th></tr></thead>
+      <tbody>
+        {rows.map(({ m, t, sp, v }) => (
+          <tr>
+            <td><a href={`${base}/members/${m.member_id}/`}>{m.full_name}</a></td>
+            <td><span class={`party-${t.party}`}>{t.party ?? "?"}</span> · {cap(t.chamber)}{t.district && <> {districtPath(t) ? <a href={base + districtPath(t)}>{t.district}</a> : t.district}</>}</td>
+            <td>{sessionLabel(t.session_year)}</td>
+            <td>{sp}</td><td>{v}</td>
+          </tr>
+        ))}
+      </tbody>
+    </table>
+  </div>
+</Layout>

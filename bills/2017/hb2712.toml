@@ -1,0 +1,35 @@
+bill_id = "hb2712"
+chamber = "house"
+outcome = "died"
+palegis_id = "20170HB2712"
+prime_sponsor = "daley"
+session_year = "2017"
+status = "Referred to ENVIRONMENTAL RESOURCES AND ENERGY, Oct. 12, 2018 [House]"
+title = "An Act amending Title 27 (Environmental Resources) of the Pennsylvania Consolidated Statutes, in environmental protection, providing for single-use plastic straw prohibition; and imposing civil penalties."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2017/hb2712"
+
+[[actions]]
+action = "Referred to"
+body = "ENVIRONMENTAL RESOURCES AND ENERGY"
+chamber = "house"
+date = "2018-10-12"
+full_action = "Referred to ENVIRONMENTAL RESOURCES AND ENERGY, Oct. 12, 2018 [House]"
+pn = "4229"
+seq = 1
+
+[[printers_numbers]]
+pn = "4229"
+seq = 1
+
+[[sponsors]]
+member_id = "daley"
+palegis_name = "DALEY"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "frankel"
+palegis_name = "FRANKEL"
+role = "co"
+seq = 1

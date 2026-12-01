@@ -1,0 +1,83 @@
+bill_id = "hb577"
+chamber = "house"
+outcome = "died"
+palegis_id = "20190HB0577"
+prime_sponsor = "flynn_h113"
+session_year = "2019"
+status = "Referred to JUDICIARY, Feb. 28, 2019 [House]"
+title = "An Act amending Title 42 (Judiciary and Judicial Procedure) of the Pennsylvania Consolidated Statutes, in sentencing, further providing for sentencing procedure for murder of the first degree."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2019/hb577"
+
+[[actions]]
+action = "Referred to"
+body = "JUDICIARY"
+chamber = "house"
+date = "2019-02-28"
+full_action = "Referred to JUDICIARY, Feb. 28, 2019 [House]"
+pn = "0584"
+seq = 1
+
+[[printers_numbers]]
+pn = "0584"
+seq = 1
+
+[[sponsors]]
+member_id = "flynn_h113"
+palegis_name = "FLYNN"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "barrar"
+palegis_name = "BARRAR"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "irvin"
+palegis_name = "IRVIN"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "hill_evans"
+palegis_name = "HILL-EVANS"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "deluca"
+palegis_name = "DeLUCA"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "struzzi"
+palegis_name = "STRUZZI"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "farry_h142"
+palegis_name = "FARRY"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "kortz"
+palegis_name = "KORTZ"
+role = "co"
+seq = 7
+
+[[sponsors]]
+member_id = "schweyer_h22"
+palegis_name = "SCHWEYER"
+role = "co"
+seq = 8
+
+[[sponsors]]
+member_id = "kim_h103"
+palegis_name = "KIM"
+role = "co"
+seq = 9

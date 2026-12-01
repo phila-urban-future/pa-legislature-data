@@ -1,0 +1,127 @@
+bill_id = "hb2619"
+chamber = "house"
+outcome = "died"
+palegis_id = "20210HB2619"
+prime_sponsor = "topper"
+session_year = "2021"
+status = "Referred to EDUCATION, June 30, 2022 [Senate]"
+title = "An Act amending the act of March 10, 1949 (P.L.30, No.14), known as the Public School Code of 1949, providing for State-related university performance-based funding incentive."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2021/hb2619"
+
+[[actions]]
+action = "Referred to"
+body = "EDUCATION"
+chamber = "house"
+date = "2022-05-24"
+full_action = "Referred to EDUCATION, May 24, 2022 [House]"
+pn = "3154"
+seq = 1
+
+[[actions]]
+action = "Reported as amended"
+body = "EDUCATION"
+chamber = "house"
+date = "2022-06-20"
+full_action = "Reported as amended, June 20, 2022 [House]"
+pn = "3270"
+seq = 2
+
+[[actions]]
+action = "First consideration"
+chamber = "house"
+date = "2022-06-20"
+full_action = "First consideration, June 20, 2022 [House]"
+pn = "3270"
+seq = 3
+
+[[actions]]
+action = "Re-committed to"
+body = "RULES"
+chamber = "house"
+date = "2022-06-20"
+full_action = "Re-committed to RULES, June 20, 2022 [House]"
+pn = "3270"
+seq = 4
+
+[[actions]]
+action = "Re-reported as committed"
+body = "RULES"
+chamber = "house"
+date = "2022-06-28"
+full_action = "Re-reported as committed, June 28, 2022 [House]"
+pn = "3270"
+seq = 5
+
+[[actions]]
+action = "Second consideration"
+chamber = "house"
+date = "2022-06-28"
+full_action = "Second consideration, June 28, 2022 [House]"
+pn = "3270"
+seq = 6
+
+[[actions]]
+action = "Re-committed to"
+body = "APPROPRIATIONS"
+chamber = "house"
+date = "2022-06-28"
+full_action = "Re-committed to APPROPRIATIONS, June 28, 2022 [House]"
+pn = "3270"
+seq = 7
+
+[[actions]]
+action = "Re-reported as committed"
+body = "APPROPRIATIONS"
+chamber = "house"
+date = "2022-06-29"
+full_action = "Re-reported as committed, June 29, 2022 [House]"
+pn = "3270"
+seq = 8
+
+[[actions]]
+action = "Third consideration and final passage"
+chamber = "house"
+date = "2022-06-29"
+full_action = "Third consideration and final passage, June 29, 2022 (111-89) [House]"
+pn = "3270"
+seq = 9
+tally = "111-89"
+
+[[actions]]
+action = "(Remarks see House Journal Page"
+chamber = "house"
+date = "2022-06-29"
+full_action = "(Remarks see House Journal Page 800-802), June 29, 2022 [House]"
+pn = "3270"
+seq = 10
+
+[[actions]]
+action = "In the Senate"
+chamber = "senate"
+full_action = "In the Senate [Senate]"
+pn = "3270"
+seq = 11
+
+[[actions]]
+action = "Referred to"
+body = "EDUCATION"
+chamber = "senate"
+date = "2022-06-30"
+full_action = "Referred to EDUCATION, June 30, 2022 [Senate]"
+pn = "3270"
+seq = 12
+
+[[printers_numbers]]
+pn = "3270"
+seq = 1
+
+[[printers_numbers]]
+pn = "3154"
+seq = 2
+
+[[sponsors]]
+member_id = "topper"
+palegis_name = "TOPPER"
+role = "prime"
+seq = 0

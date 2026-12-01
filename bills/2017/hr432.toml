@@ -1,0 +1,37 @@
+bill_id = "hr432"
+chamber = "house"
+outcome = "passed"
+palegis_id = "20170HR0432"
+prime_sponsor = "quinn"
+session_year = "2017"
+status = "Adopted, July 7, 2017 (191-0) [House]"
+title = "A Resolution commending the Pennsylvania Utility Contractors Association, doing business as the National Utility Contractors Association of Pennsylvania, and recognizing its 50th anniversary as a trade association."
+type = "House Resolution"
+url = "https://www.palegis.us/legislation/bills/2017/hr432"
+
+[[actions]]
+action = "INTRODUCED AS NONCONTROVERSIAL RESOLUTION UNDER RULE 35"
+chamber = "house"
+date = "2017-07-07"
+full_action = "INTRODUCED AS NONCONTROVERSIAL RESOLUTION UNDER RULE 35, July 7, 2017 [House]"
+pn = "2204"
+seq = 1
+
+[[actions]]
+action = "Adopted"
+chamber = "house"
+date = "2017-07-07"
+full_action = "Adopted, July 7, 2017 (191-0) [House]"
+pn = "2204"
+seq = 2
+tally = "191-0"
+
+[[printers_numbers]]
+pn = "2204"
+seq = 1
+
+[[sponsors]]
+member_id = "quinn"
+palegis_name = "M. QUINN"
+role = "prime"
+seq = 0

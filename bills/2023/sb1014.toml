@@ -1,0 +1,70 @@
+bill_id = "sb1014"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20230SB1014"
+prime_sponsor = "laughlin"
+session_year = "2023"
+status = "Laid on the table (Pursuant to Senate Rule 9), April 30, 2024 [Senate]"
+title = "An Act amending the act of March 4, 1971 (P.L.6, No.2), known as the Tax Reform Code of 1971, in city revitalization and improvement zones, further providing for definitions, for establishment or designation of contracting authority, for approval, for transfers, for restrictions, for transfer of property and for review."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2023/sb1014"
+
+[[actions]]
+action = "Referred to"
+body = "COMMUNITY, ECONOMIC AND RECREATIONAL DEVELOPMENT"
+chamber = "senate"
+date = "2023-12-18"
+full_action = "Referred to COMMUNITY, ECONOMIC AND RECREATIONAL DEVELOPMENT, Dec. 18, 2023 [Senate]"
+pn = "1295"
+seq = 1
+
+[[actions]]
+action = "Reported as amended"
+body = "COMMUNITY, ECONOMIC AND RECREATIONAL DEVELOPMENT"
+chamber = "senate"
+date = "2024-02-05"
+full_action = "Reported as amended, Feb. 5, 2024 [Senate]"
+pn = "1356"
+seq = 2
+
+[[actions]]
+action = "First consideration"
+chamber = "senate"
+date = "2024-02-05"
+full_action = "First consideration, Feb. 5, 2024 [Senate]"
+pn = "1356"
+seq = 3
+
+[[actions]]
+action = "Laid on the table (Pursuant to Senate Rule 9)"
+chamber = "senate"
+date = "2024-04-30"
+full_action = "Laid on the table (Pursuant to Senate Rule 9), April 30, 2024 [Senate]"
+pn = "1356"
+seq = 4
+
+[[printers_numbers]]
+pn = "1356"
+seq = 1
+
+[[printers_numbers]]
+pn = "1295"
+seq = 2
+
+[[sponsors]]
+member_id = "laughlin"
+palegis_name = "LAUGHLIN"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "pennycuick"
+palegis_name = "PENNYCUICK"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "argall"
+palegis_name = "ARGALL"
+role = "co"
+seq = 2

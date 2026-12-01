@@ -1,0 +1,59 @@
+bill_id = "hb2601"
+chamber = "house"
+outcome = "died"
+palegis_id = "20210HB2601"
+prime_sponsor = "rigby"
+session_year = "2021"
+status = "Referred to LOCAL GOVERNMENT, May 16, 2022 [House]"
+title = "An Act amending the act of May 1, 1933 (P.L.103, No.69), known as The Second Class Township Code, in taxation and finance, further providing for township and special tax levies."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2021/hb2601"
+
+[[actions]]
+action = "Referred to"
+body = "LOCAL GOVERNMENT"
+chamber = "house"
+date = "2022-05-16"
+full_action = "Referred to LOCAL GOVERNMENT, May 16, 2022 [House]"
+pn = "3116"
+seq = 1
+
+[[printers_numbers]]
+pn = "3116"
+seq = 1
+
+[[sponsors]]
+member_id = "rigby"
+palegis_name = "RIGBY"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "hennessey"
+palegis_name = "HENNESSEY"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "struzzi"
+palegis_name = "STRUZZI"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "causer"
+palegis_name = "CAUSER"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "smith"
+palegis_name = "SMITH"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "hershey"
+palegis_name = "HERSHEY"
+role = "co"
+seq = 5

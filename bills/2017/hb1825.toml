@@ -1,0 +1,65 @@
+bill_id = "hb1825"
+chamber = "house"
+outcome = "died"
+palegis_id = "20170HB1825"
+prime_sponsor = "masser"
+session_year = "2017"
+status = "Referred to STATE GOVERNMENT, Sept. 26, 2017 [House]"
+title = "An Act amending the act of June 3, 1937 (P.L.1333, No.320), known as the Pennsylvania Election Code, in nomination of candidates, further providing for determination and certification of Statewide and countywide parties, for municipal clerks and party chairmen to furnish information as to offices to be filled, for Secretary of the Commonwealth to notify county board of certain nominations to be made, for manner of signing nomination petitions and time of circulating, for place and time of filing nomination petitions and filing fees, for setting aside nominations of candidates and for objections to nomination petitions and papers."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2017/hb1825"
+
+[[actions]]
+action = "Referred to"
+body = "STATE GOVERNMENT"
+chamber = "house"
+date = "2017-09-26"
+full_action = "Referred to STATE GOVERNMENT, Sept. 26, 2017 [House]"
+pn = "2482"
+seq = 1
+
+[[printers_numbers]]
+pn = "2482"
+seq = 1
+
+[[sponsors]]
+member_id = "masser"
+palegis_name = "MASSER"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "millard"
+palegis_name = "MILLARD"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "pickett"
+palegis_name = "PICKETT"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "ward_h80"
+palegis_name = "WARD"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "milne"
+palegis_name = "MILNE"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "harris_h82"
+palegis_name = "A. HARRIS"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "wheeland"
+palegis_name = "WHEELAND"
+role = "co"
+seq = 6

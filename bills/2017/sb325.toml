@@ -1,0 +1,198 @@
+act_number = 11
+bill_id = "sb325"
+chamber = "senate"
+outcome = "passed"
+palegis_id = "20170SB0325"
+prime_sponsor = "hughes"
+session_year = "2017"
+status = "Act No. 11A"
+title = "An Act making appropriations to the Trustees of the University of Pennsylvania."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2017/sb325"
+
+[[actions]]
+action = "Referred to"
+body = "APPROPRIATIONS"
+chamber = "senate"
+date = "2017-03-16"
+full_action = "Referred to APPROPRIATIONS, March 16, 2017 [Senate]"
+pn = "0519"
+seq = 1
+
+[[actions]]
+action = "Reported as amended"
+body = "APPROPRIATIONS"
+chamber = "senate"
+date = "2017-06-26"
+full_action = "Reported as amended, June 26, 2017 [Senate]"
+pn = "1021"
+seq = 2
+
+[[actions]]
+action = "First consideration"
+chamber = "senate"
+date = "2017-06-26"
+full_action = "First consideration, June 26, 2017 [Senate]"
+pn = "1021"
+seq = 3
+
+[[actions]]
+action = "Second consideration"
+chamber = "senate"
+date = "2017-06-27"
+full_action = "Second consideration, June 27, 2017 [Senate]"
+pn = "1021"
+seq = 4
+
+[[actions]]
+action = "Third consideration and final passage"
+chamber = "senate"
+date = "2017-06-30"
+full_action = "Third consideration and final passage, June 30, 2017 (50-0) [Senate]"
+pn = "1021"
+seq = 5
+tally = "50-0"
+
+[[actions]]
+action = "In the House"
+chamber = "house"
+full_action = "In the House [House]"
+pn = "1021"
+seq = 6
+
+[[actions]]
+action = "Referred to"
+body = "APPROPRIATIONS"
+chamber = "house"
+date = "2017-06-30"
+full_action = "Referred to APPROPRIATIONS, June 30, 2017 [House]"
+pn = "1021"
+seq = 7
+
+[[actions]]
+action = "Reported as committed"
+body = "APPROPRIATIONS"
+chamber = "house"
+date = "2017-07-07"
+full_action = "Reported as committed, July 7, 2017 [House]"
+pn = "1021"
+seq = 8
+
+[[actions]]
+action = "First consideration"
+chamber = "house"
+date = "2017-07-07"
+full_action = "First consideration, July 7, 2017 [House]"
+pn = "1021"
+seq = 9
+
+[[actions]]
+action = "Laid on the table"
+chamber = "house"
+date = "2017-07-07"
+full_action = "Laid on the table, July 7, 2017 [House]"
+pn = "1021"
+seq = 10
+
+[[actions]]
+action = "Removed from table"
+chamber = "house"
+date = "2017-07-07"
+full_action = "Removed from table, July 7, 2017 [House]"
+pn = "1021"
+seq = 11
+
+[[actions]]
+action = "Second consideration"
+chamber = "house"
+date = "2017-07-08"
+full_action = "Second consideration, July 8, 2017 [House]"
+pn = "1021"
+seq = 12
+
+[[actions]]
+action = "Laid on the table"
+chamber = "house"
+date = "2017-10-04"
+full_action = "Laid on the table, Oct. 4, 2017 [House]"
+pn = "1021"
+seq = 13
+
+[[actions]]
+action = "Removed from table"
+chamber = "house"
+date = "2017-10-04"
+full_action = "Removed from table, Oct. 4, 2017 [House]"
+pn = "1021"
+seq = 14
+
+[[actions]]
+action = "Third consideration and final passage"
+chamber = "house"
+date = "2017-10-25"
+full_action = "Third consideration and final passage, Oct. 25, 2017 (171-14) [House]"
+pn = "1021"
+seq = 15
+tally = "171-14"
+
+[[actions]]
+action = "(Remarks see House Journal Page"
+chamber = "house"
+date = "2017-10-25"
+full_action = "(Remarks see House Journal Page 1021), Oct. 25, 2017 [House]"
+pn = "1021"
+seq = 16
+
+[[actions]]
+action = "Signed in Senate"
+chamber = "senate"
+date = "2017-10-25"
+full_action = "Signed in Senate, Oct. 25, 2017 [Senate]"
+pn = "1021"
+seq = 17
+
+[[actions]]
+action = "Signed in House"
+chamber = "house"
+date = "2017-10-25"
+full_action = "Signed in House, Oct. 25, 2017 [House]"
+pn = "1021"
+seq = 18
+
+[[actions]]
+action = "Presented to the Governor"
+chamber = "governor"
+date = "2017-10-26"
+full_action = "Presented to the Governor, Oct. 26, 2017"
+pn = "1021"
+seq = 19
+
+[[actions]]
+action = "Approved by the Governor"
+chamber = "governor"
+date = "2017-10-27"
+full_action = "Approved by the Governor, Oct. 27, 2017"
+pn = "1021"
+seq = 20
+
+[[actions]]
+action = "Act No."
+chamber = "governor"
+date = "2017-10-27"
+full_action = "Act No. 11A"
+pn = "1021"
+seq = 21
+
+[[printers_numbers]]
+pn = "1021"
+seq = 1
+
+[[printers_numbers]]
+pn = "0519"
+seq = 2
+
+[[sponsors]]
+member_id = "hughes"
+palegis_name = "HUGHES"
+role = "prime"
+seq = 0

@@ -1,0 +1,53 @@
+bill_id = "hb743"
+chamber = "house"
+outcome = "died"
+palegis_id = "20170HB0743"
+prime_sponsor = "cruz"
+session_year = "2017"
+status = "Referred to EDUCATION, March 7, 2017 [House]"
+title = "An Act amending the act of March 10, 1949 (P.L.30, No.14), known as the Public School Code of 1949, in charter schools, further providing for definitions and providing for Pennsylvania Charter School Oversight Board."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2017/hb743"
+
+[[actions]]
+action = "Referred to"
+body = "EDUCATION"
+chamber = "house"
+date = "2017-03-07"
+full_action = "Referred to EDUCATION, March 7, 2017 [House]"
+pn = "0809"
+seq = 1
+
+[[printers_numbers]]
+pn = "0809"
+seq = 1
+
+[[sponsors]]
+member_id = "cruz"
+palegis_name = "CRUZ"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "youngblood"
+palegis_name = "YOUNGBLOOD"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "readshaw"
+palegis_name = "READSHAW"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "hill_evans"
+palegis_name = "HILL-EVANS"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "rozzi"
+palegis_name = "ROZZI"
+role = "co"
+seq = 4

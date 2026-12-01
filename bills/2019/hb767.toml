@@ -1,0 +1,53 @@
+bill_id = "hb767"
+chamber = "house"
+outcome = "died"
+palegis_id = "20190HB0767"
+prime_sponsor = "ortitay"
+session_year = "2019"
+status = "Referred to CONSUMER AFFAIRS, March 8, 2019 [House]"
+title = 'An Act repealing the act of November 30, 2004 (P.L.1672, No.213), entitled, "An act providing for the sale of electric energy generated from renewable and environmentally beneficial sources, for the acquisition of electric energy generated from renewable and environmentally beneficial sources by electric distribution and supply companies and for the powers and duties of the Pennsylvania Public Utility Commission."'
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2019/hb767"
+
+[[actions]]
+action = "Referred to"
+body = "CONSUMER AFFAIRS"
+chamber = "house"
+date = "2019-03-08"
+full_action = "Referred to CONSUMER AFFAIRS, March 8, 2019 [House]"
+pn = "0817"
+seq = 1
+
+[[printers_numbers]]
+pn = "0817"
+seq = 1
+
+[[sponsors]]
+member_id = "ortitay"
+palegis_name = "ORTITAY"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "bernstine_h10"
+palegis_name = "BERNSTINE"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "grove"
+palegis_name = "GROVE"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "pyle"
+palegis_name = "PYLE"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "keefer_h92"
+palegis_name = "KEEFER"
+role = "co"
+seq = 4

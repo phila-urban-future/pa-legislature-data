@@ -1,0 +1,102 @@
+bill_id = "hb32"
+chamber = "house"
+outcome = "died"
+palegis_id = "20230HB0032"
+prime_sponsor = "struzzi"
+session_year = "2023"
+status = "Laid on the table, Dec. 13, 2023 [House]"
+title = "An Act amending the act of June 24, 1931 (P.L.1206, No.331), known as The First Class Township Code, providing for storm water management plans and facilities."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2023/hb32"
+
+[[actions]]
+action = "Referred to"
+body = "LOCAL GOVERNMENT"
+chamber = "house"
+date = "2023-03-07"
+full_action = "Referred to LOCAL GOVERNMENT, March 7, 2023 [House]"
+pn = "0022"
+seq = 1
+
+[[actions]]
+action = "Reported as committed"
+body = "LOCAL GOVERNMENT"
+chamber = "house"
+date = "2023-12-13"
+full_action = "Reported as committed, Dec. 13, 2023 [House]"
+pn = "0022"
+seq = 2
+
+[[actions]]
+action = "First consideration"
+chamber = "house"
+date = "2023-12-13"
+full_action = "First consideration, Dec. 13, 2023 [House]"
+pn = "0022"
+seq = 3
+
+[[actions]]
+action = "Laid on the table"
+chamber = "house"
+date = "2023-12-13"
+full_action = "Laid on the table, Dec. 13, 2023 [House]"
+pn = "0022"
+seq = 4
+
+[[printers_numbers]]
+pn = "0022"
+seq = 1
+
+[[sponsors]]
+member_id = "struzzi"
+palegis_name = "STRUZZI"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "armanini"
+palegis_name = "ARMANINI"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "ciresi"
+palegis_name = "CIRESI"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "freeman"
+palegis_name = "FREEMAN"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "guenst"
+palegis_name = "GUENST"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "mentzer"
+palegis_name = "MENTZER"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "sturla"
+palegis_name = "STURLA"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "marshall"
+palegis_name = "MARSHALL"
+role = "co"
+seq = 7
+
+[[sponsors]]
+member_id = "powell"
+palegis_name = "POWELL"
+role = "co"
+seq = 8

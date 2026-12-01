@@ -1,0 +1,29 @@
+bill_id = "sb991"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20230SB0991"
+prime_sponsor = "cappelletti"
+session_year = "2023"
+status = "Referred to STATE GOVERNMENT, Nov. 28, 2023 [Senate]"
+title = "An Act authorizing the Department of General Services, with the approval of the Governor, to grant and convey certain lands and improvements situate in Haverford Township, Delaware County, to Carelink Community Support Services of PA, Inc."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2023/sb991"
+
+[[actions]]
+action = "Referred to"
+body = "STATE GOVERNMENT"
+chamber = "senate"
+date = "2023-11-28"
+full_action = "Referred to STATE GOVERNMENT, Nov. 28, 2023 [Senate]"
+pn = "1251"
+seq = 1
+
+[[printers_numbers]]
+pn = "1251"
+seq = 1
+
+[[sponsors]]
+member_id = "cappelletti"
+palegis_name = "CAPPELLETTI"
+role = "prime"
+seq = 0

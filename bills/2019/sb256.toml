@@ -1,0 +1,94 @@
+bill_id = "sb256"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20190SB0256"
+prime_sponsor = "dinniman"
+session_year = "2019"
+status = "Laid on the table (Pursuant to Senate Rule 9), Oct. 29, 2019 [Senate]"
+title = "An Act amending the act of July 28, 1988 (P.L.556, No.101), known as the Municipal Waste Planning, Recycling and Waste Reduction Act, in recycling and waste reduction, further providing for Commonwealth recycling and waste reduction."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2019/sb256"
+
+[[actions]]
+action = "Referred to"
+body = "ENVIRONMENTAL RESOURCES AND ENERGY"
+chamber = "senate"
+date = "2019-02-07"
+full_action = "Referred to ENVIRONMENTAL RESOURCES AND ENERGY, Feb. 7, 2019 [Senate]"
+pn = "0218"
+seq = 1
+
+[[actions]]
+action = "Reported as amended"
+body = "ENVIRONMENTAL RESOURCES AND ENERGY"
+chamber = "senate"
+date = "2019-06-25"
+full_action = "Reported as amended, June 25, 2019 [Senate]"
+pn = "1065"
+seq = 2
+
+[[actions]]
+action = "First consideration"
+chamber = "senate"
+date = "2019-06-25"
+full_action = "First consideration, June 25, 2019 [Senate]"
+pn = "1065"
+seq = 3
+
+[[actions]]
+action = "Laid on the table (Pursuant to Senate Rule 9)"
+chamber = "senate"
+date = "2019-10-29"
+full_action = "Laid on the table (Pursuant to Senate Rule 9), Oct. 29, 2019 [Senate]"
+pn = "1065"
+seq = 4
+
+[[printers_numbers]]
+pn = "1065"
+seq = 1
+
+[[printers_numbers]]
+pn = "0218"
+seq = 2
+
+[[sponsors]]
+member_id = "dinniman"
+palegis_name = "DINNIMAN"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "stefano"
+palegis_name = "STEFANO"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "schwank"
+palegis_name = "SCHWANK"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "kearney"
+palegis_name = "KEARNEY"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "hutchinson"
+palegis_name = "HUTCHINSON"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "costa"
+palegis_name = "COSTA"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "santarsiero"
+palegis_name = "SANTARSIERO"
+role = "co"
+seq = 6

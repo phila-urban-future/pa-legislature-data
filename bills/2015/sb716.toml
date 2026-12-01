@@ -1,0 +1,71 @@
+bill_id = "sb716"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20150SB0716"
+prime_sponsor = "teplitz"
+session_year = "2015"
+status = "Referred to TRANSPORTATION, April 10, 2015 [Senate]"
+title = "An Act designating the bridge on State Route 34 that connects the banks of the Juniata River in Newport, Perry County, as the Paul Reider Bridge."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2015/sb716"
+
+[[actions]]
+action = "Referred to"
+body = "TRANSPORTATION"
+chamber = "senate"
+date = "2015-04-10"
+full_action = "Referred to TRANSPORTATION, April 10, 2015 [Senate]"
+pn = "0714"
+seq = 1
+
+[[printers_numbers]]
+pn = "0714"
+seq = 1
+
+[[sponsors]]
+member_id = "teplitz"
+palegis_name = "TEPLITZ"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "fontana"
+palegis_name = "FONTANA"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "brewster"
+palegis_name = "BREWSTER"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "smith_s37"
+palegis_name = "SMITH"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "costa"
+palegis_name = "COSTA"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "aument"
+palegis_name = "AUMENT"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "alloway"
+palegis_name = "ALLOWAY"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "tartaglione"
+palegis_name = "TARTAGLIONE"
+role = "co"
+seq = 7

@@ -1,0 +1,29 @@
+bill_id = "sb111"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20230SB0111"
+prime_sponsor = "stefano"
+session_year = "2023"
+status = "Referred to ENVIRONMENTAL RESOURCES AND ENERGY, Jan. 18, 2023 [Senate]"
+title = "An Act amending the act of May 31, 1945 (P.L.1198, No.418), known as the Surface Mining Conservation and Reclamation Act, further providing for land reclamation financial guarantees; and making a repeal."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2023/sb111"
+
+[[actions]]
+action = "Referred to"
+body = "ENVIRONMENTAL RESOURCES AND ENERGY"
+chamber = "senate"
+date = "2023-01-18"
+full_action = "Referred to ENVIRONMENTAL RESOURCES AND ENERGY, Jan. 18, 2023 [Senate]"
+pn = "0073"
+seq = 1
+
+[[printers_numbers]]
+pn = "0073"
+seq = 1
+
+[[sponsors]]
+member_id = "stefano"
+palegis_name = "STEFANO"
+role = "prime"
+seq = 0

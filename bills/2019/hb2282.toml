@@ -1,0 +1,35 @@
+bill_id = "hb2282"
+chamber = "house"
+outcome = "died"
+palegis_id = "20190HB2282"
+prime_sponsor = "schroeder"
+session_year = "2019"
+status = "Referred to TRANSPORTATION, March 4, 2020 [House]"
+title = "An Act amending Title 74 (Transportation) of the Pennsylvania Consolidated Statutes, in preliminary provisions relating to aviation, further providing for Aviation Restricted Account; and making a related repeal."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2019/hb2282"
+
+[[actions]]
+action = "Referred to"
+body = "TRANSPORTATION"
+chamber = "house"
+date = "2020-03-04"
+full_action = "Referred to TRANSPORTATION, March 4, 2020 [House]"
+pn = "3420"
+seq = 1
+
+[[printers_numbers]]
+pn = "3420"
+seq = 1
+
+[[sponsors]]
+member_id = "schroeder"
+palegis_name = "SCHROEDER"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "hennessey"
+palegis_name = "HENNESSEY"
+role = "co"
+seq = 1

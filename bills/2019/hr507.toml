@@ -1,0 +1,147 @@
+bill_id = "hr507"
+chamber = "house"
+outcome = "died"
+palegis_id = "20190HR0507"
+prime_sponsor = "hahn"
+session_year = "2019"
+status = "(Remarks see House Journal Page 1860, 1862), Nov. 19, 2019 [House]"
+title = "A Resolution directing the Legislative Budget and Finance Committee to conduct a study and issue a report analyzing the current Pennsylvania health and human services hotlines and their cost to the Commonwealth."
+type = "House Resolution"
+url = "https://www.palegis.us/legislation/bills/2019/hr507"
+
+[[actions]]
+action = "Referred to"
+body = "HEALTH"
+chamber = "house"
+date = "2019-09-19"
+full_action = "Referred to HEALTH, Sept. 19, 2019 [House]"
+pn = "2517"
+seq = 1
+
+[[actions]]
+action = "Reported as amended"
+body = "HEALTH"
+chamber = "house"
+date = "2019-10-22"
+full_action = "Reported as amended, Oct. 22, 2019 [House]"
+pn = "2748"
+seq = 2
+
+[[actions]]
+action = "Amended and Adopted"
+chamber = "house"
+date = "2019-11-19"
+full_action = "Amended and Adopted, Nov. 19, 2019 (198-0) [House]"
+pn = "2924"
+seq = 3
+tally = "198-0"
+
+[[actions]]
+action = "(Remarks see House Journal Page"
+chamber = "house"
+date = "2019-11-19"
+full_action = "(Remarks see House Journal Page 1860, 1862), Nov. 19, 2019 [House]"
+pn = "2924"
+seq = 4
+
+[[printers_numbers]]
+pn = "2924"
+seq = 1
+
+[[printers_numbers]]
+pn = "2748"
+seq = 2
+
+[[printers_numbers]]
+pn = "2517"
+seq = 3
+
+[[sponsors]]
+member_id = "hahn"
+palegis_name = "HAHN"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "pickett"
+palegis_name = "PICKETT"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "topper"
+palegis_name = "TOPPER"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "heffley"
+palegis_name = "HEFFLEY"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "millard"
+palegis_name = "MILLARD"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "brown_h189"
+palegis_name = "BROWN"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "caltagirone"
+palegis_name = "CALTAGIRONE"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "kaufer"
+palegis_name = "KAUFER"
+role = "co"
+seq = 7
+
+[[sponsors]]
+member_id = "frankel"
+palegis_name = "FRANKEL"
+role = "co"
+seq = 8
+
+[[sponsors]]
+member_id = "schweyer_h22"
+palegis_name = "SCHWEYER"
+role = "co"
+seq = 9
+
+[[sponsors]]
+member_id = "rader"
+palegis_name = "RADER"
+role = "co"
+seq = 10
+
+[[sponsors]]
+member_id = "johnson_harrell"
+palegis_name = "JOHNSON-HARRELL"
+role = "co"
+seq = 11
+
+[[sponsors]]
+member_id = "bernstine_h10"
+palegis_name = "BERNSTINE"
+role = "co"
+seq = 12
+
+[[sponsors]]
+member_id = "culver_schlegel"
+palegis_name = "SCHLEGEL CULVER"
+role = "co"
+seq = 13
+
+[[sponsors]]
+member_id = "davis"
+palegis_name = "T. DAVIS"
+role = "co"
+seq = 14

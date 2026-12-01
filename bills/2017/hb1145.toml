@@ -1,0 +1,83 @@
+bill_id = "hb1145"
+chamber = "house"
+outcome = "died"
+palegis_id = "20170HB1145"
+prime_sponsor = "briggs"
+session_year = "2017"
+status = "Referred to STATE GOVERNMENT, April 12, 2017 [House]"
+title = "An Act amending Title 25 (Elections) of the Pennsylvania Consolidated Statutes, in voter registration, further providing for qualifications to register."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2017/hb1145"
+
+[[actions]]
+action = "Referred to"
+body = "STATE GOVERNMENT"
+chamber = "house"
+date = "2017-04-12"
+full_action = "Referred to STATE GOVERNMENT, April 12, 2017 [House]"
+pn = "1368"
+seq = 1
+
+[[printers_numbers]]
+pn = "1368"
+seq = 1
+
+[[sponsors]]
+member_id = "briggs"
+palegis_name = "BRIGGS"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "schlossberg"
+palegis_name = "SCHLOSSBERG"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "ravenstahl"
+palegis_name = "RAVENSTAHL"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "brown_h190"
+palegis_name = "V. BROWN"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "freeman"
+palegis_name = "FREEMAN"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "hill_evans"
+palegis_name = "HILL-EVANS"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "madden"
+palegis_name = "MADDEN"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "delissio"
+palegis_name = "DeLISSIO"
+role = "co"
+seq = 7
+
+[[sponsors]]
+member_id = "rozzi"
+palegis_name = "ROZZI"
+role = "co"
+seq = 8
+
+[[sponsors]]
+member_id = "sims"
+palegis_name = "SIMS"
+role = "co"
+seq = 9

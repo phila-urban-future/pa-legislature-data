@@ -1,0 +1,29 @@
+bill_id = "sr60"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20230SR0060"
+prime_sponsor = "culver"
+session_year = "2023"
+status = "Referred to RULES AND EXECUTIVE NOMINATIONS, March 6, 2023 [Senate]"
+title = 'A Resolution designating the week of February 20 through February 26, 2023, as "Certified Anesthesiologist Assistant Week" in Pennsylvania.'
+type = "Senate Resolution"
+url = "https://www.palegis.us/legislation/bills/2023/sr60"
+
+[[actions]]
+action = "Referred to"
+body = "RULES AND EXECUTIVE NOMINATIONS"
+chamber = "senate"
+date = "2023-03-06"
+full_action = "Referred to RULES AND EXECUTIVE NOMINATIONS, March 6, 2023 [Senate]"
+pn = "0395"
+seq = 1
+
+[[printers_numbers]]
+pn = "0395"
+seq = 1
+
+[[sponsors]]
+member_id = "culver"
+palegis_name = "CULVER"
+role = "prime"
+seq = 0

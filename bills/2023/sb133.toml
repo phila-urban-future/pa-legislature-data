@@ -1,0 +1,41 @@
+bill_id = "sb133"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20230SB0133"
+prime_sponsor = "mastriano"
+session_year = "2023"
+status = "Referred to LABOR AND INDUSTRY, Jan. 30, 2023 [Senate]"
+title = "An Act amending the act of December 12, 1986 (P.L.1559, No.169), known as the Whistleblower Law, further providing for definitions."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2023/sb133"
+
+[[actions]]
+action = "Referred to"
+body = "LABOR AND INDUSTRY"
+chamber = "senate"
+date = "2023-01-30"
+full_action = "Referred to LABOR AND INDUSTRY, Jan. 30, 2023 [Senate]"
+pn = "0152"
+seq = 1
+
+[[printers_numbers]]
+pn = "0152"
+seq = 1
+
+[[sponsors]]
+member_id = "mastriano"
+palegis_name = "MASTRIANO"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "costa"
+palegis_name = "COSTA"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "stefano"
+palegis_name = "STEFANO"
+role = "co"
+seq = 2

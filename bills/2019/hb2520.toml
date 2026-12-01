@@ -1,0 +1,65 @@
+bill_id = "hb2520"
+chamber = "house"
+outcome = "died"
+palegis_id = "20190HB2520"
+prime_sponsor = "toohil"
+session_year = "2019"
+status = "Referred to HEALTH, May 14, 2020 [House]"
+title = "An Act providing for industrial business reporting relating to COVID-19 and for duties of the Department of Health."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2019/hb2520"
+
+[[actions]]
+action = "Referred to"
+body = "HEALTH"
+chamber = "house"
+date = "2020-05-14"
+full_action = "Referred to HEALTH, May 14, 2020 [House]"
+pn = "3762"
+seq = 1
+
+[[printers_numbers]]
+pn = "3762"
+seq = 1
+
+[[sponsors]]
+member_id = "toohil"
+palegis_name = "TOOHIL"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "boback"
+palegis_name = "BOBACK"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "stephens"
+palegis_name = "STEPHENS"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "rozzi"
+palegis_name = "ROZZI"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "millard"
+palegis_name = "MILLARD"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "ciresi"
+palegis_name = "CIRESI"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "deluca"
+palegis_name = "DeLUCA"
+role = "co"
+seq = 6

@@ -1,0 +1,29 @@
+bill_id = "hr637"
+chamber = "house"
+outcome = "died"
+palegis_id = "20190HR0637"
+prime_sponsor = "davis_h35"
+session_year = "2019"
+status = "Referred to CHILDREN AND YOUTH, Dec. 16, 2019 [House]"
+title = "A Resolution setting forth the Commonwealth's policy on child well-being in Pennsylvania and recognizing the urgent need for greater father involvement in the lives of their children."
+type = "House Resolution"
+url = "https://www.palegis.us/legislation/bills/2019/hr637"
+
+[[actions]]
+action = "Referred to"
+body = "CHILDREN AND YOUTH"
+chamber = "house"
+date = "2019-12-16"
+full_action = "Referred to CHILDREN AND YOUTH, Dec. 16, 2019 [House]"
+pn = "3019"
+seq = 1
+
+[[printers_numbers]]
+pn = "3019"
+seq = 1
+
+[[sponsors]]
+member_id = "davis_h35"
+palegis_name = "A. DAVIS"
+role = "prime"
+seq = 0

@@ -1,0 +1,53 @@
+bill_id = "hb2773"
+chamber = "house"
+outcome = "died"
+palegis_id = "20210HB2773"
+prime_sponsor = "pennycuick_h147"
+session_year = "2021"
+status = "Referred to JUDICIARY, Aug. 22, 2022 [House]"
+title = "An Act amending the act of April 9, 1929 (P.L.177, No.175), known as The Administrative Code of 1929, in powers and duties of the Department of Health and its departmental administrative and advisory boards, further providing for additional powers and duties of the department."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2021/hb2773"
+
+[[actions]]
+action = "Referred to"
+body = "JUDICIARY"
+chamber = "house"
+date = "2022-08-22"
+full_action = "Referred to JUDICIARY, Aug. 22, 2022 [House]"
+pn = "3414"
+seq = 1
+
+[[printers_numbers]]
+pn = "3414"
+seq = 1
+
+[[sponsors]]
+member_id = "pennycuick_h147"
+palegis_name = "PENNYCUICK"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "hennessey"
+palegis_name = "HENNESSEY"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "boback"
+palegis_name = "BOBACK"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "innamorato"
+palegis_name = "INNAMORATO"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "ciresi"
+palegis_name = "CIRESI"
+role = "co"
+seq = 4

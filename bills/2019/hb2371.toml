@@ -1,0 +1,35 @@
+bill_id = "hb2371"
+chamber = "house"
+outcome = "died"
+palegis_id = "20190HB2371"
+prime_sponsor = "sturla"
+session_year = "2019"
+status = "Referred to LOCAL GOVERNMENT, March 25, 2020 [House]"
+title = "An Act amending Title 53 (Municipalities Generally) of the Pennsylvania Consolidated Statutes, in consolidated county assessment, further providing for assessment of occupations; and making a related repeal."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2019/hb2371"
+
+[[actions]]
+action = "Referred to"
+body = "LOCAL GOVERNMENT"
+chamber = "house"
+date = "2020-03-25"
+full_action = "Referred to LOCAL GOVERNMENT, March 25, 2020 [House]"
+pn = "3498"
+seq = 1
+
+[[printers_numbers]]
+pn = "3498"
+seq = 1
+
+[[sponsors]]
+member_id = "sturla"
+palegis_name = "STURLA"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "sonney"
+palegis_name = "SONNEY"
+role = "co"
+seq = 1

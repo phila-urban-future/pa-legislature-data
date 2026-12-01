@@ -1,0 +1,59 @@
+bill_id = "hb693"
+chamber = "house"
+outcome = "died"
+palegis_id = "20150HB0693"
+prime_sponsor = "miccarelli"
+session_year = "2015"
+status = "Referred to INSURANCE, March 3, 2015 [House]"
+title = "An Act providing for contracts of physicians, physician groups and physician organizations with health insurers."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2015/hb693"
+
+[[actions]]
+action = "Referred to"
+body = "INSURANCE"
+chamber = "house"
+date = "2015-03-03"
+full_action = "Referred to INSURANCE, March 3, 2015 [House]"
+pn = "0807"
+seq = 1
+
+[[printers_numbers]]
+pn = "0807"
+seq = 1
+
+[[sponsors]]
+member_id = "miccarelli"
+palegis_name = "MICCARELLI"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "cohen"
+palegis_name = "COHEN"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "helm"
+palegis_name = "HELM"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "barrar"
+palegis_name = "BARRAR"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "murt"
+palegis_name = "MURT"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "briggs"
+palegis_name = "BRIGGS"
+role = "co"
+seq = 5

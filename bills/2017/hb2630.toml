@@ -1,0 +1,41 @@
+bill_id = "hb2630"
+chamber = "house"
+outcome = "died"
+palegis_id = "20170HB2630"
+prime_sponsor = "roae"
+session_year = "2017"
+status = "Referred to EDUCATION, Sept. 10, 2018 [House]"
+title = "An Act amending the act of March 10, 1949 (P.L.30, No.14), known as the Public School Code of 1949, in district superintendents and assistant district superintendents, providing for district superintendent contracts."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2017/hb2630"
+
+[[actions]]
+action = "Referred to"
+body = "EDUCATION"
+chamber = "house"
+date = "2018-09-10"
+full_action = "Referred to EDUCATION, Sept. 10, 2018 [House]"
+pn = "3968"
+seq = 1
+
+[[printers_numbers]]
+pn = "3968"
+seq = 1
+
+[[sponsors]]
+member_id = "roae"
+palegis_name = "ROAE"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "mcginnis"
+palegis_name = "McGINNIS"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "deluca"
+palegis_name = "DeLUCA"
+role = "co"
+seq = 2

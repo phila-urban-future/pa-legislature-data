@@ -1,0 +1,59 @@
+bill_id = "hb2262"
+chamber = "house"
+outcome = "died"
+palegis_id = "20230HB2262"
+prime_sponsor = "roae"
+session_year = "2023"
+status = "Referred to STATE GOVERNMENT, May 1, 2024 [House]"
+title = "An Act amending Title 65 (Public Officers) of the Pennsylvania Consolidated Statutes, in ethics standards and financial disclosure, further providing for statement of financial interests."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2023/hb2262"
+
+[[actions]]
+action = "Referred to"
+body = "STATE GOVERNMENT"
+chamber = "house"
+date = "2024-05-01"
+full_action = "Referred to STATE GOVERNMENT, May 1, 2024 [House]"
+pn = "3040"
+seq = 1
+
+[[printers_numbers]]
+pn = "3040"
+seq = 1
+
+[[sponsors]]
+member_id = "roae"
+palegis_name = "ROAE"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "mihalek"
+palegis_name = "MIHALEK"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "kauffman"
+palegis_name = "KAUFFMAN"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "rowe"
+palegis_name = "ROWE"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "hamm"
+palegis_name = "HAMM"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "krupa"
+palegis_name = "KRUPA"
+role = "co"
+seq = 5

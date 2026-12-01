@@ -1,0 +1,129 @@
+bill_id = "sb305"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20190SB0305"
+prime_sponsor = "baker"
+session_year = "2019"
+status = "Re-referred to APPROPRIATIONS, June 11, 2019 [Senate]"
+title = "An Act designating certain activity by the Delaware River Basin Commission as the exercise of the power of eminent domain that entitles the owners of the property in question to appropriate and just compensation."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2019/sb305"
+
+[[actions]]
+action = "Referred to"
+body = "ENVIRONMENTAL RESOURCES AND ENERGY"
+chamber = "senate"
+date = "2019-02-19"
+full_action = "Referred to ENVIRONMENTAL RESOURCES AND ENERGY, Feb. 19, 2019 [Senate]"
+pn = "0283"
+seq = 1
+
+[[actions]]
+action = "Reported as committed"
+body = "ENVIRONMENTAL RESOURCES AND ENERGY"
+chamber = "senate"
+date = "2019-06-04"
+full_action = "Reported as committed, June 4, 2019 [Senate]"
+pn = "0283"
+seq = 2
+
+[[actions]]
+action = "First consideration"
+chamber = "senate"
+date = "2019-06-04"
+full_action = "First consideration, June 4, 2019 [Senate]"
+pn = "0283"
+seq = 3
+
+[[actions]]
+action = "Second consideration"
+chamber = "senate"
+date = "2019-06-11"
+full_action = "Second consideration, June 11, 2019 [Senate]"
+pn = "0283"
+seq = 4
+
+[[actions]]
+action = "Re-referred to"
+body = "APPROPRIATIONS"
+chamber = "senate"
+date = "2019-06-11"
+full_action = "Re-referred to APPROPRIATIONS, June 11, 2019 [Senate]"
+pn = "0283"
+seq = 5
+
+[[printers_numbers]]
+pn = "0283"
+seq = 1
+
+[[sponsors]]
+member_id = "baker"
+palegis_name = "BAKER"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "scarnati"
+palegis_name = "SCARNATI"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "martin"
+palegis_name = "MARTIN"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "bartolotta"
+palegis_name = "BARTOLOTTA"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "phillips_hill"
+palegis_name = "PHILLIPS-HILL"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "yaw"
+palegis_name = "YAW"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "disanto"
+palegis_name = "DiSANTO"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "vogel"
+palegis_name = "VOGEL"
+role = "co"
+seq = 7
+
+[[sponsors]]
+member_id = "folmer"
+palegis_name = "FOLMER"
+role = "co"
+seq = 8
+
+[[sponsors]]
+member_id = "ward_judy"
+palegis_name = "J. WARD"
+role = "co"
+seq = 9
+
+[[sponsors]]
+member_id = "hutchinson"
+palegis_name = "HUTCHINSON"
+role = "co"
+seq = 10
+
+[[sponsors]]
+member_id = "regan"
+palegis_name = "REGAN"
+role = "co"
+seq = 11

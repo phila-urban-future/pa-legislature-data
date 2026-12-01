@@ -1,0 +1,41 @@
+bill_id = "hb546"
+chamber = "house"
+outcome = "died"
+palegis_id = "20170HB0546"
+prime_sponsor = "thomas"
+session_year = "2017"
+status = "Referred to EDUCATION, Feb. 17, 2017 [House]"
+title = "An Act amending the act of March 10, 1949 (P.L.30, No.14), known as the Public School Code of 1949, in State System of Higher Education, providing for oversight."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2017/hb546"
+
+[[actions]]
+action = "Referred to"
+body = "EDUCATION"
+chamber = "house"
+date = "2017-02-17"
+full_action = "Referred to EDUCATION, Feb. 17, 2017 [House]"
+pn = "0571"
+seq = 1
+
+[[printers_numbers]]
+pn = "0571"
+seq = 1
+
+[[sponsors]]
+member_id = "thomas"
+palegis_name = "THOMAS"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "kinsey"
+palegis_name = "KINSEY"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "neilson"
+palegis_name = "NEILSON"
+role = "co"
+seq = 2

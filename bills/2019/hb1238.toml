@@ -1,0 +1,47 @@
+bill_id = "hb1238"
+chamber = "house"
+outcome = "died"
+palegis_id = "20190HB1238"
+prime_sponsor = "masser"
+session_year = "2019"
+status = "Referred to TRANSPORTATION, April 17, 2019 [House]"
+title = "An Act amending Title 27 (Environmental Resources) of the Pennsylvania Consolidated Statutes, in waste transportation safety, further providing for definitions."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2019/hb1238"
+
+[[actions]]
+action = "Referred to"
+body = "TRANSPORTATION"
+chamber = "house"
+date = "2019-04-17"
+full_action = "Referred to TRANSPORTATION, April 17, 2019 [House]"
+pn = "1472"
+seq = 1
+
+[[printers_numbers]]
+pn = "1472"
+seq = 1
+
+[[sponsors]]
+member_id = "masser"
+palegis_name = "MASSER"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "irvin"
+palegis_name = "IRVIN"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "jozwiak"
+palegis_name = "JOZWIAK"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "millard"
+palegis_name = "MILLARD"
+role = "co"
+seq = 3

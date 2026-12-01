@@ -1,0 +1,65 @@
+bill_id = "sb1214"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20230SB1214"
+prime_sponsor = "phillips_hill"
+session_year = "2023"
+status = "Referred to STATE GOVERNMENT, May 29, 2024 [Senate]"
+title = "An Act amending the act of April 9, 1929 (P.L.177, No.175), known as The Administrative Code of 1929, establishing the Office of Information Technology and Chief Information Officer."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2023/sb1214"
+
+[[actions]]
+action = "Referred to"
+body = "STATE GOVERNMENT"
+chamber = "senate"
+date = "2024-05-29"
+full_action = "Referred to STATE GOVERNMENT, May 29, 2024 [Senate]"
+pn = "1645"
+seq = 1
+
+[[printers_numbers]]
+pn = "1645"
+seq = 1
+
+[[sponsors]]
+member_id = "phillips_hill"
+palegis_name = "PHILLIPS-HILL"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "pennycuick"
+palegis_name = "PENNYCUICK"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "regan"
+palegis_name = "REGAN"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "laughlin"
+palegis_name = "LAUGHLIN"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "culver"
+palegis_name = "CULVER"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "ward_judy"
+palegis_name = "J. WARD"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "brooks"
+palegis_name = "BROOKS"
+role = "co"
+seq = 6

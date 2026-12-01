@@ -1,0 +1,47 @@
+bill_id = "sb765"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20210SB0765"
+prime_sponsor = "langerholc"
+session_year = "2021"
+status = "Referred to ENVIRONMENTAL RESOURCES AND ENERGY, June 15, 2021 [Senate]"
+title = 'An Act amending the act of June 8, 1891 (P.L.212, No.184), entitled "An act in relation to cremation of human bodies in this Commonwealth," further providing for permit to cremate and for information for cremation; providing for cremation temperature; further providing for penalties; and providing for definitions and for duties of the Department of Environmental Protection.'
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2021/sb765"
+
+[[actions]]
+action = "Referred to"
+body = "ENVIRONMENTAL RESOURCES AND ENERGY"
+chamber = "senate"
+date = "2021-06-15"
+full_action = "Referred to ENVIRONMENTAL RESOURCES AND ENERGY, June 15, 2021 [Senate]"
+pn = "0906"
+seq = 1
+
+[[printers_numbers]]
+pn = "0906"
+seq = 1
+
+[[sponsors]]
+member_id = "langerholc"
+palegis_name = "LANGERHOLC"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "stefano"
+palegis_name = "STEFANO"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "mensch"
+palegis_name = "MENSCH"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "dush"
+palegis_name = "DUSH"
+role = "co"
+seq = 3

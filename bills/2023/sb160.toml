@@ -1,0 +1,41 @@
+bill_id = "sb160"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20230SB0160"
+prime_sponsor = "brooks"
+session_year = "2023"
+status = "Referred to AGRICULTURE AND RURAL AFFAIRS, Jan. 19, 2023 [Senate]"
+title = "An Act amending Title 3 (Agriculture) of the Pennsylvania Consolidated Statutes, in retail food facility safety, further providing for license required."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2023/sb160"
+
+[[actions]]
+action = "Referred to"
+body = "AGRICULTURE AND RURAL AFFAIRS"
+chamber = "senate"
+date = "2023-01-19"
+full_action = "Referred to AGRICULTURE AND RURAL AFFAIRS, Jan. 19, 2023 [Senate]"
+pn = "0132"
+seq = 1
+
+[[printers_numbers]]
+pn = "0132"
+seq = 1
+
+[[sponsors]]
+member_id = "brooks"
+palegis_name = "BROOKS"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "stefano"
+palegis_name = "STEFANO"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "ward_judy"
+palegis_name = "J. WARD"
+role = "co"
+seq = 2

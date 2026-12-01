@@ -1,0 +1,48 @@
+bill_id = "sr363"
+chamber = "senate"
+outcome = "passed"
+palegis_id = "20230SR0363"
+prime_sponsor = "aument"
+session_year = "2023"
+status = "(Remarks see Senate Journal Page ....), Oct. 21, 2024 [Senate]"
+title = "A Resolution expressing condolences and honoring the life and legacy of the Honorable Noah W. Wenger."
+type = "Senate Resolution"
+url = "https://www.palegis.us/legislation/bills/2023/sr363"
+
+[[actions]]
+action = "Introduced and adopted"
+chamber = "senate"
+date = "2024-10-21"
+full_action = "Introduced and adopted, Oct. 21, 2024 [Senate]"
+pn = "1969"
+seq = 1
+
+[[actions]]
+action = "(Remarks see Senate Journal Page"
+chamber = "senate"
+date = "2024-10-21"
+full_action = "(Remarks see Senate Journal Page ....), Oct. 21, 2024 [Senate]"
+pn = "1969"
+seq = 2
+
+[[printers_numbers]]
+pn = "1969"
+seq = 1
+
+[[sponsors]]
+member_id = "aument"
+palegis_name = "AUMENT"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "martin"
+palegis_name = "MARTIN"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "gebhard"
+palegis_name = "GEBHARD"
+role = "co"
+seq = 2

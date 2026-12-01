@@ -1,0 +1,29 @@
+bill_id = "sb1352"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20210SB1352"
+prime_sponsor = "williams_anthony"
+session_year = "2021"
+status = "Referred to STATE GOVERNMENT, Oct. 11, 2022 [Senate]"
+title = "An Act authorizing the Department of General Services, with the approval of the Governor, to grant and convey to the City of Philadelphia certain land, buildings and improvements situate in the 40th Ward of the City of Philadelphia, Philadelphia County; and making a related repeal."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2021/sb1352"
+
+[[actions]]
+action = "Referred to"
+body = "STATE GOVERNMENT"
+chamber = "senate"
+date = "2022-10-11"
+full_action = "Referred to STATE GOVERNMENT, Oct. 11, 2022 [Senate]"
+pn = "1960"
+seq = 1
+
+[[printers_numbers]]
+pn = "1960"
+seq = 1
+
+[[sponsors]]
+member_id = "williams_anthony"
+palegis_name = "A. WILLIAMS"
+role = "prime"
+seq = 0

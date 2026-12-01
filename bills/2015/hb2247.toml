@@ -1,0 +1,53 @@
+bill_id = "hb2247"
+chamber = "house"
+outcome = "died"
+palegis_id = "20150HB2247"
+prime_sponsor = "grove"
+session_year = "2015"
+status = "Referred to FINANCE, July 7, 2016 [House]"
+title = "An Act amending the act of June 27, 2006 (1st Sp.Sess., P.L.1873, No.1), known as the Taxpayer Relief Act, in taxation by school districts, further providing for adoption of preliminary budget proposals, repealing provisions relating to local tax study commission and further providing for public referendum requirements for increasing certain taxes and for school district tax notices; in State funds formula, providing for Public School Employees' Retirement System pension contribution cost savings; and, in tax relief in cities of the first class, further providing for tax relief."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2015/hb2247"
+
+[[actions]]
+action = "Referred to"
+body = "FINANCE"
+chamber = "house"
+date = "2016-07-07"
+full_action = "Referred to FINANCE, July 7, 2016 [House]"
+pn = "3715"
+seq = 1
+
+[[printers_numbers]]
+pn = "3715"
+seq = 1
+
+[[sponsors]]
+member_id = "grove"
+palegis_name = "GROVE"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "ortitay"
+palegis_name = "ORTITAY"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "phillips_hill_h93"
+palegis_name = "PHILLIPS-HILL"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "saylor"
+palegis_name = "SAYLOR"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "moul"
+palegis_name = "MOUL"
+role = "co"
+seq = 4

@@ -1,0 +1,59 @@
+bill_id = "hb785"
+chamber = "house"
+outcome = "died"
+palegis_id = "20230HB0785"
+prime_sponsor = "rabb"
+session_year = "2023"
+status = "Referred to STATE GOVERNMENT, March 30, 2023 [House]"
+title = "An Act amending the act of June 3, 1937 (P.L.1333, No.320), known as the Pennsylvania Election Code, in nomination of candidates, providing for candidate background check."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2023/hb785"
+
+[[actions]]
+action = "Referred to"
+body = "STATE GOVERNMENT"
+chamber = "house"
+date = "2023-03-30"
+full_action = "Referred to STATE GOVERNMENT, March 30, 2023 [House]"
+pn = "0734"
+seq = 1
+
+[[printers_numbers]]
+pn = "0734"
+seq = 1
+
+[[sponsors]]
+member_id = "rabb"
+palegis_name = "RABB"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "kinsey"
+palegis_name = "KINSEY"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "madden"
+palegis_name = "MADDEN"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "fiedler"
+palegis_name = "FIEDLER"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "sturla"
+palegis_name = "STURLA"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "conklin"
+palegis_name = "CONKLIN"
+role = "co"
+seq = 5

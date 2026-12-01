@@ -1,0 +1,258 @@
+bill_id = "hb599"
+chamber = "house"
+outcome = "died"
+palegis_id = "20170HB0599"
+prime_sponsor = "dunbar"
+session_year = "2017"
+status = "Re-reported as committed, Oct. 15, 2018 [Senate]"
+title = "An Act establishing the Results First Project; and providing for data collection and analysis by the Independent Fiscal Office."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2017/hb599"
+
+[[actions]]
+action = "Referred to"
+body = "APPROPRIATIONS"
+chamber = "house"
+date = "2017-02-23"
+full_action = "Referred to APPROPRIATIONS, Feb. 23, 2017 [House]"
+pn = "0629"
+seq = 1
+
+[[actions]]
+action = "Reported as committed"
+body = "APPROPRIATIONS"
+chamber = "house"
+date = "2017-03-13"
+full_action = "Reported as committed, March 13, 2017 [House]"
+pn = "0629"
+seq = 2
+
+[[actions]]
+action = "First consideration"
+chamber = "house"
+date = "2017-03-13"
+full_action = "First consideration, March 13, 2017 [House]"
+pn = "0629"
+seq = 3
+
+[[actions]]
+action = "Laid on the table"
+chamber = "house"
+date = "2017-03-13"
+full_action = "Laid on the table, March 13, 2017 [House]"
+pn = "0629"
+seq = 4
+
+[[actions]]
+action = "Removed from table"
+chamber = "house"
+date = "2017-05-09"
+full_action = "Removed from table, May 9, 2017 [House]"
+pn = "0629"
+seq = 5
+
+[[actions]]
+action = "Second consideration"
+chamber = "house"
+date = "2017-05-10"
+full_action = "Second consideration, May 10, 2017 [House]"
+pn = "0629"
+seq = 6
+
+[[actions]]
+action = "Re-committed to"
+body = "APPROPRIATIONS"
+chamber = "house"
+date = "2017-05-10"
+full_action = "Re-committed to APPROPRIATIONS, May 10, 2017 [House]"
+pn = "0629"
+seq = 7
+
+[[actions]]
+action = "Re-reported as committed"
+body = "APPROPRIATIONS"
+chamber = "house"
+date = "2017-05-22"
+full_action = "Re-reported as committed, May 22, 2017 [House]"
+pn = "0629"
+seq = 8
+
+[[actions]]
+action = "Third consideration and final passage"
+chamber = "house"
+date = "2017-05-22"
+full_action = "Third consideration and final passage, May 22, 2017 (194-0) [House]"
+pn = "0629"
+seq = 9
+tally = "194-0"
+
+[[actions]]
+action = "In the Senate"
+chamber = "senate"
+full_action = "In the Senate [Senate]"
+pn = "0629"
+seq = 10
+
+[[actions]]
+action = "Referred to"
+body = "STATE GOVERNMENT"
+chamber = "senate"
+date = "2017-05-31"
+full_action = "Referred to STATE GOVERNMENT, May 31, 2017 [Senate]"
+pn = "0629"
+seq = 11
+
+[[actions]]
+action = "Reported as committed"
+body = "STATE GOVERNMENT"
+chamber = "senate"
+date = "2017-06-14"
+full_action = "Reported as committed, June 14, 2017 [Senate]"
+pn = "0629"
+seq = 12
+
+[[actions]]
+action = "First consideration"
+chamber = "senate"
+date = "2017-06-14"
+full_action = "First consideration, June 14, 2017 [Senate]"
+pn = "0629"
+seq = 13
+
+[[actions]]
+action = "Second consideration"
+chamber = "senate"
+date = "2017-06-26"
+full_action = "Second consideration, June 26, 2017 [Senate]"
+pn = "0629"
+seq = 14
+
+[[actions]]
+action = "Re-referred to"
+body = "APPROPRIATIONS"
+chamber = "senate"
+date = "2017-06-26"
+full_action = "Re-referred to APPROPRIATIONS, June 26, 2017 [Senate]"
+pn = "0629"
+seq = 15
+
+[[actions]]
+action = "Re-reported as committed"
+body = "APPROPRIATIONS"
+chamber = "senate"
+date = "2018-10-15"
+full_action = "Re-reported as committed, Oct. 15, 2018 [Senate]"
+pn = "0629"
+seq = 16
+
+[[printers_numbers]]
+pn = "0629"
+seq = 1
+
+[[sponsors]]
+member_id = "dunbar"
+palegis_name = "DUNBAR"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "cutler"
+palegis_name = "CUTLER"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "gabler"
+palegis_name = "GABLER"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "greiner"
+palegis_name = "GREINER"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "grove"
+palegis_name = "GROVE"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "mentzer"
+palegis_name = "MENTZER"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "millard"
+palegis_name = "MILLARD"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "pickett"
+palegis_name = "PICKETT"
+role = "co"
+seq = 7
+
+[[sponsors]]
+member_id = "reed"
+palegis_name = "REED"
+role = "co"
+seq = 8
+
+[[sponsors]]
+member_id = "reese"
+palegis_name = "REESE"
+role = "co"
+seq = 9
+
+[[sponsors]]
+member_id = "ryan"
+palegis_name = "RYAN"
+role = "co"
+seq = 10
+
+[[sponsors]]
+member_id = "saylor"
+palegis_name = "SAYLOR"
+role = "co"
+seq = 11
+
+[[sponsors]]
+member_id = "ward_h80"
+palegis_name = "WARD"
+role = "co"
+seq = 12
+
+[[sponsors]]
+member_id = "watson"
+palegis_name = "WATSON"
+role = "co"
+seq = 13
+
+[[sponsors]]
+member_id = "rader"
+palegis_name = "RADER"
+role = "co"
+seq = 14
+
+[[sponsors]]
+member_id = "phillips_hill_h93"
+palegis_name = "PHILLIPS-HILL"
+role = "co"
+seq = 15
+
+[[sponsors]]
+member_id = "miccarelli"
+palegis_name = "MICCARELLI"
+role = "co"
+seq = 16
+
+[[sponsors]]
+member_id = "nelson_eric"
+palegis_name = "NELSON"
+role = "co"
+seq = 17

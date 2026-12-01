@@ -1,0 +1,47 @@
+bill_id = "sb1347"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20210SB1347"
+prime_sponsor = "boscola"
+session_year = "2021"
+status = "Referred to JUDICIARY, Sept. 29, 2022 [Senate]"
+title = "An Act amending Title 18 (Crimes and Offenses) of the Pennsylvania Consolidated Statutes, in other offenses, providing for sky lantern tethering."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2021/sb1347"
+
+[[actions]]
+action = "Referred to"
+body = "JUDICIARY"
+chamber = "senate"
+date = "2022-09-29"
+full_action = "Referred to JUDICIARY, Sept. 29, 2022 [Senate]"
+pn = "1948"
+seq = 1
+
+[[printers_numbers]]
+pn = "1948"
+seq = 1
+
+[[sponsors]]
+member_id = "boscola"
+palegis_name = "BOSCOLA"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "fontana"
+palegis_name = "FONTANA"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "schwank"
+palegis_name = "SCHWANK"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "yudichak"
+palegis_name = "YUDICHAK"
+role = "co"
+seq = 3

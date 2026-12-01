@@ -1,0 +1,47 @@
+bill_id = "sb661"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20170SB0661"
+prime_sponsor = "greenleaf"
+session_year = "2017"
+status = "Referred to BANKING AND INSURANCE, May 2, 2017 [Senate]"
+title = "An Act amending Title 40 (Insurance) of the Pennsylvania Consolidated Statutes, in regulation of insurers and related persons generally, providing for external review."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2017/sb661"
+
+[[actions]]
+action = "Referred to"
+body = "BANKING AND INSURANCE"
+chamber = "senate"
+date = "2017-05-02"
+full_action = "Referred to BANKING AND INSURANCE, May 2, 2017 [Senate]"
+pn = "0779"
+seq = 1
+
+[[printers_numbers]]
+pn = "0779"
+seq = 1
+
+[[sponsors]]
+member_id = "greenleaf"
+palegis_name = "GREENLEAF"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "yudichak"
+palegis_name = "YUDICHAK"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "tartaglione"
+palegis_name = "TARTAGLIONE"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "brewster"
+palegis_name = "BREWSTER"
+role = "co"
+seq = 3

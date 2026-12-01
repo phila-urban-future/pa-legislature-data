@@ -1,0 +1,35 @@
+bill_id = "sb1023"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20230SB1023"
+prime_sponsor = "coleman"
+session_year = "2023"
+status = "Referred to STATE GOVERNMENT, Jan. 2, 2024 [Senate]"
+title = "An Act amending the act of April 9, 1929 (P.L.177, No.175), known as The Administrative Code of 1929, in disposition of Commonwealth surplus land, further providing for definitions, for annual property survey, for property disposition and for conditions upon conveyance; and making an editorial change."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2023/sb1023"
+
+[[actions]]
+action = "Referred to"
+body = "STATE GOVERNMENT"
+chamber = "senate"
+date = "2024-01-02"
+full_action = "Referred to STATE GOVERNMENT, Jan. 2, 2024 [Senate]"
+pn = "1304"
+seq = 1
+
+[[printers_numbers]]
+pn = "1304"
+seq = 1
+
+[[sponsors]]
+member_id = "coleman"
+palegis_name = "COLEMAN"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "rothman"
+palegis_name = "ROTHMAN"
+role = "co"
+seq = 1

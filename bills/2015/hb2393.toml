@@ -1,0 +1,65 @@
+bill_id = "hb2393"
+chamber = "house"
+outcome = "died"
+palegis_id = "20150HB2393"
+prime_sponsor = "taylor"
+session_year = "2015"
+status = "Referred to JUDICIARY, Oct. 5, 2016 [House]"
+title = "An Act amending Title 42 (Judiciary and Judicial Procedure) of the Pennsylvania Consolidated Statutes, in governance of the system, further providing for establishment of fees and charges."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2015/hb2393"
+
+[[actions]]
+action = "Referred to"
+body = "JUDICIARY"
+chamber = "house"
+date = "2016-10-05"
+full_action = "Referred to JUDICIARY, Oct. 5, 2016 [House]"
+pn = "3993"
+seq = 1
+
+[[printers_numbers]]
+pn = "3993"
+seq = 1
+
+[[sponsors]]
+member_id = "taylor"
+palegis_name = "TAYLOR"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "saylor"
+palegis_name = "SAYLOR"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "keller"
+palegis_name = "W. KELLER"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "godshall"
+palegis_name = "GODSHALL"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "costa_h21"
+palegis_name = "D. COSTA"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "jozwiak"
+palegis_name = "JOZWIAK"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "neilson"
+palegis_name = "NEILSON"
+role = "co"
+seq = 6

@@ -1,0 +1,29 @@
+bill_id = "sr320"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20210SR0320"
+prime_sponsor = "hughes"
+session_year = "2021"
+status = "Referred to RULES AND EXECUTIVE NOMINATIONS, June 23, 2022 [Senate]"
+title = 'A Resolution recognizing the month of June 2022 as "Black Music Appreciation Month" in Pennsylvania.'
+type = "Senate Resolution"
+url = "https://www.palegis.us/legislation/bills/2021/sr320"
+
+[[actions]]
+action = "Referred to"
+body = "RULES AND EXECUTIVE NOMINATIONS"
+chamber = "senate"
+date = "2022-06-23"
+full_action = "Referred to RULES AND EXECUTIVE NOMINATIONS, June 23, 2022 [Senate]"
+pn = "1816"
+seq = 1
+
+[[printers_numbers]]
+pn = "1816"
+seq = 1
+
+[[sponsors]]
+member_id = "hughes"
+palegis_name = "HUGHES"
+role = "prime"
+seq = 0

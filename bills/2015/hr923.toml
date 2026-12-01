@@ -1,0 +1,51 @@
+bill_id = "hr923"
+chamber = "house"
+outcome = "passed"
+palegis_id = "20150HR0923"
+prime_sponsor = "kinsey"
+session_year = "2015"
+status = "(Remarks see House Journal Page 1199-1200), June 15, 2016 [House]"
+title = 'A Resolution observing June 19, 2016, as "Juneteenth Independence Day" in Pennsylvania in recognition of June 19, 1865, the date on which slavery was abolished finally in all regions of the United States.'
+type = "House Resolution"
+url = "https://www.palegis.us/legislation/bills/2015/hr923"
+
+[[actions]]
+action = "INTRODUCED AS NONCONTROVERSIAL RESOLUTION UNDER RULE 35"
+chamber = "house"
+date = "2016-06-09"
+full_action = "INTRODUCED AS NONCONTROVERSIAL RESOLUTION UNDER RULE 35, June 9, 2016 [House]"
+pn = "3478"
+seq = 1
+
+[[actions]]
+action = "Adopted"
+chamber = "house"
+date = "2016-06-15"
+full_action = "Adopted, June 15, 2016 (193-0) [House]"
+pn = "3478"
+seq = 2
+tally = "193-0"
+
+[[actions]]
+action = "(Remarks see House Journal Page"
+chamber = "house"
+date = "2016-06-15"
+full_action = "(Remarks see House Journal Page 1199-1200), June 15, 2016 [House]"
+pn = "3478"
+seq = 3
+
+[[printers_numbers]]
+pn = "3478"
+seq = 1
+
+[[sponsors]]
+member_id = "kinsey"
+palegis_name = "KINSEY"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "brown_h189"
+palegis_name = "R. BROWN"
+role = "co"
+seq = 1

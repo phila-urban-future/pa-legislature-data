@@ -1,0 +1,79 @@
+bill_id = "sb1075"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20230SB1075"
+prime_sponsor = "flynn"
+session_year = "2023"
+status = "(Remarks see Senate Journal Page 545), June 25, 2024 [Senate]"
+title = "A Joint Resolution proposing an amendment to the Constitution of the Commonwealth of Pennsylvania, further providing for exemptions and special provisions."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2023/sb1075"
+
+[[actions]]
+action = "Referred to"
+body = "STATE GOVERNMENT"
+chamber = "senate"
+date = "2024-02-12"
+full_action = "Referred to STATE GOVERNMENT, Feb. 12, 2024 [Senate]"
+pn = "1376"
+seq = 1
+
+[[actions]]
+action = "(Remarks see Senate Journal Page"
+chamber = "senate"
+date = "2024-06-25"
+full_action = "(Remarks see Senate Journal Page 545), June 25, 2024 [Senate]"
+pn = "1376"
+seq = 2
+
+[[printers_numbers]]
+pn = "1376"
+seq = 1
+
+[[sponsors]]
+member_id = "flynn"
+palegis_name = "FLYNN"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "boscola"
+palegis_name = "BOSCOLA"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "fontana"
+palegis_name = "FONTANA"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "brewster"
+palegis_name = "BREWSTER"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "kearney"
+palegis_name = "KEARNEY"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "kane"
+palegis_name = "KANE"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "street"
+palegis_name = "STREET"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "saval"
+palegis_name = "SAVAL"
+role = "co"
+seq = 7

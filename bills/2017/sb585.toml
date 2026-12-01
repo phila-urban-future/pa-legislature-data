@@ -1,0 +1,65 @@
+bill_id = "sb585"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20170SB0585"
+prime_sponsor = "stefano"
+session_year = "2017"
+status = "Referred to APPROPRIATIONS, April 6, 2017 [Senate]"
+title = "An Act prohibiting certain payments from the State Treasury and certain activities of Commonwealth departments during a budget impasse; establishing the Budget Impasse Critical Services Fund; and providing for disbursements from the fund and other special funds during a budget impasse."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2017/sb585"
+
+[[actions]]
+action = "Referred to"
+body = "APPROPRIATIONS"
+chamber = "senate"
+date = "2017-04-06"
+full_action = "Referred to APPROPRIATIONS, April 6, 2017 [Senate]"
+pn = "0655"
+seq = 1
+
+[[printers_numbers]]
+pn = "0655"
+seq = 1
+
+[[sponsors]]
+member_id = "stefano"
+palegis_name = "STEFANO"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "white_s41"
+palegis_name = "WHITE"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "greenleaf"
+palegis_name = "GREENLEAF"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "rafferty"
+palegis_name = "RAFFERTY"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "vogel"
+palegis_name = "VOGEL"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "wagner"
+palegis_name = "WAGNER"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "vulakovich"
+palegis_name = "VULAKOVICH"
+role = "co"
+seq = 6

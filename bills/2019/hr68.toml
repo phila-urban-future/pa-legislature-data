@@ -1,0 +1,29 @@
+bill_id = "hr68"
+chamber = "house"
+outcome = "died"
+palegis_id = "20190HR0068"
+prime_sponsor = "kenyatta"
+session_year = "2019"
+status = "Referred to HEALTH, March 18, 2019 [House]"
+title = "A Resolution recognizing poverty as a public health crisis in this Commonwealth that leads to a myriad of individual and societal harms."
+type = "House Resolution"
+url = "https://www.palegis.us/legislation/bills/2019/hr68"
+
+[[actions]]
+action = "Referred to"
+body = "HEALTH"
+chamber = "house"
+date = "2019-03-18"
+full_action = "Referred to HEALTH, March 18, 2019 [House]"
+pn = "0953"
+seq = 1
+
+[[printers_numbers]]
+pn = "0953"
+seq = 1
+
+[[sponsors]]
+member_id = "kenyatta"
+palegis_name = "KENYATTA"
+role = "prime"
+seq = 0

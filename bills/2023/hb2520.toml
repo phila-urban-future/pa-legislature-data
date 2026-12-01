@@ -1,0 +1,47 @@
+bill_id = "hb2520"
+chamber = "house"
+outcome = "died"
+palegis_id = "20230HB2520"
+prime_sponsor = "waxman"
+session_year = "2023"
+status = "Referred to GAMING OVERSIGHT, July 30, 2024 [House]"
+title = "An Act amending the act of December 19, 1988 (P.L.1262, No.156), known as the Local Option Small Games of Chance Act, providing for nonbanking games; imposing duties on the Pennsylvania Gaming Control Board and the Department of Drug and Alcohol Programs; and imposing penalties."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2023/hb2520"
+
+[[actions]]
+action = "Referred to"
+body = "GAMING OVERSIGHT"
+chamber = "house"
+date = "2024-07-30"
+full_action = "Referred to GAMING OVERSIGHT, July 30, 2024 [House]"
+pn = "3543"
+seq = 1
+
+[[printers_numbers]]
+pn = "3543"
+seq = 1
+
+[[sponsors]]
+member_id = "waxman"
+palegis_name = "WAXMAN"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "davis"
+palegis_name = "T. DAVIS"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "hill_evans"
+palegis_name = "HILL-EVANS"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "green"
+palegis_name = "GREEN"
+role = "co"
+seq = 3

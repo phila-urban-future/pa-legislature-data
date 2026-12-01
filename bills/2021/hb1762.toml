@@ -1,0 +1,47 @@
+bill_id = "hb1762"
+chamber = "house"
+outcome = "died"
+palegis_id = "20210HB1762"
+prime_sponsor = "flood"
+session_year = "2021"
+status = "Referred to LABOR AND INDUSTRY, Aug. 5, 2021 [House]"
+title = 'An Act amending the act of December 19, 1975 (P.L.604, No.173), entitled "An act to facilitate the use of electronic funds transfer systems by providing that credits to accounts in financial institutions designated by recipients shall satisfy legal requirements for payments by cash or checks," further providing for payroll card accounts.'
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2021/hb1762"
+
+[[actions]]
+action = "Referred to"
+body = "LABOR AND INDUSTRY"
+chamber = "house"
+date = "2021-08-05"
+full_action = "Referred to LABOR AND INDUSTRY, Aug. 5, 2021 [House]"
+pn = "1996"
+seq = 1
+
+[[printers_numbers]]
+pn = "1996"
+seq = 1
+
+[[sponsors]]
+member_id = "flood"
+palegis_name = "FLOOD"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "hennessey"
+palegis_name = "HENNESSEY"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "bernstine_h10"
+palegis_name = "BERNSTINE"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "mizgorski"
+palegis_name = "MIZGORSKI"
+role = "co"
+seq = 3

@@ -1,0 +1,47 @@
+bill_id = "hb387"
+chamber = "house"
+outcome = "died"
+palegis_id = "20230HB0387"
+prime_sponsor = "heffley"
+session_year = "2023"
+status = "Referred to JUDICIARY, March 14, 2023 [House]"
+title = "An Act amending Title 18 (Crimes and Offenses) of the Pennsylvania Consolidated Statutes, in forgery and fraudulent practices, providing for the offense of benefit transfer device fraud."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2023/hb387"
+
+[[actions]]
+action = "Referred to"
+body = "JUDICIARY"
+chamber = "house"
+date = "2023-03-14"
+full_action = "Referred to JUDICIARY, March 14, 2023 [House]"
+pn = "0354"
+seq = 1
+
+[[printers_numbers]]
+pn = "0354"
+seq = 1
+
+[[sponsors]]
+member_id = "heffley"
+palegis_name = "HEFFLEY"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "irvin"
+palegis_name = "IRVIN"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "james"
+palegis_name = "JAMES"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "rowe"
+palegis_name = "ROWE"
+role = "co"
+seq = 3

@@ -1,0 +1,36 @@
+bill_id = "sr172"
+chamber = "senate"
+outcome = "passed"
+palegis_id = "20170SR0172"
+prime_sponsor = "stefano"
+session_year = "2017"
+status = "(Remarks see Senate Journal Page 874), July 26, 2017 [Senate]"
+title = 'A Resolution designating the week of July 22 through 29, 2017, as "Nine for Nine Fifteenth Anniversary Remembrance Week" in Pennsylvania, commemorating the 15th anniversary of the heroic and unyielding efforts of those persons involved in the rescue of the nine coal miners trapped in the Quecreek coal mine, Somerset County, from July 24 through 28, 2002.'
+type = "Senate Resolution"
+url = "https://www.palegis.us/legislation/bills/2017/sr172"
+
+[[actions]]
+action = "Introduced and adopted"
+chamber = "senate"
+date = "2017-07-26"
+full_action = "Introduced and adopted, July 26, 2017 [Senate]"
+pn = "1096"
+seq = 1
+
+[[actions]]
+action = "(Remarks see Senate Journal Page"
+chamber = "senate"
+date = "2017-07-26"
+full_action = "(Remarks see Senate Journal Page 874), July 26, 2017 [Senate]"
+pn = "1096"
+seq = 2
+
+[[printers_numbers]]
+pn = "1096"
+seq = 1
+
+[[sponsors]]
+member_id = "stefano"
+palegis_name = "STEFANO"
+role = "prime"
+seq = 0

@@ -1,0 +1,146 @@
+bill_id = "hb2010"
+chamber = "house"
+outcome = "died"
+palegis_id = "20170HB2010"
+prime_sponsor = "o_brien"
+session_year = "2017"
+status = "Laid on the table, June 4, 2018 [House]"
+title = "An Act amending Title 1 (General Provisions) of the Pennsylvania Consolidated Statutes, in rules of construction, further providing for definitions."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2017/hb2010"
+
+[[actions]]
+action = "Referred to"
+body = "URBAN AFFAIRS"
+chamber = "house"
+date = "2017-12-21"
+full_action = "Referred to URBAN AFFAIRS, Dec. 21, 2017 [House]"
+pn = "2844"
+seq = 1
+
+[[actions]]
+action = "Reported as amended"
+body = "URBAN AFFAIRS"
+chamber = "house"
+date = "2018-03-12"
+full_action = "Reported as amended, March 12, 2018 [House]"
+pn = "3126"
+seq = 2
+
+[[actions]]
+action = "First consideration"
+chamber = "house"
+date = "2018-03-12"
+full_action = "First consideration, March 12, 2018 [House]"
+pn = "3126"
+seq = 3
+
+[[actions]]
+action = "Laid on the table"
+chamber = "house"
+date = "2018-03-12"
+full_action = "Laid on the table, March 12, 2018 [House]"
+pn = "3126"
+seq = 4
+
+[[actions]]
+action = "Removed from table"
+chamber = "house"
+date = "2018-06-04"
+full_action = "Removed from table, June 4, 2018 [House]"
+pn = "3126"
+seq = 5
+
+[[actions]]
+action = "Laid on the table"
+chamber = "house"
+date = "2018-06-04"
+full_action = "Laid on the table, June 4, 2018 [House]"
+pn = "3126"
+seq = 6
+
+[[printers_numbers]]
+pn = "3126"
+seq = 1
+
+[[printers_numbers]]
+pn = "2844"
+seq = 2
+
+[[sponsors]]
+member_id = "o_brien"
+palegis_name = "O'BRIEN"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "watson"
+palegis_name = "WATSON"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "caltagirone"
+palegis_name = "CALTAGIRONE"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "millard"
+palegis_name = "MILLARD"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "barbin"
+palegis_name = "BARBIN"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "bradford"
+palegis_name = "BRADFORD"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "donatucci"
+palegis_name = "DONATUCCI"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "driscoll"
+palegis_name = "DRISCOLL"
+role = "co"
+seq = 7
+
+[[sponsors]]
+member_id = "hill_evans"
+palegis_name = "HILL-EVANS"
+role = "co"
+seq = 8
+
+[[sponsors]]
+member_id = "schlossberg"
+palegis_name = "SCHLOSSBERG"
+role = "co"
+seq = 9
+
+[[sponsors]]
+member_id = "solomon"
+palegis_name = "SOLOMON"
+role = "co"
+seq = 10
+
+[[sponsors]]
+member_id = "costa_h21"
+palegis_name = "D. COSTA"
+role = "co"
+seq = 11
+
+[[sponsors]]
+member_id = "neilson"
+palegis_name = "NEILSON"
+role = "co"
+seq = 12

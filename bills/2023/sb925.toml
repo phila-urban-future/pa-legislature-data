@@ -1,0 +1,53 @@
+bill_id = "sb925"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20230SB0925"
+prime_sponsor = "comitta"
+session_year = "2023"
+status = "Referred to AGRICULTURE AND RURAL AFFAIRS, Sept. 14, 2023 [Senate]"
+title = "An Act amending Title 3 (Agriculture) of the Pennsylvania Consolidated Statutes, in bees, providing for apiary registration and for notification of pesticide application."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2023/sb925"
+
+[[actions]]
+action = "Referred to"
+body = "AGRICULTURE AND RURAL AFFAIRS"
+chamber = "senate"
+date = "2023-09-14"
+full_action = "Referred to AGRICULTURE AND RURAL AFFAIRS, Sept. 14, 2023 [Senate]"
+pn = "1082"
+seq = 1
+
+[[printers_numbers]]
+pn = "1082"
+seq = 1
+
+[[sponsors]]
+member_id = "comitta"
+palegis_name = "COMITTA"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "fontana"
+palegis_name = "FONTANA"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "santarsiero"
+palegis_name = "SANTARSIERO"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "schwank"
+palegis_name = "SCHWANK"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "cappelletti"
+palegis_name = "CAPPELLETTI"
+role = "co"
+seq = 4

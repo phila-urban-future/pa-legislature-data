@@ -1,0 +1,71 @@
+bill_id = "hb1127"
+chamber = "house"
+outcome = "died"
+palegis_id = "20170HB1127"
+prime_sponsor = "matzie"
+session_year = "2017"
+status = "Referred to JUDICIARY, April 10, 2017 [House]"
+title = "An Act amending Title 42 (Judiciary and Judicial Procedure) of the Pennsylvania Consolidated Statutes, in juries and jurors, further providing for compensation of and travel allowance for jurors."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2017/hb1127"
+
+[[actions]]
+action = "Referred to"
+body = "JUDICIARY"
+chamber = "house"
+date = "2017-04-10"
+full_action = "Referred to JUDICIARY, April 10, 2017 [House]"
+pn = "1331"
+seq = 1
+
+[[printers_numbers]]
+pn = "1331"
+seq = 1
+
+[[sponsors]]
+member_id = "matzie"
+palegis_name = "MATZIE"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "costa_h21"
+palegis_name = "D. COSTA"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "readshaw"
+palegis_name = "READSHAW"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "kulik"
+palegis_name = "KULIK"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "keller"
+palegis_name = "W. KELLER"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "bullock"
+palegis_name = "BULLOCK"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "kinsey"
+palegis_name = "KINSEY"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "rozzi"
+palegis_name = "ROZZI"
+role = "co"
+seq = 7

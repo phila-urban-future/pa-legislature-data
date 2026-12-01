@@ -1,0 +1,122 @@
+bill_id = "hb1728"
+chamber = "house"
+outcome = "died"
+palegis_id = "20210HB1728"
+prime_sponsor = "struzzi"
+session_year = "2021"
+status = "Laid on the table, March 30, 2022 [House]"
+title = "An act amending Title 24 (Education) of the Pennsylvania Consolidated Statutes, establishing the Adult Education Workforce Recovery Grant Program, establishing the Adult Education and Workforce Recovery Grant Program Fund and making an appropriation."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2021/hb1728"
+
+[[actions]]
+action = "Referred to"
+body = "EDUCATION"
+chamber = "house"
+date = "2021-07-20"
+full_action = "Referred to EDUCATION, July 20, 2021 [House]"
+pn = "1958"
+seq = 1
+
+[[actions]]
+action = "Reported as amended"
+body = "EDUCATION"
+chamber = "house"
+date = "2021-12-13"
+full_action = "Reported as amended, Dec. 13, 2021 [House]"
+pn = "2510"
+seq = 2
+
+[[actions]]
+action = "First consideration"
+chamber = "house"
+date = "2021-12-13"
+full_action = "First consideration, Dec. 13, 2021 [House]"
+pn = "2510"
+seq = 3
+
+[[actions]]
+action = "Laid on the table"
+chamber = "house"
+date = "2021-12-13"
+full_action = "Laid on the table, Dec. 13, 2021 [House]"
+pn = "2510"
+seq = 4
+
+[[actions]]
+action = "Removed from table"
+chamber = "house"
+date = "2022-03-30"
+full_action = "Removed from table, March 30, 2022 [House]"
+pn = "2510"
+seq = 5
+
+[[actions]]
+action = "Laid on the table"
+chamber = "house"
+date = "2022-03-30"
+full_action = "Laid on the table, March 30, 2022 [House]"
+pn = "2510"
+seq = 6
+
+[[printers_numbers]]
+pn = "2510"
+seq = 1
+
+[[printers_numbers]]
+pn = "1958"
+seq = 2
+
+[[sponsors]]
+member_id = "struzzi"
+palegis_name = "STRUZZI"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "hill_evans"
+palegis_name = "HILL-EVANS"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "ryan"
+palegis_name = "RYAN"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "cox"
+palegis_name = "COX"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "ciresi"
+palegis_name = "CIRESI"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "delrosso"
+palegis_name = "LEWIS DELROSSO"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "sturla"
+palegis_name = "STURLA"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "mackenzie_h134"
+palegis_name = "R. MACKENZIE"
+role = "co"
+seq = 7
+
+[[sponsors]]
+member_id = "rigby"
+palegis_name = "RIGBY"
+role = "co"
+seq = 8

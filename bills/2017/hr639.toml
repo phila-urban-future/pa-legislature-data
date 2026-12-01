@@ -1,0 +1,29 @@
+bill_id = "hr639"
+chamber = "house"
+outcome = "died"
+palegis_id = "20170HR0639"
+prime_sponsor = "kaufer"
+session_year = "2017"
+status = "Referred to HEALTH, Jan. 22, 2018 [House]"
+title = "A Resolution urging the Congress of the United States to grant consent to several states to negotiate and enter into compacts for the purpose of establishing the residency verification interstate compact."
+type = "House Resolution"
+url = "https://www.palegis.us/legislation/bills/2017/hr639"
+
+[[actions]]
+action = "Referred to"
+body = "HEALTH"
+chamber = "house"
+date = "2018-01-22"
+full_action = "Referred to HEALTH, Jan. 22, 2018 [House]"
+pn = "2885"
+seq = 1
+
+[[printers_numbers]]
+pn = "2885"
+seq = 1
+
+[[sponsors]]
+member_id = "kaufer"
+palegis_name = "KAUFER"
+role = "prime"
+seq = 0

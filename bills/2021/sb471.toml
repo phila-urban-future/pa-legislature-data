@@ -1,0 +1,98 @@
+bill_id = "sb471"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20210SB0471"
+prime_sponsor = "mastriano"
+session_year = "2021"
+status = "Laid on the table (Pursuant to Senate Rule 9), April 13, 2022 [Senate]"
+title = "An Act prohibiting the mandatory COVID-19 vaccination of Pennsylvania residents by the Commonwealth, political subdivisions or as a condition of employment."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2021/sb471"
+
+[[actions]]
+action = "Referred to"
+body = "HEALTH AND HUMAN SERVICES"
+chamber = "senate"
+date = "2021-03-25"
+full_action = "Referred to HEALTH AND HUMAN SERVICES, March 25, 2021 [Senate]"
+pn = "0494"
+seq = 1
+
+[[actions]]
+action = "Reported as amended"
+body = "HEALTH AND HUMAN SERVICES"
+chamber = "senate"
+date = "2021-11-08"
+full_action = "Reported as amended, Nov. 8, 2021 [Senate]"
+pn = "1211"
+seq = 2
+
+[[actions]]
+action = "First consideration"
+chamber = "senate"
+date = "2021-11-08"
+full_action = "First consideration, Nov. 8, 2021 [Senate]"
+pn = "1211"
+seq = 3
+
+[[actions]]
+action = "Laid on the table"
+chamber = "senate"
+date = "2022-01-26"
+full_action = "Laid on the table, Jan. 26, 2022 [Senate]"
+pn = "1211"
+seq = 4
+
+[[actions]]
+action = "Removed from table"
+chamber = "senate"
+date = "2022-01-26"
+full_action = "Removed from table, Jan. 26, 2022 [Senate]"
+pn = "1211"
+seq = 5
+
+[[actions]]
+action = "Laid on the table (Pursuant to Senate Rule 9)"
+chamber = "senate"
+date = "2022-04-13"
+full_action = "Laid on the table (Pursuant to Senate Rule 9), April 13, 2022 [Senate]"
+pn = "1211"
+seq = 6
+
+[[printers_numbers]]
+pn = "1211"
+seq = 1
+
+[[printers_numbers]]
+pn = "0494"
+seq = 2
+
+[[sponsors]]
+member_id = "mastriano"
+palegis_name = "MASTRIANO"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "hutchinson"
+palegis_name = "HUTCHINSON"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "scavello"
+palegis_name = "SCAVELLO"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "regan"
+palegis_name = "REGAN"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "pittman"
+palegis_name = "PITTMAN"
+role = "co"
+seq = 4

@@ -1,0 +1,100 @@
+bill_id = "hb707"
+chamber = "house"
+outcome = "died"
+palegis_id = "20190HB0707"
+prime_sponsor = "zimmerman"
+session_year = "2019"
+status = "Laid on the table, Sept. 30, 2020 [House]"
+title = "An Act amending the act of May 1, 1984 (P.L.206, No.43), known as the Pennsylvania Safe Drinking Water Act, further providing for definitions and for variances and exemptions."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2019/hb707"
+
+[[actions]]
+action = "Referred to"
+body = "ENVIRONMENTAL RESOURCES AND ENERGY"
+chamber = "house"
+date = "2019-03-05"
+full_action = "Referred to ENVIRONMENTAL RESOURCES AND ENERGY, March 5, 2019 [House]"
+pn = "0732"
+seq = 1
+
+[[actions]]
+action = "Reported as amended"
+body = "ENVIRONMENTAL RESOURCES AND ENERGY"
+chamber = "house"
+date = "2020-09-30"
+full_action = "Reported as amended, Sept. 30, 2020 [House]"
+pn = "4460"
+seq = 2
+
+[[actions]]
+action = "First consideration"
+chamber = "house"
+date = "2020-09-30"
+full_action = "First consideration, Sept. 30, 2020 [House]"
+pn = "4460"
+seq = 3
+
+[[actions]]
+action = "Laid on the table"
+chamber = "house"
+date = "2020-09-30"
+full_action = "Laid on the table, Sept. 30, 2020 [House]"
+pn = "4460"
+seq = 4
+
+[[printers_numbers]]
+pn = "4460"
+seq = 1
+
+[[printers_numbers]]
+pn = "0732"
+seq = 2
+
+[[sponsors]]
+member_id = "zimmerman"
+palegis_name = "ZIMMERMAN"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "hickernell"
+palegis_name = "HICKERNELL"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "millard"
+palegis_name = "MILLARD"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "miller_brett"
+palegis_name = "B. MILLER"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "roae"
+palegis_name = "ROAE"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "ryan"
+palegis_name = "RYAN"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "schemel"
+palegis_name = "SCHEMEL"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "keefer_h92"
+palegis_name = "KEEFER"
+role = "co"
+seq = 7

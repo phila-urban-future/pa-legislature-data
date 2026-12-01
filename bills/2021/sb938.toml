@@ -1,0 +1,62 @@
+bill_id = "sb938"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20210SB0938"
+prime_sponsor = "brooks"
+session_year = "2021"
+status = "Laid on the table (Pursuant to Senate Rule 9), Feb. 7, 2022 [Senate]"
+title = "An Act amending the act of April 9, 1929 (P.L.177, No.175), known as The Administrative Code of 1929, in powers and duties of the Department of Drug and Alcohol Programs, further providing for powers and duties."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2021/sb938"
+
+[[actions]]
+action = "Referred to"
+body = "HEALTH AND HUMAN SERVICES"
+chamber = "senate"
+date = "2021-11-05"
+full_action = "Referred to HEALTH AND HUMAN SERVICES, Nov. 5, 2021 [Senate]"
+pn = "1205"
+seq = 1
+
+[[actions]]
+action = "Reported as committed"
+body = "HEALTH AND HUMAN SERVICES"
+chamber = "senate"
+date = "2021-11-09"
+full_action = "Reported as committed, Nov. 9, 2021 [Senate]"
+pn = "1205"
+seq = 2
+
+[[actions]]
+action = "First consideration"
+chamber = "senate"
+date = "2021-11-09"
+full_action = "First consideration, Nov. 9, 2021 [Senate]"
+pn = "1205"
+seq = 3
+
+[[actions]]
+action = "Second consideration"
+chamber = "senate"
+date = "2021-11-10"
+full_action = "Second consideration, Nov. 10, 2021 [Senate]"
+pn = "1205"
+seq = 4
+
+[[actions]]
+action = "Laid on the table (Pursuant to Senate Rule 9)"
+chamber = "senate"
+date = "2022-02-07"
+full_action = "Laid on the table (Pursuant to Senate Rule 9), Feb. 7, 2022 [Senate]"
+pn = "1205"
+seq = 5
+
+[[printers_numbers]]
+pn = "1205"
+seq = 1
+
+[[sponsors]]
+member_id = "brooks"
+palegis_name = "BROOKS"
+role = "prime"
+seq = 0

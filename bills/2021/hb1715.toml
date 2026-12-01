@@ -1,0 +1,59 @@
+bill_id = "hb1715"
+chamber = "house"
+outcome = "died"
+palegis_id = "20210HB1715"
+prime_sponsor = "bizzarro"
+session_year = "2021"
+status = "Referred to EDUCATION, July 8, 2021 [House]"
+title = "An Act amending the act of March 10, 1949 (P.L.30, No.14), known as the Public School Code of 1949, in terms and courses of study, further providing for minimum number of school days."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2021/hb1715"
+
+[[actions]]
+action = "Referred to"
+body = "EDUCATION"
+chamber = "house"
+date = "2021-07-08"
+full_action = "Referred to EDUCATION, July 8, 2021 [House]"
+pn = "1944"
+seq = 1
+
+[[printers_numbers]]
+pn = "1944"
+seq = 1
+
+[[sponsors]]
+member_id = "bizzarro"
+palegis_name = "BIZZARRO"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "sanchez"
+palegis_name = "SANCHEZ"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "hill_evans"
+palegis_name = "HILL-EVANS"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "schlossberg"
+palegis_name = "SCHLOSSBERG"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "galloway"
+palegis_name = "GALLOWAY"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "ciresi"
+palegis_name = "CIRESI"
+role = "co"
+seq = 5

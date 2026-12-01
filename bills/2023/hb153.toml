@@ -1,0 +1,29 @@
+bill_id = "hb153"
+chamber = "house"
+outcome = "died"
+palegis_id = "20230HB0153"
+prime_sponsor = "ortitay"
+session_year = "2023"
+status = "Referred to HEALTH, March 8, 2023 [House]"
+title = "An Act amending the act of July 19, 1979 (P.L.130, No.48), known as the Health Care Facilities Act, in licensing of health care facilities, providing for report of inventory by health care facility."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2023/hb153"
+
+[[actions]]
+action = "Referred to"
+body = "HEALTH"
+chamber = "house"
+date = "2023-03-08"
+full_action = "Referred to HEALTH, March 8, 2023 [House]"
+pn = "0130"
+seq = 1
+
+[[printers_numbers]]
+pn = "0130"
+seq = 1
+
+[[sponsors]]
+member_id = "ortitay"
+palegis_name = "ORTITAY"
+role = "prime"
+seq = 0

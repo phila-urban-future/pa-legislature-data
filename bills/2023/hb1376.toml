@@ -1,0 +1,53 @@
+bill_id = "hb1376"
+chamber = "house"
+outcome = "died"
+palegis_id = "20230HB1376"
+prime_sponsor = "heffley"
+session_year = "2023"
+status = "Referred to FINANCE, June 12, 2023 [House]"
+title = "A Joint Resolution proposing an amendment to the Constitution of the Commonwealth of Pennsylvania, further providing for special provisions for local taxing authorities."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2023/hb1376"
+
+[[actions]]
+action = "Referred to"
+body = "FINANCE"
+chamber = "house"
+date = "2023-06-12"
+full_action = "Referred to FINANCE, June 12, 2023 [House]"
+pn = "1530"
+seq = 1
+
+[[printers_numbers]]
+pn = "1530"
+seq = 1
+
+[[sponsors]]
+member_id = "heffley"
+palegis_name = "HEFFLEY"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "stehr"
+palegis_name = "STEHR"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "struzzi"
+palegis_name = "STRUZZI"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "keefer_h92"
+palegis_name = "KEEFER"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "rowe"
+palegis_name = "ROWE"
+role = "co"
+seq = 4

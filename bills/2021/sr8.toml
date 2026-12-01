@@ -1,0 +1,29 @@
+bill_id = "sr8"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20210SR0008"
+prime_sponsor = "dush"
+session_year = "2021"
+status = "Referred to RULES AND EXECUTIVE NOMINATIONS, Jan. 20, 2021 [Senate]"
+title = "A Resolution declaring, in response to significant activities contravening the Pennsylvania Election Code, that the November 3, 2020, Pennsylvania General Election to appoint electors of President and Vice President is unlawful, void ab initio and invalid, and that the Commonwealth of Pennsylvania has failed to appoint electors of President and Vice President on the day prescribed by law; and exercising the plenary power of the General Assembly, under the Constitution of the United States, to appoint electors of President and Vice President."
+type = "Senate Resolution"
+url = "https://www.palegis.us/legislation/bills/2021/sr8"
+
+[[actions]]
+action = "Referred to"
+body = "RULES AND EXECUTIVE NOMINATIONS"
+chamber = "senate"
+date = "2021-01-20"
+full_action = "Referred to RULES AND EXECUTIVE NOMINATIONS, Jan. 20, 2021 [Senate]"
+pn = "0046"
+seq = 1
+
+[[printers_numbers]]
+pn = "0046"
+seq = 1
+
+[[sponsors]]
+member_id = "dush"
+palegis_name = "DUSH"
+role = "prime"
+seq = 0

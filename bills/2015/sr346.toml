@@ -1,0 +1,36 @@
+bill_id = "sr346"
+chamber = "senate"
+outcome = "passed"
+palegis_id = "20150SR0346"
+prime_sponsor = "mcilhinney"
+session_year = "2015"
+status = "(Remarks see Senate Journal Page 352), April 13, 2016 [Senate]"
+title = 'A Resolution recognizing the month of April 2016 as "Limb Loss Awareness Month" in Pennsylvania.'
+type = "Senate Resolution"
+url = "https://www.palegis.us/legislation/bills/2015/sr346"
+
+[[actions]]
+action = "Introduced and adopted"
+chamber = "senate"
+date = "2016-04-13"
+full_action = "Introduced and adopted, April 13, 2016 [Senate]"
+pn = "1705"
+seq = 1
+
+[[actions]]
+action = "(Remarks see Senate Journal Page"
+chamber = "senate"
+date = "2016-04-13"
+full_action = "(Remarks see Senate Journal Page 352), April 13, 2016 [Senate]"
+pn = "1705"
+seq = 2
+
+[[printers_numbers]]
+pn = "1705"
+seq = 1
+
+[[sponsors]]
+member_id = "mcilhinney"
+palegis_name = "McILHINNEY"
+role = "prime"
+seq = 0

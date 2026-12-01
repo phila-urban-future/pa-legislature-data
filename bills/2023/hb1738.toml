@@ -1,0 +1,41 @@
+bill_id = "hb1738"
+chamber = "house"
+outcome = "died"
+palegis_id = "20230HB1738"
+prime_sponsor = "rader"
+session_year = "2023"
+status = "Referred to LOCAL GOVERNMENT, Oct. 3, 2023 [House]"
+title = "An Act amending Titles 8 (Boroughs and Incorporated Towns) and 11 (Cities) of the Pennsylvania Consolidated Statutes, in taxation and finance, further providing for tax levy; and, in taxation, further providing for tax levies."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2023/hb1738"
+
+[[actions]]
+action = "Referred to"
+body = "LOCAL GOVERNMENT"
+chamber = "house"
+date = "2023-10-03"
+full_action = "Referred to LOCAL GOVERNMENT, Oct. 3, 2023 [House]"
+pn = "2096"
+seq = 1
+
+[[printers_numbers]]
+pn = "2096"
+seq = 1
+
+[[sponsors]]
+member_id = "rader"
+palegis_name = "RADER"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "probst"
+palegis_name = "PROBST"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "flood"
+palegis_name = "FLOOD"
+role = "co"
+seq = 2

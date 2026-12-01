@@ -1,0 +1,47 @@
+bill_id = "hb936"
+chamber = "house"
+outcome = "died"
+palegis_id = "20190HB0936"
+prime_sponsor = "ortitay"
+session_year = "2019"
+status = "Referred to EDUCATION, March 25, 2019 [House]"
+title = "An Act amending the act of March 10, 1949 (P.L.30, No.14), known as the Public School Code of 1949, in preliminary provisions, providing for Defining a New Future for Pennsylvania Commission."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2019/hb936"
+
+[[actions]]
+action = "Referred to"
+body = "EDUCATION"
+chamber = "house"
+date = "2019-03-25"
+full_action = "Referred to EDUCATION, March 25, 2019 [House]"
+pn = "1067"
+seq = 1
+
+[[printers_numbers]]
+pn = "1067"
+seq = 1
+
+[[sponsors]]
+member_id = "ortitay"
+palegis_name = "ORTITAY"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "topper"
+palegis_name = "TOPPER"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "diamond"
+palegis_name = "DIAMOND"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "gillen"
+palegis_name = "GILLEN"
+role = "co"
+seq = 3

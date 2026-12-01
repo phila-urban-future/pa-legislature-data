@@ -1,0 +1,53 @@
+bill_id = "hb1909"
+chamber = "house"
+outcome = "died"
+palegis_id = "20150HB1909"
+prime_sponsor = "thomas"
+session_year = "2015"
+status = "Referred to COMMERCE, April 8, 2016 [House]"
+title = "An Act amending the act of April 9, 1929 (P.L.177, No.175), known as The Administrative Code of 1929, in organization of departmental administrative boards and commissions and of advisory boards and commissions, providing for Cybersecurity Innovation and Excellence Commission."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2015/hb1909"
+
+[[actions]]
+action = "Referred to"
+body = "COMMERCE"
+chamber = "house"
+date = "2016-04-08"
+full_action = "Referred to COMMERCE, April 8, 2016 [House]"
+pn = "3130"
+seq = 1
+
+[[printers_numbers]]
+pn = "3130"
+seq = 1
+
+[[sponsors]]
+member_id = "thomas"
+palegis_name = "THOMAS"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "schlossberg"
+palegis_name = "SCHLOSSBERG"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "rozzi"
+palegis_name = "ROZZI"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "harris_h82"
+palegis_name = "A. HARRIS"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "cohen"
+palegis_name = "COHEN"
+role = "co"
+seq = 4

@@ -1,0 +1,65 @@
+bill_id = "hb768"
+chamber = "house"
+outcome = "died"
+palegis_id = "20190HB0768"
+prime_sponsor = "cruz"
+session_year = "2019"
+status = "Referred to JUDICIARY, March 8, 2019 [House]"
+title = "An Act relating to firearm registration; providing for duties of the Pennsylvania State Police; and imposing penalties."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2019/hb768"
+
+[[actions]]
+action = "Referred to"
+body = "JUDICIARY"
+chamber = "house"
+date = "2019-03-08"
+full_action = "Referred to JUDICIARY, March 8, 2019 [House]"
+pn = "0818"
+seq = 1
+
+[[printers_numbers]]
+pn = "0818"
+seq = 1
+
+[[sponsors]]
+member_id = "cruz"
+palegis_name = "CRUZ"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "isaacson"
+palegis_name = "ISAACSON"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "daley"
+palegis_name = "DALEY"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "mcclinton"
+palegis_name = "McCLINTON"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "hohenstein"
+palegis_name = "HOHENSTEIN"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "sanchez"
+palegis_name = "SANCHEZ"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "fitzgerald"
+palegis_name = "FITZGERALD"
+role = "co"
+seq = 6

@@ -1,0 +1,91 @@
+bill_id = "sr54"
+chamber = "senate"
+outcome = "passed"
+palegis_id = "20150SR0054"
+prime_sponsor = "argall"
+session_year = "2015"
+status = "Transmitted as directed, Sept. 21, 2015 [Senate]"
+title = "A Resolution urging the President and the Congress of the United States to consider imposing tariffs on imported anthracite coal that adversely affect American jobs."
+type = "Senate Resolution"
+url = "https://www.palegis.us/legislation/bills/2015/sr54"
+
+[[actions]]
+action = "Referred to"
+body = "ENVIRONMENTAL RESOURCES AND ENERGY"
+chamber = "senate"
+date = "2015-03-23"
+full_action = "Referred to ENVIRONMENTAL RESOURCES AND ENERGY, March 23, 2015 [Senate]"
+pn = "0651"
+seq = 1
+
+[[actions]]
+action = "Reported as committed"
+body = "ENVIRONMENTAL RESOURCES AND ENERGY"
+chamber = "senate"
+date = "2015-07-13"
+full_action = "Reported as committed, July 13, 2015 [Senate]"
+pn = "0651"
+seq = 2
+
+[[actions]]
+action = "Adopted"
+chamber = "senate"
+date = "2015-09-16"
+full_action = "Adopted, Sept. 16, 2015 (46-0) [Senate]"
+pn = "0651"
+seq = 3
+tally = "46-0"
+
+[[actions]]
+action = "Transmitted as directed"
+chamber = "senate"
+date = "2015-09-21"
+full_action = "Transmitted as directed, Sept. 21, 2015 [Senate]"
+pn = "0651"
+seq = 4
+
+[[printers_numbers]]
+pn = "0651"
+seq = 1
+
+[[sponsors]]
+member_id = "argall"
+palegis_name = "ARGALL"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "alloway"
+palegis_name = "ALLOWAY"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "gordner"
+palegis_name = "GORDNER"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "yudichak"
+palegis_name = "YUDICHAK"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "stefano"
+palegis_name = "STEFANO"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "boscola"
+palegis_name = "BOSCOLA"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "browne"
+palegis_name = "BROWNE"
+role = "co"
+seq = 6

@@ -1,0 +1,71 @@
+bill_id = "hb558"
+chamber = "house"
+outcome = "died"
+palegis_id = "20190HB0558"
+prime_sponsor = "kauffman"
+session_year = "2019"
+status = "Referred to JUDICIARY, Feb. 20, 2019 [House]"
+title = "An Act amending Title 42 (Judiciary and Judicial Procedure) of the Pennsylvania Consolidated Statutes, in limitation of time, providing for a statute of repose."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2019/hb558"
+
+[[actions]]
+action = "Referred to"
+body = "JUDICIARY"
+chamber = "house"
+date = "2019-02-20"
+full_action = "Referred to JUDICIARY, Feb. 20, 2019 [House]"
+pn = "0557"
+seq = 1
+
+[[printers_numbers]]
+pn = "0557"
+seq = 1
+
+[[sponsors]]
+member_id = "kauffman"
+palegis_name = "KAUFFMAN"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "ryan"
+palegis_name = "RYAN"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "millard"
+palegis_name = "MILLARD"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "miller_brett"
+palegis_name = "B. MILLER"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "masser"
+palegis_name = "MASSER"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "zimmerman"
+palegis_name = "ZIMMERMAN"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "irvin"
+palegis_name = "IRVIN"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "jones_mike"
+palegis_name = "JONES"
+role = "co"
+seq = 7

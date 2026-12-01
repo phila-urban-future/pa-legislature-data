@@ -1,0 +1,41 @@
+bill_id = "sb512"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20210SB0512"
+prime_sponsor = "boscola"
+session_year = "2021"
+status = "Referred to CONSUMER PROTECTION AND PROFESSIONAL LICENSURE, April 22, 2021 [Senate]"
+title = "An Act requiring the acceptance of cash payments for the purchase of goods and services at retail."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2021/sb512"
+
+[[actions]]
+action = "Referred to"
+body = "CONSUMER PROTECTION AND PROFESSIONAL LICENSURE"
+chamber = "senate"
+date = "2021-04-22"
+full_action = "Referred to CONSUMER PROTECTION AND PROFESSIONAL LICENSURE, April 22, 2021 [Senate]"
+pn = "0667"
+seq = 1
+
+[[printers_numbers]]
+pn = "0667"
+seq = 1
+
+[[sponsors]]
+member_id = "boscola"
+palegis_name = "BOSCOLA"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "mastriano"
+palegis_name = "MASTRIANO"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "scavello"
+palegis_name = "SCAVELLO"
+role = "co"
+seq = 2

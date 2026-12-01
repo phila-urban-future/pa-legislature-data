@@ -1,0 +1,53 @@
+bill_id = "sb674"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20230SB0674"
+prime_sponsor = "schwank"
+session_year = "2023"
+status = "Referred to CONSUMER PROTECTION AND PROFESSIONAL LICENSURE, May 15, 2023 [Senate]"
+title = "An Act amending the act of October 5, 1978 (P.L.1109, No.261), known as the Osteopathic Medical Practice Act, providing for disclosure of complaints filed against physicians."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2023/sb674"
+
+[[actions]]
+action = "Referred to"
+body = "CONSUMER PROTECTION AND PROFESSIONAL LICENSURE"
+chamber = "senate"
+date = "2023-05-15"
+full_action = "Referred to CONSUMER PROTECTION AND PROFESSIONAL LICENSURE, May 15, 2023 [Senate]"
+pn = "0746"
+seq = 1
+
+[[printers_numbers]]
+pn = "0746"
+seq = 1
+
+[[sponsors]]
+member_id = "schwank"
+palegis_name = "SCHWANK"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "costa"
+palegis_name = "COSTA"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "fontana"
+palegis_name = "FONTANA"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "dillon"
+palegis_name = "DILLON"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "cappelletti"
+palegis_name = "CAPPELLETTI"
+role = "co"
+seq = 4

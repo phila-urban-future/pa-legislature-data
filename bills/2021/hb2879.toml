@@ -1,0 +1,59 @@
+bill_id = "hb2879"
+chamber = "house"
+outcome = "died"
+palegis_id = "20210HB2879"
+prime_sponsor = "rabb"
+session_year = "2021"
+status = "Referred to COMMERCE, Oct. 20, 2022 [House]"
+title = "An Act amending Title 54 (Names) of the Pennsylvania Consolidated Statutes, in trademarks, further providing for definitions, providing for Native American trademarks, establishing the Native American Trademarks Fund and providing for administration of Native American trademarks and cancellation of certain trademarks."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2021/hb2879"
+
+[[actions]]
+action = "Referred to"
+body = "COMMERCE"
+chamber = "house"
+date = "2022-10-20"
+full_action = "Referred to COMMERCE, Oct. 20, 2022 [House]"
+pn = "3573"
+seq = 1
+
+[[printers_numbers]]
+pn = "3573"
+seq = 1
+
+[[sponsors]]
+member_id = "rabb"
+palegis_name = "RABB"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "madden"
+palegis_name = "MADDEN"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "hohenstein"
+palegis_name = "HOHENSTEIN"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "hill_evans"
+palegis_name = "HILL-EVANS"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "sanchez"
+palegis_name = "SANCHEZ"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "kim_h103"
+palegis_name = "KIM"
+role = "co"
+seq = 5

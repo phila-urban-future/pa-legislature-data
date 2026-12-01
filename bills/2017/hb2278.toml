@@ -1,0 +1,53 @@
+bill_id = "hb2278"
+chamber = "house"
+outcome = "died"
+palegis_id = "20170HB2278"
+prime_sponsor = "dush_h66"
+session_year = "2017"
+status = "Referred to EDUCATION, April 19, 2018 [House]"
+title = "An Act amending the act of March 10, 1949 (P.L.30, No.14), known as the Public School Code of 1949, in grounds and buildings, providing for display of preamble of the Constitution of Pennsylvania."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2017/hb2278"
+
+[[actions]]
+action = "Referred to"
+body = "EDUCATION"
+chamber = "house"
+date = "2018-04-19"
+full_action = "Referred to EDUCATION, April 19, 2018 [House]"
+pn = "3401"
+seq = 1
+
+[[printers_numbers]]
+pn = "3401"
+seq = 1
+
+[[sponsors]]
+member_id = "dush_h66"
+palegis_name = "DUSH"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "mcginnis"
+palegis_name = "McGINNIS"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "readshaw"
+palegis_name = "READSHAW"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "saccone"
+palegis_name = "SACCONE"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "kauffman"
+palegis_name = "KAUFFMAN"
+role = "co"
+seq = 4

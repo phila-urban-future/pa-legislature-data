@@ -135,14 +135,17 @@ That way an analysis written against the Philly CSVs runs on PA unchanged.
 | House and Senate RSS feeds (see `/data`) | Recent activity | Optional, as a cheap "did anything change" check between full pulls. |
 | Floor roll calls, `/{house\|senate}/roll-calls/summary?sessYr=2025&sessInd=0&rcNum=N` | Each member's vote | **The XML has only the tally** (`(203-0)`), not who voted how. Per-member votes come from these pages. |
 | Committee roll calls, `/{chamber}/committees/roll-call-votes/vote-list/vote-summary?committeecode=X&rollcallid=Y&sessYr=Z&sessInd=0` | Committee votes | Unlike in Philly, PA committee votes are recorded per member. |
+| Committee lists, `/{house\|senate}/committees/committee-list?sessyr=2025` | Every committee in a session, with its code and name | Each committee links to `/{chamber}/committees/<code>/<slug>`. Read by `scripts/import_committees.py`. |
 | Member directories, `/{house\|senate}/members` | Roster with bio ID, party, district | The bio ID in `/members/bio/<id>` is palegis's stable key for a person. |
 
 Quirks of the Bill History export are listed in
 [`DATA_NOTES.md`](DATA_NOTES.md).
 
-`~/projects/pa-housing-votes/pipeline/scripts/` (Jon's machine) already has
-working parsers for roll calls (`fetch_rollcall.py`) and rosters
-(`fetch_roster.py`). Ask Jon for them rather than starting from scratch.
+PA Housing Votes already has working parsers for roll calls
+([`fetch_rollcall.py`](https://github.com/jongeeting/pa-housing-votes/blob/main/pipeline/scripts/fetch_rollcall.py))
+and rosters
+([`fetch_roster.py`](https://github.com/jongeeting/pa-housing-votes/blob/main/pipeline/scripts/fetch_roster.py)).
+Start from those rather than from scratch.
 
 palegis rejects requests without a browser-style User-Agent. Requests still
 need to be polite:
@@ -225,11 +228,24 @@ need to be polite:
 This sheet has no Philly equivalent yet. Philly's councilmanic districts
 would fit the same shape.
 
+### `committees/<chamber>/<code>.toml`
+
+- palegis gives each committee a numeric `code`, and committee roll
+  calls carry only that code (`roll_calls[].committee_code`). This sheet
+  turns the code into a name.
+- A code is unique within a chamber, so `chamber` is part of the key and
+  the partition.
+- `sessions[] = {name, session_year, url}`, one per session the
+  committee existed in. Committees keep their code but can be renamed,
+  so the name is per session.
+- `scripts/import_committees.py --sessions 2023 2025` builds it. Pass
+  every session the sheet should hold, not only a new one: the load
+  deletes records the import no longer has.
+
 ### Later
 
-- **`committees/<chamber>/<code>.toml`.** palegis gives each committee a
-  numeric code, and committee roll calls carry only that code. Fields:
-  `chamber`, `code`, `name`, and `members[]` for each session.
+- **Committee membership.** `members[]` in each `sessions[]` entry,
+  from each committee's page.
 - **Bill text.** Philly's `bill_text/` is markdown of enacted bills. PA bill
   text is a PDF per printer's number. The links are already in
   `printers_numbers[].pdf_url`. Extracting text is a separate project.
@@ -241,7 +257,11 @@ would fit the same shape.
 
 **Built (2026-11-12):**
 
-- The three sheets above, with CI that checks every record.
+- The bills, members and districts sheets, with CI that checks every
+  record.
+- A `committees/` sheet: 56 House and Senate committees for
+  2023-24 and 2025-26, loaded by `scripts/import_committees.py`
+  (2026-11-14).
 - 41 bills, 263 members and 253 districts, loaded by
   `scripts/import_palegis.py`.
 - The bills are the ones in `scripts/bill_list.csv`, from the 2023–24 and
@@ -257,8 +277,8 @@ would fit the same shape.
    and member directories itself, and loads **every** bill in 2025–26. It
    replaces `bill_list.csv` and the `--roster` input.
 2. Floor and committee roll calls for every bill, fetched from palegis. This
-   replaces the `--rollcalls` and `--tfp-votes` inputs. Committee names go
-   in a `committees/` sheet.
+   replaces the `--rollcalls` and `--tfp-votes` inputs. Committee names are
+   already in the `committees/` sheet.
 3. `scripts/build_csv.py`, with columns matching Philly's.
 4. A scheduled refresh for the current session. Daily is plenty, and it
    could run more often on session days.

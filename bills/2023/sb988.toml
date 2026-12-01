@@ -1,0 +1,83 @@
+bill_id = "sb988"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20230SB0988"
+prime_sponsor = "farry"
+session_year = "2023"
+status = "Re-committed to JUDICIARY, July 11, 2024 [Senate]"
+title = "An Act amending Title 44 (Law and Justice) of the Pennsylvania Consolidated Statutes, in DNA data and testing, further providing for policy, for definitions, for State DNA Data Base, for State Police recommendation of additional offenses and annual report, for DNA sample required upon conviction, delinquency adjudication and certain ARD cases, for DNA data base exchange, for expungement and for mandatory cost; and making an editorial change."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2023/sb988"
+
+[[actions]]
+action = "Referred to"
+body = "JUDICIARY"
+chamber = "senate"
+date = "2024-05-29"
+full_action = "Referred to JUDICIARY, May 29, 2024 [Senate]"
+pn = "1654"
+seq = 1
+
+[[actions]]
+action = "Reported as amended"
+body = "JUDICIARY"
+chamber = "senate"
+date = "2024-06-25"
+full_action = "Reported as amended, June 25, 2024 [Senate]"
+pn = "1776"
+seq = 2
+
+[[actions]]
+action = "First consideration"
+chamber = "senate"
+date = "2024-06-25"
+full_action = "First consideration, June 25, 2024 [Senate]"
+pn = "1776"
+seq = 3
+
+[[actions]]
+action = "Re-committed to"
+body = "JUDICIARY"
+chamber = "senate"
+date = "2024-07-11"
+full_action = "Re-committed to JUDICIARY, July 11, 2024 [Senate]"
+pn = "1776"
+seq = 4
+
+[[printers_numbers]]
+pn = "1776"
+seq = 1
+
+[[printers_numbers]]
+pn = "1654"
+seq = 2
+
+[[sponsors]]
+member_id = "farry"
+palegis_name = "FARRY"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "pennycuick"
+palegis_name = "PENNYCUICK"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "bartolotta"
+palegis_name = "BARTOLOTTA"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "vogel"
+palegis_name = "VOGEL"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "culver"
+palegis_name = "CULVER"
+role = "co"
+seq = 4

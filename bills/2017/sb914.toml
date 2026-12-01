@@ -1,0 +1,77 @@
+bill_id = "sb914"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20170SB0914"
+prime_sponsor = "aument"
+session_year = "2017"
+status = "Referred to COMMUNICATIONS AND TECHNOLOGY, Oct. 5, 2017 [Senate]"
+title = "An Act amending Title 71 (State Government) of the Pennsylvania Consolidated Statutes, providing for information technology; establishing the Office of Information Technology and the Information Technology Fund; providing for administrative and procurement procedures and for the Legislative Cybersecurity Oversight Committee; and imposing penalties."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2017/sb914"
+
+[[actions]]
+action = "Referred to"
+body = "COMMUNICATIONS AND TECHNOLOGY"
+chamber = "senate"
+date = "2017-10-05"
+full_action = "Referred to COMMUNICATIONS AND TECHNOLOGY, Oct. 5, 2017 [Senate]"
+pn = "1230"
+seq = 1
+
+[[printers_numbers]]
+pn = "1230"
+seq = 1
+
+[[sponsors]]
+member_id = "aument"
+palegis_name = "AUMENT"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "vulakovich"
+palegis_name = "VULAKOVICH"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "brewster"
+palegis_name = "BREWSTER"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "rafferty"
+palegis_name = "RAFFERTY"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "baker"
+palegis_name = "BAKER"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "mensch"
+palegis_name = "MENSCH"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "regan"
+palegis_name = "REGAN"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "stefano"
+palegis_name = "STEFANO"
+role = "co"
+seq = 7
+
+[[sponsors]]
+member_id = "ward_kim"
+palegis_name = "WARD"
+role = "co"
+seq = 8

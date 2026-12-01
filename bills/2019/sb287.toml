@@ -1,0 +1,47 @@
+bill_id = "sb287"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20190SB0287"
+prime_sponsor = "argall"
+session_year = "2019"
+status = "Referred to STATE GOVERNMENT, Feb. 14, 2019 [Senate]"
+title = "An Act amending the act of April 9, 1929 (P.L.177, No.175), known as The Administrative Code of 1929, in powers and duties of the Department of General Services and its departmental administrative and advisory boards and commissions, further providing for grounds, buildings and monuments in general."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2019/sb287"
+
+[[actions]]
+action = "Referred to"
+body = "STATE GOVERNMENT"
+chamber = "senate"
+date = "2019-02-14"
+full_action = "Referred to STATE GOVERNMENT, Feb. 14, 2019 [Senate]"
+pn = "0249"
+seq = 1
+
+[[printers_numbers]]
+pn = "0249"
+seq = 1
+
+[[sponsors]]
+member_id = "argall"
+palegis_name = "ARGALL"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "phillips_hill"
+palegis_name = "PHILLIPS-HILL"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "vogel"
+palegis_name = "VOGEL"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "stefano"
+palegis_name = "STEFANO"
+role = "co"
+seq = 3

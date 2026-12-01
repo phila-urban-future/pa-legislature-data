@@ -1,0 +1,75 @@
+bill_id = "hr713"
+chamber = "house"
+outcome = "passed"
+palegis_id = "20190HR0713"
+prime_sponsor = "klunk"
+session_year = "2019"
+status = "Adopted, May 19, 2020 (202-0) [House]"
+title = 'A Resolution recognizing the week of March 8 through 15, 2020, as "AmeriCorps Week" in Pennsylvania.'
+type = "House Resolution"
+url = "https://www.palegis.us/legislation/bills/2019/hr713"
+
+[[actions]]
+action = "Referred to"
+body = "LABOR AND INDUSTRY"
+chamber = "house"
+date = "2020-02-03"
+full_action = "Referred to LABOR AND INDUSTRY, Feb. 3, 2020 [House]"
+pn = "3250"
+seq = 1
+
+[[actions]]
+action = "Reported as committed"
+body = "LABOR AND INDUSTRY"
+chamber = "house"
+date = "2020-02-05"
+full_action = "Reported as committed, Feb. 5, 2020 [House]"
+pn = "3250"
+seq = 2
+
+[[actions]]
+action = "Laid on the table"
+chamber = "house"
+date = "2020-04-30"
+full_action = "Laid on the table, April 30, 2020 [House]"
+pn = "3250"
+seq = 3
+
+[[actions]]
+action = "Removed from table"
+chamber = "house"
+date = "2020-04-30"
+full_action = "Removed from table, April 30, 2020 [House]"
+pn = "3250"
+seq = 4
+
+[[actions]]
+action = "Adopted"
+chamber = "house"
+date = "2020-05-19"
+full_action = "Adopted, May 19, 2020 (202-0) [House]"
+pn = "3250"
+seq = 5
+tally = "202-0"
+
+[[printers_numbers]]
+pn = "3250"
+seq = 1
+
+[[sponsors]]
+member_id = "klunk"
+palegis_name = "KLUNK"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "davidson_h164"
+palegis_name = "DAVIDSON"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "kortz"
+palegis_name = "KORTZ"
+role = "co"
+seq = 2

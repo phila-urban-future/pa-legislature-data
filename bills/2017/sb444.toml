@@ -1,0 +1,103 @@
+bill_id = "sb444"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20170SB0444"
+prime_sponsor = "white_s41"
+session_year = "2017"
+status = "Re-referred to APPROPRIATIONS, May 22, 2017 [Senate]"
+title = "An Act amending Title 75 (Vehicles) of the Pennsylvania Consolidated Statutes, in taxes for highway maintenance and construction, further providing for allocation of proceeds."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2017/sb444"
+
+[[actions]]
+action = "Referred to"
+body = "TRANSPORTATION"
+chamber = "senate"
+date = "2017-02-27"
+full_action = "Referred to TRANSPORTATION, Feb. 27, 2017 [Senate]"
+pn = "0435"
+seq = 1
+
+[[actions]]
+action = "Reported as amended"
+body = "TRANSPORTATION"
+chamber = "senate"
+date = "2017-05-10"
+full_action = "Reported as amended, May 10, 2017 [Senate]"
+pn = "0826"
+seq = 2
+
+[[actions]]
+action = "First consideration"
+chamber = "senate"
+date = "2017-05-10"
+full_action = "First consideration, May 10, 2017 [Senate]"
+pn = "0826"
+seq = 3
+
+[[actions]]
+action = "Second consideration"
+chamber = "senate"
+date = "2017-05-22"
+full_action = "Second consideration, May 22, 2017 [Senate]"
+pn = "0826"
+seq = 4
+
+[[actions]]
+action = "Re-referred to"
+body = "APPROPRIATIONS"
+chamber = "senate"
+date = "2017-05-22"
+full_action = "Re-referred to APPROPRIATIONS, May 22, 2017 [Senate]"
+pn = "0826"
+seq = 5
+
+[[printers_numbers]]
+pn = "0826"
+seq = 1
+
+[[printers_numbers]]
+pn = "0435"
+seq = 2
+
+[[sponsors]]
+member_id = "white_s41"
+palegis_name = "WHITE"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "martin"
+palegis_name = "MARTIN"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "ward_kim"
+palegis_name = "WARD"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "browne"
+palegis_name = "BROWNE"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "yaw"
+palegis_name = "YAW"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "boscola"
+palegis_name = "BOSCOLA"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "vogel"
+palegis_name = "VOGEL"
+role = "co"
+seq = 6

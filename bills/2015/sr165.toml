@@ -1,0 +1,42 @@
+bill_id = "sr165"
+chamber = "senate"
+outcome = "passed"
+palegis_id = "20150SR0165"
+prime_sponsor = "rafferty"
+session_year = "2015"
+status = "(Remarks see Senate Journal Page 797), June 29, 2015 [Senate]"
+title = 'A Resolution recognizing the 70th anniversary of "V-J Day," the official end of World War II, on September 2, 2015.'
+type = "Senate Resolution"
+url = "https://www.palegis.us/legislation/bills/2015/sr165"
+
+[[actions]]
+action = "Introduced and adopted"
+chamber = "senate"
+date = "2015-06-29"
+full_action = "Introduced and adopted, June 29, 2015 [Senate]"
+pn = "1151"
+seq = 1
+
+[[actions]]
+action = "(Remarks see Senate Journal Page"
+chamber = "senate"
+date = "2015-06-29"
+full_action = "(Remarks see Senate Journal Page 797), June 29, 2015 [Senate]"
+pn = "1151"
+seq = 2
+
+[[printers_numbers]]
+pn = "1151"
+seq = 1
+
+[[sponsors]]
+member_id = "rafferty"
+palegis_name = "RAFFERTY"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "aument"
+palegis_name = "AUMENT"
+role = "co"
+seq = 1

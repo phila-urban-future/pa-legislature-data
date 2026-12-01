@@ -1,0 +1,41 @@
+bill_id = "hb149"
+chamber = "house"
+outcome = "died"
+palegis_id = "20230HB0149"
+prime_sponsor = "ortitay"
+session_year = "2023"
+status = "Referred to JUDICIARY, March 8, 2023 [House]"
+title = "An Act amending Title 23 (Domestic Relations) of the Pennsylvania Consolidated Statutes, in alimony and support, further providing for alimony."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2023/hb149"
+
+[[actions]]
+action = "Referred to"
+body = "JUDICIARY"
+chamber = "house"
+date = "2023-03-08"
+full_action = "Referred to JUDICIARY, March 8, 2023 [House]"
+pn = "0126"
+seq = 1
+
+[[printers_numbers]]
+pn = "0126"
+seq = 1
+
+[[sponsors]]
+member_id = "ortitay"
+palegis_name = "ORTITAY"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "ciresi"
+palegis_name = "CIRESI"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "kinkead"
+palegis_name = "KINKEAD"
+role = "co"
+seq = 2

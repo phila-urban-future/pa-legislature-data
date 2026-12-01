@@ -1,0 +1,65 @@
+bill_id = "hb2418"
+chamber = "house"
+outcome = "died"
+palegis_id = "20210HB2418"
+prime_sponsor = "mcneill"
+session_year = "2021"
+status = "Referred to TRANSPORTATION, March 16, 2022 [House]"
+title = "An Act amending Title 75 (Vehicles) of the Pennsylvania Consolidated Statutes, in miscellaneous provisions, repealing provisions relating to snow and ice dislodged or falling from moving vehicle and providing for snow and ice; and, in size, weight and load, further providing for weighing and measurement of vehicles."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2021/hb2418"
+
+[[actions]]
+action = "Referred to"
+body = "TRANSPORTATION"
+chamber = "house"
+date = "2022-03-16"
+full_action = "Referred to TRANSPORTATION, March 16, 2022 [House]"
+pn = "2830"
+seq = 1
+
+[[printers_numbers]]
+pn = "2830"
+seq = 1
+
+[[sponsors]]
+member_id = "mcneill"
+palegis_name = "McNEILL"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "delloso"
+palegis_name = "DELLOSO"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "ciresi"
+palegis_name = "CIRESI"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "schlossberg"
+palegis_name = "SCHLOSSBERG"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "o_mara"
+palegis_name = "O'MARA"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "rozzi"
+palegis_name = "ROZZI"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "howard"
+palegis_name = "HOWARD"
+role = "co"
+seq = 6

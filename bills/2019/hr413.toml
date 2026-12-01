@@ -1,0 +1,37 @@
+bill_id = "hr413"
+chamber = "house"
+outcome = "died"
+palegis_id = "20190HR0413"
+prime_sponsor = "cook_h49"
+session_year = "2019"
+status = "Referred to LOCAL GOVERNMENT, Sept. 23, 2019 [House]"
+title = "A Resolution celebrating the 250th anniversary of the City of Monongahela from August 8 through 11, 2019."
+type = "House Resolution"
+url = "https://www.palegis.us/legislation/bills/2019/hr413"
+
+[[actions]]
+action = "INTRODUCED AS NONCONTROVERSIAL RESOLUTION UNDER RULE 35"
+chamber = "house"
+date = "2019-06-18"
+full_action = "INTRODUCED AS NONCONTROVERSIAL RESOLUTION UNDER RULE 35, June 18, 2019 [House]"
+pn = "2166"
+seq = 1
+
+[[actions]]
+action = "Referred to"
+body = "LOCAL GOVERNMENT"
+chamber = "house"
+date = "2019-09-23"
+full_action = "Referred to LOCAL GOVERNMENT, Sept. 23, 2019 [House]"
+pn = "2166"
+seq = 2
+
+[[printers_numbers]]
+pn = "2166"
+seq = 1
+
+[[sponsors]]
+member_id = "cook_h49"
+palegis_name = "COOK"
+role = "prime"
+seq = 0

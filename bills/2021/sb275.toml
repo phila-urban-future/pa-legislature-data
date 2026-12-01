@@ -1,0 +1,286 @@
+bill_id = "sb275"
+chamber = "senate"
+outcome = "vetoed"
+palegis_id = "20210SB0275"
+prime_sponsor = "yaw"
+session_year = "2021"
+status = "Bill, together with Governor's Veto Message, laid on the table, Sept. 19, 2022 [Senate]"
+title = "An Act amending Title 53 (Municipalities Generally) of the Pennsylvania Consolidated Statutes, in preemptions, providing for restrictions on utility services prohibited."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2021/sb275"
+
+[[actions]]
+action = "Referred to"
+body = "LOCAL GOVERNMENT"
+chamber = "senate"
+date = "2021-02-24"
+full_action = "Referred to LOCAL GOVERNMENT, Feb. 24, 2021 [Senate]"
+pn = "0263"
+seq = 1
+
+[[actions]]
+action = "Reported as amended"
+body = "LOCAL GOVERNMENT"
+chamber = "senate"
+date = "2021-10-19"
+full_action = "Reported as amended, Oct. 19, 2021 [Senate]"
+pn = "1163"
+seq = 2
+
+[[actions]]
+action = "First consideration"
+chamber = "senate"
+date = "2021-10-19"
+full_action = "First consideration, Oct. 19, 2021 [Senate]"
+pn = "1163"
+seq = 3
+
+[[actions]]
+action = "Second consideration"
+chamber = "senate"
+date = "2021-10-26"
+full_action = "Second consideration, Oct. 26, 2021 [Senate]"
+pn = "1163"
+seq = 4
+
+[[actions]]
+action = "Third consideration and final passage"
+chamber = "senate"
+date = "2021-10-27"
+full_action = "Third consideration and final passage, Oct. 27, 2021 (35-15) [Senate]"
+pn = "1163"
+seq = 5
+tally = "35-15"
+
+[[actions]]
+action = "In the House"
+chamber = "house"
+full_action = "In the House [House]"
+pn = "1163"
+seq = 6
+
+[[actions]]
+action = "Referred to"
+body = "LOCAL GOVERNMENT"
+chamber = "house"
+date = "2021-10-28"
+full_action = "Referred to LOCAL GOVERNMENT, Oct. 28, 2021 [House]"
+pn = "1163"
+seq = 7
+
+[[actions]]
+action = "Reported as committed"
+body = "LOCAL GOVERNMENT"
+chamber = "house"
+date = "2022-05-25"
+full_action = "Reported as committed, May 25, 2022 [House]"
+pn = "1163"
+seq = 8
+
+[[actions]]
+action = "First consideration"
+chamber = "house"
+date = "2022-05-25"
+full_action = "First consideration, May 25, 2022 [House]"
+pn = "1163"
+seq = 9
+
+[[actions]]
+action = "Laid on the table"
+chamber = "house"
+date = "2022-05-25"
+full_action = "Laid on the table, May 25, 2022 [House]"
+pn = "1163"
+seq = 10
+
+[[actions]]
+action = "Removed from table"
+chamber = "house"
+date = "2022-06-08"
+full_action = "Removed from table, June 8, 2022 [House]"
+pn = "1163"
+seq = 11
+
+[[actions]]
+action = "Second consideration"
+chamber = "house"
+date = "2022-06-13"
+full_action = "Second consideration, June 13, 2022 [House]"
+pn = "1163"
+seq = 12
+
+[[actions]]
+action = "Re-referred to"
+body = "APPROPRIATIONS"
+chamber = "house"
+date = "2022-06-13"
+full_action = "Re-referred to APPROPRIATIONS, June 13, 2022 [House]"
+pn = "1163"
+seq = 13
+
+[[actions]]
+action = "Re-reported as committed"
+body = "APPROPRIATIONS"
+chamber = "house"
+date = "2022-07-06"
+full_action = "Re-reported as committed, July 6, 2022 [House]"
+pn = "1163"
+seq = 14
+
+[[actions]]
+action = "Third consideration and final passage"
+chamber = "house"
+date = "2022-07-06"
+full_action = "Third consideration and final passage, July 6, 2022 (117-83) [House]"
+pn = "1163"
+seq = 15
+tally = "117-83"
+
+[[actions]]
+action = "(Remarks see House Journal Page"
+chamber = "house"
+date = "2022-07-06"
+full_action = "(Remarks see House Journal Page ....), July 6, 2022 [House]"
+pn = "1163"
+seq = 16
+
+[[actions]]
+action = "Signed in Senate"
+chamber = "senate"
+date = "2022-07-06"
+full_action = "Signed in Senate, July 6, 2022 [Senate]"
+pn = "1163"
+seq = 17
+
+[[actions]]
+action = "Signed in House"
+chamber = "house"
+date = "2022-07-07"
+full_action = "Signed in House, July 7, 2022 [House]"
+pn = "1163"
+seq = 18
+
+[[actions]]
+action = "Presented to the Governor"
+chamber = "governor"
+date = "2022-07-07"
+full_action = "Presented to the Governor, July 7, 2022"
+pn = "1163"
+seq = 19
+
+[[actions]]
+action = "Vetoed by the Governor"
+chamber = "governor"
+date = "2022-07-11"
+full_action = "Vetoed by the Governor, July 11, 2022"
+pn = "1163"
+seq = 20
+
+[[actions]]
+action = "Veto No."
+chamber = "governor"
+date = "2022-07-11"
+full_action = "Veto No. 9"
+pn = "1163"
+seq = 21
+
+[[actions]]
+action = "In the Senate"
+chamber = "senate"
+full_action = "In the Senate [Senate]"
+pn = "1163"
+seq = 22
+
+[[actions]]
+action = "Bill, together with Governor's Veto Message, laid on the table"
+chamber = "senate"
+date = "2022-09-19"
+full_action = "Bill, together with Governor's Veto Message, laid on the table, Sept. 19, 2022 [Senate]"
+pn = "1163"
+seq = 23
+
+[[printers_numbers]]
+pn = "1163"
+seq = 1
+
+[[printers_numbers]]
+pn = "0263"
+seq = 2
+
+[[sponsors]]
+member_id = "yaw"
+palegis_name = "YAW"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "stefano"
+palegis_name = "STEFANO"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "pittman"
+palegis_name = "PITTMAN"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "argall"
+palegis_name = "ARGALL"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "mensch"
+palegis_name = "MENSCH"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "yudichak"
+palegis_name = "YUDICHAK"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "hutchinson"
+palegis_name = "HUTCHINSON"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "phillips_hill"
+palegis_name = "PHILLIPS-HILL"
+role = "co"
+seq = 7
+
+[[sponsors]]
+member_id = "schwank"
+palegis_name = "SCHWANK"
+role = "co"
+seq = 8
+
+[[sponsors]]
+member_id = "ward_judy"
+palegis_name = "J. WARD"
+role = "co"
+seq = 9
+
+[[sponsors]]
+member_id = "disanto"
+palegis_name = "DiSANTO"
+role = "co"
+seq = 10
+
+[[sponsors]]
+member_id = "brewster"
+palegis_name = "BREWSTER"
+role = "co"
+seq = 11
+
+[[sponsors]]
+member_id = "martin"
+palegis_name = "MARTIN"
+role = "co"
+seq = 12

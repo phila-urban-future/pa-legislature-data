@@ -1,0 +1,63 @@
+bill_id = "hr972"
+chamber = "house"
+outcome = "passed"
+palegis_id = "20150HR0972"
+prime_sponsor = "kinsey"
+session_year = "2015"
+status = "(Remarks see House Journal Page 1732-1733), Sept. 21, 2016 [House]"
+title = 'A Resolution designating the week of September 25 through October 1, 2016, as "Direct Support Professionals Week" in Pennsylvania.'
+type = "House Resolution"
+url = "https://www.palegis.us/legislation/bills/2015/hr972"
+
+[[actions]]
+action = "INTRODUCED AS NONCONTROVERSIAL RESOLUTION UNDER RULE 35"
+chamber = "house"
+date = "2016-08-18"
+full_action = "INTRODUCED AS NONCONTROVERSIAL RESOLUTION UNDER RULE 35, Aug. 18, 2016 [House]"
+pn = "3773"
+seq = 1
+
+[[actions]]
+action = "Adopted"
+chamber = "house"
+date = "2016-09-21"
+full_action = "Adopted, Sept. 21, 2016 (191-0) [House]"
+pn = "3773"
+seq = 2
+tally = "191-0"
+
+[[actions]]
+action = "(Remarks see House Journal Page"
+chamber = "house"
+date = "2016-09-21"
+full_action = "(Remarks see House Journal Page 1732-1733), Sept. 21, 2016 [House]"
+pn = "3773"
+seq = 3
+
+[[printers_numbers]]
+pn = "3773"
+seq = 1
+
+[[sponsors]]
+member_id = "kinsey"
+palegis_name = "KINSEY"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "murt"
+palegis_name = "MURT"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "major_h111"
+palegis_name = "MAJOR"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "bradford"
+palegis_name = "BRADFORD"
+role = "co"
+seq = 3

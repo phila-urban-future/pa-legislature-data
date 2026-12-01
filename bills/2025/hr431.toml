@@ -1,0 +1,104 @@
+bill_id = "hr431"
+chamber = "house"
+cosponsorship_memo_title = 'Designating March 11, 2026, as "Berks County 274th Anniversary Day" in Pennsylvania'
+cosponsorship_memo_url = "https://www.palegis.us/house/co-sponsorship/memo?memoID=48286&document=HR431"
+outcome = "passed"
+palegis_id = "20250HR0431"
+prime_sponsor = "guzman"
+session_year = "2025"
+status = "Adopted, April 29, 2026 (198-3)"
+title = 'A Resolution designating March 11, 2026, through March 11, 2027, as "Berks County 275th Anniversary Year" in Pennsylvania.'
+type = "House Resolution"
+url = "https://www.palegis.us/legislation/bills/2025/hr431"
+
+[[actions]]
+action = "Referred to"
+body = "LOCAL GOVERNMENT"
+chamber = "house"
+date = "2026-03-11"
+full_action = "Referred to LOCAL GOVERNMENT, March 11, 2026"
+pn = "2985"
+seq = 1
+
+[[actions]]
+action = "Reported as amended"
+body = "LOCAL GOVERNMENT"
+chamber = "house"
+date = "2026-04-15"
+full_action = "Reported as amended, April 15, 2026"
+pn = "3203"
+seq = 2
+
+[[actions]]
+action = "Adopted"
+chamber = "house"
+date = "2026-04-29"
+full_action = "Adopted, April 29, 2026 (198-3)"
+pn = "3203"
+seq = 3
+tally = "198-3"
+
+[[amendments]]
+amends_pn = "2985"
+chamber = "house"
+date = "2026-04-15"
+number = "A02856"
+url = "https://www.palegis.us/legislation/amendments/text/2025/0/A02856"
+
+[[printers_numbers]]
+pdf_url = "https://www.palegis.us/legislation/bills/text/PDF/2025/0/HR0431/PN3203"
+pn = "3203"
+seq = 1
+
+[[printers_numbers]]
+pdf_url = "https://www.palegis.us/legislation/bills/text/PDF/2025/0/HR0431/PN2985"
+pn = "2985"
+seq = 2
+
+[[sponsors]]
+member_id = "guzman"
+palegis_name = "GUZMAN"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "hill_evans"
+palegis_name = "HILL-EVANS"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "zimmerman"
+palegis_name = "ZIMMERMAN"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "pashinski"
+palegis_name = "PASHINSKI"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "cepeda_freytiz"
+palegis_name = "CEPEDA-FREYTIZ"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "curry"
+palegis_name = "CURRY"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "matzie"
+palegis_name = "MATZIE"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "shaffer"
+palegis_name = "SHAFFER"
+role = "co"
+seq = 7

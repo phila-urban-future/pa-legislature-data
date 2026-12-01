@@ -1,0 +1,47 @@
+bill_id = "sr134"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20170SR0134"
+prime_sponsor = "eichelberger"
+session_year = "2017"
+status = "Referred to STATE GOVERNMENT, June 4, 2017 [Senate]"
+title = "A Concurrent Resolution petitioning the Congress of the United States to call a convention of states limited to proposing a regulation freedom amendment to the Constitution of the United States."
+type = "Senate Resolution"
+url = "https://www.palegis.us/legislation/bills/2017/sr134"
+
+[[actions]]
+action = "Referred to"
+body = "STATE GOVERNMENT"
+chamber = "senate"
+date = "2017-06-04"
+full_action = "Referred to STATE GOVERNMENT, June 4, 2017 [Senate]"
+pn = "0905"
+seq = 1
+
+[[printers_numbers]]
+pn = "0905"
+seq = 1
+
+[[sponsors]]
+member_id = "eichelberger"
+palegis_name = "EICHELBERGER"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "martin"
+palegis_name = "MARTIN"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "rafferty"
+palegis_name = "RAFFERTY"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "wagner"
+palegis_name = "WAGNER"
+role = "co"
+seq = 3

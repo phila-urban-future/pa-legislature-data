@@ -1,0 +1,108 @@
+bill_id = "sb305"
+chamber = "senate"
+cosponsorship_memo_title = "Ensuring the Mt. Rose Interchange Debacle Does Not Happen in the Future"
+cosponsorship_memo_url = "https://www.palegis.us/senate/co-sponsorship/memo?memoID=44078&document=SB305"
+outcome = "pending"
+palegis_id = "20250SB0305"
+prime_sponsor = "phillips_hill"
+session_year = "2025"
+status = "Re-referred to APPROPRIATIONS"
+title = "An Act amending Title 62 (Procurement) of the Pennsylvania Consolidated Statutes, in source selection and contract formation, further providing for debarment or suspension."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2025/sb305"
+
+[[actions]]
+action = "Referred to"
+body = "STATE GOVERNMENT"
+chamber = "senate"
+date = "2025-02-26"
+full_action = "Referred to STATE GOVERNMENT, Feb. 26, 2025"
+pn = "0242"
+seq = 1
+
+[[actions]]
+action = "Reported as amended"
+body = "STATE GOVERNMENT"
+chamber = "senate"
+date = "2025-05-06"
+full_action = "Reported as amended, May 6, 2025"
+pn = "0754"
+seq = 2
+
+[[actions]]
+action = "First consideration"
+chamber = "senate"
+date = "2025-05-06"
+full_action = "First consideration, May 6, 2025"
+pn = "0754"
+seq = 3
+
+[[actions]]
+action = "Second consideration"
+chamber = "senate"
+date = "2025-05-07"
+full_action = "Second consideration, May 7, 2025"
+pn = "0754"
+seq = 4
+
+[[actions]]
+action = "Re-referred to"
+body = "APPROPRIATIONS"
+chamber = "senate"
+date = "2025-05-07"
+full_action = "Re-referred to APPROPRIATIONS, May 7, 2025"
+pn = "0754"
+seq = 5
+
+[[amendments]]
+amends_pn = "0242"
+chamber = "senate"
+date = "2025-05-06"
+number = "A00440"
+url = "https://www.palegis.us/legislation/amendments/text/2025/0/A00440"
+
+[[printers_numbers]]
+pdf_url = "https://www.palegis.us/legislation/bills/text/PDF/2025/0/SB0305/PN0754"
+pn = "0754"
+seq = 1
+
+[[printers_numbers]]
+pdf_url = "https://www.palegis.us/legislation/bills/text/PDF/2025/0/SB0305/PN0242"
+pn = "0242"
+seq = 2
+
+[[sponsors]]
+member_id = "phillips_hill"
+palegis_name = "PHILLIPS-HILL"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "pennycuick"
+palegis_name = "PENNYCUICK"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "brown_rosemary"
+palegis_name = "BROWN"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "boscola"
+palegis_name = "BOSCOLA"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "dush"
+palegis_name = "DUSH"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "keefer"
+palegis_name = "KEEFER"
+role = "co"
+seq = 5

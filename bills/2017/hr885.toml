@@ -1,0 +1,23 @@
+actions = []
+bill_id = "hr885"
+chamber = "house"
+outcome = "died"
+palegis_id = "20170HR0885"
+prime_sponsor = "harris_jordan"
+printers_numbers = []
+session_year = "2017"
+title = "A Resolution condemning the President of the United States for his recent unbecoming and disparaging remarks about the country of Haiti and the countries encompassing the continent of Africa."
+type = "House Resolution"
+url = "https://www.palegis.us/legislation/bills/2017/hr885"
+
+[[sponsors]]
+member_id = "harris_jordan"
+palegis_name = "J. HARRIS"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "roebuck"
+palegis_name = "ROEBUCK"
+role = "co"
+seq = 1

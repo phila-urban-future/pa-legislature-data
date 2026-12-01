@@ -1,0 +1,53 @@
+bill_id = "hb369"
+chamber = "house"
+outcome = "died"
+palegis_id = "20230HB0369"
+prime_sponsor = "isaacson"
+session_year = "2023"
+status = "Referred to LABOR AND INDUSTRY, March 14, 2023 [House]"
+title = "An Act providing for the Same-Day Work and Pay Pilot Program; providing for program and for program operation; imposing duties on the Department of Conservation and Natural Resources; and establishing the Same-Day Work and Pay Account."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2023/hb369"
+
+[[actions]]
+action = "Referred to"
+body = "LABOR AND INDUSTRY"
+chamber = "house"
+date = "2023-03-14"
+full_action = "Referred to LABOR AND INDUSTRY, March 14, 2023 [House]"
+pn = "0336"
+seq = 1
+
+[[printers_numbers]]
+pn = "0336"
+seq = 1
+
+[[sponsors]]
+member_id = "isaacson"
+palegis_name = "ISAACSON"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "giral"
+palegis_name = "GIRAL"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "hill_evans"
+palegis_name = "HILL-EVANS"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "madden"
+palegis_name = "MADDEN"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "sanchez"
+palegis_name = "SANCHEZ"
+role = "co"
+seq = 4

@@ -1,0 +1,65 @@
+bill_id = "hb926"
+chamber = "house"
+outcome = "died"
+palegis_id = "20170HB0926"
+prime_sponsor = "warren"
+session_year = "2017"
+status = "Referred to FINANCE, March 22, 2017 [House]"
+title = "An Act amending the act of March 4, 1971 (P.L.6, No.2), known as the Tax Reform Code of 1971, providing for a commuter and commerce toll tax credit."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2017/hb926"
+
+[[actions]]
+action = "Referred to"
+body = "FINANCE"
+chamber = "house"
+date = "2017-03-22"
+full_action = "Referred to FINANCE, March 22, 2017 [House]"
+pn = "1079"
+seq = 1
+
+[[printers_numbers]]
+pn = "1079"
+seq = 1
+
+[[sponsors]]
+member_id = "warren"
+palegis_name = "WARREN"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "sainato"
+palegis_name = "SAINATO"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "solomon"
+palegis_name = "SOLOMON"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "davis"
+palegis_name = "DAVIS"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "costa_h21"
+palegis_name = "D. COSTA"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "snyder"
+palegis_name = "SNYDER"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "kavulich"
+palegis_name = "KAVULICH"
+role = "co"
+seq = 6

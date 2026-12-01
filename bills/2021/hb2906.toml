@@ -1,0 +1,41 @@
+bill_id = "hb2906"
+chamber = "house"
+outcome = "died"
+palegis_id = "20210HB2906"
+prime_sponsor = "rabb"
+session_year = "2021"
+status = "Referred to TRANSPORTATION, Oct. 26, 2022 [House]"
+title = "An Act amending Title 75 (Vehicles) of the Pennsylvania Consolidated Statutes, in registration of vehicles, further providing for display of registration plate."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2021/hb2906"
+
+[[actions]]
+action = "Referred to"
+body = "TRANSPORTATION"
+chamber = "house"
+date = "2022-10-26"
+full_action = "Referred to TRANSPORTATION, Oct. 26, 2022 [House]"
+pn = "3609"
+seq = 1
+
+[[printers_numbers]]
+pn = "3609"
+seq = 1
+
+[[sponsors]]
+member_id = "rabb"
+palegis_name = "RABB"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "bullock"
+palegis_name = "BULLOCK"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "madden"
+palegis_name = "MADDEN"
+role = "co"
+seq = 2

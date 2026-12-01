@@ -1,0 +1,35 @@
+bill_id = "hb963"
+chamber = "house"
+outcome = "died"
+palegis_id = "20210HB0963"
+prime_sponsor = "pickett"
+session_year = "2021"
+status = "Referred to LOCAL GOVERNMENT, March 18, 2021 [House]"
+title = "An Act amending Title 53 (Municipalities Generally) of the Pennsylvania Consolidated Statutes, in general provisions relating to home rule and optional plan government, further providing for limitation on municipal powers."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2021/hb963"
+
+[[actions]]
+action = "Referred to"
+body = "LOCAL GOVERNMENT"
+chamber = "house"
+date = "2021-03-18"
+full_action = "Referred to LOCAL GOVERNMENT, March 18, 2021 [House]"
+pn = "0973"
+seq = 1
+
+[[printers_numbers]]
+pn = "0973"
+seq = 1
+
+[[sponsors]]
+member_id = "pickett"
+palegis_name = "PICKETT"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "owlett"
+palegis_name = "OWLETT"
+role = "co"
+seq = 1

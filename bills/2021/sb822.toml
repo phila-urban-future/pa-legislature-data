@@ -1,0 +1,105 @@
+bill_id = "sb822"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20210SB0822"
+prime_sponsor = "phillips_hill"
+session_year = "2021"
+status = "Referred to STATE GOVERNMENT, Oct. 26, 2022 [House]"
+title = "An Act providing for museum unclaimed loaned property."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2021/sb822"
+
+[[actions]]
+action = "Referred to"
+body = "STATE GOVERNMENT"
+chamber = "senate"
+date = "2021-07-20"
+full_action = "Referred to STATE GOVERNMENT, July 20, 2021 [Senate]"
+pn = "1001"
+seq = 1
+
+[[actions]]
+action = "Reported as committed"
+body = "STATE GOVERNMENT"
+chamber = "senate"
+date = "2022-06-08"
+full_action = "Reported as committed, June 8, 2022 [Senate]"
+pn = "1001"
+seq = 2
+
+[[actions]]
+action = "First consideration"
+chamber = "senate"
+date = "2022-06-08"
+full_action = "First consideration, June 8, 2022 [Senate]"
+pn = "1001"
+seq = 3
+
+[[actions]]
+action = "Second consideration"
+chamber = "senate"
+date = "2022-06-14"
+full_action = "Second consideration, June 14, 2022 [Senate]"
+pn = "1001"
+seq = 4
+
+[[actions]]
+action = "Re-referred to"
+body = "APPROPRIATIONS"
+chamber = "senate"
+date = "2022-06-14"
+full_action = "Re-referred to APPROPRIATIONS, June 14, 2022 [Senate]"
+pn = "1001"
+seq = 5
+
+[[actions]]
+action = "Re-reported as committed"
+body = "APPROPRIATIONS"
+chamber = "senate"
+date = "2022-10-19"
+full_action = "Re-reported as committed, Oct. 19, 2022 [Senate]"
+pn = "1001"
+seq = 6
+
+[[actions]]
+action = "Third consideration and final passage"
+chamber = "senate"
+date = "2022-10-25"
+full_action = "Third consideration and final passage, Oct. 25, 2022 (49-0) [Senate]"
+pn = "1001"
+seq = 7
+tally = "49-0"
+
+[[actions]]
+action = "(Remarks see Senate Journal Page"
+chamber = "senate"
+date = "2022-10-25"
+full_action = "(Remarks see Senate Journal Page ....), Oct. 25, 2022 [Senate]"
+pn = "1001"
+seq = 8
+
+[[actions]]
+action = "In the House"
+chamber = "house"
+full_action = "In the House [House]"
+pn = "1001"
+seq = 9
+
+[[actions]]
+action = "Referred to"
+body = "STATE GOVERNMENT"
+chamber = "house"
+date = "2022-10-26"
+full_action = "Referred to STATE GOVERNMENT, Oct. 26, 2022 [House]"
+pn = "1001"
+seq = 10
+
+[[printers_numbers]]
+pn = "1001"
+seq = 1
+
+[[sponsors]]
+member_id = "phillips_hill"
+palegis_name = "PHILLIPS-HILL"
+role = "prime"
+seq = 0

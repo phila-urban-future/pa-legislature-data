@@ -1,0 +1,50 @@
+bill_id = "sb1502"
+chamber = "senate"
+cosponsorship_memo_title = "In-Person Quorum Requirements for Second-Class Townships"
+cosponsorship_memo_url = "https://www.palegis.us/senate/co-sponsorship/memo?memoID=48708&document=SB1502"
+outcome = "pending"
+palegis_id = "20250SB1502"
+prime_sponsor = "yaw"
+session_year = "2025"
+status = "Referred to LOCAL GOVERNMENT"
+title = "An Act amending the act of May 1, 1933 (P.L.103, No.69), known as The Second Class Township Code, in township supervisors, further providing for monthly meetings, quorum and voting."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2025/sb1502"
+
+[[actions]]
+action = "Referred to"
+body = "LOCAL GOVERNMENT"
+chamber = "senate"
+date = "2026-10-15"
+full_action = "Referred to LOCAL GOVERNMENT, Oct. 15, 2026"
+pn = "2044"
+seq = 1
+
+[[printers_numbers]]
+pdf_url = "https://www.palegis.us/legislation/bills/text/PDF/2025/0/SB1502/PN2044"
+pn = "2044"
+seq = 1
+
+[[sponsors]]
+member_id = "yaw"
+palegis_name = "YAW"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "stefano"
+palegis_name = "STEFANO"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "vogel"
+palegis_name = "VOGEL"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "keefer"
+palegis_name = "KEEFER"
+role = "co"
+seq = 3

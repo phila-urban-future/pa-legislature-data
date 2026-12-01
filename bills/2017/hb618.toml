@@ -1,0 +1,47 @@
+bill_id = "hb618"
+chamber = "house"
+outcome = "died"
+palegis_id = "20170HB0618"
+prime_sponsor = "cruz"
+session_year = "2017"
+status = "Referred to JUDICIARY, Feb. 24, 2017 [House]"
+title = "An Act amending Title 18 (Crimes and Offenses) of the Pennsylvania Consolidated Statutes, in wiretapping and electronic surveillance, further providing for definitions, for exceptions to prohibition of interception and disclosure of communications, for possession, sale, distribution, manufacture or advertisement of electronic, mechanical or other devices and telecommunication identification interception devices and for general prohibition on use of certain devices and exception, providing for application for warrant for use of cell site simulator devices and for issuance of warrant for use of cell site simulator devices and further providing for reports concerning certain devices; and making editorial changes."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2017/hb618"
+
+[[actions]]
+action = "Referred to"
+body = "JUDICIARY"
+chamber = "house"
+date = "2017-02-24"
+full_action = "Referred to JUDICIARY, Feb. 24, 2017 [House]"
+pn = "0655"
+seq = 1
+
+[[printers_numbers]]
+pn = "0655"
+seq = 1
+
+[[sponsors]]
+member_id = "cruz"
+palegis_name = "CRUZ"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "youngblood"
+palegis_name = "YOUNGBLOOD"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "thomas"
+palegis_name = "THOMAS"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "gillen"
+palegis_name = "GILLEN"
+role = "co"
+seq = 3

@@ -1,0 +1,35 @@
+bill_id = "hb2064"
+chamber = "house"
+outcome = "died"
+palegis_id = "20150HB2064"
+prime_sponsor = "sankey"
+session_year = "2015"
+status = "Referred to STATE GOVERNMENT, May 11, 2016 [House]"
+title = "An Act authorizing the Department of General Services, with the approval of the Governor, to grant and convey to Moshannon Valley Economic Development Partnership, Inc., certain lands and improvements situate in Rush Township, Centre County."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2015/hb2064"
+
+[[actions]]
+action = "Referred to"
+body = "STATE GOVERNMENT"
+chamber = "house"
+date = "2016-05-11"
+full_action = "Referred to STATE GOVERNMENT, May 11, 2016 [House]"
+pn = "3333"
+seq = 1
+
+[[printers_numbers]]
+pn = "3333"
+seq = 1
+
+[[sponsors]]
+member_id = "sankey"
+palegis_name = "SANKEY"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "conklin"
+palegis_name = "CONKLIN"
+role = "co"
+seq = 1

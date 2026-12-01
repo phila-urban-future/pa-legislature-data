@@ -1,0 +1,35 @@
+bill_id = "hb997"
+chamber = "house"
+outcome = "died"
+palegis_id = "20190HB0997"
+prime_sponsor = "donatucci"
+session_year = "2019"
+status = "Referred to TRANSPORTATION, April 2, 2019 [House]"
+title = "An Act amending Title 75 (Vehicles) of the Pennsylvania Consolidated Statutes, in other required equipment, further providing for restraint systems."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2019/hb997"
+
+[[actions]]
+action = "Referred to"
+body = "TRANSPORTATION"
+chamber = "house"
+date = "2019-04-02"
+full_action = "Referred to TRANSPORTATION, April 2, 2019 [House]"
+pn = "1150"
+seq = 1
+
+[[printers_numbers]]
+pn = "1150"
+seq = 1
+
+[[sponsors]]
+member_id = "donatucci"
+palegis_name = "DONATUCCI"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "ciresi"
+palegis_name = "CIRESI"
+role = "co"
+seq = 1

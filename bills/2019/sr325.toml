@@ -1,0 +1,41 @@
+bill_id = "sr325"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20190SR0325"
+prime_sponsor = "yaw"
+session_year = "2019"
+status = "Referred to ENVIRONMENTAL RESOURCES AND ENERGY, May 8, 2020 [Senate]"
+title = 'A Resolution urging the Department of Environmental Protection to cease all action on its "cap and invest" regulation.'
+type = "Senate Resolution"
+url = "https://www.palegis.us/legislation/bills/2019/sr325"
+
+[[actions]]
+action = "Referred to"
+body = "ENVIRONMENTAL RESOURCES AND ENERGY"
+chamber = "senate"
+date = "2020-05-08"
+full_action = "Referred to ENVIRONMENTAL RESOURCES AND ENERGY, May 8, 2020 [Senate]"
+pn = "1678"
+seq = 1
+
+[[printers_numbers]]
+pn = "1678"
+seq = 1
+
+[[sponsors]]
+member_id = "yaw"
+palegis_name = "YAW"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "pittman"
+palegis_name = "PITTMAN"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "argall"
+palegis_name = "ARGALL"
+role = "co"
+seq = 2

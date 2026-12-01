@@ -1,0 +1,35 @@
+bill_id = "sb967"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20150SB0967"
+prime_sponsor = "aument"
+session_year = "2015"
+status = "Referred to TRANSPORTATION, Aug. 7, 2015 [Senate]"
+title = "An Act designating a portion of US Route 222 in Lancaster County as the Senator Noah W. Wenger Highway."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2015/sb967"
+
+[[actions]]
+action = "Referred to"
+body = "TRANSPORTATION"
+chamber = "senate"
+date = "2015-08-07"
+full_action = "Referred to TRANSPORTATION, Aug. 7, 2015 [Senate]"
+pn = "1198"
+seq = 1
+
+[[printers_numbers]]
+pn = "1198"
+seq = 1
+
+[[sponsors]]
+member_id = "aument"
+palegis_name = "AUMENT"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "smucker"
+palegis_name = "SMUCKER"
+role = "co"
+seq = 1

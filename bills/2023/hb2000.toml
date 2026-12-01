@@ -1,0 +1,65 @@
+bill_id = "hb2000"
+chamber = "house"
+outcome = "died"
+palegis_id = "20230HB2000"
+prime_sponsor = "mackenzie_h187"
+session_year = "2023"
+status = "Referred to FINANCE, Jan. 31, 2024 [House]"
+title = "An Act amending the act of March 4, 1971 (P.L.6, No.2), known as the Tax Reform Code of 1971, in tax credit and tax benefit administration, further providing for definitions; providing for paid family and medical leave tax credit; and establishing the Family and Medical Leave Tax Credit Program."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2023/hb2000"
+
+[[actions]]
+action = "Referred to"
+body = "FINANCE"
+chamber = "house"
+date = "2024-01-31"
+full_action = "Referred to FINANCE, Jan. 31, 2024 [House]"
+pn = "2532"
+seq = 1
+
+[[printers_numbers]]
+pn = "2532"
+seq = 1
+
+[[sponsors]]
+member_id = "mackenzie_h187"
+palegis_name = "R. MACKENZIE"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "emrick"
+palegis_name = "EMRICK"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "kazeem"
+palegis_name = "KAZEEM"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "mackenzie"
+palegis_name = "M. MACKENZIE"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "marcell"
+palegis_name = "MARCELL"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "rozzi"
+palegis_name = "ROZZI"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "gaydos"
+palegis_name = "GAYDOS"
+role = "co"
+seq = 6

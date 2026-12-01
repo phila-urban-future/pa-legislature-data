@@ -1,0 +1,142 @@
+bill_id = "sb1292"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20150SB1292"
+prime_sponsor = "browne"
+session_year = "2015"
+status = "Re-reported as committed, Oct. 26, 2016 [House]"
+title = "An Act providing for the capital budget for the fiscal year 2016-2017."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2015/sb1292"
+
+[[actions]]
+action = "Referred to"
+body = "APPROPRIATIONS"
+chamber = "senate"
+date = "2016-06-03"
+full_action = "Referred to APPROPRIATIONS, June 3, 2016 [Senate]"
+pn = "1872"
+seq = 1
+
+[[actions]]
+action = "Reported as amended"
+body = "APPROPRIATIONS"
+chamber = "senate"
+date = "2016-06-22"
+full_action = "Reported as amended, June 22, 2016 [Senate]"
+pn = "1961"
+seq = 2
+
+[[actions]]
+action = "First consideration"
+chamber = "senate"
+date = "2016-06-22"
+full_action = "First consideration, June 22, 2016 [Senate]"
+pn = "1961"
+seq = 3
+
+[[actions]]
+action = "Second consideration"
+chamber = "senate"
+date = "2016-06-23"
+full_action = "Second consideration, June 23, 2016 [Senate]"
+pn = "1961"
+seq = 4
+
+[[actions]]
+action = "Third consideration and final passage"
+chamber = "senate"
+date = "2016-06-29"
+full_action = "Third consideration and final passage, June 29, 2016 (50-0) [Senate]"
+pn = "1961"
+seq = 5
+tally = "50-0"
+
+[[actions]]
+action = "In the House"
+chamber = "house"
+full_action = "In the House [House]"
+pn = "1961"
+seq = 6
+
+[[actions]]
+action = "Referred to"
+body = "APPROPRIATIONS"
+chamber = "house"
+date = "2016-07-01"
+full_action = "Referred to APPROPRIATIONS, July 1, 2016 [House]"
+pn = "1961"
+seq = 7
+
+[[actions]]
+action = "Reported as committed"
+body = "APPROPRIATIONS"
+chamber = "house"
+date = "2016-10-19"
+full_action = "Reported as committed, Oct. 19, 2016 [House]"
+pn = "1961"
+seq = 8
+
+[[actions]]
+action = "First consideration"
+chamber = "house"
+date = "2016-10-19"
+full_action = "First consideration, Oct. 19, 2016 [House]"
+pn = "1961"
+seq = 9
+
+[[actions]]
+action = "Laid on the table"
+chamber = "house"
+date = "2016-10-19"
+full_action = "Laid on the table, Oct. 19, 2016 [House]"
+pn = "1961"
+seq = 10
+
+[[actions]]
+action = "Removed from table"
+chamber = "house"
+date = "2016-10-24"
+full_action = "Removed from table, Oct. 24, 2016 [House]"
+pn = "1961"
+seq = 11
+
+[[actions]]
+action = "Second consideration"
+chamber = "house"
+date = "2016-10-25"
+full_action = "Second consideration, Oct. 25, 2016 [House]"
+pn = "1961"
+seq = 12
+
+[[actions]]
+action = "Re-committed to"
+body = "APPROPRIATIONS"
+chamber = "house"
+date = "2016-10-25"
+full_action = "Re-committed to APPROPRIATIONS, Oct. 25, 2016 [House]"
+pn = "1961"
+seq = 13
+
+[[actions]]
+action = "Re-reported as committed"
+body = "APPROPRIATIONS"
+chamber = "house"
+date = "2016-10-26"
+full_action = "Re-reported as committed, Oct. 26, 2016 [House]"
+pn = "1961"
+seq = 14
+
+[[printers_numbers]]
+pn = "1961"
+seq = 1
+
+[[printers_numbers]]
+pn = "1872"
+seq = 2
+
+[[sponsors]]
+member_id = "browne"
+palegis_name = "BROWNE"
+role = "prime"
+seq = 0

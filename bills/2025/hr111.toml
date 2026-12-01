@@ -1,0 +1,50 @@
+bill_id = "hr111"
+chamber = "house"
+cosponsorship_memo_title = "Legislative Package: Instituting Term Limits for U.S. Supreme Court Justices and Members of Congress"
+cosponsorship_memo_url = "https://www.palegis.us/house/co-sponsorship/memo?memoID=45783&document=HR111"
+outcome = "pending"
+palegis_id = "20250HR0111"
+prime_sponsor = "solomon"
+session_year = "2025"
+status = "Referred to INTERGOVERNMENTAL AFFAIRS AND OPERATIONS"
+title = "A Concurrent Resolution calling for a convention under Article V of the Constitution of the United States to consider amendments that limit the number of terms that members of Congress may serve."
+type = "House Resolution"
+url = "https://www.palegis.us/legislation/bills/2025/hr111"
+
+[[actions]]
+action = "Referred to"
+body = "INTERGOVERNMENTAL AFFAIRS AND OPERATIONS"
+chamber = "house"
+date = "2025-03-13"
+full_action = "Referred to INTERGOVERNMENTAL AFFAIRS AND OPERATIONS, March 13, 2025"
+pn = "0935"
+seq = 1
+
+[[printers_numbers]]
+pdf_url = "https://www.palegis.us/legislation/bills/text/PDF/2025/0/HR0111/PN0935"
+pn = "0935"
+seq = 1
+
+[[sponsors]]
+member_id = "solomon"
+palegis_name = "SOLOMON"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "green"
+palegis_name = "GREEN"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "rivera"
+palegis_name = "RIVERA"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "cooper"
+palegis_name = "COOPER"
+role = "co"
+seq = 3

@@ -1,0 +1,53 @@
+bill_id = "hb2424"
+chamber = "house"
+outcome = "died"
+palegis_id = "20170HB2424"
+prime_sponsor = "daley"
+session_year = "2017"
+status = "Referred to FINANCE, May 17, 2018 [House]"
+title = "An Act amending the act of March 4, 1971 (P.L.6, No.2), known as the Tax Reform Code of 1971, in corporate net income tax, further defining taxable income and further providing for imposition of tax, for reports and payment of tax and for consolidated reports; and, in general provisions, further providing for underpayment of estimated tax."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2017/hb2424"
+
+[[actions]]
+action = "Referred to"
+body = "FINANCE"
+chamber = "house"
+date = "2018-05-17"
+full_action = "Referred to FINANCE, May 17, 2018 [House]"
+pn = "3532"
+seq = 1
+
+[[printers_numbers]]
+pn = "3532"
+seq = 1
+
+[[sponsors]]
+member_id = "daley"
+palegis_name = "DALEY"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "deluca"
+palegis_name = "DeLUCA"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "roebuck"
+palegis_name = "ROEBUCK"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "comitta_h156"
+palegis_name = "COMITTA"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "sims"
+palegis_name = "SIMS"
+role = "co"
+seq = 4

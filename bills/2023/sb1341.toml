@@ -1,0 +1,35 @@
+bill_id = "sb1341"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20230SB1341"
+prime_sponsor = "laughlin"
+session_year = "2023"
+status = "Referred to EDUCATION, Oct. 18, 2024 [Senate]"
+title = "An Act amending the act of March 10, 1949 (P.L.30, No.14), known as the Public School Code of 1949, in certification of teachers, further providing for continuing professional development; providing for access to advanced courses for all students; establishing the Access to Advanced Courses for All Students Grant Program; and imposing duties on the Department of Education."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2023/sb1341"
+
+[[actions]]
+action = "Referred to"
+body = "EDUCATION"
+chamber = "senate"
+date = "2024-10-18"
+full_action = "Referred to EDUCATION, Oct. 18, 2024 [Senate]"
+pn = "1957"
+seq = 1
+
+[[printers_numbers]]
+pn = "1957"
+seq = 1
+
+[[sponsors]]
+member_id = "laughlin"
+palegis_name = "LAUGHLIN"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "bartolotta"
+palegis_name = "BARTOLOTTA"
+role = "co"
+seq = 1

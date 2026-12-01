@@ -1,0 +1,53 @@
+bill_id = "hb626"
+chamber = "house"
+outcome = "died"
+palegis_id = "20170HB0626"
+prime_sponsor = "murt"
+session_year = "2017"
+status = "Referred to FINANCE, Feb. 24, 2017 [House]"
+title = "An Act amending the act of March 4, 1971 (P.L.6, No.2), known as the Tax Reform Code of 1971, in cigarette tax, providing for additional cigarette tax; and establishing the Adult Intellectual Disabilities and Autism Waiting List Restricted Account."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2017/hb626"
+
+[[actions]]
+action = "Referred to"
+body = "FINANCE"
+chamber = "house"
+date = "2017-02-24"
+full_action = "Referred to FINANCE, Feb. 24, 2017 [House]"
+pn = "0663"
+seq = 1
+
+[[printers_numbers]]
+pn = "0663"
+seq = 1
+
+[[sponsors]]
+member_id = "murt"
+palegis_name = "MURT"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "bullock"
+palegis_name = "BULLOCK"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "dean"
+palegis_name = "DEAN"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "farry_h142"
+palegis_name = "FARRY"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "sims"
+palegis_name = "SIMS"
+role = "co"
+seq = 4

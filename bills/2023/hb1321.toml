@@ -1,0 +1,41 @@
+bill_id = "hb1321"
+chamber = "house"
+outcome = "died"
+palegis_id = "20230HB1321"
+prime_sponsor = "keefer_h92"
+session_year = "2023"
+status = "Referred to JUDICIARY, June 5, 2023 [House]"
+title = "An Act amending Title 18 (Crimes and Offenses) of the Pennsylvania Consolidated Statutes, in culpability, further providing for entrapment; and imposing a penalty."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2023/hb1321"
+
+[[actions]]
+action = "Referred to"
+body = "JUDICIARY"
+chamber = "house"
+date = "2023-06-05"
+full_action = "Referred to JUDICIARY, June 5, 2023 [House]"
+pn = "1452"
+seq = 1
+
+[[printers_numbers]]
+pn = "1452"
+seq = 1
+
+[[sponsors]]
+member_id = "keefer_h92"
+palegis_name = "KEEFER"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "kauffman"
+palegis_name = "KAUFFMAN"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "rowe"
+palegis_name = "ROWE"
+role = "co"
+seq = 2

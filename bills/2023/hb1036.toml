@@ -1,0 +1,35 @@
+bill_id = "hb1036"
+chamber = "house"
+outcome = "died"
+palegis_id = "20230HB1036"
+prime_sponsor = "rigby"
+session_year = "2023"
+status = "Referred to LOCAL GOVERNMENT, April 28, 2023 [House]"
+title = "An Act amending the act of June 24, 1931 (P.L.1206, No.331), known as The First Class Township Code, in finance and taxation, further providing for tax levies."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2023/hb1036"
+
+[[actions]]
+action = "Referred to"
+body = "LOCAL GOVERNMENT"
+chamber = "house"
+date = "2023-04-28"
+full_action = "Referred to LOCAL GOVERNMENT, April 28, 2023 [House]"
+pn = "1050"
+seq = 1
+
+[[printers_numbers]]
+pn = "1050"
+seq = 1
+
+[[sponsors]]
+member_id = "rigby"
+palegis_name = "RIGBY"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "causer"
+palegis_name = "CAUSER"
+role = "co"
+seq = 1

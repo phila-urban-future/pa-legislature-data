@@ -1,0 +1,53 @@
+bill_id = "hb2513"
+chamber = "house"
+outcome = "died"
+palegis_id = "20230HB2513"
+prime_sponsor = "mackenzie"
+session_year = "2023"
+status = "Referred to LOCAL GOVERNMENT, July 30, 2024 [House]"
+title = "An Act amending the act of May 25, 1945 (P.L.1050, No.394), known as the Local Tax Collection Law, further providing for notices of taxes."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2023/hb2513"
+
+[[actions]]
+action = "Referred to"
+body = "LOCAL GOVERNMENT"
+chamber = "house"
+date = "2024-07-30"
+full_action = "Referred to LOCAL GOVERNMENT, July 30, 2024 [House]"
+pn = "3536"
+seq = 1
+
+[[printers_numbers]]
+pn = "3536"
+seq = 1
+
+[[sponsors]]
+member_id = "mackenzie"
+palegis_name = "M. MACKENZIE"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "mackenzie_h187"
+palegis_name = "R. MACKENZIE"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "gillen"
+palegis_name = "GILLEN"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "kauffman"
+palegis_name = "KAUFFMAN"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "rowe"
+palegis_name = "ROWE"
+role = "co"
+seq = 4

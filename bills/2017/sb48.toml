@@ -1,0 +1,53 @@
+bill_id = "sb48"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20170SB0048"
+prime_sponsor = "williams_anthony"
+session_year = "2017"
+status = "Referred to JUDICIARY, Jan. 12, 2017 [Senate]"
+title = "An Act amending Titles 18 (Crimes and Offenses) and 42 (Judiciary and Judicial Procedure) of the Pennsylvania Consolidated Statutes, in minors, providing for responsibility of parents and guardians; and, in juvenile matters, providing for pretrial diversion program."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2017/sb48"
+
+[[actions]]
+action = "Referred to"
+body = "JUDICIARY"
+chamber = "senate"
+date = "2017-01-12"
+full_action = "Referred to JUDICIARY, Jan. 12, 2017 [Senate]"
+pn = "0029"
+seq = 1
+
+[[printers_numbers]]
+pn = "0029"
+seq = 1
+
+[[sponsors]]
+member_id = "williams_anthony"
+palegis_name = "WILLIAMS"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "rafferty"
+palegis_name = "RAFFERTY"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "boscola"
+palegis_name = "BOSCOLA"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "costa"
+palegis_name = "COSTA"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "brewster"
+palegis_name = "BREWSTER"
+role = "co"
+seq = 4

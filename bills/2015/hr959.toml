@@ -1,0 +1,49 @@
+bill_id = "hr959"
+chamber = "house"
+outcome = "passed"
+palegis_id = "20150HR0959"
+prime_sponsor = "maher"
+session_year = "2015"
+status = "Adopted, July 11, 2016 (191-0) [House]"
+title = "A Resolution recognizing the significant contributions of the American Council for Polish Culture and further recognizing the National Convention of the American Council for Polish Culture, held August 10 through 14, 2016, in Pittsburgh, Pennsylvania."
+type = "House Resolution"
+url = "https://www.palegis.us/legislation/bills/2015/hr959"
+
+[[actions]]
+action = "INTRODUCED AS NONCONTROVERSIAL RESOLUTION UNDER RULE 35"
+chamber = "house"
+date = "2016-07-11"
+full_action = "INTRODUCED AS NONCONTROVERSIAL RESOLUTION UNDER RULE 35, July 11, 2016 [House]"
+pn = "3719"
+seq = 1
+
+[[actions]]
+action = "Adopted"
+chamber = "house"
+date = "2016-07-11"
+full_action = "Adopted, July 11, 2016 (191-0) [House]"
+pn = "3719"
+seq = 2
+tally = "191-0"
+
+[[printers_numbers]]
+pn = "3719"
+seq = 1
+
+[[sponsors]]
+member_id = "maher"
+palegis_name = "MAHER"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "kotik"
+palegis_name = "KOTIK"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "barbin"
+palegis_name = "BARBIN"
+role = "co"
+seq = 2

@@ -1,0 +1,29 @@
+bill_id = "sb1221"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20210SB1221"
+prime_sponsor = "pittman"
+session_year = "2021"
+status = "Referred to TRANSPORTATION, May 5, 2022 [Senate]"
+title = "An Act designating the interchange of U.S. Route 119 with U.S. Route 422 in White Township, Indiana County, as the Lieutenant Colonel William A. Rush III Memorial Interchange."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2021/sb1221"
+
+[[actions]]
+action = "Referred to"
+body = "TRANSPORTATION"
+chamber = "senate"
+date = "2022-05-05"
+full_action = "Referred to TRANSPORTATION, May 5, 2022 [Senate]"
+pn = "1636"
+seq = 1
+
+[[printers_numbers]]
+pn = "1636"
+seq = 1
+
+[[sponsors]]
+member_id = "pittman"
+palegis_name = "PITTMAN"
+role = "prime"
+seq = 0

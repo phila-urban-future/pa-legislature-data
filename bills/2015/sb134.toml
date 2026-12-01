@@ -1,0 +1,41 @@
+bill_id = "sb134"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20150SB0134"
+prime_sponsor = "gordner"
+session_year = "2015"
+status = "Referred to JUDICIARY, Jan. 14, 2015 [Senate]"
+title = "An Act amending Title 61 (Prisons and Parole) of the Pennsylvania Consolidated Statutes, in county correctional institutions, further providing for board meetings."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2015/sb134"
+
+[[actions]]
+action = "Referred to"
+body = "JUDICIARY"
+chamber = "senate"
+date = "2015-01-14"
+full_action = "Referred to JUDICIARY, Jan. 14, 2015 [Senate]"
+pn = "0081"
+seq = 1
+
+[[printers_numbers]]
+pn = "0081"
+seq = 1
+
+[[sponsors]]
+member_id = "gordner"
+palegis_name = "GORDNER"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "eichelberger"
+palegis_name = "EICHELBERGER"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "vulakovich"
+palegis_name = "VULAKOVICH"
+role = "co"
+seq = 2

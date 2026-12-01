@@ -1,0 +1,65 @@
+bill_id = "hb2334"
+chamber = "house"
+outcome = "died"
+palegis_id = "20210HB2334"
+prime_sponsor = "mackenzie_h134"
+session_year = "2021"
+status = "Referred to LABOR AND INDUSTRY, Feb. 9, 2022 [House]"
+title = "An Act amending the act of July 5, 2012 (P.L.1086, No.127), known as the Public Works Employment Verification Act, further providing for verification form, for violations and for enforcement and sanctions."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2021/hb2334"
+
+[[actions]]
+action = "Referred to"
+body = "LABOR AND INDUSTRY"
+chamber = "house"
+date = "2022-02-09"
+full_action = "Referred to LABOR AND INDUSTRY, Feb. 9, 2022 [House]"
+pn = "2728"
+seq = 1
+
+[[printers_numbers]]
+pn = "2728"
+seq = 1
+
+[[sponsors]]
+member_id = "mackenzie_h134"
+palegis_name = "R. MACKENZIE"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "cox"
+palegis_name = "COX"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "galloway"
+palegis_name = "GALLOWAY"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "mackenzie"
+palegis_name = "M. MACKENZIE"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "moul"
+palegis_name = "MOUL"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "rowe"
+palegis_name = "ROWE"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "ryan"
+palegis_name = "RYAN"
+role = "co"
+seq = 6

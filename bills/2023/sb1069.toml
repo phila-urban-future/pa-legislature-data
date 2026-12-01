@@ -1,0 +1,29 @@
+bill_id = "sb1069"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20230SB1069"
+prime_sponsor = "hughes"
+session_year = "2023"
+status = "Referred to APPROPRIATIONS, Feb. 23, 2024 [Senate]"
+title = "An Act making appropriations from the Philadelphia Taxicab and Limousine Regulatory Fund to the Philadelphia Parking Authority for the fiscal year July 1, 2024, to June 30, 2025."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2023/sb1069"
+
+[[actions]]
+action = "Referred to"
+body = "APPROPRIATIONS"
+chamber = "senate"
+date = "2024-02-23"
+full_action = "Referred to APPROPRIATIONS, Feb. 23, 2024 [Senate]"
+pn = "1391"
+seq = 1
+
+[[printers_numbers]]
+pn = "1391"
+seq = 1
+
+[[sponsors]]
+member_id = "hughes"
+palegis_name = "HUGHES"
+role = "prime"
+seq = 0

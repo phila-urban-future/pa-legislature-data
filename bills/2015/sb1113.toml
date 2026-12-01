@@ -1,0 +1,145 @@
+bill_id = "sb1113"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20150SB1113"
+prime_sponsor = "ward_kim"
+session_year = "2015"
+status = "Referred to JUDICIARY, June 16, 2016 [House]"
+title = "An Act amending the act of November 24, 1998 (P.L.882, No.111), known as the Crime Victims Act, in administration, further providing for committee."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2015/sb1113"
+
+[[actions]]
+action = "Referred to"
+body = "JUDICIARY"
+chamber = "senate"
+date = "2016-01-21"
+full_action = "Referred to JUDICIARY, Jan. 21, 2016 [Senate]"
+pn = "1513"
+seq = 1
+
+[[actions]]
+action = "Reported as committed"
+body = "JUDICIARY"
+chamber = "senate"
+date = "2016-06-07"
+full_action = "Reported as committed, June 7, 2016 [Senate]"
+pn = "1513"
+seq = 2
+
+[[actions]]
+action = "First consideration"
+chamber = "senate"
+date = "2016-06-07"
+full_action = "First consideration, June 7, 2016 [Senate]"
+pn = "1513"
+seq = 3
+
+[[actions]]
+action = "Second consideration"
+chamber = "senate"
+date = "2016-06-08"
+full_action = "Second consideration, June 8, 2016 [Senate]"
+pn = "1513"
+seq = 4
+
+[[actions]]
+action = "Third consideration and final passage"
+chamber = "senate"
+date = "2016-06-14"
+full_action = "Third consideration and final passage, June 14, 2016 (48-0) [Senate]"
+pn = "1513"
+seq = 5
+tally = "48-0"
+
+[[actions]]
+action = "In the House"
+chamber = "house"
+full_action = "In the House [House]"
+pn = "1513"
+seq = 6
+
+[[actions]]
+action = "Referred to"
+body = "JUDICIARY"
+chamber = "house"
+date = "2016-06-16"
+full_action = "Referred to JUDICIARY, June 16, 2016 [House]"
+pn = "1513"
+seq = 7
+
+[[printers_numbers]]
+pn = "1513"
+seq = 1
+
+[[sponsors]]
+member_id = "ward_kim"
+palegis_name = "WARD"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "browne"
+palegis_name = "BROWNE"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "teplitz"
+palegis_name = "TEPLITZ"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "rafferty"
+palegis_name = "RAFFERTY"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "fontana"
+palegis_name = "FONTANA"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "farnese"
+palegis_name = "FARNESE"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "mensch"
+palegis_name = "MENSCH"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "brewster"
+palegis_name = "BREWSTER"
+role = "co"
+seq = 7
+
+[[sponsors]]
+member_id = "yudichak"
+palegis_name = "YUDICHAK"
+role = "co"
+seq = 8
+
+[[sponsors]]
+member_id = "sabatina_s5"
+palegis_name = "SABATINA"
+role = "co"
+seq = 9
+
+[[sponsors]]
+member_id = "brooks"
+palegis_name = "BROOKS"
+role = "co"
+seq = 10
+
+[[sponsors]]
+member_id = "hughes"
+palegis_name = "HUGHES"
+role = "co"
+seq = 11

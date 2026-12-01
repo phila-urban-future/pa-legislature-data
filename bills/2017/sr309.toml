@@ -1,0 +1,36 @@
+bill_id = "sr309"
+chamber = "senate"
+outcome = "passed"
+palegis_id = "20170SR0309"
+prime_sponsor = "hughes"
+session_year = "2017"
+status = "(Remarks see Senate Journal Page 259-260), March 27, 2018 [Senate]"
+title = "A Resolution recognizing the 50th anniversary of the death of Dr. Martin Luther King, Jr."
+type = "Senate Resolution"
+url = "https://www.palegis.us/legislation/bills/2017/sr309"
+
+[[actions]]
+action = "Introduced and adopted"
+chamber = "senate"
+date = "2018-03-27"
+full_action = "Introduced and adopted, March 27, 2018 [Senate]"
+pn = "1607"
+seq = 1
+
+[[actions]]
+action = "(Remarks see Senate Journal Page"
+chamber = "senate"
+date = "2018-03-27"
+full_action = "(Remarks see Senate Journal Page 259-260), March 27, 2018 [Senate]"
+pn = "1607"
+seq = 2
+
+[[printers_numbers]]
+pn = "1607"
+seq = 1
+
+[[sponsors]]
+member_id = "hughes"
+palegis_name = "HUGHES"
+role = "prime"
+seq = 0

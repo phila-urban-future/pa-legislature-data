@@ -1,0 +1,91 @@
+bill_id = "sb239"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20210SB0239"
+prime_sponsor = "hughes"
+session_year = "2021"
+status = "(Remarks see Senate Journal Page 255), April 5, 2022 [Senate]"
+title = "An Act amending Title 18 (Crimes and Offenses) of the Pennsylvania Consolidated Statutes, in inchoate crimes, providing for the offense of possession of firearm or other dangerous weapon in public recreation area."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2021/sb239"
+
+[[actions]]
+action = "Referred to"
+body = "JUDICIARY"
+chamber = "senate"
+date = "2021-02-16"
+full_action = "Referred to JUDICIARY, Feb. 16, 2021 [Senate]"
+pn = "0208"
+seq = 1
+
+[[actions]]
+action = "(Remarks see Senate Journal Page"
+chamber = "senate"
+date = "2022-04-05"
+full_action = "(Remarks see Senate Journal Page 255), April 5, 2022 [Senate]"
+pn = "0208"
+seq = 2
+
+[[printers_numbers]]
+pn = "0208"
+seq = 1
+
+[[sponsors]]
+member_id = "hughes"
+palegis_name = "HUGHES"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "santarsiero"
+palegis_name = "SANTARSIERO"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "kearney"
+palegis_name = "KEARNEY"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "tartaglione"
+palegis_name = "TARTAGLIONE"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "street"
+palegis_name = "STREET"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "costa"
+palegis_name = "COSTA"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "comitta"
+palegis_name = "COMITTA"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "muth"
+palegis_name = "MUTH"
+role = "co"
+seq = 7
+
+[[sponsors]]
+member_id = "cappelletti"
+palegis_name = "CAPPELLETTI"
+role = "co"
+seq = 8
+
+[[sponsors]]
+member_id = "haywood"
+palegis_name = "HAYWOOD"
+role = "co"
+seq = 9
