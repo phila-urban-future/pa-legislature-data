@@ -3,6 +3,7 @@ import Layout from "../../layouts/Layout.astro";
 import { getStore, sessionLabel } from "../../lib/data";
 const base = import.meta.env.BASE_URL.replace(/\/$/, "");
 const { bills, sessions } = getStore();
+const current = sessions[0];
 ---
 <Layout title="Bills">
   <h1>Bills and resolutions</h1>
@@ -10,8 +11,8 @@ const { bills, sessions } = getStore();
   <form class="filters" id="filters" onsubmit="return false">
     <input type="search" name="q" placeholder="Search number, title or sponsor" aria-label="Search" />
     <select name="session" aria-label="Session">
-      <option value="">All sessions</option>
-      {sessions.map((s) => <option value={s}>{sessionLabel(s)}</option>)}
+      {sessions.map((s) => <option value={s} selected={s === current}>{sessionLabel(s)}</option>)}
+      <option value="all">All sessions</option>
     </select>
     <select name="chamber" aria-label="Chamber"><option value="">Both chambers</option><option value="house">House</option><option value="senate">Senate</option></select>
     <select name="kind" aria-label="Type"><option value="">Bills and resolutions</option><option value="Bill">Bills</option><option value="Resolution">Resolutions</option></select>
@@ -32,7 +33,7 @@ const { bills, sessions } = getStore();
     </table>
   </div>
   <button id="more" type="button" hidden>Show more</button>
-  <script is:inline define:vars={{ base }}>
+  <script is:inline define:vars={{ base, sessions }}>
     const PAGE = 100;
     let shown = PAGE, rows = [], F = [];
     const form = document.getElementById("filters");
@@ -47,7 +48,7 @@ const { bills, sessions } = getStore();
       const q = (fd.get("q") || "").toLowerCase().replace(/\s+/g, "");
       const qWords = (fd.get("q") || "").toLowerCase().split(/\s+/).filter(Boolean);
       const r = rows.filter((x) =>
-        (!fd.get("session") || x.session === fd.get("session")) &&
+        (fd.get("session") === "all" || x.session === fd.get("session")) &&
         (!fd.get("chamber") || x.chamber === fd.get("chamber")) &&
         (!fd.get("kind") || x.type.endsWith(fd.get("kind"))) &&
         (!fd.get("step") || x.step >= Number(fd.get("step"))) &&
@@ -62,13 +63,21 @@ const { bills, sessions } = getStore();
         <td style="white-space:nowrap">${fmt(x.lastDate)}</td></tr>`).join("");
       more.hidden = r.length <= shown;
       const p = new URLSearchParams();
-      for (const [k, v] of fd) if (v) p.set(k, k === "rc" ? "1" : v);
+      for (const [k, v] of fd) if (v && !(k === "session" && v === sessions[0])) p.set(k, k === "rc" ? "1" : v);
       history.replaceState(null, "", p.toString() ? `?${p}` : location.pathname);
     }
-    fetch(`${base}/bills/index.json`).then((r) => r.json()).then((d) => {
-      F = d.fields; rows = d.rows.map((r) => Object.fromEntries(F.map((f, i) => [f, r[i]]))); render();
-    });
-    form.addEventListener("input", () => { shown = PAGE; render(); });
+    // Each session's index is fetched the first time it's needed.
+    const loaded = {};
+    function load(list) {
+      return Promise.all(list.filter((s) => !loaded[s]).map((s) =>
+        fetch(`${base}/bills/index/${s}.json`).then((r) => r.json()).then((d) => {
+          loaded[s] = true;
+          rows = rows.concat(d.rows.map((r) => Object.fromEntries(d.fields.map((f, i) => [f, r[i]]))));
+        })));
+    }
+    const wanted = () => (form.elements.session.value === "all" ? sessions : [form.elements.session.value]);
+    load(wanted()).then(render);
+    form.addEventListener("input", () => { shown = PAGE; load(wanted()).then(render); });
     more.addEventListener("click", () => { shown += PAGE; render(); });
   </script>
 </Layout>

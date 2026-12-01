@@ -6,7 +6,18 @@ import type { MapSpec } from "../lib/maps";
 interface Props { spec: MapSpec; legend?: { color: string; label: string }[]; height?: number; highlight?: string; caption?: string }
 const { spec, legend = [], height = 380, highlight, caption } = Astro.props;
 const base = import.meta.env.BASE_URL.replace(/\/$/, "");
-const payload = JSON.stringify({ entries: spec.entries, highlight });
+// Compact form: colors and labels listed once, each district as
+// [fill, outline, label, name, member_id] indexes and strings.
+const colors: string[] = [];
+const labels: string[] = [];
+const ix = (list: string[], v: string) => { let i = list.indexOf(v); if (i < 0) { i = list.length; list.push(v); } return i; };
+const e: Record<string, (number | string)[]> = {};
+for (const [d, x] of Object.entries(spec.entries)) {
+  const id = x.href?.match(/^\/members\/([^/]+)\//)?.[1] ?? "";
+  e[d] = [ix(colors, x.fill), x.stroke ? ix(colors, x.stroke) : -1, ix(labels, x.label), x.name ?? "", id];
+  if (x.party) e[d].push(x.party);
+}
+const payload = JSON.stringify({ c: colors, l: labels, e, h: highlight });
 ---
 <figure class="dmap">
   <div class="dmap__map" style={`height:${height}px`}
@@ -48,7 +59,12 @@ const payload = JSON.stringify({ entries: spec.entries, highlight });
   };
 
   async function init(el: HTMLElement) {
-    const { entries, highlight } = JSON.parse(el.dataset.payload!);
+    const p = JSON.parse(el.dataset.payload!);
+    const highlight: string | undefined = p.h;
+    const entries: Record<string, { fill: string; stroke?: string; label: string; name: string; party?: string; href?: string }> = {};
+    for (const [d, [f, st, l, name, id, party]] of Object.entries<any[]>(p.e)) {
+      entries[d] = { fill: p.c[f], stroke: st >= 0 ? p.c[st] : undefined, label: p.l[l], name, party, href: id ? `/members/${id}/` : undefined };
+    }
     const base = el.dataset.base!;
     const gj = await loadShapes(el.dataset.shapes!);
     const data = {

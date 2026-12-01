@@ -6,5 +6,6 @@ export default defineConfig({
   site: process.env.SITE_URL ?? "https://phila-urban-future.github.io",
   base: process.env.BASE_PATH ?? "/pa-legislature-data",
   trailingSlash: "always",
-  build: { format: "directory" },
+  // Shared CSS goes in one cached file instead of inline in each of ~30k pages.
+  build: { format: "directory", inlineStylesheets: "never" },
 });
