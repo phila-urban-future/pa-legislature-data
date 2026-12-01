@@ -1,0 +1,282 @@
+act_number = 29
+bill_id = "hb1200"
+chamber = "house"
+outcome = "passed"
+palegis_id = "20150HB1200"
+prime_sponsor = "taylor"
+session_year = "2015"
+status = "Act No. 29"
+title = 'An Act amending the act of March 26, 1903 (P.L.71, No.71), entitled "An act relating to the location, construction and maintenance of viaducts and bridges in cities and adjacent territory; empowering the several cities of this Commonwealth to construct, or have constructed, bridges or viaducts over rivers, creeks, streams, railroads and private lands, or over and across any of them, for public highways, and to procure locations therefor by purchase or condemnation proceedings, whether the same be wholly within, or partly within and partly without, the city limits; authorizing said cities to unite and enter into a contract or contracts with the county commissioners of the proper county, and with railroad, street railway, and other companies and parties interested, or with any of them, for the erection, construction and maintenance of said viaducts and bridges, and for the payment of the damages caused by their location and erection; and forbidding any railroad company to pass under any such viaduct or bridge, without contributing to the cost of maintenance thereof," repealing provisions relating to contracts with railroads for maintenance of viaducts and bridges.'
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2015/hb1200"
+
+[[actions]]
+action = "Referred to"
+body = "TRANSPORTATION"
+chamber = "house"
+date = "2015-05-13"
+full_action = "Referred to TRANSPORTATION, May 13, 2015 [House]"
+pn = "1575"
+seq = 1
+
+[[actions]]
+action = "Reported as amended"
+body = "TRANSPORTATION"
+chamber = "house"
+date = "2015-11-23"
+full_action = "Reported as amended, Nov. 23, 2015 [House]"
+pn = "2567"
+seq = 2
+
+[[actions]]
+action = "First consideration"
+chamber = "house"
+date = "2015-11-23"
+full_action = "First consideration, Nov. 23, 2015 [House]"
+pn = "2567"
+seq = 3
+
+[[actions]]
+action = "Laid on the table"
+chamber = "house"
+date = "2015-11-23"
+full_action = "Laid on the table, Nov. 23, 2015 [House]"
+pn = "2567"
+seq = 4
+
+[[actions]]
+action = "Removed from table"
+chamber = "house"
+date = "2015-11-24"
+full_action = "Removed from table, Nov. 24, 2015 [House]"
+pn = "2567"
+seq = 5
+
+[[actions]]
+action = "Second consideration"
+chamber = "house"
+date = "2015-12-01"
+full_action = "Second consideration, Dec. 1, 2015 [House]"
+pn = "2567"
+seq = 6
+
+[[actions]]
+action = "Re-committed to"
+body = "APPROPRIATIONS"
+chamber = "house"
+date = "2015-12-01"
+full_action = "Re-committed to APPROPRIATIONS, Dec. 1, 2015 [House]"
+pn = "2567"
+seq = 7
+
+[[actions]]
+action = "Re-reported as committed"
+body = "APPROPRIATIONS"
+chamber = "house"
+date = "2015-12-02"
+full_action = "Re-reported as committed, Dec. 2, 2015 [House]"
+pn = "2567"
+seq = 8
+
+[[actions]]
+action = "Third consideration and final passage"
+chamber = "house"
+date = "2015-12-02"
+full_action = "Third consideration and final passage, Dec. 2, 2015 (191-0) [House]"
+pn = "2567"
+seq = 9
+tally = "191-0"
+
+[[actions]]
+action = "In the Senate"
+chamber = "senate"
+full_action = "In the Senate [Senate]"
+pn = "2567"
+seq = 10
+
+[[actions]]
+action = "Referred to"
+body = "TRANSPORTATION"
+chamber = "senate"
+date = "2015-12-04"
+full_action = "Referred to TRANSPORTATION, Dec. 4, 2015 [Senate]"
+pn = "2567"
+seq = 11
+
+[[actions]]
+action = "Reported as committed"
+body = "TRANSPORTATION"
+chamber = "senate"
+date = "2016-03-22"
+full_action = "Reported as committed, March 22, 2016 [Senate]"
+pn = "2567"
+seq = 12
+
+[[actions]]
+action = "First consideration"
+chamber = "senate"
+date = "2016-03-22"
+full_action = "First consideration, March 22, 2016 [Senate]"
+pn = "2567"
+seq = 13
+
+[[actions]]
+action = "Second consideration"
+chamber = "senate"
+date = "2016-05-09"
+full_action = "Second consideration, May 9, 2016 [Senate]"
+pn = "2567"
+seq = 14
+
+[[actions]]
+action = "Third consideration and final passage"
+chamber = "senate"
+date = "2016-05-10"
+full_action = "Third consideration and final passage, May 10, 2016 (48-0) [Senate]"
+pn = "2567"
+seq = 15
+tally = "48-0"
+
+[[actions]]
+action = "Signed in House"
+chamber = "house"
+date = "2016-05-16"
+full_action = "Signed in House, May 16, 2016 [House]"
+pn = "2567"
+seq = 16
+
+[[actions]]
+action = "Signed in Senate"
+chamber = "senate"
+date = "2016-05-16"
+full_action = "Signed in Senate, May 16, 2016 [Senate]"
+pn = "2567"
+seq = 17
+
+[[actions]]
+action = "Presented to the Governor"
+chamber = "governor"
+date = "2016-05-17"
+full_action = "Presented to the Governor, May 17, 2016"
+pn = "2567"
+seq = 18
+
+[[actions]]
+action = "Approved by the Governor"
+chamber = "governor"
+date = "2016-05-24"
+full_action = "Approved by the Governor, May 24, 2016"
+pn = "2567"
+seq = 19
+
+[[actions]]
+action = "Act No."
+chamber = "governor"
+date = "2016-05-24"
+full_action = "Act No. 29"
+pn = "2567"
+seq = 20
+
+[[printers_numbers]]
+pn = "2567"
+seq = 1
+
+[[printers_numbers]]
+pn = "1575"
+seq = 2
+
+[[sponsors]]
+member_id = "taylor"
+palegis_name = "TAYLOR"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "thomas"
+palegis_name = "THOMAS"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "driscoll"
+palegis_name = "DRISCOLL"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "diamond"
+palegis_name = "DIAMOND"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "pickett"
+palegis_name = "PICKETT"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "kinsey"
+palegis_name = "KINSEY"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "baker_h68"
+palegis_name = "BAKER"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "james"
+palegis_name = "JAMES"
+role = "co"
+seq = 7
+
+[[sponsors]]
+member_id = "watson"
+palegis_name = "WATSON"
+role = "co"
+seq = 8
+
+[[sponsors]]
+member_id = "cohen"
+palegis_name = "COHEN"
+role = "co"
+seq = 9
+
+[[sponsors]]
+member_id = "brownlee"
+palegis_name = "BROWNLEE"
+role = "co"
+seq = 10
+
+[[sponsors]]
+member_id = "harhart"
+palegis_name = "HARHART"
+role = "co"
+seq = 11
+
+[[sponsors]]
+member_id = "murt"
+palegis_name = "MURT"
+role = "co"
+seq = 12
+
+[[sponsors]]
+member_id = "pashinski"
+palegis_name = "PASHINSKI"
+role = "co"
+seq = 13
+
+[[sponsors]]
+member_id = "kortz"
+palegis_name = "KORTZ"
+role = "co"
+seq = 14
+
+[[sponsors]]
+member_id = "santora"
+palegis_name = "SANTORA"
+role = "co"
+seq = 15

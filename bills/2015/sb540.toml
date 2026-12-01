@@ -1,0 +1,35 @@
+bill_id = "sb540"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20150SB0540"
+prime_sponsor = "leach"
+session_year = "2015"
+status = "Referred to FINANCE, Feb. 25, 2015 [Senate]"
+title = "An Act amending the act of March 4, 1971 (P.L.6, No.2), known as the Tax Reform Code of 1971, providing for a plastic bag fee."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2015/sb540"
+
+[[actions]]
+action = "Referred to"
+body = "FINANCE"
+chamber = "senate"
+date = "2015-02-25"
+full_action = "Referred to FINANCE, Feb. 25, 2015 [Senate]"
+pn = "0521"
+seq = 1
+
+[[printers_numbers]]
+pn = "0521"
+seq = 1
+
+[[sponsors]]
+member_id = "leach"
+palegis_name = "LEACH"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "hughes"
+palegis_name = "HUGHES"
+role = "co"
+seq = 1

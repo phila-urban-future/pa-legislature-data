@@ -1,0 +1,51 @@
+bill_id = "hr413"
+chamber = "house"
+outcome = "passed"
+palegis_id = "20150HR0413"
+prime_sponsor = "santarsiero_h31"
+session_year = "2015"
+status = "(Remarks see House Journal Page 1266-1267), June 27, 2015 [House]"
+title = 'A Resolution honoring the life of Frank Capcino, known as "Frank Cappuccino," and the contributions he made to professional boxing and extending condolences to his family.'
+type = "House Resolution"
+url = "https://www.palegis.us/legislation/bills/2015/hr413"
+
+[[actions]]
+action = "INTRODUCED AS NONCONTROVERSIAL RESOLUTION UNDER RULE 35"
+chamber = "house"
+date = "2015-06-26"
+full_action = "INTRODUCED AS NONCONTROVERSIAL RESOLUTION UNDER RULE 35, June 26, 2015 [House]"
+pn = "1950"
+seq = 1
+
+[[actions]]
+action = "Adopted"
+chamber = "house"
+date = "2015-06-27"
+full_action = "Adopted, June 27, 2015 (191-0) [House]"
+pn = "1950"
+seq = 2
+tally = "191-0"
+
+[[actions]]
+action = "(Remarks see House Journal Page"
+chamber = "house"
+date = "2015-06-27"
+full_action = "(Remarks see House Journal Page 1266-1267), June 27, 2015 [House]"
+pn = "1950"
+seq = 3
+
+[[printers_numbers]]
+pn = "1950"
+seq = 1
+
+[[sponsors]]
+member_id = "santarsiero_h31"
+palegis_name = "SANTARSIERO"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "miccarelli"
+palegis_name = "MICCARELLI"
+role = "co"
+seq = 1

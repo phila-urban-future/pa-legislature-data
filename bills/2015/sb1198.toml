@@ -1,0 +1,65 @@
+bill_id = "sb1198"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20150SB1198"
+prime_sponsor = "teplitz"
+session_year = "2015"
+status = "Referred to LAW AND JUSTICE, April 20, 2016 [Senate]"
+title = "An Act amending the act of April 9, 1929 (P.L.177, No.175), known as The Administrative Code of 1929, in powers and duties of the Governor and other constitutional officers, of the Executive Board and of the Pennsylvania State Police, further providing for Pennsylvania State Police."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2015/sb1198"
+
+[[actions]]
+action = "Referred to"
+body = "LAW AND JUSTICE"
+chamber = "senate"
+date = "2016-04-20"
+full_action = "Referred to LAW AND JUSTICE, April 20, 2016 [Senate]"
+pn = "1732"
+seq = 1
+
+[[printers_numbers]]
+pn = "1732"
+seq = 1
+
+[[sponsors]]
+member_id = "teplitz"
+palegis_name = "TEPLITZ"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "sabatina_s5"
+palegis_name = "SABATINA"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "brewster"
+palegis_name = "BREWSTER"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "costa"
+palegis_name = "COSTA"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "fontana"
+palegis_name = "FONTANA"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "schwank"
+palegis_name = "SCHWANK"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "hughes"
+palegis_name = "HUGHES"
+role = "co"
+seq = 6

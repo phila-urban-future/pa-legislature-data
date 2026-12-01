@@ -1,0 +1,77 @@
+bill_id = "sb74"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20150SB0074"
+prime_sponsor = "alloway"
+session_year = "2015"
+status = "Referred to JUDICIARY, Jan. 14, 2015 [Senate]"
+title = "An Act amending Title 18 (Crimes and Offenses) of the Pennsylvania Consolidated Statutes, in firearms and other dangerous articles, further providing for licenses."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2015/sb74"
+
+[[actions]]
+action = "Referred to"
+body = "JUDICIARY"
+chamber = "senate"
+date = "2015-01-14"
+full_action = "Referred to JUDICIARY, Jan. 14, 2015 [Senate]"
+pn = "0052"
+seq = 1
+
+[[printers_numbers]]
+pn = "0052"
+seq = 1
+
+[[sponsors]]
+member_id = "alloway"
+palegis_name = "ALLOWAY"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "yudichak"
+palegis_name = "YUDICHAK"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "aument"
+palegis_name = "AUMENT"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "vogel"
+palegis_name = "VOGEL"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "white_s41"
+palegis_name = "WHITE"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "scarnati"
+palegis_name = "SCARNATI"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "scavello"
+palegis_name = "SCAVELLO"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "brewster"
+palegis_name = "BREWSTER"
+role = "co"
+seq = 7
+
+[[sponsors]]
+member_id = "reschenthaler"
+palegis_name = "RESCHENTHALER"
+role = "co"
+seq = 8

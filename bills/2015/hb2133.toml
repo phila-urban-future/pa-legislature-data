@@ -1,0 +1,59 @@
+bill_id = "hb2133"
+chamber = "house"
+outcome = "died"
+palegis_id = "20150HB2133"
+prime_sponsor = "grove"
+session_year = "2015"
+status = "Referred to JUDICIARY, June 9, 2016 [House]"
+title = "An Act amending the act of April 9, 1929 (P.L.177, No.175), known as The Administrative Code of 1929, in powers and duties of the Governor and other constitutional officers and of the Executive Board and of the Pennsylvania State Police, providing for State trooper services contractual program."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2015/hb2133"
+
+[[actions]]
+action = "Referred to"
+body = "JUDICIARY"
+chamber = "house"
+date = "2016-06-09"
+full_action = "Referred to JUDICIARY, June 9, 2016 [House]"
+pn = "3482"
+seq = 1
+
+[[printers_numbers]]
+pn = "3482"
+seq = 1
+
+[[sponsors]]
+member_id = "grove"
+palegis_name = "GROVE"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "saylor"
+palegis_name = "SAYLOR"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "gergely"
+palegis_name = "GERGELY"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "truitt"
+palegis_name = "TRUITT"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "phillips_hill_h93"
+palegis_name = "PHILLIPS-HILL"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "gingrich"
+palegis_name = "GINGRICH"
+role = "co"
+seq = 5

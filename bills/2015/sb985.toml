@@ -1,0 +1,47 @@
+bill_id = "sb985"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20150SB0985"
+prime_sponsor = "wozniak"
+session_year = "2015"
+status = "Referred to TRANSPORTATION, Sept. 8, 2015 [Senate]"
+title = "An Act amending Title 75 (Vehicles) of the Pennsylvania Consolidated Statutes, in fees, further providing for annual hauling permits; and, in size, weight and load, further providing for permit for movement of bulk refined oil."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2015/sb985"
+
+[[actions]]
+action = "Referred to"
+body = "TRANSPORTATION"
+chamber = "senate"
+date = "2015-09-08"
+full_action = "Referred to TRANSPORTATION, Sept. 8, 2015 [Senate]"
+pn = "1221"
+seq = 1
+
+[[printers_numbers]]
+pn = "1221"
+seq = 1
+
+[[sponsors]]
+member_id = "wozniak"
+palegis_name = "WOZNIAK"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "costa"
+palegis_name = "COSTA"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "white_s41"
+palegis_name = "WHITE"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "ward_kim"
+palegis_name = "WARD"
+role = "co"
+seq = 3

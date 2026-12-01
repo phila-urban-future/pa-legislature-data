@@ -1,0 +1,47 @@
+bill_id = "sb654"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20150SB0654"
+prime_sponsor = "vance"
+session_year = "2015"
+status = "Referred to LOCAL GOVERNMENT, March 23, 2015 [Senate]"
+title = "An Act amending the act of June 24, 1931 (P.L.1206, No.331), known as The First Class Township Code, in preliminary provisions, further providing for legal advertising."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2015/sb654"
+
+[[actions]]
+action = "Referred to"
+body = "LOCAL GOVERNMENT"
+chamber = "senate"
+date = "2015-03-23"
+full_action = "Referred to LOCAL GOVERNMENT, March 23, 2015 [Senate]"
+pn = "0649"
+seq = 1
+
+[[printers_numbers]]
+pn = "0649"
+seq = 1
+
+[[sponsors]]
+member_id = "vance"
+palegis_name = "VANCE"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "rafferty"
+palegis_name = "RAFFERTY"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "schwank"
+palegis_name = "SCHWANK"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "yudichak"
+palegis_name = "YUDICHAK"
+role = "co"
+seq = 3

@@ -1,0 +1,42 @@
+bill_id = "sr271"
+chamber = "senate"
+outcome = "passed"
+palegis_id = "20150SR0271"
+prime_sponsor = "schwank"
+session_year = "2015"
+status = "(Remarks see Senate Journal Page 40), Jan. 26, 2016 [Senate]"
+title = """A Resolution designating the week of January 31 through February 6, 2016, as "Pennsylvania Young Farmers' Association Week" in Pennsylvania."""
+type = "Senate Resolution"
+url = "https://www.palegis.us/legislation/bills/2015/sr271"
+
+[[actions]]
+action = "Introduced and adopted"
+chamber = "senate"
+date = "2016-01-26"
+full_action = "Introduced and adopted, Jan. 26, 2016 [Senate]"
+pn = "1523"
+seq = 1
+
+[[actions]]
+action = "(Remarks see Senate Journal Page"
+chamber = "senate"
+date = "2016-01-26"
+full_action = "(Remarks see Senate Journal Page 40), Jan. 26, 2016 [Senate]"
+pn = "1523"
+seq = 2
+
+[[printers_numbers]]
+pn = "1523"
+seq = 1
+
+[[sponsors]]
+member_id = "schwank"
+palegis_name = "SCHWANK"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "vogel"
+palegis_name = "VOGEL"
+role = "co"
+seq = 1

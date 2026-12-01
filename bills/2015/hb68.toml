@@ -1,0 +1,65 @@
+bill_id = "hb68"
+chamber = "house"
+outcome = "died"
+palegis_id = "20150HB0068"
+prime_sponsor = "godshall"
+session_year = "2015"
+status = "Referred to GAME AND FISHERIES, Jan. 21, 2015 [House]"
+title = "An Act amending Title 34 (Game) of the Pennsylvania Consolidated Statutes, in property and buildings, further providing for use of property relating to recreational hunting."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2015/hb68"
+
+[[actions]]
+action = "Referred to"
+body = "GAME AND FISHERIES"
+chamber = "house"
+date = "2015-01-21"
+full_action = "Referred to GAME AND FISHERIES, Jan. 21, 2015 [House]"
+pn = "0059"
+seq = 1
+
+[[printers_numbers]]
+pn = "0059"
+seq = 1
+
+[[sponsors]]
+member_id = "godshall"
+palegis_name = "GODSHALL"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "kotik"
+palegis_name = "KOTIK"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "maloney"
+palegis_name = "MALONEY"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "mullery"
+palegis_name = "MULLERY"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "costa_h21"
+palegis_name = "D. COSTA"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "everett"
+palegis_name = "EVERETT"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "lawrence"
+palegis_name = "LAWRENCE"
+role = "co"
+seq = 6

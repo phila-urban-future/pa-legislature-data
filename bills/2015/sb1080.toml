@@ -1,0 +1,59 @@
+bill_id = "sb1080"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20150SB1080"
+prime_sponsor = "brewster"
+session_year = "2015"
+status = "Referred to PUBLIC HEALTH AND WELFARE, Dec. 17, 2015 [Senate]"
+title = "An Act establishing the Pennsylvania Low-Income Water and Wastewater Assistance Program and the Pennsylvania Low-Income Water and Wastewater Assistance Fund; and conferring powers and imposing duties on the Department of Human Services and the Auditor General relative to the administration of the program."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2015/sb1080"
+
+[[actions]]
+action = "Referred to"
+body = "PUBLIC HEALTH AND WELFARE"
+chamber = "senate"
+date = "2015-12-17"
+full_action = "Referred to PUBLIC HEALTH AND WELFARE, Dec. 17, 2015 [Senate]"
+pn = "1476"
+seq = 1
+
+[[printers_numbers]]
+pn = "1476"
+seq = 1
+
+[[sponsors]]
+member_id = "brewster"
+palegis_name = "BREWSTER"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "sabatina_s5"
+palegis_name = "SABATINA"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "teplitz"
+palegis_name = "TEPLITZ"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "fontana"
+palegis_name = "FONTANA"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "browne"
+palegis_name = "BROWNE"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "haywood"
+palegis_name = "HAYWOOD"
+role = "co"
+seq = 5

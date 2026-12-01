@@ -1,0 +1,47 @@
+bill_id = "hb2108"
+chamber = "house"
+outcome = "died"
+palegis_id = "20150HB2108"
+prime_sponsor = "miccarelli"
+session_year = "2015"
+status = "Referred to EDUCATION, May 27, 2016 [House]"
+title = "An Act amending the act of March 10, 1949 (P.L.30, No.14), known as the Public School Code of 1949, in the State System of Higher Education, further providing for powers and duties of board of governors."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2015/hb2108"
+
+[[actions]]
+action = "Referred to"
+body = "EDUCATION"
+chamber = "house"
+date = "2016-05-27"
+full_action = "Referred to EDUCATION, May 27, 2016 [House]"
+pn = "3434"
+seq = 1
+
+[[printers_numbers]]
+pn = "3434"
+seq = 1
+
+[[sponsors]]
+member_id = "miccarelli"
+palegis_name = "MICCARELLI"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "truitt"
+palegis_name = "TRUITT"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "neilson"
+palegis_name = "NEILSON"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "savage"
+palegis_name = "SAVAGE"
+role = "co"
+seq = 3

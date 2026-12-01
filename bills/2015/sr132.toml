@@ -1,0 +1,44 @@
+bill_id = "sr132"
+chamber = "senate"
+outcome = "passed"
+palegis_id = "20150SR0132"
+prime_sponsor = "yaw"
+session_year = "2015"
+status = "Transmitted as directed, May 13, 2015 [Senate]"
+title = """A Resolution commemorating the 20th anniversary of the passage and signing into law of Acts 2, 3 and 4 of 1995, creating Pennsylvania's Land Recycling "Brownfields" Program on May 19, 1995."""
+type = "Senate Resolution"
+url = "https://www.palegis.us/legislation/bills/2015/sr132"
+
+[[actions]]
+action = "Introduced and adopted"
+chamber = "senate"
+date = "2015-05-13"
+full_action = "Introduced and adopted, May 13, 2015 [Senate]"
+pn = "0906"
+seq = 1
+
+[[actions]]
+action = "(Remarks see Senate Journal Page"
+chamber = "senate"
+date = "2015-05-13"
+full_action = "(Remarks see Senate Journal Page 529), May 13, 2015 [Senate]"
+pn = "0906"
+seq = 2
+
+[[actions]]
+action = "Transmitted as directed"
+chamber = "senate"
+date = "2015-05-13"
+full_action = "Transmitted as directed, May 13, 2015 [Senate]"
+pn = "0906"
+seq = 3
+
+[[printers_numbers]]
+pn = "0906"
+seq = 1
+
+[[sponsors]]
+member_id = "yaw"
+palegis_name = "YAW"
+role = "prime"
+seq = 0

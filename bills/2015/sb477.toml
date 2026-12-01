@@ -1,0 +1,41 @@
+bill_id = "sb477"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20150SB0477"
+prime_sponsor = "rafferty"
+session_year = "2015"
+status = "Referred to FINANCE, Feb. 13, 2015 [Senate]"
+title = "An Act amending the act of May 22, 1933 (P.L.853, No.155), known as The General County Assessment Law, in subjects of taxation, further providing for subjects of taxation and repealing provisions relating to limitation upon taxation; in triennial and inter-triennial assessments, repealing provisions relating to valuation of mobilehomes or house trailers; and further providing for recorder of deeds in certain counties to furnish record of conveyances and compensation."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2015/sb477"
+
+[[actions]]
+action = "Referred to"
+body = "FINANCE"
+chamber = "senate"
+date = "2015-02-13"
+full_action = "Referred to FINANCE, Feb. 13, 2015 [Senate]"
+pn = "0422"
+seq = 1
+
+[[printers_numbers]]
+pn = "0422"
+seq = 1
+
+[[sponsors]]
+member_id = "rafferty"
+palegis_name = "RAFFERTY"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "greenleaf"
+palegis_name = "GREENLEAF"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "browne"
+palegis_name = "BROWNE"
+role = "co"
+seq = 2

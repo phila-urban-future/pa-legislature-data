@@ -1,0 +1,47 @@
+bill_id = "sb1379"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20150SB1379"
+prime_sponsor = "yudichak"
+session_year = "2015"
+status = "Referred to BANKING AND INSURANCE, Oct. 13, 2016 [Senate]"
+title = "An Act amending Titles 12 (Commerce and Trade) and 18 (Crimes and Offenses) of the Pennsylvania Consolidated Statutes, providing for financial services credit ladder and imposing penalties; in forgery and fraudulent practices, further providing for deceptive or fraudulent business practices; and, in trade and commerce, providing for unlicensed installment lender."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2015/sb1379"
+
+[[actions]]
+action = "Referred to"
+body = "BANKING AND INSURANCE"
+chamber = "senate"
+date = "2016-10-13"
+full_action = "Referred to BANKING AND INSURANCE, Oct. 13, 2016 [Senate]"
+pn = "2129"
+seq = 1
+
+[[printers_numbers]]
+pn = "2129"
+seq = 1
+
+[[sponsors]]
+member_id = "yudichak"
+palegis_name = "YUDICHAK"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "white_s41"
+palegis_name = "WHITE"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "browne"
+palegis_name = "BROWNE"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "scarnati"
+palegis_name = "SCARNATI"
+role = "co"
+seq = 3

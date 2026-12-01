@@ -1,0 +1,59 @@
+bill_id = "hb460"
+chamber = "house"
+outcome = "died"
+palegis_id = "20150HB0460"
+prime_sponsor = "ross"
+session_year = "2015"
+status = "Referred to COMMERCE, Feb. 12, 2015 [House]"
+title = "An Act amending the act of February 18, 1998 (P.L.146, No.22), known as the Check Casher Licensing Act, further providing for definitions, for authority of department, for conditions for licensing and for fees and charges; providing for recovery of losses due to fraudulent misrepresentation; and making editorial changes."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2015/hb460"
+
+[[actions]]
+action = "Referred to"
+body = "COMMERCE"
+chamber = "house"
+date = "2015-02-12"
+full_action = "Referred to COMMERCE, Feb. 12, 2015 [House]"
+pn = "0506"
+seq = 1
+
+[[printers_numbers]]
+pn = "0506"
+seq = 1
+
+[[sponsors]]
+member_id = "ross"
+palegis_name = "ROSS"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "gingrich"
+palegis_name = "GINGRICH"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "phillips_hill_h93"
+palegis_name = "PHILLIPS-HILL"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "godshall"
+palegis_name = "GODSHALL"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "moul"
+palegis_name = "MOUL"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "farry_h142"
+palegis_name = "FARRY"
+role = "co"
+seq = 5

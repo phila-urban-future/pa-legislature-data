@@ -1,0 +1,65 @@
+bill_id = "hb991"
+chamber = "house"
+outcome = "died"
+palegis_id = "20150HB0991"
+prime_sponsor = "murt"
+session_year = "2015"
+status = "Referred to ENVIRONMENTAL RESOURCES AND ENERGY, April 20, 2015 [House]"
+title = "An Act amending Title 27 (Environmental Resources) of the Pennsylvania Consolidated Statutes, in disposal fee, further providing for disposal fee for municipal waste landfills, for deposit of disposal fee and for allocation for Environmental Stewardship Fund and establishing the Intellectual Disabilities and Autism Waiting List Account."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2015/hb991"
+
+[[actions]]
+action = "Referred to"
+body = "ENVIRONMENTAL RESOURCES AND ENERGY"
+chamber = "house"
+date = "2015-04-20"
+full_action = "Referred to ENVIRONMENTAL RESOURCES AND ENERGY, April 20, 2015 [House]"
+pn = "1276"
+seq = 1
+
+[[printers_numbers]]
+pn = "1276"
+seq = 1
+
+[[sponsors]]
+member_id = "murt"
+palegis_name = "MURT"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "acosta"
+palegis_name = "ACOSTA"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "brownlee"
+palegis_name = "BROWNLEE"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "caltagirone"
+palegis_name = "CALTAGIRONE"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "cohen"
+palegis_name = "COHEN"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "costa_h21"
+palegis_name = "D. COSTA"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "davidson_h164"
+palegis_name = "DAVIDSON"
+role = "co"
+seq = 6

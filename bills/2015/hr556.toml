@@ -1,0 +1,65 @@
+bill_id = "hr556"
+chamber = "house"
+outcome = "died"
+palegis_id = "20150HR0556"
+prime_sponsor = "truitt"
+session_year = "2015"
+status = "Referred to EDUCATION, Oct. 21, 2015 [House]"
+title = "A Resolution directing the Joint State Government Commission to conduct a study and publish an electronic report on the potential savings by school districts that adopt certain operations management practices intended to optimize classroom capacities."
+type = "House Resolution"
+url = "https://www.palegis.us/legislation/bills/2015/hr556"
+
+[[actions]]
+action = "Referred to"
+body = "EDUCATION"
+chamber = "house"
+date = "2015-10-21"
+full_action = "Referred to EDUCATION, Oct. 21, 2015 [House]"
+pn = "2415"
+seq = 1
+
+[[printers_numbers]]
+pn = "2415"
+seq = 1
+
+[[sponsors]]
+member_id = "truitt"
+palegis_name = "TRUITT"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "santora"
+palegis_name = "SANTORA"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "james"
+palegis_name = "JAMES"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "saylor"
+palegis_name = "SAYLOR"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "schemel"
+palegis_name = "SCHEMEL"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "mcginnis"
+palegis_name = "McGINNIS"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "ward_h80"
+palegis_name = "WARD"
+role = "co"
+seq = 6

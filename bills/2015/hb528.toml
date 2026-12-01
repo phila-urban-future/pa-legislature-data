@@ -1,0 +1,59 @@
+bill_id = "hb528"
+chamber = "house"
+outcome = "died"
+palegis_id = "20150HB0528"
+prime_sponsor = "conklin"
+session_year = "2015"
+status = "Referred to ENVIRONMENTAL RESOURCES AND ENERGY, Feb. 23, 2015 [House]"
+title = "An Act amending Title 72 (Taxation and Fiscal Affairs) of the Pennsylvania Consolidated Statutes, providing for natural gas severance tax; and repealing provisions relating to the expiration of the unconventional gas well fee."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2015/hb528"
+
+[[actions]]
+action = "Referred to"
+body = "ENVIRONMENTAL RESOURCES AND ENERGY"
+chamber = "house"
+date = "2015-02-23"
+full_action = "Referred to ENVIRONMENTAL RESOURCES AND ENERGY, Feb. 23, 2015 [House]"
+pn = "0603"
+seq = 1
+
+[[printers_numbers]]
+pn = "0603"
+seq = 1
+
+[[sponsors]]
+member_id = "conklin"
+palegis_name = "CONKLIN"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "brown_h190"
+palegis_name = "V. BROWN"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "brownlee"
+palegis_name = "BROWNLEE"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "dean"
+palegis_name = "DEAN"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "mahoney"
+palegis_name = "MAHONEY"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "thomas"
+palegis_name = "THOMAS"
+role = "co"
+seq = 5

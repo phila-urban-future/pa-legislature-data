@@ -1,0 +1,73 @@
+bill_id = "sb1200"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20150SB1200"
+prime_sponsor = "scarnati"
+session_year = "2015"
+status = "Re-referred to APPROPRIATIONS, April 13, 2016 [Senate]"
+title = "An Act amending the act of March 10, 1949 (P.L.30, No.14), known as the Public School Code of 1949, providing for rural regional college for underserved counties; saving an appropriation from lapsing; allocating an appropriation; and repealing provisions of the Fiscal Code relating to rural regional colleges for underserved counties."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2015/sb1200"
+
+[[actions]]
+action = "Referred to"
+body = "EDUCATION"
+chamber = "senate"
+date = "2016-04-07"
+full_action = "Referred to EDUCATION, April 7, 2016 [Senate]"
+pn = "1676"
+seq = 1
+
+[[actions]]
+action = "Reported as committed"
+body = "EDUCATION"
+chamber = "senate"
+date = "2016-04-12"
+full_action = "Reported as committed, April 12, 2016 [Senate]"
+pn = "1676"
+seq = 2
+
+[[actions]]
+action = "First consideration"
+chamber = "senate"
+date = "2016-04-12"
+full_action = "First consideration, April 12, 2016 [Senate]"
+pn = "1676"
+seq = 3
+
+[[actions]]
+action = "Re-referred to"
+body = "APPROPRIATIONS"
+chamber = "senate"
+date = "2016-04-13"
+full_action = "Re-referred to APPROPRIATIONS, April 13, 2016 [Senate]"
+pn = "1676"
+seq = 4
+
+[[printers_numbers]]
+pn = "1676"
+seq = 1
+
+[[sponsors]]
+member_id = "scarnati"
+palegis_name = "SCARNATI"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "brooks"
+palegis_name = "BROOKS"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "hutchinson"
+palegis_name = "HUTCHINSON"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "wiley"
+palegis_name = "WILEY"
+role = "co"
+seq = 3

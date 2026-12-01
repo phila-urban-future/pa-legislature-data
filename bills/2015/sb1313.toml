@@ -1,0 +1,149 @@
+bill_id = "sb1313"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20150SB1313"
+prime_sponsor = "white_s41"
+session_year = "2015"
+status = "Referred to STATE GOVERNMENT, Oct. 19, 2016 [House]"
+title = "An Act amending Title 62 (Procurement) of the Pennsylvania Consolidated Statutes, in contract clauses and preference provisions, further providing for definitions, for contract provisions and for funding."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2015/sb1313"
+
+[[actions]]
+action = "Referred to"
+body = "STATE GOVERNMENT"
+chamber = "senate"
+date = "2016-06-14"
+full_action = "Referred to STATE GOVERNMENT, June 14, 2016 [Senate]"
+pn = "1926"
+seq = 1
+
+[[actions]]
+action = "Reported as amended"
+body = "STATE GOVERNMENT"
+chamber = "senate"
+date = "2016-06-28"
+full_action = "Reported as amended, June 28, 2016 [Senate]"
+pn = "1997"
+seq = 2
+
+[[actions]]
+action = "First consideration"
+chamber = "senate"
+date = "2016-06-28"
+full_action = "First consideration, June 28, 2016 [Senate]"
+pn = "1997"
+seq = 3
+
+[[actions]]
+action = "Re-referred to"
+body = "APPROPRIATIONS"
+chamber = "senate"
+date = "2016-06-30"
+full_action = "Re-referred to APPROPRIATIONS, June 30, 2016 [Senate]"
+pn = "1997"
+seq = 4
+
+[[actions]]
+action = "Re-reported as committed"
+body = "APPROPRIATIONS"
+chamber = "senate"
+date = "2016-09-27"
+full_action = "Re-reported as committed, Sept. 27, 2016 [Senate]"
+pn = "1997"
+seq = 5
+
+[[actions]]
+action = "Second consideration"
+chamber = "senate"
+date = "2016-09-28"
+full_action = "Second consideration, Sept. 28, 2016 [Senate]"
+pn = "1997"
+seq = 6
+
+[[actions]]
+action = "Amended on third consideration"
+chamber = "senate"
+date = "2016-10-17"
+full_action = "Amended on third consideration, Oct. 17, 2016 [Senate]"
+pn = "2145"
+seq = 7
+
+[[actions]]
+action = "Third consideration and final passage"
+chamber = "senate"
+date = "2016-10-18"
+full_action = "Third consideration and final passage, Oct. 18, 2016 (50-0) [Senate]"
+pn = "2145"
+seq = 8
+tally = "50-0"
+
+[[actions]]
+action = "In the House"
+chamber = "house"
+full_action = "In the House [House]"
+pn = "2145"
+seq = 9
+
+[[actions]]
+action = "Referred to"
+body = "STATE GOVERNMENT"
+chamber = "house"
+date = "2016-10-19"
+full_action = "Referred to STATE GOVERNMENT, Oct. 19, 2016 [House]"
+pn = "2145"
+seq = 10
+
+[[printers_numbers]]
+pn = "2145"
+seq = 1
+
+[[printers_numbers]]
+pn = "1997"
+seq = 2
+
+[[printers_numbers]]
+pn = "1926"
+seq = 3
+
+[[sponsors]]
+member_id = "white_s41"
+palegis_name = "WHITE"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "schwank"
+palegis_name = "SCHWANK"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "folmer"
+palegis_name = "FOLMER"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "bartolotta"
+palegis_name = "BARTOLOTTA"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "mensch"
+palegis_name = "MENSCH"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "yudichak"
+palegis_name = "YUDICHAK"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "reschenthaler"
+palegis_name = "RESCHENTHALER"
+role = "co"
+seq = 6

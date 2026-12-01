@@ -1,0 +1,89 @@
+bill_id = "hb1194"
+chamber = "house"
+outcome = "died"
+palegis_id = "20150HB1194"
+prime_sponsor = "roae"
+session_year = "2015"
+status = "Referred to TRANSPORTATION, May 12, 2015 [House]"
+title = "An Act amending Title 75 (Vehicles) of the Pennsylvania Consolidated Statutes, in powers of Department of Transportation and local authorities, further providing for promulgation of rules and regulations by department."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2015/hb1194"
+
+[[actions]]
+action = "Referred to"
+body = "TRANSPORTATION"
+chamber = "house"
+date = "2015-05-12"
+full_action = "Referred to TRANSPORTATION, May 12, 2015 [House]"
+pn = "1552"
+seq = 1
+
+[[printers_numbers]]
+pn = "1552"
+seq = 1
+
+[[sponsors]]
+member_id = "roae"
+palegis_name = "ROAE"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "english"
+palegis_name = "ENGLISH"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "metzgar"
+palegis_name = "METZGAR"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "mcginnis"
+palegis_name = "McGINNIS"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "mahoney"
+palegis_name = "MAHONEY"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "lawrence"
+palegis_name = "LAWRENCE"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "truitt"
+palegis_name = "TRUITT"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "irvin"
+palegis_name = "IRVIN"
+role = "co"
+seq = 7
+
+[[sponsors]]
+member_id = "gabler"
+palegis_name = "GABLER"
+role = "co"
+seq = 8
+
+[[sponsors]]
+member_id = "cox"
+palegis_name = "COX"
+role = "co"
+seq = 9
+
+[[sponsors]]
+member_id = "dush_h66"
+palegis_name = "DUSH"
+role = "co"
+seq = 10

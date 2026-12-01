@@ -1,0 +1,59 @@
+bill_id = "hb1621"
+chamber = "house"
+outcome = "died"
+palegis_id = "20150HB1621"
+prime_sponsor = "gingrich"
+session_year = "2015"
+status = "Referred to GAMING OVERSIGHT, Oct. 15, 2015 [House]"
+title = "An Act amending Title 18 (Crimes and Offenses) of the Pennsylvania Consolidated Statutes, in sports and amusements, providing for underage persons in licensed facilities and for underage gambling; and making an inconsistent repeal."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2015/hb1621"
+
+[[actions]]
+action = "Referred to"
+body = "GAMING OVERSIGHT"
+chamber = "house"
+date = "2015-10-15"
+full_action = "Referred to GAMING OVERSIGHT, Oct. 15, 2015 [House]"
+pn = "2361"
+seq = 1
+
+[[printers_numbers]]
+pn = "2361"
+seq = 1
+
+[[sponsors]]
+member_id = "gingrich"
+palegis_name = "GINGRICH"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "helm"
+palegis_name = "HELM"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "baker_h68"
+palegis_name = "BAKER"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "milne"
+palegis_name = "MILNE"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "saylor"
+palegis_name = "SAYLOR"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "youngblood"
+palegis_name = "YOUNGBLOOD"
+role = "co"
+seq = 5

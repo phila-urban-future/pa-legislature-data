@@ -1,0 +1,89 @@
+bill_id = "sb459"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20150SB0459"
+prime_sponsor = "rafferty"
+session_year = "2015"
+status = "Referred to FINANCE, Feb. 12, 2015 [Senate]"
+title = "An Act amending the act of March 4, 1971 (P.L.6, No.2), known as the Tax Reform Code of 1971, in sales and use tax, further providing for exclusions from tax."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2015/sb459"
+
+[[actions]]
+action = "Referred to"
+body = "FINANCE"
+chamber = "senate"
+date = "2015-02-12"
+full_action = "Referred to FINANCE, Feb. 12, 2015 [Senate]"
+pn = "0406"
+seq = 1
+
+[[printers_numbers]]
+pn = "0406"
+seq = 1
+
+[[sponsors]]
+member_id = "rafferty"
+palegis_name = "RAFFERTY"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "kitchen"
+palegis_name = "KITCHEN"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "greenleaf"
+palegis_name = "GREENLEAF"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "brewster"
+palegis_name = "BREWSTER"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "tartaglione"
+palegis_name = "TARTAGLIONE"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "yudichak"
+palegis_name = "YUDICHAK"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "schwank"
+palegis_name = "SCHWANK"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "browne"
+palegis_name = "BROWNE"
+role = "co"
+seq = 7
+
+[[sponsors]]
+member_id = "boscola"
+palegis_name = "BOSCOLA"
+role = "co"
+seq = 8
+
+[[sponsors]]
+member_id = "mcilhinney"
+palegis_name = "McILHINNEY"
+role = "co"
+seq = 9
+
+[[sponsors]]
+member_id = "haywood"
+palegis_name = "HAYWOOD"
+role = "co"
+seq = 10

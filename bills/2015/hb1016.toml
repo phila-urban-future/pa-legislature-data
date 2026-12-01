@@ -1,0 +1,59 @@
+bill_id = "hb1016"
+chamber = "house"
+outcome = "died"
+palegis_id = "20150HB1016"
+prime_sponsor = "murt"
+session_year = "2015"
+status = "Referred to JUDICIARY, April 20, 2015 [House]"
+title = "An Act amending Title 18 (Crimes and Offenses) of the Pennsylvania Consolidated Statutes, in minors, further providing for purchase, consumption, possession or transportation of liquor or malt or brewed beverages."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2015/hb1016"
+
+[[actions]]
+action = "Referred to"
+body = "JUDICIARY"
+chamber = "house"
+date = "2015-04-20"
+full_action = "Referred to JUDICIARY, April 20, 2015 [House]"
+pn = "1297"
+seq = 1
+
+[[printers_numbers]]
+pn = "1297"
+seq = 1
+
+[[sponsors]]
+member_id = "murt"
+palegis_name = "MURT"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "cohen"
+palegis_name = "COHEN"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "costa_h21"
+palegis_name = "D. COSTA"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "flynn_h113"
+palegis_name = "FLYNN"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "millard"
+palegis_name = "MILLARD"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "schlossberg"
+palegis_name = "SCHLOSSBERG"
+role = "co"
+seq = 5

@@ -1,0 +1,52 @@
+bill_id = "sr5"
+chamber = "senate"
+outcome = "passed"
+palegis_id = "20150SR0005"
+prime_sponsor = "kitchen"
+session_year = "2015"
+status = "Introduced and adopted, Jan. 6, 2015 [Senate]"
+title = 'A Resolution designating the week of January 19 through 25, 2015, as "Dr. Martin Luther King, Jr., Holiday Week" in Pennsylvania.'
+type = "Senate Resolution"
+url = "https://www.palegis.us/legislation/bills/2015/sr5"
+
+[[actions]]
+action = "Introduced and adopted"
+chamber = "senate"
+date = "2015-01-06"
+full_action = "Introduced and adopted, Jan. 6, 2015 [Senate]"
+pn = "0005"
+seq = 1
+
+[[printers_numbers]]
+pn = "0005"
+seq = 1
+
+[[sponsors]]
+member_id = "kitchen"
+palegis_name = "KITCHEN"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "rafferty"
+palegis_name = "RAFFERTY"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "yudichak"
+palegis_name = "YUDICHAK"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "boscola"
+palegis_name = "BOSCOLA"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "pileggi"
+palegis_name = "PILEGGI"
+role = "co"
+seq = 4

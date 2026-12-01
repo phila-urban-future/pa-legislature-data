@@ -1,0 +1,85 @@
+bill_id = "sb564"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20150SB0564"
+prime_sponsor = "schwank"
+session_year = "2015"
+status = "(Remarks see Senate Journal Page 195), Feb. 18, 2015 [Senate]"
+title = "An Act establishing the Public Pensions Review Commission; providing for duties; and making an appropriation."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2015/sb564"
+
+[[actions]]
+action = "Referred to"
+body = "FINANCE"
+chamber = "senate"
+date = "2015-03-11"
+full_action = "Referred to FINANCE, March 11, 2015 [Senate]"
+pn = "0604"
+seq = 1
+
+[[actions]]
+action = "(Remarks see Senate Journal Page"
+chamber = "senate"
+date = "2015-02-18"
+full_action = "(Remarks see Senate Journal Page 195), Feb. 18, 2015 [Senate]"
+pn = "0604"
+seq = 2
+
+[[printers_numbers]]
+pn = "0604"
+seq = 1
+
+[[sponsors]]
+member_id = "schwank"
+palegis_name = "SCHWANK"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "fontana"
+palegis_name = "FONTANA"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "brewster"
+palegis_name = "BREWSTER"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "wozniak"
+palegis_name = "WOZNIAK"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "vance"
+palegis_name = "VANCE"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "costa"
+palegis_name = "COSTA"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "yudichak"
+palegis_name = "YUDICHAK"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "wiley"
+palegis_name = "WILEY"
+role = "co"
+seq = 7
+
+[[sponsors]]
+member_id = "blake"
+palegis_name = "BLAKE"
+role = "co"
+seq = 8

@@ -1,0 +1,42 @@
+bill_id = "sr87"
+chamber = "senate"
+outcome = "passed"
+palegis_id = "20150SR0087"
+prime_sponsor = "white_s41"
+session_year = "2015"
+status = "(Remarks see Senate Journal Page 381), April 20, 2015 [Senate]"
+title = 'A Resolution designating the month of April 2015 as "Community Banking Month" in Pennsylvania.'
+type = "Senate Resolution"
+url = "https://www.palegis.us/legislation/bills/2015/sr87"
+
+[[actions]]
+action = "Introduced and adopted"
+chamber = "senate"
+date = "2015-04-20"
+full_action = "Introduced and adopted, April 20, 2015 [Senate]"
+pn = "0781"
+seq = 1
+
+[[actions]]
+action = "(Remarks see Senate Journal Page"
+chamber = "senate"
+date = "2015-04-20"
+full_action = "(Remarks see Senate Journal Page 381), April 20, 2015 [Senate]"
+pn = "0781"
+seq = 2
+
+[[printers_numbers]]
+pn = "0781"
+seq = 1
+
+[[sponsors]]
+member_id = "white_s41"
+palegis_name = "WHITE"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "eichelberger"
+palegis_name = "EICHELBERGER"
+role = "co"
+seq = 1

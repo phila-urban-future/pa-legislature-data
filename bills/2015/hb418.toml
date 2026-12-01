@@ -1,0 +1,65 @@
+bill_id = "hb418"
+chamber = "house"
+outcome = "died"
+palegis_id = "20150HB0418"
+prime_sponsor = "kirkland"
+session_year = "2015"
+status = "Referred to JUDICIARY, Feb. 9, 2015 [House]"
+title = "An Act amending Title 18 (Crimes and Offenses) of the Pennsylvania Consolidated Statutes, in firearms and other dangerous articles, prohibiting use of human silhouette targets at shooting ranges; and imposing a penalty."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2015/hb418"
+
+[[actions]]
+action = "Referred to"
+body = "JUDICIARY"
+chamber = "house"
+date = "2015-02-09"
+full_action = "Referred to JUDICIARY, Feb. 9, 2015 [House]"
+pn = "0453"
+seq = 1
+
+[[printers_numbers]]
+pn = "0453"
+seq = 1
+
+[[sponsors]]
+member_id = "kirkland"
+palegis_name = "KIRKLAND"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "brownlee"
+palegis_name = "BROWNLEE"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "brown_h190"
+palegis_name = "V. BROWN"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "cohen"
+palegis_name = "COHEN"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "mccarter"
+palegis_name = "McCARTER"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "mcneill"
+palegis_name = "McNEILL"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "moul"
+palegis_name = "MOUL"
+role = "co"
+seq = 6

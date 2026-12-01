@@ -1,0 +1,41 @@
+bill_id = "hb1022"
+chamber = "house"
+outcome = "died"
+palegis_id = "20150HB1022"
+prime_sponsor = "murt"
+session_year = "2015"
+status = "Referred to CHILDREN AND YOUTH, April 20, 2015 [House]"
+title = "An Act amending the act of June 13, 1967 (P.L.31, No.21), known as the Public Welfare Code, further providing for services by county children and youth offices."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2015/hb1022"
+
+[[actions]]
+action = "Referred to"
+body = "CHILDREN AND YOUTH"
+chamber = "house"
+date = "2015-04-20"
+full_action = "Referred to CHILDREN AND YOUTH, April 20, 2015 [House]"
+pn = "1300"
+seq = 1
+
+[[printers_numbers]]
+pn = "1300"
+seq = 1
+
+[[sponsors]]
+member_id = "murt"
+palegis_name = "MURT"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "cohen"
+palegis_name = "COHEN"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "millard"
+palegis_name = "MILLARD"
+role = "co"
+seq = 2

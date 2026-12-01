@@ -1,0 +1,36 @@
+bill_id = "sr491"
+chamber = "senate"
+outcome = "passed"
+palegis_id = "20150SR0491"
+prime_sponsor = "dinniman"
+session_year = "2015"
+status = "(Remarks see Senate Journal Page 1074), Oct. 26, 2016 [Senate]"
+title = 'A Resolution recognizing the month of November 2016 as "Carbon Monoxide Awareness Month" in Pennsylvania.'
+type = "Senate Resolution"
+url = "https://www.palegis.us/legislation/bills/2015/sr491"
+
+[[actions]]
+action = "Introduced and adopted"
+chamber = "senate"
+date = "2016-10-26"
+full_action = "Introduced and adopted, Oct. 26, 2016 [Senate]"
+pn = "2222"
+seq = 1
+
+[[actions]]
+action = "(Remarks see Senate Journal Page"
+chamber = "senate"
+date = "2016-10-26"
+full_action = "(Remarks see Senate Journal Page 1074), Oct. 26, 2016 [Senate]"
+pn = "2222"
+seq = 2
+
+[[printers_numbers]]
+pn = "2222"
+seq = 1
+
+[[sponsors]]
+member_id = "dinniman"
+palegis_name = "DINNIMAN"
+role = "prime"
+seq = 0

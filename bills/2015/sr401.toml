@@ -1,0 +1,59 @@
+bill_id = "sr401"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20150SR0401"
+prime_sponsor = "brooks"
+session_year = "2015"
+status = "Referred to EDUCATION, June 28, 2016 [Senate]"
+title = "A Resolution directing the Joint State Government Commission to conduct a study to analyze and identify which education laws and regulations of this Commonwealth have more stringent standards than Federal law requires."
+type = "Senate Resolution"
+url = "https://www.palegis.us/legislation/bills/2015/sr401"
+
+[[actions]]
+action = "Referred to"
+body = "EDUCATION"
+chamber = "senate"
+date = "2016-06-28"
+full_action = "Referred to EDUCATION, June 28, 2016 [Senate]"
+pn = "1995"
+seq = 1
+
+[[printers_numbers]]
+pn = "1995"
+seq = 1
+
+[[sponsors]]
+member_id = "brooks"
+palegis_name = "BROOKS"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "argall"
+palegis_name = "ARGALL"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "dinniman"
+palegis_name = "DINNIMAN"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "folmer"
+palegis_name = "FOLMER"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "gordner"
+palegis_name = "GORDNER"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "vulakovich"
+palegis_name = "VULAKOVICH"
+role = "co"
+seq = 5

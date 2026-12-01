@@ -1,0 +1,59 @@
+bill_id = "hr407"
+chamber = "house"
+outcome = "died"
+palegis_id = "20150HR0407"
+prime_sponsor = "cruz"
+session_year = "2015"
+status = "Referred to STATE GOVERNMENT, June 29, 2015 [House]"
+title = "A Resolution urging the Congress of the United States to support efforts to permanently extend the Internet Tax Freedom Act and supporting H.R. 235."
+type = "House Resolution"
+url = "https://www.palegis.us/legislation/bills/2015/hr407"
+
+[[actions]]
+action = "Referred to"
+body = "STATE GOVERNMENT"
+chamber = "house"
+date = "2015-06-29"
+full_action = "Referred to STATE GOVERNMENT, June 29, 2015 [House]"
+pn = "1987"
+seq = 1
+
+[[printers_numbers]]
+pn = "1987"
+seq = 1
+
+[[sponsors]]
+member_id = "cruz"
+palegis_name = "CRUZ"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "youngblood"
+palegis_name = "YOUNGBLOOD"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "kinsey"
+palegis_name = "KINSEY"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "caltagirone"
+palegis_name = "CALTAGIRONE"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "rozzi"
+palegis_name = "ROZZI"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "cohen"
+palegis_name = "COHEN"
+role = "co"
+seq = 5

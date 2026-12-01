@@ -1,0 +1,115 @@
+bill_id = "sb909"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20150SB0909"
+prime_sponsor = "white_s41"
+session_year = "2015"
+status = "Re-referred to APPROPRIATIONS, Oct. 13, 2015 [Senate]"
+title = "An Act amending the act of June 27, 2006 (1st Sp.Sess., P.L.1873, No.1), known as the Taxpayer Relief Act, in taxation by school districts, further providing for definitions, for adoption of preliminary budget proposals, for information to school districts, for property tax limits on reassessment and for public referendum requirements for increasing certain taxes."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2015/sb909"
+
+[[actions]]
+action = "Referred to"
+body = "FINANCE"
+chamber = "senate"
+date = "2015-06-24"
+full_action = "Referred to FINANCE, June 24, 2015 [Senate]"
+pn = "1095"
+seq = 1
+
+[[actions]]
+action = "Reported as committed"
+body = "FINANCE"
+chamber = "senate"
+date = "2015-09-29"
+full_action = "Reported as committed, Sept. 29, 2015 [Senate]"
+pn = "1095"
+seq = 2
+
+[[actions]]
+action = "First consideration"
+chamber = "senate"
+date = "2015-09-29"
+full_action = "First consideration, Sept. 29, 2015 [Senate]"
+pn = "1095"
+seq = 3
+
+[[actions]]
+action = "Re-referred to"
+body = "APPROPRIATIONS"
+chamber = "senate"
+date = "2015-10-13"
+full_action = "Re-referred to APPROPRIATIONS, Oct. 13, 2015 [Senate]"
+pn = "1095"
+seq = 4
+
+[[printers_numbers]]
+pn = "1095"
+seq = 1
+
+[[sponsors]]
+member_id = "white_s41"
+palegis_name = "WHITE"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "bartolotta"
+palegis_name = "BARTOLOTTA"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "folmer"
+palegis_name = "FOLMER"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "stefano"
+palegis_name = "STEFANO"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "ward_kim"
+palegis_name = "WARD"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "hutchinson"
+palegis_name = "HUTCHINSON"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "aument"
+palegis_name = "AUMENT"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "alloway"
+palegis_name = "ALLOWAY"
+role = "co"
+seq = 7
+
+[[sponsors]]
+member_id = "mensch"
+palegis_name = "MENSCH"
+role = "co"
+seq = 8
+
+[[sponsors]]
+member_id = "wagner"
+palegis_name = "WAGNER"
+role = "co"
+seq = 9
+
+[[sponsors]]
+member_id = "vogel"
+palegis_name = "VOGEL"
+role = "co"
+seq = 10

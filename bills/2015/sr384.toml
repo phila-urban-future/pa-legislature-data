@@ -1,0 +1,54 @@
+bill_id = "sr384"
+chamber = "senate"
+outcome = "passed"
+palegis_id = "20150SR0384"
+prime_sponsor = "greenleaf"
+session_year = "2015"
+status = "Transmitted as directed, June 9, 2016 [Senate]"
+title = "A Resolution urging the President and the Congress of the United States to work with the Commonwealth of Pennsylvania to take all necessary action to ensure that the communities of Horsham, Warminster and Warrington Townships in Montgomery and Bucks Counties have safe drinking water and to direct the United States Environmental Protection Agency and the United States Department of Defense to discover the extent of the contamination problem, provide complete remediation, fully evaluate the health consequences, and provide assistance to residents and military personnel who have been impacted by the water contamination from compounds previously used on military installations."
+type = "Senate Resolution"
+url = "https://www.palegis.us/legislation/bills/2015/sr384"
+
+[[actions]]
+action = "Referred to"
+body = "ENVIRONMENTAL RESOURCES AND ENERGY"
+chamber = "senate"
+date = "2016-06-03"
+full_action = "Referred to ENVIRONMENTAL RESOURCES AND ENERGY, June 3, 2016 [Senate]"
+pn = "1873"
+seq = 1
+
+[[actions]]
+action = "Reported as committed"
+body = "ENVIRONMENTAL RESOURCES AND ENERGY"
+chamber = "senate"
+date = "2016-06-07"
+full_action = "Reported as committed, June 7, 2016 [Senate]"
+pn = "1873"
+seq = 2
+
+[[actions]]
+action = "Adopted"
+chamber = "senate"
+date = "2016-06-08"
+full_action = "Adopted, June 8, 2016 [Senate]"
+pn = "1873"
+seq = 3
+
+[[actions]]
+action = "Transmitted as directed"
+chamber = "senate"
+date = "2016-06-09"
+full_action = "Transmitted as directed, June 9, 2016 [Senate]"
+pn = "1873"
+seq = 4
+
+[[printers_numbers]]
+pn = "1873"
+seq = 1
+
+[[sponsors]]
+member_id = "greenleaf"
+palegis_name = "GREENLEAF"
+role = "prime"
+seq = 0

@@ -1,0 +1,44 @@
+bill_id = "sr202"
+chamber = "senate"
+outcome = "passed"
+palegis_id = "20150SR0202"
+prime_sponsor = "hughes"
+session_year = "2015"
+status = "Transmitted as directed, Sept. 30, 2015 [Senate]"
+title = 'A Resolution recognizing the week of September 20 through 26, 2015, as "Historically Black Colleges and Universities Week" in Pennsylvania.'
+type = "Senate Resolution"
+url = "https://www.palegis.us/legislation/bills/2015/sr202"
+
+[[actions]]
+action = "Introduced and adopted"
+chamber = "senate"
+date = "2015-09-29"
+full_action = "Introduced and adopted, Sept. 29, 2015 [Senate]"
+pn = "1292"
+seq = 1
+
+[[actions]]
+action = "(Remarks see Senate Journal Page"
+chamber = "senate"
+date = "2015-09-29"
+full_action = "(Remarks see Senate Journal Page 1020), Sept. 29, 2015 [Senate]"
+pn = "1292"
+seq = 2
+
+[[actions]]
+action = "Transmitted as directed"
+chamber = "senate"
+date = "2015-09-30"
+full_action = "Transmitted as directed, Sept. 30, 2015 [Senate]"
+pn = "1292"
+seq = 3
+
+[[printers_numbers]]
+pn = "1292"
+seq = 1
+
+[[sponsors]]
+member_id = "hughes"
+palegis_name = "HUGHES"
+role = "prime"
+seq = 0

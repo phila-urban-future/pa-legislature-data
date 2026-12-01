@@ -1,0 +1,59 @@
+bill_id = "hb818"
+chamber = "house"
+outcome = "died"
+palegis_id = "20150HB0818"
+prime_sponsor = "thomas"
+session_year = "2015"
+status = "Referred to ENVIRONMENTAL RESOURCES AND ENERGY, March 23, 2015 [House]"
+title = "An Act amending the act of April 9, 1929 (P.L.177, No.175), known as The Administrative Code of 1929, in powers and duties of Department of Environmental Protection, further providing for cooperation with municipalities."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2015/hb818"
+
+[[actions]]
+action = "Referred to"
+body = "ENVIRONMENTAL RESOURCES AND ENERGY"
+chamber = "house"
+date = "2015-03-23"
+full_action = "Referred to ENVIRONMENTAL RESOURCES AND ENERGY, March 23, 2015 [House]"
+pn = "0967"
+seq = 1
+
+[[printers_numbers]]
+pn = "0967"
+seq = 1
+
+[[sponsors]]
+member_id = "thomas"
+palegis_name = "THOMAS"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "brownlee"
+palegis_name = "BROWNLEE"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "brown_h190"
+palegis_name = "V. BROWN"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "cohen"
+palegis_name = "COHEN"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "acosta"
+palegis_name = "ACOSTA"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "mccarter"
+palegis_name = "McCARTER"
+role = "co"
+seq = 5

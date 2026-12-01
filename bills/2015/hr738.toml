@@ -1,0 +1,103 @@
+bill_id = "hr738"
+chamber = "house"
+outcome = "passed"
+palegis_id = "20150HR0738"
+prime_sponsor = "turzai"
+session_year = "2015"
+status = "Adopted, March 16, 2016 (190-0) [House]"
+title = "A Resolution recognizing the bicentennial of the City of Pittsburgh."
+type = "House Resolution"
+url = "https://www.palegis.us/legislation/bills/2015/hr738"
+
+[[actions]]
+action = "INTRODUCED AS NONCONTROVERSIAL RESOLUTION UNDER RULE 35"
+chamber = "house"
+date = "2016-03-15"
+full_action = "INTRODUCED AS NONCONTROVERSIAL RESOLUTION UNDER RULE 35, March 15, 2016 [House]"
+pn = "2956"
+seq = 1
+
+[[actions]]
+action = "Adopted"
+chamber = "house"
+date = "2016-03-16"
+full_action = "Adopted, March 16, 2016 (190-0) [House]"
+pn = "2956"
+seq = 2
+tally = "190-0"
+
+[[printers_numbers]]
+pn = "2956"
+seq = 1
+
+[[sponsors]]
+member_id = "turzai"
+palegis_name = "TURZAI"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "maher"
+palegis_name = "MAHER"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "ortitay"
+palegis_name = "ORTITAY"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "english"
+palegis_name = "ENGLISH"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "ravenstahl"
+palegis_name = "RAVENSTAHL"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "kortz"
+palegis_name = "KORTZ"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "kotik"
+palegis_name = "KOTIK"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "deluca"
+palegis_name = "DeLUCA"
+role = "co"
+seq = 7
+
+[[sponsors]]
+member_id = "costa_h34"
+palegis_name = "P. COSTA"
+role = "co"
+seq = 8
+
+[[sponsors]]
+member_id = "deasy"
+palegis_name = "DEASY"
+role = "co"
+seq = 9
+
+[[sponsors]]
+member_id = "matzie"
+palegis_name = "MATZIE"
+role = "co"
+seq = 10
+
+[[sponsors]]
+member_id = "readshaw"
+palegis_name = "READSHAW"
+role = "co"
+seq = 11

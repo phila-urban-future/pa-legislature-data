@@ -1,0 +1,43 @@
+bill_id = "hr445"
+chamber = "house"
+outcome = "passed"
+palegis_id = "20150HR0445"
+prime_sponsor = "boback"
+session_year = "2015"
+status = "Adopted, Aug. 25, 2015 (195-0) [House]"
+title = "A Resolution recognizing the 100th anniversary of the Nicholson Bridge in the Borough of Nicholson, Wyoming County."
+type = "House Resolution"
+url = "https://www.palegis.us/legislation/bills/2015/hr445"
+
+[[actions]]
+action = "INTRODUCED AS NONCONTROVERSIAL RESOLUTION UNDER RULE 35"
+chamber = "house"
+date = "2015-08-18"
+full_action = "INTRODUCED AS NONCONTROVERSIAL RESOLUTION UNDER RULE 35, Aug. 18, 2015 [House]"
+pn = "2119"
+seq = 1
+
+[[actions]]
+action = "Adopted"
+chamber = "house"
+date = "2015-08-25"
+full_action = "Adopted, Aug. 25, 2015 (195-0) [House]"
+pn = "2119"
+seq = 2
+tally = "195-0"
+
+[[printers_numbers]]
+pn = "2119"
+seq = 1
+
+[[sponsors]]
+member_id = "boback"
+palegis_name = "BOBACK"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "major_h111"
+palegis_name = "MAJOR"
+role = "co"
+seq = 1

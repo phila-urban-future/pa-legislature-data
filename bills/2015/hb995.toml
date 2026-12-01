@@ -1,0 +1,35 @@
+bill_id = "hb995"
+chamber = "house"
+outcome = "died"
+palegis_id = "20150HB0995"
+prime_sponsor = "murt"
+session_year = "2015"
+status = "Referred to FINANCE, April 20, 2015 [House]"
+title = "An Act amending the act of March 4, 1971 (P.L.6, No.2), known as the Tax Reform Code of 1971, in cigarette tax, providing for additional cigarette tax; and establishing the Adult Intellectual Disabilities and Autism Waiting List Restricted Account."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2015/hb995"
+
+[[actions]]
+action = "Referred to"
+body = "FINANCE"
+chamber = "house"
+date = "2015-04-20"
+full_action = "Referred to FINANCE, April 20, 2015 [House]"
+pn = "1280"
+seq = 1
+
+[[printers_numbers]]
+pn = "1280"
+seq = 1
+
+[[sponsors]]
+member_id = "murt"
+palegis_name = "MURT"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "cohen"
+palegis_name = "COHEN"
+role = "co"
+seq = 1

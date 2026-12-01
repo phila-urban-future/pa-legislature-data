@@ -1,0 +1,41 @@
+bill_id = "sb1051"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20150SB1051"
+prime_sponsor = "hutchinson"
+session_year = "2015"
+status = "Referred to TRANSPORTATION, Nov. 10, 2015 [Senate]"
+title = "An Act amending the act of April 9, 1929 (P.L.177, No.175), known as The Administrative Code of 1929, establishing the Bureau of Toll Administration within the Department of Transportation; providing for the assumption by the Department of Transportation of the functions of the Pennsylvania Turnpike Commission, for assumption by the Commonwealth of the financing functions of the commission, for transfer to the Department of Transportation and State Treasurer of land, buildings, personal property and employees of the commission, for the abolition of the commission and the office of Turnpike Commissioner; and making inconsistent repeals of various acts relating to the Pennsylvania Turnpike."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2015/sb1051"
+
+[[actions]]
+action = "Referred to"
+body = "TRANSPORTATION"
+chamber = "senate"
+date = "2015-11-10"
+full_action = "Referred to TRANSPORTATION, Nov. 10, 2015 [Senate]"
+pn = "1388"
+seq = 1
+
+[[printers_numbers]]
+pn = "1388"
+seq = 1
+
+[[sponsors]]
+member_id = "hutchinson"
+palegis_name = "HUTCHINSON"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "eichelberger"
+palegis_name = "EICHELBERGER"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "vance"
+palegis_name = "VANCE"
+role = "co"
+seq = 2

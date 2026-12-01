@@ -1,0 +1,53 @@
+bill_id = "hb670"
+chamber = "house"
+outcome = "died"
+palegis_id = "20150HB0670"
+prime_sponsor = "hanna"
+session_year = "2015"
+status = "Referred to TRANSPORTATION, March 2, 2015 [House]"
+title = "An Act amending Title 75 (Vehicles) of the Pennsylvania Consolidated Statutes, in preliminary provisions, further providing for definitions; in special vehicles and pedestrians, providing for operation of kei class light duty trucks; and, in inspection of vehicles, further providing for operation of vehicle without official certificate of inspection."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2015/hb670"
+
+[[actions]]
+action = "Referred to"
+body = "TRANSPORTATION"
+chamber = "house"
+date = "2015-03-02"
+full_action = "Referred to TRANSPORTATION, March 2, 2015 [House]"
+pn = "0778"
+seq = 1
+
+[[printers_numbers]]
+pn = "0778"
+seq = 1
+
+[[sponsors]]
+member_id = "hanna"
+palegis_name = "HANNA"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "thomas"
+palegis_name = "THOMAS"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "mcneill"
+palegis_name = "McNEILL"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "costa_h21"
+palegis_name = "D. COSTA"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "deluca"
+palegis_name = "DeLUCA"
+role = "co"
+seq = 4

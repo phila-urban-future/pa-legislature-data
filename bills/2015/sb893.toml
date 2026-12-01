@@ -1,0 +1,47 @@
+bill_id = "sb893"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20150SB0893"
+prime_sponsor = "white_s41"
+session_year = "2015"
+status = "Referred to BANKING AND INSURANCE, June 16, 2015 [Senate]"
+title = "An Act amending the act of May 17, 1921 (P.L.682, No.284), known as The Insurance Company Law of 1921, in health and accident insurance, establishing the Pharmaceutical Transparency Commission and providing for its powers and duties."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2015/sb893"
+
+[[actions]]
+action = "Referred to"
+body = "BANKING AND INSURANCE"
+chamber = "senate"
+date = "2015-06-16"
+full_action = "Referred to BANKING AND INSURANCE, June 16, 2015 [Senate]"
+pn = "1056"
+seq = 1
+
+[[printers_numbers]]
+pn = "1056"
+seq = 1
+
+[[sponsors]]
+member_id = "white_s41"
+palegis_name = "WHITE"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "yudichak"
+palegis_name = "YUDICHAK"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "tartaglione"
+palegis_name = "TARTAGLIONE"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "browne"
+palegis_name = "BROWNE"
+role = "co"
+seq = 3

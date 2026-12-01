@@ -1,0 +1,49 @@
+bill_id = "hr916"
+chamber = "house"
+outcome = "passed"
+palegis_id = "20150HR0916"
+prime_sponsor = "stephens"
+session_year = "2015"
+status = "Adopted, June 8, 2016 (187-0) [House]"
+title = "A Resolution urging the Environmental Protection Agency and the Department of Defense to take all necessary action to ensure that the residents of Horsham, Warminster and Warrington Townships in Montgomery and Bucks Counties have safe drinking water, to discover the extent of the contamination, provide complete remediation, fully evaluate the health consequences and to provide ongoing biomonitoring to residents and military personnel who have been exposed to the water contamination from compounds previously used at the former Willow Grove Naval Air Station Joint Reserve Base."
+type = "House Resolution"
+url = "https://www.palegis.us/legislation/bills/2015/hr916"
+
+[[actions]]
+action = "INTRODUCED AS NONCONTROVERSIAL RESOLUTION UNDER RULE 35"
+chamber = "house"
+date = "2016-06-08"
+full_action = "INTRODUCED AS NONCONTROVERSIAL RESOLUTION UNDER RULE 35, June 8, 2016 [House]"
+pn = "3468"
+seq = 1
+
+[[actions]]
+action = "Adopted"
+chamber = "house"
+date = "2016-06-08"
+full_action = "Adopted, June 8, 2016 (187-0) [House]"
+pn = "3468"
+seq = 2
+tally = "187-0"
+
+[[printers_numbers]]
+pn = "3468"
+seq = 1
+
+[[sponsors]]
+member_id = "stephens"
+palegis_name = "STEPHENS"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "o_neill"
+palegis_name = "O'NEILL"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "watson"
+palegis_name = "WATSON"
+role = "co"
+seq = 2

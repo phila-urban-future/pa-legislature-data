@@ -1,0 +1,65 @@
+bill_id = "hb2292"
+chamber = "house"
+outcome = "died"
+palegis_id = "20150HB2292"
+prime_sponsor = "wheatley"
+session_year = "2015"
+status = "Referred to EDUCATION, Aug. 18, 2016 [House]"
+title = "An Act amending the act of March 10, 1949 (P.L.30, No.14), known as the Public School Code of 1949, further providing for suspension and expulsion of pupils."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2015/hb2292"
+
+[[actions]]
+action = "Referred to"
+body = "EDUCATION"
+chamber = "house"
+date = "2016-08-18"
+full_action = "Referred to EDUCATION, Aug. 18, 2016 [House]"
+pn = "3775"
+seq = 1
+
+[[printers_numbers]]
+pn = "3775"
+seq = 1
+
+[[sponsors]]
+member_id = "wheatley"
+palegis_name = "WHEATLEY"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "cook_artis"
+palegis_name = "COOK-ARTIS"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "rozzi"
+palegis_name = "ROZZI"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "harris_jordan"
+palegis_name = "J. HARRIS"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "thomas"
+palegis_name = "THOMAS"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "phillips_hill_h93"
+palegis_name = "PHILLIPS-HILL"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "savage"
+palegis_name = "SAVAGE"
+role = "co"
+seq = 6

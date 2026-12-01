@@ -1,0 +1,43 @@
+bill_id = "hr99"
+chamber = "house"
+outcome = "passed"
+palegis_id = "20150HR0099"
+prime_sponsor = "payne"
+session_year = "2015"
+status = "Adopted, March 2, 2015 (198-0) [House]"
+title = 'A Resolution designating the month of March 2015 as "Problem Gambling Awareness Month" in Pennsylvania.'
+type = "House Resolution"
+url = "https://www.palegis.us/legislation/bills/2015/hr99"
+
+[[actions]]
+action = "INTRODUCED AS NONCONTROVERSIAL RESOLUTION UNDER RULE 35"
+chamber = "house"
+date = "2015-02-23"
+full_action = "INTRODUCED AS NONCONTROVERSIAL RESOLUTION UNDER RULE 35, Feb. 23, 2015 [House]"
+pn = "0574"
+seq = 1
+
+[[actions]]
+action = "Adopted"
+chamber = "house"
+date = "2015-03-02"
+full_action = "Adopted, March 2, 2015 (198-0) [House]"
+pn = "0574"
+seq = 2
+tally = "198-0"
+
+[[printers_numbers]]
+pn = "0574"
+seq = 1
+
+[[sponsors]]
+member_id = "payne"
+palegis_name = "PAYNE"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "kotik"
+palegis_name = "KOTIK"
+role = "co"
+seq = 1

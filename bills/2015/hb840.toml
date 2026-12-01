@@ -1,0 +1,59 @@
+bill_id = "hb840"
+chamber = "house"
+outcome = "died"
+palegis_id = "20150HB0840"
+prime_sponsor = "mahoney"
+session_year = "2015"
+status = "Referred to EDUCATION, March 24, 2015 [House]"
+title = "An Act amending the act of March 10, 1949 (P.L.30, No.14), known as the Public School Code of 1949, providing for county consolidation of school districts of all classes, except of the first class."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2015/hb840"
+
+[[actions]]
+action = "Referred to"
+body = "EDUCATION"
+chamber = "house"
+date = "2015-03-24"
+full_action = "Referred to EDUCATION, March 24, 2015 [House]"
+pn = "1008"
+seq = 1
+
+[[printers_numbers]]
+pn = "1008"
+seq = 1
+
+[[sponsors]]
+member_id = "mahoney"
+palegis_name = "MAHONEY"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "cohen"
+palegis_name = "COHEN"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "costa_h21"
+palegis_name = "D. COSTA"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "helm"
+palegis_name = "HELM"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "parker_h115"
+palegis_name = "D. PARKER"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "gibbons"
+palegis_name = "GIBBONS"
+role = "co"
+seq = 5

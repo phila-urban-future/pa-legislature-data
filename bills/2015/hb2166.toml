@@ -1,0 +1,53 @@
+bill_id = "hb2166"
+chamber = "house"
+outcome = "died"
+palegis_id = "20150HB2166"
+prime_sponsor = "dawkins"
+session_year = "2015"
+status = "Referred to STATE GOVERNMENT, June 15, 2016 [House]"
+title = "An Act amending Title 62 (Procurement) of the Pennsylvania Consolidated Statutes, in small and disadvantaged businesses, further providing for definitions, for duties of department, for bonding and progress payments and for report to General Assembly; providing for disadvantaged businesses; and imposing penalties."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2015/hb2166"
+
+[[actions]]
+action = "Referred to"
+body = "STATE GOVERNMENT"
+chamber = "house"
+date = "2016-06-15"
+full_action = "Referred to STATE GOVERNMENT, June 15, 2016 [House]"
+pn = "3529"
+seq = 1
+
+[[printers_numbers]]
+pn = "3529"
+seq = 1
+
+[[sponsors]]
+member_id = "dawkins"
+palegis_name = "DAWKINS"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "cook_artis"
+palegis_name = "COOK-ARTIS"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "kinsey"
+palegis_name = "KINSEY"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "neilson"
+palegis_name = "NEILSON"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "mcclinton"
+palegis_name = "MCCLINTON"
+role = "co"
+seq = 4

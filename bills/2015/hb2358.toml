@@ -1,0 +1,47 @@
+bill_id = "hb2358"
+chamber = "house"
+outcome = "died"
+palegis_id = "20150HB2358"
+prime_sponsor = "english"
+session_year = "2015"
+status = "Referred to FINANCE, Sept. 22, 2016 [House]"
+title = "An Act amending the act of December 19, 1990 (P.L.1200, No.202), known as the Solicitation of Funds for Charitable Purposes Act, further providing for registration of professional solicitors, contract and disclosure requirements, bonds, records and books and for limitation on activities of charitable organizations and disclosure requirements."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2015/hb2358"
+
+[[actions]]
+action = "Referred to"
+body = "FINANCE"
+chamber = "house"
+date = "2016-09-22"
+full_action = "Referred to FINANCE, Sept. 22, 2016 [House]"
+pn = "3900"
+seq = 1
+
+[[printers_numbers]]
+pn = "3900"
+seq = 1
+
+[[sponsors]]
+member_id = "english"
+palegis_name = "ENGLISH"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "fee"
+palegis_name = "FEE"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "millard"
+palegis_name = "MILLARD"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "costa_h21"
+palegis_name = "D. COSTA"
+role = "co"
+seq = 3

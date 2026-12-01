@@ -1,0 +1,59 @@
+bill_id = "hb2429"
+chamber = "house"
+outcome = "died"
+palegis_id = "20150HB2429"
+prime_sponsor = "donatucci"
+session_year = "2015"
+status = "Referred to JUDICIARY, Oct. 25, 2016 [House]"
+title = "An Act amending Title 18 (Crimes and Offenses) of the Pennsylvania Consolidated Statutes, in firearms and other dangerous articles, further providing for definitions, for sale or transfer of firearms and for Pennsylvania State Police and providing for self-exclusion from purchasing a firearm."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2015/hb2429"
+
+[[actions]]
+action = "Referred to"
+body = "JUDICIARY"
+chamber = "house"
+date = "2016-10-25"
+full_action = "Referred to JUDICIARY, Oct. 25, 2016 [House]"
+pn = "4117"
+seq = 1
+
+[[printers_numbers]]
+pn = "4117"
+seq = 1
+
+[[sponsors]]
+member_id = "donatucci"
+palegis_name = "DONATUCCI"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "dean"
+palegis_name = "DEAN"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "youngblood"
+palegis_name = "YOUNGBLOOD"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "driscoll"
+palegis_name = "DRISCOLL"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "schlossberg"
+palegis_name = "SCHLOSSBERG"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "daley"
+palegis_name = "M. DALEY"
+role = "co"
+seq = 5

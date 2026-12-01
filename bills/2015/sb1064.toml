@@ -1,0 +1,216 @@
+act_number = 11
+bill_id = "sb1064"
+chamber = "senate"
+outcome = "passed"
+palegis_id = "20150SB1064"
+prime_sponsor = "boscola"
+session_year = "2015"
+status = "Act No. 11"
+title = "An Act transferring roads between Hanover Township, Lehigh County, and the Department of Transportation."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2015/sb1064"
+
+[[actions]]
+action = "Referred to"
+body = "TRANSPORTATION"
+chamber = "senate"
+date = "2015-11-13"
+full_action = "Referred to TRANSPORTATION, Nov. 13, 2015 [Senate]"
+pn = "1402"
+seq = 1
+
+[[actions]]
+action = "Reported as committed"
+body = "TRANSPORTATION"
+chamber = "senate"
+date = "2015-12-07"
+full_action = "Reported as committed, Dec. 7, 2015 [Senate]"
+pn = "1402"
+seq = 2
+
+[[actions]]
+action = "First consideration"
+chamber = "senate"
+date = "2015-12-07"
+full_action = "First consideration, Dec. 7, 2015 [Senate]"
+pn = "1402"
+seq = 3
+
+[[actions]]
+action = "Second consideration"
+chamber = "senate"
+date = "2015-12-08"
+full_action = "Second consideration, Dec. 8, 2015 [Senate]"
+pn = "1402"
+seq = 4
+
+[[actions]]
+action = "Third consideration and final passage"
+chamber = "senate"
+date = "2015-12-10"
+full_action = "Third consideration and final passage, Dec. 10, 2015 (50-0) [Senate]"
+pn = "1402"
+seq = 5
+tally = "50-0"
+
+[[actions]]
+action = "In the House"
+chamber = "house"
+full_action = "In the House [House]"
+pn = "1402"
+seq = 6
+
+[[actions]]
+action = "Referred to"
+body = "TRANSPORTATION"
+chamber = "house"
+date = "2015-12-11"
+full_action = "Referred to TRANSPORTATION, Dec. 11, 2015 [House]"
+pn = "1402"
+seq = 7
+
+[[actions]]
+action = "Reported as committed"
+body = "TRANSPORTATION"
+chamber = "house"
+date = "2015-12-16"
+full_action = "Reported as committed, Dec. 16, 2015 [House]"
+pn = "1402"
+seq = 8
+
+[[actions]]
+action = "First consideration"
+chamber = "house"
+date = "2015-12-16"
+full_action = "First consideration, Dec. 16, 2015 [House]"
+pn = "1402"
+seq = 9
+
+[[actions]]
+action = "Laid on the table"
+chamber = "house"
+date = "2015-12-16"
+full_action = "Laid on the table, Dec. 16, 2015 [House]"
+pn = "1402"
+seq = 10
+
+[[actions]]
+action = "Removed from table"
+chamber = "house"
+date = "2015-12-17"
+full_action = "Removed from table, Dec. 17, 2015 [House]"
+pn = "1402"
+seq = 11
+
+[[actions]]
+action = "Laid on the table"
+chamber = "house"
+date = "2016-02-09"
+full_action = "Laid on the table, Feb. 9, 2016 [House]"
+pn = "1402"
+seq = 12
+
+[[actions]]
+action = "Removed from table"
+chamber = "house"
+date = "2016-02-09"
+full_action = "Removed from table, Feb. 9, 2016 [House]"
+pn = "1402"
+seq = 13
+
+[[actions]]
+action = "Second consideration"
+chamber = "house"
+date = "2016-03-21"
+full_action = "Second consideration, March 21, 2016 [House]"
+pn = "1402"
+seq = 14
+
+[[actions]]
+action = "Re-referred to"
+body = "APPROPRIATIONS"
+chamber = "house"
+date = "2016-03-21"
+full_action = "Re-referred to APPROPRIATIONS, March 21, 2016 [House]"
+pn = "1402"
+seq = 15
+
+[[actions]]
+action = "Re-reported as committed"
+body = "APPROPRIATIONS"
+chamber = "house"
+date = "2016-03-22"
+full_action = "Re-reported as committed, March 22, 2016 [House]"
+pn = "1402"
+seq = 16
+
+[[actions]]
+action = "Third consideration and final passage"
+chamber = "house"
+date = "2016-03-22"
+full_action = "Third consideration and final passage, March 22, 2016 (191-0) [House]"
+pn = "1402"
+seq = 17
+tally = "191-0"
+
+[[actions]]
+action = "Signed in Senate"
+chamber = "senate"
+date = "2016-03-22"
+full_action = "Signed in Senate, March 22, 2016 [Senate]"
+pn = "1402"
+seq = 18
+
+[[actions]]
+action = "Signed in House"
+chamber = "house"
+date = "2016-03-23"
+full_action = "Signed in House, March 23, 2016 [House]"
+pn = "1402"
+seq = 19
+
+[[actions]]
+action = "Presented to the Governor"
+chamber = "governor"
+date = "2016-03-23"
+full_action = "Presented to the Governor, March 23, 2016"
+pn = "1402"
+seq = 20
+
+[[actions]]
+action = "Approved by the Governor"
+chamber = "governor"
+date = "2016-03-30"
+full_action = "Approved by the Governor, March 30, 2016"
+pn = "1402"
+seq = 21
+
+[[actions]]
+action = "Act No."
+chamber = "governor"
+date = "2016-03-30"
+full_action = "Act No. 11"
+pn = "1402"
+seq = 22
+
+[[printers_numbers]]
+pn = "1402"
+seq = 1
+
+[[sponsors]]
+member_id = "boscola"
+palegis_name = "BOSCOLA"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "browne"
+palegis_name = "BROWNE"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "scavello"
+palegis_name = "SCAVELLO"
+role = "co"
+seq = 2

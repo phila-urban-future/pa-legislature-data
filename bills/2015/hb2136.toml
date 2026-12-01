@@ -1,0 +1,41 @@
+bill_id = "hb2136"
+chamber = "house"
+outcome = "died"
+palegis_id = "20150HB2136"
+prime_sponsor = "murt"
+session_year = "2015"
+status = "Referred to PROFESSIONAL LICENSURE, June 9, 2016 [House]"
+title = "An Act amending the act of May 1, 1933 (P.L.216, No.76), known as The Dental Law, further providing for dental technicians and prescriptions."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2015/hb2136"
+
+[[actions]]
+action = "Referred to"
+body = "PROFESSIONAL LICENSURE"
+chamber = "house"
+date = "2016-06-09"
+full_action = "Referred to PROFESSIONAL LICENSURE, June 9, 2016 [House]"
+pn = "3485"
+seq = 1
+
+[[printers_numbers]]
+pn = "3485"
+seq = 1
+
+[[sponsors]]
+member_id = "murt"
+palegis_name = "MURT"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "neilson"
+palegis_name = "NEILSON"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "thomas"
+palegis_name = "THOMAS"
+role = "co"
+seq = 2

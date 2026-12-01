@@ -1,0 +1,71 @@
+bill_id = "hb1101"
+chamber = "house"
+outcome = "died"
+palegis_id = "20150HB1101"
+prime_sponsor = "caltagirone"
+session_year = "2015"
+status = "Referred to URBAN AFFAIRS, May 4, 2015 [House]"
+title = "An Act amending Title 68 (Real and Personal Property) of the Pennsylvania Consolidated Statutes, in creation, alteration and termination of condominiums, further providing for amendment of declaration; and in creation, alteration and termination of planned communities, further providing for amendment of declaration."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2015/hb1101"
+
+[[actions]]
+action = "Referred to"
+body = "URBAN AFFAIRS"
+chamber = "house"
+date = "2015-05-04"
+full_action = "Referred to URBAN AFFAIRS, May 4, 2015 [House]"
+pn = "1417"
+seq = 1
+
+[[printers_numbers]]
+pn = "1417"
+seq = 1
+
+[[sponsors]]
+member_id = "caltagirone"
+palegis_name = "CALTAGIRONE"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "mcneill"
+palegis_name = "McNEILL"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "godshall"
+palegis_name = "GODSHALL"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "harhart"
+palegis_name = "HARHART"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "cohen"
+palegis_name = "COHEN"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "farry_h142"
+palegis_name = "FARRY"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "truitt"
+palegis_name = "TRUITT"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "regan_h92"
+palegis_name = "REGAN"
+role = "co"
+seq = 7

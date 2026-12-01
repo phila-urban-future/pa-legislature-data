@@ -1,0 +1,101 @@
+bill_id = "sr421"
+chamber = "senate"
+outcome = "passed"
+palegis_id = "20150SR0421"
+prime_sponsor = "argall"
+session_year = "2015"
+status = "Transmitted as directed, Oct. 31, 2016 [Senate]"
+title = "A Resolution urging the President and the Congress of the United States to review the changes to the Federal floodplain management regulations that negatively impact our blighted communities."
+type = "Senate Resolution"
+url = "https://www.palegis.us/legislation/bills/2015/sr421"
+
+[[actions]]
+action = "Referred to"
+body = "URBAN AFFAIRS AND HOUSING"
+chamber = "senate"
+date = "2016-09-23"
+full_action = "Referred to URBAN AFFAIRS AND HOUSING, Sept. 23, 2016 [Senate]"
+pn = "2071"
+seq = 1
+
+[[actions]]
+action = "Reported as amended"
+body = "URBAN AFFAIRS AND HOUSING"
+chamber = "senate"
+date = "2016-10-19"
+full_action = "Reported as amended, Oct. 19, 2016 [Senate]"
+pn = "2178"
+seq = 2
+
+[[actions]]
+action = "Adopted"
+chamber = "senate"
+date = "2016-10-26"
+full_action = "Adopted, Oct. 26, 2016 (48-0) [Senate]"
+pn = "2178"
+seq = 3
+tally = "48-0"
+
+[[actions]]
+action = "Transmitted as directed"
+chamber = "senate"
+date = "2016-10-31"
+full_action = "Transmitted as directed, Oct. 31, 2016 [Senate]"
+pn = "2178"
+seq = 4
+
+[[printers_numbers]]
+pn = "2178"
+seq = 1
+
+[[printers_numbers]]
+pn = "2071"
+seq = 2
+
+[[sponsors]]
+member_id = "argall"
+palegis_name = "ARGALL"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "scavello"
+palegis_name = "SCAVELLO"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "rafferty"
+palegis_name = "RAFFERTY"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "mensch"
+palegis_name = "MENSCH"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "stefano"
+palegis_name = "STEFANO"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "yudichak"
+palegis_name = "YUDICHAK"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "vogel"
+palegis_name = "VOGEL"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "white_s41"
+palegis_name = "WHITE"
+role = "co"
+seq = 7

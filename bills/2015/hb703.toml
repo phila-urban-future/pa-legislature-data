@@ -1,0 +1,41 @@
+bill_id = "hb703"
+chamber = "house"
+outcome = "died"
+palegis_id = "20150HB0703"
+prime_sponsor = "cohen"
+session_year = "2015"
+status = "Referred to EDUCATION, March 4, 2015 [House]"
+title = "An Act amending the act of March 10, 1949 (P.L.30, No.14), known as the Public School Code of 1949, repealing a provision relating to Bible reading in public schools."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2015/hb703"
+
+[[actions]]
+action = "Referred to"
+body = "EDUCATION"
+chamber = "house"
+date = "2015-03-04"
+full_action = "Referred to EDUCATION, March 4, 2015 [House]"
+pn = "0828"
+seq = 1
+
+[[printers_numbers]]
+pn = "0828"
+seq = 1
+
+[[sponsors]]
+member_id = "cohen"
+palegis_name = "COHEN"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "thomas"
+palegis_name = "THOMAS"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "mahoney"
+palegis_name = "MAHONEY"
+role = "co"
+seq = 2

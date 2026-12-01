@@ -1,0 +1,59 @@
+bill_id = "sb189"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20150SB0189"
+prime_sponsor = "teplitz"
+session_year = "2015"
+status = "Referred to STATE GOVERNMENT, Feb. 12, 2015 [Senate]"
+title = "An Act amending the act of April 9, 1929 (P.L.177, No.175), known as The Administrative Code of 1929, in administrative organization, further providing for gubernatorial appointments."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2015/sb189"
+
+[[actions]]
+action = "Referred to"
+body = "STATE GOVERNMENT"
+chamber = "senate"
+date = "2015-02-12"
+full_action = "Referred to STATE GOVERNMENT, Feb. 12, 2015 [Senate]"
+pn = "0360"
+seq = 1
+
+[[printers_numbers]]
+pn = "0360"
+seq = 1
+
+[[sponsors]]
+member_id = "teplitz"
+palegis_name = "TEPLITZ"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "blake"
+palegis_name = "BLAKE"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "costa"
+palegis_name = "COSTA"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "folmer"
+palegis_name = "FOLMER"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "williams_anthony"
+palegis_name = "WILLIAMS"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "browne"
+palegis_name = "BROWNE"
+role = "co"
+seq = 5

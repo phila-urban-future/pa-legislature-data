@@ -1,0 +1,71 @@
+bill_id = "hr943"
+chamber = "house"
+outcome = "died"
+palegis_id = "20150HR0943"
+prime_sponsor = "caltagirone"
+session_year = "2015"
+status = "Referred to HEALTH, June 21, 2016 [House]"
+title = "A Resolution urging the Governor and the Office of Attorney General to file lawsuits against pharmaceutical companies that produce opioid drugs."
+type = "House Resolution"
+url = "https://www.palegis.us/legislation/bills/2015/hr943"
+
+[[actions]]
+action = "Referred to"
+body = "HEALTH"
+chamber = "house"
+date = "2016-06-21"
+full_action = "Referred to HEALTH, June 21, 2016 [House]"
+pn = "3578"
+seq = 1
+
+[[printers_numbers]]
+pn = "3578"
+seq = 1
+
+[[sponsors]]
+member_id = "caltagirone"
+palegis_name = "CALTAGIRONE"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "readshaw"
+palegis_name = "READSHAW"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "vereb"
+palegis_name = "VEREB"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "rozzi"
+palegis_name = "ROZZI"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "o_brien"
+palegis_name = "O'BRIEN"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "neilson"
+palegis_name = "NEILSON"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "acosta"
+palegis_name = "ACOSTA"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "davidson_h164"
+palegis_name = "DAVIDSON"
+role = "co"
+seq = 7

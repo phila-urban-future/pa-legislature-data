@@ -1,0 +1,107 @@
+bill_id = "sb666"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20150SB0666"
+prime_sponsor = "folmer"
+session_year = "2015"
+status = "Referred to URBAN AFFAIRS, July 7, 2016 [House]"
+title = "An Act amending Title 68 (Real and Personal Property) of the Pennsylvania Consolidated Statutes, in management of the condominium, further providing for voting and proxies; in management of cooperatives, further providing for voting and proxies; and, in management of planned community, further providing for voting and proxies."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2015/sb666"
+
+[[actions]]
+action = "Referred to"
+body = "URBAN AFFAIRS AND HOUSING"
+chamber = "senate"
+date = "2015-03-31"
+full_action = "Referred to URBAN AFFAIRS AND HOUSING, March 31, 2015 [Senate]"
+pn = "0664"
+seq = 1
+
+[[actions]]
+action = "Reported as amended"
+body = "URBAN AFFAIRS AND HOUSING"
+chamber = "senate"
+date = "2016-06-22"
+full_action = "Reported as amended, June 22, 2016 [Senate]"
+pn = "1958"
+seq = 2
+
+[[actions]]
+action = "First consideration"
+chamber = "senate"
+date = "2016-06-22"
+full_action = "First consideration, June 22, 2016 [Senate]"
+pn = "1958"
+seq = 3
+
+[[actions]]
+action = "Second consideration"
+chamber = "senate"
+date = "2016-06-29"
+full_action = "Second consideration, June 29, 2016 [Senate]"
+pn = "1958"
+seq = 4
+
+[[actions]]
+action = "Third consideration and final passage"
+chamber = "senate"
+date = "2016-07-01"
+full_action = "Third consideration and final passage, July 1, 2016 (49-0) [Senate]"
+pn = "1958"
+seq = 5
+tally = "49-0"
+
+[[actions]]
+action = "In the House"
+chamber = "house"
+full_action = "In the House [House]"
+pn = "1958"
+seq = 6
+
+[[actions]]
+action = "Referred to"
+body = "URBAN AFFAIRS"
+chamber = "house"
+date = "2016-07-07"
+full_action = "Referred to URBAN AFFAIRS, July 7, 2016 [House]"
+pn = "1958"
+seq = 7
+
+[[printers_numbers]]
+pn = "1958"
+seq = 1
+
+[[printers_numbers]]
+pn = "0664"
+seq = 2
+
+[[sponsors]]
+member_id = "folmer"
+palegis_name = "FOLMER"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "vulakovich"
+palegis_name = "VULAKOVICH"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "scarnati"
+palegis_name = "SCARNATI"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "wozniak"
+palegis_name = "WOZNIAK"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "browne"
+palegis_name = "BROWNE"
+role = "co"
+seq = 4

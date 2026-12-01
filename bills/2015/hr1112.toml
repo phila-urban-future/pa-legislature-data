@@ -1,0 +1,37 @@
+bill_id = "hr1112"
+chamber = "house"
+outcome = "passed"
+palegis_id = "20150HR1112"
+prime_sponsor = "bullock"
+session_year = "2015"
+status = "Adopted, Oct. 27, 2016 (184-0) [House]"
+title = 'A Resolution designating the week of November 14 through 18, 2016, as "Pennsylvania Education for Youth Experiencing Homelessness Awareness Week" and November 18, 2016, as "Red Shirt Day" in Pennsylvania.'
+type = "House Resolution"
+url = "https://www.palegis.us/legislation/bills/2015/hr1112"
+
+[[actions]]
+action = "INTRODUCED AS NONCONTROVERSIAL RESOLUTION UNDER RULE 35"
+chamber = "house"
+date = "2016-10-27"
+full_action = "INTRODUCED AS NONCONTROVERSIAL RESOLUTION UNDER RULE 35, Oct. 27, 2016 [House]"
+pn = "4142"
+seq = 1
+
+[[actions]]
+action = "Adopted"
+chamber = "house"
+date = "2016-10-27"
+full_action = "Adopted, Oct. 27, 2016 (184-0) [House]"
+pn = "4142"
+seq = 2
+tally = "184-0"
+
+[[printers_numbers]]
+pn = "4142"
+seq = 1
+
+[[sponsors]]
+member_id = "bullock"
+palegis_name = "BULLOCK"
+role = "prime"
+seq = 0

@@ -1,0 +1,36 @@
+bill_id = "sr363"
+chamber = "senate"
+outcome = "passed"
+palegis_id = "20150SR0363"
+prime_sponsor = "dinniman"
+session_year = "2015"
+status = "(Remarks see Senate Journal Page 423), May 11, 2016 [Senate]"
+title = """A Resolution designating May 17, 2016, as "Teacher Education Day" in Pennsylvania and recognizing the outstanding service of teacher educators who prepare teachers for the Commonwealth's classrooms."""
+type = "Senate Resolution"
+url = "https://www.palegis.us/legislation/bills/2015/sr363"
+
+[[actions]]
+action = "Introduced and adopted"
+chamber = "senate"
+date = "2016-05-11"
+full_action = "Introduced and adopted, May 11, 2016 [Senate]"
+pn = "1802"
+seq = 1
+
+[[actions]]
+action = "(Remarks see Senate Journal Page"
+chamber = "senate"
+date = "2016-05-11"
+full_action = "(Remarks see Senate Journal Page 423), May 11, 2016 [Senate]"
+pn = "1802"
+seq = 2
+
+[[printers_numbers]]
+pn = "1802"
+seq = 1
+
+[[sponsors]]
+member_id = "dinniman"
+palegis_name = "DINNIMAN"
+role = "prime"
+seq = 0

@@ -1,0 +1,59 @@
+bill_id = "hb1800"
+chamber = "house"
+outcome = "died"
+palegis_id = "20150HB1800"
+prime_sponsor = "mackenzie_h134"
+session_year = "2015"
+status = "Referred to LABOR AND INDUSTRY, Dec. 18, 2015 [House]"
+title = "An Act amending the act of June 2, 1915 (P.L.736, No.338), known as the Workers' Compensation Act, in interpretation and definitions, further providing for definitions; in liability and compensation, further providing for schedule of compensation; and, in procedure, further providing for investigations and peer review."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2015/hb1800"
+
+[[actions]]
+action = "Referred to"
+body = "LABOR AND INDUSTRY"
+chamber = "house"
+date = "2015-12-18"
+full_action = "Referred to LABOR AND INDUSTRY, Dec. 18, 2015 [House]"
+pn = "2681"
+seq = 1
+
+[[printers_numbers]]
+pn = "2681"
+seq = 1
+
+[[sponsors]]
+member_id = "mackenzie_h134"
+palegis_name = "MACKENZIE"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "grove"
+palegis_name = "GROVE"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "harris_h82"
+palegis_name = "A. HARRIS"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "heffley"
+palegis_name = "HEFFLEY"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "millard"
+palegis_name = "MILLARD"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "simmons"
+palegis_name = "SIMMONS"
+role = "co"
+seq = 5

@@ -1,0 +1,47 @@
+bill_id = "sb313"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20150SB0313"
+prime_sponsor = "yaw"
+session_year = "2015"
+status = "Referred to ENVIRONMENTAL RESOURCES AND ENERGY, Jan. 23, 2015 [Senate]"
+title = "An Act amending Title 58 (Oil and Gas) of the Pennsylvania Consolidated Statutes, in unconventional oil and gas conservation, consolidating the Oil and Gas Conservation Law with modifications relating to definitions, standard unit order, process, administration, standard of review, hearings and appeals, establishment of units, integration of various interests, lease extension and scope, providing for gas and hazardous liquids pipelines; and repealing the Oil and Gas Conservation Law."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2015/sb313"
+
+[[actions]]
+action = "Referred to"
+body = "ENVIRONMENTAL RESOURCES AND ENERGY"
+chamber = "senate"
+date = "2015-01-23"
+full_action = "Referred to ENVIRONMENTAL RESOURCES AND ENERGY, Jan. 23, 2015 [Senate]"
+pn = "0203"
+seq = 1
+
+[[printers_numbers]]
+pn = "0203"
+seq = 1
+
+[[sponsors]]
+member_id = "yaw"
+palegis_name = "YAW"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "vulakovich"
+palegis_name = "VULAKOVICH"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "browne"
+palegis_name = "BROWNE"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "hughes"
+palegis_name = "HUGHES"
+role = "co"
+seq = 3

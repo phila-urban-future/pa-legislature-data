@@ -1,0 +1,51 @@
+bill_id = "hr354"
+chamber = "house"
+outcome = "passed"
+palegis_id = "20150HR0354"
+prime_sponsor = "payne"
+session_year = "2015"
+status = "(Remarks see House Journal Page 865), June 1, 2015 [House]"
+title = 'A Resolution designating June 4, 2015, as "Motorsports Day" and the week of May 30 through June 6, 2015, as "NASCAR Fan Appreciation Week" in Pennsylvania.'
+type = "House Resolution"
+url = "https://www.palegis.us/legislation/bills/2015/hr354"
+
+[[actions]]
+action = "INTRODUCED AS NONCONTROVERSIAL RESOLUTION UNDER RULE 35"
+chamber = "house"
+date = "2015-05-28"
+full_action = "INTRODUCED AS NONCONTROVERSIAL RESOLUTION UNDER RULE 35, May 28, 2015 [House]"
+pn = "1628"
+seq = 1
+
+[[actions]]
+action = "Adopted"
+chamber = "house"
+date = "2015-06-01"
+full_action = "Adopted, June 1, 2015 (194-0) [House]"
+pn = "1628"
+seq = 2
+tally = "194-0"
+
+[[actions]]
+action = "(Remarks see House Journal Page"
+chamber = "house"
+date = "2015-06-01"
+full_action = "(Remarks see House Journal Page 865), June 1, 2015 [House]"
+pn = "1628"
+seq = 3
+
+[[printers_numbers]]
+pn = "1628"
+seq = 1
+
+[[sponsors]]
+member_id = "payne"
+palegis_name = "PAYNE"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "harkins"
+palegis_name = "HARKINS"
+role = "co"
+seq = 1

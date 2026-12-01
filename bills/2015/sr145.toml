@@ -1,0 +1,47 @@
+bill_id = "sr145"
+chamber = "senate"
+outcome = "passed"
+palegis_id = "20150SR0145"
+prime_sponsor = "corman"
+session_year = "2015"
+status = "Adopted, June 10, 2015 (50-0) [Senate]"
+title = "A Resolution adopting a temporary rule of the Senate relating solely to amendments to the General Appropriation Bill and other appropriation bills for the fiscal year beginning July 1, 2015, including any amendments offered to or for supplemental appropriations for prior fiscal years."
+type = "Senate Resolution"
+url = "https://www.palegis.us/legislation/bills/2015/sr145"
+
+[[actions]]
+action = "Referred to"
+body = "RULES AND EXECUTIVE NOMINATIONS"
+chamber = "senate"
+date = "2015-06-04"
+full_action = "Referred to RULES AND EXECUTIVE NOMINATIONS, June 4, 2015 [Senate]"
+pn = "1019"
+seq = 1
+
+[[actions]]
+action = "Reported as committed"
+body = "RULES AND EXECUTIVE NOMINATIONS"
+chamber = "senate"
+date = "2015-06-08"
+full_action = "Reported as committed, June 8, 2015 [Senate]"
+pn = "1019"
+seq = 2
+
+[[actions]]
+action = "Adopted"
+chamber = "senate"
+date = "2015-06-10"
+full_action = "Adopted, June 10, 2015 (50-0) [Senate]"
+pn = "1019"
+seq = 3
+tally = "50-0"
+
+[[printers_numbers]]
+pn = "1019"
+seq = 1
+
+[[sponsors]]
+member_id = "corman"
+palegis_name = "CORMAN"
+role = "prime"
+seq = 0

@@ -1,0 +1,51 @@
+bill_id = "hr555"
+chamber = "house"
+outcome = "passed"
+palegis_id = "20150HR0555"
+prime_sponsor = "tallman"
+session_year = "2015"
+status = "(Remarks see House Journal Page 1966-1967), Nov. 17, 2015 [House]"
+title = "A Resolution honoring the life and legacy of Dr. William E. DeMuth, Jr., and expressing gratitude for his contributions to this Commonwealth as a founding member of the Pennsylvania Division of the American Trauma Society."
+type = "House Resolution"
+url = "https://www.palegis.us/legislation/bills/2015/hr555"
+
+[[actions]]
+action = "INTRODUCED AS NONCONTROVERSIAL RESOLUTION UNDER RULE 35"
+chamber = "house"
+date = "2015-10-21"
+full_action = "INTRODUCED AS NONCONTROVERSIAL RESOLUTION UNDER RULE 35, Oct. 21, 2015 [House]"
+pn = "2414"
+seq = 1
+
+[[actions]]
+action = "Adopted"
+chamber = "house"
+date = "2015-11-17"
+full_action = "Adopted, Nov. 17, 2015 (200-0) [House]"
+pn = "2414"
+seq = 2
+tally = "200-0"
+
+[[actions]]
+action = "(Remarks see House Journal Page"
+chamber = "house"
+date = "2015-11-17"
+full_action = "(Remarks see House Journal Page 1966-1967), Nov. 17, 2015 [House]"
+pn = "2414"
+seq = 3
+
+[[printers_numbers]]
+pn = "2414"
+seq = 1
+
+[[sponsors]]
+member_id = "tallman"
+palegis_name = "TALLMAN"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "bloom"
+palegis_name = "BLOOM"
+role = "co"
+seq = 1

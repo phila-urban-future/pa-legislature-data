@@ -1,0 +1,37 @@
+bill_id = "hr1106"
+chamber = "house"
+outcome = "passed"
+palegis_id = "20150HR1106"
+prime_sponsor = "rader"
+session_year = "2015"
+status = "Adopted, Oct. 25, 2016 (197-0) [House]"
+title = "A Resolution commemorating the 200th anniversary of the incorporation of Pocono Township, Monroe County."
+type = "House Resolution"
+url = "https://www.palegis.us/legislation/bills/2015/hr1106"
+
+[[actions]]
+action = "INTRODUCED AS NONCONTROVERSIAL RESOLUTION UNDER RULE 35"
+chamber = "house"
+date = "2016-10-25"
+full_action = "INTRODUCED AS NONCONTROVERSIAL RESOLUTION UNDER RULE 35, Oct. 25, 2016 [House]"
+pn = "4115"
+seq = 1
+
+[[actions]]
+action = "Adopted"
+chamber = "house"
+date = "2016-10-25"
+full_action = "Adopted, Oct. 25, 2016 (197-0) [House]"
+pn = "4115"
+seq = 2
+tally = "197-0"
+
+[[printers_numbers]]
+pn = "4115"
+seq = 1
+
+[[sponsors]]
+member_id = "rader"
+palegis_name = "RADER"
+role = "prime"
+seq = 0

@@ -1,0 +1,174 @@
+bill_id = "hb902"
+chamber = "house"
+outcome = "died"
+palegis_id = "20150HB0902"
+prime_sponsor = "ross"
+session_year = "2015"
+status = "Laid on the table (Pursuant to Senate Rule 9), June 15, 2016 [Senate]"
+title = 'An Act amending the act of October 27, 1979 (P.L.241, No.78), entitled "An act authorizing political subdivisions, municipality authorities and transportation authorities to enter into contracts for the purchase of goods and the sale of real and personal property where no bids are received," providing for contracts for services.'
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2015/hb902"
+
+[[actions]]
+action = "Referred to"
+body = "LOCAL GOVERNMENT"
+chamber = "house"
+date = "2015-04-06"
+full_action = "Referred to LOCAL GOVERNMENT, April 6, 2015 [House]"
+pn = "1101"
+seq = 1
+
+[[actions]]
+action = "Reported as committed"
+body = "LOCAL GOVERNMENT"
+chamber = "house"
+date = "2015-10-28"
+full_action = "Reported as committed, Oct. 28, 2015 [House]"
+pn = "1101"
+seq = 2
+
+[[actions]]
+action = "First consideration"
+chamber = "house"
+date = "2015-10-28"
+full_action = "First consideration, Oct. 28, 2015 [House]"
+pn = "1101"
+seq = 3
+
+[[actions]]
+action = "Laid on the table"
+chamber = "house"
+date = "2015-10-28"
+full_action = "Laid on the table, Oct. 28, 2015 [House]"
+pn = "1101"
+seq = 4
+
+[[actions]]
+action = "Removed from table"
+chamber = "house"
+date = "2015-11-05"
+full_action = "Removed from table, Nov. 5, 2015 [House]"
+pn = "1101"
+seq = 5
+
+[[actions]]
+action = "Second consideration"
+chamber = "house"
+date = "2015-11-09"
+full_action = "Second consideration, Nov. 9, 2015 [House]"
+pn = "1101"
+seq = 6
+
+[[actions]]
+action = "Re-committed to"
+body = "APPROPRIATIONS"
+chamber = "house"
+date = "2015-11-09"
+full_action = "Re-committed to APPROPRIATIONS, Nov. 9, 2015 [House]"
+pn = "1101"
+seq = 7
+
+[[actions]]
+action = "Re-reported as committed"
+body = "APPROPRIATIONS"
+chamber = "house"
+date = "2015-11-10"
+full_action = "Re-reported as committed, Nov. 10, 2015 [House]"
+pn = "1101"
+seq = 8
+
+[[actions]]
+action = "Third consideration and final passage"
+chamber = "house"
+date = "2015-11-16"
+full_action = "Third consideration and final passage, Nov. 16, 2015 (201-0) [House]"
+pn = "1101"
+seq = 9
+tally = "201-0"
+
+[[actions]]
+action = "In the Senate"
+chamber = "senate"
+full_action = "In the Senate [Senate]"
+pn = "1101"
+seq = 10
+
+[[actions]]
+action = "Referred to"
+body = "LOCAL GOVERNMENT"
+chamber = "senate"
+date = "2015-11-20"
+full_action = "Referred to LOCAL GOVERNMENT, Nov. 20, 2015 [Senate]"
+pn = "1101"
+seq = 11
+
+[[actions]]
+action = "Reported as committed"
+body = "LOCAL GOVERNMENT"
+chamber = "senate"
+date = "2016-05-10"
+full_action = "Reported as committed, May 10, 2016 [Senate]"
+pn = "1101"
+seq = 12
+
+[[actions]]
+action = "First consideration"
+chamber = "senate"
+date = "2016-05-10"
+full_action = "First consideration, May 10, 2016 [Senate]"
+pn = "1101"
+seq = 13
+
+[[actions]]
+action = "Laid on the table (Pursuant to Senate Rule 9)"
+chamber = "senate"
+date = "2016-06-15"
+full_action = "Laid on the table (Pursuant to Senate Rule 9), June 15, 2016 [Senate]"
+pn = "1101"
+seq = 14
+
+[[printers_numbers]]
+pn = "1101"
+seq = 1
+
+[[sponsors]]
+member_id = "ross"
+palegis_name = "ROSS"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "harper"
+palegis_name = "HARPER"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "gingrich"
+palegis_name = "GINGRICH"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "daley"
+palegis_name = "M. DALEY"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "freeman"
+palegis_name = "FREEMAN"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "kortz"
+palegis_name = "KORTZ"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "miccarelli"
+palegis_name = "MICCARELLI"
+role = "co"
+seq = 6

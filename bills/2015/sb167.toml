@@ -1,0 +1,71 @@
+bill_id = "sb167"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20150SB0167"
+prime_sponsor = "greenleaf"
+session_year = "2015"
+status = "Referred to JUDICIARY, Jan. 15, 2015 [Senate]"
+title = """An Act repealing the act of April 16, 1862 (P.L.538, No.513), entitled "An act relating to certain Children's Homes.""""
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2015/sb167"
+
+[[actions]]
+action = "Referred to"
+body = "JUDICIARY"
+chamber = "senate"
+date = "2015-01-15"
+full_action = "Referred to JUDICIARY, Jan. 15, 2015 [Senate]"
+pn = "0103"
+seq = 1
+
+[[printers_numbers]]
+pn = "0103"
+seq = 1
+
+[[sponsors]]
+member_id = "greenleaf"
+palegis_name = "GREENLEAF"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "brewster"
+palegis_name = "BREWSTER"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "boscola"
+palegis_name = "BOSCOLA"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "tartaglione"
+palegis_name = "TARTAGLIONE"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "vulakovich"
+palegis_name = "VULAKOVICH"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "rafferty"
+palegis_name = "RAFFERTY"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "pileggi"
+palegis_name = "PILEGGI"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "browne"
+palegis_name = "BROWNE"
+role = "co"
+seq = 7
