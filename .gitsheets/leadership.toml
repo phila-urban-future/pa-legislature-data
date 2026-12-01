@@ -5,9 +5,11 @@
 # "Not announced" and no member_id.
 #
 # palegis's officer pages (/house/members/house-officers,
-# /senate/members/senate-officers) only change after the January organizing
-# votes, so a new session's posts come from caucus announcements as reported
-# in the press. Every record names its original source and date, and the
+# /senate/members/senate-officers) ignore the sessYr parameter: on
+# 2026-12-01 the 2027-28 pages were identical to the 2025-26 ones, still
+# showing a Republican Senate majority and Rep. Delozier, who is not seated
+# in 2027. So a new session's posts come from caucus announcements as
+# reported in the press, not from those pages. Every record names its original source and date, and the
 # dataset it was compiled from. Records move to palegis as the source once
 # its pages show the new session.
 #
