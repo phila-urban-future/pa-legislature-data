@@ -1,0 +1,118 @@
+bill_id = "hb1005"
+chamber = "house"
+outcome = "died"
+palegis_id = "20210HB1005"
+prime_sponsor = "cox"
+session_year = "2021"
+status = "Laid on the table, March 28, 2022 [House]"
+title = "An Act amending the act of October 27, 2014 (P.L.2911, No.191), known as the Achieving Better Care by Monitoring All Prescriptions Program (ABC-MAP) Act, further providing for purpose, for definitions, for powers and duties of board and for establishment of program; providing for requirements for first responder agencies and hospital emergency departments; and further providing for access to prescription information."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2021/hb1005"
+
+[[actions]]
+action = "Referred to"
+body = "HEALTH"
+chamber = "house"
+date = "2021-06-11"
+full_action = "Referred to HEALTH, June 11, 2021 [House]"
+pn = "1780"
+seq = 1
+
+[[actions]]
+action = "Reported as committed"
+body = "HEALTH"
+chamber = "house"
+date = "2021-11-16"
+full_action = "Reported as committed, Nov. 16, 2021 [House]"
+pn = "1780"
+seq = 2
+
+[[actions]]
+action = "First consideration"
+chamber = "house"
+date = "2021-11-16"
+full_action = "First consideration, Nov. 16, 2021 [House]"
+pn = "1780"
+seq = 3
+
+[[actions]]
+action = "Laid on the table"
+chamber = "house"
+date = "2021-11-16"
+full_action = "Laid on the table, Nov. 16, 2021 [House]"
+pn = "1780"
+seq = 4
+
+[[actions]]
+action = "Removed from table"
+chamber = "house"
+date = "2022-03-28"
+full_action = "Removed from table, March 28, 2022 [House]"
+pn = "1780"
+seq = 5
+
+[[actions]]
+action = "Laid on the table"
+chamber = "house"
+date = "2022-03-28"
+full_action = "Laid on the table, March 28, 2022 [House]"
+pn = "1780"
+seq = 6
+
+[[printers_numbers]]
+pn = "1780"
+seq = 1
+
+[[sponsors]]
+member_id = "cox"
+palegis_name = "COX"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "heffley"
+palegis_name = "HEFFLEY"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "james"
+palegis_name = "JAMES"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "kinsey"
+palegis_name = "KINSEY"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "delrosso"
+palegis_name = "LEWIS DELROSSO"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "millard"
+palegis_name = "MILLARD"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "neilson"
+palegis_name = "NEILSON"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "struzzi"
+palegis_name = "STRUZZI"
+role = "co"
+seq = 7
+
+[[sponsors]]
+member_id = "zimmerman"
+palegis_name = "ZIMMERMAN"
+role = "co"
+seq = 8

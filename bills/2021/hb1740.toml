@@ -1,0 +1,41 @@
+bill_id = "hb1740"
+chamber = "house"
+outcome = "died"
+palegis_id = "20210HB1740"
+prime_sponsor = "mullins"
+session_year = "2021"
+status = "Referred to ENVIRONMENTAL RESOURCES AND ENERGY, July 30, 2021 [House]"
+title = "An Act providing for power plant host community benefit agreements between municipalities and owners of certain electric generating facilities, for power plant host community impact fees paid by affected facilities and fee uses; establishing public participation requirements; and providing for administrative fees and for duties of the Department of Environmental Protection."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2021/hb1740"
+
+[[actions]]
+action = "Referred to"
+body = "ENVIRONMENTAL RESOURCES AND ENERGY"
+chamber = "house"
+date = "2021-07-30"
+full_action = "Referred to ENVIRONMENTAL RESOURCES AND ENERGY, July 30, 2021 [House]"
+pn = "1971"
+seq = 1
+
+[[printers_numbers]]
+pn = "1971"
+seq = 1
+
+[[sponsors]]
+member_id = "mullins"
+palegis_name = "MULLINS"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "sanchez"
+palegis_name = "SANCHEZ"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "conklin"
+palegis_name = "CONKLIN"
+role = "co"
+seq = 2

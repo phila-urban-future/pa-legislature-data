@@ -1,0 +1,47 @@
+bill_id = "hb2111"
+chamber = "house"
+outcome = "died"
+palegis_id = "20210HB2111"
+prime_sponsor = "rabb"
+session_year = "2021"
+status = "Referred to TRANSPORTATION, Nov. 23, 2021 [House]"
+title = "An Act amending Title 75 (Vehicles) of the Pennsylvania Consolidated Statutes, in registration of vehicles, further providing for application for registration and for issuance of registration card."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2021/hb2111"
+
+[[actions]]
+action = "Referred to"
+body = "TRANSPORTATION"
+chamber = "house"
+date = "2021-11-23"
+full_action = "Referred to TRANSPORTATION, Nov. 23, 2021 [House]"
+pn = "2450"
+seq = 1
+
+[[printers_numbers]]
+pn = "2450"
+seq = 1
+
+[[sponsors]]
+member_id = "rabb"
+palegis_name = "RABB"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "davis_h35"
+palegis_name = "A. DAVIS"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "schlossberg"
+palegis_name = "SCHLOSSBERG"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "sanchez"
+palegis_name = "SANCHEZ"
+role = "co"
+seq = 3

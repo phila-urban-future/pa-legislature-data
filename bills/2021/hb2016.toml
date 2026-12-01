@@ -1,0 +1,137 @@
+bill_id = "hb2016"
+chamber = "house"
+outcome = "died"
+palegis_id = "20210HB2016"
+prime_sponsor = "mustello"
+session_year = "2021"
+status = "Referred to JUDICIARY, Dec. 29, 2021 [Senate]"
+title = "An Act amending Title 20 (Decedents, Estates and Fiduciaries) of the Pennsylvania Consolidated Statutes, in dispositions independent of letters, family exemption and probate of wills and grant of letters, further providing for settlement of small estates on petition."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2021/hb2016"
+
+[[actions]]
+action = "Referred to"
+body = "JUDICIARY"
+chamber = "house"
+date = "2021-10-27"
+full_action = "Referred to JUDICIARY, Oct. 27, 2021 [House]"
+pn = "2328"
+seq = 1
+
+[[actions]]
+action = "Reported as committed"
+body = "JUDICIARY"
+chamber = "house"
+date = "2021-11-09"
+full_action = "Reported as committed, Nov. 9, 2021 [House]"
+pn = "2328"
+seq = 2
+
+[[actions]]
+action = "First consideration"
+chamber = "house"
+date = "2021-11-09"
+full_action = "First consideration, Nov. 9, 2021 [House]"
+pn = "2328"
+seq = 3
+
+[[actions]]
+action = "Laid on the table"
+chamber = "house"
+date = "2021-11-09"
+full_action = "Laid on the table, Nov. 9, 2021 [House]"
+pn = "2328"
+seq = 4
+
+[[actions]]
+action = "Removed from table"
+chamber = "house"
+date = "2021-12-13"
+full_action = "Removed from table, Dec. 13, 2021 [House]"
+pn = "2328"
+seq = 5
+
+[[actions]]
+action = "Second consideration, with amendments"
+chamber = "house"
+date = "2021-12-14"
+full_action = "Second consideration, with amendments, Dec. 14, 2021 [House]"
+pn = "2531"
+seq = 6
+
+[[actions]]
+action = "Re-committed to"
+body = "APPROPRIATIONS"
+chamber = "house"
+date = "2021-12-14"
+full_action = "Re-committed to APPROPRIATIONS, Dec. 14, 2021 [House]"
+pn = "2531"
+seq = 7
+
+[[actions]]
+action = "(Remarks see House Journal Page"
+chamber = "house"
+date = "2021-12-14"
+full_action = "(Remarks see House Journal Page 1657-1658), Dec. 14, 2021 [House]"
+pn = "2531"
+seq = 8
+
+[[actions]]
+action = "Re-reported as committed"
+body = "APPROPRIATIONS"
+chamber = "house"
+date = "2021-12-15"
+full_action = "Re-reported as committed, Dec. 15, 2021 [House]"
+pn = "2531"
+seq = 9
+
+[[actions]]
+action = "Third consideration and final passage"
+chamber = "house"
+date = "2021-12-15"
+full_action = "Third consideration and final passage, Dec. 15, 2021 (200-0) [House]"
+pn = "2531"
+seq = 10
+tally = "200-0"
+
+[[actions]]
+action = "In the Senate"
+chamber = "senate"
+full_action = "In the Senate [Senate]"
+pn = "2531"
+seq = 11
+
+[[actions]]
+action = "Referred to"
+body = "JUDICIARY"
+chamber = "senate"
+date = "2021-12-29"
+full_action = "Referred to JUDICIARY, Dec. 29, 2021 [Senate]"
+pn = "2531"
+seq = 12
+
+[[printers_numbers]]
+pn = "2531"
+seq = 1
+
+[[printers_numbers]]
+pn = "2328"
+seq = 2
+
+[[sponsors]]
+member_id = "mustello"
+palegis_name = "MUSTELLO"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "ecker"
+palegis_name = "ECKER"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "davis"
+palegis_name = "T. DAVIS"
+role = "co"
+seq = 2

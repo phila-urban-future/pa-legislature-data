@@ -1,0 +1,35 @@
+bill_id = "hb1407"
+chamber = "house"
+outcome = "died"
+palegis_id = "20210HB1407"
+prime_sponsor = "quinn_h168"
+session_year = "2021"
+status = "Referred to CONSUMER AFFAIRS, May 14, 2021 [House]"
+title = "An Act amending Title 66 (Public Utilities) of the Pennsylvania Consolidated Statutes, in service and facilities, providing for pipeline emergency management information."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2021/hb1407"
+
+[[actions]]
+action = "Referred to"
+body = "CONSUMER AFFAIRS"
+chamber = "house"
+date = "2021-05-14"
+full_action = "Referred to CONSUMER AFFAIRS, May 14, 2021 [House]"
+pn = "1516"
+seq = 1
+
+[[printers_numbers]]
+pn = "1516"
+seq = 1
+
+[[sponsors]]
+member_id = "quinn_h168"
+palegis_name = "QUINN"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "webster"
+palegis_name = "WEBSTER"
+role = "co"
+seq = 1

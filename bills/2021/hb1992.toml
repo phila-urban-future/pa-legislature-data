@@ -1,0 +1,65 @@
+bill_id = "hb1992"
+chamber = "house"
+outcome = "died"
+palegis_id = "20210HB1992"
+prime_sponsor = "cox"
+session_year = "2021"
+status = "Referred to JUDICIARY, June 11, 2021 [House]"
+title = "An Act amending Title 18 (Crimes and Offenses) of the Pennsylvania Consolidated Statutes, in criminal history record information, further providing for use of records by licensing agencies; and making related repeals."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2021/hb1992"
+
+[[actions]]
+action = "Referred to"
+body = "JUDICIARY"
+chamber = "house"
+date = "2021-06-11"
+full_action = "Referred to JUDICIARY, June 11, 2021 [House]"
+pn = "1784"
+seq = 1
+
+[[printers_numbers]]
+pn = "1784"
+seq = 1
+
+[[sponsors]]
+member_id = "cox"
+palegis_name = "COX"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "hill_evans"
+palegis_name = "HILL-EVANS"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "james"
+palegis_name = "JAMES"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "keefer_h92"
+palegis_name = "KEEFER"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "rothman_h87"
+palegis_name = "ROTHMAN"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "rowe"
+palegis_name = "ROWE"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "ciresi"
+palegis_name = "CIRESI"
+role = "co"
+seq = 6

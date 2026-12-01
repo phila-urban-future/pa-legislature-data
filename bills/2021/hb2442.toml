@@ -1,0 +1,41 @@
+bill_id = "hb2442"
+chamber = "house"
+outcome = "died"
+palegis_id = "20210HB2442"
+prime_sponsor = "kaufer"
+session_year = "2021"
+status = "Referred to STATE GOVERNMENT, March 23, 2022 [House]"
+title = "An Act authorizing the Department of General Services, with the approval of the Governor, to grant and convey to the Borough of Wyoming certain lands, buildings and improvements situate in the Borough of Wyoming, Luzerne County."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2021/hb2442"
+
+[[actions]]
+action = "Referred to"
+body = "STATE GOVERNMENT"
+chamber = "house"
+date = "2022-03-23"
+full_action = "Referred to STATE GOVERNMENT, March 23, 2022 [House]"
+pn = "2858"
+seq = 1
+
+[[printers_numbers]]
+pn = "2858"
+seq = 1
+
+[[sponsors]]
+member_id = "kaufer"
+palegis_name = "KAUFER"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "pickett"
+palegis_name = "PICKETT"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "neilson"
+palegis_name = "NEILSON"
+role = "co"
+seq = 2

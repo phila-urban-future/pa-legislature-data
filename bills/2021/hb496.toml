@@ -1,0 +1,65 @@
+bill_id = "hb496"
+chamber = "house"
+outcome = "died"
+palegis_id = "20210HB0496"
+prime_sponsor = "warren"
+session_year = "2021"
+status = "Referred to STATE GOVERNMENT, Feb. 10, 2021 [House]"
+title = "An Act amending the act of April 9, 1929 (P.L.177, No.175), known as The Administrative Code of 1929, in powers and duties of the Department of General Services and its departmental administrative and advisory boards and commissions, providing for water bottle filling stations."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2021/hb496"
+
+[[actions]]
+action = "Referred to"
+body = "STATE GOVERNMENT"
+chamber = "house"
+date = "2021-02-10"
+full_action = "Referred to STATE GOVERNMENT, Feb. 10, 2021 [House]"
+pn = "0459"
+seq = 1
+
+[[printers_numbers]]
+pn = "0459"
+seq = 1
+
+[[sponsors]]
+member_id = "warren"
+palegis_name = "WARREN"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "sanchez"
+palegis_name = "SANCHEZ"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "hill_evans"
+palegis_name = "HILL-EVANS"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "howard"
+palegis_name = "HOWARD"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "shusterman"
+palegis_name = "SHUSTERMAN"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "deasy"
+palegis_name = "DEASY"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "sims"
+palegis_name = "SIMS"
+role = "co"
+seq = 6

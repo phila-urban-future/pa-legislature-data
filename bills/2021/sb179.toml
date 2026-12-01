@@ -1,0 +1,29 @@
+bill_id = "sb179"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20210SB0179"
+prime_sponsor = "hughes"
+session_year = "2021"
+status = "Referred to APPROPRIATIONS, March 2, 2021 [Senate]"
+title = "An Act making appropriations from the Philadelphia Taxicab and Limousine Regulatory Fund and the Philadelphia Taxicab Medallion Fund to the Philadelphia Parking Authority for the fiscal year July 1, 2021, to June 30, 2022."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2021/sb179"
+
+[[actions]]
+action = "Referred to"
+body = "APPROPRIATIONS"
+chamber = "senate"
+date = "2021-03-02"
+full_action = "Referred to APPROPRIATIONS, March 2, 2021 [Senate]"
+pn = "0286"
+seq = 1
+
+[[printers_numbers]]
+pn = "0286"
+seq = 1
+
+[[sponsors]]
+member_id = "hughes"
+palegis_name = "HUGHES"
+role = "prime"
+seq = 0

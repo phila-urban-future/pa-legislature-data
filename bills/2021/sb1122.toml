@@ -1,0 +1,146 @@
+bill_id = "sb1122"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20210SB1122"
+prime_sponsor = "collett"
+session_year = "2021"
+status = "Laid on the table (Pursuant to Senate Rule 9), June 13, 2022 [Senate]"
+title = "An Act designating Hershey's Kisses as the official State candy of the Commonwealth of Pennsylvania."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2021/sb1122"
+
+[[actions]]
+action = "Referred to"
+body = "STATE GOVERNMENT"
+chamber = "senate"
+date = "2022-03-03"
+full_action = "Referred to STATE GOVERNMENT, March 3, 2022 [Senate]"
+pn = "1457"
+seq = 1
+
+[[actions]]
+action = "(Remarks see Senate Journal Page"
+chamber = "senate"
+date = "2022-03-30"
+full_action = "(Remarks see Senate Journal Page 199), March 30, 2022 [Senate]"
+pn = "1457"
+seq = 2
+
+[[actions]]
+action = "Reported as committed"
+body = "STATE GOVERNMENT"
+chamber = "senate"
+date = "2022-04-06"
+full_action = "Reported as committed, April 6, 2022 [Senate]"
+pn = "1457"
+seq = 3
+
+[[actions]]
+action = "First consideration"
+chamber = "senate"
+date = "2022-04-06"
+full_action = "First consideration, April 6, 2022 [Senate]"
+pn = "1457"
+seq = 4
+
+[[actions]]
+action = "Laid on the table (Pursuant to Senate Rule 9)"
+chamber = "senate"
+date = "2022-06-13"
+full_action = "Laid on the table (Pursuant to Senate Rule 9), June 13, 2022 [Senate]"
+pn = "1457"
+seq = 5
+
+[[printers_numbers]]
+pn = "1457"
+seq = 1
+
+[[sponsors]]
+member_id = "collett"
+palegis_name = "COLLETT"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "disanto"
+palegis_name = "DiSANTO"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "santarsiero"
+palegis_name = "SANTARSIERO"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "cappelletti"
+palegis_name = "CAPPELLETTI"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "flynn"
+palegis_name = "FLYNN"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "gebhard"
+palegis_name = "GEBHARD"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "fontana"
+palegis_name = "FONTANA"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "kane"
+palegis_name = "KANE"
+role = "co"
+seq = 7
+
+[[sponsors]]
+member_id = "williams_lindsey"
+palegis_name = "L. WILLIAMS"
+role = "co"
+seq = 8
+
+[[sponsors]]
+member_id = "browne"
+palegis_name = "BROWNE"
+role = "co"
+seq = 9
+
+[[sponsors]]
+member_id = "tomlinson_s6"
+palegis_name = "TOMLINSON"
+role = "co"
+seq = 10
+
+[[sponsors]]
+member_id = "comitta"
+palegis_name = "COMITTA"
+role = "co"
+seq = 11
+
+[[sponsors]]
+member_id = "costa"
+palegis_name = "COSTA"
+role = "co"
+seq = 12
+
+[[sponsors]]
+member_id = "mensch"
+palegis_name = "MENSCH"
+role = "co"
+seq = 13
+
+[[sponsors]]
+member_id = "street"
+palegis_name = "STREET"
+role = "co"
+seq = 14

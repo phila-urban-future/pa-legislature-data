@@ -1,0 +1,53 @@
+bill_id = "hb908"
+chamber = "house"
+outcome = "died"
+palegis_id = "20210HB0908"
+prime_sponsor = "shusterman"
+session_year = "2021"
+status = "Referred to LOCAL GOVERNMENT, March 15, 2021 [House]"
+title = 'An Act amending the act of January 19, 1967 (1968 P.L.992, No.442), entitled "An act authorizing the Commonwealth of Pennsylvania and the local government units thereof to preserve, acquire or hold land for open space uses," further providing for local taxing options.'
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2021/hb908"
+
+[[actions]]
+action = "Referred to"
+body = "LOCAL GOVERNMENT"
+chamber = "house"
+date = "2021-03-15"
+full_action = "Referred to LOCAL GOVERNMENT, March 15, 2021 [House]"
+pn = "0895"
+seq = 1
+
+[[printers_numbers]]
+pn = "0895"
+seq = 1
+
+[[sponsors]]
+member_id = "shusterman"
+palegis_name = "SHUSTERMAN"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "hill_evans"
+palegis_name = "HILL-EVANS"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "webster"
+palegis_name = "WEBSTER"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "nelson_napoleon"
+palegis_name = "N. NELSON"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "howard"
+palegis_name = "HOWARD"
+role = "co"
+seq = 4

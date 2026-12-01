@@ -1,0 +1,53 @@
+bill_id = "hr21"
+chamber = "house"
+outcome = "died"
+palegis_id = "20210HR0021"
+prime_sponsor = "warren"
+session_year = "2021"
+status = "Referred to FINANCE, Jan. 25, 2021 [House]"
+title = "A Resolution urging the Congress of the United States to pass legislation to amend the Internal Revenue Code of 1986 (Public Law 99-514, 26 U.S.C. &#167; 1 et seq.) to permit each individual with a flexible spending account to carryover the entirety of any remaining balance in the flexible spending account at the end of one year to the next year for the duration of the COVID-19 pandemic."
+type = "House Resolution"
+url = "https://www.palegis.us/legislation/bills/2021/hr21"
+
+[[actions]]
+action = "Referred to"
+body = "FINANCE"
+chamber = "house"
+date = "2021-01-25"
+full_action = "Referred to FINANCE, Jan. 25, 2021 [House]"
+pn = "0206"
+seq = 1
+
+[[printers_numbers]]
+pn = "0206"
+seq = 1
+
+[[sponsors]]
+member_id = "warren"
+palegis_name = "WARREN"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "sanchez"
+palegis_name = "SANCHEZ"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "hill_evans"
+palegis_name = "HILL-EVANS"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "longietti"
+palegis_name = "LONGIETTI"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "ciresi"
+palegis_name = "CIRESI"
+role = "co"
+seq = 4

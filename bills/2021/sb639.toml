@@ -1,0 +1,53 @@
+bill_id = "sb639"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20210SB0639"
+prime_sponsor = "collett"
+session_year = "2021"
+status = "Referred to STATE GOVERNMENT, May 11, 2021 [Senate]"
+title = "An Act amending the act of September 30, 1983 (P.L.160, No.39), known as the Public Official Compensation Law, further providing for members of the General Assembly."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2021/sb639"
+
+[[actions]]
+action = "Referred to"
+body = "STATE GOVERNMENT"
+chamber = "senate"
+date = "2021-05-11"
+full_action = "Referred to STATE GOVERNMENT, May 11, 2021 [Senate]"
+pn = "0737"
+seq = 1
+
+[[printers_numbers]]
+pn = "0737"
+seq = 1
+
+[[sponsors]]
+member_id = "collett"
+palegis_name = "COLLETT"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "kearney"
+palegis_name = "KEARNEY"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "williams_lindsey"
+palegis_name = "L. WILLIAMS"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "kane"
+palegis_name = "KANE"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "comitta"
+palegis_name = "COMITTA"
+role = "co"
+seq = 4

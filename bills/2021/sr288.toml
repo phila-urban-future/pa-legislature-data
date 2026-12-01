@@ -1,0 +1,111 @@
+bill_id = "sr288"
+chamber = "senate"
+outcome = "passed"
+palegis_id = "20210SR0288"
+prime_sponsor = "ward_judy"
+session_year = "2021"
+status = "Transmitted as directed, July 19, 2022 [Senate]"
+title = "A Resolution directing the Joint State Government Commission to conduct a study of long-term care facilities' impact relating to Medicaid funds in this Commonwealth."
+type = "Senate Resolution"
+url = "https://www.palegis.us/legislation/bills/2021/sr288"
+
+[[actions]]
+action = "Referred to"
+body = "AGING AND YOUTH"
+chamber = "senate"
+date = "2022-05-03"
+full_action = "Referred to AGING AND YOUTH, May 3, 2022 [Senate]"
+pn = "1629"
+seq = 1
+
+[[actions]]
+action = "Reported as committed"
+body = "AGING AND YOUTH"
+chamber = "senate"
+date = "2022-05-24"
+full_action = "Reported as committed, May 24, 2022 [Senate]"
+pn = "1629"
+seq = 2
+
+[[actions]]
+action = "Adopted"
+chamber = "senate"
+date = "2022-06-21"
+full_action = "Adopted, June 21, 2022 (50-0) [Senate]"
+pn = "1629"
+seq = 3
+tally = "50-0"
+
+[[actions]]
+action = "(Remarks see Senate Journal Page"
+chamber = "senate"
+date = "2022-06-21"
+full_action = "(Remarks see Senate Journal Page 604), June 21, 2022 [Senate]"
+pn = "1629"
+seq = 4
+
+[[actions]]
+action = "Transmitted as directed"
+chamber = "senate"
+date = "2022-07-19"
+full_action = "Transmitted as directed, July 19, 2022 [Senate]"
+pn = "1629"
+seq = 5
+
+[[printers_numbers]]
+pn = "1629"
+seq = 1
+
+[[sponsors]]
+member_id = "ward_judy"
+palegis_name = "J. WARD"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "bartolotta"
+palegis_name = "BARTOLOTTA"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "schwank"
+palegis_name = "SCHWANK"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "mensch"
+palegis_name = "MENSCH"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "gordner"
+palegis_name = "GORDNER"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "pittman"
+palegis_name = "PITTMAN"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "stefano"
+palegis_name = "STEFANO"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "mastriano"
+palegis_name = "MASTRIANO"
+role = "co"
+seq = 7
+
+[[sponsors]]
+member_id = "brooks"
+palegis_name = "BROOKS"
+role = "co"
+seq = 8

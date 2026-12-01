@@ -1,0 +1,220 @@
+act_number = 46
+bill_id = "hb1349"
+chamber = "house"
+outcome = "passed"
+palegis_id = "20210HB1349"
+prime_sponsor = "pickett"
+session_year = "2021"
+status = "Act No. 46 of 2021"
+title = "An Act amending the act of May 17, 1921 (P.L.789, No.285), known as The Insurance Department Act of 1921, in insurance producers, further providing for powers and duties of department, for application for insurance producer license, for license renewals and for prohibited acts."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2021/hb1349"
+
+[[actions]]
+action = "Referred to"
+body = "INSURANCE"
+chamber = "house"
+date = "2021-05-05"
+full_action = "Referred to INSURANCE, May 5, 2021 [House]"
+pn = "1443"
+seq = 1
+
+[[actions]]
+action = "Reported as committed"
+body = "INSURANCE"
+chamber = "house"
+date = "2021-06-09"
+full_action = "Reported as committed, June 9, 2021 [House]"
+pn = "1443"
+seq = 2
+
+[[actions]]
+action = "First consideration"
+chamber = "house"
+date = "2021-06-09"
+full_action = "First consideration, June 9, 2021 [House]"
+pn = "1443"
+seq = 3
+
+[[actions]]
+action = "Re-committed to"
+body = "RULES"
+chamber = "house"
+date = "2021-06-09"
+full_action = "Re-committed to RULES, June 9, 2021 [House]"
+pn = "1443"
+seq = 4
+
+[[actions]]
+action = "Re-reported as committed"
+body = "RULES"
+chamber = "house"
+date = "2021-06-15"
+full_action = "Re-reported as committed, June 15, 2021 [House]"
+pn = "1443"
+seq = 5
+
+[[actions]]
+action = "Second consideration"
+chamber = "house"
+date = "2021-06-15"
+full_action = "Second consideration, June 15, 2021 [House]"
+pn = "1443"
+seq = 6
+
+[[actions]]
+action = "Re-committed to"
+body = "APPROPRIATIONS"
+chamber = "house"
+date = "2021-06-15"
+full_action = "Re-committed to APPROPRIATIONS, June 15, 2021 [House]"
+pn = "1443"
+seq = 7
+
+[[actions]]
+action = "Re-reported as committed"
+body = "APPROPRIATIONS"
+chamber = "house"
+date = "2021-06-16"
+full_action = "Re-reported as committed, June 16, 2021 [House]"
+pn = "1443"
+seq = 8
+
+[[actions]]
+action = "Third consideration and final passage"
+chamber = "house"
+date = "2021-06-16"
+full_action = "Third consideration and final passage, June 16, 2021 (202-0) [House]"
+pn = "1443"
+seq = 9
+tally = "202-0"
+
+[[actions]]
+action = "In the Senate"
+chamber = "senate"
+full_action = "In the Senate [Senate]"
+pn = "1443"
+seq = 10
+
+[[actions]]
+action = "Referred to"
+body = "BANKING AND INSURANCE"
+chamber = "senate"
+date = "2021-06-17"
+full_action = "Referred to BANKING AND INSURANCE, June 17, 2021 [Senate]"
+pn = "1443"
+seq = 11
+
+[[actions]]
+action = "Reported as committed"
+body = "BANKING AND INSURANCE"
+chamber = "senate"
+date = "2021-06-23"
+full_action = "Reported as committed, June 23, 2021 [Senate]"
+pn = "1443"
+seq = 12
+
+[[actions]]
+action = "First consideration"
+chamber = "senate"
+date = "2021-06-23"
+full_action = "First consideration, June 23, 2021 [Senate]"
+pn = "1443"
+seq = 13
+
+[[actions]]
+action = "Second consideration"
+chamber = "senate"
+date = "2021-06-24"
+full_action = "Second consideration, June 24, 2021 [Senate]"
+pn = "1443"
+seq = 14
+
+[[actions]]
+action = "Re-referred to"
+body = "APPROPRIATIONS"
+chamber = "senate"
+date = "2021-06-24"
+full_action = "Re-referred to APPROPRIATIONS, June 24, 2021 [Senate]"
+pn = "1443"
+seq = 15
+
+[[actions]]
+action = "Re-reported as committed"
+body = "APPROPRIATIONS"
+chamber = "senate"
+date = "2021-06-24"
+full_action = "Re-reported as committed, June 24, 2021 [Senate]"
+pn = "1443"
+seq = 16
+
+[[actions]]
+action = "Third consideration and final passage"
+chamber = "senate"
+date = "2021-06-25"
+full_action = "Third consideration and final passage, June 25, 2021 (50-0) [Senate]"
+pn = "1443"
+seq = 17
+tally = "50-0"
+
+[[actions]]
+action = "Signed in House"
+chamber = "house"
+date = "2021-06-25"
+full_action = "Signed in House, June 25, 2021 [House]"
+pn = "1443"
+seq = 18
+
+[[actions]]
+action = "Signed in Senate"
+chamber = "senate"
+date = "2021-06-25"
+full_action = "Signed in Senate, June 25, 2021 [Senate]"
+pn = "1443"
+seq = 19
+
+[[actions]]
+action = "Presented to the Governor"
+chamber = "governor"
+date = "2021-06-28"
+full_action = "Presented to the Governor, June 28, 2021"
+pn = "1443"
+seq = 20
+
+[[actions]]
+action = "Approved by the Governor"
+chamber = "governor"
+date = "2021-06-30"
+full_action = "Approved by the Governor, June 30, 2021"
+pn = "1443"
+seq = 21
+
+[[actions]]
+action = "Act No."
+chamber = "governor"
+date = "2021-06-30"
+full_action = "Act No. 46 of 2021, June 30, 2021"
+pn = "1443"
+seq = 22
+
+[[printers_numbers]]
+pn = "1443"
+seq = 1
+
+[[sponsors]]
+member_id = "pickett"
+palegis_name = "PICKETT"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "deluca"
+palegis_name = "DeLUCA"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "quinn_h168"
+palegis_name = "QUINN"
+role = "co"
+seq = 2

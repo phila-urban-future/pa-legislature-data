@@ -1,0 +1,65 @@
+bill_id = "hb1814"
+chamber = "house"
+outcome = "died"
+palegis_id = "20210HB1814"
+prime_sponsor = "mackenzie"
+session_year = "2021"
+status = "Referred to EDUCATION, Aug. 31, 2021 [House]"
+title = "An Act amending the act of March 10, 1949 (P.L.30, No.14), known as the Public School Code of 1949, in terms and courses of study, providing for litterbug education."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2021/hb1814"
+
+[[actions]]
+action = "Referred to"
+body = "EDUCATION"
+chamber = "house"
+date = "2021-08-31"
+full_action = "Referred to EDUCATION, Aug. 31, 2021 [House]"
+pn = "2058"
+seq = 1
+
+[[printers_numbers]]
+pn = "2058"
+seq = 1
+
+[[sponsors]]
+member_id = "mackenzie"
+palegis_name = "M. MACKENZIE"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "delrosso"
+palegis_name = "LEWIS DELROSSO"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "mackenzie_h134"
+palegis_name = "R. MACKENZIE"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "rowe"
+palegis_name = "ROWE"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "ciresi"
+palegis_name = "CIRESI"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "hohenstein"
+palegis_name = "HOHENSTEIN"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "nelson_napoleon"
+palegis_name = "N. NELSON"
+role = "co"
+seq = 6

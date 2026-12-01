@@ -1,0 +1,53 @@
+bill_id = "sb963"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20210SB0963"
+prime_sponsor = "mastriano"
+session_year = "2021"
+status = "Referred to STATE GOVERNMENT, Dec. 14, 2021 [Senate]"
+title = "An Act limiting assignment of State-owned vehicles; prohibiting long-term vehicle leases for public officials and employees; and providing for duties of the Department of General Services."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2021/sb963"
+
+[[actions]]
+action = "Referred to"
+body = "STATE GOVERNMENT"
+chamber = "senate"
+date = "2021-12-14"
+full_action = "Referred to STATE GOVERNMENT, Dec. 14, 2021 [Senate]"
+pn = "1280"
+seq = 1
+
+[[printers_numbers]]
+pn = "1280"
+seq = 1
+
+[[sponsors]]
+member_id = "mastriano"
+palegis_name = "MASTRIANO"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "phillips_hill"
+palegis_name = "PHILLIPS-HILL"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "ward_judy"
+palegis_name = "J. WARD"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "dush"
+palegis_name = "DUSH"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "disanto"
+palegis_name = "DiSANTO"
+role = "co"
+seq = 4

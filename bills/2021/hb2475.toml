@@ -1,0 +1,35 @@
+bill_id = "hb2475"
+chamber = "house"
+outcome = "died"
+palegis_id = "20210HB2475"
+prime_sponsor = "cruz"
+session_year = "2021"
+status = "Referred to FINANCE, April 4, 2022 [House]"
+title = "An Act amending the act of November 26, 1997 (P.L.508, No.55), known as the Institutions of Purely Public Charity Act, further providing for definitions, for State-related universities and for criteria for institutions of purely public charity."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2021/hb2475"
+
+[[actions]]
+action = "Referred to"
+body = "FINANCE"
+chamber = "house"
+date = "2022-04-04"
+full_action = "Referred to FINANCE, April 4, 2022 [House]"
+pn = "2920"
+seq = 1
+
+[[printers_numbers]]
+pn = "2920"
+seq = 1
+
+[[sponsors]]
+member_id = "cruz"
+palegis_name = "CRUZ"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "keefer_h92"
+palegis_name = "KEEFER"
+role = "co"
+seq = 1

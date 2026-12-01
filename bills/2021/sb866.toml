@@ -1,0 +1,79 @@
+bill_id = "sb866"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20210SB0866"
+prime_sponsor = "pittman"
+session_year = "2021"
+status = "Referred to TRANSPORTATION, March 8, 2022 [House]"
+title = "An Act designating a bridge, identified as Bridge Key 19231, on that portion of State Route 1014 over the abandoned Conrail Railroad, Green Township, Indiana County, as the Carl E. Keith Memorial Bridge."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2021/sb866"
+
+[[actions]]
+action = "Referred to"
+body = "TRANSPORTATION"
+chamber = "senate"
+date = "2021-09-14"
+full_action = "Referred to TRANSPORTATION, Sept. 14, 2021 [Senate]"
+pn = "1066"
+seq = 1
+
+[[actions]]
+action = "Reported as committed"
+body = "TRANSPORTATION"
+chamber = "senate"
+date = "2022-01-26"
+full_action = "Reported as committed, Jan. 26, 2022 [Senate]"
+pn = "1066"
+seq = 2
+
+[[actions]]
+action = "First consideration"
+chamber = "senate"
+date = "2022-01-26"
+full_action = "First consideration, Jan. 26, 2022 [Senate]"
+pn = "1066"
+seq = 3
+
+[[actions]]
+action = "Second consideration"
+chamber = "senate"
+date = "2022-02-07"
+full_action = "Second consideration, Feb. 7, 2022 [Senate]"
+pn = "1066"
+seq = 4
+
+[[actions]]
+action = "Third consideration and final passage"
+chamber = "senate"
+date = "2022-02-08"
+full_action = "Third consideration and final passage, Feb. 8, 2022 (49-0) [Senate]"
+pn = "1066"
+seq = 5
+tally = "49-0"
+
+[[actions]]
+action = "In the House"
+chamber = "house"
+full_action = "In the House [House]"
+pn = "1066"
+seq = 6
+
+[[actions]]
+action = "Referred to"
+body = "TRANSPORTATION"
+chamber = "house"
+date = "2022-03-08"
+full_action = "Referred to TRANSPORTATION, March 8, 2022 [House]"
+pn = "1066"
+seq = 7
+
+[[printers_numbers]]
+pn = "1066"
+seq = 1
+
+[[sponsors]]
+member_id = "pittman"
+palegis_name = "PITTMAN"
+role = "prime"
+seq = 0

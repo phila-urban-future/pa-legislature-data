@@ -1,0 +1,59 @@
+bill_id = "hr40"
+chamber = "house"
+outcome = "died"
+palegis_id = "20210HR0040"
+prime_sponsor = "sturla"
+session_year = "2021"
+status = "Referred to RULES, May 17, 2021 [House]"
+title = "A Resolution amending House Rule 45, further providing for powers and duties of standing committees and subcommittees."
+type = "House Resolution"
+url = "https://www.palegis.us/legislation/bills/2021/hr40"
+
+[[actions]]
+action = "Referred to"
+body = "RULES"
+chamber = "house"
+date = "2021-05-17"
+full_action = "Referred to RULES, May 17, 2021 [House]"
+pn = "1558"
+seq = 1
+
+[[printers_numbers]]
+pn = "1558"
+seq = 1
+
+[[sponsors]]
+member_id = "sturla"
+palegis_name = "STURLA"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "sanchez"
+palegis_name = "SANCHEZ"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "howard"
+palegis_name = "HOWARD"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "webster"
+palegis_name = "WEBSTER"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "deasy"
+palegis_name = "DEASY"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "neilson"
+palegis_name = "NEILSON"
+role = "co"
+seq = 5

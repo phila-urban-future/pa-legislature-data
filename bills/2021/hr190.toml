@@ -1,0 +1,109 @@
+bill_id = "hr190"
+chamber = "house"
+outcome = "passed"
+palegis_id = "20210HR0190"
+prime_sponsor = "wheeland"
+session_year = "2021"
+status = "(Remarks see House Journal Page 464-465), May 24, 2022 [House]"
+title = "A Resolution urging the Congress of the United States and the United States Environmental Protection Agency to take action and end regulations relating to vehicle emissions testing."
+type = "House Resolution"
+url = "https://www.palegis.us/legislation/bills/2021/hr190"
+
+[[actions]]
+action = "Referred to"
+body = "TRANSPORTATION"
+chamber = "house"
+date = "2022-03-29"
+full_action = "Referred to TRANSPORTATION, March 29, 2022 [House]"
+pn = "2892"
+seq = 1
+
+[[actions]]
+action = "Reported as committed"
+body = "TRANSPORTATION"
+chamber = "house"
+date = "2022-04-26"
+full_action = "Reported as committed, April 26, 2022 [House]"
+pn = "2892"
+seq = 2
+
+[[actions]]
+action = "Adopted"
+chamber = "house"
+date = "2022-05-24"
+full_action = "Adopted, May 24, 2022 (121-82) [House]"
+pn = "2892"
+seq = 3
+tally = "121-82"
+
+[[actions]]
+action = "(Remarks see House Journal Page"
+chamber = "house"
+date = "2022-05-24"
+full_action = "(Remarks see House Journal Page 464-465), May 24, 2022 [House]"
+pn = "2892"
+seq = 4
+
+[[printers_numbers]]
+pn = "2892"
+seq = 1
+
+[[sponsors]]
+member_id = "wheeland"
+palegis_name = "WHEELAND"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "rothman_h87"
+palegis_name = "ROTHMAN"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "marshall"
+palegis_name = "MARSHALL"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "cook_h49"
+palegis_name = "COOK"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "gaydos"
+palegis_name = "GAYDOS"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "rowe"
+palegis_name = "ROWE"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "bernstine_h10"
+palegis_name = "BERNSTINE"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "hamm"
+palegis_name = "HAMM"
+role = "co"
+seq = 7
+
+[[sponsors]]
+member_id = "smith"
+palegis_name = "SMITH"
+role = "co"
+seq = 8
+
+[[sponsors]]
+member_id = "moul"
+palegis_name = "MOUL"
+role = "co"
+seq = 9

@@ -1,0 +1,47 @@
+bill_id = "sb626"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20210SB0626"
+prime_sponsor = "fontana"
+session_year = "2021"
+status = "Referred to FINANCE, May 11, 2021 [Senate]"
+title = "An Act amending the act of August 26, 1971 (P.L.351, No.91), known as the State Lottery Law, in State lottery, further providing for disposition of funds."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2021/sb626"
+
+[[actions]]
+action = "Referred to"
+body = "FINANCE"
+chamber = "senate"
+date = "2021-05-11"
+full_action = "Referred to FINANCE, May 11, 2021 [Senate]"
+pn = "0750"
+seq = 1
+
+[[printers_numbers]]
+pn = "0750"
+seq = 1
+
+[[sponsors]]
+member_id = "fontana"
+palegis_name = "FONTANA"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "collett"
+palegis_name = "COLLETT"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "costa"
+palegis_name = "COSTA"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "schwank"
+palegis_name = "SCHWANK"
+role = "co"
+seq = 3

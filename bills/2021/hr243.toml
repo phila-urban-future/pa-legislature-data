@@ -1,0 +1,63 @@
+bill_id = "hr243"
+chamber = "house"
+outcome = "died"
+palegis_id = "20210HR0243"
+prime_sponsor = "benninghoff"
+session_year = "2021"
+status = "(Remarks see House Journal Page ), Nov. 16, 2022 [House]"
+title = "A Resolution amending the Rules of the House of Representatives, further providing for members' and employees' expenses; and amending the Temporary Rules of the House of Representatives, further providing for applicability, for voting by designation on the floor of the House, for voting by designation in committee, for remote participation and for expiration."
+type = "House Resolution"
+url = "https://www.palegis.us/legislation/bills/2021/hr243"
+
+[[actions]]
+action = "Undefined Action"
+chamber = "house"
+date = "2022-11-16"
+full_action = "Originated in Committee on Rules, Nov. 16, 2022 [House]"
+pn = "3635"
+seq = 1
+
+[[actions]]
+action = "Undefined Action"
+chamber = "house"
+date = "2022-11-16"
+full_action = "Motion to Suspend Rules, Nov. 16, 2022 (162-31) [House]"
+pn = "3635"
+seq = 2
+tally = "162-31"
+
+[[actions]]
+action = "Undefined Action"
+chamber = "house"
+date = "2022-11-16"
+full_action = "Subpart A - Adopted, Nov. 16, 2022 (191-1) [House]"
+pn = "3635"
+seq = 3
+tally = "191-1"
+
+[[actions]]
+action = "Undefined Action"
+chamber = "house"
+date = "2022-11-16"
+full_action = "Subpart B - Adopted, Nov. 16, 2022 (109-83) [House]"
+pn = "3635"
+seq = 4
+tally = "109-83"
+
+[[actions]]
+action = "(Remarks see House Journal Page"
+chamber = "house"
+date = "2022-11-16"
+full_action = "(Remarks see House Journal Page ), Nov. 16, 2022 [House]"
+pn = "3635"
+seq = 5
+
+[[printers_numbers]]
+pn = "3635"
+seq = 1
+
+[[sponsors]]
+member_id = "benninghoff"
+palegis_name = "BENNINGHOFF"
+role = "prime"
+seq = 0

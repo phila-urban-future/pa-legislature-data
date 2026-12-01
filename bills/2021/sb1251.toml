@@ -1,0 +1,105 @@
+bill_id = "sb1251"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20210SB1251"
+prime_sponsor = "regan"
+session_year = "2021"
+status = "Re-referred to APPROPRIATIONS, July 6, 2022 [Senate]"
+title = "An Act amending Title 71 (State Government) of the Pennsylvania Consolidated Statutes, in benefits, providing for supplemental annuities for certain State Police officers commencing 2022."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2021/sb1251"
+
+[[actions]]
+action = "Referred to"
+body = "LAW AND JUSTICE"
+chamber = "senate"
+date = "2022-06-06"
+full_action = "Referred to LAW AND JUSTICE, June 6, 2022 [Senate]"
+pn = "1710"
+seq = 1
+
+[[actions]]
+action = "Reported as committed"
+body = "LAW AND JUSTICE"
+chamber = "senate"
+date = "2022-06-14"
+full_action = "Reported as committed, June 14, 2022 [Senate]"
+pn = "1710"
+seq = 2
+
+[[actions]]
+action = "First consideration"
+chamber = "senate"
+date = "2022-06-14"
+full_action = "First consideration, June 14, 2022 [Senate]"
+pn = "1710"
+seq = 3
+
+[[actions]]
+action = "Second consideration"
+chamber = "senate"
+date = "2022-07-06"
+full_action = "Second consideration, July 6, 2022 [Senate]"
+pn = "1710"
+seq = 4
+
+[[actions]]
+action = "Re-referred to"
+body = "APPROPRIATIONS"
+chamber = "senate"
+date = "2022-07-06"
+full_action = "Re-referred to APPROPRIATIONS, July 6, 2022 [Senate]"
+pn = "1710"
+seq = 5
+
+[[printers_numbers]]
+pn = "1710"
+seq = 1
+
+[[sponsors]]
+member_id = "regan"
+palegis_name = "REGAN"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "robinson"
+palegis_name = "ROBINSON"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "martin"
+palegis_name = "MARTIN"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "bartolotta"
+palegis_name = "BARTOLOTTA"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "stefano"
+palegis_name = "STEFANO"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "scavello"
+palegis_name = "SCAVELLO"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "brewster"
+palegis_name = "BREWSTER"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "flynn"
+palegis_name = "FLYNN"
+role = "co"
+seq = 7

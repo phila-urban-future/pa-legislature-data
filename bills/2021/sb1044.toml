@@ -1,0 +1,35 @@
+bill_id = "sb1044"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20210SB1044"
+prime_sponsor = "dush"
+session_year = "2021"
+status = "Referred to VETERANS AFFAIRS AND EMERGENCY PREPAREDNESS, Feb. 7, 2022 [Senate]"
+title = "An Act amending Title 35 (Health and Safety) of the Pennsylvania Consolidated Statutes, in emergency management services, providing for emergency response payment."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2021/sb1044"
+
+[[actions]]
+action = "Referred to"
+body = "VETERANS AFFAIRS AND EMERGENCY PREPAREDNESS"
+chamber = "senate"
+date = "2022-02-07"
+full_action = "Referred to VETERANS AFFAIRS AND EMERGENCY PREPAREDNESS, Feb. 7, 2022 [Senate]"
+pn = "1382"
+seq = 1
+
+[[printers_numbers]]
+pn = "1382"
+seq = 1
+
+[[sponsors]]
+member_id = "dush"
+palegis_name = "DUSH"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "mastriano"
+palegis_name = "MASTRIANO"
+role = "co"
+seq = 1

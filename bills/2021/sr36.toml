@@ -1,0 +1,86 @@
+bill_id = "sr36"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20210SR0036"
+prime_sponsor = "martin"
+session_year = "2021"
+status = "Laid on the table (Pursuant to Senate Rule 9), June 21, 2021 [Senate]"
+title = "A Resolution petitioning the Congress of the United States to extend daylight saving time throughout the year across the country."
+type = "Senate Resolution"
+url = "https://www.palegis.us/legislation/bills/2021/sr36"
+
+[[actions]]
+action = "Referred to"
+body = "STATE GOVERNMENT"
+chamber = "senate"
+date = "2021-03-10"
+full_action = "Referred to STATE GOVERNMENT, March 10, 2021 [Senate]"
+pn = "0378"
+seq = 1
+
+[[actions]]
+action = "Reported as committed"
+body = "STATE GOVERNMENT"
+chamber = "senate"
+date = "2021-03-23"
+full_action = "Reported as committed, March 23, 2021 [Senate]"
+pn = "0378"
+seq = 2
+
+[[actions]]
+action = "Laid on the table"
+chamber = "senate"
+date = "2021-05-24"
+full_action = "Laid on the table, May 24, 2021 [Senate]"
+pn = "0378"
+seq = 3
+
+[[actions]]
+action = "Removed from table"
+chamber = "senate"
+date = "2021-05-24"
+full_action = "Removed from table, May 24, 2021 [Senate]"
+pn = "0378"
+seq = 4
+
+[[actions]]
+action = "Laid on the table (Pursuant to Senate Rule 9)"
+chamber = "senate"
+date = "2021-06-21"
+full_action = "Laid on the table (Pursuant to Senate Rule 9), June 21, 2021 [Senate]"
+pn = "0378"
+seq = 5
+
+[[printers_numbers]]
+pn = "0378"
+seq = 1
+
+[[sponsors]]
+member_id = "martin"
+palegis_name = "MARTIN"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "scavello"
+palegis_name = "SCAVELLO"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "pittman"
+palegis_name = "PITTMAN"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "mastriano"
+palegis_name = "MASTRIANO"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "boscola"
+palegis_name = "BOSCOLA"
+role = "co"
+seq = 4

@@ -1,0 +1,59 @@
+bill_id = "sb921"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20210SB0921"
+prime_sponsor = "disanto"
+session_year = "2021"
+status = "Referred to BANKING AND INSURANCE, Nov. 9, 2021 [Senate]"
+title = "An Act amending Title 68 (Real and Personal Property) of the Pennsylvania Consolidated Statutes, in real estate foreclosure, further providing for definitions, for effect of certification of vacancy and abandonment, for post-sheriff's sale possessory action, effect of certification of vacancy and abandonment in action for possession and disposition of abandoned personal property for applicability, and providing for private selling officer sales and for conduct of online sheriff sales."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2021/sb921"
+
+[[actions]]
+action = "Referred to"
+body = "BANKING AND INSURANCE"
+chamber = "senate"
+date = "2021-11-09"
+full_action = "Referred to BANKING AND INSURANCE, Nov. 9, 2021 [Senate]"
+pn = "1223"
+seq = 1
+
+[[printers_numbers]]
+pn = "1223"
+seq = 1
+
+[[sponsors]]
+member_id = "disanto"
+palegis_name = "DiSANTO"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "fontana"
+palegis_name = "FONTANA"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "scavello"
+palegis_name = "SCAVELLO"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "stefano"
+palegis_name = "STEFANO"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "vogel"
+palegis_name = "VOGEL"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "brewster"
+palegis_name = "BREWSTER"
+role = "co"
+seq = 5

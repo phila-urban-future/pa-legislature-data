@@ -1,0 +1,60 @@
+bill_id = "sr387"
+chamber = "senate"
+outcome = "passed"
+palegis_id = "20210SR0387"
+prime_sponsor = "pittman"
+session_year = "2021"
+status = "(Remarks see Senate Journal Page ....), Nov. 29, 2022 [Senate]"
+title = "A Resolution directing the House of Representatives to Exhibit the Articles of Impeachment."
+type = "Senate Resolution"
+url = "https://www.palegis.us/legislation/bills/2021/sr387"
+
+[[actions]]
+action = "Introduced"
+chamber = "senate"
+date = "2022-11-29"
+full_action = "Introduced, Nov. 29, 2022 [Senate]"
+pn = "2021"
+seq = 1
+
+[[actions]]
+action = "Undefined Action"
+chamber = "senate"
+date = "2022-11-29"
+full_action = "Considered, not withstanding Senate Rule 29, Nov. 29, 2022 (29-21) [Senate]"
+pn = "2021"
+seq = 2
+tally = "29-21"
+
+[[actions]]
+action = "Adopted"
+chamber = "senate"
+date = "2022-11-29"
+full_action = "Adopted, Nov. 29, 2022 (30-20) [Senate]"
+pn = "2021"
+seq = 3
+tally = "30-20"
+
+[[actions]]
+action = "(Remarks see Senate Journal Page"
+chamber = "senate"
+date = "2022-11-29"
+full_action = "(Remarks see Senate Journal Page ....), Nov. 29, 2022 [Senate]"
+pn = "2021"
+seq = 4
+
+[[printers_numbers]]
+pn = "2021"
+seq = 1
+
+[[sponsors]]
+member_id = "pittman"
+palegis_name = "PITTMAN"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "baker"
+palegis_name = "BAKER"
+role = "co"
+seq = 1

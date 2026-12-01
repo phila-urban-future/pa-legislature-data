@@ -1,0 +1,105 @@
+bill_id = "hr111"
+chamber = "house"
+outcome = "died"
+palegis_id = "20210HR0111"
+prime_sponsor = "stephens"
+session_year = "2021"
+status = "(Remarks see House Journal Page 1599-1600,1604-1605), Nov. 17, 2021 [House]"
+title = "A Resolution directing the Commission on Sentencing to conduct a thorough and comprehensive study on the investigation, prosecution and sentencing of violations of Pennsylvania Uniform Firearms Act of 1995 in this Commonwealth."
+type = "House Resolution"
+url = "https://www.palegis.us/legislation/bills/2021/hr111"
+
+[[actions]]
+action = "Referred to"
+body = "JUDICIARY"
+chamber = "house"
+date = "2021-06-08"
+full_action = "Referred to JUDICIARY, June 8, 2021 [House]"
+pn = "1711"
+seq = 1
+
+[[actions]]
+action = "Reported as committed"
+body = "JUDICIARY"
+chamber = "house"
+date = "2021-06-15"
+full_action = "Reported as committed, June 15, 2021 [House]"
+pn = "1711"
+seq = 2
+
+[[actions]]
+action = "Laid on the table"
+chamber = "house"
+date = "2021-10-05"
+full_action = "Laid on the table, Oct. 5, 2021 [House]"
+pn = "1711"
+seq = 3
+
+[[actions]]
+action = "Removed from table"
+chamber = "house"
+date = "2021-10-05"
+full_action = "Removed from table, Oct. 5, 2021 [House]"
+pn = "1711"
+seq = 4
+
+[[actions]]
+action = "Amended and Adopted"
+chamber = "house"
+date = "2021-11-17"
+full_action = "Amended and Adopted, Nov. 17, 2021 (133-67) [House]"
+pn = "2433"
+seq = 5
+tally = "133-67"
+
+[[actions]]
+action = "(Remarks see House Journal Page"
+chamber = "house"
+date = "2021-11-17"
+full_action = "(Remarks see House Journal Page 1599-1600,1604-1605), Nov. 17, 2021 [House]"
+pn = "2433"
+seq = 6
+
+[[printers_numbers]]
+pn = "2433"
+seq = 1
+
+[[printers_numbers]]
+pn = "1711"
+seq = 2
+
+[[sponsors]]
+member_id = "stephens"
+palegis_name = "STEPHENS"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "deasy"
+palegis_name = "DEASY"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "neilson"
+palegis_name = "NEILSON"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "white"
+palegis_name = "WHITE"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "williams_craig"
+palegis_name = "C. WILLIAMS"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "thomas_h178"
+palegis_name = "THOMAS"
+role = "co"
+seq = 5

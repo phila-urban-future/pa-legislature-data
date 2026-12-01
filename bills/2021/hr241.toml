@@ -1,0 +1,53 @@
+bill_id = "hr241"
+chamber = "house"
+outcome = "died"
+palegis_id = "20210HR0241"
+prime_sponsor = "solomon"
+session_year = "2021"
+status = "Referred to STATE GOVERNMENT, Nov. 2, 2022 [House]"
+title = "A Resolution establishing, authorizing and empowering the Select Committee on the 2020 Election to investigate, review and make findings and recommendations concerning elected officials in this Commonwealth who attempted to influence the results of the 2020 General Election."
+type = "House Resolution"
+url = "https://www.palegis.us/legislation/bills/2021/hr241"
+
+[[actions]]
+action = "Referred to"
+body = "STATE GOVERNMENT"
+chamber = "house"
+date = "2022-11-02"
+full_action = "Referred to STATE GOVERNMENT, Nov. 2, 2022 [House]"
+pn = "3625"
+seq = 1
+
+[[printers_numbers]]
+pn = "3625"
+seq = 1
+
+[[sponsors]]
+member_id = "solomon"
+palegis_name = "SOLOMON"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "isaacson"
+palegis_name = "ISAACSON"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "madden"
+palegis_name = "MADDEN"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "kenyatta"
+palegis_name = "KENYATTA"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "sanchez"
+palegis_name = "SANCHEZ"
+role = "co"
+seq = 4

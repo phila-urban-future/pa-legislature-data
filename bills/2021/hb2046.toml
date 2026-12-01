@@ -1,0 +1,139 @@
+bill_id = "hb2046"
+chamber = "house"
+outcome = "died"
+palegis_id = "20210HB2046"
+prime_sponsor = "klunk"
+session_year = "2021"
+status = "Referred to JUDICIARY, Nov. 19, 2021 [Senate]"
+title = "An Act amending Title 42 (Judiciary and Judicial Procedure) of the Pennsylvania Consolidated Statutes, in bonds and recognizances, further providing for definitions."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2021/hb2046"
+
+[[actions]]
+action = "Referred to"
+body = "JUDICIARY"
+chamber = "house"
+date = "2021-11-03"
+full_action = "Referred to JUDICIARY, Nov. 3, 2021 [House]"
+pn = "2355"
+seq = 1
+
+[[actions]]
+action = "Reported as committed"
+body = "JUDICIARY"
+chamber = "house"
+date = "2021-11-09"
+full_action = "Reported as committed, Nov. 9, 2021 [House]"
+pn = "2355"
+seq = 2
+
+[[actions]]
+action = "First consideration"
+chamber = "house"
+date = "2021-11-09"
+full_action = "First consideration, Nov. 9, 2021 [House]"
+pn = "2355"
+seq = 3
+
+[[actions]]
+action = "Laid on the table"
+chamber = "house"
+date = "2021-11-09"
+full_action = "Laid on the table, Nov. 9, 2021 [House]"
+pn = "2355"
+seq = 4
+
+[[actions]]
+action = "Removed from table"
+chamber = "house"
+date = "2021-11-10"
+full_action = "Removed from table, Nov. 10, 2021 [House]"
+pn = "2355"
+seq = 5
+
+[[actions]]
+action = "Second consideration, with amendments"
+chamber = "house"
+date = "2021-11-15"
+full_action = "Second consideration, with amendments, Nov. 15, 2021 [House]"
+pn = "2413"
+seq = 6
+
+[[actions]]
+action = "Re-committed to"
+body = "APPROPRIATIONS"
+chamber = "house"
+date = "2021-11-15"
+full_action = "Re-committed to APPROPRIATIONS, Nov. 15, 2021 [House]"
+pn = "2413"
+seq = 7
+
+[[actions]]
+action = "(Remarks see House Journal Page"
+chamber = "house"
+date = "2021-11-15"
+full_action = "(Remarks see House Journal Page 1484-1485), Nov. 15, 2021 [House]"
+pn = "2413"
+seq = 8
+
+[[actions]]
+action = "Re-reported as committed"
+body = "APPROPRIATIONS"
+chamber = "house"
+date = "2021-11-16"
+full_action = "Re-reported as committed, Nov. 16, 2021 [House]"
+pn = "2413"
+seq = 9
+
+[[actions]]
+action = "Third consideration and final passage"
+chamber = "house"
+date = "2021-11-16"
+full_action = "Third consideration and final passage, Nov. 16, 2021 (111-88) [House]"
+pn = "2413"
+seq = 10
+tally = "111-88"
+
+[[actions]]
+action = "(Remarks see House Journal Page"
+chamber = "house"
+date = "2021-11-16"
+full_action = "(Remarks see House Journal Page 1528-1533), Nov. 16, 2021 [House]"
+pn = "2413"
+seq = 11
+
+[[actions]]
+action = "In the Senate"
+chamber = "senate"
+full_action = "In the Senate [Senate]"
+pn = "2413"
+seq = 12
+
+[[actions]]
+action = "Referred to"
+body = "JUDICIARY"
+chamber = "senate"
+date = "2021-11-19"
+full_action = "Referred to JUDICIARY, Nov. 19, 2021 [Senate]"
+pn = "2413"
+seq = 13
+
+[[printers_numbers]]
+pn = "2413"
+seq = 1
+
+[[printers_numbers]]
+pn = "2355"
+seq = 2
+
+[[sponsors]]
+member_id = "klunk"
+palegis_name = "KLUNK"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "ecker"
+palegis_name = "ECKER"
+role = "co"
+seq = 1

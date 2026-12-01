@@ -1,0 +1,37 @@
+bill_id = "sr3"
+chamber = "senate"
+outcome = "passed"
+palegis_id = "20210SR0003"
+prime_sponsor = "ward_kim"
+session_year = "2021"
+status = "(Remarks see Senate Journal Page 28-43), Jan. 5, 2021 [Senate]"
+title = "A Resolution adopting the Rules of the Senate for the 205th and 206th Regular Session."
+type = "Senate Resolution"
+url = "https://www.palegis.us/legislation/bills/2021/sr3"
+
+[[actions]]
+action = "Introduced and adopted"
+chamber = "senate"
+date = "2021-01-05"
+full_action = "Introduced and adopted, Jan. 5, 2021 (31-18) [Senate]"
+pn = "0003"
+seq = 1
+tally = "31-18"
+
+[[actions]]
+action = "(Remarks see Senate Journal Page"
+chamber = "senate"
+date = "2021-01-05"
+full_action = "(Remarks see Senate Journal Page 28-43), Jan. 5, 2021 [Senate]"
+pn = "0003"
+seq = 2
+
+[[printers_numbers]]
+pn = "0003"
+seq = 1
+
+[[sponsors]]
+member_id = "ward_kim"
+palegis_name = "K. WARD"
+role = "prime"
+seq = 0

@@ -1,0 +1,53 @@
+bill_id = "sb1238"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20210SB1238"
+prime_sponsor = "laughlin"
+session_year = "2021"
+status = "Referred to LAW AND JUSTICE, May 23, 2022 [Senate]"
+title = "An Act amending the act of April 17, 2016 (P.L.84, No.16), known as the Medical Marijuana Act, in preliminary provisions, further providing for definitions; and, in program, further providing for lawful use of medical marijuana and for unlawful use of medical marijuana."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2021/sb1238"
+
+[[actions]]
+action = "Referred to"
+body = "LAW AND JUSTICE"
+chamber = "senate"
+date = "2022-05-23"
+full_action = "Referred to LAW AND JUSTICE, May 23, 2022 [Senate]"
+pn = "1662"
+seq = 1
+
+[[printers_numbers]]
+pn = "1662"
+seq = 1
+
+[[sponsors]]
+member_id = "laughlin"
+palegis_name = "LAUGHLIN"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "street"
+palegis_name = "STREET"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "kane"
+palegis_name = "KANE"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "cappelletti"
+palegis_name = "CAPPELLETTI"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "muth"
+palegis_name = "MUTH"
+role = "co"
+seq = 4

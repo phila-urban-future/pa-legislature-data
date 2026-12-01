@@ -1,0 +1,65 @@
+bill_id = "hb2759"
+chamber = "house"
+outcome = "died"
+palegis_id = "20210HB2759"
+prime_sponsor = "cruz"
+session_year = "2021"
+status = "Referred to JUDICIARY, Aug. 9, 2022 [House]"
+title = "An Act amending Title 18 (Crimes and Offenses) of the Pennsylvania Consolidated Statutes, in firearms and other dangerous articles, further providing for Pennsylvania State Police."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2021/hb2759"
+
+[[actions]]
+action = "Referred to"
+body = "JUDICIARY"
+chamber = "house"
+date = "2022-08-09"
+full_action = "Referred to JUDICIARY, Aug. 9, 2022 [House]"
+pn = "3401"
+seq = 1
+
+[[printers_numbers]]
+pn = "3401"
+seq = 1
+
+[[sponsors]]
+member_id = "cruz"
+palegis_name = "CRUZ"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "guenst"
+palegis_name = "GUENST"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "hohenstein"
+palegis_name = "HOHENSTEIN"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "madden"
+palegis_name = "MADDEN"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "kinsey"
+palegis_name = "KINSEY"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "sanchez"
+palegis_name = "SANCHEZ"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "parker"
+palegis_name = "PARKER"
+role = "co"
+seq = 6

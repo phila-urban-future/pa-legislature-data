@@ -1,0 +1,144 @@
+bill_id = "sb318"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20210SB0318"
+prime_sponsor = "scavello"
+session_year = "2021"
+status = "Laid on the table, Feb. 7, 2022 [House]"
+title = "An Act amending Title 34 (Game) of the Pennsylvania Consolidated Statutes, in hunting and furtaking, further providing for hunting on Sunday prohibited."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2021/sb318"
+
+[[actions]]
+action = "Referred to"
+body = "GAME AND FISHERIES"
+chamber = "senate"
+date = "2021-03-10"
+full_action = "Referred to GAME AND FISHERIES, March 10, 2021 [Senate]"
+pn = "0326"
+seq = 1
+
+[[actions]]
+action = "Reported as committed"
+body = "GAME AND FISHERIES"
+chamber = "senate"
+date = "2021-06-16"
+full_action = "Reported as committed, June 16, 2021 [Senate]"
+pn = "0326"
+seq = 2
+
+[[actions]]
+action = "First consideration"
+chamber = "senate"
+date = "2021-06-16"
+full_action = "First consideration, June 16, 2021 [Senate]"
+pn = "0326"
+seq = 3
+
+[[actions]]
+action = "Second consideration"
+chamber = "senate"
+date = "2021-06-23"
+full_action = "Second consideration, June 23, 2021 [Senate]"
+pn = "0326"
+seq = 4
+
+[[actions]]
+action = "Third consideration and final passage"
+chamber = "senate"
+date = "2021-09-21"
+full_action = "Third consideration and final passage, Sept. 21, 2021 (47-2) [Senate]"
+pn = "0326"
+seq = 5
+tally = "47-2"
+
+[[actions]]
+action = "In the House"
+chamber = "house"
+full_action = "In the House [House]"
+pn = "0326"
+seq = 6
+
+[[actions]]
+action = "Referred to"
+body = "GAME AND FISHERIES"
+chamber = "house"
+date = "2021-09-22"
+full_action = "Referred to GAME AND FISHERIES, Sept. 22, 2021 [House]"
+pn = "0326"
+seq = 7
+
+[[actions]]
+action = "Reported as committed"
+body = "GAME AND FISHERIES"
+chamber = "house"
+date = "2021-11-09"
+full_action = "Reported as committed, Nov. 9, 2021 [House]"
+pn = "0326"
+seq = 8
+
+[[actions]]
+action = "First consideration"
+chamber = "house"
+date = "2021-11-09"
+full_action = "First consideration, Nov. 9, 2021 [House]"
+pn = "0326"
+seq = 9
+
+[[actions]]
+action = "Laid on the table"
+chamber = "house"
+date = "2021-11-09"
+full_action = "Laid on the table, Nov. 9, 2021 [House]"
+pn = "0326"
+seq = 10
+
+[[actions]]
+action = "Removed from table"
+chamber = "house"
+date = "2022-02-07"
+full_action = "Removed from table, Feb. 7, 2022 [House]"
+pn = "0326"
+seq = 11
+
+[[actions]]
+action = "Laid on the table"
+chamber = "house"
+date = "2022-02-07"
+full_action = "Laid on the table, Feb. 7, 2022 [House]"
+pn = "0326"
+seq = 12
+
+[[printers_numbers]]
+pn = "0326"
+seq = 1
+
+[[sponsors]]
+member_id = "scavello"
+palegis_name = "SCAVELLO"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "mensch"
+palegis_name = "MENSCH"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "pittman"
+palegis_name = "PITTMAN"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "stefano"
+palegis_name = "STEFANO"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "bartolotta"
+palegis_name = "BARTOLOTTA"
+role = "co"
+seq = 4

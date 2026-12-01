@@ -1,0 +1,71 @@
+bill_id = "hb1869"
+chamber = "house"
+outcome = "died"
+palegis_id = "20210HB1869"
+prime_sponsor = "brown_h190"
+session_year = "2021"
+status = "Referred to TRANSPORTATION, Sept. 15, 2021 [House]"
+title = "An Act amending Title 75 (Vehicles) of the Pennsylvania Consolidated Statutes, in financial responsibility, further providing for required financial responsibility."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2021/hb1869"
+
+[[actions]]
+action = "Referred to"
+body = "TRANSPORTATION"
+chamber = "house"
+date = "2021-09-15"
+full_action = "Referred to TRANSPORTATION, Sept. 15, 2021 [House]"
+pn = "2114"
+seq = 1
+
+[[printers_numbers]]
+pn = "2114"
+seq = 1
+
+[[sponsors]]
+member_id = "brown_h190"
+palegis_name = "A. BROWN"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "kinsey"
+palegis_name = "KINSEY"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "nelson_napoleon"
+palegis_name = "N. NELSON"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "hill_evans"
+palegis_name = "HILL-EVANS"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "neilson"
+palegis_name = "NEILSON"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "delloso"
+palegis_name = "DELLOSO"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "rowe"
+palegis_name = "ROWE"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "pisciottano_h38"
+palegis_name = "PISCIOTTANO"
+role = "co"
+seq = 7

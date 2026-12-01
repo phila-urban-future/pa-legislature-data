@@ -1,0 +1,65 @@
+bill_id = "hr220"
+chamber = "house"
+outcome = "died"
+palegis_id = "20210HR0220"
+prime_sponsor = "sappey"
+session_year = "2021"
+status = "Referred to AGRICULTURE AND RURAL AFFAIRS, July 8, 2022 [House]"
+title = "A Concurrent Resolution honoring the life and accomplishments of Humphry Marshall on October 10, 2022, on the 300th anniversary of his birth in this Commonwealth."
+type = "House Resolution"
+url = "https://www.palegis.us/legislation/bills/2021/hr220"
+
+[[actions]]
+action = "Referred to"
+body = "AGRICULTURE AND RURAL AFFAIRS"
+chamber = "house"
+date = "2022-07-08"
+full_action = "Referred to AGRICULTURE AND RURAL AFFAIRS, July 8, 2022 [House]"
+pn = "3377"
+seq = 1
+
+[[printers_numbers]]
+pn = "3377"
+seq = 1
+
+[[sponsors]]
+member_id = "sappey"
+palegis_name = "SAPPEY"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "hohenstein"
+palegis_name = "HOHENSTEIN"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "millard"
+palegis_name = "MILLARD"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "sanchez"
+palegis_name = "SANCHEZ"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "kinsey"
+palegis_name = "KINSEY"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "daley"
+palegis_name = "DALEY"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "williams_dan"
+palegis_name = "D. WILLIAMS"
+role = "co"
+seq = 6

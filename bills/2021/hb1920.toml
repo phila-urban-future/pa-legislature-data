@@ -1,0 +1,59 @@
+bill_id = "hb1920"
+chamber = "house"
+outcome = "died"
+palegis_id = "20210HB1920"
+prime_sponsor = "gainey"
+session_year = "2021"
+status = "Referred to FINANCE, Sept. 28, 2021 [House]"
+title = "An Act amending the act of July 11, 1990 (P.L.465, No.113), known as the Tax Increment Financing Act, further providing for definitions, for creation of tax increment districts and approval of project plans and for financing of project costs."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2021/hb1920"
+
+[[actions]]
+action = "Referred to"
+body = "FINANCE"
+chamber = "house"
+date = "2021-09-28"
+full_action = "Referred to FINANCE, Sept. 28, 2021 [House]"
+pn = "2182"
+seq = 1
+
+[[printers_numbers]]
+pn = "2182"
+seq = 1
+
+[[sponsors]]
+member_id = "gainey"
+palegis_name = "GAINEY"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "davis_h35"
+palegis_name = "A. DAVIS"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "freeman"
+palegis_name = "FREEMAN"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "sanchez"
+palegis_name = "SANCHEZ"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "ciresi"
+palegis_name = "CIRESI"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "innamorato"
+palegis_name = "INNAMORATO"
+role = "co"
+seq = 5

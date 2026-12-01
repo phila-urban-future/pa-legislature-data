@@ -1,0 +1,71 @@
+bill_id = "hb1542"
+chamber = "house"
+outcome = "died"
+palegis_id = "20210HB1542"
+prime_sponsor = "zimmerman"
+session_year = "2021"
+status = "Referred to LOCAL GOVERNMENT, June 3, 2021 [House]"
+title = "An Act amending Title 8 (Boroughs and Incorporated Towns) of the Pennsylvania Consolidated Statutes, in powers and duties of elected officials, further providing for powers of council and providing for waiver."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2021/hb1542"
+
+[[actions]]
+action = "Referred to"
+body = "LOCAL GOVERNMENT"
+chamber = "house"
+date = "2021-06-03"
+full_action = "Referred to LOCAL GOVERNMENT, June 3, 2021 [House]"
+pn = "1673"
+seq = 1
+
+[[printers_numbers]]
+pn = "1673"
+seq = 1
+
+[[sponsors]]
+member_id = "zimmerman"
+palegis_name = "ZIMMERMAN"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "davis"
+palegis_name = "T. DAVIS"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "greiner"
+palegis_name = "GREINER"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "rozzi"
+palegis_name = "ROZZI"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "hill_evans"
+palegis_name = "HILL-EVANS"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "maloney"
+palegis_name = "MALONEY"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "jones_mike"
+palegis_name = "JONES"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "millard"
+palegis_name = "MILLARD"
+role = "co"
+seq = 7

@@ -1,0 +1,88 @@
+bill_id = "hb70"
+chamber = "house"
+outcome = "died"
+palegis_id = "20210HB0070"
+prime_sponsor = "warren"
+session_year = "2021"
+status = "Laid on the table, April 6, 2021 [House]"
+title = "An Act establishing the Flood Insurance Premium Assistance Task Force."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2021/hb70"
+
+[[actions]]
+action = "Referred to"
+body = "INSURANCE"
+chamber = "house"
+date = "2021-01-11"
+full_action = "Referred to INSURANCE, Jan. 11, 2021 [House]"
+pn = "0046"
+seq = 1
+
+[[actions]]
+action = "Reported as committed"
+body = "INSURANCE"
+chamber = "house"
+date = "2021-01-26"
+full_action = "Reported as committed, Jan. 26, 2021 [House]"
+pn = "0046"
+seq = 2
+
+[[actions]]
+action = "First consideration"
+chamber = "house"
+date = "2021-01-26"
+full_action = "First consideration, Jan. 26, 2021 [House]"
+pn = "0046"
+seq = 3
+
+[[actions]]
+action = "Laid on the table"
+chamber = "house"
+date = "2021-01-26"
+full_action = "Laid on the table, Jan. 26, 2021 [House]"
+pn = "0046"
+seq = 4
+
+[[actions]]
+action = "Removed from table"
+chamber = "house"
+date = "2021-04-06"
+full_action = "Removed from table, April 6, 2021 [House]"
+pn = "0046"
+seq = 5
+
+[[actions]]
+action = "Laid on the table"
+chamber = "house"
+date = "2021-04-06"
+full_action = "Laid on the table, April 6, 2021 [House]"
+pn = "0046"
+seq = 6
+
+[[printers_numbers]]
+pn = "0046"
+seq = 1
+
+[[sponsors]]
+member_id = "warren"
+palegis_name = "WARREN"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "longietti"
+palegis_name = "LONGIETTI"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "davis"
+palegis_name = "T. DAVIS"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "ciresi"
+palegis_name = "CIRESI"
+role = "co"
+seq = 3

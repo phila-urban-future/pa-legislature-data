@@ -1,0 +1,113 @@
+bill_id = "hr165"
+chamber = "house"
+outcome = "passed"
+palegis_id = "20210HR0165"
+prime_sponsor = "grove"
+session_year = "2021"
+status = "Signed in Senate, Jan. 24, 2022 [Senate]"
+title = "A Concurrent Resolution adopting a population data set without adjusting any group quarters population for use in congressional redistricting legislation."
+type = "House Resolution"
+url = "https://www.palegis.us/legislation/bills/2021/hr165"
+
+[[actions]]
+action = "Referred to"
+body = "STATE GOVERNMENT"
+chamber = "house"
+date = "2021-12-08"
+full_action = "Referred to STATE GOVERNMENT, Dec. 8, 2021 [House]"
+pn = "2494"
+seq = 1
+
+[[actions]]
+action = "Reported as committed"
+body = "STATE GOVERNMENT"
+chamber = "house"
+date = "2021-12-13"
+full_action = "Reported as committed, Dec. 13, 2021 [House]"
+pn = "2494"
+seq = 2
+
+[[actions]]
+action = "Adopted"
+chamber = "house"
+date = "2022-01-24"
+full_action = "Adopted, Jan. 24, 2022 (111-89) [House]"
+pn = "2494"
+seq = 3
+tally = "111-89"
+
+[[actions]]
+action = "(Remarks see House Journal Page"
+chamber = "house"
+date = "2022-01-24"
+full_action = "(Remarks see House Journal Page 58-59), Jan. 24, 2022 [House]"
+pn = "2494"
+seq = 4
+
+[[actions]]
+action = "In the Senate"
+chamber = "senate"
+full_action = "In the Senate [Senate]"
+pn = "2494"
+seq = 5
+
+[[actions]]
+action = "Referred to"
+body = "STATE GOVERNMENT"
+chamber = "senate"
+date = "2022-01-24"
+full_action = "Referred to STATE GOVERNMENT, Jan. 24, 2022 [Senate]"
+pn = "2494"
+seq = 6
+
+[[actions]]
+action = "Reported as committed"
+body = "STATE GOVERNMENT"
+chamber = "senate"
+date = "2022-01-24"
+full_action = "Reported as committed, Jan. 24, 2022 [Senate]"
+pn = "2494"
+seq = 7
+
+[[actions]]
+action = "Adopted"
+chamber = "senate"
+date = "2022-01-24"
+full_action = "Adopted, Jan. 24, 2022 (29-20) [Senate]"
+pn = "2494"
+seq = 8
+tally = "29-20"
+
+[[actions]]
+action = "(Remarks see Senate Journal Page"
+chamber = "senate"
+date = "2022-01-24"
+full_action = "(Remarks see Senate Journal Page 58-59), Jan. 24, 2022 [Senate]"
+pn = "2494"
+seq = 9
+
+[[actions]]
+action = "Signed in House"
+chamber = "house"
+date = "2022-01-24"
+full_action = "Signed in House, Jan. 24, 2022 [House]"
+pn = "2494"
+seq = 10
+
+[[actions]]
+action = "Signed in Senate"
+chamber = "senate"
+date = "2022-01-24"
+full_action = "Signed in Senate, Jan. 24, 2022 [Senate]"
+pn = "2494"
+seq = 11
+
+[[printers_numbers]]
+pn = "2494"
+seq = 1
+
+[[sponsors]]
+member_id = "grove"
+palegis_name = "GROVE"
+role = "prime"
+seq = 0

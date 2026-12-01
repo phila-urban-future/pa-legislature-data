@@ -1,0 +1,29 @@
+bill_id = "hb2228"
+chamber = "house"
+outcome = "died"
+palegis_id = "20210HB2228"
+prime_sponsor = "bradford"
+session_year = "2021"
+status = "Referred to APPROPRIATIONS, March 8, 2022 [House]"
+title = "An Act making appropriations from a restricted revenue account within the General Fund and from Federal augmentation funds to the Pennsylvania Public Utility Commission for the fiscal year July 1, 2022, to June 30, 2023."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2021/hb2228"
+
+[[actions]]
+action = "Referred to"
+body = "APPROPRIATIONS"
+chamber = "house"
+date = "2022-03-08"
+full_action = "Referred to APPROPRIATIONS, March 8, 2022 [House]"
+pn = "2751"
+seq = 1
+
+[[printers_numbers]]
+pn = "2751"
+seq = 1
+
+[[sponsors]]
+member_id = "bradford"
+palegis_name = "BRADFORD"
+role = "prime"
+seq = 0

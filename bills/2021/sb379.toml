@@ -1,0 +1,35 @@
+bill_id = "sb379"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20210SB0379"
+prime_sponsor = "fontana"
+session_year = "2021"
+status = "Referred to COMMUNITY, ECONOMIC AND RECREATIONAL DEVELOPMENT, March 10, 2021 [Senate]"
+title = "An Act amending the act of December 19, 1988 (P.L.1262, No.156), known as the Local Option Small Games of Chance Act, in tavern gaming, further providing for definitions, for licenses, for application, for approval, for distribution of net revenue, for tavern games tax, for host municipality tavern games tax and for enforcement."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2021/sb379"
+
+[[actions]]
+action = "Referred to"
+body = "COMMUNITY, ECONOMIC AND RECREATIONAL DEVELOPMENT"
+chamber = "senate"
+date = "2021-03-10"
+full_action = "Referred to COMMUNITY, ECONOMIC AND RECREATIONAL DEVELOPMENT, March 10, 2021 [Senate]"
+pn = "0366"
+seq = 1
+
+[[printers_numbers]]
+pn = "0366"
+seq = 1
+
+[[sponsors]]
+member_id = "fontana"
+palegis_name = "FONTANA"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "costa"
+palegis_name = "COSTA"
+role = "co"
+seq = 1

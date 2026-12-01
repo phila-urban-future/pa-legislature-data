@@ -1,0 +1,99 @@
+bill_id = "sb1320"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20210SB1320"
+prime_sponsor = "aument"
+session_year = "2021"
+status = "Re-referred to APPROPRIATIONS, Oct. 18, 2022 [Senate]"
+title = "An Act amending the act of March 4, 1971 (P.L.6, No.2), known as the Tax Reform Code of 1971, in personal income tax, further providing for definitions, providing for elective tax imposed at pass-through entity level and further providing for taxability of partners, for income of a Pennsylvania S corporation and for income taxes imposed by other states."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2021/sb1320"
+
+[[actions]]
+action = "Referred to"
+body = "FINANCE"
+chamber = "senate"
+date = "2022-09-12"
+full_action = "Referred to FINANCE, Sept. 12, 2022 [Senate]"
+pn = "1891"
+seq = 1
+
+[[actions]]
+action = "Reported as committed"
+body = "FINANCE"
+chamber = "senate"
+date = "2022-09-20"
+full_action = "Reported as committed, Sept. 20, 2022 [Senate]"
+pn = "1891"
+seq = 2
+
+[[actions]]
+action = "First consideration"
+chamber = "senate"
+date = "2022-09-20"
+full_action = "First consideration, Sept. 20, 2022 [Senate]"
+pn = "1891"
+seq = 3
+
+[[actions]]
+action = "Second consideration"
+chamber = "senate"
+date = "2022-10-18"
+full_action = "Second consideration, Oct. 18, 2022 [Senate]"
+pn = "1891"
+seq = 4
+
+[[actions]]
+action = "Re-referred to"
+body = "APPROPRIATIONS"
+chamber = "senate"
+date = "2022-10-18"
+full_action = "Re-referred to APPROPRIATIONS, Oct. 18, 2022 [Senate]"
+pn = "1891"
+seq = 5
+
+[[printers_numbers]]
+pn = "1891"
+seq = 1
+
+[[sponsors]]
+member_id = "aument"
+palegis_name = "AUMENT"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "mensch"
+palegis_name = "MENSCH"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "yudichak"
+palegis_name = "YUDICHAK"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "phillips_hill"
+palegis_name = "PHILLIPS-HILL"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "pittman"
+palegis_name = "PITTMAN"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "stefano"
+palegis_name = "STEFANO"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "bartolotta"
+palegis_name = "BARTOLOTTA"
+role = "co"
+seq = 6

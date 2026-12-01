@@ -1,0 +1,41 @@
+bill_id = "hb569"
+chamber = "house"
+outcome = "died"
+palegis_id = "20210HB0569"
+prime_sponsor = "deluca"
+session_year = "2021"
+status = "Referred to EDUCATION, Feb. 22, 2021 [House]"
+title = "An Act amending the act of March 10, 1949 (P.L.30, No.14), known as the Public School Code of 1949, in grounds and buildings, further providing for referendum or public hearing required prior to construction or lease."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2021/hb569"
+
+[[actions]]
+action = "Referred to"
+body = "EDUCATION"
+chamber = "house"
+date = "2021-02-22"
+full_action = "Referred to EDUCATION, Feb. 22, 2021 [House]"
+pn = "0532"
+seq = 1
+
+[[printers_numbers]]
+pn = "0532"
+seq = 1
+
+[[sponsors]]
+member_id = "deluca"
+palegis_name = "DeLUCA"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "pisciottano_h38"
+palegis_name = "PISCIOTTANO"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "mcneill"
+palegis_name = "McNEILL"
+role = "co"
+seq = 2

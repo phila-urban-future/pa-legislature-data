@@ -1,0 +1,45 @@
+bill_id = "hr227"
+chamber = "house"
+outcome = "passed"
+palegis_id = "20210HR0227"
+prime_sponsor = "lawrence"
+session_year = "2021"
+status = "(Remarks see House Journal Page ), Sept. 13, 2022 [House]"
+title = "A Resolution finding that Philadelphia District Attorney Lawrence Krasner is in contempt of the House of Representatives."
+type = "House Resolution"
+url = "https://www.palegis.us/legislation/bills/2021/hr227"
+
+[[actions]]
+action = "Undefined Action"
+chamber = "house"
+date = "2022-09-13"
+full_action = "Originated in Rules Committee, Sept. 13, 2022 [House]"
+pn = "3458"
+seq = 1
+
+[[actions]]
+action = "Adopted"
+chamber = "house"
+date = "2022-09-13"
+full_action = "Adopted, Sept. 13, 2022 (162-38) [House]"
+pn = "3458"
+seq = 2
+tally = "162-38"
+
+[[actions]]
+action = "(Remarks see House Journal Page"
+chamber = "house"
+date = "2022-09-13"
+full_action = "(Remarks see House Journal Page ), Sept. 13, 2022 [House]"
+pn = "3458"
+seq = 3
+
+[[printers_numbers]]
+pn = "3458"
+seq = 1
+
+[[sponsors]]
+member_id = "lawrence"
+palegis_name = "LAWRENCE"
+role = "prime"
+seq = 0

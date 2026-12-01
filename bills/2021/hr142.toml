@@ -1,0 +1,91 @@
+bill_id = "hr142"
+chamber = "house"
+outcome = "passed"
+palegis_id = "20210HR0142"
+prime_sponsor = "heffley"
+session_year = "2021"
+status = "(Remarks see House Journal Page 1377-1378), Oct. 26, 2021 [House]"
+title = "A Resolution directing the Joint State Government Commission to conduct a comprehensive study and review of the State Board of Nursing."
+type = "House Resolution"
+url = "https://www.palegis.us/legislation/bills/2021/hr142"
+
+[[actions]]
+action = "Referred to"
+body = "PROFESSIONAL LICENSURE"
+chamber = "house"
+date = "2021-09-20"
+full_action = "Referred to PROFESSIONAL LICENSURE, Sept. 20, 2021 [House]"
+pn = "2138"
+seq = 1
+
+[[actions]]
+action = "Reported as committed"
+body = "PROFESSIONAL LICENSURE"
+chamber = "house"
+date = "2021-10-04"
+full_action = "Reported as committed, Oct. 4, 2021 [House]"
+pn = "2138"
+seq = 2
+
+[[actions]]
+action = "Adopted"
+chamber = "house"
+date = "2021-10-26"
+full_action = "Adopted, Oct. 26, 2021 (198-0) [House]"
+pn = "2138"
+seq = 3
+tally = "198-0"
+
+[[actions]]
+action = "(Remarks see House Journal Page"
+chamber = "house"
+date = "2021-10-26"
+full_action = "(Remarks see House Journal Page 1377-1378), Oct. 26, 2021 [House]"
+pn = "2138"
+seq = 4
+
+[[printers_numbers]]
+pn = "2138"
+seq = 1
+
+[[sponsors]]
+member_id = "heffley"
+palegis_name = "HEFFLEY"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "pickett"
+palegis_name = "PICKETT"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "ryan"
+palegis_name = "RYAN"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "james"
+palegis_name = "JAMES"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "ciresi"
+palegis_name = "CIRESI"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "millard"
+palegis_name = "MILLARD"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "williams_dan"
+palegis_name = "D. WILLIAMS"
+role = "co"
+seq = 6

@@ -1,0 +1,41 @@
+bill_id = "sb37"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20210SB0037"
+prime_sponsor = "phillips_hill"
+session_year = "2021"
+status = "Referred to EDUCATION, Jan. 20, 2021 [Senate]"
+title = "An Act amending Title 24 (Education) of the Pennsylvania Consolidated Statutes, in preliminary provisions, providing for student data privacy and protection; imposing duties on the Department of Education; and providing for penalties."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2021/sb37"
+
+[[actions]]
+action = "Referred to"
+body = "EDUCATION"
+chamber = "senate"
+date = "2021-01-20"
+full_action = "Referred to EDUCATION, Jan. 20, 2021 [Senate]"
+pn = "0018"
+seq = 1
+
+[[printers_numbers]]
+pn = "0018"
+seq = 1
+
+[[sponsors]]
+member_id = "phillips_hill"
+palegis_name = "PHILLIPS-HILL"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "ward_judy"
+palegis_name = "J. WARD"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "mensch"
+palegis_name = "MENSCH"
+role = "co"
+seq = 2

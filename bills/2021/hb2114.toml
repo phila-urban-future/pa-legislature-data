@@ -1,0 +1,53 @@
+bill_id = "hb2114"
+chamber = "house"
+outcome = "died"
+palegis_id = "20210HB2114"
+prime_sponsor = "rabb"
+session_year = "2021"
+status = "Referred to STATE GOVERNMENT, Nov. 23, 2021 [House]"
+title = "An Act providing for the observance of Election Day of each year as a legal holiday."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2021/hb2114"
+
+[[actions]]
+action = "Referred to"
+body = "STATE GOVERNMENT"
+chamber = "house"
+date = "2021-11-23"
+full_action = "Referred to STATE GOVERNMENT, Nov. 23, 2021 [House]"
+pn = "2453"
+seq = 1
+
+[[printers_numbers]]
+pn = "2453"
+seq = 1
+
+[[sponsors]]
+member_id = "rabb"
+palegis_name = "RABB"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "nelson_napoleon"
+palegis_name = "N. NELSON"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "schlossberg"
+palegis_name = "SCHLOSSBERG"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "sanchez"
+palegis_name = "SANCHEZ"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "otten"
+palegis_name = "OTTEN"
+role = "co"
+seq = 4

@@ -1,0 +1,59 @@
+bill_id = "sb1034"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20210SB1034"
+prime_sponsor = "browne"
+session_year = "2021"
+status = "Referred to JUDICIARY, Jan. 26, 2022 [Senate]"
+title = "An Act amending Title 20 (Decedents, Estates and Fiduciaries) of the Pennsylvania Consolidated Statutes, in intestate succession, further providing for share of surviving spouse; in wills, further providing for modification by circumstances and for penalty clause for contest; in administration and personal representatives, providing for application to co-personal representatives; in estates, further providing for modification by divorce or pending divorce; and, in trusts, further providing for rules of construction - UTC 112 and providing for modification by circumstances and for penalty clause for contest."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2021/sb1034"
+
+[[actions]]
+action = "Referred to"
+body = "JUDICIARY"
+chamber = "senate"
+date = "2022-01-26"
+full_action = "Referred to JUDICIARY, Jan. 26, 2022 [Senate]"
+pn = "1357"
+seq = 1
+
+[[printers_numbers]]
+pn = "1357"
+seq = 1
+
+[[sponsors]]
+member_id = "browne"
+palegis_name = "BROWNE"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "mensch"
+palegis_name = "MENSCH"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "stefano"
+palegis_name = "STEFANO"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "pittman"
+palegis_name = "PITTMAN"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "schwank"
+palegis_name = "SCHWANK"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "martin"
+palegis_name = "MARTIN"
+role = "co"
+seq = 5

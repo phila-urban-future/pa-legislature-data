@@ -1,0 +1,59 @@
+bill_id = "hb2720"
+chamber = "house"
+outcome = "died"
+palegis_id = "20210HB2720"
+prime_sponsor = "rabb"
+session_year = "2021"
+status = "Referred to JUDICIARY, June 30, 2022 [House]"
+title = "An Act amending Title 18 (Crimes and Offenses) of the Pennsylvania Consolidated Statutes, in criminal homicide, further providing for the offense of drug delivery resulting in death."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2021/hb2720"
+
+[[actions]]
+action = "Referred to"
+body = "JUDICIARY"
+chamber = "house"
+date = "2022-06-30"
+full_action = "Referred to JUDICIARY, June 30, 2022 [House]"
+pn = "3341"
+seq = 1
+
+[[printers_numbers]]
+pn = "3341"
+seq = 1
+
+[[sponsors]]
+member_id = "rabb"
+palegis_name = "RABB"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "kinkead"
+palegis_name = "KINKEAD"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "hohenstein"
+palegis_name = "HOHENSTEIN"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "mcneill"
+palegis_name = "McNEILL"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "sims"
+palegis_name = "SIMS"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "innamorato"
+palegis_name = "INNAMORATO"
+role = "co"
+seq = 5

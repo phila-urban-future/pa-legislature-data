@@ -1,0 +1,37 @@
+bill_id = "hr116"
+chamber = "house"
+outcome = "passed"
+palegis_id = "20210HR0116"
+prime_sponsor = "rapp"
+session_year = "2021"
+status = "Adopted, June 21, 2021 (201-0) [House]"
+title = "A Resolution honoring the life of Congressman William Floyd Clinger, Jr., and expressing condolences."
+type = "House Resolution"
+url = "https://www.palegis.us/legislation/bills/2021/hr116"
+
+[[actions]]
+action = "INTRODUCED AS NONCONTROVERSIAL RESOLUTION UNDER RULE 35"
+chamber = "house"
+date = "2021-06-15"
+full_action = "INTRODUCED AS NONCONTROVERSIAL RESOLUTION UNDER RULE 35, June 15, 2021 [House]"
+pn = "1817"
+seq = 1
+
+[[actions]]
+action = "Adopted"
+chamber = "house"
+date = "2021-06-21"
+full_action = "Adopted, June 21, 2021 (201-0) [House]"
+pn = "1817"
+seq = 2
+tally = "201-0"
+
+[[printers_numbers]]
+pn = "1817"
+seq = 1
+
+[[sponsors]]
+member_id = "rapp"
+palegis_name = "RAPP"
+role = "prime"
+seq = 0

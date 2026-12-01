@@ -1,0 +1,123 @@
+bill_id = "sb691"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20210SB0691"
+prime_sponsor = "gordner"
+session_year = "2021"
+status = "Referred to JUDICIARY, June 16, 2022 [House]"
+title = "An Act amending Title 42 (Judiciary and Judicial Procedure) of the Pennsylvania Consolidated Statutes, in organization and jurisdiction of courts of common pleas, further providing for courts of common pleas."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2021/sb691"
+
+[[actions]]
+action = "Referred to"
+body = "JUDICIARY"
+chamber = "senate"
+date = "2021-05-28"
+full_action = "Referred to JUDICIARY, May 28, 2021 [Senate]"
+pn = "0827"
+seq = 1
+
+[[actions]]
+action = "Reported as committed"
+body = "JUDICIARY"
+chamber = "senate"
+date = "2022-06-07"
+full_action = "Reported as committed, June 7, 2022 [Senate]"
+pn = "0827"
+seq = 2
+
+[[actions]]
+action = "First consideration"
+chamber = "senate"
+date = "2022-06-07"
+full_action = "First consideration, June 7, 2022 [Senate]"
+pn = "0827"
+seq = 3
+
+[[actions]]
+action = "Second consideration"
+chamber = "senate"
+date = "2022-06-08"
+full_action = "Second consideration, June 8, 2022 [Senate]"
+pn = "0827"
+seq = 4
+
+[[actions]]
+action = "Re-referred to"
+body = "APPROPRIATIONS"
+chamber = "senate"
+date = "2022-06-08"
+full_action = "Re-referred to APPROPRIATIONS, June 8, 2022 [Senate]"
+pn = "0827"
+seq = 5
+
+[[actions]]
+action = "Re-reported as committed"
+body = "APPROPRIATIONS"
+chamber = "senate"
+date = "2022-06-14"
+full_action = "Re-reported as committed, June 14, 2022 [Senate]"
+pn = "0827"
+seq = 6
+
+[[actions]]
+action = "Amended on third consideration"
+chamber = "senate"
+date = "2022-06-15"
+full_action = "Amended on third consideration, June 15, 2022 [Senate]"
+pn = "1770"
+seq = 7
+
+[[actions]]
+action = "Third consideration and final passage"
+chamber = "senate"
+date = "2022-06-15"
+full_action = "Third consideration and final passage, June 15, 2022 (50-0) [Senate]"
+pn = "1770"
+seq = 8
+tally = "50-0"
+
+[[actions]]
+action = "(Remarks see Senate Journal Page"
+chamber = "senate"
+date = "2022-06-15"
+full_action = "(Remarks see Senate Journal Page 545), June 15, 2022 [Senate]"
+pn = "1770"
+seq = 9
+
+[[actions]]
+action = "In the House"
+chamber = "house"
+full_action = "In the House [House]"
+pn = "1770"
+seq = 10
+
+[[actions]]
+action = "Referred to"
+body = "JUDICIARY"
+chamber = "house"
+date = "2022-06-16"
+full_action = "Referred to JUDICIARY, June 16, 2022 [House]"
+pn = "1770"
+seq = 11
+
+[[printers_numbers]]
+pn = "1770"
+seq = 1
+
+[[printers_numbers]]
+pn = "0827"
+seq = 2
+
+[[sponsors]]
+member_id = "gordner"
+palegis_name = "GORDNER"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "corman"
+palegis_name = "CORMAN"
+role = "co"
+seq = 1

@@ -1,0 +1,71 @@
+bill_id = "hb2623"
+chamber = "house"
+outcome = "died"
+palegis_id = "20210HB2623"
+prime_sponsor = "boyle"
+session_year = "2021"
+status = "Referred to STATE GOVERNMENT, May 25, 2022 [House]"
+title = "An Act amending the act of June 3, 1937 (P.L.1333, No.320), known as the Pennsylvania Election Code, in electoral college, providing for requirements of presidential electors and penalty and for advice from Attorney General."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2021/hb2623"
+
+[[actions]]
+action = "Referred to"
+body = "STATE GOVERNMENT"
+chamber = "house"
+date = "2022-05-25"
+full_action = "Referred to STATE GOVERNMENT, May 25, 2022 [House]"
+pn = "3161"
+seq = 1
+
+[[printers_numbers]]
+pn = "3161"
+seq = 1
+
+[[sponsors]]
+member_id = "boyle"
+palegis_name = "BOYLE"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "schlossberg"
+palegis_name = "SCHLOSSBERG"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "galloway"
+palegis_name = "GALLOWAY"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "sanchez"
+palegis_name = "SANCHEZ"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "hohenstein"
+palegis_name = "HOHENSTEIN"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "madden"
+palegis_name = "MADDEN"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "neilson"
+palegis_name = "NEILSON"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "ciresi"
+palegis_name = "CIRESI"
+role = "co"
+seq = 7

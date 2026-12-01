@@ -1,0 +1,260 @@
+act_number = 94
+bill_id = "sb1235"
+chamber = "senate"
+outcome = "passed"
+palegis_id = "20210SB1235"
+prime_sponsor = "disanto"
+session_year = "2021"
+status = "Act No. 94 of 2022"
+title = "An Act amending the act of May 17, 1921 (P.L.682, No.284), known as The Insurance Company Law of 1921, in comprehensive health care for uninsured children, further providing for contracts and coverage packages."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2021/sb1235"
+
+[[actions]]
+action = "Referred to"
+body = "BANKING AND INSURANCE"
+chamber = "senate"
+date = "2022-05-18"
+full_action = "Referred to BANKING AND INSURANCE, May 18, 2022 [Senate]"
+pn = "1649"
+seq = 1
+
+[[actions]]
+action = "Reported as committed"
+body = "BANKING AND INSURANCE"
+chamber = "senate"
+date = "2022-05-24"
+full_action = "Reported as committed, May 24, 2022 [Senate]"
+pn = "1649"
+seq = 2
+
+[[actions]]
+action = "First consideration"
+chamber = "senate"
+date = "2022-05-24"
+full_action = "First consideration, May 24, 2022 [Senate]"
+pn = "1649"
+seq = 3
+
+[[actions]]
+action = "Second consideration"
+chamber = "senate"
+date = "2022-06-06"
+full_action = "Second consideration, June 6, 2022 [Senate]"
+pn = "1649"
+seq = 4
+
+[[actions]]
+action = "Re-referred to"
+body = "APPROPRIATIONS"
+chamber = "senate"
+date = "2022-06-06"
+full_action = "Re-referred to APPROPRIATIONS, June 6, 2022 [Senate]"
+pn = "1649"
+seq = 5
+
+[[actions]]
+action = "Re-reported as committed"
+body = "APPROPRIATIONS"
+chamber = "senate"
+date = "2022-06-06"
+full_action = "Re-reported as committed, June 6, 2022 [Senate]"
+pn = "1649"
+seq = 6
+
+[[actions]]
+action = "Third consideration and final passage"
+chamber = "senate"
+date = "2022-06-08"
+full_action = "Third consideration and final passage, June 8, 2022 (49-0) [Senate]"
+pn = "1649"
+seq = 7
+tally = "49-0"
+
+[[actions]]
+action = "In the House"
+chamber = "house"
+full_action = "In the House [House]"
+pn = "1649"
+seq = 8
+
+[[actions]]
+action = "Referred to"
+body = "INSURANCE"
+chamber = "house"
+date = "2022-06-08"
+full_action = "Referred to INSURANCE, June 8, 2022 [House]"
+pn = "1649"
+seq = 9
+
+[[actions]]
+action = "Reported as committed"
+body = "INSURANCE"
+chamber = "house"
+date = "2022-06-14"
+full_action = "Reported as committed, June 14, 2022 [House]"
+pn = "1649"
+seq = 10
+
+[[actions]]
+action = "First consideration"
+chamber = "house"
+date = "2022-06-14"
+full_action = "First consideration, June 14, 2022 [House]"
+pn = "1649"
+seq = 11
+
+[[actions]]
+action = "Laid on the table"
+chamber = "house"
+date = "2022-06-14"
+full_action = "Laid on the table, June 14, 2022 [House]"
+pn = "1649"
+seq = 12
+
+[[actions]]
+action = "Removed from table"
+chamber = "house"
+date = "2022-06-15"
+full_action = "Removed from table, June 15, 2022 [House]"
+pn = "1649"
+seq = 13
+
+[[actions]]
+action = "Second consideration"
+chamber = "house"
+date = "2022-06-20"
+full_action = "Second consideration, June 20, 2022 [House]"
+pn = "1649"
+seq = 14
+
+[[actions]]
+action = "Re-referred to"
+body = "APPROPRIATIONS"
+chamber = "house"
+date = "2022-06-20"
+full_action = "Re-referred to APPROPRIATIONS, June 20, 2022 [House]"
+pn = "1649"
+seq = 15
+
+[[actions]]
+action = "Re-reported as committed"
+body = "APPROPRIATIONS"
+chamber = "house"
+date = "2022-07-01"
+full_action = "Re-reported as committed, July 1, 2022 [House]"
+pn = "1649"
+seq = 16
+
+[[actions]]
+action = "Third consideration and final passage"
+chamber = "house"
+date = "2022-07-06"
+full_action = "Third consideration and final passage, July 6, 2022 (199-1) [House]"
+pn = "1649"
+seq = 17
+tally = "199-1"
+
+[[actions]]
+action = "Signed in Senate"
+chamber = "senate"
+date = "2022-07-06"
+full_action = "Signed in Senate, July 6, 2022 [Senate]"
+pn = "1649"
+seq = 18
+
+[[actions]]
+action = "Signed in House"
+chamber = "house"
+date = "2022-07-07"
+full_action = "Signed in House, July 7, 2022 [House]"
+pn = "1649"
+seq = 19
+
+[[actions]]
+action = "Presented to the Governor"
+chamber = "governor"
+date = "2022-07-07"
+full_action = "Presented to the Governor, July 7, 2022"
+pn = "1649"
+seq = 20
+
+[[actions]]
+action = "Approved by the Governor"
+chamber = "governor"
+date = "2022-07-11"
+full_action = "Approved by the Governor, July 11, 2022"
+pn = "1649"
+seq = 21
+
+[[actions]]
+action = "Act No."
+chamber = "governor"
+date = "2022-07-11"
+full_action = "Act No. 94 of 2022, July 11, 2022"
+pn = "1649"
+seq = 22
+
+[[printers_numbers]]
+pn = "1649"
+seq = 1
+
+[[sponsors]]
+member_id = "disanto"
+palegis_name = "DiSANTO"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "street"
+palegis_name = "STREET"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "gordner"
+palegis_name = "GORDNER"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "schwank"
+palegis_name = "SCHWANK"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "phillips_hill"
+palegis_name = "PHILLIPS-HILL"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "martin"
+palegis_name = "MARTIN"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "baker"
+palegis_name = "BAKER"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "vogel"
+palegis_name = "VOGEL"
+role = "co"
+seq = 7
+
+[[sponsors]]
+member_id = "brewster"
+palegis_name = "BREWSTER"
+role = "co"
+seq = 8
+
+[[sponsors]]
+member_id = "kane"
+palegis_name = "KANE"
+role = "co"
+seq = 9

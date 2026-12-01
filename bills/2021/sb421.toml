@@ -1,0 +1,59 @@
+bill_id = "sb421"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20210SB0421"
+prime_sponsor = "ward_judy"
+session_year = "2021"
+status = "Referred to LAW AND JUSTICE, March 15, 2021 [Senate]"
+title = "An Act amending the act of April 12, 1951 (P.L.90, No.21), known as the Liquor Code, in licenses and regulations and liquor, alcohol and malt and brewed beverages, further providing for sale of malt or brewed beverages by liquor licensees, for wine expanded permits and for retail dispensers' restrictions on purchases and sales."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2021/sb421"
+
+[[actions]]
+action = "Referred to"
+body = "LAW AND JUSTICE"
+chamber = "senate"
+date = "2021-03-15"
+full_action = "Referred to LAW AND JUSTICE, March 15, 2021 [Senate]"
+pn = "0421"
+seq = 1
+
+[[printers_numbers]]
+pn = "0421"
+seq = 1
+
+[[sponsors]]
+member_id = "ward_judy"
+palegis_name = "J. WARD"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "yaw"
+palegis_name = "YAW"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "mensch"
+palegis_name = "MENSCH"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "stefano"
+palegis_name = "STEFANO"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "disanto"
+palegis_name = "DiSANTO"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "martin"
+palegis_name = "MARTIN"
+role = "co"
+seq = 5

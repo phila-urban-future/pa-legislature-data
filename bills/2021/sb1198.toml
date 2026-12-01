@@ -1,0 +1,69 @@
+bill_id = "sb1198"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20210SB1198"
+prime_sponsor = "brooks"
+session_year = "2021"
+status = "Re-referred to APPROPRIATIONS, June 8, 2022 [Senate]"
+title = "An Act amending the act of June 13, 1967 (P.L.31, No.21), known as the Human Services Code, in departmental powers and duties as to licensing, providing for prelicensure waiver of physical site requirements and further providing for regulations and for rules and regulations for personal care home and assisted living residences."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2021/sb1198"
+
+[[actions]]
+action = "Referred to"
+body = "HEALTH AND HUMAN SERVICES"
+chamber = "senate"
+date = "2022-04-26"
+full_action = "Referred to HEALTH AND HUMAN SERVICES, April 26, 2022 [Senate]"
+pn = "1618"
+seq = 1
+
+[[actions]]
+action = "Reported as committed"
+body = "HEALTH AND HUMAN SERVICES"
+chamber = "senate"
+date = "2022-06-07"
+full_action = "Reported as committed, June 7, 2022 [Senate]"
+pn = "1618"
+seq = 2
+
+[[actions]]
+action = "First consideration"
+chamber = "senate"
+date = "2022-06-07"
+full_action = "First consideration, June 7, 2022 [Senate]"
+pn = "1618"
+seq = 3
+
+[[actions]]
+action = "Second consideration"
+chamber = "senate"
+date = "2022-06-08"
+full_action = "Second consideration, June 8, 2022 [Senate]"
+pn = "1618"
+seq = 4
+
+[[actions]]
+action = "Re-referred to"
+body = "APPROPRIATIONS"
+chamber = "senate"
+date = "2022-06-08"
+full_action = "Re-referred to APPROPRIATIONS, June 8, 2022 [Senate]"
+pn = "1618"
+seq = 5
+
+[[printers_numbers]]
+pn = "1618"
+seq = 1
+
+[[sponsors]]
+member_id = "brooks"
+palegis_name = "BROOKS"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "ward_judy"
+palegis_name = "J. WARD"
+role = "co"
+seq = 1

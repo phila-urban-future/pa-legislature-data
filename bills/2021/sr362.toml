@@ -1,0 +1,37 @@
+bill_id = "sr362"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20210SR0362"
+prime_sponsor = "vogel"
+session_year = "2021"
+status = "(Remarks see Senate Journal Page ....), Oct. 19, 2022 [Senate]"
+title = 'A Resolution designating October 19, 2022, as "Libraries: Keystones of Our Communities Day" in Pennsylvania.'
+type = "Senate Resolution"
+url = "https://www.palegis.us/legislation/bills/2021/sr362"
+
+[[actions]]
+action = "Referred to"
+body = "RULES AND EXECUTIVE NOMINATIONS"
+chamber = "senate"
+date = "2022-10-14"
+full_action = "Referred to RULES AND EXECUTIVE NOMINATIONS, Oct. 14, 2022 [Senate]"
+pn = "1974"
+seq = 1
+
+[[actions]]
+action = "(Remarks see Senate Journal Page"
+chamber = "senate"
+date = "2022-10-19"
+full_action = "(Remarks see Senate Journal Page ....), Oct. 19, 2022 [Senate]"
+pn = "1974"
+seq = 2
+
+[[printers_numbers]]
+pn = "1974"
+seq = 1
+
+[[sponsors]]
+member_id = "vogel"
+palegis_name = "VOGEL"
+role = "prime"
+seq = 0

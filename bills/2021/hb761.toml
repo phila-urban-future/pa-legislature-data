@@ -1,0 +1,112 @@
+bill_id = "hb761"
+chamber = "house"
+outcome = "died"
+palegis_id = "20210HB0761"
+prime_sponsor = "deluca"
+session_year = "2021"
+status = "Laid on the table, July 6, 2022 [House]"
+title = "An Act amending the act of December 17, 1968 (P.L.1224, No.387), known as the Unfair Trade Practices and Consumer Protection Law, further providing for private actions."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2021/hb761"
+
+[[actions]]
+action = "Referred to"
+body = "CONSUMER AFFAIRS"
+chamber = "house"
+date = "2021-03-03"
+full_action = "Referred to CONSUMER AFFAIRS, March 3, 2021 [House]"
+pn = "0747"
+seq = 1
+
+[[actions]]
+action = "Reported as committed"
+body = "CONSUMER AFFAIRS"
+chamber = "house"
+date = "2022-05-24"
+full_action = "Reported as committed, May 24, 2022 [House]"
+pn = "0747"
+seq = 2
+
+[[actions]]
+action = "First consideration"
+chamber = "house"
+date = "2022-05-24"
+full_action = "First consideration, May 24, 2022 [House]"
+pn = "0747"
+seq = 3
+
+[[actions]]
+action = "Laid on the table"
+chamber = "house"
+date = "2022-05-24"
+full_action = "Laid on the table, May 24, 2022 [House]"
+pn = "0747"
+seq = 4
+
+[[actions]]
+action = "Removed from table"
+chamber = "house"
+date = "2022-07-06"
+full_action = "Removed from table, July 6, 2022 [House]"
+pn = "0747"
+seq = 5
+
+[[actions]]
+action = "Laid on the table"
+chamber = "house"
+date = "2022-07-06"
+full_action = "Laid on the table, July 6, 2022 [House]"
+pn = "0747"
+seq = 6
+
+[[printers_numbers]]
+pn = "0747"
+seq = 1
+
+[[sponsors]]
+member_id = "deluca"
+palegis_name = "DeLUCA"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "hill_evans"
+palegis_name = "HILL-EVANS"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "neilson"
+palegis_name = "NEILSON"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "ciresi"
+palegis_name = "CIRESI"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "davidson_h164"
+palegis_name = "DAVIDSON"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "kinkead"
+palegis_name = "KINKEAD"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "freeman"
+palegis_name = "FREEMAN"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "welby"
+palegis_name = "WELBY"
+role = "co"
+seq = 7

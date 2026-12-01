@@ -1,0 +1,59 @@
+bill_id = "sb1268"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20210SB1268"
+prime_sponsor = "brewster"
+session_year = "2021"
+status = "Referred to STATE GOVERNMENT, June 7, 2022 [Senate]"
+title = "An Act amending Title 5 (Athletics and Sports) of the Pennsylvania Consolidated Statutes, extensively revising the Uniform Athlete Agents Act; making repeals; and making an editorial change."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2021/sb1268"
+
+[[actions]]
+action = "Referred to"
+body = "STATE GOVERNMENT"
+chamber = "senate"
+date = "2022-06-07"
+full_action = "Referred to STATE GOVERNMENT, June 7, 2022 [Senate]"
+pn = "1718"
+seq = 1
+
+[[printers_numbers]]
+pn = "1718"
+seq = 1
+
+[[sponsors]]
+member_id = "brewster"
+palegis_name = "BREWSTER"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "fontana"
+palegis_name = "FONTANA"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "hughes"
+palegis_name = "HUGHES"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "mensch"
+palegis_name = "MENSCH"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "costa"
+palegis_name = "COSTA"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "schwank"
+palegis_name = "SCHWANK"
+role = "co"
+seq = 5

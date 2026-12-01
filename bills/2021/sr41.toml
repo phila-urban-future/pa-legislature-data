@@ -1,0 +1,35 @@
+bill_id = "sr41"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20210SR0041"
+prime_sponsor = "stefano"
+session_year = "2021"
+status = "Referred to RULES AND EXECUTIVE NOMINATIONS, March 11, 2021 [Senate]"
+title = "A Resolution honoring the life and accomplishments of 1st Class Petty Officer Harry Milton Beal and expressing condolences on his passing."
+type = "Senate Resolution"
+url = "https://www.palegis.us/legislation/bills/2021/sr41"
+
+[[actions]]
+action = "Referred to"
+body = "RULES AND EXECUTIVE NOMINATIONS"
+chamber = "senate"
+date = "2021-03-11"
+full_action = "Referred to RULES AND EXECUTIVE NOMINATIONS, March 11, 2021 [Senate]"
+pn = "0388"
+seq = 1
+
+[[printers_numbers]]
+pn = "0388"
+seq = 1
+
+[[sponsors]]
+member_id = "stefano"
+palegis_name = "STEFANO"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "langerholc"
+palegis_name = "LANGERHOLC"
+role = "co"
+seq = 1

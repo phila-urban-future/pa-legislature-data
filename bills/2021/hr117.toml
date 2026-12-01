@@ -1,0 +1,102 @@
+bill_id = "hr117"
+chamber = "house"
+outcome = "died"
+palegis_id = "20210HR0117"
+prime_sponsor = "schemel"
+session_year = "2021"
+status = "Removed from table, July 8, 2022 [House]"
+title = "A Resolution appointing and empowering the Judiciary Committee to conduct an investigation."
+type = "House Resolution"
+url = "https://www.palegis.us/legislation/bills/2021/hr117"
+
+[[actions]]
+action = "Referred to"
+body = "JUDICIARY"
+chamber = "house"
+date = "2021-06-22"
+full_action = "Referred to JUDICIARY, June 22, 2021 [House]"
+pn = "1878"
+seq = 1
+
+[[actions]]
+action = "Reported as committed"
+body = "JUDICIARY"
+chamber = "house"
+date = "2021-06-25"
+full_action = "Reported as committed, June 25, 2021 [House]"
+pn = "1878"
+seq = 2
+
+[[actions]]
+action = "Laid on the table"
+chamber = "house"
+date = "2021-11-09"
+full_action = "Laid on the table, Nov. 9, 2021 [House]"
+pn = "1878"
+seq = 3
+
+[[actions]]
+action = "Removed from table"
+chamber = "house"
+date = "2021-11-09"
+full_action = "Removed from table, Nov. 9, 2021 [House]"
+pn = "1878"
+seq = 4
+
+[[actions]]
+action = "Laid on the table"
+chamber = "house"
+date = "2022-02-07"
+full_action = "Laid on the table, Feb. 7, 2022 [House]"
+pn = "1878"
+seq = 5
+
+[[actions]]
+action = "Removed from table"
+chamber = "house"
+date = "2022-02-07"
+full_action = "Removed from table, Feb. 7, 2022 [House]"
+pn = "1878"
+seq = 6
+
+[[actions]]
+action = "Laid on the table"
+chamber = "house"
+date = "2022-06-07"
+full_action = "Laid on the table, June 7, 2022 [House]"
+pn = "1878"
+seq = 7
+
+[[actions]]
+action = "Removed from table"
+chamber = "house"
+date = "2022-06-07"
+full_action = "Removed from table, June 7, 2022 [House]"
+pn = "1878"
+seq = 8
+
+[[actions]]
+action = "Laid on the table"
+chamber = "house"
+date = "2022-07-08"
+full_action = "Laid on the table, July 8, 2022 [House]"
+pn = "1878"
+seq = 9
+
+[[actions]]
+action = "Removed from table"
+chamber = "house"
+date = "2022-07-08"
+full_action = "Removed from table, July 8, 2022 [House]"
+pn = "1878"
+seq = 10
+
+[[printers_numbers]]
+pn = "1878"
+seq = 1
+
+[[sponsors]]
+member_id = "schemel"
+palegis_name = "SCHEMEL"
+role = "prime"
+seq = 0

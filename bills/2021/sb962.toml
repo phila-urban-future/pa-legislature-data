@@ -1,0 +1,137 @@
+bill_id = "sb962"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20210SB0962"
+prime_sponsor = "langerholc"
+session_year = "2021"
+status = "Referred to COMMERCE, April 14, 2022 [House]"
+title = "An Act establishing the Rural Coworking and Innovation Center Grant Program; and providing for requirements and imposing duties on the Department of Community and Economic Development."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2021/sb962"
+
+[[actions]]
+action = "Referred to"
+body = "COMMUNITY, ECONOMIC AND RECREATIONAL DEVELOPMENT"
+chamber = "senate"
+date = "2021-12-01"
+full_action = "Referred to COMMUNITY, ECONOMIC AND RECREATIONAL DEVELOPMENT, Dec. 1, 2021 [Senate]"
+pn = "1252"
+seq = 1
+
+[[actions]]
+action = "Reported as amended"
+body = "COMMUNITY, ECONOMIC AND RECREATIONAL DEVELOPMENT"
+chamber = "senate"
+date = "2022-01-25"
+full_action = "Reported as amended, Jan. 25, 2022 [Senate]"
+pn = "1350"
+seq = 2
+
+[[actions]]
+action = "First consideration"
+chamber = "senate"
+date = "2022-01-25"
+full_action = "First consideration, Jan. 25, 2022 [Senate]"
+pn = "1350"
+seq = 3
+
+[[actions]]
+action = "Second consideration"
+chamber = "senate"
+date = "2022-02-07"
+full_action = "Second consideration, Feb. 7, 2022 [Senate]"
+pn = "1350"
+seq = 4
+
+[[actions]]
+action = "Re-referred to"
+body = "APPROPRIATIONS"
+chamber = "senate"
+date = "2022-02-07"
+full_action = "Re-referred to APPROPRIATIONS, Feb. 7, 2022 [Senate]"
+pn = "1350"
+seq = 5
+
+[[actions]]
+action = "Re-reported as committed"
+body = "APPROPRIATIONS"
+chamber = "senate"
+date = "2022-04-05"
+full_action = "Re-reported as committed, April 5, 2022 [Senate]"
+pn = "1350"
+seq = 6
+
+[[actions]]
+action = "Third consideration and final passage"
+chamber = "senate"
+date = "2022-04-12"
+full_action = "Third consideration and final passage, April 12, 2022 (49-0) [Senate]"
+pn = "1350"
+seq = 7
+tally = "49-0"
+
+[[actions]]
+action = "In the House"
+chamber = "house"
+full_action = "In the House [House]"
+pn = "1350"
+seq = 8
+
+[[actions]]
+action = "Referred to"
+body = "COMMERCE"
+chamber = "house"
+date = "2022-04-14"
+full_action = "Referred to COMMERCE, April 14, 2022 [House]"
+pn = "1350"
+seq = 9
+
+[[printers_numbers]]
+pn = "1350"
+seq = 1
+
+[[printers_numbers]]
+pn = "1252"
+seq = 2
+
+[[sponsors]]
+member_id = "langerholc"
+palegis_name = "LANGERHOLC"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "stefano"
+palegis_name = "STEFANO"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "argall"
+palegis_name = "ARGALL"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "gordner"
+palegis_name = "GORDNER"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "mensch"
+palegis_name = "MENSCH"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "schwank"
+palegis_name = "SCHWANK"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "costa"
+palegis_name = "COSTA"
+role = "co"
+seq = 6
