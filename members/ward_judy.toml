@@ -1,7 +1,26 @@
 full_name = "Judy Ward"
 member_id = "ward_judy"
 palegis_bio_id = "1683"
-palegis_names = ["Judy Ward"]
+palegis_names = ["Judy Ward", "J. WARD"]
+
+[[terms]]
+chamber = "senate"
+district = "30"
+party = "R"
+session_year = "2019"
+
+[[terms]]
+chamber = "senate"
+district = "30"
+party = "R"
+session_year = "2021"
+
+[[terms]]
+chamber = "senate"
+district = "30"
+map = "2022"
+party = "R"
+session_year = "2023"
 
 [[terms]]
 chamber = "senate"

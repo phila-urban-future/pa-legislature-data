@@ -1,7 +1,20 @@
 full_name = "Shelby Labs"
 member_id = "labs"
 palegis_bio_id = "1911"
-palegis_names = ["Shelby Labs"]
+palegis_names = ["LABS", "Shelby Labs"]
+
+[[terms]]
+chamber = "house"
+district = "143"
+party = "R"
+session_year = "2021"
+
+[[terms]]
+chamber = "house"
+district = "143"
+map = "2022"
+party = "R"
+session_year = "2023"
 
 [[terms]]
 chamber = "house"

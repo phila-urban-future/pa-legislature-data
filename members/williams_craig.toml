@@ -1,7 +1,20 @@
 full_name = "Craig Williams"
 member_id = "williams_craig"
 palegis_bio_id = "1916"
-palegis_names = ["Craig Williams"]
+palegis_names = ["Craig Williams", "C. WILLIAMS"]
+
+[[terms]]
+chamber = "house"
+district = "160"
+party = "R"
+session_year = "2021"
+
+[[terms]]
+chamber = "house"
+district = "160"
+map = "2022"
+party = "R"
+session_year = "2023"
 
 [[terms]]
 chamber = "house"
