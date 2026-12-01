@@ -1,7 +1,20 @@
 full_name = "Mike Armanini"
 member_id = "armanini"
 palegis_bio_id = "1903"
-palegis_names = ["Mike Armanini"]
+palegis_names = ["ARMANINI", "Mike Armanini"]
+
+[[terms]]
+chamber = "house"
+district = "75"
+party = "R"
+session_year = "2021"
+
+[[terms]]
+chamber = "house"
+district = "75"
+map = "2022"
+party = "R"
+session_year = "2023"
 
 [[terms]]
 chamber = "house"

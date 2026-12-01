@@ -1,7 +1,20 @@
 full_name = "Ann Flood"
 member_id = "flood"
 palegis_bio_id = "1910"
-palegis_names = ["Ann Flood"]
+palegis_names = ["Ann Flood", "FLOOD"]
+
+[[terms]]
+chamber = "house"
+district = "138"
+party = "R"
+session_year = "2021"
+
+[[terms]]
+chamber = "house"
+district = "138"
+map = "2022"
+party = "R"
+session_year = "2023"
 
 [[terms]]
 chamber = "house"
