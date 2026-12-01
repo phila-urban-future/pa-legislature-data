@@ -4,12 +4,11 @@ Caveats that travel with the data. Read these before drawing conclusions.
 
 ## Coverage
 
-- **Bills.** The store holds only the bills listed in
-  `scripts/bill_list.csv`, not whole sessions:
-  - 41 bills from 2023–24 and 2025–26, seeded from bills that PA Housing
-    Votes and Transit Forward Philly already followed.
-  - Counts across the store say nothing about the legislature as a whole
-    until the full-session harvest lands.
+- **Bills.** The whole 2025-26 regular session is loaded: 5,290 bills and resolutions, from the General
+  Assembly's Bill History file as it stood on 2026-11-30. It is a snapshot; the hourly refresh is not built yet.
+  - Five bills from 2023-24 are also in the store, seeded earlier. Other sessions are not loaded yet.
+  - The Bill History file also lists a few administrative documents each session (discharge and regulatory-review
+    resolutions and similar). They have no title and are left out; the loader prints how many it skipped.
 - **Roll calls.** 43 roll calls, for 15 of the 41 bills, collected earlier
   by those two projects. Other votes on these bills exist on palegis but
   aren't in the store yet.
