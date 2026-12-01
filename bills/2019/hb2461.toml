@@ -1,0 +1,47 @@
+bill_id = "hb2461"
+chamber = "house"
+outcome = "died"
+palegis_id = "20190HB2461"
+prime_sponsor = "grove"
+session_year = "2019"
+status = "Referred to PROFESSIONAL LICENSURE, April 29, 2020 [House]"
+title = "An Act amending the act of September 27, 1961 (P.L.1700, No.699), known as the Pharmacy Act, further providing for authority to administer injectable medications, biologicals and immunizations."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2019/hb2461"
+
+[[actions]]
+action = "Referred to"
+body = "PROFESSIONAL LICENSURE"
+chamber = "house"
+date = "2020-04-29"
+full_action = "Referred to PROFESSIONAL LICENSURE, April 29, 2020 [House]"
+pn = "3667"
+seq = 1
+
+[[printers_numbers]]
+pn = "3667"
+seq = 1
+
+[[sponsors]]
+member_id = "grove"
+palegis_name = "GROVE"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "tomlinson"
+palegis_name = "TOMLINSON"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "deasy"
+palegis_name = "DEASY"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "millard"
+palegis_name = "MILLARD"
+role = "co"
+seq = 3

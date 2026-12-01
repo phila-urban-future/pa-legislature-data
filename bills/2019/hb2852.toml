@@ -1,0 +1,47 @@
+bill_id = "hb2852"
+chamber = "house"
+outcome = "died"
+palegis_id = "20190HB2852"
+prime_sponsor = "diamond"
+session_year = "2019"
+status = "Referred to LABOR AND INDUSTRY, Sept. 9, 2020 [House]"
+title = "An Act amending the act of June 24, 1968 (P.L.237, No.111), referred to as the Policemen and Firemen Collective Bargaining Act, providing for public notice, further providing for board of arbitration, powers and procedures regarding arbitration and for determination of board of arbitration, providing for issues excluded from collective bargaining and arbitration and further providing for costs and expenses."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2019/hb2852"
+
+[[actions]]
+action = "Referred to"
+body = "LABOR AND INDUSTRY"
+chamber = "house"
+date = "2020-09-09"
+full_action = "Referred to LABOR AND INDUSTRY, Sept. 9, 2020 [House]"
+pn = "4344"
+seq = 1
+
+[[printers_numbers]]
+pn = "4344"
+seq = 1
+
+[[sponsors]]
+member_id = "diamond"
+palegis_name = "DIAMOND"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "cox"
+palegis_name = "COX"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "schemel"
+palegis_name = "SCHEMEL"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "bullock"
+palegis_name = "BULLOCK"
+role = "co"
+seq = 3

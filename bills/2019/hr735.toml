@@ -1,0 +1,114 @@
+bill_id = "hr735"
+chamber = "house"
+outcome = "died"
+palegis_id = "20190HR0735"
+prime_sponsor = "kinsey"
+session_year = "2019"
+status = "Removed from table, Sept. 29, 2020 [House]"
+title = "A Resolution commemorating the 100th anniversary of the founding of the Negro National League."
+type = "House Resolution"
+url = "https://www.palegis.us/legislation/bills/2019/hr735"
+
+[[actions]]
+action = "Referred to"
+body = "STATE GOVERNMENT"
+chamber = "house"
+date = "2020-02-24"
+full_action = "Referred to STATE GOVERNMENT, Feb. 24, 2020 [House]"
+pn = "3306"
+seq = 1
+
+[[actions]]
+action = "Reported as committed"
+body = "STATE GOVERNMENT"
+chamber = "house"
+date = "2020-06-09"
+full_action = "Reported as committed, June 9, 2020 [House]"
+pn = "3306"
+seq = 2
+
+[[actions]]
+action = "Laid on the table"
+chamber = "house"
+date = "2020-09-29"
+full_action = "Laid on the table, Sept. 29, 2020 [House]"
+pn = "3306"
+seq = 3
+
+[[actions]]
+action = "Removed from table"
+chamber = "house"
+date = "2020-09-29"
+full_action = "Removed from table, Sept. 29, 2020 [House]"
+pn = "3306"
+seq = 4
+
+[[printers_numbers]]
+pn = "3306"
+seq = 1
+
+[[sponsors]]
+member_id = "kinsey"
+palegis_name = "KINSEY"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "williams_dan"
+palegis_name = "WILLIAMS"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "gainey"
+palegis_name = "GAINEY"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "malagari"
+palegis_name = "MALAGARI"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "youngblood"
+palegis_name = "YOUNGBLOOD"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "bullock"
+palegis_name = "BULLOCK"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "warren"
+palegis_name = "WARREN"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "deasy"
+palegis_name = "DEASY"
+role = "co"
+seq = 7
+
+[[sponsors]]
+member_id = "rothman_h87"
+palegis_name = "ROTHMAN"
+role = "co"
+seq = 8
+
+[[sponsors]]
+member_id = "delloso"
+palegis_name = "DELLOSO"
+role = "co"
+seq = 9
+
+[[sponsors]]
+member_id = "sims"
+palegis_name = "SIMS"
+role = "co"
+seq = 10

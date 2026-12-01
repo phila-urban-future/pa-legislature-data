@@ -1,0 +1,47 @@
+bill_id = "hb640"
+chamber = "house"
+outcome = "died"
+palegis_id = "20190HB0640"
+prime_sponsor = "deluca"
+session_year = "2019"
+status = "Referred to HEALTH, March 1, 2019 [House]"
+title = "An Act amending Titles 10 (Charities), 15 (Corporations and Unincorporated Associations) and 40 (Insurance) of the Pennsylvania Consolidated Statutes, in boards of directors, providing for scope of chapter, for definitions and for prohibition; in officers, directors and members, further providing for compensation of directors; in hospital plan corporations, further providing for definitions and providing for prohibition; and, in professional health services plan corporations, further providing for definitions and for board of directors."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2019/hb640"
+
+[[actions]]
+action = "Referred to"
+body = "HEALTH"
+chamber = "house"
+date = "2019-03-01"
+full_action = "Referred to HEALTH, March 1, 2019 [House]"
+pn = "0654"
+seq = 1
+
+[[printers_numbers]]
+pn = "0654"
+seq = 1
+
+[[sponsors]]
+member_id = "deluca"
+palegis_name = "DeLUCA"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "caltagirone"
+palegis_name = "CALTAGIRONE"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "murt"
+palegis_name = "MURT"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "hill_evans"
+palegis_name = "HILL-EVANS"
+role = "co"
+seq = 3

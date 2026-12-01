@@ -1,0 +1,167 @@
+bill_id = "hb301"
+chamber = "house"
+outcome = "died"
+palegis_id = "20190HB0301"
+prime_sponsor = "mullery"
+session_year = "2019"
+status = "Referred to GAME AND FISHERIES, Sept. 25, 2019 [Senate]"
+title = "An Act amending Title 34 (Game) of the Pennsylvania Consolidated Statutes, in hunting and furtaking, further providing for penalties."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2019/hb301"
+
+[[actions]]
+action = "Referred to"
+body = "GAME AND FISHERIES"
+chamber = "house"
+date = "2019-02-11"
+full_action = "Referred to GAME AND FISHERIES, Feb. 11, 2019 [House]"
+pn = "0404"
+seq = 1
+
+[[actions]]
+action = "Reported as committed"
+body = "GAME AND FISHERIES"
+chamber = "house"
+date = "2019-05-01"
+full_action = "Reported as committed, May 1, 2019 [House]"
+pn = "0404"
+seq = 2
+
+[[actions]]
+action = "First consideration"
+chamber = "house"
+date = "2019-05-01"
+full_action = "First consideration, May 1, 2019 [House]"
+pn = "0404"
+seq = 3
+
+[[actions]]
+action = "Laid on the table"
+chamber = "house"
+date = "2019-05-01"
+full_action = "Laid on the table, May 1, 2019 [House]"
+pn = "0404"
+seq = 4
+
+[[actions]]
+action = "Removed from table"
+chamber = "house"
+date = "2019-06-17"
+full_action = "Removed from table, June 17, 2019 [House]"
+pn = "0404"
+seq = 5
+
+[[actions]]
+action = "Second consideration"
+chamber = "house"
+date = "2019-09-18"
+full_action = "Second consideration, Sept. 18, 2019 [House]"
+pn = "0404"
+seq = 6
+
+[[actions]]
+action = "Re-committed to"
+body = "APPROPRIATIONS"
+chamber = "house"
+date = "2019-09-18"
+full_action = "Re-committed to APPROPRIATIONS, Sept. 18, 2019 [House]"
+pn = "0404"
+seq = 7
+
+[[actions]]
+action = "Re-reported as committed"
+body = "APPROPRIATIONS"
+chamber = "house"
+date = "2019-09-19"
+full_action = "Re-reported as committed, Sept. 19, 2019 [House]"
+pn = "0404"
+seq = 8
+
+[[actions]]
+action = "Third consideration and final passage"
+chamber = "house"
+date = "2019-09-19"
+full_action = "Third consideration and final passage, Sept. 19, 2019 (185-0) [House]"
+pn = "0404"
+seq = 9
+tally = "185-0"
+
+[[actions]]
+action = "In the Senate"
+chamber = "senate"
+full_action = "In the Senate [Senate]"
+pn = "0404"
+seq = 10
+
+[[actions]]
+action = "Referred to"
+body = "GAME AND FISHERIES"
+chamber = "senate"
+date = "2019-09-25"
+full_action = "Referred to GAME AND FISHERIES, Sept. 25, 2019 [Senate]"
+pn = "0404"
+seq = 11
+
+[[printers_numbers]]
+pn = "0404"
+seq = 1
+
+[[sponsors]]
+member_id = "mullery"
+palegis_name = "MULLERY"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "bernstine_h10"
+palegis_name = "BERNSTINE"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "hill_evans"
+palegis_name = "HILL-EVANS"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "freeman"
+palegis_name = "FREEMAN"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "ullman"
+palegis_name = "ULLMAN"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "millard"
+palegis_name = "MILLARD"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "mcneill"
+palegis_name = "McNEILL"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "murt"
+palegis_name = "MURT"
+role = "co"
+seq = 7
+
+[[sponsors]]
+member_id = "isaacson"
+palegis_name = "ISAACSON"
+role = "co"
+seq = 8
+
+[[sponsors]]
+member_id = "kortz"
+palegis_name = "KORTZ"
+role = "co"
+seq = 9

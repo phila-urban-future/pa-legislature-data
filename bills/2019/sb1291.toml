@@ -1,0 +1,47 @@
+bill_id = "sb1291"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20190SB1291"
+prime_sponsor = "farnese"
+session_year = "2019"
+status = "Referred to LABOR AND INDUSTRY, Sept. 9, 2020 [Senate]"
+title = "An Act amending the act of December 5, 1936 (2nd Sp.Sess., 1937 P.L.2897, No.1), known as the Unemployment Compensation Law, in compensation, providing for receipt of personal identification number."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2019/sb1291"
+
+[[actions]]
+action = "Referred to"
+body = "LABOR AND INDUSTRY"
+chamber = "senate"
+date = "2020-09-09"
+full_action = "Referred to LABOR AND INDUSTRY, Sept. 9, 2020 [Senate]"
+pn = "1942"
+seq = 1
+
+[[printers_numbers]]
+pn = "1942"
+seq = 1
+
+[[sponsors]]
+member_id = "farnese"
+palegis_name = "FARNESE"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "street"
+palegis_name = "STREET"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "santarsiero"
+palegis_name = "SANTARSIERO"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "costa"
+palegis_name = "COSTA"
+role = "co"
+seq = 3

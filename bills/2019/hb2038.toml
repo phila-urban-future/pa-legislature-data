@@ -1,0 +1,53 @@
+bill_id = "hb2038"
+chamber = "house"
+outcome = "died"
+palegis_id = "20190HB2038"
+prime_sponsor = "klunk"
+session_year = "2019"
+status = "Referred to TRANSPORTATION, Nov. 14, 2019 [House]"
+title = "An Act amending Title 75 (Vehicles) of the Pennsylvania Consolidated Statutes, in driving after imbibing alcohol or utilizing drugs, further providing for accelerated rehabilitative disposition and for drug and alcohol assessments."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2019/hb2038"
+
+[[actions]]
+action = "Referred to"
+body = "TRANSPORTATION"
+chamber = "house"
+date = "2019-11-14"
+full_action = "Referred to TRANSPORTATION, Nov. 14, 2019 [House]"
+pn = "2865"
+seq = 1
+
+[[printers_numbers]]
+pn = "2865"
+seq = 1
+
+[[sponsors]]
+member_id = "klunk"
+palegis_name = "KLUNK"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "caltagirone"
+palegis_name = "CALTAGIRONE"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "saylor"
+palegis_name = "SAYLOR"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "deluca"
+palegis_name = "DeLUCA"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "otten"
+palegis_name = "OTTEN"
+role = "co"
+seq = 4

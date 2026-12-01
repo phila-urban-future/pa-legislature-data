@@ -1,0 +1,47 @@
+bill_id = "hb2853"
+chamber = "house"
+outcome = "died"
+palegis_id = "20190HB2853"
+prime_sponsor = "irvin"
+session_year = "2019"
+status = "Referred to JUDICIARY, Sept. 9, 2020 [House]"
+title = "An Act amending Title 23 (Domestic Relations) of the Pennsylvania Consolidated Statutes, in dissolution of marital status, further providing for decree of court."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2019/hb2853"
+
+[[actions]]
+action = "Referred to"
+body = "JUDICIARY"
+chamber = "house"
+date = "2020-09-09"
+full_action = "Referred to JUDICIARY, Sept. 9, 2020 [House]"
+pn = "4345"
+seq = 1
+
+[[printers_numbers]]
+pn = "4345"
+seq = 1
+
+[[sponsors]]
+member_id = "irvin"
+palegis_name = "IRVIN"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "ryan"
+palegis_name = "RYAN"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "rozzi"
+palegis_name = "ROZZI"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "gaydos"
+palegis_name = "GAYDOS"
+role = "co"
+seq = 3

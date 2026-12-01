@@ -1,0 +1,35 @@
+bill_id = "sb865"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20190SB0865"
+prime_sponsor = "mensch"
+session_year = "2019"
+status = "Referred to JUDICIARY, Sept. 30, 2019 [Senate]"
+title = "An Act amending Title 18 (Crimes and Offenses) of the Pennsylvania Consolidated Statutes, in firearms and other dangerous articles, further providing for persons not to possess, use, manufacture, control, sell or transfer firearms."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2019/sb865"
+
+[[actions]]
+action = "Referred to"
+body = "JUDICIARY"
+chamber = "senate"
+date = "2019-09-30"
+full_action = "Referred to JUDICIARY, Sept. 30, 2019 [Senate]"
+pn = "1226"
+seq = 1
+
+[[printers_numbers]]
+pn = "1226"
+seq = 1
+
+[[sponsors]]
+member_id = "mensch"
+palegis_name = "MENSCH"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "hughes"
+palegis_name = "HUGHES"
+role = "co"
+seq = 1

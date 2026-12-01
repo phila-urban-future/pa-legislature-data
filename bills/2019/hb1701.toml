@@ -1,0 +1,53 @@
+bill_id = "hb1701"
+chamber = "house"
+outcome = "died"
+palegis_id = "20190HB1701"
+prime_sponsor = "murt"
+session_year = "2019"
+status = "Referred to JUDICIARY, July 8, 2019 [House]"
+title = "An Act amending Title 42 (Judiciary and Judicial Procedure) of the Pennsylvania Consolidated Statutes, in sentencing, further providing for sexual offenses and tier system."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2019/hb1701"
+
+[[actions]]
+action = "Referred to"
+body = "JUDICIARY"
+chamber = "house"
+date = "2019-07-08"
+full_action = "Referred to JUDICIARY, July 8, 2019 [House]"
+pn = "2293"
+seq = 1
+
+[[printers_numbers]]
+pn = "2293"
+seq = 1
+
+[[sponsors]]
+member_id = "murt"
+palegis_name = "MURT"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "galloway"
+palegis_name = "GALLOWAY"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "kinsey"
+palegis_name = "KINSEY"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "hill_evans"
+palegis_name = "HILL-EVANS"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "ciresi"
+palegis_name = "CIRESI"
+role = "co"
+seq = 4

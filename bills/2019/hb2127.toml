@@ -1,0 +1,59 @@
+bill_id = "hb2127"
+chamber = "house"
+outcome = "died"
+palegis_id = "20190HB2127"
+prime_sponsor = "rothman_h87"
+session_year = "2019"
+status = "Referred to PROFESSIONAL LICENSURE, Dec. 16, 2019 [House]"
+title = 'An Act amending the act of July 2, 1993 (P.L.345, No.48), entitled "An act empowering the General Counsel or his designee to issue subpoenas for certain licensing board activities; providing for hearing examiners in the Bureau of Professional and Occupational Affairs; providing additional powers to the Commissioner of Professional and Occupational Affairs; and further providing for civil penalties and license suspension," further providing for hearing examiners.'
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2019/hb2127"
+
+[[actions]]
+action = "Referred to"
+body = "PROFESSIONAL LICENSURE"
+chamber = "house"
+date = "2019-12-16"
+full_action = "Referred to PROFESSIONAL LICENSURE, Dec. 16, 2019 [House]"
+pn = "3027"
+seq = 1
+
+[[printers_numbers]]
+pn = "3027"
+seq = 1
+
+[[sponsors]]
+member_id = "rothman_h87"
+palegis_name = "ROTHMAN"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "mullins"
+palegis_name = "MULLINS"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "bernstine_h10"
+palegis_name = "BERNSTINE"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "freeman"
+palegis_name = "FREEMAN"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "kosierowski"
+palegis_name = "KOSIEROWSKI"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "hill_evans"
+palegis_name = "HILL-EVANS"
+role = "co"
+seq = 5

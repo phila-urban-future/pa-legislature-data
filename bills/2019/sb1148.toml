@@ -1,0 +1,63 @@
+bill_id = "sb1148"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20190SB1148"
+prime_sponsor = "browne"
+session_year = "2019"
+status = "Re-committed to APPROPRIATIONS, May 12, 2020 [Senate]"
+title = "A Supplement to the act of June 28, 2019 (P.L.839, No.1A), known as the General Appropriation Act of 2019, adding Federal appropriations to the Executive Department of the Commonwealth for the fiscal year July 1, 2019, to June 30, 2020."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2019/sb1148"
+
+[[actions]]
+action = "Referred to"
+body = "APPROPRIATIONS"
+chamber = "senate"
+date = "2020-05-08"
+full_action = "Referred to APPROPRIATIONS, May 8, 2020 [Senate]"
+pn = "1685"
+seq = 1
+
+[[actions]]
+action = "Reported as committed"
+body = "APPROPRIATIONS"
+chamber = "senate"
+date = "2020-05-11"
+full_action = "Reported as committed, May 11, 2020 [Senate]"
+pn = "1685"
+seq = 2
+
+[[actions]]
+action = "First consideration"
+chamber = "senate"
+date = "2020-05-11"
+full_action = "First consideration, May 11, 2020 [Senate]"
+pn = "1685"
+seq = 3
+
+[[actions]]
+action = "Second consideration"
+chamber = "senate"
+date = "2020-05-12"
+full_action = "Second consideration, May 12, 2020 [Senate]"
+pn = "1685"
+seq = 4
+
+[[actions]]
+action = "Re-committed to"
+body = "APPROPRIATIONS"
+chamber = "senate"
+date = "2020-05-12"
+full_action = "Re-committed to APPROPRIATIONS, May 12, 2020 [Senate]"
+pn = "1685"
+seq = 5
+
+[[printers_numbers]]
+pn = "1685"
+seq = 1
+
+[[sponsors]]
+member_id = "browne"
+palegis_name = "BROWNE"
+role = "prime"
+seq = 0

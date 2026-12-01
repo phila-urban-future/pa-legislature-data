@@ -1,0 +1,53 @@
+bill_id = "hb610"
+chamber = "house"
+outcome = "died"
+palegis_id = "20190HB0610"
+prime_sponsor = "deluca"
+session_year = "2019"
+status = "Referred to FINANCE, Feb. 28, 2019 [House]"
+title = "An Act amending the act of June 27, 2006 (1st Sp.Sess., P.L.1873, No.1), known as the Taxpayer Relief Act, in taxation by school districts, further providing for public referendum requirements for increasing certain taxes."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2019/hb610"
+
+[[actions]]
+action = "Referred to"
+body = "FINANCE"
+chamber = "house"
+date = "2019-02-28"
+full_action = "Referred to FINANCE, Feb. 28, 2019 [House]"
+pn = "0605"
+seq = 1
+
+[[printers_numbers]]
+pn = "0605"
+seq = 1
+
+[[sponsors]]
+member_id = "deluca"
+palegis_name = "DeLUCA"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "hill_evans"
+palegis_name = "HILL-EVANS"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "caltagirone"
+palegis_name = "CALTAGIRONE"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "diamond"
+palegis_name = "DIAMOND"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "irvin"
+palegis_name = "IRVIN"
+role = "co"
+seq = 4

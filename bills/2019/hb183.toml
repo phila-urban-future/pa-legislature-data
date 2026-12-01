@@ -1,0 +1,65 @@
+bill_id = "hb183"
+chamber = "house"
+outcome = "died"
+palegis_id = "20190HB0183"
+prime_sponsor = "quinn_h168"
+session_year = "2019"
+status = "Referred to STATE GOVERNMENT, Jan. 28, 2019 [House]"
+title = "An Act requiring the design, construction and renovation of certain State-owned or State-leased buildings to comply with specified energy and environmental building standards; and providing for powers and duties of the Department of General Services."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2019/hb183"
+
+[[actions]]
+action = "Referred to"
+body = "STATE GOVERNMENT"
+chamber = "house"
+date = "2019-01-28"
+full_action = "Referred to STATE GOVERNMENT, Jan. 28, 2019 [House]"
+pn = "0155"
+seq = 1
+
+[[printers_numbers]]
+pn = "0155"
+seq = 1
+
+[[sponsors]]
+member_id = "quinn_h168"
+palegis_name = "QUINN"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "freeman"
+palegis_name = "FREEMAN"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "davis_h35"
+palegis_name = "A. DAVIS"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "hill_evans"
+palegis_name = "HILL-EVANS"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "conklin"
+palegis_name = "CONKLIN"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "rabb"
+palegis_name = "RABB"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "samuelson"
+palegis_name = "SAMUELSON"
+role = "co"
+seq = 6

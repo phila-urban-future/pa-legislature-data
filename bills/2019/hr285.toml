@@ -1,0 +1,57 @@
+bill_id = "hr285"
+chamber = "house"
+outcome = "passed"
+palegis_id = "20190HR0285"
+prime_sponsor = "bradford"
+session_year = "2019"
+status = "(Remarks see House Journal Page 880), May 15, 2019 [House]"
+title = "A Resolution commemorating the 100th anniversary of the Pennsylvania Public School Employees' Retirement System on July 1, 2019."
+type = "House Resolution"
+url = "https://www.palegis.us/legislation/bills/2019/hr285"
+
+[[actions]]
+action = "INTRODUCED AS NONCONTROVERSIAL RESOLUTION UNDER RULE 35"
+chamber = "house"
+date = "2019-04-30"
+full_action = "INTRODUCED AS NONCONTROVERSIAL RESOLUTION UNDER RULE 35, April 30, 2019 [House]"
+pn = "1621"
+seq = 1
+
+[[actions]]
+action = "Adopted"
+chamber = "house"
+date = "2019-05-15"
+full_action = "Adopted, May 15, 2019 (194-0) [House]"
+pn = "1621"
+seq = 2
+tally = "194-0"
+
+[[actions]]
+action = "(Remarks see House Journal Page"
+chamber = "house"
+date = "2019-05-15"
+full_action = "(Remarks see House Journal Page 880), May 15, 2019 [House]"
+pn = "1621"
+seq = 3
+
+[[printers_numbers]]
+pn = "1621"
+seq = 1
+
+[[sponsors]]
+member_id = "bradford"
+palegis_name = "BRADFORD"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "keller_h85"
+palegis_name = "F. KELLER"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "malagari"
+palegis_name = "MALAGARI"
+role = "co"
+seq = 2

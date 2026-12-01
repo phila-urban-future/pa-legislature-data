@@ -1,0 +1,29 @@
+bill_id = "hb2880"
+chamber = "house"
+outcome = "died"
+palegis_id = "20190HB2880"
+prime_sponsor = "grove"
+session_year = "2019"
+status = "Referred to LIQUOR CONTROL, Sept. 18, 2020 [House]"
+title = 'An Act repealing the act of June 9, 1936 (Sp.Sess.1, P.L. 13, No. 4), entitled "An act imposing an emergency State tax on liquor, as herein defined, sold by the Pennsylvania Liquor Control Board; providing for the collection and payment of such tax; and imposing duties upon the Department of Revenue and the Pennsylvania Liquor Control Board."'
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2019/hb2880"
+
+[[actions]]
+action = "Referred to"
+body = "LIQUOR CONTROL"
+chamber = "house"
+date = "2020-09-18"
+full_action = "Referred to LIQUOR CONTROL, Sept. 18, 2020 [House]"
+pn = "4400"
+seq = 1
+
+[[printers_numbers]]
+pn = "4400"
+seq = 1
+
+[[sponsors]]
+member_id = "grove"
+palegis_name = "GROVE"
+role = "prime"
+seq = 0

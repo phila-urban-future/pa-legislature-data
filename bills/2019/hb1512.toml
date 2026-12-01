@@ -1,0 +1,118 @@
+bill_id = "hb1512"
+chamber = "house"
+outcome = "died"
+palegis_id = "20190HB1512"
+prime_sponsor = "topper"
+session_year = "2019"
+status = "Laid on the table, Dec. 10, 2019 [House]"
+title = "An Act amending the act of April 12, 1951 (P.L.90, No.21), known as the Liquor Code, in Pennsylvania Liquor Control Board, further providing for general powers of board."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2019/hb1512"
+
+[[actions]]
+action = "Referred to"
+body = "LIQUOR CONTROL"
+chamber = "house"
+date = "2019-05-29"
+full_action = "Referred to LIQUOR CONTROL, May 29, 2019 [House]"
+pn = "1908"
+seq = 1
+
+[[actions]]
+action = "Reported as committed"
+body = "LIQUOR CONTROL"
+chamber = "house"
+date = "2019-09-19"
+full_action = "Reported as committed, Sept. 19, 2019 [House]"
+pn = "1908"
+seq = 2
+
+[[actions]]
+action = "First consideration"
+chamber = "house"
+date = "2019-09-19"
+full_action = "First consideration, Sept. 19, 2019 [House]"
+pn = "1908"
+seq = 3
+
+[[actions]]
+action = "Laid on the table"
+chamber = "house"
+date = "2019-09-19"
+full_action = "Laid on the table, Sept. 19, 2019 [House]"
+pn = "1908"
+seq = 4
+
+[[actions]]
+action = "Removed from table"
+chamber = "house"
+date = "2019-12-10"
+full_action = "Removed from table, Dec. 10, 2019 [House]"
+pn = "1908"
+seq = 5
+
+[[actions]]
+action = "Laid on the table"
+chamber = "house"
+date = "2019-12-10"
+full_action = "Laid on the table, Dec. 10, 2019 [House]"
+pn = "1908"
+seq = 6
+
+[[printers_numbers]]
+pn = "1908"
+seq = 1
+
+[[sponsors]]
+member_id = "topper"
+palegis_name = "TOPPER"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "bernstine_h10"
+palegis_name = "BERNSTINE"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "dunbar"
+palegis_name = "DUNBAR"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "moul"
+palegis_name = "MOUL"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "reese"
+palegis_name = "REESE"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "rothman_h87"
+palegis_name = "ROTHMAN"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "pyle"
+palegis_name = "PYLE"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "staats"
+palegis_name = "STAATS"
+role = "co"
+seq = 7
+
+[[sponsors]]
+member_id = "mustello"
+palegis_name = "MUSTELLO"
+role = "co"
+seq = 8

@@ -1,0 +1,36 @@
+bill_id = "sr236"
+chamber = "senate"
+outcome = "passed"
+palegis_id = "20190SR0236"
+prime_sponsor = "ward_kim"
+session_year = "2019"
+status = "(Remarks see Senate Journal Page 924), Oct. 21, 2019 [Senate]"
+title = 'A Resolution designating the week of October 20 through 26, 2019, as "Respiratory Care Week" in Pennsylvania and commending respiratory therapists for their outstanding contributions to health care.'
+type = "Senate Resolution"
+url = "https://www.palegis.us/legislation/bills/2019/sr236"
+
+[[actions]]
+action = "Introduced and adopted"
+chamber = "senate"
+date = "2019-10-21"
+full_action = "Introduced and adopted, Oct. 21, 2019 [Senate]"
+pn = "1269"
+seq = 1
+
+[[actions]]
+action = "(Remarks see Senate Journal Page"
+chamber = "senate"
+date = "2019-10-21"
+full_action = "(Remarks see Senate Journal Page 924), Oct. 21, 2019 [Senate]"
+pn = "1269"
+seq = 2
+
+[[printers_numbers]]
+pn = "1269"
+seq = 1
+
+[[sponsors]]
+member_id = "ward_kim"
+palegis_name = "K. WARD"
+role = "prime"
+seq = 0

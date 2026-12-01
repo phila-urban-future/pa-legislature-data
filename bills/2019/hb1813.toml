@@ -1,0 +1,53 @@
+bill_id = "hb1813"
+chamber = "house"
+outcome = "died"
+palegis_id = "20190HB1813"
+prime_sponsor = "otten"
+session_year = "2019"
+status = "Referred to LOCAL GOVERNMENT, Sept. 17, 2019 [House]"
+title = "A Joint Resolution proposing an amendment to the Constitution of the Commonwealth of Pennsylvania, in declaration of rights, providing for right to local self-government."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2019/hb1813"
+
+[[actions]]
+action = "Referred to"
+body = "LOCAL GOVERNMENT"
+chamber = "house"
+date = "2019-09-17"
+full_action = "Referred to LOCAL GOVERNMENT, Sept. 17, 2019 [House]"
+pn = "2479"
+seq = 1
+
+[[printers_numbers]]
+pn = "2479"
+seq = 1
+
+[[sponsors]]
+member_id = "otten"
+palegis_name = "OTTEN"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "schlossberg"
+palegis_name = "SCHLOSSBERG"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "kenyatta"
+palegis_name = "KENYATTA"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "johnson_harrell"
+palegis_name = "JOHNSON-HARRELL"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "rabb"
+palegis_name = "RABB"
+role = "co"
+seq = 4

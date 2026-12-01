@@ -1,0 +1,41 @@
+bill_id = "sr326"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20190SR0326"
+prime_sponsor = "santarsiero"
+session_year = "2019"
+status = "Referred to HEALTH AND HUMAN SERVICES, May 8, 2020 [Senate]"
+title = "A Resolution urging the President of the United States, White House staff and Federal public health officials to use the Federal Government's power to order the manufacturing of essential testing supplies, procure supplies for widespread testing and direct needed resources to states, including Pennsylvania, to mitigate additional exposure to COVID-19 due to widespread business reopenings."
+type = "Senate Resolution"
+url = "https://www.palegis.us/legislation/bills/2019/sr326"
+
+[[actions]]
+action = "Referred to"
+body = "HEALTH AND HUMAN SERVICES"
+chamber = "senate"
+date = "2020-05-08"
+full_action = "Referred to HEALTH AND HUMAN SERVICES, May 8, 2020 [Senate]"
+pn = "1679"
+seq = 1
+
+[[printers_numbers]]
+pn = "1679"
+seq = 1
+
+[[sponsors]]
+member_id = "santarsiero"
+palegis_name = "SANTARSIERO"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "muth"
+palegis_name = "MUTH"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "dinniman"
+palegis_name = "DINNIMAN"
+role = "co"
+seq = 2

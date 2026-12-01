@@ -1,0 +1,53 @@
+bill_id = "hb839"
+chamber = "house"
+outcome = "died"
+palegis_id = "20190HB0839"
+prime_sponsor = "murt"
+session_year = "2019"
+status = "Referred to STATE GOVERNMENT, March 14, 2019 [House]"
+title = "An Act prohibiting Commonwealth agencies from paying bonuses to employees; and imposing penalties."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2019/hb839"
+
+[[actions]]
+action = "Referred to"
+body = "STATE GOVERNMENT"
+chamber = "house"
+date = "2019-03-14"
+full_action = "Referred to STATE GOVERNMENT, March 14, 2019 [House]"
+pn = "0939"
+seq = 1
+
+[[printers_numbers]]
+pn = "0939"
+seq = 1
+
+[[sponsors]]
+member_id = "murt"
+palegis_name = "MURT"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "zimmerman"
+palegis_name = "ZIMMERMAN"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "james"
+palegis_name = "JAMES"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "caltagirone"
+palegis_name = "CALTAGIRONE"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "gillen"
+palegis_name = "GILLEN"
+role = "co"
+seq = 4

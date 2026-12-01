@@ -1,0 +1,46 @@
+bill_id = "sr257"
+chamber = "senate"
+outcome = "passed"
+palegis_id = "20190SR0257"
+prime_sponsor = "schwank"
+session_year = "2019"
+status = "Introduced and adopted, Oct. 22, 2019 [Senate]"
+title = 'A Resolution designating December 1, 2019, as "Penske Truck Leasing Day" in Pennsylvania.'
+type = "Senate Resolution"
+url = "https://www.palegis.us/legislation/bills/2019/sr257"
+
+[[actions]]
+action = "Introduced and adopted"
+chamber = "senate"
+date = "2019-10-22"
+full_action = "Introduced and adopted, Oct. 22, 2019 [Senate]"
+pn = "1300"
+seq = 1
+
+[[printers_numbers]]
+pn = "1300"
+seq = 1
+
+[[sponsors]]
+member_id = "schwank"
+palegis_name = "SCHWANK"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "mensch"
+palegis_name = "MENSCH"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "argall"
+palegis_name = "ARGALL"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "muth"
+palegis_name = "MUTH"
+role = "co"
+seq = 3

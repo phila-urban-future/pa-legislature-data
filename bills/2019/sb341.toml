@@ -1,0 +1,47 @@
+bill_id = "sb341"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20190SB0341"
+prime_sponsor = "killion_s9"
+session_year = "2019"
+status = "Referred to CONSUMER PROTECTION AND PROFESSIONAL LICENSURE, Feb. 26, 2019 [Senate]"
+title = "An Act amending the act of October 5, 1978 (P.L.1109, No.261), known as the Osteopathic Medical Practice Act, further providing for genetic counselor."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2019/sb341"
+
+[[actions]]
+action = "Referred to"
+body = "CONSUMER PROTECTION AND PROFESSIONAL LICENSURE"
+chamber = "senate"
+date = "2019-02-26"
+full_action = "Referred to CONSUMER PROTECTION AND PROFESSIONAL LICENSURE, Feb. 26, 2019 [Senate]"
+pn = "0321"
+seq = 1
+
+[[printers_numbers]]
+pn = "0321"
+seq = 1
+
+[[sponsors]]
+member_id = "killion_s9"
+palegis_name = "KILLION"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "phillips_hill"
+palegis_name = "PHILLIPS-HILL"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "schwank"
+palegis_name = "SCHWANK"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "stefano"
+palegis_name = "STEFANO"
+role = "co"
+seq = 3

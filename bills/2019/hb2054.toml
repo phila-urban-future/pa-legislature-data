@@ -1,0 +1,59 @@
+bill_id = "hb2054"
+chamber = "house"
+outcome = "died"
+palegis_id = "20190HB2054"
+prime_sponsor = "knowles"
+session_year = "2019"
+status = "Referred to LOCAL GOVERNMENT, Nov. 18, 2019 [House]"
+title = "An Act amending the act of April 9, 1929 (P.L.343, No.176), known as The Fiscal Code, in procedure for disbursement of money from State Treasury, prohibiting payments to municipalities that establish or operate supervised safe injection sites."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2019/hb2054"
+
+[[actions]]
+action = "Referred to"
+body = "LOCAL GOVERNMENT"
+chamber = "house"
+date = "2019-11-18"
+full_action = "Referred to LOCAL GOVERNMENT, Nov. 18, 2019 [House]"
+pn = "2882"
+seq = 1
+
+[[printers_numbers]]
+pn = "2882"
+seq = 1
+
+[[sponsors]]
+member_id = "knowles"
+palegis_name = "KNOWLES"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "ryan"
+palegis_name = "RYAN"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "bernstine_h10"
+palegis_name = "BERNSTINE"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "zimmerman"
+palegis_name = "ZIMMERMAN"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "oberlander"
+palegis_name = "OBERLANDER"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "metcalfe"
+palegis_name = "METCALFE"
+role = "co"
+seq = 5

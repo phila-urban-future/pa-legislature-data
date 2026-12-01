@@ -1,0 +1,59 @@
+bill_id = "hb2527"
+chamber = "house"
+outcome = "died"
+palegis_id = "20190HB2527"
+prime_sponsor = "brooks_h54"
+session_year = "2019"
+status = "Referred to STATE GOVERNMENT, May 19, 2020 [House]"
+title = "An Act amending the act of June 3, 1937 (P.L.1333, No.320), known as the Pennsylvania Election Code, in county boards of elections, further providing for powers and duties of county boards."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2019/hb2527"
+
+[[actions]]
+action = "Referred to"
+body = "STATE GOVERNMENT"
+chamber = "house"
+date = "2020-05-19"
+full_action = "Referred to STATE GOVERNMENT, May 19, 2020 [House]"
+pn = "3779"
+seq = 1
+
+[[printers_numbers]]
+pn = "3779"
+seq = 1
+
+[[sponsors]]
+member_id = "brooks_h54"
+palegis_name = "BROOKS"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "thomas_h178"
+palegis_name = "THOMAS"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "hill_evans"
+palegis_name = "HILL-EVANS"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "neilson"
+palegis_name = "NEILSON"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "davis"
+palegis_name = "T. DAVIS"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "jozwiak"
+palegis_name = "JOZWIAK"
+role = "co"
+seq = 5

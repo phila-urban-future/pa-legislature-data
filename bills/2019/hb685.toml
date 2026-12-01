@@ -1,0 +1,59 @@
+bill_id = "hb685"
+chamber = "house"
+outcome = "died"
+palegis_id = "20190HB0685"
+prime_sponsor = "sonney"
+session_year = "2019"
+status = "Referred to ENVIRONMENTAL RESOURCES AND ENERGY, March 1, 2019 [House]"
+title = "An Act authorizing the Department of General Services to lease submerged lands within Erie County for the assessment, development, construction and operation of utility scale offshore wind or solar energy generation facilities; providing for collection of royalty payments; establishing the Lake Erie Large-Scale Energy System Development Fund; and providing for distributions and transfers from the fund."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2019/hb685"
+
+[[actions]]
+action = "Referred to"
+body = "ENVIRONMENTAL RESOURCES AND ENERGY"
+chamber = "house"
+date = "2019-03-01"
+full_action = "Referred to ENVIRONMENTAL RESOURCES AND ENERGY, March 1, 2019 [House]"
+pn = "0698"
+seq = 1
+
+[[printers_numbers]]
+pn = "0698"
+seq = 1
+
+[[sponsors]]
+member_id = "sonney"
+palegis_name = "SONNEY"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "deluca"
+palegis_name = "DeLUCA"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "harkins"
+palegis_name = "HARKINS"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "lawrence"
+palegis_name = "LAWRENCE"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "millard"
+palegis_name = "MILLARD"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "zimmerman"
+palegis_name = "ZIMMERMAN"
+role = "co"
+seq = 5

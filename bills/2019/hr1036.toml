@@ -1,0 +1,91 @@
+bill_id = "hr1036"
+chamber = "house"
+outcome = "passed"
+palegis_id = "20190HR1036"
+prime_sponsor = "mackenzie_h134"
+session_year = "2019"
+status = "Adopted, Oct. 19, 2020 (202-0) [House]"
+title = 'A Resolution recognizing the week of October 11 through 17, 2020, as "International Sterile Processing Week" in Pennsylvania.'
+type = "House Resolution"
+url = "https://www.palegis.us/legislation/bills/2019/hr1036"
+
+[[actions]]
+action = "INTRODUCED AS NONCONTROVERSIAL RESOLUTION UNDER RULE 35"
+chamber = "house"
+date = "2020-10-01"
+full_action = "INTRODUCED AS NONCONTROVERSIAL RESOLUTION UNDER RULE 35, Oct. 1, 2020 [House]"
+pn = "4462"
+seq = 1
+
+[[actions]]
+action = "Adopted"
+chamber = "house"
+date = "2020-10-19"
+full_action = "Adopted, Oct. 19, 2020 (202-0) [House]"
+pn = "4462"
+seq = 2
+tally = "202-0"
+
+[[printers_numbers]]
+pn = "4462"
+seq = 1
+
+[[sponsors]]
+member_id = "mackenzie_h134"
+palegis_name = "MACKENZIE"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "brown_h189"
+palegis_name = "BROWN"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "burns"
+palegis_name = "BURNS"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "culver_schlegel"
+palegis_name = "SCHLEGEL CULVER"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "heffley"
+palegis_name = "HEFFLEY"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "kinsey"
+palegis_name = "KINSEY"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "kortz"
+palegis_name = "KORTZ"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "mcneill"
+palegis_name = "McNEILL"
+role = "co"
+seq = 7
+
+[[sponsors]]
+member_id = "cox"
+palegis_name = "COX"
+role = "co"
+seq = 8
+
+[[sponsors]]
+member_id = "mentzer"
+palegis_name = "MENTZER"
+role = "co"
+seq = 9

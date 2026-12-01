@@ -1,0 +1,29 @@
+bill_id = "hr801"
+chamber = "house"
+outcome = "died"
+palegis_id = "20190HR0801"
+prime_sponsor = "schemel"
+session_year = "2019"
+status = "Referred to HEALTH, March 10, 2020 [House]"
+title = "A Resolution encouraging members of the General Assembly to convene public hearings to receive testimony from medical professionals regarding the appropriate standards of care for children with gender dysphoria."
+type = "House Resolution"
+url = "https://www.palegis.us/legislation/bills/2019/hr801"
+
+[[actions]]
+action = "Referred to"
+body = "HEALTH"
+chamber = "house"
+date = "2020-03-10"
+full_action = "Referred to HEALTH, March 10, 2020 [House]"
+pn = "3426"
+seq = 1
+
+[[printers_numbers]]
+pn = "3426"
+seq = 1
+
+[[sponsors]]
+member_id = "schemel"
+palegis_name = "SCHEMEL"
+role = "prime"
+seq = 0

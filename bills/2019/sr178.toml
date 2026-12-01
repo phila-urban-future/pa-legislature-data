@@ -1,0 +1,36 @@
+bill_id = "sr178"
+chamber = "senate"
+outcome = "passed"
+palegis_id = "20190SR0178"
+prime_sponsor = "fontana"
+session_year = "2019"
+status = "(Remarks see Senate Journal Page 676-677), June 19, 2019 [Senate]"
+title = "A Resolution recognizing PHEAA's new PA Forward Student Loan Program as a cooperative effort utilizing Commonwealth resources for students and families in Pennsylvania."
+type = "Senate Resolution"
+url = "https://www.palegis.us/legislation/bills/2019/sr178"
+
+[[actions]]
+action = "Introduced and adopted"
+chamber = "senate"
+date = "2019-06-19"
+full_action = "Introduced and adopted, June 19, 2019 [Senate]"
+pn = "1033"
+seq = 1
+
+[[actions]]
+action = "(Remarks see Senate Journal Page"
+chamber = "senate"
+date = "2019-06-19"
+full_action = "(Remarks see Senate Journal Page 676-677), June 19, 2019 [Senate]"
+pn = "1033"
+seq = 2
+
+[[printers_numbers]]
+pn = "1033"
+seq = 1
+
+[[sponsors]]
+member_id = "fontana"
+palegis_name = "FONTANA"
+role = "prime"
+seq = 0

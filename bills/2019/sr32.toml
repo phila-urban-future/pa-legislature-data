@@ -1,0 +1,29 @@
+bill_id = "sr32"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20190SR0032"
+prime_sponsor = "haywood"
+session_year = "2019"
+status = "Referred to RULES AND EXECUTIVE NOMINATIONS, Feb. 26, 2019 [Senate]"
+title = "A Resolution urging the United States House of Representatives to consider the adoption of articles of impeachment against President Donald J. Trump."
+type = "Senate Resolution"
+url = "https://www.palegis.us/legislation/bills/2019/sr32"
+
+[[actions]]
+action = "Referred to"
+body = "RULES AND EXECUTIVE NOMINATIONS"
+chamber = "senate"
+date = "2019-02-26"
+full_action = "Referred to RULES AND EXECUTIVE NOMINATIONS, Feb. 26, 2019 [Senate]"
+pn = "0322"
+seq = 1
+
+[[printers_numbers]]
+pn = "0322"
+seq = 1
+
+[[sponsors]]
+member_id = "haywood"
+palegis_name = "HAYWOOD"
+role = "prime"
+seq = 0

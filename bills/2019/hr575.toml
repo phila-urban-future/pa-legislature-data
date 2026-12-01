@@ -1,0 +1,29 @@
+bill_id = "hr575"
+chamber = "house"
+outcome = "died"
+palegis_id = "20190HR0575"
+prime_sponsor = "murt"
+session_year = "2019"
+status = "Referred to GAME AND FISHERIES, Oct. 21, 2019 [House]"
+title = 'A Resolution designating the month of November 2019 as "Commonwealth Hunters Recognition Month" in Pennsylvania.'
+type = "House Resolution"
+url = "https://www.palegis.us/legislation/bills/2019/hr575"
+
+[[actions]]
+action = "Referred to"
+body = "GAME AND FISHERIES"
+chamber = "house"
+date = "2019-10-21"
+full_action = "Referred to GAME AND FISHERIES, Oct. 21, 2019 [House]"
+pn = "2721"
+seq = 1
+
+[[printers_numbers]]
+pn = "2721"
+seq = 1
+
+[[sponsors]]
+member_id = "murt"
+palegis_name = "MURT"
+role = "prime"
+seq = 0

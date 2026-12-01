@@ -1,0 +1,53 @@
+bill_id = "hb2606"
+chamber = "house"
+outcome = "died"
+palegis_id = "20190HB2606"
+prime_sponsor = "day"
+session_year = "2019"
+status = "Referred to STATE GOVERNMENT, June 23, 2020 [House]"
+title = "An Act amending the act of June 3, 1937 (P.L.1333, No.320), known as the Pennsylvania Election Code, providing for Congressional district standards."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2019/hb2606"
+
+[[actions]]
+action = "Referred to"
+body = "STATE GOVERNMENT"
+chamber = "house"
+date = "2020-06-23"
+full_action = "Referred to STATE GOVERNMENT, June 23, 2020 [House]"
+pn = "3958"
+seq = 1
+
+[[printers_numbers]]
+pn = "3958"
+seq = 1
+
+[[sponsors]]
+member_id = "day"
+palegis_name = "DAY"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "youngblood"
+palegis_name = "YOUNGBLOOD"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "rozzi"
+palegis_name = "ROZZI"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "sappey"
+palegis_name = "SAPPEY"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "ciresi"
+palegis_name = "CIRESI"
+role = "co"
+seq = 4

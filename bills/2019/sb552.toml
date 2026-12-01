@@ -1,0 +1,91 @@
+bill_id = "sb552"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20190SB0552"
+prime_sponsor = "stefano"
+session_year = "2019"
+status = "Re-referred to APPROPRIATIONS, May 8, 2019 [Senate]"
+title = "An Act amending Title 34 (Game) of the Pennsylvania Consolidated Statutes, in Pennsylvania Game Commission, further providing for powers and duties of commission and for accountability; and, in hunting and furtaking licenses, further providing for license costs and fees and making an editorial change."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2019/sb552"
+
+[[actions]]
+action = "Referred to"
+body = "GAME AND FISHERIES"
+chamber = "senate"
+date = "2019-04-16"
+full_action = "Referred to GAME AND FISHERIES, April 16, 2019 [Senate]"
+pn = "0615"
+seq = 1
+
+[[actions]]
+action = "Reported as amended"
+body = "GAME AND FISHERIES"
+chamber = "senate"
+date = "2019-05-07"
+full_action = "Reported as amended, May 7, 2019 [Senate]"
+pn = "0728"
+seq = 2
+
+[[actions]]
+action = "First consideration"
+chamber = "senate"
+date = "2019-05-07"
+full_action = "First consideration, May 7, 2019 [Senate]"
+pn = "0728"
+seq = 3
+
+[[actions]]
+action = "Second consideration"
+chamber = "senate"
+date = "2019-05-08"
+full_action = "Second consideration, May 8, 2019 [Senate]"
+pn = "0728"
+seq = 4
+
+[[actions]]
+action = "Re-referred to"
+body = "APPROPRIATIONS"
+chamber = "senate"
+date = "2019-05-08"
+full_action = "Re-referred to APPROPRIATIONS, May 8, 2019 [Senate]"
+pn = "0728"
+seq = 5
+
+[[printers_numbers]]
+pn = "0728"
+seq = 1
+
+[[printers_numbers]]
+pn = "0615"
+seq = 2
+
+[[sponsors]]
+member_id = "stefano"
+palegis_name = "STEFANO"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "ward_kim"
+palegis_name = "K. WARD"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "brewster"
+palegis_name = "BREWSTER"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "costa"
+palegis_name = "COSTA"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "scavello"
+palegis_name = "SCAVELLO"
+role = "co"
+seq = 4

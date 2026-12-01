@@ -1,0 +1,35 @@
+bill_id = "hb2364"
+chamber = "house"
+outcome = "died"
+palegis_id = "20190HB2364"
+prime_sponsor = "donatucci"
+session_year = "2019"
+status = "Referred to JUDICIARY, March 13, 2020 [House]"
+title = "An Act amending the act of April 14, 1972 (P.L.233, No.64), known as The Controlled Substance, Drug, Device and Cosmetic Act, further providing for prohibited acts and penalties and for effect on local ordinances."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2019/hb2364"
+
+[[actions]]
+action = "Referred to"
+body = "JUDICIARY"
+chamber = "house"
+date = "2020-03-13"
+full_action = "Referred to JUDICIARY, March 13, 2020 [House]"
+pn = "3463"
+seq = 1
+
+[[printers_numbers]]
+pn = "3463"
+seq = 1
+
+[[sponsors]]
+member_id = "donatucci"
+palegis_name = "DONATUCCI"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "gainey"
+palegis_name = "GAINEY"
+role = "co"
+seq = 1

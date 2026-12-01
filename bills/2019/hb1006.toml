@@ -1,0 +1,77 @@
+bill_id = "hb1006"
+chamber = "house"
+outcome = "died"
+palegis_id = "20190HB1006"
+prime_sponsor = "davis_h35"
+session_year = "2019"
+status = "Referred to LOCAL GOVERNMENT, April 2, 2019 [House]"
+title = "An Act amending Title 53 (Municipalities Generally) of the Pennsylvania Consolidated Statutes, in general provisions, providing for Municipal Police Enhancement Consolidation Grant Program and establishing the Municipal Police Enhancement Consolidation Grant Program Fund."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2019/hb1006"
+
+[[actions]]
+action = "Referred to"
+body = "LOCAL GOVERNMENT"
+chamber = "house"
+date = "2019-04-02"
+full_action = "Referred to LOCAL GOVERNMENT, April 2, 2019 [House]"
+pn = "1156"
+seq = 1
+
+[[printers_numbers]]
+pn = "1156"
+seq = 1
+
+[[sponsors]]
+member_id = "davis_h35"
+palegis_name = "A. DAVIS"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "webster"
+palegis_name = "WEBSTER"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "otten"
+palegis_name = "OTTEN"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "mcclinton"
+palegis_name = "McCLINTON"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "neilson"
+palegis_name = "NEILSON"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "deluca"
+palegis_name = "DeLUCA"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "madden"
+palegis_name = "MADDEN"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "youngblood"
+palegis_name = "YOUNGBLOOD"
+role = "co"
+seq = 7
+
+[[sponsors]]
+member_id = "frankel"
+palegis_name = "FRANKEL"
+role = "co"
+seq = 8

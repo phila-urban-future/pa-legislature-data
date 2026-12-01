@@ -1,0 +1,65 @@
+bill_id = "sb204"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20190SB0204"
+prime_sponsor = "blake"
+session_year = "2019"
+status = "Referred to LOCAL GOVERNMENT, Feb. 5, 2019 [Senate]"
+title = "An Act amending Title 53 (Municipalities Generally) of the Pennsylvania Consolidated Statutes, in indebtedness and borrowing, further providing for definitions, for classification and authority to issue bonds and notes, for cost of project and for exclusion of other self-liquidating debt to determine net nonelectoral debt or net lease rental debt; in incurring debt and issuing bonds and notes, providing for preliminary filings with the department prior to the issuance of certain debt, further providing for ordinance authorizing issuance of bonds or notes or instruments evidencing lease rental debt, for small borrowing for capital purposes, for debt statement and for submission to department; in miscellaneous provisions, further providing for fees for filing, for certificate of approval of transcript, for effect of failure of timely action by department and for records of department and providing for duties of participants in transactions relating to incurring debt and issuing bonds and notes."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2019/sb204"
+
+[[actions]]
+action = "Referred to"
+body = "LOCAL GOVERNMENT"
+chamber = "senate"
+date = "2019-02-05"
+full_action = "Referred to LOCAL GOVERNMENT, Feb. 5, 2019 [Senate]"
+pn = "0177"
+seq = 1
+
+[[printers_numbers]]
+pn = "0177"
+seq = 1
+
+[[sponsors]]
+member_id = "blake"
+palegis_name = "BLAKE"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "folmer"
+palegis_name = "FOLMER"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "disanto"
+palegis_name = "DiSANTO"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "schwank"
+palegis_name = "SCHWANK"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "costa"
+palegis_name = "COSTA"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "boscola"
+palegis_name = "BOSCOLA"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "browne"
+palegis_name = "BROWNE"
+role = "co"
+seq = 6

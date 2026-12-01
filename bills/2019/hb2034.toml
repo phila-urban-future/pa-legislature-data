@@ -1,0 +1,47 @@
+bill_id = "hb2034"
+chamber = "house"
+outcome = "died"
+palegis_id = "20190HB2034"
+prime_sponsor = "puskaric"
+session_year = "2019"
+status = "Referred to ENVIRONMENTAL RESOURCES AND ENERGY, Nov. 14, 2019 [House]"
+title = "An Act providing for issuance of consolidated general microhydropower permits by the Department of Environmental Protection; and establishing a microhydropower pilot program."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2019/hb2034"
+
+[[actions]]
+action = "Referred to"
+body = "ENVIRONMENTAL RESOURCES AND ENERGY"
+chamber = "house"
+date = "2019-11-14"
+full_action = "Referred to ENVIRONMENTAL RESOURCES AND ENERGY, Nov. 14, 2019 [House]"
+pn = "2861"
+seq = 1
+
+[[printers_numbers]]
+pn = "2861"
+seq = 1
+
+[[sponsors]]
+member_id = "puskaric"
+palegis_name = "PUSKARIC"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "dowling"
+palegis_name = "DOWLING"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "bernstine_h10"
+palegis_name = "BERNSTINE"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "rothman_h87"
+palegis_name = "ROTHMAN"
+role = "co"
+seq = 3

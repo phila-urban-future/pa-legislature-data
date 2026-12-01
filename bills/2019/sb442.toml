@@ -1,0 +1,59 @@
+bill_id = "sb442"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20190SB0442"
+prime_sponsor = "dinniman"
+session_year = "2019"
+status = "Referred to ENVIRONMENTAL RESOURCES AND ENERGY, April 8, 2019 [Senate]"
+title = "An Act amending Title 15 (Corporations and Unincorporated Associations) of the Pennsylvania Consolidated Statutes, in corporate powers, duties and safeguards, further providing for additional powers of certain public utility corporations."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2019/sb442"
+
+[[actions]]
+action = "Referred to"
+body = "ENVIRONMENTAL RESOURCES AND ENERGY"
+chamber = "senate"
+date = "2019-04-08"
+full_action = "Referred to ENVIRONMENTAL RESOURCES AND ENERGY, April 8, 2019 [Senate]"
+pn = "0576"
+seq = 1
+
+[[printers_numbers]]
+pn = "0576"
+seq = 1
+
+[[sponsors]]
+member_id = "dinniman"
+palegis_name = "DINNIMAN"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "folmer"
+palegis_name = "FOLMER"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "muth"
+palegis_name = "MUTH"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "killion_s9"
+palegis_name = "KILLION"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "schwank"
+palegis_name = "SCHWANK"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "kearney"
+palegis_name = "KEARNEY"
+role = "co"
+seq = 5

@@ -1,0 +1,65 @@
+bill_id = "hb2068"
+chamber = "house"
+outcome = "died"
+palegis_id = "20190HB2068"
+prime_sponsor = "hennessey"
+session_year = "2019"
+status = "Referred to TRANSPORTATION, Feb. 24, 2020 [House]"
+title = "An Act amending Title 74 (Transportation) of the Pennsylvania Consolidated Statutes, in public transportation, providing for local mass transit funding."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2019/hb2068"
+
+[[actions]]
+action = "Referred to"
+body = "TRANSPORTATION"
+chamber = "house"
+date = "2020-02-24"
+full_action = "Referred to TRANSPORTATION, Feb. 24, 2020 [House]"
+pn = "3343"
+seq = 1
+
+[[printers_numbers]]
+pn = "3343"
+seq = 1
+
+[[sponsors]]
+member_id = "hennessey"
+palegis_name = "HENNESSEY"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "culver_schlegel"
+palegis_name = "SCHLEGEL CULVER"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "ecker"
+palegis_name = "ECKER"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "solomon"
+palegis_name = "SOLOMON"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "struzzi"
+palegis_name = "STRUZZI"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "ciresi"
+palegis_name = "CIRESI"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "fritz"
+palegis_name = "FRITZ"
+role = "co"
+seq = 6

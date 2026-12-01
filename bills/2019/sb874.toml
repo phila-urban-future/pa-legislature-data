@@ -1,0 +1,35 @@
+bill_id = "sb874"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20190SB0874"
+prime_sponsor = "phillips_hill"
+session_year = "2019"
+status = "Referred to STATE GOVERNMENT, Oct. 8, 2019 [Senate]"
+title = "An Act amending Title 37 (Historical and Museums) of the Pennsylvania Consolidated Statutes, providing for donated or abandoned cultural property."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2019/sb874"
+
+[[actions]]
+action = "Referred to"
+body = "STATE GOVERNMENT"
+chamber = "senate"
+date = "2019-10-08"
+full_action = "Referred to STATE GOVERNMENT, Oct. 8, 2019 [Senate]"
+pn = "1244"
+seq = 1
+
+[[printers_numbers]]
+pn = "1244"
+seq = 1
+
+[[sponsors]]
+member_id = "phillips_hill"
+palegis_name = "PHILLIPS-HILL"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "browne"
+palegis_name = "BROWNE"
+role = "co"
+seq = 1

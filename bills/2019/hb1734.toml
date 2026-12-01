@@ -1,0 +1,53 @@
+bill_id = "hb1734"
+chamber = "house"
+outcome = "died"
+palegis_id = "20190HB1734"
+prime_sponsor = "heffley"
+session_year = "2019"
+status = "Referred to LOCAL GOVERNMENT, July 24, 2019 [House]"
+title = "An Act amending Title 53 (Municipalities Generally) of the Pennsylvania Consolidated Statutes, in municipal authorities, further providing for purposes and powers."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2019/hb1734"
+
+[[actions]]
+action = "Referred to"
+body = "LOCAL GOVERNMENT"
+chamber = "house"
+date = "2019-07-24"
+full_action = "Referred to LOCAL GOVERNMENT, July 24, 2019 [House]"
+pn = "2326"
+seq = 1
+
+[[printers_numbers]]
+pn = "2326"
+seq = 1
+
+[[sponsors]]
+member_id = "heffley"
+palegis_name = "HEFFLEY"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "moul"
+palegis_name = "MOUL"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "davis"
+palegis_name = "T. DAVIS"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "caltagirone"
+palegis_name = "CALTAGIRONE"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "masser"
+palegis_name = "MASSER"
+role = "co"
+seq = 4

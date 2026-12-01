@@ -1,0 +1,35 @@
+bill_id = "sb1361"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20190SB1361"
+prime_sponsor = "farnese"
+session_year = "2019"
+status = "Referred to LABOR AND INDUSTRY, Oct. 19, 2020 [Senate]"
+title = "An Act amending the act of November 10, 1999 (P.L.491, No.45), known as the Pennsylvania Construction Code Act, in exemptions, applicability and penalties, providing for residential building construction defect remedies."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2019/sb1361"
+
+[[actions]]
+action = "Referred to"
+body = "LABOR AND INDUSTRY"
+chamber = "senate"
+date = "2020-10-19"
+full_action = "Referred to LABOR AND INDUSTRY, Oct. 19, 2020 [Senate]"
+pn = "2091"
+seq = 1
+
+[[printers_numbers]]
+pn = "2091"
+seq = 1
+
+[[sponsors]]
+member_id = "farnese"
+palegis_name = "FARNESE"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "schwank"
+palegis_name = "SCHWANK"
+role = "co"
+seq = 1

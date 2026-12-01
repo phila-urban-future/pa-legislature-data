@@ -1,0 +1,65 @@
+bill_id = "hb903"
+chamber = "house"
+outcome = "died"
+palegis_id = "20190HB0903"
+prime_sponsor = "thomas_h178"
+session_year = "2019"
+status = "Referred to STATE GOVERNMENT, March 20, 2019 [House]"
+title = "An Act amending the act of April 9, 1929 (P.L.177, No.175), known as The Administrative Code of 1929, in Commonwealth budget procedures, providing for general appropriation bill compensation suspension."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2019/hb903"
+
+[[actions]]
+action = "Referred to"
+body = "STATE GOVERNMENT"
+chamber = "house"
+date = "2019-03-20"
+full_action = "Referred to STATE GOVERNMENT, March 20, 2019 [House]"
+pn = "1024"
+seq = 1
+
+[[printers_numbers]]
+pn = "1024"
+seq = 1
+
+[[sponsors]]
+member_id = "thomas_h178"
+palegis_name = "THOMAS"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "mehaffie"
+palegis_name = "MEHAFFIE"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "deluca"
+palegis_name = "DeLUCA"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "mcneill"
+palegis_name = "McNEILL"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "hanbidge"
+palegis_name = "HANBIDGE"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "gillen"
+palegis_name = "GILLEN"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "tomlinson"
+palegis_name = "TOMLINSON"
+role = "co"
+seq = 6

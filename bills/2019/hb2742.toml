@@ -1,0 +1,65 @@
+bill_id = "hb2742"
+chamber = "house"
+outcome = "died"
+palegis_id = "20190HB2742"
+prime_sponsor = "struzzi"
+session_year = "2019"
+status = "Referred to ENVIRONMENTAL RESOURCES AND ENERGY, Aug. 6, 2020 [House]"
+title = "An Act amending Title 27 (Environmental Resources) of the Pennsylvania Consolidated Statutes, establishing the Office of Compliance Assistance and Pollution Prevention and providing for powers and duties."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2019/hb2742"
+
+[[actions]]
+action = "Referred to"
+body = "ENVIRONMENTAL RESOURCES AND ENERGY"
+chamber = "house"
+date = "2020-08-06"
+full_action = "Referred to ENVIRONMENTAL RESOURCES AND ENERGY, Aug. 6, 2020 [House]"
+pn = "4198"
+seq = 1
+
+[[printers_numbers]]
+pn = "4198"
+seq = 1
+
+[[sponsors]]
+member_id = "struzzi"
+palegis_name = "STRUZZI"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "pickett"
+palegis_name = "PICKETT"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "polinchock"
+palegis_name = "POLINCHOCK"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "caltagirone"
+palegis_name = "CALTAGIRONE"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "deluca"
+palegis_name = "DeLUCA"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "zimmerman"
+palegis_name = "ZIMMERMAN"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "ciresi"
+palegis_name = "CIRESI"
+role = "co"
+seq = 6

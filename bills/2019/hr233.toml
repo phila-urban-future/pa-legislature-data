@@ -1,0 +1,37 @@
+bill_id = "hr233"
+chamber = "house"
+outcome = "passed"
+palegis_id = "20190HR0233"
+prime_sponsor = "lawrence"
+session_year = "2019"
+status = "Adopted, May 1, 2019 (194-0) [House]"
+title = 'A Resolution designating May 2, 2019, as "Oxford Grain and Hay Company Day" in Pennsylvania.'
+type = "House Resolution"
+url = "https://www.palegis.us/legislation/bills/2019/hr233"
+
+[[actions]]
+action = "INTRODUCED AS NONCONTROVERSIAL RESOLUTION UNDER RULE 35"
+chamber = "house"
+date = "2019-04-15"
+full_action = "INTRODUCED AS NONCONTROVERSIAL RESOLUTION UNDER RULE 35, April 15, 2019 [House]"
+pn = "1400"
+seq = 1
+
+[[actions]]
+action = "Adopted"
+chamber = "house"
+date = "2019-05-01"
+full_action = "Adopted, May 1, 2019 (194-0) [House]"
+pn = "1400"
+seq = 2
+tally = "194-0"
+
+[[printers_numbers]]
+pn = "1400"
+seq = 1
+
+[[sponsors]]
+member_id = "lawrence"
+palegis_name = "LAWRENCE"
+role = "prime"
+seq = 0

@@ -1,0 +1,60 @@
+bill_id = "sr377"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20190SR0377"
+prime_sponsor = "disanto"
+session_year = "2019"
+status = "Reported as amended, Sept. 22, 2020 [Senate]"
+title = "A Concurrent Resolution calling for an amendment to the Constitution of the United States via a Convention of the States, pursuant to Article V of the Constitution of the United States, establishing term limits for members of Congress."
+type = "Senate Resolution"
+url = "https://www.palegis.us/legislation/bills/2019/sr377"
+
+[[actions]]
+action = "Referred to"
+body = "STATE GOVERNMENT"
+chamber = "senate"
+date = "2020-09-17"
+full_action = "Referred to STATE GOVERNMENT, Sept. 17, 2020 [Senate]"
+pn = "1953"
+seq = 1
+
+[[actions]]
+action = "Reported as amended"
+body = "STATE GOVERNMENT"
+chamber = "senate"
+date = "2020-09-22"
+full_action = "Reported as amended, Sept. 22, 2020 [Senate]"
+pn = "2014"
+seq = 2
+
+[[printers_numbers]]
+pn = "2014"
+seq = 1
+
+[[printers_numbers]]
+pn = "1953"
+seq = 2
+
+[[sponsors]]
+member_id = "disanto"
+palegis_name = "DiSANTO"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "corman"
+palegis_name = "CORMAN"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "mastriano"
+palegis_name = "MASTRIANO"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "martin"
+palegis_name = "MARTIN"
+role = "co"
+seq = 3

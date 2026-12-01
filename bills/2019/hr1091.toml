@@ -1,0 +1,37 @@
+bill_id = "hr1091"
+chamber = "house"
+outcome = "passed"
+palegis_id = "20190HR1091"
+prime_sponsor = "donatucci"
+session_year = "2019"
+status = "Adopted, Nov. 19, 2020 (202-0) [House]"
+title = """A Resolution recognizing the week of May 10 through 16, 2020, as "National Women's Health Week" in Pennsylvania."""
+type = "House Resolution"
+url = "https://www.palegis.us/legislation/bills/2019/hr1091"
+
+[[actions]]
+action = "INTRODUCED AS NONCONTROVERSIAL RESOLUTION UNDER RULE 35"
+chamber = "house"
+date = "2020-11-18"
+full_action = "INTRODUCED AS NONCONTROVERSIAL RESOLUTION UNDER RULE 35, Nov. 18, 2020 [House]"
+pn = "4614"
+seq = 1
+
+[[actions]]
+action = "Adopted"
+chamber = "house"
+date = "2020-11-19"
+full_action = "Adopted, Nov. 19, 2020 (202-0) [House]"
+pn = "4614"
+seq = 2
+tally = "202-0"
+
+[[printers_numbers]]
+pn = "4614"
+seq = 1
+
+[[sponsors]]
+member_id = "donatucci"
+palegis_name = "DONATUCCI"
+role = "prime"
+seq = 0

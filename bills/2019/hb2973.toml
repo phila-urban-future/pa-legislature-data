@@ -1,0 +1,65 @@
+bill_id = "hb2973"
+chamber = "house"
+outcome = "died"
+palegis_id = "20190HB2973"
+prime_sponsor = "zimmerman"
+session_year = "2019"
+status = "Referred to HEALTH, Nov. 19, 2020 [House]"
+title = "An Act providing for vaccination schedule for pediatric and adult patients and for coverage, compensation and reimbursement for vaccinations; and imposing penalties."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2019/hb2973"
+
+[[actions]]
+action = "Referred to"
+body = "HEALTH"
+chamber = "house"
+date = "2020-11-19"
+full_action = "Referred to HEALTH, Nov. 19, 2020 [House]"
+pn = "4622"
+seq = 1
+
+[[printers_numbers]]
+pn = "4622"
+seq = 1
+
+[[sponsors]]
+member_id = "zimmerman"
+palegis_name = "ZIMMERMAN"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "diamond"
+palegis_name = "DIAMOND"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "ryan"
+palegis_name = "RYAN"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "owlett"
+palegis_name = "OWLETT"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "kauffman"
+palegis_name = "KAUFFMAN"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "keefer_h92"
+palegis_name = "KEEFER"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "jones_mike"
+palegis_name = "JONES"
+role = "co"
+seq = 6

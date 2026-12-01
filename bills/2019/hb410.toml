@@ -1,0 +1,149 @@
+bill_id = "hb410"
+chamber = "house"
+outcome = "died"
+palegis_id = "20190HB0410"
+prime_sponsor = "oberlander"
+session_year = "2019"
+status = "Referred to HEALTH AND HUMAN SERVICES, Nov. 22, 2019 [Senate]"
+title = "An Act amending the act of June 13, 1967 (P.L.31, No.21), known as the Human Services Code, in public assistance, providing for compensable services and items; and abrogating a related regulation."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2019/hb410"
+
+[[actions]]
+action = "Referred to"
+body = "HEALTH"
+chamber = "house"
+date = "2019-02-06"
+full_action = "Referred to HEALTH, Feb. 6, 2019 [House]"
+pn = "0385"
+seq = 1
+
+[[actions]]
+action = "Reported as committed"
+body = "HEALTH"
+chamber = "house"
+date = "2019-10-22"
+full_action = "Reported as committed, Oct. 22, 2019 [House]"
+pn = "0385"
+seq = 2
+
+[[actions]]
+action = "First consideration"
+chamber = "house"
+date = "2019-10-22"
+full_action = "First consideration, Oct. 22, 2019 [House]"
+pn = "0385"
+seq = 3
+
+[[actions]]
+action = "Laid on the table"
+chamber = "house"
+date = "2019-10-22"
+full_action = "Laid on the table, Oct. 22, 2019 [House]"
+pn = "0385"
+seq = 4
+
+[[actions]]
+action = "Removed from table"
+chamber = "house"
+date = "2019-11-19"
+full_action = "Removed from table, Nov. 19, 2019 [House]"
+pn = "0385"
+seq = 5
+
+[[actions]]
+action = "Second consideration"
+chamber = "house"
+date = "2019-11-20"
+full_action = "Second consideration, Nov. 20, 2019 [House]"
+pn = "0385"
+seq = 6
+
+[[actions]]
+action = "Re-committed to"
+body = "APPROPRIATIONS"
+chamber = "house"
+date = "2019-11-20"
+full_action = "Re-committed to APPROPRIATIONS, Nov. 20, 2019 [House]"
+pn = "0385"
+seq = 7
+
+[[actions]]
+action = "Re-reported as committed"
+body = "APPROPRIATIONS"
+chamber = "house"
+date = "2019-11-21"
+full_action = "Re-reported as committed, Nov. 21, 2019 [House]"
+pn = "0385"
+seq = 8
+
+[[actions]]
+action = "Third consideration and final passage"
+chamber = "house"
+date = "2019-11-21"
+full_action = "Third consideration and final passage, Nov. 21, 2019 (188-0) [House]"
+pn = "0385"
+seq = 9
+tally = "188-0"
+
+[[actions]]
+action = "In the Senate"
+chamber = "senate"
+full_action = "In the Senate [Senate]"
+pn = "0385"
+seq = 10
+
+[[actions]]
+action = "Referred to"
+body = "HEALTH AND HUMAN SERVICES"
+chamber = "senate"
+date = "2019-11-22"
+full_action = "Referred to HEALTH AND HUMAN SERVICES, Nov. 22, 2019 [Senate]"
+pn = "0385"
+seq = 11
+
+[[printers_numbers]]
+pn = "0385"
+seq = 1
+
+[[sponsors]]
+member_id = "oberlander"
+palegis_name = "OBERLANDER"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "mcneill"
+palegis_name = "McNEILL"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "freeman"
+palegis_name = "FREEMAN"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "sturla"
+palegis_name = "STURLA"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "deluca"
+palegis_name = "DeLUCA"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "mcclinton"
+palegis_name = "McCLINTON"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "daley"
+palegis_name = "DALEY"
+role = "co"
+seq = 6

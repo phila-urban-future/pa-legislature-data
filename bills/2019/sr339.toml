@@ -1,0 +1,65 @@
+bill_id = "sr339"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20190SR0339"
+prime_sponsor = "mastriano"
+session_year = "2019"
+status = "Referred to ENVIRONMENTAL RESOURCES AND ENERGY, June 23, 2020 [Senate]"
+title = "A Resolution urging the Congress of the United States, the President of the United States and the Environmental Protection Agency to delay the requirements of the MS4 storm water management program for a period of two years in response to the COVID-19 crisis."
+type = "Senate Resolution"
+url = "https://www.palegis.us/legislation/bills/2019/sr339"
+
+[[actions]]
+action = "Referred to"
+body = "ENVIRONMENTAL RESOURCES AND ENERGY"
+chamber = "senate"
+date = "2020-06-23"
+full_action = "Referred to ENVIRONMENTAL RESOURCES AND ENERGY, June 23, 2020 [Senate]"
+pn = "1807"
+seq = 1
+
+[[printers_numbers]]
+pn = "1807"
+seq = 1
+
+[[sponsors]]
+member_id = "mastriano"
+palegis_name = "MASTRIANO"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "disanto"
+palegis_name = "DiSANTO"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "baker"
+palegis_name = "BAKER"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "pittman"
+palegis_name = "PITTMAN"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "stefano"
+palegis_name = "STEFANO"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "ward_judy"
+palegis_name = "J. WARD"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "regan"
+palegis_name = "REGAN"
+role = "co"
+seq = 6

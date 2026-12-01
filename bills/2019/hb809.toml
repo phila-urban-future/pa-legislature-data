@@ -1,0 +1,83 @@
+bill_id = "hb809"
+chamber = "house"
+outcome = "died"
+palegis_id = "20190HB0809"
+prime_sponsor = "stephens"
+session_year = "2019"
+status = "Re-referred to LABOR AND INDUSTRY, April 30, 2019 [House]"
+title = "An Act providing for implementation of workplace violence policies and workplace violence prevention measures by employers and for civil action."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2019/hb809"
+
+[[actions]]
+action = "Referred to"
+body = "JUDICIARY"
+chamber = "house"
+date = "2019-03-13"
+full_action = "Referred to JUDICIARY, March 13, 2019 [House]"
+pn = "0902"
+seq = 1
+
+[[actions]]
+action = "Reported with request to re-refer to"
+body = "LABOR AND INDUSTRY"
+chamber = "house"
+date = "2019-04-30"
+full_action = "Reported with request to re-refer to LABOR AND INDUSTRY, April 30, 2019 [House]"
+pn = "0902"
+seq = 2
+
+[[actions]]
+action = "Re-referred to"
+body = "LABOR AND INDUSTRY"
+chamber = "house"
+date = "2019-04-30"
+full_action = "Re-referred to LABOR AND INDUSTRY, April 30, 2019 [House]"
+pn = "0902"
+seq = 3
+
+[[printers_numbers]]
+pn = "0902"
+seq = 1
+
+[[sponsors]]
+member_id = "stephens"
+palegis_name = "STEPHENS"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "staats"
+palegis_name = "STAATS"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "murt"
+palegis_name = "MURT"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "millard"
+palegis_name = "MILLARD"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "burgos"
+palegis_name = "BURGOS"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "pyle"
+palegis_name = "PYLE"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "bernstine_h10"
+palegis_name = "BERNSTINE"
+role = "co"
+seq = 6

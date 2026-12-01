@@ -1,0 +1,120 @@
+bill_id = "sb207"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20190SB0207"
+prime_sponsor = "disanto"
+session_year = "2019"
+status = "Laid on the table (Pursuant to Senate Rule 9), Oct. 5, 2020 [Senate]"
+title = "An Act amending the act of December 20, 1967 (P.L.869, No.385), known as the Public Works Contractors' Bond Law of 1967, further providing for duty of prime contractor to provide financial security in certain contracts involving public works and public improvements."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2019/sb207"
+
+[[actions]]
+action = "Referred to"
+body = "LOCAL GOVERNMENT"
+chamber = "senate"
+date = "2019-02-05"
+full_action = "Referred to LOCAL GOVERNMENT, Feb. 5, 2019 [Senate]"
+pn = "0180"
+seq = 1
+
+[[actions]]
+action = "Reported as amended"
+body = "LOCAL GOVERNMENT"
+chamber = "senate"
+date = "2020-02-05"
+full_action = "Reported as amended, Feb. 5, 2020 [Senate]"
+pn = "1513"
+seq = 2
+
+[[actions]]
+action = "First consideration"
+chamber = "senate"
+date = "2020-02-05"
+full_action = "First consideration, Feb. 5, 2020 [Senate]"
+pn = "1513"
+seq = 3
+
+[[actions]]
+action = "Laid on the table"
+chamber = "senate"
+date = "2020-05-12"
+full_action = "Laid on the table, May 12, 2020 [Senate]"
+pn = "1513"
+seq = 4
+
+[[actions]]
+action = "Removed from table"
+chamber = "senate"
+date = "2020-05-12"
+full_action = "Removed from table, May 12, 2020 [Senate]"
+pn = "1513"
+seq = 5
+
+[[actions]]
+action = "Laid on the table"
+chamber = "senate"
+date = "2020-06-29"
+full_action = "Laid on the table, June 29, 2020 [Senate]"
+pn = "1513"
+seq = 6
+
+[[actions]]
+action = "Removed from table"
+chamber = "senate"
+date = "2020-06-29"
+full_action = "Removed from table, June 29, 2020 [Senate]"
+pn = "1513"
+seq = 7
+
+[[actions]]
+action = "Laid on the table (Pursuant to Senate Rule 9)"
+chamber = "senate"
+date = "2020-10-05"
+full_action = "Laid on the table (Pursuant to Senate Rule 9), Oct. 5, 2020 [Senate]"
+pn = "1513"
+seq = 8
+
+[[printers_numbers]]
+pn = "1513"
+seq = 1
+
+[[printers_numbers]]
+pn = "0180"
+seq = 2
+
+[[sponsors]]
+member_id = "disanto"
+palegis_name = "DiSANTO"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "blake"
+palegis_name = "BLAKE"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "folmer"
+palegis_name = "FOLMER"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "schwank"
+palegis_name = "SCHWANK"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "costa"
+palegis_name = "COSTA"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "browne"
+palegis_name = "BROWNE"
+role = "co"
+seq = 5

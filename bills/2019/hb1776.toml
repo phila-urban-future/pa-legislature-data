@@ -1,0 +1,76 @@
+bill_id = "hb1776"
+chamber = "house"
+outcome = "died"
+palegis_id = "20190HB1776"
+prime_sponsor = "cox"
+session_year = "2019"
+status = "Laid on the table, June 9, 2020 [House]"
+title = "An Act amending the act of April 9, 1929 (P.L.343, No.176), known as The Fiscal Code, in emergency finance and tax provisions, providing for COVID-19 homeowner protection."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2019/hb1776"
+
+[[actions]]
+action = "Referred to"
+body = "STATE GOVERNMENT"
+chamber = "house"
+date = "2020-04-24"
+full_action = "Referred to STATE GOVERNMENT, April 24, 2020 [House]"
+pn = "3605"
+seq = 1
+
+[[actions]]
+action = "Reported as committed"
+body = "STATE GOVERNMENT"
+chamber = "house"
+date = "2020-04-27"
+full_action = "Reported as committed, April 27, 2020 [House]"
+pn = "3605"
+seq = 2
+
+[[actions]]
+action = "First consideration"
+chamber = "house"
+date = "2020-04-27"
+full_action = "First consideration, April 27, 2020 [House]"
+pn = "3605"
+seq = 3
+
+[[actions]]
+action = "Laid on the table"
+chamber = "house"
+date = "2020-04-27"
+full_action = "Laid on the table, April 27, 2020 [House]"
+pn = "3605"
+seq = 4
+
+[[actions]]
+action = "Removed from table"
+chamber = "house"
+date = "2020-06-09"
+full_action = "Removed from table, June 9, 2020 [House]"
+pn = "3605"
+seq = 5
+
+[[actions]]
+action = "Laid on the table"
+chamber = "house"
+date = "2020-06-09"
+full_action = "Laid on the table, June 9, 2020 [House]"
+pn = "3605"
+seq = 6
+
+[[printers_numbers]]
+pn = "3605"
+seq = 1
+
+[[sponsors]]
+member_id = "cox"
+palegis_name = "COX"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "lewis_h105"
+palegis_name = "LEWIS"
+role = "co"
+seq = 1

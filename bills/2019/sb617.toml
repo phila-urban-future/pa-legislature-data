@@ -1,0 +1,83 @@
+bill_id = "sb617"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20190SB0617"
+prime_sponsor = "corman"
+session_year = "2019"
+status = "Referred to STATE GOVERNMENT, June 4, 2019 [House]"
+title = "An Act authorizing the Department of General Services, with the approval of the Governor, to grant and convey to the County of Mifflin certain lands of the Commonwealth of Pennsylvania at the State Fire Academy situate in the Borough of Lewistown, Mifflin County, together with appurtenant parking, for the benefit of the general public."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2019/sb617"
+
+[[actions]]
+action = "Referred to"
+body = "STATE GOVERNMENT"
+chamber = "senate"
+date = "2019-05-03"
+full_action = "Referred to STATE GOVERNMENT, May 3, 2019 [Senate]"
+pn = "0712"
+seq = 1
+
+[[actions]]
+action = "Reported as amended"
+body = "STATE GOVERNMENT"
+chamber = "senate"
+date = "2019-05-07"
+full_action = "Reported as amended, May 7, 2019 [Senate]"
+pn = "0732"
+seq = 2
+
+[[actions]]
+action = "First consideration"
+chamber = "senate"
+date = "2019-05-07"
+full_action = "First consideration, May 7, 2019 [Senate]"
+pn = "0732"
+seq = 3
+
+[[actions]]
+action = "Second consideration"
+chamber = "senate"
+date = "2019-05-08"
+full_action = "Second consideration, May 8, 2019 [Senate]"
+pn = "0732"
+seq = 4
+
+[[actions]]
+action = "Third consideration and final passage"
+chamber = "senate"
+date = "2019-06-03"
+full_action = "Third consideration and final passage, June 3, 2019 (48-0) [Senate]"
+pn = "0732"
+seq = 5
+tally = "48-0"
+
+[[actions]]
+action = "In the House"
+chamber = "house"
+full_action = "In the House [House]"
+pn = "0732"
+seq = 6
+
+[[actions]]
+action = "Referred to"
+body = "STATE GOVERNMENT"
+chamber = "house"
+date = "2019-06-04"
+full_action = "Referred to STATE GOVERNMENT, June 4, 2019 [House]"
+pn = "0732"
+seq = 7
+
+[[printers_numbers]]
+pn = "0732"
+seq = 1
+
+[[printers_numbers]]
+pn = "0712"
+seq = 2
+
+[[sponsors]]
+member_id = "corman"
+palegis_name = "CORMAN"
+role = "prime"
+seq = 0

@@ -1,0 +1,89 @@
+bill_id = "hb1240"
+chamber = "house"
+outcome = "died"
+palegis_id = "20190HB1240"
+prime_sponsor = "masser"
+session_year = "2019"
+status = "Referred to TRANSPORTATION, April 17, 2019 [House]"
+title = "An Act amending Title 75 (Vehicles) of the Pennsylvania Consolidated Statutes, in equipment standards, further providing for unlawful activities."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2019/hb1240"
+
+[[actions]]
+action = "Referred to"
+body = "TRANSPORTATION"
+chamber = "house"
+date = "2019-04-17"
+full_action = "Referred to TRANSPORTATION, April 17, 2019 [House]"
+pn = "1474"
+seq = 1
+
+[[printers_numbers]]
+pn = "1474"
+seq = 1
+
+[[sponsors]]
+member_id = "masser"
+palegis_name = "MASSER"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "murt"
+palegis_name = "MURT"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "millard"
+palegis_name = "MILLARD"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "mullery"
+palegis_name = "MULLERY"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "lawrence"
+palegis_name = "LAWRENCE"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "bernstine_h10"
+palegis_name = "BERNSTINE"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "keefer_h92"
+palegis_name = "KEEFER"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "wheeland"
+palegis_name = "WHEELAND"
+role = "co"
+seq = 7
+
+[[sponsors]]
+member_id = "rothman_h87"
+palegis_name = "ROTHMAN"
+role = "co"
+seq = 8
+
+[[sponsors]]
+member_id = "farry_h142"
+palegis_name = "FARRY"
+role = "co"
+seq = 9
+
+[[sponsors]]
+member_id = "marshall"
+palegis_name = "MARSHALL"
+role = "co"
+seq = 10

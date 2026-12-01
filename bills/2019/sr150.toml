@@ -1,0 +1,36 @@
+bill_id = "sr150"
+chamber = "senate"
+outcome = "passed"
+palegis_id = "20190SR0150"
+prime_sponsor = "corman"
+session_year = "2019"
+status = "(Remarks see Senate Journal Page 528), June 5, 2019 [Senate]"
+title = 'A Resolution designating the month of September 2019 as "Suicide Prevention Awareness Month" in Pennsylvania to promote suicide prevention and raise greater awareness of the problem of suicide.'
+type = "Senate Resolution"
+url = "https://www.palegis.us/legislation/bills/2019/sr150"
+
+[[actions]]
+action = "Introduced and adopted"
+chamber = "senate"
+date = "2019-06-05"
+full_action = "Introduced and adopted, June 5, 2019 [Senate]"
+pn = "0886"
+seq = 1
+
+[[actions]]
+action = "(Remarks see Senate Journal Page"
+chamber = "senate"
+date = "2019-06-05"
+full_action = "(Remarks see Senate Journal Page 528), June 5, 2019 [Senate]"
+pn = "0886"
+seq = 2
+
+[[printers_numbers]]
+pn = "0886"
+seq = 1
+
+[[sponsors]]
+member_id = "corman"
+palegis_name = "CORMAN"
+role = "prime"
+seq = 0

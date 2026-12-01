@@ -1,0 +1,47 @@
+bill_id = "hb2014"
+chamber = "house"
+outcome = "died"
+palegis_id = "20190HB2014"
+prime_sponsor = "kaufer"
+session_year = "2019"
+status = "Referred to FINANCE, Nov. 14, 2019 [House]"
+title = "An Act establishing the Transportation Reinvestment and Improvement Program; and providing for transfers."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2019/hb2014"
+
+[[actions]]
+action = "Referred to"
+body = "FINANCE"
+chamber = "house"
+date = "2019-11-14"
+full_action = "Referred to FINANCE, Nov. 14, 2019 [House]"
+pn = "2850"
+seq = 1
+
+[[printers_numbers]]
+pn = "2850"
+seq = 1
+
+[[sponsors]]
+member_id = "kaufer"
+palegis_name = "KAUFER"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "millard"
+palegis_name = "MILLARD"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "owlett"
+palegis_name = "OWLETT"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "zimmerman"
+palegis_name = "ZIMMERMAN"
+role = "co"
+seq = 3

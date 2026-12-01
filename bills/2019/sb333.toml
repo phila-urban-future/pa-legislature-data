@@ -1,0 +1,47 @@
+bill_id = "sb333"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20190SB0333"
+prime_sponsor = "argall"
+session_year = "2019"
+status = "Referred to JUDICIARY, Feb. 26, 2019 [Senate]"
+title = "An Act amending Title 61 (Prisons and Parole) of the Pennsylvania Consolidated Statutes, in preliminary provisions, further providing for definitions; and, in general administration relating to correctional institutions, providing for salary of corrections managers."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2019/sb333"
+
+[[actions]]
+action = "Referred to"
+body = "JUDICIARY"
+chamber = "senate"
+date = "2019-02-26"
+full_action = "Referred to JUDICIARY, Feb. 26, 2019 [Senate]"
+pn = "0315"
+seq = 1
+
+[[printers_numbers]]
+pn = "0315"
+seq = 1
+
+[[sponsors]]
+member_id = "argall"
+palegis_name = "ARGALL"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "langerholc"
+palegis_name = "LANGERHOLC"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "schwank"
+palegis_name = "SCHWANK"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "yudichak"
+palegis_name = "YUDICHAK"
+role = "co"
+seq = 3

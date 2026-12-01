@@ -1,0 +1,59 @@
+bill_id = "hb255"
+chamber = "house"
+outcome = "died"
+palegis_id = "20190HB0255"
+prime_sponsor = "mako"
+session_year = "2019"
+status = "Referred to PROFESSIONAL LICENSURE, Feb. 5, 2019 [House]"
+title = "An Act amending the act of June 19, 1931 (P.L.589, No.202), referred to as the Barbers' License Law, further providing for licensure of manager-barbers and barber-teachers."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2019/hb255"
+
+[[actions]]
+action = "Referred to"
+body = "PROFESSIONAL LICENSURE"
+chamber = "house"
+date = "2019-02-05"
+full_action = "Referred to PROFESSIONAL LICENSURE, Feb. 5, 2019 [House]"
+pn = "0342"
+seq = 1
+
+[[printers_numbers]]
+pn = "0342"
+seq = 1
+
+[[sponsors]]
+member_id = "mako"
+palegis_name = "MAKO"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "dunbar"
+palegis_name = "DUNBAR"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "james"
+palegis_name = "JAMES"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "helm"
+palegis_name = "HELM"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "hill_evans"
+palegis_name = "HILL-EVANS"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "zimmerman"
+palegis_name = "ZIMMERMAN"
+role = "co"
+seq = 5

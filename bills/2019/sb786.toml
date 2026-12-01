@@ -1,0 +1,35 @@
+bill_id = "sb786"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20190SB0786"
+prime_sponsor = "dinniman"
+session_year = "2019"
+status = "Referred to HEALTH AND HUMAN SERVICES, July 8, 2019 [Senate]"
+title = "An Act providing for bloodborne pathogen certification for tattoo artists, body piercing artists and corrective cosmetic artists, for duties and responsibilities of tattoo artists, body piercing artists and corrective cosmetic artists and establishments, for duties of the Department of Health and for penalties."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2019/sb786"
+
+[[actions]]
+action = "Referred to"
+body = "HEALTH AND HUMAN SERVICES"
+chamber = "senate"
+date = "2019-07-08"
+full_action = "Referred to HEALTH AND HUMAN SERVICES, July 8, 2019 [Senate]"
+pn = "1089"
+seq = 1
+
+[[printers_numbers]]
+pn = "1089"
+seq = 1
+
+[[sponsors]]
+member_id = "dinniman"
+palegis_name = "DINNIMAN"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "tartaglione"
+palegis_name = "TARTAGLIONE"
+role = "co"
+seq = 1

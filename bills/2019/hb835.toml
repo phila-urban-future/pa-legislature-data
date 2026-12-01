@@ -1,0 +1,134 @@
+bill_id = "hb835"
+chamber = "house"
+outcome = "died"
+palegis_id = "20190HB0835"
+prime_sponsor = "petrarca"
+session_year = "2019"
+status = "Laid on the table, June 4, 2019 [House]"
+title = "An Act amending Title 23 (Domestic Relations) of the Pennsylvania Consolidated Statutes, in child protective services, further providing for investigation of reports."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2019/hb835"
+
+[[actions]]
+action = "Referred to"
+body = "CHILDREN AND YOUTH"
+chamber = "house"
+date = "2019-03-14"
+full_action = "Referred to CHILDREN AND YOUTH, March 14, 2019 [House]"
+pn = "0935"
+seq = 1
+
+[[actions]]
+action = "Reported as amended"
+body = "CHILDREN AND YOUTH"
+chamber = "house"
+date = "2019-04-15"
+full_action = "Reported as amended, April 15, 2019 [House]"
+pn = "1433"
+seq = 2
+
+[[actions]]
+action = "First consideration"
+chamber = "house"
+date = "2019-04-15"
+full_action = "First consideration, April 15, 2019 [House]"
+pn = "1433"
+seq = 3
+
+[[actions]]
+action = "Laid on the table"
+chamber = "house"
+date = "2019-04-15"
+full_action = "Laid on the table, April 15, 2019 [House]"
+pn = "1433"
+seq = 4
+
+[[actions]]
+action = "Corrective Reprint, Printer's No."
+chamber = "house"
+date = "2019-04-23"
+full_action = "Corrective Reprint, Printer's No. 1499, April 23, 2019 [House]"
+pn = "1499"
+seq = 5
+
+[[actions]]
+action = "Removed from table"
+chamber = "house"
+date = "2019-06-04"
+full_action = "Removed from table, June 4, 2019 [House]"
+pn = "1499"
+seq = 6
+
+[[actions]]
+action = "Laid on the table"
+chamber = "house"
+date = "2019-06-04"
+full_action = "Laid on the table, June 4, 2019 [House]"
+pn = "1499"
+seq = 7
+
+[[printers_numbers]]
+pn = "1499"
+seq = 1
+
+[[printers_numbers]]
+pn = "1433"
+seq = 2
+
+[[printers_numbers]]
+pn = "0935"
+seq = 3
+
+[[sponsors]]
+member_id = "petrarca"
+palegis_name = "PETRARCA"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "otten"
+palegis_name = "OTTEN"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "kinsey"
+palegis_name = "KINSEY"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "millard"
+palegis_name = "MILLARD"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "freeman"
+palegis_name = "FREEMAN"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "hill_evans"
+palegis_name = "HILL-EVANS"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "toohil"
+palegis_name = "TOOHIL"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "mcclinton"
+palegis_name = "McCLINTON"
+role = "co"
+seq = 7
+
+[[sponsors]]
+member_id = "sanchez"
+palegis_name = "SANCHEZ"
+role = "co"
+seq = 8

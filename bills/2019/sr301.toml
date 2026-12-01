@@ -1,0 +1,54 @@
+bill_id = "sr301"
+chamber = "senate"
+outcome = "passed"
+palegis_id = "20190SR0301"
+prime_sponsor = "martin"
+session_year = "2019"
+status = "(Remarks see Senate Journal Page 142), Feb. 5, 2020 [Senate]"
+title = 'A Resolution recognizing February 15, 2020, as "International Childhood Cancer Day" in Pennsylvania.'
+type = "Senate Resolution"
+url = "https://www.palegis.us/legislation/bills/2019/sr301"
+
+[[actions]]
+action = "Referred to"
+body = "RULES AND EXECUTIVE NOMINATIONS"
+chamber = "senate"
+date = "2020-02-04"
+full_action = "Referred to RULES AND EXECUTIVE NOMINATIONS, Feb. 4, 2020 [Senate]"
+pn = "1503"
+seq = 1
+
+[[actions]]
+action = "Reported as committed"
+body = "RULES AND EXECUTIVE NOMINATIONS"
+chamber = "senate"
+date = "2020-02-05"
+full_action = "Reported as committed, Feb. 5, 2020 [Senate]"
+pn = "1503"
+seq = 2
+
+[[actions]]
+action = "Adopted"
+chamber = "senate"
+date = "2020-02-05"
+full_action = "Adopted, Feb. 5, 2020 [Senate]"
+pn = "1503"
+seq = 3
+
+[[actions]]
+action = "(Remarks see Senate Journal Page"
+chamber = "senate"
+date = "2020-02-05"
+full_action = "(Remarks see Senate Journal Page 142), Feb. 5, 2020 [Senate]"
+pn = "1503"
+seq = 4
+
+[[printers_numbers]]
+pn = "1503"
+seq = 1
+
+[[sponsors]]
+member_id = "martin"
+palegis_name = "MARTIN"
+role = "prime"
+seq = 0

@@ -1,0 +1,71 @@
+bill_id = "hr856"
+chamber = "house"
+outcome = "died"
+palegis_id = "20190HR0856"
+prime_sponsor = "diamond"
+session_year = "2019"
+status = "Referred to RULES, April 29, 2020 [House]"
+title = "A Resolution amending House Rule 59, further providing for lay on the table."
+type = "House Resolution"
+url = "https://www.palegis.us/legislation/bills/2019/hr856"
+
+[[actions]]
+action = "Referred to"
+body = "RULES"
+chamber = "house"
+date = "2020-04-29"
+full_action = "Referred to RULES, April 29, 2020 [House]"
+pn = "3661"
+seq = 1
+
+[[printers_numbers]]
+pn = "3661"
+seq = 1
+
+[[sponsors]]
+member_id = "diamond"
+palegis_name = "DIAMOND"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "ryan"
+palegis_name = "RYAN"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "rowe"
+palegis_name = "ROWE"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "lewis_h105"
+palegis_name = "LEWIS"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "dush_h66"
+palegis_name = "DUSH"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "james"
+palegis_name = "JAMES"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "cook_h49"
+palegis_name = "COOK"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "grove"
+palegis_name = "GROVE"
+role = "co"
+seq = 7

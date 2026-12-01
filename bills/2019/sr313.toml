@@ -1,0 +1,65 @@
+bill_id = "sr313"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20190SR0313"
+prime_sponsor = "tartaglione"
+session_year = "2019"
+status = "Referred to EDUCATION, March 10, 2020 [Senate]"
+title = "A Resolution urging the Governor to declare the asbestos and toxic schools in Pennsylvania a disaster emergency."
+type = "Senate Resolution"
+url = "https://www.palegis.us/legislation/bills/2019/sr313"
+
+[[actions]]
+action = "Referred to"
+body = "EDUCATION"
+chamber = "senate"
+date = "2020-03-10"
+full_action = "Referred to EDUCATION, March 10, 2020 [Senate]"
+pn = "1582"
+seq = 1
+
+[[printers_numbers]]
+pn = "1582"
+seq = 1
+
+[[sponsors]]
+member_id = "tartaglione"
+palegis_name = "TARTAGLIONE"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "santarsiero"
+palegis_name = "SANTARSIERO"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "costa"
+palegis_name = "COSTA"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "muth"
+palegis_name = "MUTH"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "hughes"
+palegis_name = "HUGHES"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "kearney"
+palegis_name = "KEARNEY"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "williams_lindsey"
+palegis_name = "L. WILLIAMS"
+role = "co"
+seq = 6

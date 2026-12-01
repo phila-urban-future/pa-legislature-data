@@ -1,0 +1,65 @@
+bill_id = "hb1616"
+chamber = "house"
+outcome = "died"
+palegis_id = "20190HB1616"
+prime_sponsor = "cox"
+session_year = "2019"
+status = "Referred to JUDICIARY, Sept. 12, 2019 [House]"
+title = "An Act providing for uniformity of collateral consequences of conviction."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2019/hb1616"
+
+[[actions]]
+action = "Referred to"
+body = "JUDICIARY"
+chamber = "house"
+date = "2019-09-12"
+full_action = "Referred to JUDICIARY, Sept. 12, 2019 [House]"
+pn = "2437"
+seq = 1
+
+[[printers_numbers]]
+pn = "2437"
+seq = 1
+
+[[sponsors]]
+member_id = "cox"
+palegis_name = "COX"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "gillen"
+palegis_name = "GILLEN"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "hill_evans"
+palegis_name = "HILL-EVANS"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "kauffman"
+palegis_name = "KAUFFMAN"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "miller_dan"
+palegis_name = "D. MILLER"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "struzzi"
+palegis_name = "STRUZZI"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "zimmerman"
+palegis_name = "ZIMMERMAN"
+role = "co"
+seq = 6

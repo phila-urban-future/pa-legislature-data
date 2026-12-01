@@ -1,0 +1,112 @@
+bill_id = "sb481"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20190SB0481"
+prime_sponsor = "brewster"
+session_year = "2019"
+status = "Laid on the table (Pursuant to Senate Rule 9), June 19, 2019 [Senate]"
+title = "An Act amending Title 30 (Fish) of the Pennsylvania Consolidated Statutes, in fishing licenses, further providing for exemptions from license requirements."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2019/sb481"
+
+[[actions]]
+action = "Referred to"
+body = "GAME AND FISHERIES"
+chamber = "senate"
+date = "2019-03-28"
+full_action = "Referred to GAME AND FISHERIES, March 28, 2019 [Senate]"
+pn = "0512"
+seq = 1
+
+[[actions]]
+action = "Reported as amended"
+body = "GAME AND FISHERIES"
+chamber = "senate"
+date = "2019-05-07"
+full_action = "Reported as amended, May 7, 2019 [Senate]"
+pn = "0729"
+seq = 2
+
+[[actions]]
+action = "First consideration"
+chamber = "senate"
+date = "2019-05-07"
+full_action = "First consideration, May 7, 2019 [Senate]"
+pn = "0729"
+seq = 3
+
+[[actions]]
+action = "Laid on the table (Pursuant to Senate Rule 9)"
+chamber = "senate"
+date = "2019-06-19"
+full_action = "Laid on the table (Pursuant to Senate Rule 9), June 19, 2019 [Senate]"
+pn = "0729"
+seq = 4
+
+[[printers_numbers]]
+pn = "0729"
+seq = 1
+
+[[printers_numbers]]
+pn = "0512"
+seq = 2
+
+[[sponsors]]
+member_id = "brewster"
+palegis_name = "BREWSTER"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "ward_judy"
+palegis_name = "J. WARD"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "schwank"
+palegis_name = "SCHWANK"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "costa"
+palegis_name = "COSTA"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "stefano"
+palegis_name = "STEFANO"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "blake"
+palegis_name = "BLAKE"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "haywood"
+palegis_name = "HAYWOOD"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "yudichak"
+palegis_name = "YUDICHAK"
+role = "co"
+seq = 7
+
+[[sponsors]]
+member_id = "boscola"
+palegis_name = "BOSCOLA"
+role = "co"
+seq = 8
+
+[[sponsors]]
+member_id = "williams_lindsey"
+palegis_name = "L. WILLIAMS"
+role = "co"
+seq = 9

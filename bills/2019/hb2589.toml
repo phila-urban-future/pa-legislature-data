@@ -1,0 +1,53 @@
+bill_id = "hb2589"
+chamber = "house"
+outcome = "died"
+palegis_id = "20190HB2589"
+prime_sponsor = "shusterman"
+session_year = "2019"
+status = "Referred to TRANSPORTATION, June 15, 2020 [House]"
+title = "An Act amending Title 75 (Vehicles) of the Pennsylvania Consolidated Statutes, in licensing of drivers, further providing for examination of applicant for driver's license."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2019/hb2589"
+
+[[actions]]
+action = "Referred to"
+body = "TRANSPORTATION"
+chamber = "house"
+date = "2020-06-15"
+full_action = "Referred to TRANSPORTATION, June 15, 2020 [House]"
+pn = "3938"
+seq = 1
+
+[[printers_numbers]]
+pn = "3938"
+seq = 1
+
+[[sponsors]]
+member_id = "shusterman"
+palegis_name = "SHUSTERMAN"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "galloway"
+palegis_name = "GALLOWAY"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "rozzi"
+palegis_name = "ROZZI"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "neilson"
+palegis_name = "NEILSON"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "green"
+palegis_name = "GREEN"
+role = "co"
+seq = 4
