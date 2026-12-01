@@ -1,0 +1,59 @@
+bill_id = "sb319"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20150SB0319"
+prime_sponsor = "brewster"
+session_year = "2015"
+status = "Referred to LABOR AND INDUSTRY, Jan. 23, 2015 [Senate]"
+title = "An Act amending the act of November 26, 1978 (P.L.1212, No.286), referred to as the Inspection of Employment Records Law, requiring an employer to provide notification to its employees of telephone call monitoring."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2015/sb319"
+
+[[actions]]
+action = "Referred to"
+body = "LABOR AND INDUSTRY"
+chamber = "senate"
+date = "2015-01-23"
+full_action = "Referred to LABOR AND INDUSTRY, Jan. 23, 2015 [Senate]"
+pn = "0208"
+seq = 1
+
+[[printers_numbers]]
+pn = "0208"
+seq = 1
+
+[[sponsors]]
+member_id = "brewster"
+palegis_name = "BREWSTER"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "fontana"
+palegis_name = "FONTANA"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "schwank"
+palegis_name = "SCHWANK"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "hughes"
+palegis_name = "HUGHES"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "farnese"
+palegis_name = "FARNESE"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "rafferty"
+palegis_name = "RAFFERTY"
+role = "co"
+seq = 5

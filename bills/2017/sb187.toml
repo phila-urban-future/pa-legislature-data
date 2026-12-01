@@ -1,0 +1,65 @@
+bill_id = "sb187"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20170SB0187"
+prime_sponsor = "mcgarrigle"
+session_year = "2017"
+status = "Referred to STATE GOVERNMENT, Jan. 25, 2017 [Senate]"
+title = "An Act amending the act of February 14, 2008 (P.L.6, No.3), known as the Right-to-Know Law, in preliminary provisions, further providing for definitions; in procedure, further providing for written requests; and, in judicial review, further providing for fee limitations."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2017/sb187"
+
+[[actions]]
+action = "Referred to"
+body = "STATE GOVERNMENT"
+chamber = "senate"
+date = "2017-01-25"
+full_action = "Referred to STATE GOVERNMENT, Jan. 25, 2017 [Senate]"
+pn = "0176"
+seq = 1
+
+[[printers_numbers]]
+pn = "0176"
+seq = 1
+
+[[sponsors]]
+member_id = "mcgarrigle"
+palegis_name = "McGARRIGLE"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "rafferty"
+palegis_name = "RAFFERTY"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "killion_s9"
+palegis_name = "KILLION"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "vulakovich"
+palegis_name = "VULAKOVICH"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "browne"
+palegis_name = "BROWNE"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "mensch"
+palegis_name = "MENSCH"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "sabatina_s5"
+palegis_name = "SABATINA"
+role = "co"
+seq = 6

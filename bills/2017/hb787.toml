@@ -1,0 +1,53 @@
+bill_id = "hb787"
+chamber = "house"
+outcome = "died"
+palegis_id = "20170HB0787"
+prime_sponsor = "christiana"
+session_year = "2017"
+status = "Referred to FINANCE, March 10, 2017 [House]"
+title = "A Joint Resolution proposing an amendment to the Constitution of the Commonwealth of Pennsylvania, prohibiting the taxation of real property."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2017/hb787"
+
+[[actions]]
+action = "Referred to"
+body = "FINANCE"
+chamber = "house"
+date = "2017-03-10"
+full_action = "Referred to FINANCE, March 10, 2017 [House]"
+pn = "0866"
+seq = 1
+
+[[printers_numbers]]
+pn = "0866"
+seq = 1
+
+[[sponsors]]
+member_id = "christiana"
+palegis_name = "CHRISTIANA"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "gillen"
+palegis_name = "GILLEN"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "harris_h82"
+palegis_name = "A. HARRIS"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "maloney"
+palegis_name = "MALONEY"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "masser"
+palegis_name = "MASSER"
+role = "co"
+seq = 4

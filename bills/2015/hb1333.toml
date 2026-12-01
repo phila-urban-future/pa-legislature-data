@@ -1,0 +1,53 @@
+bill_id = "hb1333"
+chamber = "house"
+outcome = "died"
+palegis_id = "20150HB1333"
+prime_sponsor = "thomas"
+session_year = "2015"
+status = "Referred to URBAN AFFAIRS, June 16, 2015 [House]"
+title = "An Act amending the act of December 1, 1977 (P.L.237, No.76), known as the Local Economic Revitalization Tax Assistance Act, further providing for definitions; establishing the School Revitalization Fund; and further providing for exemption schedule."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2015/hb1333"
+
+[[actions]]
+action = "Referred to"
+body = "URBAN AFFAIRS"
+chamber = "house"
+date = "2015-06-16"
+full_action = "Referred to URBAN AFFAIRS, June 16, 2015 [House]"
+pn = "1815"
+seq = 1
+
+[[printers_numbers]]
+pn = "1815"
+seq = 1
+
+[[sponsors]]
+member_id = "thomas"
+palegis_name = "THOMAS"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "brown_h190"
+palegis_name = "V. BROWN"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "kinsey"
+palegis_name = "KINSEY"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "grove"
+palegis_name = "GROVE"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "cohen"
+palegis_name = "COHEN"
+role = "co"
+seq = 4

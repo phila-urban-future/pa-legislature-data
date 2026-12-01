@@ -1,0 +1,47 @@
+bill_id = "hb2546"
+chamber = "house"
+outcome = "died"
+palegis_id = "20210HB2546"
+prime_sponsor = "bullock"
+session_year = "2021"
+status = "Referred to LABOR AND INDUSTRY, April 26, 2022 [House]"
+title = "An Act amending the act of June 24, 1968 (P.L.237, No.111), referred to as the Policemen and Firemen Collective Bargaining Act, providing for notice to public prior to collective bargaining."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2021/hb2546"
+
+[[actions]]
+action = "Referred to"
+body = "LABOR AND INDUSTRY"
+chamber = "house"
+date = "2022-04-26"
+full_action = "Referred to LABOR AND INDUSTRY, April 26, 2022 [House]"
+pn = "3037"
+seq = 1
+
+[[printers_numbers]]
+pn = "3037"
+seq = 1
+
+[[sponsors]]
+member_id = "bullock"
+palegis_name = "BULLOCK"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "cephas"
+palegis_name = "CEPHAS"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "sanchez"
+palegis_name = "SANCHEZ"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "daley"
+palegis_name = "DALEY"
+role = "co"
+seq = 3

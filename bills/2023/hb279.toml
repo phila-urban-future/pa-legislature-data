@@ -1,0 +1,77 @@
+bill_id = "hb279"
+chamber = "house"
+outcome = "died"
+palegis_id = "20230HB0279"
+prime_sponsor = "webster"
+session_year = "2023"
+status = "Referred to STATE GOVERNMENT, March 10, 2023 [House]"
+title = "An Act amending the act of June 3, 1937 (P.L.1333, No.320), known as the Pennsylvania Election Code, in primary and election expenses, further providing for definitions and providing for limitations on campaign contributions."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2023/hb279"
+
+[[actions]]
+action = "Referred to"
+body = "STATE GOVERNMENT"
+chamber = "house"
+date = "2023-03-10"
+full_action = "Referred to STATE GOVERNMENT, March 10, 2023 [House]"
+pn = "0242"
+seq = 1
+
+[[printers_numbers]]
+pn = "0242"
+seq = 1
+
+[[sponsors]]
+member_id = "webster"
+palegis_name = "WEBSTER"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "siegel"
+palegis_name = "SIEGEL"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "madden"
+palegis_name = "MADDEN"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "hanbidge"
+palegis_name = "HANBIDGE"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "khan"
+palegis_name = "KHAN"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "williams_dan"
+palegis_name = "D. WILLIAMS"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "cerrato"
+palegis_name = "CERRATO"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "samuelson"
+palegis_name = "SAMUELSON"
+role = "co"
+seq = 7
+
+[[sponsors]]
+member_id = "probst"
+palegis_name = "PROBST"
+role = "co"
+seq = 8

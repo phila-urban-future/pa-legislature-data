@@ -1,0 +1,41 @@
+bill_id = "hb2072"
+chamber = "house"
+outcome = "died"
+palegis_id = "20190HB2072"
+prime_sponsor = "galloway"
+session_year = "2019"
+status = "Referred to LOCAL GOVERNMENT, Nov. 19, 2019 [House]"
+title = "An Act amending Title 53 (Municipalities Generally) of the Pennsylvania Consolidated Statutes, in consolidated county assessment, further providing for assessment of lands divided by boundary lines."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2019/hb2072"
+
+[[actions]]
+action = "Referred to"
+body = "LOCAL GOVERNMENT"
+chamber = "house"
+date = "2019-11-19"
+full_action = "Referred to LOCAL GOVERNMENT, Nov. 19, 2019 [House]"
+pn = "2913"
+seq = 1
+
+[[printers_numbers]]
+pn = "2913"
+seq = 1
+
+[[sponsors]]
+member_id = "galloway"
+palegis_name = "GALLOWAY"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "rothman_h87"
+palegis_name = "ROTHMAN"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "hill_evans"
+palegis_name = "HILL-EVANS"
+role = "co"
+seq = 2

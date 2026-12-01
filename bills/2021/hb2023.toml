@@ -1,0 +1,112 @@
+bill_id = "hb2023"
+chamber = "house"
+outcome = "died"
+palegis_id = "20210HB2023"
+prime_sponsor = "kaufer"
+session_year = "2021"
+status = "Removed from table, Sept. 12, 2022 [House]"
+title = "An Act amending the act of March 10, 1949 (P.L.30, No.14), known as the Public School Code of 1949, in terms and courses of study, providing for mental health awareness education."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2021/hb2023"
+
+[[actions]]
+action = "Referred to"
+body = "EDUCATION"
+chamber = "house"
+date = "2022-03-09"
+full_action = "Referred to EDUCATION, March 9, 2022 [House]"
+pn = "2811"
+seq = 1
+
+[[actions]]
+action = "Reported as amended"
+body = "EDUCATION"
+chamber = "house"
+date = "2022-04-25"
+full_action = "Reported as amended, April 25, 2022 [House]"
+pn = "3017"
+seq = 2
+
+[[actions]]
+action = "First consideration"
+chamber = "house"
+date = "2022-04-25"
+full_action = "First consideration, April 25, 2022 [House]"
+pn = "3017"
+seq = 3
+
+[[actions]]
+action = "Laid on the table"
+chamber = "house"
+date = "2022-04-25"
+full_action = "Laid on the table, April 25, 2022 [House]"
+pn = "3017"
+seq = 4
+
+[[actions]]
+action = "Removed from table"
+chamber = "house"
+date = "2022-06-08"
+full_action = "Removed from table, June 8, 2022 [House]"
+pn = "3017"
+seq = 5
+
+[[actions]]
+action = "Laid on the table"
+chamber = "house"
+date = "2022-09-12"
+full_action = "Laid on the table, Sept. 12, 2022 [House]"
+pn = "3017"
+seq = 6
+
+[[actions]]
+action = "Removed from table"
+chamber = "house"
+date = "2022-09-12"
+full_action = "Removed from table, Sept. 12, 2022 [House]"
+pn = "3017"
+seq = 7
+
+[[printers_numbers]]
+pn = "3017"
+seq = 1
+
+[[printers_numbers]]
+pn = "2811"
+seq = 2
+
+[[sponsors]]
+member_id = "kaufer"
+palegis_name = "KAUFER"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "schlossberg"
+palegis_name = "SCHLOSSBERG"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "hanbidge"
+palegis_name = "HANBIDGE"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "hill_evans"
+palegis_name = "HILL-EVANS"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "pickett"
+palegis_name = "PICKETT"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "brown_h189"
+palegis_name = "R. BROWN"
+role = "co"
+seq = 5

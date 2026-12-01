@@ -1,0 +1,47 @@
+bill_id = "hr124"
+chamber = "house"
+outcome = "passed"
+palegis_id = "20230HR0124"
+prime_sponsor = "jozwiak"
+session_year = "2023"
+status = "Adopted, June 29, 2023 (201-1) [House]"
+title = 'A Resolution designating July 22, 2023, as "Hemihyperplasia Awareness Day" in Pennsylvania.'
+type = "House Resolution"
+url = "https://www.palegis.us/legislation/bills/2023/hr124"
+
+[[actions]]
+action = "Referred to"
+body = "HEALTH"
+chamber = "house"
+date = "2023-05-24"
+full_action = "Referred to HEALTH, May 24, 2023 [House]"
+pn = "1341"
+seq = 1
+
+[[actions]]
+action = "Reported as committed"
+body = "HEALTH"
+chamber = "house"
+date = "2023-06-06"
+full_action = "Reported as committed, June 6, 2023 [House]"
+pn = "1341"
+seq = 2
+
+[[actions]]
+action = "Adopted"
+chamber = "house"
+date = "2023-06-29"
+full_action = "Adopted, June 29, 2023 (201-1) [House]"
+pn = "1341"
+seq = 3
+tally = "201-1"
+
+[[printers_numbers]]
+pn = "1341"
+seq = 1
+
+[[sponsors]]
+member_id = "jozwiak"
+palegis_name = "JOZWIAK"
+role = "prime"
+seq = 0

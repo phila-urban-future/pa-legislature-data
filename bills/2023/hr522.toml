@@ -1,0 +1,71 @@
+bill_id = "hr522"
+chamber = "house"
+outcome = "died"
+palegis_id = "20230HR0522"
+prime_sponsor = "mackenzie_h187"
+session_year = "2023"
+status = "Referred to ENVIRONMENTAL RESOURCES AND ENERGY, Sept. 6, 2024 [House]"
+title = 'A Resolution recognizing the month of October 2024 as "Energy Awareness Month" in Pennsylvania.'
+type = "House Resolution"
+url = "https://www.palegis.us/legislation/bills/2023/hr522"
+
+[[actions]]
+action = "Referred to"
+body = "ENVIRONMENTAL RESOURCES AND ENERGY"
+chamber = "house"
+date = "2024-09-06"
+full_action = "Referred to ENVIRONMENTAL RESOURCES AND ENERGY, Sept. 6, 2024 [House]"
+pn = "3596"
+seq = 1
+
+[[printers_numbers]]
+pn = "3596"
+seq = 1
+
+[[sponsors]]
+member_id = "mackenzie_h187"
+palegis_name = "R. MACKENZIE"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "gallagher"
+palegis_name = "GALLAGHER"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "guenst"
+palegis_name = "GUENST"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "jozwiak"
+palegis_name = "JOZWIAK"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "mackenzie"
+palegis_name = "M. MACKENZIE"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "warren"
+palegis_name = "WARREN"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "zimmerman"
+palegis_name = "ZIMMERMAN"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "twardzik"
+palegis_name = "TWARDZIK"
+role = "co"
+seq = 7

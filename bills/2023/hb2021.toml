@@ -1,0 +1,53 @@
+bill_id = "hb2021"
+chamber = "house"
+outcome = "died"
+palegis_id = "20230HB2021"
+prime_sponsor = "conklin"
+session_year = "2023"
+status = "Referred to LABOR AND INDUSTRY, Feb. 9, 2024 [House]"
+title = "An Act providing for the establishment of response teams relating to certain well operations and for the powers and duties of the Secretary of Labor and Industry."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2023/hb2021"
+
+[[actions]]
+action = "Referred to"
+body = "LABOR AND INDUSTRY"
+chamber = "house"
+date = "2024-02-09"
+full_action = "Referred to LABOR AND INDUSTRY, Feb. 9, 2024 [House]"
+pn = "2586"
+seq = 1
+
+[[printers_numbers]]
+pn = "2586"
+seq = 1
+
+[[sponsors]]
+member_id = "conklin"
+palegis_name = "CONKLIN"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "madden"
+palegis_name = "MADDEN"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "sanchez"
+palegis_name = "SANCHEZ"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "nelson_napoleon"
+palegis_name = "N. NELSON"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "hill_evans"
+palegis_name = "HILL-EVANS"
+role = "co"
+seq = 4

@@ -1,0 +1,53 @@
+bill_id = "sr420"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20150SR0420"
+prime_sponsor = "williams_anthony"
+session_year = "2015"
+status = "Referred to STATE GOVERNMENT, Sept. 13, 2016 [Senate]"
+title = "A Resolution condemning the recent acts of intolerance and hatred by Lincoln University Professor Kaukab Siddique and condemning similar expressions of intolerance and discrimination."
+type = "Senate Resolution"
+url = "https://www.palegis.us/legislation/bills/2015/sr420"
+
+[[actions]]
+action = "Referred to"
+body = "STATE GOVERNMENT"
+chamber = "senate"
+date = "2016-09-13"
+full_action = "Referred to STATE GOVERNMENT, Sept. 13, 2016 [Senate]"
+pn = "2055"
+seq = 1
+
+[[printers_numbers]]
+pn = "2055"
+seq = 1
+
+[[sponsors]]
+member_id = "williams_anthony"
+palegis_name = "WILLIAMS"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "rafferty"
+palegis_name = "RAFFERTY"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "teplitz"
+palegis_name = "TEPLITZ"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "schwank"
+palegis_name = "SCHWANK"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "scavello"
+palegis_name = "SCAVELLO"
+role = "co"
+seq = 4

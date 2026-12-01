@@ -1,0 +1,29 @@
+bill_id = "hb2513"
+chamber = "house"
+outcome = "died"
+palegis_id = "20210HB2513"
+prime_sponsor = "kinkead"
+session_year = "2021"
+status = "Referred to STATE GOVERNMENT, April 13, 2022 [House]"
+title = "An Act authorizing the Department of General Services, with the approval of the Department of Corrections and the Governor, to grant and convey to John Bradley Wimer certain lands, buildings and improvements situate in the City of Pittsburgh, Allegheny County."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2021/hb2513"
+
+[[actions]]
+action = "Referred to"
+body = "STATE GOVERNMENT"
+chamber = "house"
+date = "2022-04-13"
+full_action = "Referred to STATE GOVERNMENT, April 13, 2022 [House]"
+pn = "2986"
+seq = 1
+
+[[printers_numbers]]
+pn = "2986"
+seq = 1
+
+[[sponsors]]
+member_id = "kinkead"
+palegis_name = "KINKEAD"
+role = "prime"
+seq = 0

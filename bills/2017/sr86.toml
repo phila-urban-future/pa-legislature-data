@@ -1,0 +1,84 @@
+bill_id = "sr86"
+chamber = "senate"
+outcome = "passed"
+palegis_id = "20170SR0086"
+prime_sponsor = "leach"
+session_year = "2017"
+status = "(Remarks see Senate Journal Page 370), April 24, 2017 [Senate]"
+title = """A Resolution designating April 24, 2017, as "Pennsylvania's Day of Remembrance of the Armenian Genocide of 1915-1923.""""
+type = "Senate Resolution"
+url = "https://www.palegis.us/legislation/bills/2017/sr86"
+
+[[actions]]
+action = "Introduced and adopted"
+chamber = "senate"
+date = "2017-04-24"
+full_action = "Introduced and adopted, April 24, 2017 [Senate]"
+pn = "0744"
+seq = 1
+
+[[actions]]
+action = "(Remarks see Senate Journal Page"
+chamber = "senate"
+date = "2017-04-24"
+full_action = "(Remarks see Senate Journal Page 370), April 24, 2017 [Senate]"
+pn = "0744"
+seq = 2
+
+[[printers_numbers]]
+pn = "0744"
+seq = 1
+
+[[sponsors]]
+member_id = "leach"
+palegis_name = "LEACH"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "street"
+palegis_name = "STREET"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "killion_s9"
+palegis_name = "KILLION"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "mensch"
+palegis_name = "MENSCH"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "rafferty"
+palegis_name = "RAFFERTY"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "farnese"
+palegis_name = "FARNESE"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "hughes"
+palegis_name = "HUGHES"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "vulakovich"
+palegis_name = "VULAKOVICH"
+role = "co"
+seq = 7
+
+[[sponsors]]
+member_id = "costa"
+palegis_name = "COSTA"
+role = "co"
+seq = 8

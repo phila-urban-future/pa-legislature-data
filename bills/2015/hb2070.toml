@@ -1,0 +1,47 @@
+bill_id = "hb2070"
+chamber = "house"
+outcome = "died"
+palegis_id = "20150HB2070"
+prime_sponsor = "hanna"
+session_year = "2015"
+status = "Referred to GAME AND FISHERIES, May 16, 2016 [House]"
+title = "An Act amending Title 34 (Game) of the Pennsylvania Consolidated Statutes, in hunting and furtaking, further providing for unlawful acts concerning taking of furbearers."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2015/hb2070"
+
+[[actions]]
+action = "Referred to"
+body = "GAME AND FISHERIES"
+chamber = "house"
+date = "2016-05-16"
+full_action = "Referred to GAME AND FISHERIES, May 16, 2016 [House]"
+pn = "3349"
+seq = 1
+
+[[printers_numbers]]
+pn = "3349"
+seq = 1
+
+[[sponsors]]
+member_id = "hanna"
+palegis_name = "HANNA"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "grove"
+palegis_name = "GROVE"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "mahoney"
+palegis_name = "MAHONEY"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "mcclinton"
+palegis_name = "MCCLINTON"
+role = "co"
+seq = 3

@@ -1,0 +1,41 @@
+bill_id = "sb106"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20230SB0106"
+prime_sponsor = "stefano"
+session_year = "2023"
+status = "Referred to STATE GOVERNMENT, Jan. 19, 2023 [Senate]"
+title = "An Act amending Title 65 (Public Officers) of the Pennsylvania Consolidated Statutes, in lobbying disclosure, further providing for definitions and for registration."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2023/sb106"
+
+[[actions]]
+action = "Referred to"
+body = "STATE GOVERNMENT"
+chamber = "senate"
+date = "2023-01-19"
+full_action = "Referred to STATE GOVERNMENT, Jan. 19, 2023 [Senate]"
+pn = "0107"
+seq = 1
+
+[[printers_numbers]]
+pn = "0107"
+seq = 1
+
+[[sponsors]]
+member_id = "stefano"
+palegis_name = "STEFANO"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "phillips_hill"
+palegis_name = "PHILLIPS-HILL"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "pennycuick"
+palegis_name = "PENNYCUICK"
+role = "co"
+seq = 2

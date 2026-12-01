@@ -1,0 +1,53 @@
+bill_id = "hb2902"
+chamber = "house"
+outcome = "died"
+palegis_id = "20190HB2902"
+prime_sponsor = "rabb"
+session_year = "2019"
+status = "Referred to LABOR AND INDUSTRY, Nov. 30, 2020 [House]"
+title = "An Act amending the act of January 17, 1968 (P.L.11, No.5), known as The Minimum Wage Act of 1968, further providing for definitions and for minimum wages; providing for gratuities; further providing for enforcement and rules and regulations, for penalties and for civil actions; repealing provisions relating to preemption; and providing for taxpayer savings and reinvestment."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2019/hb2902"
+
+[[actions]]
+action = "Referred to"
+body = "LABOR AND INDUSTRY"
+chamber = "house"
+date = "2020-11-30"
+full_action = "Referred to LABOR AND INDUSTRY, Nov. 30, 2020 [House]"
+pn = "4629"
+seq = 1
+
+[[printers_numbers]]
+pn = "4629"
+seq = 1
+
+[[sponsors]]
+member_id = "rabb"
+palegis_name = "RABB"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "galloway"
+palegis_name = "GALLOWAY"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "hill_evans"
+palegis_name = "HILL-EVANS"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "lee"
+palegis_name = "LEE"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "webster"
+palegis_name = "WEBSTER"
+role = "co"
+seq = 4

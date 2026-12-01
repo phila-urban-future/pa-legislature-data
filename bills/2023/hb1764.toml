@@ -1,0 +1,47 @@
+bill_id = "hb1764"
+chamber = "house"
+outcome = "died"
+palegis_id = "20230HB1764"
+prime_sponsor = "hanbidge"
+session_year = "2023"
+status = "Referred to STATE GOVERNMENT, Oct. 17, 2023 [House]"
+title = "An Act amending Titles 65 (Public Officers) and 71 (State Government) of the Pennsylvania Consolidated Statutes, in ethics standards and financial disclosure, further providing for restricted activities; and, in benefits, providing for payment of benefits from the system to former members of General Assembly."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2023/hb1764"
+
+[[actions]]
+action = "Referred to"
+body = "STATE GOVERNMENT"
+chamber = "house"
+date = "2023-10-17"
+full_action = "Referred to STATE GOVERNMENT, Oct. 17, 2023 [House]"
+pn = "2149"
+seq = 1
+
+[[printers_numbers]]
+pn = "2149"
+seq = 1
+
+[[sponsors]]
+member_id = "hanbidge"
+palegis_name = "HANBIDGE"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "rabb"
+palegis_name = "RABB"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "madden"
+palegis_name = "MADDEN"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "shusterman"
+palegis_name = "SHUSTERMAN"
+role = "co"
+seq = 3

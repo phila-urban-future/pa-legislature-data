@@ -18,7 +18,7 @@ fetch
 
 parse
     Reads the cache and writes build/ndjson/memos.ndjson, one record per
-    memo, ready for scripts/load.sh. It makes no requests.
+    memo, ready for scripts/load.py. It makes no requests.
 
 Standard library only (Python 3.11+).
 """

@@ -1,0 +1,148 @@
+bill_id = "sb146"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20170SB0146"
+prime_sponsor = "boscola"
+session_year = "2017"
+status = "Laid on the table, Feb. 6, 2017 [Senate]"
+title = "An Act amending Title 42 (Judiciary and Judicial Procedure) of the Pennsylvania Consolidated Statutes, in sentencing, providing for lottery winnings intercept."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2017/sb146"
+
+[[actions]]
+action = "Referred to"
+body = "JUDICIARY"
+chamber = "senate"
+date = "2017-01-20"
+full_action = "Referred to JUDICIARY, Jan. 20, 2017 [Senate]"
+pn = "0121"
+seq = 1
+
+[[actions]]
+action = "Reported as amended"
+body = "JUDICIARY"
+chamber = "senate"
+date = "2017-01-31"
+full_action = "Reported as amended, Jan. 31, 2017 [Senate]"
+pn = "0270"
+seq = 2
+
+[[actions]]
+action = "First consideration"
+chamber = "senate"
+date = "2017-01-31"
+full_action = "First consideration, Jan. 31, 2017 [Senate]"
+pn = "0270"
+seq = 3
+
+[[actions]]
+action = "Laid on the table"
+chamber = "senate"
+date = "2017-02-06"
+full_action = "Laid on the table, Feb. 6, 2017 [Senate]"
+pn = "0270"
+seq = 4
+
+[[printers_numbers]]
+pn = "0270"
+seq = 1
+
+[[printers_numbers]]
+pn = "0121"
+seq = 2
+
+[[sponsors]]
+member_id = "boscola"
+palegis_name = "BOSCOLA"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "costa"
+palegis_name = "COSTA"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "gordner"
+palegis_name = "GORDNER"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "mensch"
+palegis_name = "MENSCH"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "hughes"
+palegis_name = "HUGHES"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "farnese"
+palegis_name = "FARNESE"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "schwank"
+palegis_name = "SCHWANK"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "brewster"
+palegis_name = "BREWSTER"
+role = "co"
+seq = 7
+
+[[sponsors]]
+member_id = "haywood"
+palegis_name = "HAYWOOD"
+role = "co"
+seq = 8
+
+[[sponsors]]
+member_id = "tartaglione"
+palegis_name = "TARTAGLIONE"
+role = "co"
+seq = 9
+
+[[sponsors]]
+member_id = "yudichak"
+palegis_name = "YUDICHAK"
+role = "co"
+seq = 10
+
+[[sponsors]]
+member_id = "folmer"
+palegis_name = "FOLMER"
+role = "co"
+seq = 11
+
+[[sponsors]]
+member_id = "rafferty"
+palegis_name = "RAFFERTY"
+role = "co"
+seq = 12
+
+[[sponsors]]
+member_id = "vulakovich"
+palegis_name = "VULAKOVICH"
+role = "co"
+seq = 13
+
+[[sponsors]]
+member_id = "vogel"
+palegis_name = "VOGEL"
+role = "co"
+seq = 14
+
+[[sponsors]]
+member_id = "browne"
+palegis_name = "BROWNE"
+role = "co"
+seq = 15

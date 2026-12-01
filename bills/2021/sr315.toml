@@ -1,0 +1,36 @@
+bill_id = "sr315"
+chamber = "senate"
+outcome = "passed"
+palegis_id = "20210SR0315"
+prime_sponsor = "schwank"
+session_year = "2021"
+status = "(Remarks see Senate Journal Page 538), June 15, 2022 [Senate]"
+title = "A Resolution honoring the life and achievements of former State Senator Robert R. Gerhart, Jr., who passed away August 23, 2021, at 100 years of age."
+type = "Senate Resolution"
+url = "https://www.palegis.us/legislation/bills/2021/sr315"
+
+[[actions]]
+action = "Introduced and adopted"
+chamber = "senate"
+date = "2022-06-15"
+full_action = "Introduced and adopted, June 15, 2022 [Senate]"
+pn = "1784"
+seq = 1
+
+[[actions]]
+action = "(Remarks see Senate Journal Page"
+chamber = "senate"
+date = "2022-06-15"
+full_action = "(Remarks see Senate Journal Page 538), June 15, 2022 [Senate]"
+pn = "1784"
+seq = 2
+
+[[printers_numbers]]
+pn = "1784"
+seq = 1
+
+[[sponsors]]
+member_id = "schwank"
+palegis_name = "SCHWANK"
+role = "prime"
+seq = 0

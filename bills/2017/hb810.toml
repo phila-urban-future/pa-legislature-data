@@ -1,0 +1,65 @@
+bill_id = "hb810"
+chamber = "house"
+outcome = "died"
+palegis_id = "20170HB0810"
+prime_sponsor = "murt"
+session_year = "2017"
+status = "Referred to ENVIRONMENTAL RESOURCES AND ENERGY, March 10, 2017 [House]"
+title = "An Act amending the act of June 13, 2008 (P.L.182, No.27), known as the Clean Indoor Air Act, further providing for definitions and for prohibition."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2017/hb810"
+
+[[actions]]
+action = "Referred to"
+body = "ENVIRONMENTAL RESOURCES AND ENERGY"
+chamber = "house"
+date = "2017-03-10"
+full_action = "Referred to ENVIRONMENTAL RESOURCES AND ENERGY, March 10, 2017 [House]"
+pn = "0889"
+seq = 1
+
+[[printers_numbers]]
+pn = "0889"
+seq = 1
+
+[[sponsors]]
+member_id = "murt"
+palegis_name = "MURT"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "baker_h68"
+palegis_name = "BAKER"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "bullock"
+palegis_name = "BULLOCK"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "frankel"
+palegis_name = "FRANKEL"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "freeman"
+palegis_name = "FREEMAN"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "kauffman"
+palegis_name = "KAUFFMAN"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "vitali"
+palegis_name = "VITALI"
+role = "co"
+seq = 6

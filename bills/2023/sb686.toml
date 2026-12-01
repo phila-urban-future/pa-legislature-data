@@ -1,0 +1,79 @@
+bill_id = "sb686"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20230SB0686"
+prime_sponsor = "gebhard"
+session_year = "2023"
+status = "Referred to STATE GOVERNMENT, Dec. 12, 2023 [House]"
+title = "An Act authorizing the Department of General Services, with the approval of the Department of Agriculture and the Governor, to grant and convey to Joshua R. Snyder a certain tract of land located in Windsor Township, Berks County."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2023/sb686"
+
+[[actions]]
+action = "Referred to"
+body = "STATE GOVERNMENT"
+chamber = "senate"
+date = "2023-05-15"
+full_action = "Referred to STATE GOVERNMENT, May 15, 2023 [Senate]"
+pn = "0754"
+seq = 1
+
+[[actions]]
+action = "Reported as committed"
+body = "STATE GOVERNMENT"
+chamber = "senate"
+date = "2023-11-14"
+full_action = "Reported as committed, Nov. 14, 2023 [Senate]"
+pn = "0754"
+seq = 2
+
+[[actions]]
+action = "First consideration"
+chamber = "senate"
+date = "2023-11-14"
+full_action = "First consideration, Nov. 14, 2023 [Senate]"
+pn = "0754"
+seq = 3
+
+[[actions]]
+action = "Second consideration"
+chamber = "senate"
+date = "2023-11-15"
+full_action = "Second consideration, Nov. 15, 2023 [Senate]"
+pn = "0754"
+seq = 4
+
+[[actions]]
+action = "Third consideration and final passage"
+chamber = "senate"
+date = "2023-12-11"
+full_action = "Third consideration and final passage, Dec. 11, 2023 (47-1) [Senate]"
+pn = "0754"
+seq = 5
+tally = "47-1"
+
+[[actions]]
+action = "In the House"
+chamber = "house"
+full_action = "In the House [House]"
+pn = "0754"
+seq = 6
+
+[[actions]]
+action = "Referred to"
+body = "STATE GOVERNMENT"
+chamber = "house"
+date = "2023-12-12"
+full_action = "Referred to STATE GOVERNMENT, Dec. 12, 2023 [House]"
+pn = "0754"
+seq = 7
+
+[[printers_numbers]]
+pn = "0754"
+seq = 1
+
+[[sponsors]]
+member_id = "gebhard"
+palegis_name = "GEBHARD"
+role = "prime"
+seq = 0

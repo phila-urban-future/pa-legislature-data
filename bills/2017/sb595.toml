@@ -1,0 +1,159 @@
+bill_id = "sb595"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20170SB0595"
+prime_sponsor = "folmer"
+session_year = "2017"
+status = "Referred to STATE GOVERNMENT, June 25, 2018 [House]"
+title = "An Act amending Title 57 (Notaries Public) of the Pennsylvania Consolidated Statutes, in revised uniform law on notarial acts, further providing for authority to perform notarial act, providing for notarial acts performed by remotely located individuals and further providing for notification regarding performance of notarial act on electronic record and selection of technology."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2017/sb595"
+
+[[actions]]
+action = "Referred to"
+body = "STATE GOVERNMENT"
+chamber = "senate"
+date = "2017-04-17"
+full_action = "Referred to STATE GOVERNMENT, April 17, 2017 [Senate]"
+pn = "0699"
+seq = 1
+
+[[actions]]
+action = "Reported as amended"
+body = "STATE GOVERNMENT"
+chamber = "senate"
+date = "2017-06-05"
+full_action = "Reported as amended, June 5, 2017 [Senate]"
+pn = "0912"
+seq = 2
+
+[[actions]]
+action = "First consideration"
+chamber = "senate"
+date = "2017-06-05"
+full_action = "First consideration, June 5, 2017 [Senate]"
+pn = "0912"
+seq = 3
+
+[[actions]]
+action = "Second consideration"
+chamber = "senate"
+date = "2017-06-14"
+full_action = "Second consideration, June 14, 2017 [Senate]"
+pn = "0912"
+seq = 4
+
+[[actions]]
+action = "Re-committed to"
+body = "STATE GOVERNMENT"
+chamber = "senate"
+date = "2017-06-19"
+full_action = "Re-committed to STATE GOVERNMENT, June 19, 2017 [Senate]"
+pn = "0912"
+seq = 5
+
+[[actions]]
+action = "Re-reported as amended"
+body = "STATE GOVERNMENT"
+chamber = "senate"
+date = "2018-04-17"
+full_action = "Re-reported as amended, April 17, 2018 [Senate]"
+pn = "1654"
+seq = 6
+
+[[actions]]
+action = "Re-referred to"
+body = "APPROPRIATIONS"
+chamber = "senate"
+date = "2018-04-23"
+full_action = "Re-referred to APPROPRIATIONS, April 23, 2018 [Senate]"
+pn = "1654"
+seq = 7
+
+[[actions]]
+action = "Re-reported as committed"
+body = "APPROPRIATIONS"
+chamber = "senate"
+date = "2018-06-19"
+full_action = "Re-reported as committed, June 19, 2018 [Senate]"
+pn = "1654"
+seq = 8
+
+[[actions]]
+action = "Third consideration and final passage"
+chamber = "senate"
+date = "2018-06-22"
+full_action = "Third consideration and final passage, June 22, 2018 (49-0) [Senate]"
+pn = "1654"
+seq = 9
+tally = "49-0"
+
+[[actions]]
+action = "In the House"
+chamber = "house"
+full_action = "In the House [House]"
+pn = "1654"
+seq = 10
+
+[[actions]]
+action = "Referred to"
+body = "STATE GOVERNMENT"
+chamber = "house"
+date = "2018-06-25"
+full_action = "Referred to STATE GOVERNMENT, June 25, 2018 [House]"
+pn = "1654"
+seq = 11
+
+[[printers_numbers]]
+pn = "1654"
+seq = 1
+
+[[printers_numbers]]
+pn = "0912"
+seq = 2
+
+[[printers_numbers]]
+pn = "0699"
+seq = 3
+
+[[sponsors]]
+member_id = "folmer"
+palegis_name = "FOLMER"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "martin"
+palegis_name = "MARTIN"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "greenleaf"
+palegis_name = "GREENLEAF"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "rafferty"
+palegis_name = "RAFFERTY"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "browne"
+palegis_name = "BROWNE"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "brewster"
+palegis_name = "BREWSTER"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "dinniman"
+palegis_name = "DINNIMAN"
+role = "co"
+seq = 6

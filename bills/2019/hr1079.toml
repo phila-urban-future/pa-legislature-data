@@ -1,0 +1,97 @@
+bill_id = "hr1079"
+chamber = "house"
+outcome = "passed"
+palegis_id = "20190HR1079"
+prime_sponsor = "green"
+session_year = "2019"
+status = "Adopted, Nov. 18, 2020 (202-0) [House]"
+title = 'A Resolution designating November 30, 2020, as "Cancer of Unknown Primary Day" in Pennsylvania.'
+type = "House Resolution"
+url = "https://www.palegis.us/legislation/bills/2019/hr1079"
+
+[[actions]]
+action = "INTRODUCED AS NONCONTROVERSIAL RESOLUTION UNDER RULE 35"
+chamber = "house"
+date = "2020-10-22"
+full_action = "INTRODUCED AS NONCONTROVERSIAL RESOLUTION UNDER RULE 35, Oct. 22, 2020 [House]"
+pn = "4583"
+seq = 1
+
+[[actions]]
+action = "Adopted"
+chamber = "house"
+date = "2020-11-18"
+full_action = "Adopted, Nov. 18, 2020 (202-0) [House]"
+pn = "4583"
+seq = 2
+tally = "202-0"
+
+[[printers_numbers]]
+pn = "4583"
+seq = 1
+
+[[sponsors]]
+member_id = "green"
+palegis_name = "GREEN"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "millard"
+palegis_name = "MILLARD"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "murt"
+palegis_name = "MURT"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "longietti"
+palegis_name = "LONGIETTI"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "culver_schlegel"
+palegis_name = "SCHLEGEL CULVER"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "williams_dan"
+palegis_name = "WILLIAMS"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "galloway"
+palegis_name = "GALLOWAY"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "warren"
+palegis_name = "WARREN"
+role = "co"
+seq = 7
+
+[[sponsors]]
+member_id = "cox"
+palegis_name = "COX"
+role = "co"
+seq = 8
+
+[[sponsors]]
+member_id = "driscoll"
+palegis_name = "DRISCOLL"
+role = "co"
+seq = 9
+
+[[sponsors]]
+member_id = "deluca"
+palegis_name = "DeLUCA"
+role = "co"
+seq = 10

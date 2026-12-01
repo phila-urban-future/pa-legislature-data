@@ -1,0 +1,37 @@
+bill_id = "hr77"
+chamber = "house"
+outcome = "died"
+palegis_id = "20210HR0077"
+prime_sponsor = "white"
+session_year = "2021"
+status = "Referred to STATE GOVERNMENT, March 17, 2021 [House]"
+title = "A Resolution honoring the life of United States Capitol Police Officer Brian D. Sicknick."
+type = "House Resolution"
+url = "https://www.palegis.us/legislation/bills/2021/hr77"
+
+[[actions]]
+action = "INTRODUCED AS NONCONTROVERSIAL RESOLUTION UNDER RULE 35"
+chamber = "house"
+date = "2021-03-15"
+full_action = "INTRODUCED AS NONCONTROVERSIAL RESOLUTION UNDER RULE 35, March 15, 2021 [House]"
+pn = "0906"
+seq = 1
+
+[[actions]]
+action = "Referred to"
+body = "STATE GOVERNMENT"
+chamber = "house"
+date = "2021-03-17"
+full_action = "Referred to STATE GOVERNMENT, March 17, 2021 [House]"
+pn = "0906"
+seq = 2
+
+[[printers_numbers]]
+pn = "0906"
+seq = 1
+
+[[sponsors]]
+member_id = "white"
+palegis_name = "WHITE"
+role = "prime"
+seq = 0

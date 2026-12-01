@@ -1,0 +1,69 @@
+bill_id = "sb1093"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20190SB1093"
+prime_sponsor = "browne"
+session_year = "2019"
+status = "Re-committed to APPROPRIATIONS, April 7, 2020 [Senate]"
+title = "An Act providing for the capital budget for the fiscal year 2020-2021."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2019/sb1093"
+
+[[actions]]
+action = "Referred to"
+body = "APPROPRIATIONS"
+chamber = "senate"
+date = "2020-03-13"
+full_action = "Referred to APPROPRIATIONS, March 13, 2020 [Senate]"
+pn = "1593"
+seq = 1
+
+[[actions]]
+action = "Reported as committed"
+body = "APPROPRIATIONS"
+chamber = "senate"
+date = "2020-04-06"
+full_action = "Reported as committed, April 6, 2020 [Senate]"
+pn = "1593"
+seq = 2
+
+[[actions]]
+action = "First consideration"
+chamber = "senate"
+date = "2020-04-06"
+full_action = "First consideration, April 6, 2020 [Senate]"
+pn = "1593"
+seq = 3
+
+[[actions]]
+action = "Second consideration"
+chamber = "senate"
+date = "2020-04-07"
+full_action = "Second consideration, April 7, 2020 [Senate]"
+pn = "1593"
+seq = 4
+
+[[actions]]
+action = "Re-committed to"
+body = "APPROPRIATIONS"
+chamber = "senate"
+date = "2020-04-07"
+full_action = "Re-committed to APPROPRIATIONS, April 7, 2020 [Senate]"
+pn = "1593"
+seq = 5
+
+[[printers_numbers]]
+pn = "1593"
+seq = 1
+
+[[sponsors]]
+member_id = "browne"
+palegis_name = "BROWNE"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "hughes"
+palegis_name = "HUGHES"
+role = "co"
+seq = 1

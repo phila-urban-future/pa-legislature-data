@@ -1,0 +1,47 @@
+bill_id = "sb1375"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20150SB1375"
+prime_sponsor = "teplitz"
+session_year = "2015"
+status = "Referred to AGRICULTURE AND RURAL AFFAIRS, Oct. 12, 2016 [Senate]"
+title = "An Act amending the act of December 7, 1982 (P.L.784, No.225), known as the Dog Law, establishing the Spay and Neuter Statewide Task Force and providing for membership and duties of the task force."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2015/sb1375"
+
+[[actions]]
+action = "Referred to"
+body = "AGRICULTURE AND RURAL AFFAIRS"
+chamber = "senate"
+date = "2016-10-12"
+full_action = "Referred to AGRICULTURE AND RURAL AFFAIRS, Oct. 12, 2016 [Senate]"
+pn = "2122"
+seq = 1
+
+[[printers_numbers]]
+pn = "2122"
+seq = 1
+
+[[sponsors]]
+member_id = "teplitz"
+palegis_name = "TEPLITZ"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "costa"
+palegis_name = "COSTA"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "rafferty"
+palegis_name = "RAFFERTY"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "schwank"
+palegis_name = "SCHWANK"
+role = "co"
+seq = 3

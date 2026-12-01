@@ -1,0 +1,35 @@
+bill_id = "sb921"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20190SB0921"
+prime_sponsor = "aument"
+session_year = "2019"
+status = "Referred to TRANSPORTATION, Oct. 24, 2019 [Senate]"
+title = "An Act designating the bridge located on Pennsylvania Route 897 (Main Street) over Little Cocalico Creek in West Cocalico Township, Lancaster County, as the Sheriff Terry A. Bergman Memorial Bridge."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2019/sb921"
+
+[[actions]]
+action = "Referred to"
+body = "TRANSPORTATION"
+chamber = "senate"
+date = "2019-10-24"
+full_action = "Referred to TRANSPORTATION, Oct. 24, 2019 [Senate]"
+pn = "1308"
+seq = 1
+
+[[printers_numbers]]
+pn = "1308"
+seq = 1
+
+[[sponsors]]
+member_id = "aument"
+palegis_name = "AUMENT"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "martin"
+palegis_name = "MARTIN"
+role = "co"
+seq = 1

@@ -1,0 +1,83 @@
+bill_id = "hb1222"
+chamber = "house"
+outcome = "died"
+palegis_id = "20210HB1222"
+prime_sponsor = "daley"
+session_year = "2021"
+status = "Referred to FINANCE, April 16, 2021 [House]"
+title = "An Act amending the act of March 4, 1971 (P.L.6, No.2), known as the Tax Reform Code of 1971, in corporate net income tax, further providing for definitions, for imposition of tax, for reports and payment of tax and for consolidated reports; and, in general provisions, further providing for underpayment of estimated tax."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2021/hb1222"
+
+[[actions]]
+action = "Referred to"
+body = "FINANCE"
+chamber = "house"
+date = "2021-04-16"
+full_action = "Referred to FINANCE, April 16, 2021 [House]"
+pn = "1261"
+seq = 1
+
+[[printers_numbers]]
+pn = "1261"
+seq = 1
+
+[[sponsors]]
+member_id = "daley"
+palegis_name = "DALEY"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "samuelson"
+palegis_name = "SAMUELSON"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "hanbidge"
+palegis_name = "HANBIDGE"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "zabel"
+palegis_name = "ZABEL"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "otten"
+palegis_name = "OTTEN"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "burgos"
+palegis_name = "BURGOS"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "fiedler"
+palegis_name = "FIEDLER"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "sanchez"
+palegis_name = "SANCHEZ"
+role = "co"
+seq = 7
+
+[[sponsors]]
+member_id = "nelson_napoleon"
+palegis_name = "N. NELSON"
+role = "co"
+seq = 8
+
+[[sponsors]]
+member_id = "webster"
+palegis_name = "WEBSTER"
+role = "co"
+seq = 9

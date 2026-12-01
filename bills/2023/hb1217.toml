@@ -1,0 +1,59 @@
+bill_id = "hb1217"
+chamber = "house"
+outcome = "died"
+palegis_id = "20230HB1217"
+prime_sponsor = "neilson"
+session_year = "2023"
+status = "Referred to FINANCE, May 24, 2023 [House]"
+title = "An Act amending the act of November 26, 1997 (P.L.508, No.55), known as the Institutions of Purely Public Charity Act, further providing for criteria for institutions of purely public charity."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2023/hb1217"
+
+[[actions]]
+action = "Referred to"
+body = "FINANCE"
+chamber = "house"
+date = "2023-05-24"
+full_action = "Referred to FINANCE, May 24, 2023 [House]"
+pn = "1308"
+seq = 1
+
+[[printers_numbers]]
+pn = "1308"
+seq = 1
+
+[[sponsors]]
+member_id = "neilson"
+palegis_name = "NEILSON"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "mehaffie"
+palegis_name = "MEHAFFIE"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "mcneill"
+palegis_name = "McNEILL"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "hill_evans"
+palegis_name = "HILL-EVANS"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "delloso"
+palegis_name = "DELLOSO"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "green"
+palegis_name = "GREEN"
+role = "co"
+seq = 5

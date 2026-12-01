@@ -1,0 +1,29 @@
+bill_id = "hb36"
+chamber = "house"
+outcome = "died"
+palegis_id = "20170HB0036"
+prime_sponsor = "thomas"
+session_year = "2017"
+status = "Referred to COMMERCE, Jan. 23, 2017 [House]"
+title = "An Act amending the act of December 22, 2005 (P.L.474, No.94), known as the Breach of Personal Information Notification Act, further providing for definitions."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2017/hb36"
+
+[[actions]]
+action = "Referred to"
+body = "COMMERCE"
+chamber = "house"
+date = "2017-01-23"
+full_action = "Referred to COMMERCE, Jan. 23, 2017 [House]"
+pn = "0043"
+seq = 1
+
+[[printers_numbers]]
+pn = "0043"
+seq = 1
+
+[[sponsors]]
+member_id = "thomas"
+palegis_name = "THOMAS"
+role = "prime"
+seq = 0

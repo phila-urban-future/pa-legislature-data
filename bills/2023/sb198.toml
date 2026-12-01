@@ -1,0 +1,144 @@
+bill_id = "sb198"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20230SB0198"
+prime_sponsor = "bartolotta"
+session_year = "2023"
+status = "Referred to ENVIRONMENTAL RESOURCES AND ENERGY, June 22, 2023 [House]"
+title = "An Act amending the act of July 13, 1988 (P.L.530, No.94), known as the Environmental Hearing Board Act, further providing for definitions and for jurisdiction."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2023/sb198"
+
+[[actions]]
+action = "Referred to"
+body = "ENVIRONMENTAL RESOURCES AND ENERGY"
+chamber = "senate"
+date = "2023-01-19"
+full_action = "Referred to ENVIRONMENTAL RESOURCES AND ENERGY, Jan. 19, 2023 [Senate]"
+pn = "0081"
+seq = 1
+
+[[actions]]
+action = "Reported as committed"
+body = "ENVIRONMENTAL RESOURCES AND ENERGY"
+chamber = "senate"
+date = "2023-05-10"
+full_action = "Reported as committed, May 10, 2023 [Senate]"
+pn = "0081"
+seq = 2
+
+[[actions]]
+action = "First consideration"
+chamber = "senate"
+date = "2023-05-10"
+full_action = "First consideration, May 10, 2023 [Senate]"
+pn = "0081"
+seq = 3
+
+[[actions]]
+action = "Second consideration"
+chamber = "senate"
+date = "2023-06-06"
+full_action = "Second consideration, June 6, 2023 [Senate]"
+pn = "0081"
+seq = 4
+
+[[actions]]
+action = "Re-referred to"
+body = "APPROPRIATIONS"
+chamber = "senate"
+date = "2023-06-06"
+full_action = "Re-referred to APPROPRIATIONS, June 6, 2023 [Senate]"
+pn = "0081"
+seq = 5
+
+[[actions]]
+action = "Re-reported as committed"
+body = "APPROPRIATIONS"
+chamber = "senate"
+date = "2023-06-20"
+full_action = "Re-reported as committed, June 20, 2023 [Senate]"
+pn = "0081"
+seq = 6
+
+[[actions]]
+action = "Amended on third consideration"
+chamber = "senate"
+date = "2023-06-20"
+full_action = "Amended on third consideration, June 20, 2023 (28-22) [Senate]"
+pn = "0933"
+seq = 7
+tally = "28-22"
+
+[[actions]]
+action = "(Remarks see Senate Journal Page"
+chamber = "senate"
+date = "2023-06-20"
+full_action = "(Remarks see Senate Journal Page 579), June 20, 2023 [Senate]"
+pn = "0933"
+seq = 8
+
+[[actions]]
+action = "Third consideration and final passage"
+chamber = "senate"
+date = "2023-06-21"
+full_action = "Third consideration and final passage, June 21, 2023 (28-22) [Senate]"
+pn = "0933"
+seq = 9
+tally = "28-22"
+
+[[actions]]
+action = "(Remarks see Senate Journal Page"
+chamber = "senate"
+date = "2023-06-21"
+full_action = "(Remarks see Senate Journal Page 591-592), June 21, 2023 [Senate]"
+pn = "0933"
+seq = 10
+
+[[actions]]
+action = "In the House"
+chamber = "house"
+full_action = "In the House [House]"
+pn = "0933"
+seq = 11
+
+[[actions]]
+action = "Referred to"
+body = "ENVIRONMENTAL RESOURCES AND ENERGY"
+chamber = "house"
+date = "2023-06-22"
+full_action = "Referred to ENVIRONMENTAL RESOURCES AND ENERGY, June 22, 2023 [House]"
+pn = "0933"
+seq = 12
+
+[[printers_numbers]]
+pn = "0933"
+seq = 1
+
+[[printers_numbers]]
+pn = "0081"
+seq = 2
+
+[[sponsors]]
+member_id = "bartolotta"
+palegis_name = "BARTOLOTTA"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "stefano"
+palegis_name = "STEFANO"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "dush"
+palegis_name = "DUSH"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "hutchinson"
+palegis_name = "HUTCHINSON"
+role = "co"
+seq = 3

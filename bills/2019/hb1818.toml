@@ -1,0 +1,65 @@
+bill_id = "hb1818"
+chamber = "house"
+outcome = "died"
+palegis_id = "20190HB1818"
+prime_sponsor = "cox"
+session_year = "2019"
+status = "Referred to JUDICIARY, Sept. 12, 2019 [House]"
+title = "An Act amending Title 18 (Crimes and Offenses) of the Pennsylvania Consolidated Statutes, in criminal history record information, further providing for use of records by licensing agencies; and making repeals."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2019/hb1818"
+
+[[actions]]
+action = "Referred to"
+body = "JUDICIARY"
+chamber = "house"
+date = "2019-09-12"
+full_action = "Referred to JUDICIARY, Sept. 12, 2019 [House]"
+pn = "2451"
+seq = 1
+
+[[printers_numbers]]
+pn = "2451"
+seq = 1
+
+[[sponsors]]
+member_id = "cox"
+palegis_name = "COX"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "gabler"
+palegis_name = "GABLER"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "hershey"
+palegis_name = "HERSHEY"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "hill_evans"
+palegis_name = "HILL-EVANS"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "rothman_h87"
+palegis_name = "ROTHMAN"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "schlossberg"
+palegis_name = "SCHLOSSBERG"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "simmons"
+palegis_name = "SIMMONS"
+role = "co"
+seq = 6

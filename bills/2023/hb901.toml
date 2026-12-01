@@ -1,0 +1,83 @@
+bill_id = "hb901"
+chamber = "house"
+outcome = "died"
+palegis_id = "20230HB0901"
+prime_sponsor = "waxman"
+session_year = "2023"
+status = "Referred to COMMERCE, April 12, 2023 [House]"
+title = "An Act amending the act of December 5, 1972 (P.L.1280, No.284), known as the Pennsylvania Securities Act of 1972, providing for digital assets and blockchain technology registration; and imposing penalties."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2023/hb901"
+
+[[actions]]
+action = "Referred to"
+body = "COMMERCE"
+chamber = "house"
+date = "2023-04-12"
+full_action = "Referred to COMMERCE, April 12, 2023 [House]"
+pn = "0883"
+seq = 1
+
+[[printers_numbers]]
+pn = "0883"
+seq = 1
+
+[[sponsors]]
+member_id = "waxman"
+palegis_name = "WAXMAN"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "burgos"
+palegis_name = "BURGOS"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "madden"
+palegis_name = "MADDEN"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "giral"
+palegis_name = "GIRAL"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "sanchez"
+palegis_name = "SANCHEZ"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "brennan"
+palegis_name = "BRENNAN"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "james"
+palegis_name = "JAMES"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "otten"
+palegis_name = "OTTEN"
+role = "co"
+seq = 7
+
+[[sponsors]]
+member_id = "kinkead"
+palegis_name = "KINKEAD"
+role = "co"
+seq = 8
+
+[[sponsors]]
+member_id = "green"
+palegis_name = "GREEN"
+role = "co"
+seq = 9

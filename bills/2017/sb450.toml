@@ -1,0 +1,71 @@
+bill_id = "sb450"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20170SB0450"
+prime_sponsor = "brewster"
+session_year = "2017"
+status = "Referred to ENVIRONMENTAL RESOURCES AND ENERGY, Feb. 28, 2017 [Senate]"
+title = "An Act amending Title 58 (Oil and Gas) of the Pennsylvania Consolidated Statutes, in development, further providing for use of safety devices."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2017/sb450"
+
+[[actions]]
+action = "Referred to"
+body = "ENVIRONMENTAL RESOURCES AND ENERGY"
+chamber = "senate"
+date = "2017-02-28"
+full_action = "Referred to ENVIRONMENTAL RESOURCES AND ENERGY, Feb. 28, 2017 [Senate]"
+pn = "0444"
+seq = 1
+
+[[printers_numbers]]
+pn = "0444"
+seq = 1
+
+[[sponsors]]
+member_id = "brewster"
+palegis_name = "BREWSTER"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "yudichak"
+palegis_name = "YUDICHAK"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "costa"
+palegis_name = "COSTA"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "schwank"
+palegis_name = "SCHWANK"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "ward_kim"
+palegis_name = "WARD"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "hughes"
+palegis_name = "HUGHES"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "vulakovich"
+palegis_name = "VULAKOVICH"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "sabatina_s5"
+palegis_name = "SABATINA"
+role = "co"
+seq = 7

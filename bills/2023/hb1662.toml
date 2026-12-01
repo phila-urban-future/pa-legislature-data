@@ -1,0 +1,79 @@
+bill_id = "hb1662"
+chamber = "house"
+outcome = "died"
+palegis_id = "20230HB1662"
+prime_sponsor = "neilson"
+session_year = "2023"
+status = "Re-committed to APPROPRIATIONS, Oct. 17, 2023 [House]"
+title = "An Act amending Title 75 (Vehicles) of the Pennsylvania Consolidated Statutes, in rules of the road in general, further providing for automated speed enforcement systems in active work zones."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2023/hb1662"
+
+[[actions]]
+action = "Referred to"
+body = "TRANSPORTATION"
+chamber = "house"
+date = "2023-09-07"
+full_action = "Referred to TRANSPORTATION, Sept. 7, 2023 [House]"
+pn = "1964"
+seq = 1
+
+[[actions]]
+action = "Reported as committed"
+body = "TRANSPORTATION"
+chamber = "house"
+date = "2023-09-22"
+full_action = "Reported as committed, Sept. 22, 2023 [House]"
+pn = "1964"
+seq = 2
+
+[[actions]]
+action = "First consideration"
+chamber = "house"
+date = "2023-09-22"
+full_action = "First consideration, Sept. 22, 2023 [House]"
+pn = "1964"
+seq = 3
+
+[[actions]]
+action = "Laid on the table"
+chamber = "house"
+date = "2023-09-22"
+full_action = "Laid on the table, Sept. 22, 2023 [House]"
+pn = "1964"
+seq = 4
+
+[[actions]]
+action = "Removed from table"
+chamber = "house"
+date = "2023-10-05"
+full_action = "Removed from table, Oct. 5, 2023 [House]"
+pn = "1964"
+seq = 5
+
+[[actions]]
+action = "Second consideration"
+chamber = "house"
+date = "2023-10-17"
+full_action = "Second consideration, Oct. 17, 2023 [House]"
+pn = "1964"
+seq = 6
+
+[[actions]]
+action = "Re-committed to"
+body = "APPROPRIATIONS"
+chamber = "house"
+date = "2023-10-17"
+full_action = "Re-committed to APPROPRIATIONS, Oct. 17, 2023 [House]"
+pn = "1964"
+seq = 7
+
+[[printers_numbers]]
+pn = "1964"
+seq = 1
+
+[[sponsors]]
+member_id = "neilson"
+palegis_name = "NEILSON"
+role = "prime"
+seq = 0

@@ -1,0 +1,53 @@
+bill_id = "hb2123"
+chamber = "house"
+outcome = "died"
+palegis_id = "20150HB2123"
+prime_sponsor = "snyder"
+session_year = "2015"
+status = "Referred to TRANSPORTATION, June 1, 2016 [House]"
+title = "An Act amending Title 75 (Vehicles) of the Pennsylvania Consolidated Statutes, in taxes for highway maintenance and construction, further providing for allocation of proceeds."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2015/hb2123"
+
+[[actions]]
+action = "Referred to"
+body = "TRANSPORTATION"
+chamber = "house"
+date = "2016-06-01"
+full_action = "Referred to TRANSPORTATION, June 1, 2016 [House]"
+pn = "3445"
+seq = 1
+
+[[printers_numbers]]
+pn = "3445"
+seq = 1
+
+[[sponsors]]
+member_id = "snyder"
+palegis_name = "SNYDER"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "kotik"
+palegis_name = "KOTIK"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "causer"
+palegis_name = "CAUSER"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "gibbons"
+palegis_name = "GIBBONS"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "longietti"
+palegis_name = "LONGIETTI"
+role = "co"
+seq = 4

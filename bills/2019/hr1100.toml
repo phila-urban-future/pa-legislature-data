@@ -1,0 +1,61 @@
+bill_id = "hr1100"
+chamber = "house"
+outcome = "passed"
+palegis_id = "20190HR1100"
+prime_sponsor = "topper"
+session_year = "2019"
+status = "(Remarks see House Journal Page ), Nov. 19, 2020 [House]"
+title = "A Resolution directing the Legislative Budget and Finance Committee to coordinate a risk-limiting audit of ballots canvassed in the 2020 general election."
+type = "House Resolution"
+url = "https://www.palegis.us/legislation/bills/2019/hr1100"
+
+[[actions]]
+action = "Referred to"
+body = "STATE GOVERNMENT"
+chamber = "house"
+date = "2020-11-17"
+full_action = "Referred to STATE GOVERNMENT, Nov. 17, 2020 [House]"
+pn = "4611"
+seq = 1
+
+[[actions]]
+action = "Reported as committed"
+body = "STATE GOVERNMENT"
+chamber = "house"
+date = "2020-11-18"
+full_action = "Reported as committed, Nov. 18, 2020 [House]"
+pn = "4611"
+seq = 2
+
+[[actions]]
+action = "Adopted"
+chamber = "house"
+date = "2020-11-19"
+full_action = "Adopted, Nov. 19, 2020 (112-90) [House]"
+pn = "4611"
+seq = 3
+tally = "112-90"
+
+[[actions]]
+action = "(Remarks see House Journal Page"
+chamber = "house"
+date = "2020-11-19"
+full_action = "(Remarks see House Journal Page ), Nov. 19, 2020 [House]"
+pn = "4611"
+seq = 4
+
+[[printers_numbers]]
+pn = "4611"
+seq = 1
+
+[[sponsors]]
+member_id = "topper"
+palegis_name = "TOPPER"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "ryan"
+palegis_name = "RYAN"
+role = "co"
+seq = 1

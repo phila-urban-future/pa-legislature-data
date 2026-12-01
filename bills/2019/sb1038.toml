@@ -1,0 +1,29 @@
+bill_id = "sb1038"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20190SB1038"
+prime_sponsor = "leach"
+session_year = "2019"
+status = "Referred to JUDICIARY, Feb. 13, 2020 [Senate]"
+title = "An Act amending Title 12 (Commerce and Trade) of the Pennsylvania Consolidated Statutes, prohibiting the sale of shark fins; and imposing a penalty."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2019/sb1038"
+
+[[actions]]
+action = "Referred to"
+body = "JUDICIARY"
+chamber = "senate"
+date = "2020-02-13"
+full_action = "Referred to JUDICIARY, Feb. 13, 2020 [Senate]"
+pn = "1542"
+seq = 1
+
+[[printers_numbers]]
+pn = "1542"
+seq = 1
+
+[[sponsors]]
+member_id = "leach"
+palegis_name = "LEACH"
+role = "prime"
+seq = 0

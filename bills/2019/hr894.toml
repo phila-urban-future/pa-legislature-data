@@ -1,0 +1,89 @@
+bill_id = "hr894"
+chamber = "house"
+outcome = "died"
+palegis_id = "20190HR0894"
+prime_sponsor = "sims"
+session_year = "2019"
+status = "Referred to HEALTH, June 23, 2020 [House]"
+title = 'A Resolution designating May 28, 2020, as "Menstrual Hygiene Day" in Pennsylvania.'
+type = "House Resolution"
+url = "https://www.palegis.us/legislation/bills/2019/hr894"
+
+[[actions]]
+action = "Referred to"
+body = "HEALTH"
+chamber = "house"
+date = "2020-06-23"
+full_action = "Referred to HEALTH, June 23, 2020 [House]"
+pn = "3982"
+seq = 1
+
+[[printers_numbers]]
+pn = "3982"
+seq = 1
+
+[[sponsors]]
+member_id = "sims"
+palegis_name = "SIMS"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "cephas"
+palegis_name = "CEPHAS"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "hill_evans"
+palegis_name = "HILL-EVANS"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "hanbidge"
+palegis_name = "HANBIDGE"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "delloso"
+palegis_name = "DELLOSO"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "galloway"
+palegis_name = "GALLOWAY"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "youngblood"
+palegis_name = "YOUNGBLOOD"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "sanchez"
+palegis_name = "SANCHEZ"
+role = "co"
+seq = 7
+
+[[sponsors]]
+member_id = "williams_dan"
+palegis_name = "WILLIAMS"
+role = "co"
+seq = 8
+
+[[sponsors]]
+member_id = "mcclinton"
+palegis_name = "McCLINTON"
+role = "co"
+seq = 9
+
+[[sponsors]]
+member_id = "otten"
+palegis_name = "OTTEN"
+role = "co"
+seq = 10

@@ -1,0 +1,65 @@
+bill_id = "hb2047"
+chamber = "house"
+outcome = "died"
+palegis_id = "20170HB2047"
+prime_sponsor = "rozzi"
+session_year = "2017"
+status = "Referred to HEALTH, Jan. 31, 2018 [House]"
+title = "An Act amending the act of October 27, 2014 (P.L.2911, No.191), known as the Achieving Better Care by Monitoring All Prescriptions Program (ABC-MAP) Act, further providing for definitions."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2017/hb2047"
+
+[[actions]]
+action = "Referred to"
+body = "HEALTH"
+chamber = "house"
+date = "2018-01-31"
+full_action = "Referred to HEALTH, Jan. 31, 2018 [House]"
+pn = "2967"
+seq = 1
+
+[[printers_numbers]]
+pn = "2967"
+seq = 1
+
+[[sponsors]]
+member_id = "rozzi"
+palegis_name = "ROZZI"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "kinsey"
+palegis_name = "KINSEY"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "caltagirone"
+palegis_name = "CALTAGIRONE"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "millard"
+palegis_name = "MILLARD"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "harkins"
+palegis_name = "HARKINS"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "davis"
+palegis_name = "DAVIS"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "cox"
+palegis_name = "COX"
+role = "co"
+seq = 6

@@ -1,0 +1,36 @@
+bill_id = "sr286"
+chamber = "senate"
+outcome = "passed"
+palegis_id = "20170SR0286"
+prime_sponsor = "mensch"
+session_year = "2017"
+status = "(Remarks see Senate Journal Page 212), March 20, 2018 [Senate]"
+title = "A Resolution honoring the life and accomplishments of physicist Stephen Hawking."
+type = "Senate Resolution"
+url = "https://www.palegis.us/legislation/bills/2017/sr286"
+
+[[actions]]
+action = "Introduced and adopted"
+chamber = "senate"
+date = "2018-03-20"
+full_action = "Introduced and adopted, March 20, 2018 [Senate]"
+pn = "1567"
+seq = 1
+
+[[actions]]
+action = "(Remarks see Senate Journal Page"
+chamber = "senate"
+date = "2018-03-20"
+full_action = "(Remarks see Senate Journal Page 212), March 20, 2018 [Senate]"
+pn = "1567"
+seq = 2
+
+[[printers_numbers]]
+pn = "1567"
+seq = 1
+
+[[sponsors]]
+member_id = "mensch"
+palegis_name = "MENSCH"
+role = "prime"
+seq = 0

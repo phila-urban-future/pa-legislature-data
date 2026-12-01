@@ -1,0 +1,47 @@
+bill_id = "sb1227"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20170SB1227"
+prime_sponsor = "blake"
+session_year = "2017"
+status = "Referred to GAME AND FISHERIES, Aug. 9, 2018 [Senate]"
+title = "An Act amending Title 30 (Fish) of the Pennsylvania Consolidated Statutes, in fishing licenses, further providing for resident fishing licenses."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2017/sb1227"
+
+[[actions]]
+action = "Referred to"
+body = "GAME AND FISHERIES"
+chamber = "senate"
+date = "2018-08-09"
+full_action = "Referred to GAME AND FISHERIES, Aug. 9, 2018 [Senate]"
+pn = "1948"
+seq = 1
+
+[[printers_numbers]]
+pn = "1948"
+seq = 1
+
+[[sponsors]]
+member_id = "blake"
+palegis_name = "BLAKE"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "bartolotta"
+palegis_name = "BARTOLOTTA"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "costa"
+palegis_name = "COSTA"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "argall"
+palegis_name = "ARGALL"
+role = "co"
+seq = 3

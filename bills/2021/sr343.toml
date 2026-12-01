@@ -1,0 +1,71 @@
+bill_id = "sr343"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20210SR0343"
+prime_sponsor = "mastriano"
+session_year = "2021"
+status = "Corrective Reprint, Printer's No. 1942, Sept. 26, 2022 [Senate]"
+title = "A Resolution supporting an amendment to the Constitution of the United States to establish that election spending may be regulated to ensure that every resident may exercise the rights to free speech, political participation and meaningful representation, and to protect republican self-government and federalism."
+type = "Senate Resolution"
+url = "https://www.palegis.us/legislation/bills/2021/sr343"
+
+[[actions]]
+action = "Referred to"
+body = "STATE GOVERNMENT"
+chamber = "senate"
+date = "2022-09-21"
+full_action = "Referred to STATE GOVERNMENT, Sept. 21, 2022 [Senate]"
+pn = "1939"
+seq = 1
+
+[[actions]]
+action = "Corrective Reprint, Printer's No."
+chamber = "senate"
+date = "2022-09-26"
+full_action = "Corrective Reprint, Printer's No. 1942, Sept. 26, 2022 [Senate]"
+pn = "1942"
+seq = 2
+
+[[printers_numbers]]
+pn = "1942"
+seq = 1
+
+[[printers_numbers]]
+pn = "1939"
+seq = 2
+
+[[sponsors]]
+member_id = "mastriano"
+palegis_name = "MASTRIANO"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "baker"
+palegis_name = "BAKER"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "argall"
+palegis_name = "ARGALL"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "mensch"
+palegis_name = "MENSCH"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "stefano"
+palegis_name = "STEFANO"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "martin"
+palegis_name = "MARTIN"
+role = "co"
+seq = 5

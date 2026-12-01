@@ -1,0 +1,77 @@
+bill_id = "hb2049"
+chamber = "house"
+outcome = "died"
+palegis_id = "20190HB2049"
+prime_sponsor = "davis"
+session_year = "2019"
+status = "Referred to EDUCATION, Nov. 18, 2019 [House]"
+title = "An Act amending the act of June 3, 1937 (P.L.1333, No.320), known as the Pennsylvania Election Code, in primary and election expenses, further providing for advertising."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2019/hb2049"
+
+[[actions]]
+action = "Referred to"
+body = "EDUCATION"
+chamber = "house"
+date = "2019-11-18"
+full_action = "Referred to EDUCATION, Nov. 18, 2019 [House]"
+pn = "2879"
+seq = 1
+
+[[printers_numbers]]
+pn = "2879"
+seq = 1
+
+[[sponsors]]
+member_id = "davis"
+palegis_name = "T. DAVIS"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "donatucci"
+palegis_name = "DONATUCCI"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "schlossberg"
+palegis_name = "SCHLOSSBERG"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "stephens"
+palegis_name = "STEPHENS"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "hill_evans"
+palegis_name = "HILL-EVANS"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "deluca"
+palegis_name = "DeLUCA"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "warren"
+palegis_name = "WARREN"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "freeman"
+palegis_name = "FREEMAN"
+role = "co"
+seq = 7
+
+[[sponsors]]
+member_id = "kirkland"
+palegis_name = "KIRKLAND"
+role = "co"
+seq = 8

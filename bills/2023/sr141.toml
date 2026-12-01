@@ -1,0 +1,47 @@
+bill_id = "sr141"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20230SR0141"
+prime_sponsor = "brooks"
+session_year = "2023"
+status = "Referred to CONSUMER PROTECTION AND PROFESSIONAL LICENSURE, June 30, 2023 [Senate]"
+title = "A Resolution directing the Joint State Government Commission to conduct a study on the public water and wastewater system acquisitions that have taken place since Act 12 of 2016 took effect and the rate increases for the water and wastewater systems from before and after the acquisitions took place, and to issue a report of its findings and recommendations to the Senate."
+type = "Senate Resolution"
+url = "https://www.palegis.us/legislation/bills/2023/sr141"
+
+[[actions]]
+action = "Referred to"
+body = "CONSUMER PROTECTION AND PROFESSIONAL LICENSURE"
+chamber = "senate"
+date = "2023-06-30"
+full_action = "Referred to CONSUMER PROTECTION AND PROFESSIONAL LICENSURE, June 30, 2023 [Senate]"
+pn = "0997"
+seq = 1
+
+[[printers_numbers]]
+pn = "0997"
+seq = 1
+
+[[sponsors]]
+member_id = "brooks"
+palegis_name = "BROOKS"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "schwank"
+palegis_name = "SCHWANK"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "cappelletti"
+palegis_name = "CAPPELLETTI"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "comitta"
+palegis_name = "COMITTA"
+role = "co"
+seq = 3

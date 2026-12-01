@@ -1,0 +1,53 @@
+bill_id = "hb2310"
+chamber = "house"
+outcome = "died"
+palegis_id = "20170HB2310"
+prime_sponsor = "wheatley"
+session_year = "2017"
+status = "Referred to JUDICIARY, June 18, 2018 [House]"
+title = "An Act amending the act of April 9, 1929 (P.L.177, No.175), known as The Administrative Code of 1929, providing for social impact assessment office."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2017/hb2310"
+
+[[actions]]
+action = "Referred to"
+body = "JUDICIARY"
+chamber = "house"
+date = "2018-06-18"
+full_action = "Referred to JUDICIARY, June 18, 2018 [House]"
+pn = "3707"
+seq = 1
+
+[[printers_numbers]]
+pn = "3707"
+seq = 1
+
+[[sponsors]]
+member_id = "wheatley"
+palegis_name = "WHEATLEY"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "bullock"
+palegis_name = "BULLOCK"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "schlossberg"
+palegis_name = "SCHLOSSBERG"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "mcclinton"
+palegis_name = "McCLINTON"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "kinsey"
+palegis_name = "KINSEY"
+role = "co"
+seq = 4

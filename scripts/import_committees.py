@@ -1,7 +1,7 @@
 """Build the committees sheet's NDJSON from palegis's committee list pages.
 
     python scripts/import_committees.py --sessions 2023 2025
-    scripts/load.sh build/ndjson "committees import 2026-11-14"
+    python scripts/load.py build/ndjson --message "committees import 2026-11-14"
 
 For each session year and chamber this reads one page,
 https://www.palegis.us/<chamber>/committees/committee-list?sessyr=<year>,
@@ -10,7 +10,7 @@ committee keeps its code across sessions, so the pages are merged into one
 record per (chamber, code) with one sessions[] entry per year it appears in.
 
 A new session (every odd year) is one more year on the command line. List
-every year the sheet should hold, not only the new one: load.sh deletes
+every year the sheet should hold, not only the new one: load.py deletes
 records the NDJSON no longer has, and a committee's sessions[] is rebuilt
 from the years given.
 

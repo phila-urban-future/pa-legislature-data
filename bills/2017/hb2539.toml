@@ -1,0 +1,53 @@
+bill_id = "hb2539"
+chamber = "house"
+outcome = "died"
+palegis_id = "20170HB2539"
+prime_sponsor = "saccone"
+session_year = "2017"
+status = "Referred to PROFESSIONAL LICENSURE, July 3, 2018 [House]"
+title = "An Act amending the act of May 3, 1933 (P.L.242, No.86), referred to as the Cosmetology Law, further providing for management of cosmetology salons and for booth rental prohibited."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2017/hb2539"
+
+[[actions]]
+action = "Referred to"
+body = "PROFESSIONAL LICENSURE"
+chamber = "house"
+date = "2018-07-03"
+full_action = "Referred to PROFESSIONAL LICENSURE, July 3, 2018 [House]"
+pn = "3847"
+seq = 1
+
+[[printers_numbers]]
+pn = "3847"
+seq = 1
+
+[[sponsors]]
+member_id = "saccone"
+palegis_name = "SACCONE"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "haggerty"
+palegis_name = "HAGGERTY"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "helm"
+palegis_name = "HELM"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "bernstine_h10"
+palegis_name = "BERNSTINE"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "costa_h21"
+palegis_name = "D. COSTA"
+role = "co"
+seq = 4

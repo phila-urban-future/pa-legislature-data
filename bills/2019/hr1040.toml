@@ -1,0 +1,65 @@
+bill_id = "hr1040"
+chamber = "house"
+outcome = "died"
+palegis_id = "20190HR1040"
+prime_sponsor = "dermody"
+session_year = "2019"
+status = "Referred to RULES, Oct. 6, 2020 [House]"
+title = "A Resolution rejecting white nationalism and white supremacy."
+type = "House Resolution"
+url = "https://www.palegis.us/legislation/bills/2019/hr1040"
+
+[[actions]]
+action = "Referred to"
+body = "RULES"
+chamber = "house"
+date = "2020-10-06"
+full_action = "Referred to RULES, Oct. 6, 2020 [House]"
+pn = "4486"
+seq = 1
+
+[[printers_numbers]]
+pn = "4486"
+seq = 1
+
+[[sponsors]]
+member_id = "dermody"
+palegis_name = "DERMODY"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "harris_jordan"
+palegis_name = "HARRIS"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "bradford"
+palegis_name = "BRADFORD"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "mcclinton"
+palegis_name = "McCLINTON"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "sturla"
+palegis_name = "STURLA"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "youngblood"
+palegis_name = "YOUNGBLOOD"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "freeman"
+palegis_name = "FREEMAN"
+role = "co"
+seq = 6

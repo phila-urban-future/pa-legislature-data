@@ -1,0 +1,53 @@
+bill_id = "sb572"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20230SB0572"
+prime_sponsor = "baker"
+session_year = "2023"
+status = "Referred to STATE GOVERNMENT, April 19, 2023 [Senate]"
+title = "An Act amending Titles 65 (Public Officers) and 74 (Transportation) of the Pennsylvania Consolidated Statutes, in ethics standards and financial disclosure, further providing for definitions, for restricted activities, for statement of financial interests and for penalties; in lobbying disclosure, further providing for definitions, for reporting and for penalties; and, in Turnpike Commission standards of conduct, further providing for code of conduct."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2023/sb572"
+
+[[actions]]
+action = "Referred to"
+body = "STATE GOVERNMENT"
+chamber = "senate"
+date = "2023-04-19"
+full_action = "Referred to STATE GOVERNMENT, April 19, 2023 [Senate]"
+pn = "0614"
+seq = 1
+
+[[printers_numbers]]
+pn = "0614"
+seq = 1
+
+[[sponsors]]
+member_id = "baker"
+palegis_name = "BAKER"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "schwank"
+palegis_name = "SCHWANK"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "coleman"
+palegis_name = "COLEMAN"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "phillips_hill"
+palegis_name = "PHILLIPS-HILL"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "cappelletti"
+palegis_name = "CAPPELLETTI"
+role = "co"
+seq = 4

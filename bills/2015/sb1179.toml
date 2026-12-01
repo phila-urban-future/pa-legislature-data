@@ -1,0 +1,41 @@
+bill_id = "sb1179"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20150SB1179"
+prime_sponsor = "greenleaf"
+session_year = "2015"
+status = "Referred to STATE GOVERNMENT, May 2, 2016 [Senate]"
+title = "An Act amending the act of December 19, 1990 (P.L.1200, No.202), known as the Solicitation of Funds for Charitable Purposes Act, providing for the regulation of collection receptacles and disclosure requirements; and further providing for criminal penalties."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2015/sb1179"
+
+[[actions]]
+action = "Referred to"
+body = "STATE GOVERNMENT"
+chamber = "senate"
+date = "2016-05-02"
+full_action = "Referred to STATE GOVERNMENT, May 2, 2016 [Senate]"
+pn = "1740"
+seq = 1
+
+[[printers_numbers]]
+pn = "1740"
+seq = 1
+
+[[sponsors]]
+member_id = "greenleaf"
+palegis_name = "GREENLEAF"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "dinniman"
+palegis_name = "DINNIMAN"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "tartaglione"
+palegis_name = "TARTAGLIONE"
+role = "co"
+seq = 2

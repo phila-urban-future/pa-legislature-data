@@ -1,0 +1,77 @@
+bill_id = "hb208"
+chamber = "house"
+outcome = "died"
+palegis_id = "20190HB0208"
+prime_sponsor = "deasy"
+session_year = "2019"
+status = "Referred to FINANCE, Jan. 28, 2019 [House]"
+title = "An Act amending the act of March 4, 1971 (P.L.6, No.2), known as the Tax Reform Code of 1971, authorizing a first responders tax credit for purposes of personal income tax."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2019/hb208"
+
+[[actions]]
+action = "Referred to"
+body = "FINANCE"
+chamber = "house"
+date = "2019-01-28"
+full_action = "Referred to FINANCE, Jan. 28, 2019 [House]"
+pn = "0178"
+seq = 1
+
+[[printers_numbers]]
+pn = "0178"
+seq = 1
+
+[[sponsors]]
+member_id = "deasy"
+palegis_name = "DEASY"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "matzie"
+palegis_name = "MATZIE"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "stephens"
+palegis_name = "STEPHENS"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "barrar"
+palegis_name = "BARRAR"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "irvin"
+palegis_name = "IRVIN"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "simmons"
+palegis_name = "SIMMONS"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "sainato"
+palegis_name = "SAINATO"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "struzzi"
+palegis_name = "STRUZZI"
+role = "co"
+seq = 7
+
+[[sponsors]]
+member_id = "gillen"
+palegis_name = "GILLEN"
+role = "co"
+seq = 8

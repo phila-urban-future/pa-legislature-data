@@ -1,0 +1,47 @@
+bill_id = "hb1718"
+chamber = "house"
+outcome = "died"
+palegis_id = "20210HB1718"
+prime_sponsor = "deluca"
+session_year = "2021"
+status = "Referred to JUDICIARY, July 8, 2021 [House]"
+title = "An Act amending Title 18 (Crimes and Offenses) of the Pennsylvania Consolidated Statutes, in firearms and other dangerous articles, further providing for firearms not to be carried without a license."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2021/hb1718"
+
+[[actions]]
+action = "Referred to"
+body = "JUDICIARY"
+chamber = "house"
+date = "2021-07-08"
+full_action = "Referred to JUDICIARY, July 8, 2021 [House]"
+pn = "1945"
+seq = 1
+
+[[printers_numbers]]
+pn = "1945"
+seq = 1
+
+[[sponsors]]
+member_id = "deluca"
+palegis_name = "DeLUCA"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "kinsey"
+palegis_name = "KINSEY"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "sturla"
+palegis_name = "STURLA"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "schlossberg"
+palegis_name = "SCHLOSSBERG"
+role = "co"
+seq = 3

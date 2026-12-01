@@ -1,0 +1,83 @@
+bill_id = "hb1489"
+chamber = "house"
+outcome = "died"
+palegis_id = "20190HB1489"
+prime_sponsor = "sims"
+session_year = "2019"
+status = "Referred to FINANCE, May 22, 2019 [House]"
+title = "An Act amending the act of March 4, 1971 (P.L.6, No.2), known as the Tax Reform Code of 1971, providing for an Energy Star-rated product manufacturing tax credit."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2019/hb1489"
+
+[[actions]]
+action = "Referred to"
+body = "FINANCE"
+chamber = "house"
+date = "2019-05-22"
+full_action = "Referred to FINANCE, May 22, 2019 [House]"
+pn = "1869"
+seq = 1
+
+[[printers_numbers]]
+pn = "1869"
+seq = 1
+
+[[sponsors]]
+member_id = "sims"
+palegis_name = "SIMS"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "murt"
+palegis_name = "MURT"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "schlossberg"
+palegis_name = "SCHLOSSBERG"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "isaacson"
+palegis_name = "ISAACSON"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "millard"
+palegis_name = "MILLARD"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "hill_evans"
+palegis_name = "HILL-EVANS"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "freeman"
+palegis_name = "FREEMAN"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "otten"
+palegis_name = "OTTEN"
+role = "co"
+seq = 7
+
+[[sponsors]]
+member_id = "mcclinton"
+palegis_name = "McCLINTON"
+role = "co"
+seq = 8
+
+[[sponsors]]
+member_id = "delloso"
+palegis_name = "DELLOSO"
+role = "co"
+seq = 9

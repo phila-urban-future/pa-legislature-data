@@ -1,0 +1,53 @@
+bill_id = "sb1188"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20230SB1188"
+prime_sponsor = "ward_judy"
+session_year = "2023"
+status = "Referred to AGING AND YOUTH, May 17, 2024 [Senate]"
+title = "An Act amending the act of October 23, 2018 (P.L.591, No.89), known as the Kinship Caregiver Navigator Program Act, further providing for definitions and for kinship caregiver navigator website; providing for grants for case management and legal caregiver services; and making a transfer."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2023/sb1188"
+
+[[actions]]
+action = "Referred to"
+body = "AGING AND YOUTH"
+chamber = "senate"
+date = "2024-05-17"
+full_action = "Referred to AGING AND YOUTH, May 17, 2024 [Senate]"
+pn = "1606"
+seq = 1
+
+[[printers_numbers]]
+pn = "1606"
+seq = 1
+
+[[sponsors]]
+member_id = "ward_judy"
+palegis_name = "J. WARD"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "brewster"
+palegis_name = "BREWSTER"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "baker"
+palegis_name = "BAKER"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "vogel"
+palegis_name = "VOGEL"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "schwank"
+palegis_name = "SCHWANK"
+role = "co"
+seq = 4

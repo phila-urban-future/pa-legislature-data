@@ -1,0 +1,47 @@
+bill_id = "sb1258"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20210SB1258"
+prime_sponsor = "gebhard"
+session_year = "2021"
+status = "Referred to CONSUMER PROTECTION AND PROFESSIONAL LICENSURE, June 1, 2022 [Senate]"
+title = "An Act amending the act of December 20, 1985 (P.L.457, No.112), known as the Medical Practice Act of 1985, further providing for definitions; providing for anesthesiologist assistants and for regulation of anesthesia services; and making an editorial change."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2021/sb1258"
+
+[[actions]]
+action = "Referred to"
+body = "CONSUMER PROTECTION AND PROFESSIONAL LICENSURE"
+chamber = "senate"
+date = "2022-06-01"
+full_action = "Referred to CONSUMER PROTECTION AND PROFESSIONAL LICENSURE, June 1, 2022 [Senate]"
+pn = "1696"
+seq = 1
+
+[[printers_numbers]]
+pn = "1696"
+seq = 1
+
+[[sponsors]]
+member_id = "gebhard"
+palegis_name = "GEBHARD"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "mensch"
+palegis_name = "MENSCH"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "pittman"
+palegis_name = "PITTMAN"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "stefano"
+palegis_name = "STEFANO"
+role = "co"
+seq = 3

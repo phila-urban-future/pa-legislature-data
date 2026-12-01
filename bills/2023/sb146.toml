@@ -1,0 +1,302 @@
+act_number = 1
+bill_id = "sb146"
+chamber = "senate"
+outcome = "passed"
+palegis_id = "20230SB0146"
+prime_sponsor = "brewster"
+session_year = "2023"
+status = "Act No. 1 of 2024"
+title = "An Act amending Title 30 (Fish) of the Pennsylvania Consolidated Statutes, in fishing licenses, further providing for exemptions from license requirements."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2023/sb146"
+
+[[actions]]
+action = "Referred to"
+body = "GAME AND FISHERIES"
+chamber = "senate"
+date = "2023-01-19"
+full_action = "Referred to GAME AND FISHERIES, Jan. 19, 2023 [Senate]"
+pn = "0120"
+seq = 1
+
+[[actions]]
+action = "Reported as committed"
+body = "GAME AND FISHERIES"
+chamber = "senate"
+date = "2023-05-02"
+full_action = "Reported as committed, May 2, 2023 [Senate]"
+pn = "0120"
+seq = 2
+
+[[actions]]
+action = "First consideration"
+chamber = "senate"
+date = "2023-05-02"
+full_action = "First consideration, May 2, 2023 [Senate]"
+pn = "0120"
+seq = 3
+
+[[actions]]
+action = "Re-referred to"
+body = "RULES AND EXECUTIVE NOMINATIONS"
+chamber = "senate"
+date = "2023-05-09"
+full_action = "Re-referred to RULES AND EXECUTIVE NOMINATIONS, May 9, 2023 [Senate]"
+pn = "0120"
+seq = 4
+
+[[actions]]
+action = "Re-reported as committed"
+body = "RULES AND EXECUTIVE NOMINATIONS"
+chamber = "senate"
+date = "2023-06-26"
+full_action = "Re-reported as committed, June 26, 2023 [Senate]"
+pn = "0120"
+seq = 5
+
+[[actions]]
+action = "Second consideration"
+chamber = "senate"
+date = "2023-06-27"
+full_action = "Second consideration, June 27, 2023 [Senate]"
+pn = "0120"
+seq = 6
+
+[[actions]]
+action = "Re-referred to"
+body = "APPROPRIATIONS"
+chamber = "senate"
+date = "2023-06-27"
+full_action = "Re-referred to APPROPRIATIONS, June 27, 2023 [Senate]"
+pn = "0120"
+seq = 7
+
+[[actions]]
+action = "Re-reported as committed"
+body = "APPROPRIATIONS"
+chamber = "senate"
+date = "2023-06-28"
+full_action = "Re-reported as committed, June 28, 2023 [Senate]"
+pn = "0120"
+seq = 8
+
+[[actions]]
+action = "Third consideration and final passage"
+chamber = "senate"
+date = "2023-06-30"
+full_action = "Third consideration and final passage, June 30, 2023 (50-0) [Senate]"
+pn = "0120"
+seq = 9
+tally = "50-0"
+
+[[actions]]
+action = "In the House"
+chamber = "house"
+full_action = "In the House [House]"
+pn = "0120"
+seq = 10
+
+[[actions]]
+action = "Referred to"
+body = "GAME AND FISHERIES"
+chamber = "house"
+date = "2023-07-05"
+full_action = "Referred to GAME AND FISHERIES, July 5, 2023 [House]"
+pn = "0120"
+seq = 11
+
+[[actions]]
+action = "Reported as committed"
+body = "GAME AND FISHERIES"
+chamber = "house"
+date = "2023-10-02"
+full_action = "Reported as committed, Oct. 2, 2023 [House]"
+pn = "0120"
+seq = 12
+
+[[actions]]
+action = "First consideration"
+chamber = "house"
+date = "2023-10-02"
+full_action = "First consideration, Oct. 2, 2023 [House]"
+pn = "0120"
+seq = 13
+
+[[actions]]
+action = "Laid on the table"
+chamber = "house"
+date = "2023-10-02"
+full_action = "Laid on the table, Oct. 2, 2023 [House]"
+pn = "0120"
+seq = 14
+
+[[actions]]
+action = "Removed from table"
+chamber = "house"
+date = "2023-12-12"
+full_action = "Removed from table, Dec. 12, 2023 [House]"
+pn = "0120"
+seq = 15
+
+[[actions]]
+action = "Second consideration"
+chamber = "house"
+date = "2023-12-13"
+full_action = "Second consideration, Dec. 13, 2023 [House]"
+pn = "0120"
+seq = 16
+
+[[actions]]
+action = "Re-referred to"
+body = "APPROPRIATIONS"
+chamber = "house"
+date = "2023-12-13"
+full_action = "Re-referred to APPROPRIATIONS, Dec. 13, 2023 [House]"
+pn = "0120"
+seq = 17
+
+[[actions]]
+action = "Re-reported as committed"
+body = "APPROPRIATIONS"
+chamber = "house"
+date = "2024-03-18"
+full_action = "Re-reported as committed, March 18, 2024 [House]"
+pn = "0120"
+seq = 18
+
+[[actions]]
+action = "Third consideration and final passage"
+chamber = "house"
+date = "2024-03-18"
+full_action = "Third consideration and final passage, March 18, 2024 (201-0) [House]"
+pn = "0120"
+seq = 19
+tally = "201-0"
+
+[[actions]]
+action = "Signed in Senate"
+chamber = "senate"
+date = "2024-03-18"
+full_action = "Signed in Senate, March 18, 2024 [Senate]"
+pn = "0120"
+seq = 20
+
+[[actions]]
+action = "Signed in House"
+chamber = "house"
+date = "2024-03-19"
+full_action = "Signed in House, March 19, 2024 [House]"
+pn = "0120"
+seq = 21
+
+[[actions]]
+action = "Presented to the Governor"
+chamber = "governor"
+date = "2024-03-20"
+full_action = "Presented to the Governor, March 20, 2024"
+pn = "0120"
+seq = 22
+
+[[actions]]
+action = "Approved by the Governor"
+chamber = "governor"
+date = "2024-03-28"
+full_action = "Approved by the Governor, March 28, 2024"
+pn = "0120"
+seq = 23
+
+[[actions]]
+action = "Act No."
+chamber = "governor"
+date = "2024-03-28"
+full_action = "Act No. 1 of 2024, March 28, 2024"
+pn = "0120"
+seq = 24
+
+[[printers_numbers]]
+pn = "0120"
+seq = 1
+
+[[sponsors]]
+member_id = "brewster"
+palegis_name = "BREWSTER"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "street"
+palegis_name = "STREET"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "fontana"
+palegis_name = "FONTANA"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "kane"
+palegis_name = "KANE"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "collett"
+palegis_name = "COLLETT"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "langerholc"
+palegis_name = "LANGERHOLC"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "cappelletti"
+palegis_name = "CAPPELLETTI"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "costa"
+palegis_name = "COSTA"
+role = "co"
+seq = 7
+
+[[sponsors]]
+member_id = "williams_lindsey"
+palegis_name = "L. WILLIAMS"
+role = "co"
+seq = 8
+
+[[sponsors]]
+member_id = "hutchinson"
+palegis_name = "HUTCHINSON"
+role = "co"
+seq = 9
+
+[[sponsors]]
+member_id = "robinson"
+palegis_name = "ROBINSON"
+role = "co"
+seq = 10
+
+[[sponsors]]
+member_id = "stefano"
+palegis_name = "STEFANO"
+role = "co"
+seq = 11
+
+[[sponsors]]
+member_id = "comitta"
+palegis_name = "COMITTA"
+role = "co"
+seq = 12
+
+[[sponsors]]
+member_id = "schwank"
+palegis_name = "SCHWANK"
+role = "co"
+seq = 13

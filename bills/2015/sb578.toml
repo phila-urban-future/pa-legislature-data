@@ -1,0 +1,71 @@
+bill_id = "sb578"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20150SB0578"
+prime_sponsor = "greenleaf"
+session_year = "2015"
+status = "Referred to JUDICIARY, March 2, 2015 [Senate]"
+title = "An Act amending Title 12 (Commerce and Trade) of the Pennsylvania Consolidated Statutes, prohibiting certain acts in restraint of trade or commerce; prescribing the powers and duties of Attorney General; establishing certain civil cause of action; and making editorial changes."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2015/sb578"
+
+[[actions]]
+action = "Referred to"
+body = "JUDICIARY"
+chamber = "senate"
+date = "2015-03-02"
+full_action = "Referred to JUDICIARY, March 2, 2015 [Senate]"
+pn = "0551"
+seq = 1
+
+[[printers_numbers]]
+pn = "0551"
+seq = 1
+
+[[sponsors]]
+member_id = "greenleaf"
+palegis_name = "GREENLEAF"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "farnese"
+palegis_name = "FARNESE"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "yudichak"
+palegis_name = "YUDICHAK"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "tartaglione"
+palegis_name = "TARTAGLIONE"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "schwank"
+palegis_name = "SCHWANK"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "boscola"
+palegis_name = "BOSCOLA"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "hughes"
+palegis_name = "HUGHES"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "rafferty"
+palegis_name = "RAFFERTY"
+role = "co"
+seq = 7

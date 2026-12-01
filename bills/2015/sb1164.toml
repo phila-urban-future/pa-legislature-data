@@ -1,0 +1,35 @@
+bill_id = "sb1164"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20150SB1164"
+prime_sponsor = "teplitz"
+session_year = "2015"
+status = "Referred to STATE GOVERNMENT, March 22, 2016 [Senate]"
+title = "An Act establishing the Citizens Compensation Commission; providing for its powers and duties; and repealing provisions of the Public Official Compensation Law."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2015/sb1164"
+
+[[actions]]
+action = "Referred to"
+body = "STATE GOVERNMENT"
+chamber = "senate"
+date = "2016-03-22"
+full_action = "Referred to STATE GOVERNMENT, March 22, 2016 [Senate]"
+pn = "1634"
+seq = 1
+
+[[printers_numbers]]
+pn = "1634"
+seq = 1
+
+[[sponsors]]
+member_id = "teplitz"
+palegis_name = "TEPLITZ"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "haywood"
+palegis_name = "HAYWOOD"
+role = "co"
+seq = 1

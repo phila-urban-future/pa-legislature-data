@@ -1,0 +1,53 @@
+bill_id = "hb1531"
+chamber = "house"
+outcome = "died"
+palegis_id = "20190HB1531"
+prime_sponsor = "everett"
+session_year = "2019"
+status = "Referred to LOCAL GOVERNMENT, May 30, 2019 [House]"
+title = "An Act amending Titles 8 (Boroughs and Incorporated Towns) and 11 (Cities) of the Pennsylvania Consolidated Statutes, in corporate powers, further providing for real property; and, in corporate powers, further providing for city property and affairs."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2019/hb1531"
+
+[[actions]]
+action = "Referred to"
+body = "LOCAL GOVERNMENT"
+chamber = "house"
+date = "2019-05-30"
+full_action = "Referred to LOCAL GOVERNMENT, May 30, 2019 [House]"
+pn = "1933"
+seq = 1
+
+[[printers_numbers]]
+pn = "1933"
+seq = 1
+
+[[sponsors]]
+member_id = "everett"
+palegis_name = "EVERETT"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "james"
+palegis_name = "JAMES"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "moul"
+palegis_name = "MOUL"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "freeman"
+palegis_name = "FREEMAN"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "sappey"
+palegis_name = "SAPPEY"
+role = "co"
+seq = 4

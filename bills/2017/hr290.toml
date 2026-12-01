@@ -1,0 +1,37 @@
+bill_id = "hr290"
+chamber = "house"
+outcome = "passed"
+palegis_id = "20170HR0290"
+prime_sponsor = "maher"
+session_year = "2017"
+status = "Adopted, April 26, 2017 (189-0) [House]"
+title = 'A Resolution designating the week of May 7 through 13, 2017, as "Drinking Water Week" in Pennsylvania.'
+type = "House Resolution"
+url = "https://www.palegis.us/legislation/bills/2017/hr290"
+
+[[actions]]
+action = "INTRODUCED AS NONCONTROVERSIAL RESOLUTION UNDER RULE 35"
+chamber = "house"
+date = "2017-04-26"
+full_action = "INTRODUCED AS NONCONTROVERSIAL RESOLUTION UNDER RULE 35, April 26, 2017 [House]"
+pn = "1567"
+seq = 1
+
+[[actions]]
+action = "Adopted"
+chamber = "house"
+date = "2017-04-26"
+full_action = "Adopted, April 26, 2017 (189-0) [House]"
+pn = "1567"
+seq = 2
+tally = "189-0"
+
+[[printers_numbers]]
+pn = "1567"
+seq = 1
+
+[[sponsors]]
+member_id = "maher"
+palegis_name = "MAHER"
+role = "prime"
+seq = 0

@@ -1,0 +1,53 @@
+bill_id = "sb476"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20190SB0476"
+prime_sponsor = "williams_anthony"
+session_year = "2019"
+status = "Referred to HEALTH AND HUMAN SERVICES, April 30, 2019 [Senate]"
+title = "An Act establishing the Pennsylvania Advisory Commission on Greater Father Family Involvement within the Department of Human Services and providing for its powers and duties."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2019/sb476"
+
+[[actions]]
+action = "Referred to"
+body = "HEALTH AND HUMAN SERVICES"
+chamber = "senate"
+date = "2019-04-30"
+full_action = "Referred to HEALTH AND HUMAN SERVICES, April 30, 2019 [Senate]"
+pn = "0666"
+seq = 1
+
+[[printers_numbers]]
+pn = "0666"
+seq = 1
+
+[[sponsors]]
+member_id = "williams_anthony"
+palegis_name = "A. WILLIAMS"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "brewster"
+palegis_name = "BREWSTER"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "aument"
+palegis_name = "AUMENT"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "haywood"
+palegis_name = "HAYWOOD"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "dinniman"
+palegis_name = "DINNIMAN"
+role = "co"
+seq = 4

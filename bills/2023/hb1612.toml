@@ -1,0 +1,53 @@
+bill_id = "hb1612"
+chamber = "house"
+outcome = "died"
+palegis_id = "20230HB1612"
+prime_sponsor = "o_neal"
+session_year = "2023"
+status = "Referred to LIQUOR CONTROL, Aug. 15, 2023 [House]"
+title = "An Act amending the act of April 12, 1951 (P.L.90, No.21), known as the Liquor Code, in preliminary provisions, further providing for definitions; and, in licenses and regulations and liquor, alcohol and malt and brewed beverages, providing for spirit expanded permits."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2023/hb1612"
+
+[[actions]]
+action = "Referred to"
+body = "LIQUOR CONTROL"
+chamber = "house"
+date = "2023-08-15"
+full_action = "Referred to LIQUOR CONTROL, Aug. 15, 2023 [House]"
+pn = "1899"
+seq = 1
+
+[[printers_numbers]]
+pn = "1899"
+seq = 1
+
+[[sponsors]]
+member_id = "o_neal"
+palegis_name = "O'NEAL"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "smith"
+palegis_name = "SMITH"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "keefer_h92"
+palegis_name = "KEEFER"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "rowe"
+palegis_name = "ROWE"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "leadbeter"
+palegis_name = "LEADBETER"
+role = "co"
+seq = 4

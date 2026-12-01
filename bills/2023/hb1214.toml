@@ -1,0 +1,29 @@
+bill_id = "hb1214"
+chamber = "house"
+outcome = "died"
+palegis_id = "20230HB1214"
+prime_sponsor = "probst"
+session_year = "2023"
+status = "Referred to EDUCATION, May 22, 2023 [House]"
+title = "An Act amending the act of March 10, 1949 (P.L.30, No.14), known as the Public School Code of 1949, in pupils and attendance, further providing for exceptional children, education and training."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2023/hb1214"
+
+[[actions]]
+action = "Referred to"
+body = "EDUCATION"
+chamber = "house"
+date = "2023-05-22"
+full_action = "Referred to EDUCATION, May 22, 2023 [House]"
+pn = "1290"
+seq = 1
+
+[[printers_numbers]]
+pn = "1290"
+seq = 1
+
+[[sponsors]]
+member_id = "probst"
+palegis_name = "PROBST"
+role = "prime"
+seq = 0

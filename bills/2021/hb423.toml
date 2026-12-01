@@ -1,0 +1,197 @@
+bill_id = "hb423"
+chamber = "house"
+outcome = "died"
+palegis_id = "20210HB0423"
+prime_sponsor = "rowe"
+session_year = "2021"
+status = "Referred to FINANCE, April 20, 2021 [Senate]"
+title = 'An Act repealing the act of July 12, 1935 (P.L.970, No.314), entitled "An act imposing a graduated income tax for school purposes on residents of Pennsylvania including fiduciaries and on income of nonresidents derived from property or business in Pennsylvania; defining taxable income and requiring filing of returns thereof; providing for the assessment, collection and lien of said tax and for the disposition of proceeds thereof; providing for administration and enforcement of the act by the Department of Revenue; conferring powers and imposing duties on certain persons, partnerships, associations, corporations, school districts, State officers, employes and departments; imposing penalties; and appropriating the revenues derived from said tax."'
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2021/hb423"
+
+[[actions]]
+action = "Referred to"
+body = "FINANCE"
+chamber = "house"
+date = "2021-02-08"
+full_action = "Referred to FINANCE, Feb. 8, 2021 [House]"
+pn = "0400"
+seq = 1
+
+[[actions]]
+action = "Reported as committed"
+body = "FINANCE"
+chamber = "house"
+date = "2021-03-24"
+full_action = "Reported as committed, March 24, 2021 [House]"
+pn = "0400"
+seq = 2
+
+[[actions]]
+action = "First consideration"
+chamber = "house"
+date = "2021-03-24"
+full_action = "First consideration, March 24, 2021 [House]"
+pn = "0400"
+seq = 3
+
+[[actions]]
+action = "Laid on the table"
+chamber = "house"
+date = "2021-03-24"
+full_action = "Laid on the table, March 24, 2021 [House]"
+pn = "0400"
+seq = 4
+
+[[actions]]
+action = "Removed from table"
+chamber = "house"
+date = "2021-04-06"
+full_action = "Removed from table, April 6, 2021 [House]"
+pn = "0400"
+seq = 5
+
+[[actions]]
+action = "Second consideration"
+chamber = "house"
+date = "2021-04-07"
+full_action = "Second consideration, April 7, 2021 [House]"
+pn = "0400"
+seq = 6
+
+[[actions]]
+action = "Re-committed to"
+body = "APPROPRIATIONS"
+chamber = "house"
+date = "2021-04-07"
+full_action = "Re-committed to APPROPRIATIONS, April 7, 2021 [House]"
+pn = "0400"
+seq = 7
+
+[[actions]]
+action = "Re-reported as committed"
+body = "APPROPRIATIONS"
+chamber = "house"
+date = "2021-04-19"
+full_action = "Re-reported as committed, April 19, 2021 [House]"
+pn = "0400"
+seq = 8
+
+[[actions]]
+action = "Third consideration and final passage"
+chamber = "house"
+date = "2021-04-19"
+full_action = "Third consideration and final passage, April 19, 2021 (201-0) [House]"
+pn = "0400"
+seq = 9
+tally = "201-0"
+
+[[actions]]
+action = "In the Senate"
+chamber = "senate"
+full_action = "In the Senate [Senate]"
+pn = "0400"
+seq = 10
+
+[[actions]]
+action = "Referred to"
+body = "FINANCE"
+chamber = "senate"
+date = "2021-04-20"
+full_action = "Referred to FINANCE, April 20, 2021 [Senate]"
+pn = "0400"
+seq = 11
+
+[[printers_numbers]]
+pn = "0400"
+seq = 1
+
+[[sponsors]]
+member_id = "rowe"
+palegis_name = "ROWE"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "bernstine_h10"
+palegis_name = "BERNSTINE"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "james"
+palegis_name = "JAMES"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "jozwiak"
+palegis_name = "JOZWIAK"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "kauffman"
+palegis_name = "KAUFFMAN"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "keefer_h92"
+palegis_name = "KEEFER"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "millard"
+palegis_name = "MILLARD"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "moul"
+palegis_name = "MOUL"
+role = "co"
+seq = 7
+
+[[sponsors]]
+member_id = "neilson"
+palegis_name = "NEILSON"
+role = "co"
+seq = 8
+
+[[sponsors]]
+member_id = "polinchock"
+palegis_name = "POLINCHOCK"
+role = "co"
+seq = 9
+
+[[sponsors]]
+member_id = "rothman_h87"
+palegis_name = "ROTHMAN"
+role = "co"
+seq = 10
+
+[[sponsors]]
+member_id = "ryan"
+palegis_name = "RYAN"
+role = "co"
+seq = 11
+
+[[sponsors]]
+member_id = "smith"
+palegis_name = "SMITH"
+role = "co"
+seq = 12
+
+[[sponsors]]
+member_id = "stambaugh"
+palegis_name = "STAMBAUGH"
+role = "co"
+seq = 13
+
+[[sponsors]]
+member_id = "wheeland"
+palegis_name = "WHEELAND"
+role = "co"
+seq = 14

@@ -1,0 +1,258 @@
+act_number = 82
+bill_id = "sb1045"
+chamber = "senate"
+outcome = "passed"
+palegis_id = "20150SB1045"
+prime_sponsor = "vulakovich"
+session_year = "2015"
+status = "Act No. 82"
+title = "An Act amending Title 51 (Military Affairs) of the Pennsylvania Consolidated Statutes, in general provisions, providing for character of discharge."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2015/sb1045"
+
+[[actions]]
+action = "Referred to"
+body = "VETERANS AFFAIRS AND EMERGENCY PREPAREDNESS"
+chamber = "senate"
+date = "2015-10-23"
+full_action = "Referred to VETERANS AFFAIRS AND EMERGENCY PREPAREDNESS, Oct. 23, 2015 [Senate]"
+pn = "1356"
+seq = 1
+
+[[actions]]
+action = "Reported as amended"
+body = "VETERANS AFFAIRS AND EMERGENCY PREPAREDNESS"
+chamber = "senate"
+date = "2015-10-27"
+full_action = "Reported as amended, Oct. 27, 2015 [Senate]"
+pn = "1370"
+seq = 2
+
+[[actions]]
+action = "First consideration"
+chamber = "senate"
+date = "2015-10-27"
+full_action = "First consideration, Oct. 27, 2015 [Senate]"
+pn = "1370"
+seq = 3
+
+[[actions]]
+action = "Second consideration"
+chamber = "senate"
+date = "2015-11-16"
+full_action = "Second consideration, Nov. 16, 2015 [Senate]"
+pn = "1370"
+seq = 4
+
+[[actions]]
+action = "Third consideration and final passage"
+chamber = "senate"
+date = "2015-11-17"
+full_action = "Third consideration and final passage, Nov. 17, 2015 (49-0) [Senate]"
+pn = "1370"
+seq = 5
+tally = "49-0"
+
+[[actions]]
+action = "In the House"
+chamber = "house"
+full_action = "In the House [House]"
+pn = "1370"
+seq = 6
+
+[[actions]]
+action = "Referred to"
+body = "VETERANS AFFAIRS AND EMERGENCY PREPAREDNESS"
+chamber = "house"
+date = "2015-11-19"
+full_action = "Referred to VETERANS AFFAIRS AND EMERGENCY PREPAREDNESS, Nov. 19, 2015 [House]"
+pn = "1370"
+seq = 7
+
+[[actions]]
+action = "Reported as committed"
+body = "VETERANS AFFAIRS AND EMERGENCY PREPAREDNESS"
+chamber = "house"
+date = "2015-11-23"
+full_action = "Reported as committed, Nov. 23, 2015 [House]"
+pn = "1370"
+seq = 8
+
+[[actions]]
+action = "First consideration"
+chamber = "house"
+date = "2015-11-23"
+full_action = "First consideration, Nov. 23, 2015 [House]"
+pn = "1370"
+seq = 9
+
+[[actions]]
+action = "Laid on the table"
+chamber = "house"
+date = "2015-11-23"
+full_action = "Laid on the table, Nov. 23, 2015 [House]"
+pn = "1370"
+seq = 10
+
+[[actions]]
+action = "Removed from table"
+chamber = "house"
+date = "2015-11-24"
+full_action = "Removed from table, Nov. 24, 2015 [House]"
+pn = "1370"
+seq = 11
+
+[[actions]]
+action = "Second consideration"
+chamber = "house"
+date = "2015-12-01"
+full_action = "Second consideration, Dec. 1, 2015 [House]"
+pn = "1370"
+seq = 12
+
+[[actions]]
+action = "Re-referred to"
+body = "APPROPRIATIONS"
+chamber = "house"
+date = "2015-12-01"
+full_action = "Re-referred to APPROPRIATIONS, Dec. 1, 2015 [House]"
+pn = "1370"
+seq = 13
+
+[[actions]]
+action = "Re-reported as committed"
+body = "APPROPRIATIONS"
+chamber = "house"
+date = "2015-12-02"
+full_action = "Re-reported as committed, Dec. 2, 2015 [House]"
+pn = "1370"
+seq = 14
+
+[[actions]]
+action = "Third consideration and final passage"
+chamber = "house"
+date = "2015-12-02"
+full_action = "Third consideration and final passage, Dec. 2, 2015 (191-0) [House]"
+pn = "1370"
+seq = 15
+tally = "191-0"
+
+[[actions]]
+action = "Signed in Senate"
+chamber = "senate"
+date = "2015-12-04"
+full_action = "Signed in Senate, Dec. 4, 2015 [Senate]"
+pn = "1370"
+seq = 16
+
+[[actions]]
+action = "Signed in House"
+chamber = "house"
+date = "2015-12-05"
+full_action = "Signed in House, Dec. 5, 2015 [House]"
+pn = "1370"
+seq = 17
+
+[[actions]]
+action = "Presented to the Governor"
+chamber = "governor"
+date = "2015-12-07"
+full_action = "Presented to the Governor, Dec. 7, 2015"
+pn = "1370"
+seq = 18
+
+[[actions]]
+action = "Approved by the Governor"
+chamber = "governor"
+date = "2015-12-17"
+full_action = "Approved by the Governor, Dec. 17, 2015"
+pn = "1370"
+seq = 19
+
+[[actions]]
+action = "Act No."
+chamber = "governor"
+date = "2015-12-17"
+full_action = "Act No. 82"
+pn = "1370"
+seq = 20
+
+[[printers_numbers]]
+pn = "1370"
+seq = 1
+
+[[printers_numbers]]
+pn = "1356"
+seq = 2
+
+[[sponsors]]
+member_id = "vulakovich"
+palegis_name = "VULAKOVICH"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "costa"
+palegis_name = "COSTA"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "baker"
+palegis_name = "BAKER"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "brewster"
+palegis_name = "BREWSTER"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "fontana"
+palegis_name = "FONTANA"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "rafferty"
+palegis_name = "RAFFERTY"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "sabatina_s5"
+palegis_name = "SABATINA"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "yudichak"
+palegis_name = "YUDICHAK"
+role = "co"
+seq = 7
+
+[[sponsors]]
+member_id = "tartaglione"
+palegis_name = "TARTAGLIONE"
+role = "co"
+seq = 8
+
+[[sponsors]]
+member_id = "mensch"
+palegis_name = "MENSCH"
+role = "co"
+seq = 9
+
+[[sponsors]]
+member_id = "farnese"
+palegis_name = "FARNESE"
+role = "co"
+seq = 10
+
+[[sponsors]]
+member_id = "hughes"
+palegis_name = "HUGHES"
+role = "co"
+seq = 11

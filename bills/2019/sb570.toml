@@ -1,0 +1,105 @@
+bill_id = "sb570"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20190SB0570"
+prime_sponsor = "langerholc"
+session_year = "2019"
+status = "Re-referred to APPROPRIATIONS, Nov. 18, 2019 [Senate]"
+title = "An Act amending the act of July 10, 1987 (P.L.246, No.47), known as the Municipalities Financial Recovery Act, providing for recovery grants for distressed municipalities."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2019/sb570"
+
+[[actions]]
+action = "Referred to"
+body = "COMMUNITY, ECONOMIC AND RECREATIONAL DEVELOPMENT"
+chamber = "senate"
+date = "2019-05-09"
+full_action = "Referred to COMMUNITY, ECONOMIC AND RECREATIONAL DEVELOPMENT, May 9, 2019 [Senate]"
+pn = "0761"
+seq = 1
+
+[[actions]]
+action = "Reported as committed"
+body = "COMMUNITY, ECONOMIC AND RECREATIONAL DEVELOPMENT"
+chamber = "senate"
+date = "2019-10-30"
+full_action = "Reported as committed, Oct. 30, 2019 [Senate]"
+pn = "0761"
+seq = 2
+
+[[actions]]
+action = "First consideration"
+chamber = "senate"
+date = "2019-10-30"
+full_action = "First consideration, Oct. 30, 2019 [Senate]"
+pn = "0761"
+seq = 3
+
+[[actions]]
+action = "Second consideration"
+chamber = "senate"
+date = "2019-11-18"
+full_action = "Second consideration, Nov. 18, 2019 [Senate]"
+pn = "0761"
+seq = 4
+
+[[actions]]
+action = "Re-referred to"
+body = "APPROPRIATIONS"
+chamber = "senate"
+date = "2019-11-18"
+full_action = "Re-referred to APPROPRIATIONS, Nov. 18, 2019 [Senate]"
+pn = "0761"
+seq = 5
+
+[[printers_numbers]]
+pn = "0761"
+seq = 1
+
+[[sponsors]]
+member_id = "langerholc"
+palegis_name = "LANGERHOLC"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "vogel"
+palegis_name = "VOGEL"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "blake"
+palegis_name = "BLAKE"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "mensch"
+palegis_name = "MENSCH"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "brewster"
+palegis_name = "BREWSTER"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "costa"
+palegis_name = "COSTA"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "killion_s9"
+palegis_name = "KILLION"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "yudichak"
+palegis_name = "YUDICHAK"
+role = "co"
+seq = 7

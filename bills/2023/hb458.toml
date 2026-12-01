@@ -1,0 +1,41 @@
+bill_id = "hb458"
+chamber = "house"
+outcome = "died"
+palegis_id = "20230HB0458"
+prime_sponsor = "stambaugh"
+session_year = "2023"
+status = "Referred to STATE GOVERNMENT, March 16, 2023 [House]"
+title = "An Act providing for a Constitutional Convention with limited powers, for a referendum on the question and for the selection, nomination and election of delegates; defining the powers, duties and operation of the Constitutional Convention; conferring powers and imposing duties on the Governor, the Secretary of the Commonwealth, officers of the General Assembly and county boards of elections; providing for a referendum on the Constitutional Convention's report; imposing a penalty; and making an appropriation."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2023/hb458"
+
+[[actions]]
+action = "Referred to"
+body = "STATE GOVERNMENT"
+chamber = "house"
+date = "2023-03-16"
+full_action = "Referred to STATE GOVERNMENT, March 16, 2023 [House]"
+pn = "0426"
+seq = 1
+
+[[printers_numbers]]
+pn = "0426"
+seq = 1
+
+[[sponsors]]
+member_id = "stambaugh"
+palegis_name = "STAMBAUGH"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "hamm"
+palegis_name = "HAMM"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "kauffman"
+palegis_name = "KAUFFMAN"
+role = "co"
+seq = 2

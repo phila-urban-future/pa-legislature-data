@@ -1,0 +1,103 @@
+bill_id = "sb485"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20210SB0485"
+prime_sponsor = "scavello"
+session_year = "2021"
+status = "Re-referred to APPROPRIATIONS, July 8, 2022 [Senate]"
+title = "An Act amending the act of October 10, 1975 (P.L.383, No.110), known as the Physical Therapy Practice Act, further providing for definitions, for training and license required and exceptions, for qualifications for license, examinations, failure of examinations, licensure without examination, issuing of license, foreign applicants for licensure, temporary license and perjury and for physical therapist assistant, education and examination, scope of duties and certification."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2021/sb485"
+
+[[actions]]
+action = "Referred to"
+body = "CONSUMER PROTECTION AND PROFESSIONAL LICENSURE"
+chamber = "senate"
+date = "2021-04-08"
+full_action = "Referred to CONSUMER PROTECTION AND PROFESSIONAL LICENSURE, April 8, 2021 [Senate]"
+pn = "0514"
+seq = 1
+
+[[actions]]
+action = "Reported as amended"
+body = "CONSUMER PROTECTION AND PROFESSIONAL LICENSURE"
+chamber = "senate"
+date = "2022-06-22"
+full_action = "Reported as amended, June 22, 2022 [Senate]"
+pn = "1811"
+seq = 2
+
+[[actions]]
+action = "First consideration"
+chamber = "senate"
+date = "2022-06-22"
+full_action = "First consideration, June 22, 2022 [Senate]"
+pn = "1811"
+seq = 3
+
+[[actions]]
+action = "Second consideration"
+chamber = "senate"
+date = "2022-07-08"
+full_action = "Second consideration, July 8, 2022 [Senate]"
+pn = "1811"
+seq = 4
+
+[[actions]]
+action = "Re-referred to"
+body = "APPROPRIATIONS"
+chamber = "senate"
+date = "2022-07-08"
+full_action = "Re-referred to APPROPRIATIONS, July 8, 2022 [Senate]"
+pn = "1811"
+seq = 5
+
+[[printers_numbers]]
+pn = "1811"
+seq = 1
+
+[[printers_numbers]]
+pn = "0514"
+seq = 2
+
+[[sponsors]]
+member_id = "scavello"
+palegis_name = "SCAVELLO"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "stefano"
+palegis_name = "STEFANO"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "yudichak"
+palegis_name = "YUDICHAK"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "pittman"
+palegis_name = "PITTMAN"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "phillips_hill"
+palegis_name = "PHILLIPS-HILL"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "argall"
+palegis_name = "ARGALL"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "bartolotta"
+palegis_name = "BARTOLOTTA"
+role = "co"
+seq = 6

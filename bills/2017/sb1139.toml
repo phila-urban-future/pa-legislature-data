@@ -1,0 +1,77 @@
+bill_id = "sb1139"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20170SB1139"
+prime_sponsor = "martin"
+session_year = "2017"
+status = "Referred to JUDICIARY, April 18, 2018 [Senate]"
+title = "An Act amending Title 18 (Crimes and Offenses) of the Pennsylvania Consolidated Statutes, in assault, further providing for the offense of aggravated assault."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2017/sb1139"
+
+[[actions]]
+action = "Referred to"
+body = "JUDICIARY"
+chamber = "senate"
+date = "2018-04-18"
+full_action = "Referred to JUDICIARY, April 18, 2018 [Senate]"
+pn = "1676"
+seq = 1
+
+[[printers_numbers]]
+pn = "1676"
+seq = 1
+
+[[sponsors]]
+member_id = "martin"
+palegis_name = "MARTIN"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "argall"
+palegis_name = "ARGALL"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "reschenthaler"
+palegis_name = "RESCHENTHALER"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "rafferty"
+palegis_name = "RAFFERTY"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "sabatina_s5"
+palegis_name = "SABATINA"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "mensch"
+palegis_name = "MENSCH"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "vulakovich"
+palegis_name = "VULAKOVICH"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "baker"
+palegis_name = "BAKER"
+role = "co"
+seq = 7
+
+[[sponsors]]
+member_id = "stefano"
+palegis_name = "STEFANO"
+role = "co"
+seq = 8

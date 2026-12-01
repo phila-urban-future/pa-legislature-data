@@ -1,0 +1,53 @@
+bill_id = "hb724"
+chamber = "house"
+outcome = "died"
+palegis_id = "20190HB0724"
+prime_sponsor = "deluca"
+session_year = "2019"
+status = "Referred to JUDICIARY, March 6, 2019 [House]"
+title = "An Act amending Title 18 (Crimes and Offenses) of the Pennsylvania Consolidated Statutes, in firearms and other dangerous articles, further providing for licenses."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2019/hb724"
+
+[[actions]]
+action = "Referred to"
+body = "JUDICIARY"
+chamber = "house"
+date = "2019-03-06"
+full_action = "Referred to JUDICIARY, March 6, 2019 [House]"
+pn = "0760"
+seq = 1
+
+[[printers_numbers]]
+pn = "0760"
+seq = 1
+
+[[sponsors]]
+member_id = "deluca"
+palegis_name = "DeLUCA"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "zabel"
+palegis_name = "ZABEL"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "freeman"
+palegis_name = "FREEMAN"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "sturla"
+palegis_name = "STURLA"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "delissio"
+palegis_name = "DeLISSIO"
+role = "co"
+seq = 4

@@ -1,0 +1,41 @@
+bill_id = "hb2606"
+chamber = "house"
+outcome = "died"
+palegis_id = "20230HB2606"
+prime_sponsor = "kaufer"
+session_year = "2023"
+status = "Referred to HEALTH, Sept. 30, 2024 [House]"
+title = "An Act amending the act of November 3, 2022 (P.L.2135, No.150), known as the Childhood Blood Lead Test Act, further providing for legislative purpose and for lead poisoning prevention, assessment and testing."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2023/hb2606"
+
+[[actions]]
+action = "Referred to"
+body = "HEALTH"
+chamber = "house"
+date = "2024-09-30"
+full_action = "Referred to HEALTH, Sept. 30, 2024 [House]"
+pn = "3683"
+seq = 1
+
+[[printers_numbers]]
+pn = "3683"
+seq = 1
+
+[[sponsors]]
+member_id = "kaufer"
+palegis_name = "KAUFER"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "haddock"
+palegis_name = "HADDOCK"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "schlossberg"
+palegis_name = "SCHLOSSBERG"
+role = "co"
+seq = 2

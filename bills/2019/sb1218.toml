@@ -1,0 +1,35 @@
+bill_id = "sb1218"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20190SB1218"
+prime_sponsor = "leach"
+session_year = "2019"
+status = "Referred to ENVIRONMENTAL RESOURCES AND ENERGY, June 22, 2020 [Senate]"
+title = "A Joint Resolution proposing an amendment to the Constitution of the Commonwealth of Pennsylvania, prohibiting hydraulic fracturing."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2019/sb1218"
+
+[[actions]]
+action = "Referred to"
+body = "ENVIRONMENTAL RESOURCES AND ENERGY"
+chamber = "senate"
+date = "2020-06-22"
+full_action = "Referred to ENVIRONMENTAL RESOURCES AND ENERGY, June 22, 2020 [Senate]"
+pn = "1798"
+seq = 1
+
+[[printers_numbers]]
+pn = "1798"
+seq = 1
+
+[[sponsors]]
+member_id = "leach"
+palegis_name = "LEACH"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "schwank"
+palegis_name = "SCHWANK"
+role = "co"
+seq = 1

@@ -1,0 +1,29 @@
+bill_id = "hb434"
+chamber = "house"
+outcome = "died"
+palegis_id = "20230HB0434"
+prime_sponsor = "diamond"
+session_year = "2023"
+status = "Referred to JUDICIARY, March 15, 2023 [House]"
+title = "An Act amending Title 20 (Decedents, Estates and Fiduciaries) of the Pennsylvania Consolidated Statutes, in grant of letters, further providing for advertisement of grant of letters."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2023/hb434"
+
+[[actions]]
+action = "Referred to"
+body = "JUDICIARY"
+chamber = "house"
+date = "2023-03-15"
+full_action = "Referred to JUDICIARY, March 15, 2023 [House]"
+pn = "0401"
+seq = 1
+
+[[printers_numbers]]
+pn = "0401"
+seq = 1
+
+[[sponsors]]
+member_id = "diamond"
+palegis_name = "DIAMOND"
+role = "prime"
+seq = 0

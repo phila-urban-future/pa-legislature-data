@@ -1,0 +1,53 @@
+bill_id = "hb2430"
+chamber = "house"
+outcome = "died"
+palegis_id = "20210HB2430"
+prime_sponsor = "marshall"
+session_year = "2021"
+status = "Referred to TRANSPORTATION, March 17, 2022 [House]"
+title = "An Act amending Title 75 (Vehicles) of the Pennsylvania Consolidated Statutes, in fees, further providing for annual hauling permits; and, in size, weight and load, further providing for permit for movement during course of manufacture and providing for permit for movement of hot ingots or hot boxes."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2021/hb2430"
+
+[[actions]]
+action = "Referred to"
+body = "TRANSPORTATION"
+chamber = "house"
+date = "2022-03-17"
+full_action = "Referred to TRANSPORTATION, March 17, 2022 [House]"
+pn = "2844"
+seq = 1
+
+[[printers_numbers]]
+pn = "2844"
+seq = 1
+
+[[sponsors]]
+member_id = "marshall"
+palegis_name = "MARSHALL"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "bernstine_h10"
+palegis_name = "BERNSTINE"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "longietti"
+palegis_name = "LONGIETTI"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "millard"
+palegis_name = "MILLARD"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "rothman_h87"
+palegis_name = "ROTHMAN"
+role = "co"
+seq = 4

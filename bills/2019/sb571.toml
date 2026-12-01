@@ -1,0 +1,59 @@
+bill_id = "sb571"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20190SB0571"
+prime_sponsor = "leach"
+session_year = "2019"
+status = "Referred to EDUCATION, April 18, 2019 [Senate]"
+title = "An Act amending the act of March 10, 1949 (P.L.30, No.14), known as the Public School Code of 1949, in terms and courses of study, further providing for subjects of instruction and flag code and providing for mental health, physical disabilities and developmental disabilities education."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2019/sb571"
+
+[[actions]]
+action = "Referred to"
+body = "EDUCATION"
+chamber = "senate"
+date = "2019-04-18"
+full_action = "Referred to EDUCATION, April 18, 2019 [Senate]"
+pn = "0632"
+seq = 1
+
+[[printers_numbers]]
+pn = "0632"
+seq = 1
+
+[[sponsors]]
+member_id = "leach"
+palegis_name = "LEACH"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "fontana"
+palegis_name = "FONTANA"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "stefano"
+palegis_name = "STEFANO"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "costa"
+palegis_name = "COSTA"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "brewster"
+palegis_name = "BREWSTER"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "dinniman"
+palegis_name = "DINNIMAN"
+role = "co"
+seq = 5

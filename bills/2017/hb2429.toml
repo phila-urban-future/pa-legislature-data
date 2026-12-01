@@ -1,0 +1,47 @@
+bill_id = "hb2429"
+chamber = "house"
+outcome = "died"
+palegis_id = "20170HB2429"
+prime_sponsor = "heffley"
+session_year = "2017"
+status = "Referred to COMMERCE, May 23, 2018 [House]"
+title = "An Act amending the act of December 16, 1992 (P.L.1144, No.150), known as the Credit Services Act, further providing for definitions, for prohibited activities, for contents of information sheet and for contract."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2017/hb2429"
+
+[[actions]]
+action = "Referred to"
+body = "COMMERCE"
+chamber = "house"
+date = "2018-05-23"
+full_action = "Referred to COMMERCE, May 23, 2018 [House]"
+pn = "3562"
+seq = 1
+
+[[printers_numbers]]
+pn = "3562"
+seq = 1
+
+[[sponsors]]
+member_id = "heffley"
+palegis_name = "HEFFLEY"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "james"
+palegis_name = "JAMES"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "marsico"
+palegis_name = "MARSICO"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "fritz"
+palegis_name = "FRITZ"
+role = "co"
+seq = 3

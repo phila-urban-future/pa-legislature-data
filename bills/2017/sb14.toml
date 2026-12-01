@@ -1,0 +1,41 @@
+bill_id = "sb14"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20170SB0014"
+prime_sponsor = "costa"
+session_year = "2017"
+status = "Referred to LOCAL GOVERNMENT, Nov. 29, 2017 [Senate]"
+title = 'An Act amending the act of July 8, 1919 (P.L.784, No.322), entitled "An act empowering cities of the second and third classes, boroughs, and counties, to acquire, maintain, and operate playgrounds, playfields, gymnasiums, public baths, swimming pools, and indoor recreation centers; authorizing school districts to join in the maintenance and operation of said activities; and authorizing the issue of bonds and the levy of taxes for such purposes," providing for development of public parks in cities of the second class.'
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2017/sb14"
+
+[[actions]]
+action = "Referred to"
+body = "LOCAL GOVERNMENT"
+chamber = "senate"
+date = "2017-11-29"
+full_action = "Referred to LOCAL GOVERNMENT, Nov. 29, 2017 [Senate]"
+pn = "1346"
+seq = 1
+
+[[printers_numbers]]
+pn = "1346"
+seq = 1
+
+[[sponsors]]
+member_id = "costa"
+palegis_name = "COSTA"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "vulakovich"
+palegis_name = "VULAKOVICH"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "fontana"
+palegis_name = "FONTANA"
+role = "co"
+seq = 2

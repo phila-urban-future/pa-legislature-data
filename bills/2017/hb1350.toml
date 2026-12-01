@@ -1,0 +1,35 @@
+bill_id = "hb1350"
+chamber = "house"
+outcome = "died"
+palegis_id = "20170HB1350"
+prime_sponsor = "dush_h66"
+session_year = "2017"
+status = "Referred to ENVIRONMENTAL RESOURCES AND ENERGY, May 8, 2017 [House]"
+title = "An Act amending the act of July 20, 1979 (P.L.183, No.60), known as the Oil and Gas Lease Act, further providing for definitions."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2017/hb1350"
+
+[[actions]]
+action = "Referred to"
+body = "ENVIRONMENTAL RESOURCES AND ENERGY"
+chamber = "house"
+date = "2017-05-08"
+full_action = "Referred to ENVIRONMENTAL RESOURCES AND ENERGY, May 8, 2017 [House]"
+pn = "1675"
+seq = 1
+
+[[printers_numbers]]
+pn = "1675"
+seq = 1
+
+[[sponsors]]
+member_id = "dush_h66"
+palegis_name = "DUSH"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "millard"
+palegis_name = "MILLARD"
+role = "co"
+seq = 1

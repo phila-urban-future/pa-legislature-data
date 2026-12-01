@@ -1,0 +1,65 @@
+bill_id = "sr389"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20190SR0389"
+prime_sponsor = "haywood"
+session_year = "2019"
+status = "Referred to RULES AND EXECUTIVE NOMINATIONS, Oct. 2, 2020 [Senate]"
+title = "A Resolution honoring Fannie Lou Hamer on her 103rd birthday in recognition of her vast and valiant efforts to ensure the civil rights of minorities, women and low-income families."
+type = "Senate Resolution"
+url = "https://www.palegis.us/legislation/bills/2019/sr389"
+
+[[actions]]
+action = "Referred to"
+body = "RULES AND EXECUTIVE NOMINATIONS"
+chamber = "senate"
+date = "2020-10-02"
+full_action = "Referred to RULES AND EXECUTIVE NOMINATIONS, Oct. 2, 2020 [Senate]"
+pn = "2056"
+seq = 1
+
+[[printers_numbers]]
+pn = "2056"
+seq = 1
+
+[[sponsors]]
+member_id = "haywood"
+palegis_name = "HAYWOOD"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "iovino"
+palegis_name = "IOVINO"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "fontana"
+palegis_name = "FONTANA"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "costa"
+palegis_name = "COSTA"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "tartaglione"
+palegis_name = "TARTAGLIONE"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "stefano"
+palegis_name = "STEFANO"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "dinniman"
+palegis_name = "DINNIMAN"
+role = "co"
+seq = 6

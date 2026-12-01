@@ -1,0 +1,53 @@
+bill_id = "hb1233"
+chamber = "house"
+outcome = "died"
+palegis_id = "20230HB1233"
+prime_sponsor = "freeman"
+session_year = "2023"
+status = "Referred to LOCAL GOVERNMENT, May 24, 2023 [House]"
+title = "An Act amending Title 53 (Municipalities Generally) of the Pennsylvania Consolidated Statutes, in general provisions, further providing for scope of subchapter, providing for definitions, further providing for establishment and designation, providing for emergency meetings by authorized telecommunications device, repealing provisions relating to exercise of powers and functions, further providing for declaration of policy and for definitions, repealing provisions relating to enabling authority for emergency interim successors for local offices, further providing for emergency interim successors for local officers and for succession period and repealing provisions relating to term and removal of designees."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2023/hb1233"
+
+[[actions]]
+action = "Referred to"
+body = "LOCAL GOVERNMENT"
+chamber = "house"
+date = "2023-05-24"
+full_action = "Referred to LOCAL GOVERNMENT, May 24, 2023 [House]"
+pn = "1324"
+seq = 1
+
+[[printers_numbers]]
+pn = "1324"
+seq = 1
+
+[[sponsors]]
+member_id = "freeman"
+palegis_name = "FREEMAN"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "sappey"
+palegis_name = "SAPPEY"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "smith_wade_el"
+palegis_name = "SMITH-WADE-EL"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "james"
+palegis_name = "JAMES"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "moul"
+palegis_name = "MOUL"
+role = "co"
+seq = 4

@@ -1,0 +1,65 @@
+bill_id = "sb71"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20150SB0071"
+prime_sponsor = "alloway"
+session_year = "2015"
+status = "Referred to GAME AND FISHERIES, Jan. 14, 2015 [Senate]"
+title = "An Act amending Title 34 (Game) of the Pennsylvania Consolidated Statutes, in enforcement, further providing for powers and duties of enforcement officers; and, in hunting and furtaking, further providing for the offense of trespass on private property while hunting."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2015/sb71"
+
+[[actions]]
+action = "Referred to"
+body = "GAME AND FISHERIES"
+chamber = "senate"
+date = "2015-01-14"
+full_action = "Referred to GAME AND FISHERIES, Jan. 14, 2015 [Senate]"
+pn = "0049"
+seq = 1
+
+[[printers_numbers]]
+pn = "0049"
+seq = 1
+
+[[sponsors]]
+member_id = "alloway"
+palegis_name = "ALLOWAY"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "brewster"
+palegis_name = "BREWSTER"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "schwank"
+palegis_name = "SCHWANK"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "rafferty"
+palegis_name = "RAFFERTY"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "aument"
+palegis_name = "AUMENT"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "vance"
+palegis_name = "VANCE"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "white_s41"
+palegis_name = "WHITE"
+role = "co"
+seq = 6

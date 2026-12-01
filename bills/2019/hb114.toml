@@ -1,0 +1,78 @@
+bill_id = "hb114"
+chamber = "house"
+outcome = "died"
+palegis_id = "20190HB0114"
+prime_sponsor = "klunk"
+session_year = "2019"
+status = "Laid on the table, Sept. 30, 2020 [House]"
+title = "An Act authorizing&#160;the release of Project 70 restrictions on certain lands owned by Glen Rock Borough, York County, in return for the development of park and open space lands owned by Glen Rock Borough, York County."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2019/hb114"
+
+[[actions]]
+action = "Referred to"
+body = "STATE GOVERNMENT"
+chamber = "house"
+date = "2020-09-14"
+full_action = "Referred to STATE GOVERNMENT, Sept. 14, 2020 [House]"
+pn = "4351"
+seq = 1
+
+[[actions]]
+action = "Reported as committed"
+body = "STATE GOVERNMENT"
+chamber = "house"
+date = "2020-09-30"
+full_action = "Reported as committed, Sept. 30, 2020 [House]"
+pn = "4351"
+seq = 2
+
+[[actions]]
+action = "First consideration"
+chamber = "house"
+date = "2020-09-30"
+full_action = "First consideration, Sept. 30, 2020 [House]"
+pn = "4351"
+seq = 3
+
+[[actions]]
+action = "Laid on the table"
+chamber = "house"
+date = "2020-09-30"
+full_action = "Laid on the table, Sept. 30, 2020 [House]"
+pn = "4351"
+seq = 4
+
+[[printers_numbers]]
+pn = "4351"
+seq = 1
+
+[[sponsors]]
+member_id = "klunk"
+palegis_name = "KLUNK"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "burgos"
+palegis_name = "BURGOS"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "millard"
+palegis_name = "MILLARD"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "hill_evans"
+palegis_name = "HILL-EVANS"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "moul"
+palegis_name = "MOUL"
+role = "co"
+seq = 4

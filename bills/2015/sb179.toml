@@ -1,0 +1,226 @@
+act_number = 51
+bill_id = "sb179"
+chamber = "senate"
+outcome = "passed"
+palegis_id = "20150SB0179"
+prime_sponsor = "greenleaf"
+session_year = "2015"
+status = "Act No. 51"
+title = "An Act amending Title 48 (Lodging and Housing) of the Pennsylvania Consolidated Statutes, consolidating statutory provisions on hotels; and repealing certain provisions of the Fire and Panic Act, The Landlord and Tenant Act of 1951, the Pennsylvania Innkeepers' Rights Act, the Infant Crib Safety Act and other acts relating to hotels."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2015/sb179"
+
+[[actions]]
+action = "Referred to"
+body = "URBAN AFFAIRS AND HOUSING"
+chamber = "senate"
+date = "2015-01-27"
+full_action = "Referred to URBAN AFFAIRS AND HOUSING, Jan. 27, 2015 [Senate]"
+pn = "0230"
+seq = 1
+
+[[actions]]
+action = "Reported as committed"
+body = "URBAN AFFAIRS AND HOUSING"
+chamber = "senate"
+date = "2015-02-04"
+full_action = "Reported as committed, Feb. 4, 2015 [Senate]"
+pn = "0230"
+seq = 2
+
+[[actions]]
+action = "First consideration"
+chamber = "senate"
+date = "2015-02-04"
+full_action = "First consideration, Feb. 4, 2015 [Senate]"
+pn = "0230"
+seq = 3
+
+[[actions]]
+action = "Second consideration"
+chamber = "senate"
+date = "2015-02-23"
+full_action = "Second consideration, Feb. 23, 2015 [Senate]"
+pn = "0230"
+seq = 4
+
+[[actions]]
+action = "Third consideration and final passage"
+chamber = "senate"
+date = "2015-02-25"
+full_action = "Third consideration and final passage, Feb. 25, 2015 (48-0) [Senate]"
+pn = "0230"
+seq = 5
+tally = "48-0"
+
+[[actions]]
+action = "(Remarks see Senate Journal Page"
+chamber = "senate"
+date = "2015-03-02"
+full_action = "(Remarks see Senate Journal Page 255), March 2, 2015 [Senate]"
+pn = "0230"
+seq = 6
+
+[[actions]]
+action = "In the House"
+chamber = "house"
+full_action = "In the House [House]"
+pn = "0230"
+seq = 7
+
+[[actions]]
+action = "Referred to"
+body = "TOURISM AND RECREATIONAL DEVELOPMENT"
+chamber = "house"
+date = "2015-02-26"
+full_action = "Referred to TOURISM AND RECREATIONAL DEVELOPMENT, Feb. 26, 2015 [House]"
+pn = "0230"
+seq = 8
+
+[[actions]]
+action = "Reported as committed"
+body = "TOURISM AND RECREATIONAL DEVELOPMENT"
+chamber = "house"
+date = "2016-05-25"
+full_action = "Reported as committed, May 25, 2016 [House]"
+pn = "0230"
+seq = 9
+
+[[actions]]
+action = "First consideration"
+chamber = "house"
+date = "2016-05-25"
+full_action = "First consideration, May 25, 2016 [House]"
+pn = "0230"
+seq = 10
+
+[[actions]]
+action = "Laid on the table"
+chamber = "house"
+date = "2016-05-25"
+full_action = "Laid on the table, May 25, 2016 [House]"
+pn = "0230"
+seq = 11
+
+[[actions]]
+action = "Removed from table"
+chamber = "house"
+date = "2016-06-06"
+full_action = "Removed from table, June 6, 2016 [House]"
+pn = "0230"
+seq = 12
+
+[[actions]]
+action = "Second consideration"
+chamber = "house"
+date = "2016-06-07"
+full_action = "Second consideration, June 7, 2016 [House]"
+pn = "0230"
+seq = 13
+
+[[actions]]
+action = "Re-referred to"
+body = "APPROPRIATIONS"
+chamber = "house"
+date = "2016-06-07"
+full_action = "Re-referred to APPROPRIATIONS, June 7, 2016 [House]"
+pn = "0230"
+seq = 14
+
+[[actions]]
+action = "Re-reported as committed"
+body = "APPROPRIATIONS"
+chamber = "house"
+date = "2016-06-08"
+full_action = "Re-reported as committed, June 8, 2016 [House]"
+pn = "0230"
+seq = 15
+
+[[actions]]
+action = "Third consideration and final passage"
+chamber = "house"
+date = "2016-06-08"
+full_action = "Third consideration and final passage, June 8, 2016 (183-0) [House]"
+pn = "0230"
+seq = 16
+tally = "183-0"
+
+[[actions]]
+action = "Signed in Senate"
+chamber = "senate"
+date = "2016-06-13"
+full_action = "Signed in Senate, June 13, 2016 [Senate]"
+pn = "0230"
+seq = 17
+
+[[actions]]
+action = "Signed in House"
+chamber = "house"
+date = "2016-06-13"
+full_action = "Signed in House, June 13, 2016 [House]"
+pn = "0230"
+seq = 18
+
+[[actions]]
+action = "Presented to the Governor"
+chamber = "governor"
+date = "2016-06-14"
+full_action = "Presented to the Governor, June 14, 2016"
+pn = "0230"
+seq = 19
+
+[[actions]]
+action = "Approved by the Governor"
+chamber = "governor"
+date = "2016-06-23"
+full_action = "Approved by the Governor, June 23, 2016"
+pn = "0230"
+seq = 20
+
+[[actions]]
+action = "Act No."
+chamber = "governor"
+date = "2016-06-23"
+full_action = "Act No. 51"
+pn = "0230"
+seq = 21
+
+[[printers_numbers]]
+pn = "0230"
+seq = 1
+
+[[sponsors]]
+member_id = "greenleaf"
+palegis_name = "GREENLEAF"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "gordner"
+palegis_name = "GORDNER"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "tartaglione"
+palegis_name = "TARTAGLIONE"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "vulakovich"
+palegis_name = "VULAKOVICH"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "wozniak"
+palegis_name = "WOZNIAK"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "browne"
+palegis_name = "BROWNE"
+role = "co"
+seq = 5

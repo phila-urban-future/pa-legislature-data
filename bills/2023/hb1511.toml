@@ -1,0 +1,47 @@
+bill_id = "hb1511"
+chamber = "house"
+outcome = "died"
+palegis_id = "20230HB1511"
+prime_sponsor = "wentling"
+session_year = "2023"
+status = "Referred to COMMERCE, June 26, 2023 [House]"
+title = "An Act amending Title 12 (Commerce and Trade) of the Pennsylvania Consolidated Statutes, in Pennsylvania Industrial Development Program, further providing for job creation and providing for terms and repayment of loans."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2023/hb1511"
+
+[[actions]]
+action = "Referred to"
+body = "COMMERCE"
+chamber = "house"
+date = "2023-06-26"
+full_action = "Referred to COMMERCE, June 26, 2023 [House]"
+pn = "1727"
+seq = 1
+
+[[printers_numbers]]
+pn = "1727"
+seq = 1
+
+[[sponsors]]
+member_id = "wentling"
+palegis_name = "WENTLING"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "james"
+palegis_name = "JAMES"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "causer"
+palegis_name = "CAUSER"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "rowe"
+palegis_name = "ROWE"
+role = "co"
+seq = 3

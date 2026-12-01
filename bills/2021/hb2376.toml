@@ -1,0 +1,65 @@
+bill_id = "hb2376"
+chamber = "house"
+outcome = "died"
+palegis_id = "20210HB2376"
+prime_sponsor = "kinsey"
+session_year = "2021"
+status = "Referred to LIQUOR CONTROL, March 8, 2022 [House]"
+title = "An Act amending the act of April 12, 1951 (P.L.90, No.21), known as the Liquor Code, in licenses and regulations relating to liquor, alcohol and malt and brewed beverages, further providing for applications for hotel, restaurant and club liquor licenses."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2021/hb2376"
+
+[[actions]]
+action = "Referred to"
+body = "LIQUOR CONTROL"
+chamber = "house"
+date = "2022-03-08"
+full_action = "Referred to LIQUOR CONTROL, March 8, 2022 [House]"
+pn = "2787"
+seq = 1
+
+[[printers_numbers]]
+pn = "2787"
+seq = 1
+
+[[sponsors]]
+member_id = "kinsey"
+palegis_name = "KINSEY"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "brown_h190"
+palegis_name = "A. BROWN"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "fitzgerald"
+palegis_name = "FITZGERALD"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "sanchez"
+palegis_name = "SANCHEZ"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "neilson"
+palegis_name = "NEILSON"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "parker"
+palegis_name = "PARKER"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "welby"
+palegis_name = "WELBY"
+role = "co"
+seq = 6

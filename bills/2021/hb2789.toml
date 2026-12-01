@@ -1,0 +1,77 @@
+bill_id = "hb2789"
+chamber = "house"
+outcome = "died"
+palegis_id = "20210HB2789"
+prime_sponsor = "parker"
+session_year = "2021"
+status = "Referred to HEALTH, Aug. 30, 2022 [House]"
+title = "An Act amending Title 35 (Health and Safety) of the Pennsylvania Consolidated Statutes, providing for healthy outdoor public grounds; and imposing duties on the Department of Health, the Department of Environmental Protection and the Department of Agriculture."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2021/hb2789"
+
+[[actions]]
+action = "Referred to"
+body = "HEALTH"
+chamber = "house"
+date = "2022-08-30"
+full_action = "Referred to HEALTH, Aug. 30, 2022 [House]"
+pn = "3428"
+seq = 1
+
+[[printers_numbers]]
+pn = "3428"
+seq = 1
+
+[[sponsors]]
+member_id = "parker"
+palegis_name = "PARKER"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "hill_evans"
+palegis_name = "HILL-EVANS"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "sanchez"
+palegis_name = "SANCHEZ"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "schlossberg"
+palegis_name = "SCHLOSSBERG"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "howard"
+palegis_name = "HOWARD"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "kirkland"
+palegis_name = "KIRKLAND"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "hohenstein"
+palegis_name = "HOHENSTEIN"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "ciresi"
+palegis_name = "CIRESI"
+role = "co"
+seq = 7
+
+[[sponsors]]
+member_id = "sims"
+palegis_name = "SIMS"
+role = "co"
+seq = 8

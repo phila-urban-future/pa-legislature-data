@@ -1,0 +1,71 @@
+bill_id = "hb2343"
+chamber = "house"
+outcome = "died"
+palegis_id = "20210HB2343"
+prime_sponsor = "daley"
+session_year = "2021"
+status = "Referred to STATE GOVERNMENT, Feb. 11, 2022 [House]"
+title = "An Act authorizing the Department of General Services, with the approval of the Pennsylvania Historical and Museum Commission and the Governor, to grant and convey to The Grist at Mather Mill, Ltd., certain lands, buildings and improvements situate in Whitemarsh Township, Montgomery County."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2021/hb2343"
+
+[[actions]]
+action = "Referred to"
+body = "STATE GOVERNMENT"
+chamber = "house"
+date = "2022-02-11"
+full_action = "Referred to STATE GOVERNMENT, Feb. 11, 2022 [House]"
+pn = "2740"
+seq = 1
+
+[[printers_numbers]]
+pn = "2740"
+seq = 1
+
+[[sponsors]]
+member_id = "daley"
+palegis_name = "DALEY"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "rozzi"
+palegis_name = "ROZZI"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "sanchez"
+palegis_name = "SANCHEZ"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "madden"
+palegis_name = "MADDEN"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "mcneill"
+palegis_name = "McNEILL"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "millard"
+palegis_name = "MILLARD"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "neilson"
+palegis_name = "NEILSON"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "gillen"
+palegis_name = "GILLEN"
+role = "co"
+seq = 7

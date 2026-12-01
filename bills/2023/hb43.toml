@@ -1,0 +1,66 @@
+bill_id = "hb43"
+chamber = "house"
+outcome = "died"
+palegis_id = "20230HB0043"
+prime_sponsor = "major"
+session_year = "2023"
+status = "Laid on the table, Oct. 16, 2023 [House]"
+title = "An Act amending Title 23 (Domestic Relations) of the Pennsylvania Consolidated Statutes, in child protective services, further providing for definitions."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2023/hb43"
+
+[[actions]]
+action = "Referred to"
+body = "CHILDREN AND YOUTH"
+chamber = "house"
+date = "2023-03-07"
+full_action = "Referred to CHILDREN AND YOUTH, March 7, 2023 [House]"
+pn = "0032"
+seq = 1
+
+[[actions]]
+action = "Reported as committed"
+body = "CHILDREN AND YOUTH"
+chamber = "house"
+date = "2023-10-16"
+full_action = "Reported as committed, Oct. 16, 2023 [House]"
+pn = "0032"
+seq = 2
+
+[[actions]]
+action = "First consideration"
+chamber = "house"
+date = "2023-10-16"
+full_action = "First consideration, Oct. 16, 2023 [House]"
+pn = "0032"
+seq = 3
+
+[[actions]]
+action = "Laid on the table"
+chamber = "house"
+date = "2023-10-16"
+full_action = "Laid on the table, Oct. 16, 2023 [House]"
+pn = "0032"
+seq = 4
+
+[[printers_numbers]]
+pn = "0032"
+seq = 1
+
+[[sponsors]]
+member_id = "major"
+palegis_name = "MAJOR"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "zimmerman"
+palegis_name = "ZIMMERMAN"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "jozwiak"
+palegis_name = "JOZWIAK"
+role = "co"
+seq = 2

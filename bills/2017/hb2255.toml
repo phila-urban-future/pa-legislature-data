@@ -1,0 +1,83 @@
+bill_id = "hb2255"
+chamber = "house"
+outcome = "died"
+palegis_id = "20170HB2255"
+prime_sponsor = "davis"
+session_year = "2017"
+status = "Referred to FINANCE, April 11, 2018 [House]"
+title = "An Act amending Title 64 (Public Authorities and Quasi-Public Corporations) of the Pennsylvania Consolidated Statutes, in Commonwealth Financing Authority, further providing for powers of the authority."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2017/hb2255"
+
+[[actions]]
+action = "Referred to"
+body = "FINANCE"
+chamber = "house"
+date = "2018-04-11"
+full_action = "Referred to FINANCE, April 11, 2018 [House]"
+pn = "3320"
+seq = 1
+
+[[printers_numbers]]
+pn = "3320"
+seq = 1
+
+[[sponsors]]
+member_id = "davis"
+palegis_name = "DAVIS"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "thomas"
+palegis_name = "THOMAS"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "longietti"
+palegis_name = "LONGIETTI"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "driscoll"
+palegis_name = "DRISCOLL"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "frankel"
+palegis_name = "FRANKEL"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "warren"
+palegis_name = "WARREN"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "schlossberg"
+palegis_name = "SCHLOSSBERG"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "sturla"
+palegis_name = "STURLA"
+role = "co"
+seq = 7
+
+[[sponsors]]
+member_id = "schweyer_h22"
+palegis_name = "SCHWEYER"
+role = "co"
+seq = 8
+
+[[sponsors]]
+member_id = "rozzi"
+palegis_name = "ROZZI"
+role = "co"
+seq = 9

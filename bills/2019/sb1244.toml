@@ -1,0 +1,47 @@
+bill_id = "sb1244"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20190SB1244"
+prime_sponsor = "tomlinson_s6"
+session_year = "2019"
+status = "Referred to LOCAL GOVERNMENT, Aug. 31, 2020 [Senate]"
+title = "An Act amending the act of April 8, 1982 (P.L.310, No.87), referred to as the Recorder of Deeds Fee Law, further providing for title of act, repealing provisions relating to fee schedule, providing for definitions and for fees for recordation of documents and further providing for County Records Improvement Fund and for county demolition fund; and making related repeals."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2019/sb1244"
+
+[[actions]]
+action = "Referred to"
+body = "LOCAL GOVERNMENT"
+chamber = "senate"
+date = "2020-08-31"
+full_action = "Referred to LOCAL GOVERNMENT, Aug. 31, 2020 [Senate]"
+pn = "1901"
+seq = 1
+
+[[printers_numbers]]
+pn = "1901"
+seq = 1
+
+[[sponsors]]
+member_id = "tomlinson_s6"
+palegis_name = "TOMLINSON"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "aument"
+palegis_name = "AUMENT"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "tartaglione"
+palegis_name = "TARTAGLIONE"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "leach"
+palegis_name = "LEACH"
+role = "co"
+seq = 3

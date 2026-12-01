@@ -1,0 +1,47 @@
+bill_id = "hr285"
+chamber = "house"
+outcome = "died"
+palegis_id = "20230HR0285"
+prime_sponsor = "mackenzie_h187"
+session_year = "2023"
+status = "Referred to FINANCE, Dec. 28, 2023 [House]"
+title = 'A Resolution recognizing the week of January 29 through February 2, 2024, as "Tax Identity Theft Awareness Week" in Pennsylvania.'
+type = "House Resolution"
+url = "https://www.palegis.us/legislation/bills/2023/hr285"
+
+[[actions]]
+action = "Referred to"
+body = "FINANCE"
+chamber = "house"
+date = "2023-12-28"
+full_action = "Referred to FINANCE, Dec. 28, 2023 [House]"
+pn = "2469"
+seq = 1
+
+[[printers_numbers]]
+pn = "2469"
+seq = 1
+
+[[sponsors]]
+member_id = "mackenzie_h187"
+palegis_name = "R. MACKENZIE"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "burgos"
+palegis_name = "BURGOS"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "mackenzie"
+palegis_name = "M. MACKENZIE"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "rowe"
+palegis_name = "ROWE"
+role = "co"
+seq = 3

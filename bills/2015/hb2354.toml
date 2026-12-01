@@ -1,0 +1,35 @@
+bill_id = "hb2354"
+chamber = "house"
+outcome = "died"
+palegis_id = "20150HB2354"
+prime_sponsor = "santora"
+session_year = "2015"
+status = "Referred to COMMERCE, Sept. 20, 2016 [House]"
+title = "An Act amending the act of February 17, 1994 (P.L.73, No.7), known as the Contractor and Subcontractor Payment Act, further providing for owner's payment obligations and for contractors' and subcontractors' payment obligations."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2015/hb2354"
+
+[[actions]]
+action = "Referred to"
+body = "COMMERCE"
+chamber = "house"
+date = "2016-09-20"
+full_action = "Referred to COMMERCE, Sept. 20, 2016 [House]"
+pn = "3877"
+seq = 1
+
+[[printers_numbers]]
+pn = "3877"
+seq = 1
+
+[[sponsors]]
+member_id = "santora"
+palegis_name = "SANTORA"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "driscoll"
+palegis_name = "DRISCOLL"
+role = "co"
+seq = 1

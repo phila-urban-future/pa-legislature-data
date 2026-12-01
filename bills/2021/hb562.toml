@@ -1,0 +1,59 @@
+bill_id = "hb562"
+chamber = "house"
+outcome = "died"
+palegis_id = "20210HB0562"
+prime_sponsor = "deasy"
+session_year = "2021"
+status = "Referred to TRANSPORTATION, Feb. 22, 2021 [House]"
+title = "An Act amending Title 75 (Vehicles) of the Pennsylvania Consolidated Statutes, in other required equipment, providing for student driver sign."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2021/hb562"
+
+[[actions]]
+action = "Referred to"
+body = "TRANSPORTATION"
+chamber = "house"
+date = "2021-02-22"
+full_action = "Referred to TRANSPORTATION, Feb. 22, 2021 [House]"
+pn = "0525"
+seq = 1
+
+[[printers_numbers]]
+pn = "0525"
+seq = 1
+
+[[sponsors]]
+member_id = "deasy"
+palegis_name = "DEASY"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "hill_evans"
+palegis_name = "HILL-EVANS"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "kirkland"
+palegis_name = "KIRKLAND"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "pashinski"
+palegis_name = "PASHINSKI"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "kenyatta"
+palegis_name = "KENYATTA"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "snyder"
+palegis_name = "SNYDER"
+role = "co"
+seq = 5

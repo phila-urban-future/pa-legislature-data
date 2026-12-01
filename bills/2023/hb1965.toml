@@ -1,0 +1,47 @@
+bill_id = "hb1965"
+chamber = "house"
+outcome = "died"
+palegis_id = "20230HB1965"
+prime_sponsor = "james"
+session_year = "2023"
+status = "Referred to STATE GOVERNMENT, Jan. 31, 2024 [House]"
+title = "An Act amending Title 35 (Health and Safety) of the Pennsylvania Consolidated Statutes, in miscellaneous provisions relating to emergency management services, providing for Right-to-Know Law access."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2023/hb1965"
+
+[[actions]]
+action = "Referred to"
+body = "STATE GOVERNMENT"
+chamber = "house"
+date = "2024-01-31"
+full_action = "Referred to STATE GOVERNMENT, Jan. 31, 2024 [House]"
+pn = "2500"
+seq = 1
+
+[[printers_numbers]]
+pn = "2500"
+seq = 1
+
+[[sponsors]]
+member_id = "james"
+palegis_name = "JAMES"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "oberlander"
+palegis_name = "OBERLANDER"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "stambaugh"
+palegis_name = "STAMBAUGH"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "stender"
+palegis_name = "STENDER"
+role = "co"
+seq = 3

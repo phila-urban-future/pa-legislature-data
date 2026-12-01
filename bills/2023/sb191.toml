@@ -1,0 +1,85 @@
+bill_id = "sb191"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20230SB0191"
+prime_sponsor = "hutchinson"
+session_year = "2023"
+status = "Re-referred to APPROPRIATIONS, March 6, 2023 [Senate]"
+title = "An Act amending the act of June 1, 1945 (P.L.1242, No.428), known as the State Highway Law, in rural State highway system and State highways in cities, boroughs and towns, further providing for improvement, reconstruction and maintenance."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2023/sb191"
+
+[[actions]]
+action = "Referred to"
+body = "TRANSPORTATION"
+chamber = "senate"
+date = "2023-01-19"
+full_action = "Referred to TRANSPORTATION, Jan. 19, 2023 [Senate]"
+pn = "0089"
+seq = 1
+
+[[actions]]
+action = "Reported as committed"
+body = "TRANSPORTATION"
+chamber = "senate"
+date = "2023-03-01"
+full_action = "Reported as committed, March 1, 2023 [Senate]"
+pn = "0089"
+seq = 2
+
+[[actions]]
+action = "First consideration"
+chamber = "senate"
+date = "2023-03-01"
+full_action = "First consideration, March 1, 2023 [Senate]"
+pn = "0089"
+seq = 3
+
+[[actions]]
+action = "Re-referred to"
+body = "APPROPRIATIONS"
+chamber = "senate"
+date = "2023-03-06"
+full_action = "Re-referred to APPROPRIATIONS, March 6, 2023 [Senate]"
+pn = "0089"
+seq = 4
+
+[[printers_numbers]]
+pn = "0089"
+seq = 1
+
+[[sponsors]]
+member_id = "hutchinson"
+palegis_name = "HUTCHINSON"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "brooks"
+palegis_name = "BROOKS"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "stefano"
+palegis_name = "STEFANO"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "bartolotta"
+palegis_name = "BARTOLOTTA"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "dush"
+palegis_name = "DUSH"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "baker"
+palegis_name = "BAKER"
+role = "co"
+seq = 5

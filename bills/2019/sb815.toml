@@ -1,0 +1,53 @@
+bill_id = "sb815"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20190SB0815"
+prime_sponsor = "ward_judy"
+session_year = "2019"
+status = "Referred to LAW AND JUSTICE, Aug. 7, 2019 [Senate]"
+title = 'An Act amending the act of April 12, 1951 (P.L.90, No.21), known as the Liquor Code, in preliminary provisions, further providing for the definition of "eligible entity."'
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2019/sb815"
+
+[[actions]]
+action = "Referred to"
+body = "LAW AND JUSTICE"
+chamber = "senate"
+date = "2019-08-07"
+full_action = "Referred to LAW AND JUSTICE, Aug. 7, 2019 [Senate]"
+pn = "1122"
+seq = 1
+
+[[printers_numbers]]
+pn = "1122"
+seq = 1
+
+[[sponsors]]
+member_id = "ward_judy"
+palegis_name = "J. WARD"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "phillips_hill"
+palegis_name = "PHILLIPS-HILL"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "hutchinson"
+palegis_name = "HUTCHINSON"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "mastriano"
+palegis_name = "MASTRIANO"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "pittman"
+palegis_name = "PITTMAN"
+role = "co"
+seq = 4

@@ -1,0 +1,86 @@
+bill_id = "sr132"
+chamber = "senate"
+outcome = "passed"
+palegis_id = "20190SR0132"
+prime_sponsor = "yaw"
+session_year = "2019"
+status = "Transmitted as directed, May 9, 2019 [Senate]"
+title = "A Resolution commemorating the 40th Anniversary of the enactment of the Taiwan Relations Act and enhancing the friendship and bilateral relationship between the Commonwealth of Pennsylvania and Taiwan."
+type = "Senate Resolution"
+url = "https://www.palegis.us/legislation/bills/2019/sr132"
+
+[[actions]]
+action = "Introduced and adopted"
+chamber = "senate"
+date = "2019-05-08"
+full_action = "Introduced and adopted, May 8, 2019 [Senate]"
+pn = "0753"
+seq = 1
+
+[[actions]]
+action = "(Remarks see Senate Journal Page"
+chamber = "senate"
+date = "2019-05-08"
+full_action = "(Remarks see Senate Journal Page 412), May 8, 2019 [Senate]"
+pn = "0753"
+seq = 2
+
+[[actions]]
+action = "Transmitted as directed"
+chamber = "senate"
+date = "2019-05-09"
+full_action = "Transmitted as directed, May 9, 2019 [Senate]"
+pn = "0753"
+seq = 3
+
+[[printers_numbers]]
+pn = "0753"
+seq = 1
+
+[[sponsors]]
+member_id = "yaw"
+palegis_name = "YAW"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "argall"
+palegis_name = "ARGALL"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "browne"
+palegis_name = "BROWNE"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "gordner"
+palegis_name = "GORDNER"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "killion_s9"
+palegis_name = "KILLION"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "mensch"
+palegis_name = "MENSCH"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "tartaglione"
+palegis_name = "TARTAGLIONE"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "ward_judy"
+palegis_name = "J. WARD"
+role = "co"
+seq = 7

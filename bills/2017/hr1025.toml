@@ -1,0 +1,85 @@
+bill_id = "hr1025"
+chamber = "house"
+outcome = "passed"
+palegis_id = "20170HR1025"
+prime_sponsor = "keller_h85"
+session_year = "2017"
+status = "Adopted, Sept. 25, 2018 (194-0) [House]"
+title = "A Resolution recognizing the Midd-West School District on achieving model school status for its outstanding implementation of the PATHS program."
+type = "House Resolution"
+url = "https://www.palegis.us/legislation/bills/2017/hr1025"
+
+[[actions]]
+action = "INTRODUCED AS NONCONTROVERSIAL RESOLUTION UNDER RULE 35"
+chamber = "house"
+date = "2018-09-05"
+full_action = "INTRODUCED AS NONCONTROVERSIAL RESOLUTION UNDER RULE 35, Sept. 5, 2018 [House]"
+pn = "3918"
+seq = 1
+
+[[actions]]
+action = "Adopted"
+chamber = "house"
+date = "2018-09-25"
+full_action = "Adopted, Sept. 25, 2018 (194-0) [House]"
+pn = "3918"
+seq = 2
+tally = "194-0"
+
+[[printers_numbers]]
+pn = "3918"
+seq = 1
+
+[[sponsors]]
+member_id = "keller_h85"
+palegis_name = "F. KELLER"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "culver_schlegel"
+palegis_name = "SCHLEGEL CULVER"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "digirolamo"
+palegis_name = "DiGIROLAMO"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "jozwiak"
+palegis_name = "JOZWIAK"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "kinsey"
+palegis_name = "KINSEY"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "millard"
+palegis_name = "MILLARD"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "neilson"
+palegis_name = "NEILSON"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "readshaw"
+palegis_name = "READSHAW"
+role = "co"
+seq = 7
+
+[[sponsors]]
+member_id = "saylor"
+palegis_name = "SAYLOR"
+role = "co"
+seq = 8

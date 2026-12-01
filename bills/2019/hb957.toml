@@ -1,0 +1,47 @@
+bill_id = "hb957"
+chamber = "house"
+outcome = "died"
+palegis_id = "20190HB0957"
+prime_sponsor = "murt"
+session_year = "2019"
+status = "Referred to VETERANS AFFAIRS AND EMERGENCY PREPAREDNESS, March 25, 2019 [House]"
+title = "An Act amending Title 35 (Health and Safety) of the Pennsylvania Consolidated Statutes, in Commonwealth services, providing for certified fire protection specialist misrepresentation."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2019/hb957"
+
+[[actions]]
+action = "Referred to"
+body = "VETERANS AFFAIRS AND EMERGENCY PREPAREDNESS"
+chamber = "house"
+date = "2019-03-25"
+full_action = "Referred to VETERANS AFFAIRS AND EMERGENCY PREPAREDNESS, March 25, 2019 [House]"
+pn = "1082"
+seq = 1
+
+[[printers_numbers]]
+pn = "1082"
+seq = 1
+
+[[sponsors]]
+member_id = "murt"
+palegis_name = "MURT"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "james"
+palegis_name = "JAMES"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "hill_evans"
+palegis_name = "HILL-EVANS"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "rozzi"
+palegis_name = "ROZZI"
+role = "co"
+seq = 3

@@ -1,0 +1,35 @@
+bill_id = "hb2276"
+chamber = "house"
+outcome = "died"
+palegis_id = "20190HB2276"
+prime_sponsor = "ecker"
+session_year = "2019"
+status = "Referred to LABOR AND INDUSTRY, Feb. 5, 2020 [House]"
+title = "An Act providing for requirements for sampling and initial curing of concrete samples on commercial construction projects."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2019/hb2276"
+
+[[actions]]
+action = "Referred to"
+body = "LABOR AND INDUSTRY"
+chamber = "house"
+date = "2020-02-05"
+full_action = "Referred to LABOR AND INDUSTRY, Feb. 5, 2020 [House]"
+pn = "3284"
+seq = 1
+
+[[printers_numbers]]
+pn = "3284"
+seq = 1
+
+[[sponsors]]
+member_id = "ecker"
+palegis_name = "ECKER"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "zimmerman"
+palegis_name = "ZIMMERMAN"
+role = "co"
+seq = 1

@@ -1,0 +1,36 @@
+bill_id = "sr246"
+chamber = "senate"
+outcome = "passed"
+palegis_id = "20170SR0246"
+prime_sponsor = "sabatina_s5"
+session_year = "2017"
+status = "(Remarks see Senate Journal Page 1133), Nov. 15, 2017 [Senate]"
+title = 'A Resolution recognizing the month of November 2017 as "American Made Month" in Pennsylvania and encouraging the purchase of American-made products.'
+type = "Senate Resolution"
+url = "https://www.palegis.us/legislation/bills/2017/sr246"
+
+[[actions]]
+action = "Introduced and adopted"
+chamber = "senate"
+date = "2017-11-15"
+full_action = "Introduced and adopted, Nov. 15, 2017 [Senate]"
+pn = "1342"
+seq = 1
+
+[[actions]]
+action = "(Remarks see Senate Journal Page"
+chamber = "senate"
+date = "2017-11-15"
+full_action = "(Remarks see Senate Journal Page 1133), Nov. 15, 2017 [Senate]"
+pn = "1342"
+seq = 2
+
+[[printers_numbers]]
+pn = "1342"
+seq = 1
+
+[[sponsors]]
+member_id = "sabatina_s5"
+palegis_name = "SABATINA"
+role = "prime"
+seq = 0

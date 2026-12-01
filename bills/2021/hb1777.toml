@@ -1,0 +1,47 @@
+bill_id = "hb1777"
+chamber = "house"
+outcome = "died"
+palegis_id = "20210HB1777"
+prime_sponsor = "schmitt"
+session_year = "2021"
+status = "Referred to URBAN AFFAIRS, Aug. 11, 2021 [House]"
+title = "An Act providing for suspension of the duty to pay rent for dwellings certified by municipalities to be unfit for human habitation and for withholding in escrow and disposition of money held in escrow under certain circumstances; and making a related repeal."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2021/hb1777"
+
+[[actions]]
+action = "Referred to"
+body = "URBAN AFFAIRS"
+chamber = "house"
+date = "2021-08-11"
+full_action = "Referred to URBAN AFFAIRS, Aug. 11, 2021 [House]"
+pn = "2013"
+seq = 1
+
+[[printers_numbers]]
+pn = "2013"
+seq = 1
+
+[[sponsors]]
+member_id = "schmitt"
+palegis_name = "SCHMITT"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "rigby"
+palegis_name = "RIGBY"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "james"
+palegis_name = "JAMES"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "brown_h189"
+palegis_name = "R. BROWN"
+role = "co"
+seq = 3

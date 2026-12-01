@@ -1,0 +1,216 @@
+act_number = 69
+bill_id = "sb793"
+chamber = "senate"
+outcome = "passed"
+palegis_id = "20150SB0793"
+prime_sponsor = "hutchinson"
+session_year = "2015"
+status = "Act No. 69"
+title = "An Act amending the act of May 1, 1933 (P.L.103, No.69), known as The Second Class Township Code, in corporate powers, further providing for building and housing regulations and repealing provisions relating to building and housing inspectors; and providing for Uniform Construction Code, property maintenance code and reserved powers."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2015/sb793"
+
+[[actions]]
+action = "Referred to"
+body = "LOCAL GOVERNMENT"
+chamber = "senate"
+date = "2015-05-20"
+full_action = "Referred to LOCAL GOVERNMENT, May 20, 2015 [Senate]"
+pn = "0954"
+seq = 1
+
+[[actions]]
+action = "Reported as amended"
+body = "LOCAL GOVERNMENT"
+chamber = "senate"
+date = "2015-06-10"
+full_action = "Reported as amended, June 10, 2015 [Senate]"
+pn = "1031"
+seq = 2
+
+[[actions]]
+action = "First consideration"
+chamber = "senate"
+date = "2015-06-10"
+full_action = "First consideration, June 10, 2015 [Senate]"
+pn = "1031"
+seq = 3
+
+[[actions]]
+action = "Second consideration"
+chamber = "senate"
+date = "2015-06-17"
+full_action = "Second consideration, June 17, 2015 [Senate]"
+pn = "1031"
+seq = 4
+
+[[actions]]
+action = "Third consideration and final passage"
+chamber = "senate"
+date = "2015-06-25"
+full_action = "Third consideration and final passage, June 25, 2015 (49-0) [Senate]"
+pn = "1031"
+seq = 5
+tally = "49-0"
+
+[[actions]]
+action = "In the House"
+chamber = "house"
+full_action = "In the House [House]"
+pn = "1031"
+seq = 6
+
+[[actions]]
+action = "Referred to"
+body = "LOCAL GOVERNMENT"
+chamber = "house"
+date = "2015-06-26"
+full_action = "Referred to LOCAL GOVERNMENT, June 26, 2015 [House]"
+pn = "1031"
+seq = 7
+
+[[actions]]
+action = "Reported as committed"
+body = "LOCAL GOVERNMENT"
+chamber = "house"
+date = "2015-10-28"
+full_action = "Reported as committed, Oct. 28, 2015 [House]"
+pn = "1031"
+seq = 8
+
+[[actions]]
+action = "First consideration"
+chamber = "house"
+date = "2015-10-28"
+full_action = "First consideration, Oct. 28, 2015 [House]"
+pn = "1031"
+seq = 9
+
+[[actions]]
+action = "Laid on the table"
+chamber = "house"
+date = "2015-10-28"
+full_action = "Laid on the table, Oct. 28, 2015 [House]"
+pn = "1031"
+seq = 10
+
+[[actions]]
+action = "Removed from table"
+chamber = "house"
+date = "2015-11-05"
+full_action = "Removed from table, Nov. 5, 2015 [House]"
+pn = "1031"
+seq = 11
+
+[[actions]]
+action = "Second consideration"
+chamber = "house"
+date = "2015-11-09"
+full_action = "Second consideration, Nov. 9, 2015 [House]"
+pn = "1031"
+seq = 12
+
+[[actions]]
+action = "Re-referred to"
+body = "APPROPRIATIONS"
+chamber = "house"
+date = "2015-11-09"
+full_action = "Re-referred to APPROPRIATIONS, Nov. 9, 2015 [House]"
+pn = "1031"
+seq = 13
+
+[[actions]]
+action = "Re-reported as committed"
+body = "APPROPRIATIONS"
+chamber = "house"
+date = "2015-11-10"
+full_action = "Re-reported as committed, Nov. 10, 2015 [House]"
+pn = "1031"
+seq = 14
+
+[[actions]]
+action = "Third consideration and final passage"
+chamber = "house"
+date = "2015-11-10"
+full_action = "Third consideration and final passage, Nov. 10, 2015 (191-2) [House]"
+pn = "1031"
+seq = 15
+tally = "191-2"
+
+[[actions]]
+action = "Signed in Senate"
+chamber = "senate"
+date = "2015-11-16"
+full_action = "Signed in Senate, Nov. 16, 2015 [Senate]"
+pn = "1031"
+seq = 16
+
+[[actions]]
+action = "Signed in House"
+chamber = "house"
+date = "2015-11-16"
+full_action = "Signed in House, Nov. 16, 2015 [House]"
+pn = "1031"
+seq = 17
+
+[[actions]]
+action = "Presented to the Governor"
+chamber = "governor"
+date = "2015-11-17"
+full_action = "Presented to the Governor, Nov. 17, 2015"
+pn = "1031"
+seq = 18
+
+[[actions]]
+action = "Approved by the Governor"
+chamber = "governor"
+date = "2015-11-24"
+full_action = "Approved by the Governor, Nov. 24, 2015"
+pn = "1031"
+seq = 19
+
+[[actions]]
+action = "Act No."
+chamber = "governor"
+date = "2015-11-24"
+full_action = "Act No. 69"
+pn = "1031"
+seq = 20
+
+[[printers_numbers]]
+pn = "1031"
+seq = 1
+
+[[printers_numbers]]
+pn = "0954"
+seq = 2
+
+[[sponsors]]
+member_id = "hutchinson"
+palegis_name = "HUTCHINSON"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "eichelberger"
+palegis_name = "EICHELBERGER"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "mcgarrigle"
+palegis_name = "McGARRIGLE"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "wozniak"
+palegis_name = "WOZNIAK"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "blake"
+palegis_name = "BLAKE"
+role = "co"
+seq = 4

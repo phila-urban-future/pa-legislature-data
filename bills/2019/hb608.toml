@@ -1,0 +1,59 @@
+bill_id = "hb608"
+chamber = "house"
+outcome = "died"
+palegis_id = "20190HB0608"
+prime_sponsor = "deluca"
+session_year = "2019"
+status = "Referred to FINANCE, Feb. 28, 2019 [House]"
+title = "An Act amending the act of May 25, 1945 (P.L.1050, No.394), known as the Local Tax Collection Law, further providing for notices of taxes."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2019/hb608"
+
+[[actions]]
+action = "Referred to"
+body = "FINANCE"
+chamber = "house"
+date = "2019-02-28"
+full_action = "Referred to FINANCE, Feb. 28, 2019 [House]"
+pn = "0603"
+seq = 1
+
+[[printers_numbers]]
+pn = "0603"
+seq = 1
+
+[[sponsors]]
+member_id = "deluca"
+palegis_name = "DeLUCA"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "hill_evans"
+palegis_name = "HILL-EVANS"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "millard"
+palegis_name = "MILLARD"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "davidson_h164"
+palegis_name = "DAVIDSON"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "webster"
+palegis_name = "WEBSTER"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "kim_h103"
+palegis_name = "KIM"
+role = "co"
+seq = 5

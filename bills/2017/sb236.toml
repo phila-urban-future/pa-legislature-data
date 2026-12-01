@@ -1,0 +1,41 @@
+bill_id = "sb236"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20170SB0236"
+prime_sponsor = "leach"
+session_year = "2017"
+status = "Referred to HEALTH AND HUMAN SERVICES, Jan. 26, 2017 [Senate]"
+title = "An Act providing for living wage accreditation for nursing facilities and for employer responsibility penalties for nursing facilities; establishing the Employer Responsibility for Public Assistance Fund; and imposing penalties."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2017/sb236"
+
+[[actions]]
+action = "Referred to"
+body = "HEALTH AND HUMAN SERVICES"
+chamber = "senate"
+date = "2017-01-26"
+full_action = "Referred to HEALTH AND HUMAN SERVICES, Jan. 26, 2017 [Senate]"
+pn = "0218"
+seq = 1
+
+[[printers_numbers]]
+pn = "0218"
+seq = 1
+
+[[sponsors]]
+member_id = "leach"
+palegis_name = "LEACH"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "costa"
+palegis_name = "COSTA"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "schwank"
+palegis_name = "SCHWANK"
+role = "co"
+seq = 2

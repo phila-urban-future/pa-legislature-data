@@ -1,0 +1,36 @@
+bill_id = "sr418"
+chamber = "senate"
+outcome = "passed"
+palegis_id = "20150SR0418"
+prime_sponsor = "wozniak"
+session_year = "2015"
+status = "(Remarks see Senate Journal Page 788), Aug. 30, 2016 [Senate]"
+title = 'A Resolution designating September 2016 as "Charcot-Marie-Tooth Disease Awareness Month" in Pennsylvania.'
+type = "Senate Resolution"
+url = "https://www.palegis.us/legislation/bills/2015/sr418"
+
+[[actions]]
+action = "Introduced and adopted"
+chamber = "senate"
+date = "2016-08-30"
+full_action = "Introduced and adopted, Aug. 30, 2016 [Senate]"
+pn = "2046"
+seq = 1
+
+[[actions]]
+action = "(Remarks see Senate Journal Page"
+chamber = "senate"
+date = "2016-08-30"
+full_action = "(Remarks see Senate Journal Page 788), Aug. 30, 2016 [Senate]"
+pn = "2046"
+seq = 2
+
+[[printers_numbers]]
+pn = "2046"
+seq = 1
+
+[[sponsors]]
+member_id = "wozniak"
+palegis_name = "WOZNIAK"
+role = "prime"
+seq = 0

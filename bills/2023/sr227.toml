@@ -1,0 +1,83 @@
+bill_id = "sr227"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20230SR0227"
+prime_sponsor = "schwank"
+session_year = "2023"
+status = "Referred to EDUCATION, Feb. 2, 2024 [Senate]"
+title = "A Resolution urging the Governor to develop a comprehensive legislative plan to improve basic education in the public schools of this Commonwealth and to establish an advisory commission to study and make specific recommendations for components of the plan."
+type = "Senate Resolution"
+url = "https://www.palegis.us/legislation/bills/2023/sr227"
+
+[[actions]]
+action = "Referred to"
+body = "EDUCATION"
+chamber = "senate"
+date = "2024-02-02"
+full_action = "Referred to EDUCATION, Feb. 2, 2024 [Senate]"
+pn = "1351"
+seq = 1
+
+[[printers_numbers]]
+pn = "1351"
+seq = 1
+
+[[sponsors]]
+member_id = "schwank"
+palegis_name = "SCHWANK"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "costa"
+palegis_name = "COSTA"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "haywood"
+palegis_name = "HAYWOOD"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "fontana"
+palegis_name = "FONTANA"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "hughes"
+palegis_name = "HUGHES"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "comitta"
+palegis_name = "COMITTA"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "cappelletti"
+palegis_name = "CAPPELLETTI"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "tartaglione"
+palegis_name = "TARTAGLIONE"
+role = "co"
+seq = 7
+
+[[sponsors]]
+member_id = "kearney"
+palegis_name = "KEARNEY"
+role = "co"
+seq = 8
+
+[[sponsors]]
+member_id = "brewster"
+palegis_name = "BREWSTER"
+role = "co"
+seq = 9

@@ -1,0 +1,17 @@
+actions = []
+bill_id = "hb2401"
+chamber = "house"
+outcome = "died"
+palegis_id = "20170HB2401"
+prime_sponsor = "matzie"
+printers_numbers = []
+session_year = "2017"
+title = "An Act amending Title 25 (Elections) of the Pennsylvania Consolidated Statutes, providing for voting by mail; imposing penalties; and making related repeals."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2017/hb2401"
+
+[[sponsors]]
+member_id = "matzie"
+palegis_name = "MATZIE"
+role = "prime"
+seq = 0

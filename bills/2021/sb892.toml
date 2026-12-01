@@ -1,0 +1,140 @@
+bill_id = "sb892"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20210SB0892"
+prime_sponsor = "laughlin"
+session_year = "2021"
+status = "Referred to TRANSPORTATION, June 24, 2022 [House]"
+title = "An Act amending Title 75 (Vehicles) of the Pennsylvania Consolidated Statutes, in special vehicles and pedestrians, providing for electric low-speed scooter pilot program."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2021/sb892"
+
+[[actions]]
+action = "Referred to"
+body = "TRANSPORTATION"
+chamber = "senate"
+date = "2021-10-06"
+full_action = "Referred to TRANSPORTATION, Oct. 6, 2021 [Senate]"
+pn = "1133"
+seq = 1
+
+[[actions]]
+action = "Reported as amended"
+body = "TRANSPORTATION"
+chamber = "senate"
+date = "2022-02-07"
+full_action = "Reported as amended, Feb. 7, 2022 [Senate]"
+pn = "1376"
+seq = 2
+
+[[actions]]
+action = "First consideration"
+chamber = "senate"
+date = "2022-02-07"
+full_action = "First consideration, Feb. 7, 2022 [Senate]"
+pn = "1376"
+seq = 3
+
+[[actions]]
+action = "Laid on the table"
+chamber = "senate"
+date = "2022-05-23"
+full_action = "Laid on the table, May 23, 2022 [Senate]"
+pn = "1376"
+seq = 4
+
+[[actions]]
+action = "Removed from table"
+chamber = "senate"
+date = "2022-05-23"
+full_action = "Removed from table, May 23, 2022 [Senate]"
+pn = "1376"
+seq = 5
+
+[[actions]]
+action = "Second consideration, with amendments"
+chamber = "senate"
+date = "2022-06-14"
+full_action = "Second consideration, with amendments, June 14, 2022 (48-1) [Senate]"
+pn = "1765"
+seq = 6
+tally = "48-1"
+
+[[actions]]
+action = "Re-referred to"
+body = "APPROPRIATIONS"
+chamber = "senate"
+date = "2022-06-14"
+full_action = "Re-referred to APPROPRIATIONS, June 14, 2022 [Senate]"
+pn = "1765"
+seq = 7
+
+[[actions]]
+action = "Re-reported as committed"
+body = "APPROPRIATIONS"
+chamber = "senate"
+date = "2022-06-22"
+full_action = "Re-reported as committed, June 22, 2022 [Senate]"
+pn = "1765"
+seq = 8
+
+[[actions]]
+action = "Third consideration and final passage"
+chamber = "senate"
+date = "2022-06-22"
+full_action = "Third consideration and final passage, June 22, 2022 (47-2) [Senate]"
+pn = "1765"
+seq = 9
+tally = "47-2"
+
+[[actions]]
+action = "In the House"
+chamber = "house"
+full_action = "In the House [House]"
+pn = "1765"
+seq = 10
+
+[[actions]]
+action = "Referred to"
+body = "TRANSPORTATION"
+chamber = "house"
+date = "2022-06-24"
+full_action = "Referred to TRANSPORTATION, June 24, 2022 [House]"
+pn = "1765"
+seq = 11
+
+[[printers_numbers]]
+pn = "1765"
+seq = 1
+
+[[printers_numbers]]
+pn = "1376"
+seq = 2
+
+[[printers_numbers]]
+pn = "1133"
+seq = 3
+
+[[sponsors]]
+member_id = "laughlin"
+palegis_name = "LAUGHLIN"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "tartaglione"
+palegis_name = "TARTAGLIONE"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "mensch"
+palegis_name = "MENSCH"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "stefano"
+palegis_name = "STEFANO"
+role = "co"
+seq = 3

@@ -1,0 +1,70 @@
+bill_id = "hr236"
+chamber = "house"
+outcome = "died"
+palegis_id = "20230HR0236"
+prime_sponsor = "heffley"
+session_year = "2023"
+status = "Laid on the table (Pursuant to House Rule 71), March 26, 2024 [House]"
+title = "A Resolution directing the Joint State Government Commission to conduct a thorough and comprehensive study on truck parking in Pennsylvania and provide recommendations to effectively address this issue."
+type = "House Resolution"
+url = "https://www.palegis.us/legislation/bills/2023/hr236"
+
+[[actions]]
+action = "Referred to"
+body = "TRANSPORTATION"
+chamber = "house"
+date = "2023-10-13"
+full_action = "Referred to TRANSPORTATION, Oct. 13, 2023 [House]"
+pn = "2121"
+seq = 1
+
+[[actions]]
+action = "Reported as committed"
+body = "TRANSPORTATION"
+chamber = "house"
+date = "2023-10-30"
+full_action = "Reported as committed, Oct. 30, 2023 [House]"
+pn = "2121"
+seq = 2
+
+[[actions]]
+action = "Laid on the table (Pursuant to House Rule 71)"
+chamber = "house"
+date = "2024-03-26"
+full_action = "Laid on the table (Pursuant to House Rule 71), March 26, 2024 [House]"
+pn = "2121"
+seq = 3
+
+[[printers_numbers]]
+pn = "2121"
+seq = 1
+
+[[sponsors]]
+member_id = "heffley"
+palegis_name = "HEFFLEY"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "smith"
+palegis_name = "SMITH"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "pickett"
+palegis_name = "PICKETT"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "flick"
+palegis_name = "FLICK"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "delloso"
+palegis_name = "DELLOSO"
+role = "co"
+seq = 4

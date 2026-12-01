@@ -1,0 +1,35 @@
+bill_id = "sb1362"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20190SB1362"
+prime_sponsor = "farnese"
+session_year = "2019"
+status = "Referred to CONSUMER PROTECTION AND PROFESSIONAL LICENSURE, Oct. 19, 2020 [Senate]"
+title = "An Act amending the act of October 17, 2008 (P.L.1645, No.132), known as the Home Improvement Consumer Protection Act, further providing for definitions and for home improvement fraud."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2019/sb1362"
+
+[[actions]]
+action = "Referred to"
+body = "CONSUMER PROTECTION AND PROFESSIONAL LICENSURE"
+chamber = "senate"
+date = "2020-10-19"
+full_action = "Referred to CONSUMER PROTECTION AND PROFESSIONAL LICENSURE, Oct. 19, 2020 [Senate]"
+pn = "2092"
+seq = 1
+
+[[printers_numbers]]
+pn = "2092"
+seq = 1
+
+[[sponsors]]
+member_id = "farnese"
+palegis_name = "FARNESE"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "schwank"
+palegis_name = "SCHWANK"
+role = "co"
+seq = 1

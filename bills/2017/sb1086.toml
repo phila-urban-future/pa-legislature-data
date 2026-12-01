@@ -1,0 +1,59 @@
+bill_id = "sb1086"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20170SB1086"
+prime_sponsor = "stefano"
+session_year = "2017"
+status = "Referred to JUDICIARY, March 23, 2018 [Senate]"
+title = "An Act providing for time and place prohibition of picketing at funerals."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2017/sb1086"
+
+[[actions]]
+action = "Referred to"
+body = "JUDICIARY"
+chamber = "senate"
+date = "2018-03-23"
+full_action = "Referred to JUDICIARY, March 23, 2018 [Senate]"
+pn = "1579"
+seq = 1
+
+[[printers_numbers]]
+pn = "1579"
+seq = 1
+
+[[sponsors]]
+member_id = "stefano"
+palegis_name = "STEFANO"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "bartolotta"
+palegis_name = "BARTOLOTTA"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "rafferty"
+palegis_name = "RAFFERTY"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "vulakovich"
+palegis_name = "VULAKOVICH"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "ward_kim"
+palegis_name = "WARD"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "regan"
+palegis_name = "REGAN"
+role = "co"
+seq = 5

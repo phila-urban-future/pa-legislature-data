@@ -1,0 +1,35 @@
+bill_id = "sb1268"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20230SB1268"
+prime_sponsor = "coleman"
+session_year = "2023"
+status = "Referred to FINANCE, June 21, 2024 [Senate]"
+title = "An Act amending the act of March 4, 1971 (P.L.6, No.2), known as the Tax Reform Code of 1971, repealing provisions relating to realty transfer tax; and making editorial changes."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2023/sb1268"
+
+[[actions]]
+action = "Referred to"
+body = "FINANCE"
+chamber = "senate"
+date = "2024-06-21"
+full_action = "Referred to FINANCE, June 21, 2024 [Senate]"
+pn = "1752"
+seq = 1
+
+[[printers_numbers]]
+pn = "1752"
+seq = 1
+
+[[sponsors]]
+member_id = "coleman"
+palegis_name = "COLEMAN"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "rothman"
+palegis_name = "ROTHMAN"
+role = "co"
+seq = 1

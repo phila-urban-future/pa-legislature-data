@@ -1,0 +1,79 @@
+bill_id = "sb926"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20230SB0926"
+prime_sponsor = "cappelletti"
+session_year = "2023"
+status = "(Remarks see Senate Journal Page 880), Oct. 3, 2023 [Senate]"
+title = "An Act providing for State aid requirement for libraries relating to book removal and for prohibited removal of instructional materials and voluntary inquiry materials in public school entities."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2023/sb926"
+
+[[actions]]
+action = "Referred to"
+body = "EDUCATION"
+chamber = "senate"
+date = "2023-10-03"
+full_action = "Referred to EDUCATION, Oct. 3, 2023 [Senate]"
+pn = "1131"
+seq = 1
+
+[[actions]]
+action = "(Remarks see Senate Journal Page"
+chamber = "senate"
+date = "2023-10-03"
+full_action = "(Remarks see Senate Journal Page 880), Oct. 3, 2023 [Senate]"
+pn = "1131"
+seq = 2
+
+[[printers_numbers]]
+pn = "1131"
+seq = 1
+
+[[sponsors]]
+member_id = "cappelletti"
+palegis_name = "CAPPELLETTI"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "haywood"
+palegis_name = "HAYWOOD"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "fontana"
+palegis_name = "FONTANA"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "saval"
+palegis_name = "SAVAL"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "comitta"
+palegis_name = "COMITTA"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "kane"
+palegis_name = "KANE"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "collett"
+palegis_name = "COLLETT"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "muth"
+palegis_name = "MUTH"
+role = "co"
+seq = 7

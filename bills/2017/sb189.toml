@@ -1,0 +1,127 @@
+bill_id = "sb189"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20170SB0189"
+prime_sponsor = "mcgarrigle"
+session_year = "2017"
+status = "Referred to JUDICIARY, May 22, 2018 [House]"
+title = "An Act amending the act of November 24, 1998 (P.L.882, No.111), known as the Crime Victims Act, in crime victims, further providing for rights."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2017/sb189"
+
+[[actions]]
+action = "Referred to"
+body = "JUDICIARY"
+chamber = "senate"
+date = "2017-01-26"
+full_action = "Referred to JUDICIARY, Jan. 26, 2017 [Senate]"
+pn = "0178"
+seq = 1
+
+[[actions]]
+action = "Reported as committed"
+body = "JUDICIARY"
+chamber = "senate"
+date = "2018-04-17"
+full_action = "Reported as committed, April 17, 2018 [Senate]"
+pn = "0178"
+seq = 2
+
+[[actions]]
+action = "First consideration"
+chamber = "senate"
+date = "2018-04-17"
+full_action = "First consideration, April 17, 2018 [Senate]"
+pn = "0178"
+seq = 3
+
+[[actions]]
+action = "Second consideration"
+chamber = "senate"
+date = "2018-04-23"
+full_action = "Second consideration, April 23, 2018 [Senate]"
+pn = "0178"
+seq = 4
+
+[[actions]]
+action = "Third consideration and final passage"
+chamber = "senate"
+date = "2018-05-21"
+full_action = "Third consideration and final passage, May 21, 2018 (49-0) [Senate]"
+pn = "0178"
+seq = 5
+tally = "49-0"
+
+[[actions]]
+action = "In the House"
+chamber = "house"
+full_action = "In the House [House]"
+pn = "0178"
+seq = 6
+
+[[actions]]
+action = "Referred to"
+body = "JUDICIARY"
+chamber = "house"
+date = "2018-05-22"
+full_action = "Referred to JUDICIARY, May 22, 2018 [House]"
+pn = "0178"
+seq = 7
+
+[[printers_numbers]]
+pn = "0178"
+seq = 1
+
+[[sponsors]]
+member_id = "mcgarrigle"
+palegis_name = "McGARRIGLE"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "sabatina_s5"
+palegis_name = "SABATINA"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "brewster"
+palegis_name = "BREWSTER"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "hughes"
+palegis_name = "HUGHES"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "rafferty"
+palegis_name = "RAFFERTY"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "baker"
+palegis_name = "BAKER"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "vulakovich"
+palegis_name = "VULAKOVICH"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "costa"
+palegis_name = "COSTA"
+role = "co"
+seq = 7
+
+[[sponsors]]
+member_id = "browne"
+palegis_name = "BROWNE"
+role = "co"
+seq = 8

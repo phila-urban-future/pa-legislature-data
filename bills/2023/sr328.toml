@@ -1,0 +1,65 @@
+bill_id = "sr328"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20230SR0328"
+prime_sponsor = "disanto"
+session_year = "2023"
+status = "Referred to RULES AND EXECUTIVE NOMINATIONS, Sept. 13, 2024 [Senate]"
+title = 'A Resolution designating the month of September 2024 as "Life Insurance Awareness Month" in Pennsylvania.'
+type = "Senate Resolution"
+url = "https://www.palegis.us/legislation/bills/2023/sr328"
+
+[[actions]]
+action = "Referred to"
+body = "RULES AND EXECUTIVE NOMINATIONS"
+chamber = "senate"
+date = "2024-09-13"
+full_action = "Referred to RULES AND EXECUTIVE NOMINATIONS, Sept. 13, 2024 [Senate]"
+pn = "1873"
+seq = 1
+
+[[printers_numbers]]
+pn = "1873"
+seq = 1
+
+[[sponsors]]
+member_id = "disanto"
+palegis_name = "DiSANTO"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "street"
+palegis_name = "STREET"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "vogel"
+palegis_name = "VOGEL"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "kane"
+palegis_name = "KANE"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "cappelletti"
+palegis_name = "CAPPELLETTI"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "ward_judy"
+palegis_name = "J. WARD"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "mastriano"
+palegis_name = "MASTRIANO"
+role = "co"
+seq = 6

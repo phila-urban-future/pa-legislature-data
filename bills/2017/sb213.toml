@@ -1,0 +1,35 @@
+bill_id = "sb213"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20170SB0213"
+prime_sponsor = "leach"
+session_year = "2017"
+status = "Referred to LAW AND JUSTICE, Jan. 26, 2017 [Senate]"
+title = "An Act providing for personal use of marijuana, for lawful operation of marijuana-related facilities, for general powers of the Pennsylvania Liquor Control Board, for regulation of marijuana and for employers, minors and control of property; and making related repeals."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2017/sb213"
+
+[[actions]]
+action = "Referred to"
+body = "LAW AND JUSTICE"
+chamber = "senate"
+date = "2017-01-26"
+full_action = "Referred to LAW AND JUSTICE, Jan. 26, 2017 [Senate]"
+pn = "0197"
+seq = 1
+
+[[printers_numbers]]
+pn = "0197"
+seq = 1
+
+[[sponsors]]
+member_id = "leach"
+palegis_name = "LEACH"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "street"
+palegis_name = "STREET"
+role = "co"
+seq = 1

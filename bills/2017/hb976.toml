@@ -1,0 +1,118 @@
+bill_id = "hb976"
+chamber = "house"
+outcome = "died"
+palegis_id = "20170HB0976"
+prime_sponsor = "masser"
+session_year = "2017"
+status = "Laid on the table, Sept. 24, 2018 [House]"
+title = "An Act amending Title 75 (Vehicles) of the Pennsylvania Consolidated Statutes, in equipment standards, further providing for unlawful activities."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2017/hb976"
+
+[[actions]]
+action = "Referred to"
+body = "TRANSPORTATION"
+chamber = "house"
+date = "2017-03-27"
+full_action = "Referred to TRANSPORTATION, March 27, 2017 [House]"
+pn = "1133"
+seq = 1
+
+[[actions]]
+action = "Reported as amended"
+body = "TRANSPORTATION"
+chamber = "house"
+date = "2018-09-24"
+full_action = "Reported as amended, Sept. 24, 2018 [House]"
+pn = "4048"
+seq = 2
+
+[[actions]]
+action = "First consideration"
+chamber = "house"
+date = "2018-09-24"
+full_action = "First consideration, Sept. 24, 2018 [House]"
+pn = "4048"
+seq = 3
+
+[[actions]]
+action = "Laid on the table"
+chamber = "house"
+date = "2018-09-24"
+full_action = "Laid on the table, Sept. 24, 2018 [House]"
+pn = "4048"
+seq = 4
+
+[[printers_numbers]]
+pn = "4048"
+seq = 1
+
+[[printers_numbers]]
+pn = "1133"
+seq = 2
+
+[[sponsors]]
+member_id = "masser"
+palegis_name = "MASSER"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "metzgar"
+palegis_name = "METZGAR"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "millard"
+palegis_name = "MILLARD"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "maloney"
+palegis_name = "MALONEY"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "mullery"
+palegis_name = "MULLERY"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "lawrence"
+palegis_name = "LAWRENCE"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "sankey"
+palegis_name = "SANKEY"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "grove"
+palegis_name = "GROVE"
+role = "co"
+seq = 7
+
+[[sponsors]]
+member_id = "zimmerman"
+palegis_name = "ZIMMERMAN"
+role = "co"
+seq = 8
+
+[[sponsors]]
+member_id = "heffley"
+palegis_name = "HEFFLEY"
+role = "co"
+seq = 9
+
+[[sponsors]]
+member_id = "farry_h142"
+palegis_name = "FARRY"
+role = "co"
+seq = 10

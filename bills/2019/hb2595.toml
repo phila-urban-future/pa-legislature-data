@@ -1,0 +1,89 @@
+bill_id = "hb2595"
+chamber = "house"
+outcome = "died"
+palegis_id = "20190HB2595"
+prime_sponsor = "thomas_h178"
+session_year = "2019"
+status = "Referred to JUDICIARY, June 15, 2020 [House]"
+title = "An Act amending Title 18 (Crimes and Offenses) of the Pennsylvania Consolidated Statutes, in theft and related offenses, providing for the offense of theft of mail."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2019/hb2595"
+
+[[actions]]
+action = "Referred to"
+body = "JUDICIARY"
+chamber = "house"
+date = "2020-06-15"
+full_action = "Referred to JUDICIARY, June 15, 2020 [House]"
+pn = "3927"
+seq = 1
+
+[[printers_numbers]]
+pn = "3927"
+seq = 1
+
+[[sponsors]]
+member_id = "thomas_h178"
+palegis_name = "THOMAS"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "ryan"
+palegis_name = "RYAN"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "tomlinson"
+palegis_name = "TOMLINSON"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "jones_mike"
+palegis_name = "JONES"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "rozzi"
+palegis_name = "ROZZI"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "warren"
+palegis_name = "WARREN"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "ciresi"
+palegis_name = "CIRESI"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "deluca"
+palegis_name = "DeLUCA"
+role = "co"
+seq = 7
+
+[[sponsors]]
+member_id = "readshaw"
+palegis_name = "READSHAW"
+role = "co"
+seq = 8
+
+[[sponsors]]
+member_id = "kortz"
+palegis_name = "KORTZ"
+role = "co"
+seq = 9
+
+[[sponsors]]
+member_id = "miller_brett"
+palegis_name = "B. MILLER"
+role = "co"
+seq = 10

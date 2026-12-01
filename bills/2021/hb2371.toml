@@ -1,0 +1,59 @@
+bill_id = "hb2371"
+chamber = "house"
+outcome = "died"
+palegis_id = "20210HB2371"
+prime_sponsor = "mihalek"
+session_year = "2021"
+status = "Referred to CONSUMER AFFAIRS, March 8, 2022 [House]"
+title = "An Act amending Title 66 (Public Utilities) of the Pennsylvania Consolidated Statutes, in common carriers, providing for paratransit service."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2021/hb2371"
+
+[[actions]]
+action = "Referred to"
+body = "CONSUMER AFFAIRS"
+chamber = "house"
+date = "2022-03-08"
+full_action = "Referred to CONSUMER AFFAIRS, March 8, 2022 [House]"
+pn = "2782"
+seq = 1
+
+[[printers_numbers]]
+pn = "2782"
+seq = 1
+
+[[sponsors]]
+member_id = "mihalek"
+palegis_name = "MIHALEK"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "hill_evans"
+palegis_name = "HILL-EVANS"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "silvis"
+palegis_name = "SILVIS"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "mackenzie"
+palegis_name = "M. MACKENZIE"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "ryan"
+palegis_name = "RYAN"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "zimmerman"
+palegis_name = "ZIMMERMAN"
+role = "co"
+seq = 5

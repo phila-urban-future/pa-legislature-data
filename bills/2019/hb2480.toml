@@ -1,0 +1,53 @@
+bill_id = "hb2480"
+chamber = "house"
+outcome = "died"
+palegis_id = "20190HB2480"
+prime_sponsor = "ryan"
+session_year = "2019"
+status = "Referred to FINANCE, May 4, 2020 [House]"
+title = "An Act implementing the provisions of clause (1) of subsection (a) of section 7 of Article VIII of the Constitution of the Commonwealth of Pennsylvania authorizing the incurring of debt for the rehabilitation of areas of this Commonwealth affected by the COVID-19 disaster emergency; imposing duties upon the Governor, the Auditor General and State Treasurer; prescribing the procedures for the issuance, sale and payment of general obligations bonds, the funding of debt and refunding of bonds; exempting bonds from State and local taxation; establishing certain funds; providing for allocation of proceeds and for a legislative COVID-19 disaster oversight committee; and making appropriations."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2019/hb2480"
+
+[[actions]]
+action = "Referred to"
+body = "FINANCE"
+chamber = "house"
+date = "2020-05-04"
+full_action = "Referred to FINANCE, May 4, 2020 [House]"
+pn = "3702"
+seq = 1
+
+[[printers_numbers]]
+pn = "3702"
+seq = 1
+
+[[sponsors]]
+member_id = "ryan"
+palegis_name = "RYAN"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "thomas_h178"
+palegis_name = "THOMAS"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "readshaw"
+palegis_name = "READSHAW"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "jozwiak"
+palegis_name = "JOZWIAK"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "keefer_h92"
+palegis_name = "KEEFER"
+role = "co"
+seq = 4

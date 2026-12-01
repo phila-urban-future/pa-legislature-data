@@ -1,0 +1,41 @@
+bill_id = "hb1716"
+chamber = "house"
+outcome = "died"
+palegis_id = "20210HB1716"
+prime_sponsor = "otten"
+session_year = "2021"
+status = "Referred to LOCAL GOVERNMENT, Aug. 12, 2021 [House]"
+title = "A Joint Resolution proposing an amendment to the Constitution of the Commonwealth of Pennsylvania, providing for right to community self-government."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2021/hb1716"
+
+[[actions]]
+action = "Referred to"
+body = "LOCAL GOVERNMENT"
+chamber = "house"
+date = "2021-08-12"
+full_action = "Referred to LOCAL GOVERNMENT, Aug. 12, 2021 [House]"
+pn = "2019"
+seq = 1
+
+[[printers_numbers]]
+pn = "2019"
+seq = 1
+
+[[sponsors]]
+member_id = "otten"
+palegis_name = "OTTEN"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "herrin"
+palegis_name = "HERRIN"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "hill_evans"
+palegis_name = "HILL-EVANS"
+role = "co"
+seq = 2

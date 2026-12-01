@@ -1,0 +1,65 @@
+bill_id = "hb769"
+chamber = "house"
+outcome = "died"
+palegis_id = "20170HB0769"
+prime_sponsor = "murt"
+session_year = "2017"
+status = "Referred to LABOR AND INDUSTRY, March 9, 2017 [House]"
+title = "An Act amending the act of December 5, 1936 (2nd Sp.Sess., 1937 P.L.2897, No.1), known as the Unemployment Compensation Law, further providing for rate and amount of compensation."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2017/hb769"
+
+[[actions]]
+action = "Referred to"
+body = "LABOR AND INDUSTRY"
+chamber = "house"
+date = "2017-03-09"
+full_action = "Referred to LABOR AND INDUSTRY, March 9, 2017 [House]"
+pn = "0846"
+seq = 1
+
+[[printers_numbers]]
+pn = "0846"
+seq = 1
+
+[[sponsors]]
+member_id = "murt"
+palegis_name = "MURT"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "farry_h142"
+palegis_name = "FARRY"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "harris_h82"
+palegis_name = "A. HARRIS"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "irvin"
+palegis_name = "IRVIN"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "james"
+palegis_name = "JAMES"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "lawrence"
+palegis_name = "LAWRENCE"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "millard"
+palegis_name = "MILLARD"
+role = "co"
+seq = 6

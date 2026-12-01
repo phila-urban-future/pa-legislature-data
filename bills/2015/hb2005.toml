@@ -1,0 +1,65 @@
+bill_id = "hb2005"
+chamber = "house"
+outcome = "died"
+palegis_id = "20150HB2005"
+prime_sponsor = "murt"
+session_year = "2015"
+status = "Referred to FINANCE, April 19, 2016 [House]"
+title = "An Act amending the act of April 9, 1929 (P.L.343, No.176), known as The Fiscal Code, in disposition of abandoned and unclaimed property, further providing for property held by financial institutions."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2015/hb2005"
+
+[[actions]]
+action = "Referred to"
+body = "FINANCE"
+chamber = "house"
+date = "2016-04-19"
+full_action = "Referred to FINANCE, April 19, 2016 [House]"
+pn = "3213"
+seq = 1
+
+[[printers_numbers]]
+pn = "3213"
+seq = 1
+
+[[sponsors]]
+member_id = "murt"
+palegis_name = "MURT"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "pickett"
+palegis_name = "PICKETT"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "caltagirone"
+palegis_name = "CALTAGIRONE"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "driscoll"
+palegis_name = "DRISCOLL"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "rozzi"
+palegis_name = "ROZZI"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "thomas"
+palegis_name = "THOMAS"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "youngblood"
+palegis_name = "YOUNGBLOOD"
+role = "co"
+seq = 6

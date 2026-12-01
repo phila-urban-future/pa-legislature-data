@@ -1,0 +1,47 @@
+bill_id = "hb609"
+chamber = "house"
+outcome = "died"
+palegis_id = "20170HB0609"
+prime_sponsor = "kortz"
+session_year = "2017"
+status = "Referred to GAME AND FISHERIES, Feb. 24, 2017 [House]"
+title = "An Act amending Title 30 (Fish) of the Pennsylvania Consolidated Statutes, in fishing licenses, further providing for nonresident and tourist licenses, for one-day resident fishing license and for license, permit and issuing agent fees; and, in special licenses and permits, further providing for permits for protection and management of particular fish, for Lake Erie fishing permits and for fishing guide and charter boat permits."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2017/hb609"
+
+[[actions]]
+action = "Referred to"
+body = "GAME AND FISHERIES"
+chamber = "house"
+date = "2017-02-24"
+full_action = "Referred to GAME AND FISHERIES, Feb. 24, 2017 [House]"
+pn = "0647"
+seq = 1
+
+[[printers_numbers]]
+pn = "0647"
+seq = 1
+
+[[sponsors]]
+member_id = "kortz"
+palegis_name = "KORTZ"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "jozwiak"
+palegis_name = "JOZWIAK"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "neilson"
+palegis_name = "NEILSON"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "mccarter"
+palegis_name = "McCARTER"
+role = "co"
+seq = 3

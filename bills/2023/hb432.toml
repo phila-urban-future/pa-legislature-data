@@ -1,0 +1,71 @@
+bill_id = "hb432"
+chamber = "house"
+outcome = "died"
+palegis_id = "20230HB0432"
+prime_sponsor = "diamond"
+session_year = "2023"
+status = "Referred to JUDICIARY, March 15, 2023 [House]"
+title = "A Joint Resolution proposing integrated amendments to the Constitution of the Commonwealth of Pennsylvania, further providing for election of justices, judges and justices of the peace and vacancies and for tenure of justices, judges and justices of the peace."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2023/hb432"
+
+[[actions]]
+action = "Referred to"
+body = "JUDICIARY"
+chamber = "house"
+date = "2023-03-15"
+full_action = "Referred to JUDICIARY, March 15, 2023 [House]"
+pn = "0399"
+seq = 1
+
+[[printers_numbers]]
+pn = "0399"
+seq = 1
+
+[[sponsors]]
+member_id = "diamond"
+palegis_name = "DIAMOND"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "mackenzie_h187"
+palegis_name = "R. MACKENZIE"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "kauffman"
+palegis_name = "KAUFFMAN"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "hamm"
+palegis_name = "HAMM"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "mackenzie"
+palegis_name = "M. MACKENZIE"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "zimmerman"
+palegis_name = "ZIMMERMAN"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "rowe"
+palegis_name = "ROWE"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "warner"
+palegis_name = "WARNER"
+role = "co"
+seq = 7

@@ -1,0 +1,65 @@
+bill_id = "sb1326"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20210SB1326"
+prime_sponsor = "kane"
+session_year = "2021"
+status = "Referred to JUDICIARY, Sept. 13, 2022 [Senate]"
+title = "An Act amending Title 42 (Judiciary and Judicial Procedure) of the Pennsylvania Consolidated Statutes, in dockets, indices and other records, providing for expungement of eviction information, including eviction record sealing."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2021/sb1326"
+
+[[actions]]
+action = "Referred to"
+body = "JUDICIARY"
+chamber = "senate"
+date = "2022-09-13"
+full_action = "Referred to JUDICIARY, Sept. 13, 2022 [Senate]"
+pn = "1898"
+seq = 1
+
+[[printers_numbers]]
+pn = "1898"
+seq = 1
+
+[[sponsors]]
+member_id = "kane"
+palegis_name = "KANE"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "costa"
+palegis_name = "COSTA"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "brewster"
+palegis_name = "BREWSTER"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "cappelletti"
+palegis_name = "CAPPELLETTI"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "kearney"
+palegis_name = "KEARNEY"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "muth"
+palegis_name = "MUTH"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "dillon"
+palegis_name = "DILLON"
+role = "co"
+seq = 6

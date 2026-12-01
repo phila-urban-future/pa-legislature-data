@@ -1,0 +1,47 @@
+bill_id = "hb2746"
+chamber = "house"
+outcome = "died"
+palegis_id = "20170HB2746"
+prime_sponsor = "comitta_h156"
+session_year = "2017"
+status = "Referred to CONSUMER AFFAIRS, Oct. 19, 2018 [House]"
+title = "An Act amending Title 15 (Corporations and Unincorporated Associations) of the Pennsylvania Consolidated Statutes, in corporate powers, duties and safeguards, further providing for additional powers of certain public utility corporations."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2017/hb2746"
+
+[[actions]]
+action = "Referred to"
+body = "CONSUMER AFFAIRS"
+chamber = "house"
+date = "2018-10-19"
+full_action = "Referred to CONSUMER AFFAIRS, Oct. 19, 2018 [House]"
+pn = "4312"
+seq = 1
+
+[[printers_numbers]]
+pn = "4312"
+seq = 1
+
+[[sponsors]]
+member_id = "comitta_h156"
+palegis_name = "COMITTA"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "quinn_h168"
+palegis_name = "C. QUINN"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "krueger_braneky"
+palegis_name = "KRUEGER-BRANEKY"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "hill_evans"
+palegis_name = "HILL-EVANS"
+role = "co"
+seq = 3

@@ -1,0 +1,59 @@
+bill_id = "sb957"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20170SB0957"
+prime_sponsor = "killion_s9"
+session_year = "2017"
+status = "Referred to STATE GOVERNMENT, Dec. 6, 2017 [Senate]"
+title = "An Act amending the act of April 17, 2016 (P.L.84, No.16), known as the Medical Marijuana Act, in medical marijuana organizations, providing for reissuance of permits and further providing for limitations on permits."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2017/sb957"
+
+[[actions]]
+action = "Referred to"
+body = "STATE GOVERNMENT"
+chamber = "senate"
+date = "2017-12-06"
+full_action = "Referred to STATE GOVERNMENT, Dec. 6, 2017 [Senate]"
+pn = "1364"
+seq = 1
+
+[[printers_numbers]]
+pn = "1364"
+seq = 1
+
+[[sponsors]]
+member_id = "killion_s9"
+palegis_name = "KILLION"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "mcgarrigle"
+palegis_name = "McGARRIGLE"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "langerholc"
+palegis_name = "LANGERHOLC"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "yudichak"
+palegis_name = "YUDICHAK"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "white_s41"
+palegis_name = "WHITE"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "reschenthaler"
+palegis_name = "RESCHENTHALER"
+role = "co"
+seq = 5

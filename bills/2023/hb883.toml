@@ -1,0 +1,41 @@
+bill_id = "hb883"
+chamber = "house"
+outcome = "died"
+palegis_id = "20230HB0883"
+prime_sponsor = "grove"
+session_year = "2023"
+status = "Referred to STATE GOVERNMENT, April 10, 2023 [House]"
+title = "An Act amending Title 71 (State Government) of the Pennsylvania Consolidated Statutes, in boards and offices, providing for information technology; establishing the Office of Information Technology and the Information Technology Fund; providing for administrative and procurement procedures and for the Joint Cybersecurity Oversight Committee; imposing duties on the Office of Information Technology; providing for administration of Pennsylvania Statewide Radio Network; and imposing penalties."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2023/hb883"
+
+[[actions]]
+action = "Referred to"
+body = "STATE GOVERNMENT"
+chamber = "house"
+date = "2023-04-10"
+full_action = "Referred to STATE GOVERNMENT, April 10, 2023 [House]"
+pn = "0859"
+seq = 1
+
+[[printers_numbers]]
+pn = "0859"
+seq = 1
+
+[[sponsors]]
+member_id = "grove"
+palegis_name = "GROVE"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "greiner"
+palegis_name = "GREINER"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "moul"
+palegis_name = "MOUL"
+role = "co"
+seq = 2

@@ -1,0 +1,59 @@
+bill_id = "hr112"
+chamber = "house"
+outcome = "died"
+palegis_id = "20210HR0112"
+prime_sponsor = "isaacson"
+session_year = "2021"
+status = "Referred to STATE GOVERNMENT, June 8, 2021 [House]"
+title = "A Resolution urging Congress to address statelessness by accepting and acknowledging the international customary definition of a stateless person and adopting legislation to protect stateless persons on United States territory and provide them the right to adjust status and a path to citizenship."
+type = "House Resolution"
+url = "https://www.palegis.us/legislation/bills/2021/hr112"
+
+[[actions]]
+action = "Referred to"
+body = "STATE GOVERNMENT"
+chamber = "house"
+date = "2021-06-08"
+full_action = "Referred to STATE GOVERNMENT, June 8, 2021 [House]"
+pn = "1722"
+seq = 1
+
+[[printers_numbers]]
+pn = "1722"
+seq = 1
+
+[[sponsors]]
+member_id = "isaacson"
+palegis_name = "ISAACSON"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "delloso"
+palegis_name = "DELLOSO"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "hill_evans"
+palegis_name = "HILL-EVANS"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "hohenstein"
+palegis_name = "HOHENSTEIN"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "sanchez"
+palegis_name = "SANCHEZ"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "schlossberg"
+palegis_name = "SCHLOSSBERG"
+role = "co"
+seq = 5

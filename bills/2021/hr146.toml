@@ -1,0 +1,29 @@
+bill_id = "hr146"
+chamber = "house"
+outcome = "died"
+palegis_id = "20210HR0146"
+prime_sponsor = "neilson"
+session_year = "2021"
+status = "Referred to HEALTH, Oct. 5, 2021 [House]"
+title = 'A Resolution designating the month of October 2021 as "Dyslexia Awareness Month" in Pennsylvania.'
+type = "House Resolution"
+url = "https://www.palegis.us/legislation/bills/2021/hr146"
+
+[[actions]]
+action = "Referred to"
+body = "HEALTH"
+chamber = "house"
+date = "2021-10-05"
+full_action = "Referred to HEALTH, Oct. 5, 2021 [House]"
+pn = "2238"
+seq = 1
+
+[[printers_numbers]]
+pn = "2238"
+seq = 1
+
+[[sponsors]]
+member_id = "neilson"
+palegis_name = "NEILSON"
+role = "prime"
+seq = 0

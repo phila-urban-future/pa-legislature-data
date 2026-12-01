@@ -1,0 +1,248 @@
+act_number = 3
+bill_id = "sb9"
+chamber = "senate"
+outcome = "passed"
+palegis_id = "20190SB0009"
+prime_sponsor = "yaw"
+session_year = "2019"
+status = "Act No. 3"
+title = "An Act designating the Eastern hellbender (Cryptobranchus alleganiensis alleganiensis) as the official amphibian of the Commonwealth of Pennsylvania."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2019/sb9"
+
+[[actions]]
+action = "Referred to"
+body = "STATE GOVERNMENT"
+chamber = "senate"
+date = "2019-01-23"
+full_action = "Referred to STATE GOVERNMENT, Jan. 23, 2019 [Senate]"
+pn = "0043"
+seq = 1
+
+[[actions]]
+action = "Reported as committed"
+body = "STATE GOVERNMENT"
+chamber = "senate"
+date = "2019-01-29"
+full_action = "Reported as committed, Jan. 29, 2019 [Senate]"
+pn = "0043"
+seq = 2
+
+[[actions]]
+action = "First consideration"
+chamber = "senate"
+date = "2019-01-29"
+full_action = "First consideration, Jan. 29, 2019 [Senate]"
+pn = "0043"
+seq = 3
+
+[[actions]]
+action = "Second consideration"
+chamber = "senate"
+date = "2019-01-30"
+full_action = "Second consideration, Jan. 30, 2019 [Senate]"
+pn = "0043"
+seq = 4
+
+[[actions]]
+action = "Third consideration and final passage"
+chamber = "senate"
+date = "2019-02-04"
+full_action = "Third consideration and final passage, Feb. 4, 2019 (48-1) [Senate]"
+pn = "0043"
+seq = 5
+tally = "48-1"
+
+[[actions]]
+action = "(Remarks see Senate Journal Page"
+chamber = "senate"
+date = "2019-02-04"
+full_action = "(Remarks see Senate Journal Page 101-102), Feb. 4, 2019 [Senate]"
+pn = "0043"
+seq = 6
+
+[[actions]]
+action = "(Remarks see Senate Journal Page"
+chamber = "senate"
+date = "2019-04-23"
+full_action = "(Remarks see Senate Journal Page 312), April 23, 2019 [Senate]"
+pn = "0043"
+seq = 7
+
+[[actions]]
+action = "In the House"
+chamber = "house"
+full_action = "In the House [House]"
+pn = "0043"
+seq = 8
+
+[[actions]]
+action = "Referred to"
+body = "STATE GOVERNMENT"
+chamber = "house"
+date = "2019-02-05"
+full_action = "Referred to STATE GOVERNMENT, Feb. 5, 2019 [House]"
+pn = "0043"
+seq = 9
+
+[[actions]]
+action = "Reported as committed"
+body = "STATE GOVERNMENT"
+chamber = "house"
+date = "2019-02-19"
+full_action = "Reported as committed, Feb. 19, 2019 [House]"
+pn = "0043"
+seq = 10
+
+[[actions]]
+action = "First consideration"
+chamber = "house"
+date = "2019-02-19"
+full_action = "First consideration, Feb. 19, 2019 [House]"
+pn = "0043"
+seq = 11
+
+[[actions]]
+action = "Laid on the table"
+chamber = "house"
+date = "2019-02-19"
+full_action = "Laid on the table, Feb. 19, 2019 [House]"
+pn = "0043"
+seq = 12
+
+[[actions]]
+action = "Removed from table"
+chamber = "house"
+date = "2019-04-10"
+full_action = "Removed from table, April 10, 2019 [House]"
+pn = "0043"
+seq = 13
+
+[[actions]]
+action = "Second consideration"
+chamber = "house"
+date = "2019-04-15"
+full_action = "Second consideration, April 15, 2019 [House]"
+pn = "0043"
+seq = 14
+
+[[actions]]
+action = "Re-referred to"
+body = "APPROPRIATIONS"
+chamber = "house"
+date = "2019-04-15"
+full_action = "Re-referred to APPROPRIATIONS, April 15, 2019 [House]"
+pn = "0043"
+seq = 15
+
+[[actions]]
+action = "Re-reported as committed"
+body = "APPROPRIATIONS"
+chamber = "house"
+date = "2019-04-16"
+full_action = "Re-reported as committed, April 16, 2019 [House]"
+pn = "0043"
+seq = 16
+
+[[actions]]
+action = "Third consideration and final passage"
+chamber = "house"
+date = "2019-04-16"
+full_action = "Third consideration and final passage, April 16, 2019 (191-6) [House]"
+pn = "0043"
+seq = 17
+tally = "191-6"
+
+[[actions]]
+action = "(Remarks see House Journal Page"
+chamber = "house"
+date = "2019-04-16"
+full_action = "(Remarks see House Journal Page 556-558), April 16, 2019 [House]"
+pn = "0043"
+seq = 18
+
+[[actions]]
+action = "Signed in Senate"
+chamber = "senate"
+date = "2019-04-23"
+full_action = "Signed in Senate, April 23, 2019 [Senate]"
+pn = "0043"
+seq = 19
+
+[[actions]]
+action = "Signed in House"
+chamber = "house"
+date = "2019-04-17"
+full_action = "Signed in House, April 17, 2019 [House]"
+pn = "0043"
+seq = 20
+
+[[actions]]
+action = "Presented to the Governor"
+chamber = "governor"
+date = "2019-04-23"
+full_action = "Presented to the Governor, April 23, 2019"
+pn = "0043"
+seq = 21
+
+[[actions]]
+action = "Approved by the Governor"
+chamber = "governor"
+date = "2019-04-23"
+full_action = "Approved by the Governor, April 23, 2019"
+pn = "0043"
+seq = 22
+
+[[actions]]
+action = "Act No."
+chamber = "governor"
+date = "2019-04-23"
+full_action = "Act No. 3"
+pn = "0043"
+seq = 23
+
+[[printers_numbers]]
+pn = "0043"
+seq = 1
+
+[[sponsors]]
+member_id = "yaw"
+palegis_name = "YAW"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "scarnati"
+palegis_name = "SCARNATI"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "alloway"
+palegis_name = "ALLOWAY"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "folmer"
+palegis_name = "FOLMER"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "killion_s9"
+palegis_name = "KILLION"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "vogel"
+palegis_name = "VOGEL"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "regan"
+palegis_name = "REGAN"
+role = "co"
+seq = 6

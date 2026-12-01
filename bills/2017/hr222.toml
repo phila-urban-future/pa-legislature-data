@@ -1,0 +1,107 @@
+bill_id = "hr222"
+chamber = "house"
+outcome = "passed"
+palegis_id = "20170HR0222"
+prime_sponsor = "ryan"
+session_year = "2017"
+status = "Adopted, June 7, 2017 (193-0) [House]"
+title = "A Resolution urging the President of the United States and the Congress of the United States to enact H.R. 303 to permit full, concurrent receipt of military retired pay and other veterans compensation, including dependent allowances."
+type = "House Resolution"
+url = "https://www.palegis.us/legislation/bills/2017/hr222"
+
+[[actions]]
+action = "Referred to"
+body = "VETERANS AFFAIRS AND EMERGENCY PREPAREDNESS"
+chamber = "house"
+date = "2017-04-10"
+full_action = "Referred to VETERANS AFFAIRS AND EMERGENCY PREPAREDNESS, April 10, 2017 [House]"
+pn = "1300"
+seq = 1
+
+[[actions]]
+action = "Reported as committed"
+body = "VETERANS AFFAIRS AND EMERGENCY PREPAREDNESS"
+chamber = "house"
+date = "2017-05-23"
+full_action = "Reported as committed, May 23, 2017 [House]"
+pn = "1300"
+seq = 2
+
+[[actions]]
+action = "Adopted"
+chamber = "house"
+date = "2017-06-07"
+full_action = "Adopted, June 7, 2017 (193-0) [House]"
+pn = "1300"
+seq = 3
+tally = "193-0"
+
+[[printers_numbers]]
+pn = "1300"
+seq = 1
+
+[[sponsors]]
+member_id = "ryan"
+palegis_name = "RYAN"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "baker_h68"
+palegis_name = "BAKER"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "costa_h21"
+palegis_name = "D. COSTA"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "cox"
+palegis_name = "COX"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "driscoll"
+palegis_name = "DRISCOLL"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "grove"
+palegis_name = "GROVE"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "neilson"
+palegis_name = "NEILSON"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "sankey"
+palegis_name = "SANKEY"
+role = "co"
+seq = 7
+
+[[sponsors]]
+member_id = "solomon"
+palegis_name = "SOLOMON"
+role = "co"
+seq = 8
+
+[[sponsors]]
+member_id = "jozwiak"
+palegis_name = "JOZWIAK"
+role = "co"
+seq = 9
+
+[[sponsors]]
+member_id = "rozzi"
+palegis_name = "ROZZI"
+role = "co"
+seq = 10

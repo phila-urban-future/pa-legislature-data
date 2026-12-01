@@ -1,0 +1,37 @@
+bill_id = "hr317"
+chamber = "house"
+outcome = "passed"
+palegis_id = "20190HR0317"
+prime_sponsor = "davis_h35"
+session_year = "2019"
+status = "Adopted, June 3, 2019 (191-0) [House]"
+title = "A Resolution commemorating the 100th Anniversary of the Morning Star Baptist Church on June 2, 2019."
+type = "House Resolution"
+url = "https://www.palegis.us/legislation/bills/2019/hr317"
+
+[[actions]]
+action = "INTRODUCED AS NONCONTROVERSIAL RESOLUTION UNDER RULE 35"
+chamber = "house"
+date = "2019-05-08"
+full_action = "INTRODUCED AS NONCONTROVERSIAL RESOLUTION UNDER RULE 35, May 8, 2019 [House]"
+pn = "1758"
+seq = 1
+
+[[actions]]
+action = "Adopted"
+chamber = "house"
+date = "2019-06-03"
+full_action = "Adopted, June 3, 2019 (191-0) [House]"
+pn = "1758"
+seq = 2
+tally = "191-0"
+
+[[printers_numbers]]
+pn = "1758"
+seq = 1
+
+[[sponsors]]
+member_id = "davis_h35"
+palegis_name = "A. DAVIS"
+role = "prime"
+seq = 0

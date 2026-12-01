@@ -1,0 +1,85 @@
+bill_id = "sb299"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20210SB0299"
+prime_sponsor = "phillips_hill"
+session_year = "2021"
+status = "(Remarks see Senate Journal Page 366-367), May 23, 2022 [Senate]"
+title = "An Act amending the act of March 4, 1971 (P.L.6, No.2), known as the Tax Reform Code of 1971, in sales and use tax, further providing for time for filing returns."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2021/sb299"
+
+[[actions]]
+action = "Referred to"
+body = "FINANCE"
+chamber = "senate"
+date = "2021-03-04"
+full_action = "Referred to FINANCE, March 4, 2021 [Senate]"
+pn = "0308"
+seq = 1
+
+[[actions]]
+action = "(Remarks see Senate Journal Page"
+chamber = "senate"
+date = "2022-05-23"
+full_action = "(Remarks see Senate Journal Page 366-367), May 23, 2022 [Senate]"
+pn = "0308"
+seq = 2
+
+[[printers_numbers]]
+pn = "0308"
+seq = 1
+
+[[sponsors]]
+member_id = "phillips_hill"
+palegis_name = "PHILLIPS-HILL"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "bartolotta"
+palegis_name = "BARTOLOTTA"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "ward_judy"
+palegis_name = "J. WARD"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "stefano"
+palegis_name = "STEFANO"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "ward_kim"
+palegis_name = "K. WARD"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "pittman"
+palegis_name = "PITTMAN"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "aument"
+palegis_name = "AUMENT"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "mastriano"
+palegis_name = "MASTRIANO"
+role = "co"
+seq = 7
+
+[[sponsors]]
+member_id = "brewster"
+palegis_name = "BREWSTER"
+role = "co"
+seq = 8

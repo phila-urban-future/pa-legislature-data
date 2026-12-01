@@ -1,0 +1,35 @@
+bill_id = "hb1540"
+chamber = "house"
+outcome = "died"
+palegis_id = "20190HB1540"
+prime_sponsor = "harris_jordan"
+session_year = "2019"
+status = "Referred to JUDICIARY, June 3, 2019 [House]"
+title = "An Act amending Title 18 (Crimes and Offenses) of the Pennsylvania Consolidated Statutes, in criminal history record information, further providing for petition for limited access and for clean slate limited access."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2019/hb1540"
+
+[[actions]]
+action = "Referred to"
+body = "JUDICIARY"
+chamber = "house"
+date = "2019-06-03"
+full_action = "Referred to JUDICIARY, June 3, 2019 [House]"
+pn = "1957"
+seq = 1
+
+[[printers_numbers]]
+pn = "1957"
+seq = 1
+
+[[sponsors]]
+member_id = "harris_jordan"
+palegis_name = "HARRIS"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "hanbidge"
+palegis_name = "HANBIDGE"
+role = "co"
+seq = 1

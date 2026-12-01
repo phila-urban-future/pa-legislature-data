@@ -1,0 +1,93 @@
+bill_id = "sb56"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20210SB0056"
+prime_sponsor = "martin"
+session_year = "2021"
+status = "Re-referred to APPROPRIATIONS, Sept. 27, 2021 [Senate]"
+title = "An Act amending the act of June 3, 1937 (P.L.1333, No.320), known as the Pennsylvania Election Code, in party organization, further providing for who shall be declared elected members of national or State committee and party offices; and, in returns of primaries and elections, further providing for manner of computing irregular ballots."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2021/sb56"
+
+[[actions]]
+action = "Referred to"
+body = "STATE GOVERNMENT"
+chamber = "senate"
+date = "2021-01-20"
+full_action = "Referred to STATE GOVERNMENT, Jan. 20, 2021 [Senate]"
+pn = "0033"
+seq = 1
+
+[[actions]]
+action = "Reported as committed"
+body = "STATE GOVERNMENT"
+chamber = "senate"
+date = "2021-09-21"
+full_action = "Reported as committed, Sept. 21, 2021 [Senate]"
+pn = "0033"
+seq = 2
+
+[[actions]]
+action = "First consideration"
+chamber = "senate"
+date = "2021-09-21"
+full_action = "First consideration, Sept. 21, 2021 [Senate]"
+pn = "0033"
+seq = 3
+
+[[actions]]
+action = "Second consideration"
+chamber = "senate"
+date = "2021-09-27"
+full_action = "Second consideration, Sept. 27, 2021 [Senate]"
+pn = "0033"
+seq = 4
+
+[[actions]]
+action = "Re-referred to"
+body = "APPROPRIATIONS"
+chamber = "senate"
+date = "2021-09-27"
+full_action = "Re-referred to APPROPRIATIONS, Sept. 27, 2021 [Senate]"
+pn = "0033"
+seq = 5
+
+[[printers_numbers]]
+pn = "0033"
+seq = 1
+
+[[sponsors]]
+member_id = "martin"
+palegis_name = "MARTIN"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "ward_kim"
+palegis_name = "K. WARD"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "gordner"
+palegis_name = "GORDNER"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "stefano"
+palegis_name = "STEFANO"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "arnold"
+palegis_name = "ARNOLD"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "pittman"
+palegis_name = "PITTMAN"
+role = "co"
+seq = 5

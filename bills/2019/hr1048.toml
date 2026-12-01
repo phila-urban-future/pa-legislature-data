@@ -1,0 +1,37 @@
+bill_id = "hr1048"
+chamber = "house"
+outcome = "passed"
+palegis_id = "20190HR1048"
+prime_sponsor = "lawrence"
+session_year = "2019"
+status = "Adopted, Oct. 21, 2020 (200-0) [House]"
+title = 'A Resolution recognizing the month of November 2020 as "Carbon Monoxide Awareness Month" in Pennsylvania.'
+type = "House Resolution"
+url = "https://www.palegis.us/legislation/bills/2019/hr1048"
+
+[[actions]]
+action = "INTRODUCED AS NONCONTROVERSIAL RESOLUTION UNDER RULE 35"
+chamber = "house"
+date = "2020-10-16"
+full_action = "INTRODUCED AS NONCONTROVERSIAL RESOLUTION UNDER RULE 35, Oct. 16, 2020 [House]"
+pn = "4519"
+seq = 1
+
+[[actions]]
+action = "Adopted"
+chamber = "house"
+date = "2020-10-21"
+full_action = "Adopted, Oct. 21, 2020 (200-0) [House]"
+pn = "4519"
+seq = 2
+tally = "200-0"
+
+[[printers_numbers]]
+pn = "4519"
+seq = 1
+
+[[sponsors]]
+member_id = "lawrence"
+palegis_name = "LAWRENCE"
+role = "prime"
+seq = 0

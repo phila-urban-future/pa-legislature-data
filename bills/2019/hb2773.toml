@@ -1,0 +1,59 @@
+bill_id = "hb2773"
+chamber = "house"
+outcome = "died"
+palegis_id = "20190HB2773"
+prime_sponsor = "zimmerman"
+session_year = "2019"
+status = "Referred to STATE GOVERNMENT, Aug. 7, 2020 [House]"
+title = "An Act amending the act of April 9, 1929 (P.L.177, No.175), known as The Administrative Code of 1929, in administrative organization, further providing for work-hours and leaves."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2019/hb2773"
+
+[[actions]]
+action = "Referred to"
+body = "STATE GOVERNMENT"
+chamber = "house"
+date = "2020-08-07"
+full_action = "Referred to STATE GOVERNMENT, Aug. 7, 2020 [House]"
+pn = "4227"
+seq = 1
+
+[[printers_numbers]]
+pn = "4227"
+seq = 1
+
+[[sponsors]]
+member_id = "zimmerman"
+palegis_name = "ZIMMERMAN"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "dush_h66"
+palegis_name = "DUSH"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "stephens"
+palegis_name = "STEPHENS"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "ryan"
+palegis_name = "RYAN"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "grove"
+palegis_name = "GROVE"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "gaydos"
+palegis_name = "GAYDOS"
+role = "co"
+seq = 5

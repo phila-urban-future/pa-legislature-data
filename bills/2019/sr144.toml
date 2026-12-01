@@ -1,0 +1,78 @@
+bill_id = "sr144"
+chamber = "senate"
+outcome = "passed"
+palegis_id = "20190SR0144"
+prime_sponsor = "street"
+session_year = "2019"
+status = "(Remarks see Senate Journal Page 464), June 3, 2019 [Senate]"
+title = """A Resolution recognizing the week of June 3 through 9, 2019, as "Hemp History Week" in Pennsylvania to acknowledge industrial hemp's role in our cultural heritage and promote its uses and benefits."""
+type = "Senate Resolution"
+url = "https://www.palegis.us/legislation/bills/2019/sr144"
+
+[[actions]]
+action = "Introduced and adopted"
+chamber = "senate"
+date = "2019-06-03"
+full_action = "Introduced and adopted, June 3, 2019 [Senate]"
+pn = "0855"
+seq = 1
+
+[[actions]]
+action = "(Remarks see Senate Journal Page"
+chamber = "senate"
+date = "2019-06-03"
+full_action = "(Remarks see Senate Journal Page 464), June 3, 2019 [Senate]"
+pn = "0855"
+seq = 2
+
+[[printers_numbers]]
+pn = "0855"
+seq = 1
+
+[[sponsors]]
+member_id = "street"
+palegis_name = "STREET"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "farnese"
+palegis_name = "FARNESE"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "kearney"
+palegis_name = "KEARNEY"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "browne"
+palegis_name = "BROWNE"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "schwank"
+palegis_name = "SCHWANK"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "aument"
+palegis_name = "AUMENT"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "folmer"
+palegis_name = "FOLMER"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "costa"
+palegis_name = "COSTA"
+role = "co"
+seq = 7

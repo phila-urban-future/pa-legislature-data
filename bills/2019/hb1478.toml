@@ -1,0 +1,53 @@
+bill_id = "hb1478"
+chamber = "house"
+outcome = "died"
+palegis_id = "20190HB1478"
+prime_sponsor = "neilson"
+session_year = "2019"
+status = "Referred to FINANCE, June 3, 2019 [House]"
+title = "An Act amending the act of April 9, 1929 (P.L.343, No.176), known as The Fiscal Code, providing for fraternal and agricultural organizations."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2019/hb1478"
+
+[[actions]]
+action = "Referred to"
+body = "FINANCE"
+chamber = "house"
+date = "2019-06-03"
+full_action = "Referred to FINANCE, June 3, 2019 [House]"
+pn = "1950"
+seq = 1
+
+[[printers_numbers]]
+pn = "1950"
+seq = 1
+
+[[sponsors]]
+member_id = "neilson"
+palegis_name = "NEILSON"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "keller_h86"
+palegis_name = "M. K. KELLER"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "readshaw"
+palegis_name = "READSHAW"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "saylor"
+palegis_name = "SAYLOR"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "bernstine_h10"
+palegis_name = "BERNSTINE"
+role = "co"
+seq = 4

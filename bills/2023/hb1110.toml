@@ -1,0 +1,59 @@
+bill_id = "hb1110"
+chamber = "house"
+outcome = "died"
+palegis_id = "20230HB1110"
+prime_sponsor = "gaydos"
+session_year = "2023"
+status = "Referred to EDUCATION, May 5, 2023 [House]"
+title = "An Act amending the act of March 10, 1949 (P.L.30, No.14), known as the Public School Code of 1949, in pupils and attendance, further providing for exceptional children and education and training."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2023/hb1110"
+
+[[actions]]
+action = "Referred to"
+body = "EDUCATION"
+chamber = "house"
+date = "2023-05-05"
+full_action = "Referred to EDUCATION, May 5, 2023 [House]"
+pn = "1166"
+seq = 1
+
+[[printers_numbers]]
+pn = "1166"
+seq = 1
+
+[[sponsors]]
+member_id = "gaydos"
+palegis_name = "GAYDOS"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "mackenzie"
+palegis_name = "M. MACKENZIE"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "twardzik"
+palegis_name = "TWARDZIK"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "rozzi"
+palegis_name = "ROZZI"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "gleim"
+palegis_name = "GLEIM"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "gillen"
+palegis_name = "GILLEN"
+role = "co"
+seq = 5

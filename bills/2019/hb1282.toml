@@ -1,0 +1,59 @@
+bill_id = "hb1282"
+chamber = "house"
+outcome = "died"
+palegis_id = "20190HB1282"
+prime_sponsor = "mehaffie"
+session_year = "2019"
+status = "Referred to STATE GOVERNMENT, April 25, 2019 [House]"
+title = "An Act designating the amethyst as the official State gemstone of the Commonwealth of Pennsylvania; and designating celestine as the official State mineral of the Commonwealth of Pennsylvania."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2019/hb1282"
+
+[[actions]]
+action = "Referred to"
+body = "STATE GOVERNMENT"
+chamber = "house"
+date = "2019-04-25"
+full_action = "Referred to STATE GOVERNMENT, April 25, 2019 [House]"
+pn = "1550"
+seq = 1
+
+[[printers_numbers]]
+pn = "1550"
+seq = 1
+
+[[sponsors]]
+member_id = "mehaffie"
+palegis_name = "MEHAFFIE"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "pickett"
+palegis_name = "PICKETT"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "rothman_h87"
+palegis_name = "ROTHMAN"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "markosek"
+palegis_name = "MARKOSEK"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "millard"
+palegis_name = "MILLARD"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "mullins"
+palegis_name = "MULLINS"
+role = "co"
+seq = 5

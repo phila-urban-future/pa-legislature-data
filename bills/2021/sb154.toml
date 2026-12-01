@@ -1,0 +1,93 @@
+bill_id = "sb154"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20210SB0154"
+prime_sponsor = "langerholc"
+session_year = "2021"
+status = "Re-referred to APPROPRIATIONS, March 17, 2021 [Senate]"
+title = "An Act amending the act of July 10, 1987 (P.L.246, No.47), known as the Municipalities Financial Recovery Act, providing for recovery grants for distressed municipalities and establishing the Distressed Municipalities Recovery Fund."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2021/sb154"
+
+[[actions]]
+action = "Referred to"
+body = "COMMUNITY, ECONOMIC AND RECREATIONAL DEVELOPMENT"
+chamber = "senate"
+date = "2021-02-01"
+full_action = "Referred to COMMUNITY, ECONOMIC AND RECREATIONAL DEVELOPMENT, Feb. 1, 2021 [Senate]"
+pn = "0133"
+seq = 1
+
+[[actions]]
+action = "Reported as committed"
+body = "COMMUNITY, ECONOMIC AND RECREATIONAL DEVELOPMENT"
+chamber = "senate"
+date = "2021-03-16"
+full_action = "Reported as committed, March 16, 2021 [Senate]"
+pn = "0133"
+seq = 2
+
+[[actions]]
+action = "First consideration"
+chamber = "senate"
+date = "2021-03-16"
+full_action = "First consideration, March 16, 2021 [Senate]"
+pn = "0133"
+seq = 3
+
+[[actions]]
+action = "Second consideration"
+chamber = "senate"
+date = "2021-03-17"
+full_action = "Second consideration, March 17, 2021 [Senate]"
+pn = "0133"
+seq = 4
+
+[[actions]]
+action = "Re-referred to"
+body = "APPROPRIATIONS"
+chamber = "senate"
+date = "2021-03-17"
+full_action = "Re-referred to APPROPRIATIONS, March 17, 2021 [Senate]"
+pn = "0133"
+seq = 5
+
+[[printers_numbers]]
+pn = "0133"
+seq = 1
+
+[[sponsors]]
+member_id = "langerholc"
+palegis_name = "LANGERHOLC"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "ward_kim"
+palegis_name = "K. WARD"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "brooks"
+palegis_name = "BROOKS"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "schwank"
+palegis_name = "SCHWANK"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "aument"
+palegis_name = "AUMENT"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "laughlin"
+palegis_name = "LAUGHLIN"
+role = "co"
+seq = 5

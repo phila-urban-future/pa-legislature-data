@@ -1,0 +1,29 @@
+bill_id = "hb2225"
+chamber = "house"
+outcome = "died"
+palegis_id = "20210HB2225"
+prime_sponsor = "bradford"
+session_year = "2021"
+status = "Referred to APPROPRIATIONS, March 8, 2022 [House]"
+title = "An Act making appropriations from the Public School Employees' Retirement Fund and from the PSERS Defined Contribution Fund to provide for expenses of the Public School Employees' Retirement Board for the fiscal year July 1, 2022, to June 30, 2023, and for the payment of bills incurred and remaining unpaid at the close of the fiscal year ending June 30, 2022."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2021/hb2225"
+
+[[actions]]
+action = "Referred to"
+body = "APPROPRIATIONS"
+chamber = "house"
+date = "2022-03-08"
+full_action = "Referred to APPROPRIATIONS, March 8, 2022 [House]"
+pn = "2748"
+seq = 1
+
+[[printers_numbers]]
+pn = "2748"
+seq = 1
+
+[[sponsors]]
+member_id = "bradford"
+palegis_name = "BRADFORD"
+role = "prime"
+seq = 0

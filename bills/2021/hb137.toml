@@ -1,0 +1,29 @@
+bill_id = "hb137"
+chamber = "house"
+outcome = "died"
+palegis_id = "20210HB0137"
+prime_sponsor = "rothman_h87"
+session_year = "2021"
+status = "Referred to JUDICIARY, Jan. 12, 2021 [House]"
+title = "An Act amending Title 42 (Judiciary and Judicial Procedure) of the Pennsylvania Consolidated Statutes, in sentencing, further providing for definitions and for sentencing procedure for murder of the first degree."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2021/hb137"
+
+[[actions]]
+action = "Referred to"
+body = "JUDICIARY"
+chamber = "house"
+date = "2021-01-12"
+full_action = "Referred to JUDICIARY, Jan. 12, 2021 [House]"
+pn = "0102"
+seq = 1
+
+[[printers_numbers]]
+pn = "0102"
+seq = 1
+
+[[sponsors]]
+member_id = "rothman_h87"
+palegis_name = "ROTHMAN"
+role = "prime"
+seq = 0

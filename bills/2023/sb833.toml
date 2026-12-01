@@ -1,0 +1,59 @@
+bill_id = "sb833"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20230SB0833"
+prime_sponsor = "aument"
+session_year = "2023"
+status = "Referred to CONSUMER PROTECTION AND PROFESSIONAL LICENSURE, June 23, 2023 [Senate]"
+title = "An Act amending Title 66 (Public Utilities) of the Pennsylvania Consolidated Statutes, providing for consumer choice billing; imposing penalties; and making repeals."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2023/sb833"
+
+[[actions]]
+action = "Referred to"
+body = "CONSUMER PROTECTION AND PROFESSIONAL LICENSURE"
+chamber = "senate"
+date = "2023-06-23"
+full_action = "Referred to CONSUMER PROTECTION AND PROFESSIONAL LICENSURE, June 23, 2023 [Senate]"
+pn = "0959"
+seq = 1
+
+[[printers_numbers]]
+pn = "0959"
+seq = 1
+
+[[sponsors]]
+member_id = "aument"
+palegis_name = "AUMENT"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "yaw"
+palegis_name = "YAW"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "phillips_hill"
+palegis_name = "PHILLIPS-HILL"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "regan"
+palegis_name = "REGAN"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "culver"
+palegis_name = "CULVER"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "rothman"
+palegis_name = "ROTHMAN"
+role = "co"
+seq = 5

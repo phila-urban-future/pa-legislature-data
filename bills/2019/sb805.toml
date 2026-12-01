@@ -1,0 +1,61 @@
+bill_id = "sb805"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20190SB0805"
+prime_sponsor = "scavello"
+session_year = "2019"
+status = "(Remarks see Senate Journal Page 1134), Nov. 21, 2019 [Senate]"
+title = "An Act amending the act of June 27, 2006 (1st Sp.Sess., P.L.1873, No.1), known as the Taxpayer Relief Act, providing for a 100% homestead and farmstead exclusion and establishing the 100% Homestead and Farmstead Exclusion Account."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2019/sb805"
+
+[[actions]]
+action = "Referred to"
+body = "FINANCE"
+chamber = "senate"
+date = "2019-08-07"
+full_action = "Referred to FINANCE, Aug. 7, 2019 [Senate]"
+pn = "1112"
+seq = 1
+
+[[actions]]
+action = "(Remarks see Senate Journal Page"
+chamber = "senate"
+date = "2019-11-21"
+full_action = "(Remarks see Senate Journal Page 1134), Nov. 21, 2019 [Senate]"
+pn = "1112"
+seq = 2
+
+[[printers_numbers]]
+pn = "1112"
+seq = 1
+
+[[sponsors]]
+member_id = "scavello"
+palegis_name = "SCAVELLO"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "boscola"
+palegis_name = "BOSCOLA"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "stefano"
+palegis_name = "STEFANO"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "brewster"
+palegis_name = "BREWSTER"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "yudichak"
+palegis_name = "YUDICHAK"
+role = "co"
+seq = 4

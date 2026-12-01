@@ -1,0 +1,29 @@
+bill_id = "sb984"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20170SB0984"
+prime_sponsor = "hughes"
+session_year = "2017"
+status = "Referred to APPROPRIATIONS, Feb. 22, 2018 [Senate]"
+title = "An Act making appropriations to the Trustees of the University of Pennsylvania."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2017/sb984"
+
+[[actions]]
+action = "Referred to"
+body = "APPROPRIATIONS"
+chamber = "senate"
+date = "2018-02-22"
+full_action = "Referred to APPROPRIATIONS, Feb. 22, 2018 [Senate]"
+pn = "1494"
+seq = 1
+
+[[printers_numbers]]
+pn = "1494"
+seq = 1
+
+[[sponsors]]
+member_id = "hughes"
+palegis_name = "HUGHES"
+role = "prime"
+seq = 0

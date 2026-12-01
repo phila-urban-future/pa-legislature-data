@@ -1,0 +1,71 @@
+bill_id = "hb904"
+chamber = "house"
+outcome = "died"
+palegis_id = "20190HB0904"
+prime_sponsor = "thomas_h178"
+session_year = "2019"
+status = "Referred to APPROPRIATIONS, March 20, 2019 [House]"
+title = "A Joint Resolution proposing an amendment to the Constitution of the Commonwealth of Pennsylvania, providing for general appropriation bill."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2019/hb904"
+
+[[actions]]
+action = "Referred to"
+body = "APPROPRIATIONS"
+chamber = "house"
+date = "2019-03-20"
+full_action = "Referred to APPROPRIATIONS, March 20, 2019 [House]"
+pn = "1025"
+seq = 1
+
+[[printers_numbers]]
+pn = "1025"
+seq = 1
+
+[[sponsors]]
+member_id = "thomas_h178"
+palegis_name = "THOMAS"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "grove"
+palegis_name = "GROVE"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "irvin"
+palegis_name = "IRVIN"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "pickett"
+palegis_name = "PICKETT"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "zimmerman"
+palegis_name = "ZIMMERMAN"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "sappey"
+palegis_name = "SAPPEY"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "mizgorski"
+palegis_name = "MIZGORSKI"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "gillen"
+palegis_name = "GILLEN"
+role = "co"
+seq = 7

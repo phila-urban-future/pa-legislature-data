@@ -1,0 +1,65 @@
+bill_id = "hb2948"
+chamber = "house"
+outcome = "died"
+palegis_id = "20190HB2948"
+prime_sponsor = "murt"
+session_year = "2019"
+status = "Referred to STATE GOVERNMENT, Oct. 19, 2020 [House]"
+title = "An Act amending the act of October 27, 1955 (P.L.744, No.222), known as the Pennsylvania Human Relations Act, further providing for the title of the act, for findings and declaration of policy, for right to freedom from discrimination in employment, housing and public accommodation, for definitions, for unlawful discriminatory practices and for prohibition of certain real estate practices; providing for protection of religious exercise; and further providing for powers and duties of commission, for educational program and for construction and exclusiveness of remedy."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2019/hb2948"
+
+[[actions]]
+action = "Referred to"
+body = "STATE GOVERNMENT"
+chamber = "house"
+date = "2020-10-19"
+full_action = "Referred to STATE GOVERNMENT, Oct. 19, 2020 [House]"
+pn = "4553"
+seq = 1
+
+[[printers_numbers]]
+pn = "4553"
+seq = 1
+
+[[sponsors]]
+member_id = "murt"
+palegis_name = "MURT"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "delissio"
+palegis_name = "DeLISSIO"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "thomas_h178"
+palegis_name = "THOMAS"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "hill_evans"
+palegis_name = "HILL-EVANS"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "readshaw"
+palegis_name = "READSHAW"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "williams_dan"
+palegis_name = "WILLIAMS"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "green"
+palegis_name = "GREEN"
+role = "co"
+seq = 6

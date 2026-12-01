@@ -1,0 +1,47 @@
+bill_id = "hb1675"
+chamber = "house"
+outcome = "died"
+palegis_id = "20170HB1675"
+prime_sponsor = "petri"
+session_year = "2017"
+status = "Referred to STATE GOVERNMENT, July 21, 2017 [House]"
+title = "An Act amending the act of August 5, 1941 (P.L.752, No.286), known as the Civil Service Act, in general provisions, further providing for definitions."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2017/hb1675"
+
+[[actions]]
+action = "Referred to"
+body = "STATE GOVERNMENT"
+chamber = "house"
+date = "2017-07-21"
+full_action = "Referred to STATE GOVERNMENT, July 21, 2017 [House]"
+pn = "2244"
+seq = 1
+
+[[printers_numbers]]
+pn = "2244"
+seq = 1
+
+[[sponsors]]
+member_id = "petri"
+palegis_name = "PETRI"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "phillips_hill_h93"
+palegis_name = "PHILLIPS-HILL"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "watson"
+palegis_name = "WATSON"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "wheeland"
+palegis_name = "WHEELAND"
+role = "co"
+seq = 3

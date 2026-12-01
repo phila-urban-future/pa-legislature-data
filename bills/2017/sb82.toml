@@ -1,0 +1,53 @@
+bill_id = "sb82"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20170SB0082"
+prime_sponsor = "greenleaf"
+session_year = "2017"
+status = "Referred to CONSUMER PROTECTION AND PROFESSIONAL LICENSURE, Jan. 13, 2017 [Senate]"
+title = "An Act amending Title 68 (Real and Personal Property) of the Pennsylvania Consolidated Statutes, in residential real property, repealing provisions relating to home inspections; providing for home inspections; establishing the Pennsylvania Board of Home Inspectors; providing for licensure of home inspectors and for disciplinary proceedings by the Pennsylvania Board of Home Inspectors; and making an appropriation."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2017/sb82"
+
+[[actions]]
+action = "Referred to"
+body = "CONSUMER PROTECTION AND PROFESSIONAL LICENSURE"
+chamber = "senate"
+date = "2017-01-13"
+full_action = "Referred to CONSUMER PROTECTION AND PROFESSIONAL LICENSURE, Jan. 13, 2017 [Senate]"
+pn = "0061"
+seq = 1
+
+[[printers_numbers]]
+pn = "0061"
+seq = 1
+
+[[sponsors]]
+member_id = "greenleaf"
+palegis_name = "GREENLEAF"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "brewster"
+palegis_name = "BREWSTER"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "schwank"
+palegis_name = "SCHWANK"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "rafferty"
+palegis_name = "RAFFERTY"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "sabatina_s5"
+palegis_name = "SABATINA"
+role = "co"
+seq = 4

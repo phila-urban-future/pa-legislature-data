@@ -1,0 +1,41 @@
+bill_id = "sb699"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20230SB0699"
+prime_sponsor = "coleman"
+session_year = "2023"
+status = "Referred to FINANCE, May 23, 2023 [Senate]"
+title = "An Act amending Title 71 (State Government) of the Pennsylvania Consolidated Statutes, in membership, credited service, classes of service, and eligibility for benefits, further providing for mandatory and optional membership in the system and participation in the plan."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2023/sb699"
+
+[[actions]]
+action = "Referred to"
+body = "FINANCE"
+chamber = "senate"
+date = "2023-05-23"
+full_action = "Referred to FINANCE, May 23, 2023 [Senate]"
+pn = "0781"
+seq = 1
+
+[[printers_numbers]]
+pn = "0781"
+seq = 1
+
+[[sponsors]]
+member_id = "coleman"
+palegis_name = "COLEMAN"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "phillips_hill"
+palegis_name = "PHILLIPS-HILL"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "stefano"
+palegis_name = "STEFANO"
+role = "co"
+seq = 2

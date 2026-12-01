@@ -1,0 +1,47 @@
+bill_id = "sb951"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20170SB0951"
+prime_sponsor = "folmer"
+session_year = "2017"
+status = "Referred to STATE GOVERNMENT, Nov. 29, 2017 [Senate]"
+title = "A Joint Resolution proposing an amendment to the Constitution of the Commonwealth of Pennsylvania, further providing for Commonwealth indebtedness."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2017/sb951"
+
+[[actions]]
+action = "Referred to"
+body = "STATE GOVERNMENT"
+chamber = "senate"
+date = "2017-11-29"
+full_action = "Referred to STATE GOVERNMENT, Nov. 29, 2017 [Senate]"
+pn = "1349"
+seq = 1
+
+[[printers_numbers]]
+pn = "1349"
+seq = 1
+
+[[sponsors]]
+member_id = "folmer"
+palegis_name = "FOLMER"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "white_s41"
+palegis_name = "WHITE"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "reschenthaler"
+palegis_name = "RESCHENTHALER"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "regan"
+palegis_name = "REGAN"
+role = "co"
+seq = 3

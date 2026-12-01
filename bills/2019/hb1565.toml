@@ -1,0 +1,47 @@
+bill_id = "hb1565"
+chamber = "house"
+outcome = "died"
+palegis_id = "20190HB1565"
+prime_sponsor = "deluca"
+session_year = "2019"
+status = "Referred to FINANCE, Sept. 25, 2019 [House]"
+title = "An Act amending the act of June 27, 2006 (1st Sp.Sess., P.L.1873, No.1), known as the Taxpayer Relief Act, in State funds formula, further providing for certification and calculation of minimum and maximum modifiers and for the Property Tax Relief Reserve Fund, providing for senior citizen tax relief and further providing for State property tax reduction allocation."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2019/hb1565"
+
+[[actions]]
+action = "Referred to"
+body = "FINANCE"
+chamber = "house"
+date = "2019-09-25"
+full_action = "Referred to FINANCE, Sept. 25, 2019 [House]"
+pn = "2587"
+seq = 1
+
+[[printers_numbers]]
+pn = "2587"
+seq = 1
+
+[[sponsors]]
+member_id = "deluca"
+palegis_name = "DeLUCA"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "davis"
+palegis_name = "T. DAVIS"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "zabel"
+palegis_name = "ZABEL"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "mcneill"
+palegis_name = "McNEILL"
+role = "co"
+seq = 3

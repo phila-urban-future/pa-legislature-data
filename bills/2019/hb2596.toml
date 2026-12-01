@@ -1,0 +1,65 @@
+bill_id = "hb2596"
+chamber = "house"
+outcome = "died"
+palegis_id = "20190HB2596"
+prime_sponsor = "ortitay"
+session_year = "2019"
+status = "Referred to EDUCATION, June 15, 2020 [House]"
+title = "An Act amending the act of March 10, 1949 (P.L.30, No.14), known as the Public School Code of 1949, providing for supplemental online course initiative; and establishing the Online Course Clearinghouse Restricted Account."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2019/hb2596"
+
+[[actions]]
+action = "Referred to"
+body = "EDUCATION"
+chamber = "house"
+date = "2020-06-15"
+full_action = "Referred to EDUCATION, June 15, 2020 [House]"
+pn = "3930"
+seq = 1
+
+[[printers_numbers]]
+pn = "3930"
+seq = 1
+
+[[sponsors]]
+member_id = "ortitay"
+palegis_name = "ORTITAY"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "rozzi"
+palegis_name = "ROZZI"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "sonney"
+palegis_name = "SONNEY"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "bernstine_h10"
+palegis_name = "BERNSTINE"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "brown_h189"
+palegis_name = "BROWN"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "culver_schlegel"
+palegis_name = "SCHLEGEL CULVER"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "grove"
+palegis_name = "GROVE"
+role = "co"
+seq = 6

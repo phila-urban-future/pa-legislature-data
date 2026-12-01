@@ -1,0 +1,129 @@
+bill_id = "sb272"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20210SB0272"
+prime_sponsor = "mastriano"
+session_year = "2021"
+status = "Referred to GAME AND FISHERIES, Jan. 21, 2022 [House]"
+title = "An Act amending Title 30 (Fish) of the Pennsylvania Consolidated Statutes, in fishing licenses, further providing for disabled veterans and former prisoners of war."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2021/sb272"
+
+[[actions]]
+action = "Referred to"
+body = "GAME AND FISHERIES"
+chamber = "senate"
+date = "2021-02-24"
+full_action = "Referred to GAME AND FISHERIES, Feb. 24, 2021 [Senate]"
+pn = "0254"
+seq = 1
+
+[[actions]]
+action = "Reported as committed"
+body = "GAME AND FISHERIES"
+chamber = "senate"
+date = "2021-06-16"
+full_action = "Reported as committed, June 16, 2021 [Senate]"
+pn = "0254"
+seq = 2
+
+[[actions]]
+action = "First consideration"
+chamber = "senate"
+date = "2021-06-16"
+full_action = "First consideration, June 16, 2021 [Senate]"
+pn = "0254"
+seq = 3
+
+[[actions]]
+action = "Second consideration"
+chamber = "senate"
+date = "2021-06-23"
+full_action = "Second consideration, June 23, 2021 [Senate]"
+pn = "0254"
+seq = 4
+
+[[actions]]
+action = "Re-referred to"
+body = "APPROPRIATIONS"
+chamber = "senate"
+date = "2021-06-23"
+full_action = "Re-referred to APPROPRIATIONS, June 23, 2021 [Senate]"
+pn = "0254"
+seq = 5
+
+[[actions]]
+action = "Re-reported as committed"
+body = "APPROPRIATIONS"
+chamber = "senate"
+date = "2022-01-18"
+full_action = "Re-reported as committed, Jan. 18, 2022 [Senate]"
+pn = "0254"
+seq = 6
+
+[[actions]]
+action = "Third consideration and final passage"
+chamber = "senate"
+date = "2022-01-19"
+full_action = "Third consideration and final passage, Jan. 19, 2022 (49-0) [Senate]"
+pn = "0254"
+seq = 7
+tally = "49-0"
+
+[[actions]]
+action = "(Remarks see Senate Journal Page"
+chamber = "senate"
+date = "2022-01-19"
+full_action = "(Remarks see Senate Journal Page 33), Jan. 19, 2022 [Senate]"
+pn = "0254"
+seq = 8
+
+[[actions]]
+action = "In the House"
+chamber = "house"
+full_action = "In the House [House]"
+pn = "0254"
+seq = 9
+
+[[actions]]
+action = "Referred to"
+body = "GAME AND FISHERIES"
+chamber = "house"
+date = "2022-01-21"
+full_action = "Referred to GAME AND FISHERIES, Jan. 21, 2022 [House]"
+pn = "0254"
+seq = 10
+
+[[printers_numbers]]
+pn = "0254"
+seq = 1
+
+[[sponsors]]
+member_id = "mastriano"
+palegis_name = "MASTRIANO"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "langerholc"
+palegis_name = "LANGERHOLC"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "mensch"
+palegis_name = "MENSCH"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "phillips_hill"
+palegis_name = "PHILLIPS-HILL"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "stefano"
+palegis_name = "STEFANO"
+role = "co"
+seq = 4

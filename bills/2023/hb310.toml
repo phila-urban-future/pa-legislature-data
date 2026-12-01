@@ -1,0 +1,59 @@
+bill_id = "hb310"
+chamber = "house"
+outcome = "died"
+palegis_id = "20230HB0310"
+prime_sponsor = "mackenzie"
+session_year = "2023"
+status = "Referred to CHILDREN AND YOUTH, March 10, 2023 [House]"
+title = "An Act amending Title 23 (Domestic Relations) of the Pennsylvania Consolidated Statutes, in child protective services, further providing for definitions."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2023/hb310"
+
+[[actions]]
+action = "Referred to"
+body = "CHILDREN AND YOUTH"
+chamber = "house"
+date = "2023-03-10"
+full_action = "Referred to CHILDREN AND YOUTH, March 10, 2023 [House]"
+pn = "0265"
+seq = 1
+
+[[printers_numbers]]
+pn = "0265"
+seq = 1
+
+[[sponsors]]
+member_id = "mackenzie"
+palegis_name = "M. MACKENZIE"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "mackenzie_h187"
+palegis_name = "R. MACKENZIE"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "staats"
+palegis_name = "STAATS"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "james"
+palegis_name = "JAMES"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "culver_schlegel"
+palegis_name = "SCHLEGEL CULVER"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "twardzik"
+palegis_name = "TWARDZIK"
+role = "co"
+seq = 5

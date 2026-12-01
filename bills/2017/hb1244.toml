@@ -1,0 +1,125 @@
+bill_id = "hb1244"
+chamber = "house"
+outcome = "died"
+palegis_id = "20170HB1244"
+prime_sponsor = "carroll_h118"
+session_year = "2017"
+status = "Referred to TRANSPORTATION, June 8, 2017 [Senate]"
+title = "An Act designating a bridge on that portion of U.S. Route 11 over the Susquehanna River between the City of Pittston and West Pittston Borough, Luzerne County, as the Specialist Dale J. Kridlo Memorial Bridge."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2017/hb1244"
+
+[[actions]]
+action = "Referred to"
+body = "TRANSPORTATION"
+chamber = "house"
+date = "2017-04-19"
+full_action = "Referred to TRANSPORTATION, April 19, 2017 [House]"
+pn = "1488"
+seq = 1
+
+[[actions]]
+action = "Reported as committed"
+body = "TRANSPORTATION"
+chamber = "house"
+date = "2017-05-08"
+full_action = "Reported as committed, May 8, 2017 [House]"
+pn = "1488"
+seq = 2
+
+[[actions]]
+action = "First consideration"
+chamber = "house"
+date = "2017-05-08"
+full_action = "First consideration, May 8, 2017 [House]"
+pn = "1488"
+seq = 3
+
+[[actions]]
+action = "Laid on the table"
+chamber = "house"
+date = "2017-05-08"
+full_action = "Laid on the table, May 8, 2017 [House]"
+pn = "1488"
+seq = 4
+
+[[actions]]
+action = "Removed from table"
+chamber = "house"
+date = "2017-05-23"
+full_action = "Removed from table, May 23, 2017 [House]"
+pn = "1488"
+seq = 5
+
+[[actions]]
+action = "Second consideration"
+chamber = "house"
+date = "2017-05-24"
+full_action = "Second consideration, May 24, 2017 [House]"
+pn = "1488"
+seq = 6
+
+[[actions]]
+action = "Re-committed to"
+body = "APPROPRIATIONS"
+chamber = "house"
+date = "2017-05-24"
+full_action = "Re-committed to APPROPRIATIONS, May 24, 2017 [House]"
+pn = "1488"
+seq = 7
+
+[[actions]]
+action = "Re-reported as committed"
+body = "APPROPRIATIONS"
+chamber = "house"
+date = "2017-06-05"
+full_action = "Re-reported as committed, June 5, 2017 [House]"
+pn = "1488"
+seq = 8
+
+[[actions]]
+action = "Third consideration and final passage"
+chamber = "house"
+date = "2017-06-05"
+full_action = "Third consideration and final passage, June 5, 2017 (195-0) [House]"
+pn = "1488"
+seq = 9
+tally = "195-0"
+
+[[actions]]
+action = "In the Senate"
+chamber = "senate"
+full_action = "In the Senate [Senate]"
+pn = "1488"
+seq = 10
+
+[[actions]]
+action = "Referred to"
+body = "TRANSPORTATION"
+chamber = "senate"
+date = "2017-06-08"
+full_action = "Referred to TRANSPORTATION, June 8, 2017 [Senate]"
+pn = "1488"
+seq = 11
+
+[[printers_numbers]]
+pn = "1488"
+seq = 1
+
+[[sponsors]]
+member_id = "carroll_h118"
+palegis_name = "CARROLL"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "kaufer"
+palegis_name = "KAUFER"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "davis"
+palegis_name = "DAVIS"
+role = "co"
+seq = 2

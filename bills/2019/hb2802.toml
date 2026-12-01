@@ -1,0 +1,71 @@
+bill_id = "hb2802"
+chamber = "house"
+outcome = "died"
+palegis_id = "20190HB2802"
+prime_sponsor = "mccarter"
+session_year = "2019"
+status = "Referred to TRANSPORTATION, Aug. 18, 2020 [House]"
+title = "An Act amending Title 75 (Vehicles) of the Pennsylvania Consolidated Statutes, in registration of vehicles, providing for a pollinator conservation registration plate; and, in fees, further providing for payments to special funds and establishing the Pollinator Habitat Program Fund."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2019/hb2802"
+
+[[actions]]
+action = "Referred to"
+body = "TRANSPORTATION"
+chamber = "house"
+date = "2020-08-18"
+full_action = "Referred to TRANSPORTATION, Aug. 18, 2020 [House]"
+pn = "4265"
+seq = 1
+
+[[printers_numbers]]
+pn = "4265"
+seq = 1
+
+[[sponsors]]
+member_id = "mccarter"
+palegis_name = "McCARTER"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "hohenstein"
+palegis_name = "HOHENSTEIN"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "murt"
+palegis_name = "MURT"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "malagari"
+palegis_name = "MALAGARI"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "williams_dan"
+palegis_name = "WILLIAMS"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "hill_evans"
+palegis_name = "HILL-EVANS"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "sanchez"
+palegis_name = "SANCHEZ"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "howard"
+palegis_name = "HOWARD"
+role = "co"
+seq = 7

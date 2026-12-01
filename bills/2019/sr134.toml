@@ -1,0 +1,42 @@
+bill_id = "sr134"
+chamber = "senate"
+outcome = "passed"
+palegis_id = "20190SR0134"
+prime_sponsor = "scavello"
+session_year = "2019"
+status = "(Remarks see Senate Journal Page 413), May 8, 2019 [Senate]"
+title = 'A Resolution designating May 11, 2019, as "National Association of Letter Carriers Stamp Out Hunger Food Drive Day" in Pennsylvania and commending the National Association of Letter Carriers for its humanitarian efforts to eliminate hunger.'
+type = "Senate Resolution"
+url = "https://www.palegis.us/legislation/bills/2019/sr134"
+
+[[actions]]
+action = "Introduced and adopted"
+chamber = "senate"
+date = "2019-05-08"
+full_action = "Introduced and adopted, May 8, 2019 [Senate]"
+pn = "0755"
+seq = 1
+
+[[actions]]
+action = "(Remarks see Senate Journal Page"
+chamber = "senate"
+date = "2019-05-08"
+full_action = "(Remarks see Senate Journal Page 413), May 8, 2019 [Senate]"
+pn = "0755"
+seq = 2
+
+[[printers_numbers]]
+pn = "0755"
+seq = 1
+
+[[sponsors]]
+member_id = "scavello"
+palegis_name = "SCAVELLO"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "boscola"
+palegis_name = "BOSCOLA"
+role = "co"
+seq = 1

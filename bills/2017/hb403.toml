@@ -1,0 +1,83 @@
+bill_id = "hb403"
+chamber = "house"
+outcome = "died"
+palegis_id = "20170HB0403"
+prime_sponsor = "grove"
+session_year = "2017"
+status = "Re-referred to FINANCE, June 28, 2017 [House]"
+title = "An Act amending Title 53 (Municipalities Generally) of the Pennsylvania Consolidated Statutes, in other subjects of taxation, repealing provisions regarding local option cigarette tax in school districts of the first class."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2017/hb403"
+
+[[actions]]
+action = "Referred to"
+body = "LOCAL GOVERNMENT"
+chamber = "house"
+date = "2017-02-08"
+full_action = "Referred to LOCAL GOVERNMENT, Feb. 8, 2017 [House]"
+pn = "0415"
+seq = 1
+
+[[actions]]
+action = "Reported with request to re-refer to"
+body = "FINANCE"
+chamber = "house"
+date = "2017-06-28"
+full_action = "Reported with request to re-refer to FINANCE, June 28, 2017 [House]"
+pn = "0415"
+seq = 2
+
+[[actions]]
+action = "Re-referred to"
+body = "FINANCE"
+chamber = "house"
+date = "2017-06-28"
+full_action = "Re-referred to FINANCE, June 28, 2017 [House]"
+pn = "0415"
+seq = 3
+
+[[printers_numbers]]
+pn = "0415"
+seq = 1
+
+[[sponsors]]
+member_id = "grove"
+palegis_name = "GROVE"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "kauffman"
+palegis_name = "KAUFFMAN"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "rapp"
+palegis_name = "RAPP"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "o_neill"
+palegis_name = "B. O'NEILL"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "sankey"
+palegis_name = "SANKEY"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "barrar"
+palegis_name = "BARRAR"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "helm"
+palegis_name = "HELM"
+role = "co"
+seq = 6

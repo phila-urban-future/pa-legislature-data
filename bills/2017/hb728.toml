@@ -1,0 +1,59 @@
+bill_id = "hb728"
+chamber = "house"
+outcome = "died"
+palegis_id = "20170HB0728"
+prime_sponsor = "goodman"
+session_year = "2017"
+status = "Referred to GAME AND FISHERIES, March 7, 2017 [House]"
+title = "An Act amending Title 34 (Game) of the Pennsylvania Consolidated Statutes, in hunting and furtaking licenses, providing for antlerless deer licenses."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2017/hb728"
+
+[[actions]]
+action = "Referred to"
+body = "GAME AND FISHERIES"
+chamber = "house"
+date = "2017-03-07"
+full_action = "Referred to GAME AND FISHERIES, March 7, 2017 [House]"
+pn = "0794"
+seq = 1
+
+[[printers_numbers]]
+pn = "0794"
+seq = 1
+
+[[sponsors]]
+member_id = "goodman"
+palegis_name = "GOODMAN"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "costa_h21"
+palegis_name = "D. COSTA"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "gillen"
+palegis_name = "GILLEN"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "godshall"
+palegis_name = "GODSHALL"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "knowles"
+palegis_name = "KNOWLES"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "mcneill"
+palegis_name = "McNEILL"
+role = "co"
+seq = 5

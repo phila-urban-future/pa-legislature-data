@@ -1,0 +1,53 @@
+bill_id = "sb790"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20150SB0790"
+prime_sponsor = "eichelberger"
+session_year = "2015"
+status = "Referred to LOCAL GOVERNMENT, May 15, 2015 [Senate]"
+title = 'An Act amending the act of May 27, 1953 (P.L.249, No.35), entitled "An act providing that the town councils of incorporated towns shall have the right to declare vacant the seats of councilmen or presidents of town councils for failure to qualify and for failure to attend meetings or vote upon questions before the council," further providing for removal of town officers and for vacancies.'
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2015/sb790"
+
+[[actions]]
+action = "Referred to"
+body = "LOCAL GOVERNMENT"
+chamber = "senate"
+date = "2015-05-15"
+full_action = "Referred to LOCAL GOVERNMENT, May 15, 2015 [Senate]"
+pn = "0950"
+seq = 1
+
+[[printers_numbers]]
+pn = "0950"
+seq = 1
+
+[[sponsors]]
+member_id = "eichelberger"
+palegis_name = "EICHELBERGER"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "hutchinson"
+palegis_name = "HUTCHINSON"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "mcgarrigle"
+palegis_name = "McGARRIGLE"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "wozniak"
+palegis_name = "WOZNIAK"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "blake"
+palegis_name = "BLAKE"
+role = "co"
+seq = 4

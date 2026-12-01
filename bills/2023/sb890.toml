@@ -1,0 +1,41 @@
+bill_id = "sb890"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20230SB0890"
+prime_sponsor = "dush"
+session_year = "2023"
+status = "Referred to JUDICIARY, Aug. 16, 2023 [Senate]"
+title = "An Act amending Title 18 (Crimes and Offenses) of the Pennsylvania Consolidated Statutes, in human trafficking, further providing for victim protection during prosecution."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2023/sb890"
+
+[[actions]]
+action = "Referred to"
+body = "JUDICIARY"
+chamber = "senate"
+date = "2023-08-16"
+full_action = "Referred to JUDICIARY, Aug. 16, 2023 [Senate]"
+pn = "1047"
+seq = 1
+
+[[printers_numbers]]
+pn = "1047"
+seq = 1
+
+[[sponsors]]
+member_id = "dush"
+palegis_name = "DUSH"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "phillips_hill"
+palegis_name = "PHILLIPS-HILL"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "laughlin"
+palegis_name = "LAUGHLIN"
+role = "co"
+seq = 2

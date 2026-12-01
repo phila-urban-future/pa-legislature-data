@@ -1,0 +1,29 @@
+bill_id = "sb1221"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20230SB1221"
+prime_sponsor = "stefano"
+session_year = "2023"
+status = "Referred to TRANSPORTATION, May 31, 2024 [Senate]"
+title = "An Act designating a bridge, identified as Bridge Key 31529, carrying State Route 1007 over the Stonycreek River in Stonycreek Township, Somerset County, as the Corporal Carl Lynn Walker Memorial Bridge."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2023/sb1221"
+
+[[actions]]
+action = "Referred to"
+body = "TRANSPORTATION"
+chamber = "senate"
+date = "2024-05-31"
+full_action = "Referred to TRANSPORTATION, May 31, 2024 [Senate]"
+pn = "1659"
+seq = 1
+
+[[printers_numbers]]
+pn = "1659"
+seq = 1
+
+[[sponsors]]
+member_id = "stefano"
+palegis_name = "STEFANO"
+role = "prime"
+seq = 0

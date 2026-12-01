@@ -1,0 +1,17 @@
+actions = []
+bill_id = "hr890"
+chamber = "house"
+outcome = "died"
+palegis_id = "20170HR0890"
+prime_sponsor = "cruz"
+printers_numbers = []
+session_year = "2017"
+title = "A Resolution urging the Congress of the United States to recognize and act upon the results of the June 11, 2017, Puerto Rican plebiscite."
+type = "House Resolution"
+url = "https://www.palegis.us/legislation/bills/2017/hr890"
+
+[[sponsors]]
+member_id = "cruz"
+palegis_name = "CRUZ"
+role = "prime"
+seq = 0

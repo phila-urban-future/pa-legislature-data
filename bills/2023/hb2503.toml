@@ -1,0 +1,47 @@
+bill_id = "hb2503"
+chamber = "house"
+outcome = "died"
+palegis_id = "20230HB2503"
+prime_sponsor = "flood"
+session_year = "2023"
+status = "Referred to JUDICIARY, July 23, 2024 [House]"
+title = "An Act amending Title 18 (Crimes and Offenses) of the Pennsylvania Consolidated Statutes, in other offenses, further providing for the offense of invasion of privacy."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2023/hb2503"
+
+[[actions]]
+action = "Referred to"
+body = "JUDICIARY"
+chamber = "house"
+date = "2024-07-23"
+full_action = "Referred to JUDICIARY, July 23, 2024 [House]"
+pn = "3521"
+seq = 1
+
+[[printers_numbers]]
+pn = "3521"
+seq = 1
+
+[[sponsors]]
+member_id = "flood"
+palegis_name = "FLOOD"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "mackenzie"
+palegis_name = "M. MACKENZIE"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "heffley"
+palegis_name = "HEFFLEY"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "daley"
+palegis_name = "DALEY"
+role = "co"
+seq = 3

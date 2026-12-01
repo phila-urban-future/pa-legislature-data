@@ -1,0 +1,93 @@
+bill_id = "sb1338"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20230SB1338"
+prime_sponsor = "langerholc"
+session_year = "2023"
+status = "Re-referred to APPROPRIATIONS, Oct. 21, 2024 [Senate]"
+title = "An Act amending Title 74 (Transportation) of the Pennsylvania Consolidated Statutes, in aviation, authorizing the Department of Transportation to enter into interstate agreements for research and deployment relating to unmanned aircraft systems."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2023/sb1338"
+
+[[actions]]
+action = "Referred to"
+body = "TRANSPORTATION"
+chamber = "senate"
+date = "2024-10-07"
+full_action = "Referred to TRANSPORTATION, Oct. 7, 2024 [Senate]"
+pn = "1936"
+seq = 1
+
+[[actions]]
+action = "Reported as committed"
+body = "TRANSPORTATION"
+chamber = "senate"
+date = "2024-10-09"
+full_action = "Reported as committed, Oct. 9, 2024 [Senate]"
+pn = "1936"
+seq = 2
+
+[[actions]]
+action = "First consideration"
+chamber = "senate"
+date = "2024-10-09"
+full_action = "First consideration, Oct. 9, 2024 [Senate]"
+pn = "1936"
+seq = 3
+
+[[actions]]
+action = "Second consideration"
+chamber = "senate"
+date = "2024-10-21"
+full_action = "Second consideration, Oct. 21, 2024 [Senate]"
+pn = "1936"
+seq = 4
+
+[[actions]]
+action = "Re-referred to"
+body = "APPROPRIATIONS"
+chamber = "senate"
+date = "2024-10-21"
+full_action = "Re-referred to APPROPRIATIONS, Oct. 21, 2024 [Senate]"
+pn = "1936"
+seq = 5
+
+[[printers_numbers]]
+pn = "1936"
+seq = 1
+
+[[sponsors]]
+member_id = "langerholc"
+palegis_name = "LANGERHOLC"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "pennycuick"
+palegis_name = "PENNYCUICK"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "vogel"
+palegis_name = "VOGEL"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "stefano"
+palegis_name = "STEFANO"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "mastriano"
+palegis_name = "MASTRIANO"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "ward_judy"
+palegis_name = "J. WARD"
+role = "co"
+seq = 5

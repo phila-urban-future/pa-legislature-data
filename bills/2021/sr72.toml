@@ -1,0 +1,37 @@
+bill_id = "sr72"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20210SR0072"
+prime_sponsor = "tomlinson_s6"
+session_year = "2021"
+status = "(Remarks see Senate Journal Page 421), April 19, 2021 [Senate]"
+title = 'A Resolution designating the month of April 2021 as "Pennsylvania 8-1-1 Safe Digging Month."'
+type = "Senate Resolution"
+url = "https://www.palegis.us/legislation/bills/2021/sr72"
+
+[[actions]]
+action = "Referred to"
+body = "RULES AND EXECUTIVE NOMINATIONS"
+chamber = "senate"
+date = "2021-04-13"
+full_action = "Referred to RULES AND EXECUTIVE NOMINATIONS, April 13, 2021 [Senate]"
+pn = "0582"
+seq = 1
+
+[[actions]]
+action = "(Remarks see Senate Journal Page"
+chamber = "senate"
+date = "2021-04-19"
+full_action = "(Remarks see Senate Journal Page 421), April 19, 2021 [Senate]"
+pn = "0582"
+seq = 2
+
+[[printers_numbers]]
+pn = "0582"
+seq = 1
+
+[[sponsors]]
+member_id = "tomlinson_s6"
+palegis_name = "TOMLINSON"
+role = "prime"
+seq = 0

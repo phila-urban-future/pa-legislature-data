@@ -1,0 +1,41 @@
+bill_id = "hb2634"
+chamber = "house"
+outcome = "died"
+palegis_id = "20230HB2634"
+prime_sponsor = "burns"
+session_year = "2023"
+status = "Referred to HUMAN SERVICES, Oct. 21, 2024 [House]"
+title = "An Act amending the act of June 13, 1967 (P.L.31, No.21), known as the Human Services Code, in public assistance, further providing for workfare program."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2023/hb2634"
+
+[[actions]]
+action = "Referred to"
+body = "HUMAN SERVICES"
+chamber = "house"
+date = "2024-10-21"
+full_action = "Referred to HUMAN SERVICES, Oct. 21, 2024 [House]"
+pn = "3771"
+seq = 1
+
+[[printers_numbers]]
+pn = "3771"
+seq = 1
+
+[[sponsors]]
+member_id = "burns"
+palegis_name = "BURNS"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "cepeda_freytiz"
+palegis_name = "CEPEDA-FREYTIZ"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "daley"
+palegis_name = "DALEY"
+role = "co"
+seq = 2

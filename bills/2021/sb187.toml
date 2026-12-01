@@ -1,0 +1,47 @@
+bill_id = "sb187"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20210SB0187"
+prime_sponsor = "tartaglione"
+session_year = "2021"
+status = "Referred to TRANSPORTATION, Feb. 10, 2021 [Senate]"
+title = "An Act providing for reimbursement of Pennsylvania Turnpike tolls for certain companies; establishing the Pennsylvania Turnpike-to- Port Freight Reimbursement Fund; and providing for duties of the Department of Transportation."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2021/sb187"
+
+[[actions]]
+action = "Referred to"
+body = "TRANSPORTATION"
+chamber = "senate"
+date = "2021-02-10"
+full_action = "Referred to TRANSPORTATION, Feb. 10, 2021 [Senate]"
+pn = "0155"
+seq = 1
+
+[[printers_numbers]]
+pn = "0155"
+seq = 1
+
+[[sponsors]]
+member_id = "tartaglione"
+palegis_name = "TARTAGLIONE"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "kearney"
+palegis_name = "KEARNEY"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "brewster"
+palegis_name = "BREWSTER"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "kane"
+palegis_name = "KANE"
+role = "co"
+seq = 3

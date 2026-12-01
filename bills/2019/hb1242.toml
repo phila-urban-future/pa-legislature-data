@@ -1,0 +1,71 @@
+bill_id = "hb1242"
+chamber = "house"
+outcome = "died"
+palegis_id = "20190HB1242"
+prime_sponsor = "schweyer_h22"
+session_year = "2019"
+status = "Referred to FINANCE, April 16, 2019 [House]"
+title = "An Act amending the act of March 4, 1971 (P.L.6, No.2), known as the Tax Reform Code of 1971, in neighborhood assistance tax credit, further providing for definitions."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2019/hb1242"
+
+[[actions]]
+action = "Referred to"
+body = "FINANCE"
+chamber = "house"
+date = "2019-04-16"
+full_action = "Referred to FINANCE, April 16, 2019 [House]"
+pn = "1446"
+seq = 1
+
+[[printers_numbers]]
+pn = "1446"
+seq = 1
+
+[[sponsors]]
+member_id = "schweyer_h22"
+palegis_name = "SCHWEYER"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "schlossberg"
+palegis_name = "SCHLOSSBERG"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "sturla"
+palegis_name = "STURLA"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "davis"
+palegis_name = "T. DAVIS"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "hill_evans"
+palegis_name = "HILL-EVANS"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "freeman"
+palegis_name = "FREEMAN"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "murt"
+palegis_name = "MURT"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "kinsey"
+palegis_name = "KINSEY"
+role = "co"
+seq = 7

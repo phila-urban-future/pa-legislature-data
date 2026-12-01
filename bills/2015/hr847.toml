@@ -1,0 +1,45 @@
+bill_id = "hr847"
+chamber = "house"
+outcome = "passed"
+palegis_id = "20150HR0847"
+prime_sponsor = "murt"
+session_year = "2015"
+status = "(Remarks see House Journal Page 683-684), May 3, 2016 [House]"
+title = """A Resolution designating the week of May 2 through 8, 2016, as "Children's Mental Health Awareness Week" in Pennsylvania."""
+type = "House Resolution"
+url = "https://www.palegis.us/legislation/bills/2015/hr847"
+
+[[actions]]
+action = "INTRODUCED AS NONCONTROVERSIAL RESOLUTION UNDER RULE 35"
+chamber = "house"
+date = "2016-05-02"
+full_action = "INTRODUCED AS NONCONTROVERSIAL RESOLUTION UNDER RULE 35, May 2, 2016 [House]"
+pn = "3259"
+seq = 1
+
+[[actions]]
+action = "Adopted"
+chamber = "house"
+date = "2016-05-03"
+full_action = "Adopted, May 3, 2016 (200-0) [House]"
+pn = "3259"
+seq = 2
+tally = "200-0"
+
+[[actions]]
+action = "(Remarks see House Journal Page"
+chamber = "house"
+date = "2016-05-03"
+full_action = "(Remarks see House Journal Page 683-684), May 3, 2016 [House]"
+pn = "3259"
+seq = 3
+
+[[printers_numbers]]
+pn = "3259"
+seq = 1
+
+[[sponsors]]
+member_id = "murt"
+palegis_name = "MURT"
+role = "prime"
+seq = 0

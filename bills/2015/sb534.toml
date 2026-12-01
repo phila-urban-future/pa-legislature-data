@@ -1,0 +1,47 @@
+bill_id = "sb534"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20150SB0534"
+prime_sponsor = "eichelberger"
+session_year = "2015"
+status = "Referred to LOCAL GOVERNMENT, Feb. 20, 2015 [Senate]"
+title = "An Act amending Title 53 (Municipalities Generally) of the Pennsylvania Consolidated Statutes, in municipal authorities, further providing for purposes and powers."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2015/sb534"
+
+[[actions]]
+action = "Referred to"
+body = "LOCAL GOVERNMENT"
+chamber = "senate"
+date = "2015-02-20"
+full_action = "Referred to LOCAL GOVERNMENT, Feb. 20, 2015 [Senate]"
+pn = "0491"
+seq = 1
+
+[[printers_numbers]]
+pn = "0491"
+seq = 1
+
+[[sponsors]]
+member_id = "eichelberger"
+palegis_name = "EICHELBERGER"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "alloway"
+palegis_name = "ALLOWAY"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "wozniak"
+palegis_name = "WOZNIAK"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "rafferty"
+palegis_name = "RAFFERTY"
+role = "co"
+seq = 3

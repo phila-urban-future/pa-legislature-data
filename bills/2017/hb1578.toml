@@ -1,0 +1,41 @@
+bill_id = "hb1578"
+chamber = "house"
+outcome = "died"
+palegis_id = "20170HB1578"
+prime_sponsor = "ryan"
+session_year = "2017"
+status = "Referred to GAMING OVERSIGHT, June 16, 2017 [House]"
+title = "An Act amending Title 4 (Amusements) of the Pennsylvania Consolidated Statutes, in table games, further providing for local share assessment; and, in revenues, further providing for establishment of State Gaming Fund and net slot machine revenue distribution."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2017/hb1578"
+
+[[actions]]
+action = "Referred to"
+body = "GAMING OVERSIGHT"
+chamber = "house"
+date = "2017-06-16"
+full_action = "Referred to GAMING OVERSIGHT, June 16, 2017 [House]"
+pn = "2056"
+seq = 1
+
+[[printers_numbers]]
+pn = "2056"
+seq = 1
+
+[[sponsors]]
+member_id = "ryan"
+palegis_name = "RYAN"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "diamond"
+palegis_name = "DIAMOND"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "solomon"
+palegis_name = "SOLOMON"
+role = "co"
+seq = 2

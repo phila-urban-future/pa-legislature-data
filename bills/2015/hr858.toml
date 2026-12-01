@@ -1,0 +1,63 @@
+bill_id = "hr858"
+chamber = "house"
+outcome = "passed"
+palegis_id = "20150HR0858"
+prime_sponsor = "marsico"
+session_year = "2015"
+status = "(Remarks see House Journal Page 656), May 2, 2016 [House]"
+title = "A Resolution honoring the memory of Alexis R. Hendrickes, who passed away at the age of 16 on March 28, 2016."
+type = "House Resolution"
+url = "https://www.palegis.us/legislation/bills/2015/hr858"
+
+[[actions]]
+action = "INTRODUCED AS NONCONTROVERSIAL RESOLUTION UNDER RULE 35"
+chamber = "house"
+date = "2016-05-02"
+full_action = "INTRODUCED AS NONCONTROVERSIAL RESOLUTION UNDER RULE 35, May 2, 2016 [House]"
+pn = "3255"
+seq = 1
+
+[[actions]]
+action = "Adopted"
+chamber = "house"
+date = "2016-05-02"
+full_action = "Adopted, May 2, 2016 (199-0) [House]"
+pn = "3255"
+seq = 2
+tally = "199-0"
+
+[[actions]]
+action = "(Remarks see House Journal Page"
+chamber = "house"
+date = "2016-05-02"
+full_action = "(Remarks see House Journal Page 656), May 2, 2016 [House]"
+pn = "3255"
+seq = 3
+
+[[printers_numbers]]
+pn = "3255"
+seq = 1
+
+[[sponsors]]
+member_id = "marsico"
+palegis_name = "MARSICO"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "evans"
+palegis_name = "EVANS"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "wheatley"
+palegis_name = "WHEATLEY"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "briggs"
+palegis_name = "BRIGGS"
+role = "co"
+seq = 3

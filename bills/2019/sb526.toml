@@ -1,0 +1,47 @@
+bill_id = "sb526"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20190SB0526"
+prime_sponsor = "fontana"
+session_year = "2019"
+status = "Referred to TRANSPORTATION, April 5, 2019 [Senate]"
+title = "An Act amending Title 75 (Vehicles) of the Pennsylvania Consolidated Statutes, in powers of department and local authorities, further providing for specific powers of department and local authorities; and, in enforcement, further providing for prosecutions under local ordinances superseded by title and for admissibility of department of records."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2019/sb526"
+
+[[actions]]
+action = "Referred to"
+body = "TRANSPORTATION"
+chamber = "senate"
+date = "2019-04-05"
+full_action = "Referred to TRANSPORTATION, April 5, 2019 [Senate]"
+pn = "0562"
+seq = 1
+
+[[printers_numbers]]
+pn = "0562"
+seq = 1
+
+[[sponsors]]
+member_id = "fontana"
+palegis_name = "FONTANA"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "costa"
+palegis_name = "COSTA"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "williams_lindsey"
+palegis_name = "L. WILLIAMS"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "brewster"
+palegis_name = "BREWSTER"
+role = "co"
+seq = 3

@@ -1,0 +1,53 @@
+bill_id = "sb665"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20230SB0665"
+prime_sponsor = "ward_judy"
+session_year = "2023"
+status = "Referred to TRANSPORTATION, May 3, 2023 [Senate]"
+title = "An Act amending Title 75 (Vehicles) of the Pennsylvania Consolidated Statutes, in licensing of drivers, further providing for examination of applicant for driver's license; and, in motorcycles, further providing for motorcycle safety education program."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2023/sb665"
+
+[[actions]]
+action = "Referred to"
+body = "TRANSPORTATION"
+chamber = "senate"
+date = "2023-05-03"
+full_action = "Referred to TRANSPORTATION, May 3, 2023 [Senate]"
+pn = "0700"
+seq = 1
+
+[[printers_numbers]]
+pn = "0700"
+seq = 1
+
+[[sponsors]]
+member_id = "ward_judy"
+palegis_name = "J. WARD"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "phillips_hill"
+palegis_name = "PHILLIPS-HILL"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "schwank"
+palegis_name = "SCHWANK"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "dush"
+palegis_name = "DUSH"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "baker"
+palegis_name = "BAKER"
+role = "co"
+seq = 4

@@ -1,0 +1,55 @@
+bill_id = "sb807"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20230SB0807"
+prime_sponsor = "muth"
+session_year = "2023"
+status = "(Remarks see Senate Journal Page 1060), Nov. 15, 2023 [Senate]"
+title = "An Act amending Title 35 (Health and Safety) of the Pennsylvania Consolidated Statutes, in 911 emergency communication services, further providing for uniform 911 surcharge and for termination."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2023/sb807"
+
+[[actions]]
+action = "Referred to"
+body = "VETERANS AFFAIRS AND EMERGENCY PREPAREDNESS"
+chamber = "senate"
+date = "2023-06-23"
+full_action = "Referred to VETERANS AFFAIRS AND EMERGENCY PREPAREDNESS, June 23, 2023 [Senate]"
+pn = "0947"
+seq = 1
+
+[[actions]]
+action = "(Remarks see Senate Journal Page"
+chamber = "senate"
+date = "2023-11-15"
+full_action = "(Remarks see Senate Journal Page 1060), Nov. 15, 2023 [Senate]"
+pn = "0947"
+seq = 2
+
+[[printers_numbers]]
+pn = "0947"
+seq = 1
+
+[[sponsors]]
+member_id = "muth"
+palegis_name = "MUTH"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "kane"
+palegis_name = "KANE"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "cappelletti"
+palegis_name = "CAPPELLETTI"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "brewster"
+palegis_name = "BREWSTER"
+role = "co"
+seq = 3

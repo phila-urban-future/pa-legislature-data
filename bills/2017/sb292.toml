@@ -1,0 +1,47 @@
+bill_id = "sb292"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20170SB0292"
+prime_sponsor = "leach"
+session_year = "2017"
+status = "Referred to GAME AND FISHERIES, Feb. 6, 2017 [Senate]"
+title = "An Act amending Title 34 (Game) of the Pennsylvania Consolidated Statutes, in hunting and furtaking, further providing for unlawful taking or possession of game or wildlife."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2017/sb292"
+
+[[actions]]
+action = "Referred to"
+body = "GAME AND FISHERIES"
+chamber = "senate"
+date = "2017-02-06"
+full_action = "Referred to GAME AND FISHERIES, Feb. 6, 2017 [Senate]"
+pn = "0287"
+seq = 1
+
+[[printers_numbers]]
+pn = "0287"
+seq = 1
+
+[[sponsors]]
+member_id = "leach"
+palegis_name = "LEACH"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "sabatina_s5"
+palegis_name = "SABATINA"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "tartaglione"
+palegis_name = "TARTAGLIONE"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "killion_s9"
+palegis_name = "KILLION"
+role = "co"
+seq = 3

@@ -1,0 +1,65 @@
+bill_id = "hr343"
+chamber = "house"
+outcome = "died"
+palegis_id = "20230HR0343"
+prime_sponsor = "mackenzie"
+session_year = "2023"
+status = "Referred to PROFESSIONAL LICENSURE, March 18, 2024 [House]"
+title = 'A Resolution designating the month of May 2024 as "Interior Designer and Architect Month" in Pennsylvania.'
+type = "House Resolution"
+url = "https://www.palegis.us/legislation/bills/2023/hr343"
+
+[[actions]]
+action = "Referred to"
+body = "PROFESSIONAL LICENSURE"
+chamber = "house"
+date = "2024-03-18"
+full_action = "Referred to PROFESSIONAL LICENSURE, March 18, 2024 [House]"
+pn = "2719"
+seq = 1
+
+[[printers_numbers]]
+pn = "2719"
+seq = 1
+
+[[sponsors]]
+member_id = "mackenzie"
+palegis_name = "M. MACKENZIE"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "mackenzie_h187"
+palegis_name = "R. MACKENZIE"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "zimmerman"
+palegis_name = "ZIMMERMAN"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "neilson"
+palegis_name = "NEILSON"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "merski"
+palegis_name = "MERSKI"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "hill_evans"
+palegis_name = "HILL-EVANS"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "daley"
+palegis_name = "DALEY"
+role = "co"
+seq = 6

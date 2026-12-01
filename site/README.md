@@ -32,7 +32,7 @@ example one with a branch's data loaded. It defaults to the parent folder.
 | `src/pages/bills/[session]/[bill].astro` | Bill page: stage, sponsors and their map, each roll call with its map, actions, amendments |
 | `src/pages/members/[id].astro` | Member page: seats, bills sponsored, every recorded vote |
 | `src/pages/districts/[map]/[id].astro` | District page: who held it, Census facts, overlapping districts |
-| `src/pages/bills/index.json.ts` | Compact index the bill list filters in the browser |
+| `src/pages/bills/index/[session].json.ts` | One compact index per session, which the bill list fetches as needed and filters in the browser |
 | `src/pages/data/shapes/...` | District shapes, coordinates rounded to about a meter |
 
 A new sheet gets a loader line in `data.ts` and, if it needs one, a page.

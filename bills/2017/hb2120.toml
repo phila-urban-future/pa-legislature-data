@@ -1,0 +1,47 @@
+bill_id = "hb2120"
+chamber = "house"
+outcome = "died"
+palegis_id = "20170HB2120"
+prime_sponsor = "thomas"
+session_year = "2017"
+status = "Referred to JUDICIARY, March 2, 2018 [House]"
+title = "An Act amending Title 18 (Crimes and Offenses) of the Pennsylvania Consolidated Statutes, in firearms and other dangerous articles, further providing for sale or transfer of firearms."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2017/hb2120"
+
+[[actions]]
+action = "Referred to"
+body = "JUDICIARY"
+chamber = "house"
+date = "2018-03-02"
+full_action = "Referred to JUDICIARY, March 2, 2018 [House]"
+pn = "3070"
+seq = 1
+
+[[printers_numbers]]
+pn = "3070"
+seq = 1
+
+[[sponsors]]
+member_id = "thomas"
+palegis_name = "THOMAS"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "dean"
+palegis_name = "DEAN"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "mcneill"
+palegis_name = "J. McNEILL"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "tai"
+palegis_name = "TAI"
+role = "co"
+seq = 3

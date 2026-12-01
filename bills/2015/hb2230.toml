@@ -1,0 +1,35 @@
+bill_id = "hb2230"
+chamber = "house"
+outcome = "died"
+palegis_id = "20150HB2230"
+prime_sponsor = "everett"
+session_year = "2015"
+status = "Referred to TRANSPORTATION, June 29, 2016 [House]"
+title = "An Act designating a portion of State Route 220 in Lycoming and Sullivan Counties as the Lieutenant Commander John J. Peterman Memorial Highway; and designating a portion of State Route 220 in Lycoming County as the Thomas A. Paternostro Memorial Highway."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2015/hb2230"
+
+[[actions]]
+action = "Referred to"
+body = "TRANSPORTATION"
+chamber = "house"
+date = "2016-06-29"
+full_action = "Referred to TRANSPORTATION, June 29, 2016 [House]"
+pn = "3669"
+seq = 1
+
+[[printers_numbers]]
+pn = "3669"
+seq = 1
+
+[[sponsors]]
+member_id = "everett"
+palegis_name = "EVERETT"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "pickett"
+palegis_name = "PICKETT"
+role = "co"
+seq = 1

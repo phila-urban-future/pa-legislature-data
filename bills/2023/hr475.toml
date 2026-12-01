@@ -1,0 +1,29 @@
+bill_id = "hr475"
+chamber = "house"
+outcome = "died"
+palegis_id = "20230HR0475"
+prime_sponsor = "kutz"
+session_year = "2023"
+status = "Referred to STATE GOVERNMENT, June 10, 2024 [House]"
+title = "A Resolution urging the Congress of the United States to protect consumers from government interference in the free markets and any actions that would weaken our national security by opposing Congressional efforts to overreach into the wallets of American consumers and small businesses."
+type = "House Resolution"
+url = "https://www.palegis.us/legislation/bills/2023/hr475"
+
+[[actions]]
+action = "Referred to"
+body = "STATE GOVERNMENT"
+chamber = "house"
+date = "2024-06-10"
+full_action = "Referred to STATE GOVERNMENT, June 10, 2024 [House]"
+pn = "3279"
+seq = 1
+
+[[printers_numbers]]
+pn = "3279"
+seq = 1
+
+[[sponsors]]
+member_id = "kutz"
+palegis_name = "KUTZ"
+role = "prime"
+seq = 0

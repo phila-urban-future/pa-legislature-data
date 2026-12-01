@@ -1,0 +1,198 @@
+act_number = 6
+bill_id = "hb1354"
+chamber = "house"
+outcome = "passed"
+palegis_id = "20190HB1354"
+prime_sponsor = "saylor"
+session_year = "2019"
+status = "Act No. 6A"
+title = "An Act making appropriations to the Trustees of the University of Pennsylvania."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2019/hb1354"
+
+[[actions]]
+action = "Referred to"
+body = "APPROPRIATIONS"
+chamber = "house"
+date = "2019-05-01"
+full_action = "Referred to APPROPRIATIONS, May 1, 2019 [House]"
+pn = "1648"
+seq = 1
+
+[[actions]]
+action = "Reported as committed"
+body = "APPROPRIATIONS"
+chamber = "house"
+date = "2019-05-13"
+full_action = "Reported as committed, May 13, 2019 [House]"
+pn = "1648"
+seq = 2
+
+[[actions]]
+action = "First consideration"
+chamber = "house"
+date = "2019-05-13"
+full_action = "First consideration, May 13, 2019 [House]"
+pn = "1648"
+seq = 3
+
+[[actions]]
+action = "Laid on the table"
+chamber = "house"
+date = "2019-05-13"
+full_action = "Laid on the table, May 13, 2019 [House]"
+pn = "1648"
+seq = 4
+
+[[actions]]
+action = "Removed from table"
+chamber = "house"
+date = "2019-05-14"
+full_action = "Removed from table, May 14, 2019 [House]"
+pn = "1648"
+seq = 5
+
+[[actions]]
+action = "Second consideration"
+chamber = "house"
+date = "2019-05-15"
+full_action = "Second consideration, May 15, 2019 [House]"
+pn = "1648"
+seq = 6
+
+[[actions]]
+action = "Re-committed to"
+body = "APPROPRIATIONS"
+chamber = "house"
+date = "2019-05-15"
+full_action = "Re-committed to APPROPRIATIONS, May 15, 2019 [House]"
+pn = "1648"
+seq = 7
+
+[[actions]]
+action = "Re-reported as amended"
+body = "APPROPRIATIONS"
+chamber = "house"
+date = "2019-06-24"
+full_action = "Re-reported as amended, June 24, 2019 [House]"
+pn = "2237"
+seq = 8
+
+[[actions]]
+action = "Third consideration and final passage"
+chamber = "house"
+date = "2019-06-25"
+full_action = "Third consideration and final passage, June 25, 2019 (196-5) [House]"
+pn = "2237"
+seq = 9
+tally = "196-5"
+
+[[actions]]
+action = "In the Senate"
+chamber = "senate"
+full_action = "In the Senate [Senate]"
+pn = "2237"
+seq = 10
+
+[[actions]]
+action = "Referred to"
+body = "APPROPRIATIONS"
+chamber = "senate"
+date = "2019-06-25"
+full_action = "Referred to APPROPRIATIONS, June 25, 2019 [Senate]"
+pn = "2237"
+seq = 11
+
+[[actions]]
+action = "Reported as committed"
+body = "APPROPRIATIONS"
+chamber = "senate"
+date = "2019-06-25"
+full_action = "Reported as committed, June 25, 2019 [Senate]"
+pn = "2237"
+seq = 12
+
+[[actions]]
+action = "First consideration"
+chamber = "senate"
+date = "2019-06-25"
+full_action = "First consideration, June 25, 2019 [Senate]"
+pn = "2237"
+seq = 13
+
+[[actions]]
+action = "Second consideration"
+chamber = "senate"
+date = "2019-06-26"
+full_action = "Second consideration, June 26, 2019 [Senate]"
+pn = "2237"
+seq = 14
+
+[[actions]]
+action = "Third consideration and final passage"
+chamber = "senate"
+date = "2019-06-27"
+full_action = "Third consideration and final passage, June 27, 2019 (50-0) [Senate]"
+pn = "2237"
+seq = 15
+tally = "50-0"
+
+[[actions]]
+action = "Signed in House"
+chamber = "house"
+date = "2019-06-27"
+full_action = "Signed in House, June 27, 2019 [House]"
+pn = "2237"
+seq = 16
+
+[[actions]]
+action = "Signed in Senate"
+chamber = "senate"
+date = "2019-06-27"
+full_action = "Signed in Senate, June 27, 2019 [Senate]"
+pn = "2237"
+seq = 17
+
+[[actions]]
+action = "Presented to the Governor"
+chamber = "governor"
+date = "2019-06-27"
+full_action = "Presented to the Governor, June 27, 2019"
+pn = "2237"
+seq = 18
+
+[[actions]]
+action = "Approved by the Governor"
+chamber = "governor"
+date = "2019-06-28"
+full_action = "Approved by the Governor, June 28, 2019"
+pn = "2237"
+seq = 19
+
+[[actions]]
+action = "Act No."
+chamber = "governor"
+date = "2019-06-28"
+full_action = "Act No. 6A"
+pn = "2237"
+seq = 20
+
+[[printers_numbers]]
+pn = "2237"
+seq = 1
+
+[[printers_numbers]]
+pn = "1648"
+seq = 2
+
+[[sponsors]]
+member_id = "saylor"
+palegis_name = "SAYLOR"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "kortz"
+palegis_name = "KORTZ"
+role = "co"
+seq = 1

@@ -1,0 +1,47 @@
+bill_id = "sb256"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20170SB0256"
+prime_sponsor = "ward_kim"
+session_year = "2017"
+status = "Referred to CONSUMER PROTECTION AND PROFESSIONAL LICENSURE, Jan. 27, 2017 [Senate]"
+title = "An Act amending the act of May 3, 1933 (P.L.242, No.86), referred to as the Cosmetology Law, further providing for definitions and for sanitary rules."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2017/sb256"
+
+[[actions]]
+action = "Referred to"
+body = "CONSUMER PROTECTION AND PROFESSIONAL LICENSURE"
+chamber = "senate"
+date = "2017-01-27"
+full_action = "Referred to CONSUMER PROTECTION AND PROFESSIONAL LICENSURE, Jan. 27, 2017 [Senate]"
+pn = "0236"
+seq = 1
+
+[[printers_numbers]]
+pn = "0236"
+seq = 1
+
+[[sponsors]]
+member_id = "ward_kim"
+palegis_name = "WARD"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "disanto"
+palegis_name = "DiSANTO"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "vogel"
+palegis_name = "VOGEL"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "martin"
+palegis_name = "MARTIN"
+role = "co"
+seq = 3

@@ -1,0 +1,53 @@
+bill_id = "sb186"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20170SB0186"
+prime_sponsor = "mcgarrigle"
+session_year = "2017"
+status = "Referred to STATE GOVERNMENT, Jan. 25, 2017 [Senate]"
+title = "An Act amending the act of June 3, 1937 (P.L.1333, No.320), known as the Pennsylvania Election Code, in district election officers, further providing for vacancies in election boards."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2017/sb186"
+
+[[actions]]
+action = "Referred to"
+body = "STATE GOVERNMENT"
+chamber = "senate"
+date = "2017-01-25"
+full_action = "Referred to STATE GOVERNMENT, Jan. 25, 2017 [Senate]"
+pn = "0175"
+seq = 1
+
+[[printers_numbers]]
+pn = "0175"
+seq = 1
+
+[[sponsors]]
+member_id = "mcgarrigle"
+palegis_name = "McGARRIGLE"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "reschenthaler"
+palegis_name = "RESCHENTHALER"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "martin"
+palegis_name = "MARTIN"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "boscola"
+palegis_name = "BOSCOLA"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "killion_s9"
+palegis_name = "KILLION"
+role = "co"
+seq = 4

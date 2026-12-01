@@ -1,0 +1,35 @@
+bill_id = "hb2089"
+chamber = "house"
+outcome = "died"
+palegis_id = "20230HB2089"
+prime_sponsor = "kinkead"
+session_year = "2023"
+status = "Referred to INSURANCE, May 14, 2024 [House]"
+title = "An Act establishing the Coal and Clay Mine Subsidence and Landslide Insurance and Assistance Program within the Department of Environmental Protection; providing for related powers and duties of the Department of Environmental Protection; establishing and providing for the powers and duties of the Coal and Clay Mine Subsidence and Landslide Insurance Board; providing for duties of the Auditor General; establishing the Coal and Clay Mine Subsidence and Landslide Insurance Fund and the Coal and Clay Mine Subsidence and Landslide Assistance Fund; imposing a penalty; making appropriations and transfers; and making a repeal."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2023/hb2089"
+
+[[actions]]
+action = "Referred to"
+body = "INSURANCE"
+chamber = "house"
+date = "2024-05-14"
+full_action = "Referred to INSURANCE, May 14, 2024 [House]"
+pn = "3101"
+seq = 1
+
+[[printers_numbers]]
+pn = "3101"
+seq = 1
+
+[[sponsors]]
+member_id = "kinkead"
+palegis_name = "KINKEAD"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "gaydos"
+palegis_name = "GAYDOS"
+role = "co"
+seq = 1

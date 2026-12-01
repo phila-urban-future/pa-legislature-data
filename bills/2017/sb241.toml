@@ -1,0 +1,156 @@
+bill_id = "sb241"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20170SB0241"
+prime_sponsor = "mcgarrigle"
+session_year = "2017"
+status = "Referred to LABOR AND INDUSTRY, Feb. 13, 2017 [House]"
+title = "An Act amending the act of December 17, 1959 (P.L.1913, No.694), known as the Equal Pay Law, further providing for wage rates; and providing for preemption."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2017/sb241"
+
+[[actions]]
+action = "Referred to"
+body = "LABOR AND INDUSTRY"
+chamber = "senate"
+date = "2017-01-31"
+full_action = "Referred to LABOR AND INDUSTRY, Jan. 31, 2017 [Senate]"
+pn = "0281"
+seq = 1
+
+[[actions]]
+action = "Reported as committed"
+body = "LABOR AND INDUSTRY"
+chamber = "senate"
+date = "2017-02-01"
+full_action = "Reported as committed, Feb. 1, 2017 [Senate]"
+pn = "0281"
+seq = 2
+
+[[actions]]
+action = "First consideration"
+chamber = "senate"
+date = "2017-02-01"
+full_action = "First consideration, Feb. 1, 2017 [Senate]"
+pn = "0281"
+seq = 3
+
+[[actions]]
+action = "Second consideration"
+chamber = "senate"
+date = "2017-02-06"
+full_action = "Second consideration, Feb. 6, 2017 [Senate]"
+pn = "0281"
+seq = 4
+
+[[actions]]
+action = "Amended on third consideration"
+chamber = "senate"
+date = "2017-02-07"
+full_action = "Amended on third consideration, Feb. 7, 2017 (35-14) [Senate]"
+pn = "0297"
+seq = 5
+tally = "35-14"
+
+[[actions]]
+action = "(Remarks see Senate Journal Page"
+chamber = "senate"
+date = "2017-02-07"
+full_action = "(Remarks see Senate Journal Page 133), Feb. 7, 2017 [Senate]"
+pn = "0297"
+seq = 6
+
+[[actions]]
+action = "Third consideration and final passage"
+chamber = "senate"
+date = "2017-02-08"
+full_action = "Third consideration and final passage, Feb. 8, 2017 (36-14) [Senate]"
+pn = "0297"
+seq = 7
+tally = "36-14"
+
+[[actions]]
+action = "(Remarks see Senate Journal Page"
+chamber = "senate"
+date = "2017-02-08"
+full_action = "(Remarks see Senate Journal Page 166), Feb. 8, 2017 [Senate]"
+pn = "0297"
+seq = 8
+
+[[actions]]
+action = "In the House"
+chamber = "house"
+full_action = "In the House [House]"
+pn = "0297"
+seq = 9
+
+[[actions]]
+action = "Referred to"
+body = "LABOR AND INDUSTRY"
+chamber = "house"
+date = "2017-02-13"
+full_action = "Referred to LABOR AND INDUSTRY, Feb. 13, 2017 [House]"
+pn = "0297"
+seq = 10
+
+[[printers_numbers]]
+pn = "0297"
+seq = 1
+
+[[printers_numbers]]
+pn = "0281"
+seq = 2
+
+[[sponsors]]
+member_id = "mcgarrigle"
+palegis_name = "McGARRIGLE"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "killion_s9"
+palegis_name = "KILLION"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "corman"
+palegis_name = "CORMAN"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "scarnati"
+palegis_name = "SCARNATI"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "laughlin"
+palegis_name = "LAUGHLIN"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "tomlinson_s6"
+palegis_name = "TOMLINSON"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "browne"
+palegis_name = "BROWNE"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "bartolotta"
+palegis_name = "BARTOLOTTA"
+role = "co"
+seq = 7
+
+[[sponsors]]
+member_id = "reschenthaler"
+palegis_name = "RESCHENTHALER"
+role = "co"
+seq = 8

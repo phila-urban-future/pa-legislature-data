@@ -1,0 +1,65 @@
+bill_id = "sb152"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20150SB0152"
+prime_sponsor = "teplitz"
+session_year = "2015"
+status = "Referred to COMMUNITY, ECONOMIC AND RECREATIONAL DEVELOPMENT, Jan. 27, 2015 [Senate]"
+title = "An Act amending Title 12 (Commerce and Trade) of the Pennsylvania Consolidated Statutes, providing for implementation and administration of the Pennsylvania First Program; and imposing penalties."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2015/sb152"
+
+[[actions]]
+action = "Referred to"
+body = "COMMUNITY, ECONOMIC AND RECREATIONAL DEVELOPMENT"
+chamber = "senate"
+date = "2015-01-27"
+full_action = "Referred to COMMUNITY, ECONOMIC AND RECREATIONAL DEVELOPMENT, Jan. 27, 2015 [Senate]"
+pn = "0227"
+seq = 1
+
+[[printers_numbers]]
+pn = "0227"
+seq = 1
+
+[[sponsors]]
+member_id = "teplitz"
+palegis_name = "TEPLITZ"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "hughes"
+palegis_name = "HUGHES"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "schwank"
+palegis_name = "SCHWANK"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "costa"
+palegis_name = "COSTA"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "brewster"
+palegis_name = "BREWSTER"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "yudichak"
+palegis_name = "YUDICHAK"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "williams_anthony"
+palegis_name = "WILLIAMS"
+role = "co"
+seq = 6

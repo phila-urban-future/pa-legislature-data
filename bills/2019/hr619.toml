@@ -1,0 +1,131 @@
+bill_id = "hr619"
+chamber = "house"
+outcome = "passed"
+palegis_id = "20190HR0619"
+prime_sponsor = "mcclinton"
+session_year = "2019"
+status = "(Remarks see House Journal Page 2052-2053), Dec. 17, 2019 [House]"
+title = "A Resolution directing the Legislative Budget and Finance Committee to conduct a study to collect and organize data regarding historic funding and caseloads relating to indigent criminal defense in this Commonwealth during the most recent three years for which data is available."
+type = "House Resolution"
+url = "https://www.palegis.us/legislation/bills/2019/hr619"
+
+[[actions]]
+action = "Referred to"
+body = "JUDICIARY"
+chamber = "house"
+date = "2019-11-22"
+full_action = "Referred to JUDICIARY, Nov. 22, 2019 [House]"
+pn = "2947"
+seq = 1
+
+[[actions]]
+action = "Reported as amended"
+body = "JUDICIARY"
+chamber = "house"
+date = "2019-12-09"
+full_action = "Reported as amended, Dec. 9, 2019 [House]"
+pn = "3007"
+seq = 2
+
+[[actions]]
+action = "Adopted"
+chamber = "house"
+date = "2019-12-17"
+full_action = "Adopted, Dec. 17, 2019 (195-0) [House]"
+pn = "3007"
+seq = 3
+tally = "195-0"
+
+[[actions]]
+action = "(Remarks see House Journal Page"
+chamber = "house"
+date = "2019-12-17"
+full_action = "(Remarks see House Journal Page 2052-2053), Dec. 17, 2019 [House]"
+pn = "3007"
+seq = 4
+
+[[printers_numbers]]
+pn = "3007"
+seq = 1
+
+[[printers_numbers]]
+pn = "2947"
+seq = 2
+
+[[sponsors]]
+member_id = "mcclinton"
+palegis_name = "McCLINTON"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "davis_h35"
+palegis_name = "A. DAVIS"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "miller_dan"
+palegis_name = "D. MILLER"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "murt"
+palegis_name = "MURT"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "hohenstein"
+palegis_name = "HOHENSTEIN"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "freeman"
+palegis_name = "FREEMAN"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "hill_evans"
+palegis_name = "HILL-EVANS"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "warren"
+palegis_name = "WARREN"
+role = "co"
+seq = 7
+
+[[sponsors]]
+member_id = "roebuck"
+palegis_name = "ROEBUCK"
+role = "co"
+seq = 8
+
+[[sponsors]]
+member_id = "galloway"
+palegis_name = "GALLOWAY"
+role = "co"
+seq = 9
+
+[[sponsors]]
+member_id = "otten"
+palegis_name = "OTTEN"
+role = "co"
+seq = 10
+
+[[sponsors]]
+member_id = "rozzi"
+palegis_name = "ROZZI"
+role = "co"
+seq = 11
+
+[[sponsors]]
+member_id = "donatucci"
+palegis_name = "DONATUCCI"
+role = "co"
+seq = 12

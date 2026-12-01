@@ -1,0 +1,278 @@
+act_number = 2
+bill_id = "hb739"
+chamber = "house"
+outcome = "passed"
+palegis_id = "20230HB0739"
+prime_sponsor = "boyle"
+session_year = "2023"
+status = "Act No. 2 of 2023"
+title = "An Act amending Title 40 (Insurance) of the Pennsylvania Consolidated Statutes, in regulation of insurers and related persons generally, providing for insurance data security; in reserve liabilities, repealing provisions relating to small company exemption and providing for adoption of exemption standards of NAIC Valuation Manual; and imposing penalties."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2023/hb739"
+
+[[actions]]
+action = "Referred to"
+body = "INSURANCE"
+chamber = "house"
+date = "2023-03-28"
+full_action = "Referred to INSURANCE, March 28, 2023 [House]"
+pn = "0688"
+seq = 1
+
+[[actions]]
+action = "Reported as committed"
+body = "INSURANCE"
+chamber = "house"
+date = "2023-04-24"
+full_action = "Reported as committed, April 24, 2023 [House]"
+pn = "0688"
+seq = 2
+
+[[actions]]
+action = "First consideration"
+chamber = "house"
+date = "2023-04-24"
+full_action = "First consideration, April 24, 2023 [House]"
+pn = "0688"
+seq = 3
+
+[[actions]]
+action = "Laid on the table"
+chamber = "house"
+date = "2023-04-24"
+full_action = "Laid on the table, April 24, 2023 [House]"
+pn = "0688"
+seq = 4
+
+[[actions]]
+action = "Removed from table"
+chamber = "house"
+date = "2023-04-25"
+full_action = "Removed from table, April 25, 2023 [House]"
+pn = "0688"
+seq = 5
+
+[[actions]]
+action = "Second consideration"
+chamber = "house"
+date = "2023-04-26"
+full_action = "Second consideration, April 26, 2023 [House]"
+pn = "0688"
+seq = 6
+
+[[actions]]
+action = "Re-committed to"
+body = "APPROPRIATIONS"
+chamber = "house"
+date = "2023-04-26"
+full_action = "Re-committed to APPROPRIATIONS, April 26, 2023 [House]"
+pn = "0688"
+seq = 7
+
+[[actions]]
+action = "Re-reported as committed"
+body = "APPROPRIATIONS"
+chamber = "house"
+date = "2023-05-01"
+full_action = "Re-reported as committed, May 1, 2023 [House]"
+pn = "0688"
+seq = 8
+
+[[actions]]
+action = "Third consideration and final passage"
+chamber = "house"
+date = "2023-05-01"
+full_action = "Third consideration and final passage, May 1, 2023 (201-0) [House]"
+pn = "0688"
+seq = 9
+tally = "201-0"
+
+[[actions]]
+action = "In the Senate"
+chamber = "senate"
+full_action = "In the Senate [Senate]"
+pn = "0688"
+seq = 10
+
+[[actions]]
+action = "Referred to"
+body = "BANKING AND INSURANCE"
+chamber = "senate"
+date = "2023-05-15"
+full_action = "Referred to BANKING AND INSURANCE, May 15, 2023 [Senate]"
+pn = "0688"
+seq = 11
+
+[[actions]]
+action = "Reported as committed"
+body = "BANKING AND INSURANCE"
+chamber = "senate"
+date = "2023-06-05"
+full_action = "Reported as committed, June 5, 2023 [Senate]"
+pn = "0688"
+seq = 12
+
+[[actions]]
+action = "First consideration"
+chamber = "senate"
+date = "2023-06-05"
+full_action = "First consideration, June 5, 2023 [Senate]"
+pn = "0688"
+seq = 13
+
+[[actions]]
+action = "Second consideration"
+chamber = "senate"
+date = "2023-06-06"
+full_action = "Second consideration, June 6, 2023 [Senate]"
+pn = "0688"
+seq = 14
+
+[[actions]]
+action = "Re-referred to"
+body = "APPROPRIATIONS"
+chamber = "senate"
+date = "2023-06-06"
+full_action = "Re-referred to APPROPRIATIONS, June 6, 2023 [Senate]"
+pn = "0688"
+seq = 15
+
+[[actions]]
+action = "Re-reported as committed"
+body = "APPROPRIATIONS"
+chamber = "senate"
+date = "2023-06-07"
+full_action = "Re-reported as committed, June 7, 2023 [Senate]"
+pn = "0688"
+seq = 16
+
+[[actions]]
+action = "Third consideration and final passage"
+chamber = "senate"
+date = "2023-06-07"
+full_action = "Third consideration and final passage, June 7, 2023 (50-0) [Senate]"
+pn = "0688"
+seq = 17
+tally = "50-0"
+
+[[actions]]
+action = "Signed in House"
+chamber = "house"
+date = "2023-06-07"
+full_action = "Signed in House, June 7, 2023 [House]"
+pn = "0688"
+seq = 18
+
+[[actions]]
+action = "Signed in Senate"
+chamber = "senate"
+date = "2023-06-07"
+full_action = "Signed in Senate, June 7, 2023 [Senate]"
+pn = "0688"
+seq = 19
+
+[[actions]]
+action = "Presented to the Governor"
+chamber = "governor"
+date = "2023-06-08"
+full_action = "Presented to the Governor, June 8, 2023"
+pn = "0688"
+seq = 20
+
+[[actions]]
+action = "Approved by the Governor"
+chamber = "governor"
+date = "2023-06-14"
+full_action = "Approved by the Governor, June 14, 2023"
+pn = "0688"
+seq = 21
+
+[[actions]]
+action = "Act No."
+chamber = "governor"
+date = "2023-06-14"
+full_action = "Act No. 2 of 2023, June 14, 2023"
+pn = "0688"
+seq = 22
+
+[[printers_numbers]]
+pn = "0688"
+seq = 1
+
+[[sponsors]]
+member_id = "boyle"
+palegis_name = "BOYLE"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "pickett"
+palegis_name = "PICKETT"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "hill_evans"
+palegis_name = "HILL-EVANS"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "sanchez"
+palegis_name = "SANCHEZ"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "venkat"
+palegis_name = "VENKAT"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "kinsey"
+palegis_name = "KINSEY"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "samuelson"
+palegis_name = "SAMUELSON"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "parker"
+palegis_name = "PARKER"
+role = "co"
+seq = 7
+
+[[sponsors]]
+member_id = "warren"
+palegis_name = "WARREN"
+role = "co"
+seq = 8
+
+[[sponsors]]
+member_id = "conklin"
+palegis_name = "CONKLIN"
+role = "co"
+seq = 9
+
+[[sponsors]]
+member_id = "pisciottano_h38"
+palegis_name = "PISCIOTTANO"
+role = "co"
+seq = 10
+
+[[sponsors]]
+member_id = "davis"
+palegis_name = "T. DAVIS"
+role = "co"
+seq = 11
+
+[[sponsors]]
+member_id = "webster"
+palegis_name = "WEBSTER"
+role = "co"
+seq = 12

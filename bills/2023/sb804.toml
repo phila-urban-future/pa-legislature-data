@@ -1,0 +1,53 @@
+bill_id = "sb804"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20230SB0804"
+prime_sponsor = "baker"
+session_year = "2023"
+status = "Referred to LOCAL GOVERNMENT, June 23, 2023 [Senate]"
+title = "An Act amending the act of May 1, 1933 (P.L.103, No.69), known as The Second Class Township Code, in storm water management plans and facilities, further providing for fees."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2023/sb804"
+
+[[actions]]
+action = "Referred to"
+body = "LOCAL GOVERNMENT"
+chamber = "senate"
+date = "2023-06-23"
+full_action = "Referred to LOCAL GOVERNMENT, June 23, 2023 [Senate]"
+pn = "0945"
+seq = 1
+
+[[printers_numbers]]
+pn = "0945"
+seq = 1
+
+[[sponsors]]
+member_id = "baker"
+palegis_name = "BAKER"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "brooks"
+palegis_name = "BROOKS"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "vogel"
+palegis_name = "VOGEL"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "hutchinson"
+palegis_name = "HUTCHINSON"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "ward_judy"
+palegis_name = "J. WARD"
+role = "co"
+seq = 4

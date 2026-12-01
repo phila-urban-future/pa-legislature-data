@@ -1,0 +1,107 @@
+bill_id = "hb2267"
+chamber = "house"
+outcome = "died"
+palegis_id = "20150HB2267"
+prime_sponsor = "quinn"
+session_year = "2015"
+status = "Referred to INSURANCE, July 21, 2016 [House]"
+title = "An Act providing for telemedicine and for insurance coverage."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2015/hb2267"
+
+[[actions]]
+action = "Referred to"
+body = "INSURANCE"
+chamber = "house"
+date = "2016-07-21"
+full_action = "Referred to INSURANCE, July 21, 2016 [House]"
+pn = "3739"
+seq = 1
+
+[[printers_numbers]]
+pn = "3739"
+seq = 1
+
+[[sponsors]]
+member_id = "quinn"
+palegis_name = "M. QUINN"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "brown_h189"
+palegis_name = "R. BROWN"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "brown_h190"
+palegis_name = "V. BROWN"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "davidson_h164"
+palegis_name = "DAVIDSON"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "davis"
+palegis_name = "DAVIS"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "harhart"
+palegis_name = "HARHART"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "helm"
+palegis_name = "HELM"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "phillips_hill_h93"
+palegis_name = "PHILLIPS-HILL"
+role = "co"
+seq = 7
+
+[[sponsors]]
+member_id = "miller_dan"
+palegis_name = "D. MILLER"
+role = "co"
+seq = 8
+
+[[sponsors]]
+member_id = "milne"
+palegis_name = "MILNE"
+role = "co"
+seq = 9
+
+[[sponsors]]
+member_id = "mustio"
+palegis_name = "MUSTIO"
+role = "co"
+seq = 10
+
+[[sponsors]]
+member_id = "topper"
+palegis_name = "TOPPER"
+role = "co"
+seq = 11
+
+[[sponsors]]
+member_id = "ward_h80"
+palegis_name = "WARD"
+role = "co"
+seq = 12
+
+[[sponsors]]
+member_id = "youngblood"
+palegis_name = "YOUNGBLOOD"
+role = "co"
+seq = 13

@@ -1,0 +1,73 @@
+bill_id = "hr492"
+chamber = "house"
+outcome = "passed"
+palegis_id = "20190HR0492"
+prime_sponsor = "ullman"
+session_year = "2019"
+status = "(Remarks see House Journal Page 1625-1626), Oct. 21, 2019 [House]"
+title = 'A Resolution designating the month of September 2019 as "Benzodiazepine Addiction Recovery Month" in Pennsylvania.'
+type = "House Resolution"
+url = "https://www.palegis.us/legislation/bills/2019/hr492"
+
+[[actions]]
+action = "Referred to"
+body = "HUMAN SERVICES"
+chamber = "house"
+date = "2019-09-17"
+full_action = "Referred to HUMAN SERVICES, Sept. 17, 2019 [House]"
+pn = "2474"
+seq = 1
+
+[[actions]]
+action = "Reported as committed"
+body = "HUMAN SERVICES"
+chamber = "house"
+date = "2019-09-24"
+full_action = "Reported as committed, Sept. 24, 2019 [House]"
+pn = "2474"
+seq = 2
+
+[[actions]]
+action = "Adopted"
+chamber = "house"
+date = "2019-10-21"
+full_action = "Adopted, Oct. 21, 2019 (199-0) [House]"
+pn = "2474"
+seq = 3
+tally = "199-0"
+
+[[actions]]
+action = "(Remarks see House Journal Page"
+chamber = "house"
+date = "2019-10-21"
+full_action = "(Remarks see House Journal Page 1625-1626), Oct. 21, 2019 [House]"
+pn = "2474"
+seq = 4
+
+[[printers_numbers]]
+pn = "2474"
+seq = 1
+
+[[sponsors]]
+member_id = "ullman"
+palegis_name = "ULLMAN"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "kim_h103"
+palegis_name = "KIM"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "readshaw"
+palegis_name = "READSHAW"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "kortz"
+palegis_name = "KORTZ"
+role = "co"
+seq = 3

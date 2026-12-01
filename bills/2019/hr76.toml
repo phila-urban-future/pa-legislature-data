@@ -1,0 +1,59 @@
+bill_id = "hr76"
+chamber = "house"
+outcome = "died"
+palegis_id = "20190HR0076"
+prime_sponsor = "cruz"
+session_year = "2019"
+status = "Referred to EDUCATION, Feb. 11, 2019 [House]"
+title = "A Resolution directing the Legislative Budget and Finance Committee to conduct a study and issue a report on the Federal, State and city funds allocated to the School District of Philadelphia and urging the Auditor General to conduct a forensic audit of the expenditures of the School District of Philadelphia and issue a report."
+type = "House Resolution"
+url = "https://www.palegis.us/legislation/bills/2019/hr76"
+
+[[actions]]
+action = "Referred to"
+body = "EDUCATION"
+chamber = "house"
+date = "2019-02-11"
+full_action = "Referred to EDUCATION, Feb. 11, 2019 [House]"
+pn = "0394"
+seq = 1
+
+[[printers_numbers]]
+pn = "0394"
+seq = 1
+
+[[sponsors]]
+member_id = "cruz"
+palegis_name = "CRUZ"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "youngblood"
+palegis_name = "YOUNGBLOOD"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "hill_evans"
+palegis_name = "HILL-EVANS"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "bernstine_h10"
+palegis_name = "BERNSTINE"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "neilson"
+palegis_name = "NEILSON"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "gillen"
+palegis_name = "GILLEN"
+role = "co"
+seq = 5

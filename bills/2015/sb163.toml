@@ -1,0 +1,121 @@
+bill_id = "sb163"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20150SB0163"
+prime_sponsor = "greenleaf"
+session_year = "2015"
+status = "Referred to JUDICIARY, June 15, 2016 [House]"
+title = "An Act amending Titles 23 (Domestic Relations), 42 (Judiciary and Judicial Procedure) and 44 (Law and Justice) of the Pennsylvania Consolidated Statutes, in proceedings prior to petition to adopt, further providing for grounds for involuntary termination; in juvenile matters, further providing for disposition of dependent child; and adding provisions relating to certain arrest protocols."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2015/sb163"
+
+[[actions]]
+action = "Referred to"
+body = "JUDICIARY"
+chamber = "senate"
+date = "2015-01-15"
+full_action = "Referred to JUDICIARY, Jan. 15, 2015 [Senate]"
+pn = "0099"
+seq = 1
+
+[[actions]]
+action = "Reported as committed"
+body = "JUDICIARY"
+chamber = "senate"
+date = "2015-04-14"
+full_action = "Reported as committed, April 14, 2015 [Senate]"
+pn = "0099"
+seq = 2
+
+[[actions]]
+action = "First consideration"
+chamber = "senate"
+date = "2015-04-14"
+full_action = "First consideration, April 14, 2015 [Senate]"
+pn = "0099"
+seq = 3
+
+[[actions]]
+action = "Re-referred to"
+body = "APPROPRIATIONS"
+chamber = "senate"
+date = "2015-04-21"
+full_action = "Re-referred to APPROPRIATIONS, April 21, 2015 [Senate]"
+pn = "0099"
+seq = 4
+
+[[actions]]
+action = "Re-reported as committed"
+body = "APPROPRIATIONS"
+chamber = "senate"
+date = "2016-05-17"
+full_action = "Re-reported as committed, May 17, 2016 [Senate]"
+pn = "0099"
+seq = 5
+
+[[actions]]
+action = "Second consideration"
+chamber = "senate"
+date = "2016-06-06"
+full_action = "Second consideration, June 6, 2016 [Senate]"
+pn = "0099"
+seq = 6
+
+[[actions]]
+action = "Third consideration and final passage"
+chamber = "senate"
+date = "2016-06-13"
+full_action = "Third consideration and final passage, June 13, 2016 (47-0) [Senate]"
+pn = "0099"
+seq = 7
+tally = "47-0"
+
+[[actions]]
+action = "In the House"
+chamber = "house"
+full_action = "In the House [House]"
+pn = "0099"
+seq = 8
+
+[[actions]]
+action = "Referred to"
+body = "JUDICIARY"
+chamber = "house"
+date = "2016-06-15"
+full_action = "Referred to JUDICIARY, June 15, 2016 [House]"
+pn = "0099"
+seq = 9
+
+[[printers_numbers]]
+pn = "0099"
+seq = 1
+
+[[sponsors]]
+member_id = "greenleaf"
+palegis_name = "GREENLEAF"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "stack"
+palegis_name = "STACK"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "kitchen"
+palegis_name = "KITCHEN"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "teplitz"
+palegis_name = "TEPLITZ"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "hughes"
+palegis_name = "HUGHES"
+role = "co"
+seq = 4

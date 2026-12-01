@@ -1,0 +1,100 @@
+bill_id = "hb941"
+chamber = "house"
+outcome = "died"
+palegis_id = "20230HB0941"
+prime_sponsor = "parker"
+session_year = "2023"
+status = "Laid on the table, Nov. 14, 2023 [House]"
+title = "An Act amending Title 42 (Judiciary and Judicial Procedure) of the Pennsylvania Consolidated Statutes, in particular rights and immunities, providing for parental firearm liability for minor's negligence or willful misconduct."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2023/hb941"
+
+[[actions]]
+action = "Referred to"
+body = "JUDICIARY"
+chamber = "house"
+date = "2023-04-17"
+full_action = "Referred to JUDICIARY, April 17, 2023 [House]"
+pn = "0928"
+seq = 1
+
+[[actions]]
+action = "Reported as amended"
+body = "JUDICIARY"
+chamber = "house"
+date = "2023-11-14"
+full_action = "Reported as amended, Nov. 14, 2023 [House]"
+pn = "2305"
+seq = 2
+
+[[actions]]
+action = "First consideration"
+chamber = "house"
+date = "2023-11-14"
+full_action = "First consideration, Nov. 14, 2023 [House]"
+pn = "2305"
+seq = 3
+
+[[actions]]
+action = "Laid on the table"
+chamber = "house"
+date = "2023-11-14"
+full_action = "Laid on the table, Nov. 14, 2023 [House]"
+pn = "2305"
+seq = 4
+
+[[printers_numbers]]
+pn = "2305"
+seq = 1
+
+[[printers_numbers]]
+pn = "0928"
+seq = 2
+
+[[sponsors]]
+member_id = "parker"
+palegis_name = "PARKER"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "sanchez"
+palegis_name = "SANCHEZ"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "giral"
+palegis_name = "GIRAL"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "hohenstein"
+palegis_name = "HOHENSTEIN"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "madden"
+palegis_name = "MADDEN"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "kinkead"
+palegis_name = "KINKEAD"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "green"
+palegis_name = "GREEN"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "briggs"
+palegis_name = "BRIGGS"
+role = "co"
+seq = 7

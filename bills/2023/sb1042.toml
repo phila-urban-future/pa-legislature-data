@@ -1,0 +1,59 @@
+bill_id = "sb1042"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20230SB1042"
+prime_sponsor = "brown_rosemary"
+session_year = "2023"
+status = "Referred to CONSUMER PROTECTION AND PROFESSIONAL LICENSURE, Jan. 29, 2024 [Senate]"
+title = "An Act amending the act of October 10, 1975 (P.L.383, No.110), known as the Physical Therapy Practice Act, further providing for definitions, for powers and duties of board, for continuing education and for practice of physical therapy."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2023/sb1042"
+
+[[actions]]
+action = "Referred to"
+body = "CONSUMER PROTECTION AND PROFESSIONAL LICENSURE"
+chamber = "senate"
+date = "2024-01-29"
+full_action = "Referred to CONSUMER PROTECTION AND PROFESSIONAL LICENSURE, Jan. 29, 2024 [Senate]"
+pn = "1340"
+seq = 1
+
+[[printers_numbers]]
+pn = "1340"
+seq = 1
+
+[[sponsors]]
+member_id = "brown_rosemary"
+palegis_name = "BROWN"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "culver"
+palegis_name = "CULVER"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "hutchinson"
+palegis_name = "HUTCHINSON"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "costa"
+palegis_name = "COSTA"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "schwank"
+palegis_name = "SCHWANK"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "argall"
+palegis_name = "ARGALL"
+role = "co"
+seq = 5

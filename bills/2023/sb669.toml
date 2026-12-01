@@ -1,0 +1,53 @@
+bill_id = "sb669"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20230SB0669"
+prime_sponsor = "brooks"
+session_year = "2023"
+status = "Referred to COMMUNITY, ECONOMIC AND RECREATIONAL DEVELOPMENT, May 22, 2023 [Senate]"
+title = "An Act amending the act of December 19, 1988 (P.L.1262, No.156), known as the Local Option Small Games of Chance Act, in games of chance, providing for payment; and abrogating a regulation."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2023/sb669"
+
+[[actions]]
+action = "Referred to"
+body = "COMMUNITY, ECONOMIC AND RECREATIONAL DEVELOPMENT"
+chamber = "senate"
+date = "2023-05-22"
+full_action = "Referred to COMMUNITY, ECONOMIC AND RECREATIONAL DEVELOPMENT, May 22, 2023 [Senate]"
+pn = "0775"
+seq = 1
+
+[[printers_numbers]]
+pn = "0775"
+seq = 1
+
+[[sponsors]]
+member_id = "brooks"
+palegis_name = "BROOKS"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "stefano"
+palegis_name = "STEFANO"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "phillips_hill"
+palegis_name = "PHILLIPS-HILL"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "bartolotta"
+palegis_name = "BARTOLOTTA"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "hutchinson"
+palegis_name = "HUTCHINSON"
+role = "co"
+seq = 4

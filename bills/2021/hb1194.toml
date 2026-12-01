@@ -1,0 +1,59 @@
+bill_id = "hb1194"
+chamber = "house"
+outcome = "died"
+palegis_id = "20210HB1194"
+prime_sponsor = "daley"
+session_year = "2021"
+status = "Referred to ENVIRONMENTAL RESOURCES AND ENERGY, April 16, 2021 [House]"
+title = "An Act amending Title 27 (Environmental Resources) of the Pennsylvania Consolidated Statutes, in environmental protection, providing for single-use plastic straw prohibition; and imposing civil penalties."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2021/hb1194"
+
+[[actions]]
+action = "Referred to"
+body = "ENVIRONMENTAL RESOURCES AND ENERGY"
+chamber = "house"
+date = "2021-04-16"
+full_action = "Referred to ENVIRONMENTAL RESOURCES AND ENERGY, April 16, 2021 [House]"
+pn = "1255"
+seq = 1
+
+[[printers_numbers]]
+pn = "1255"
+seq = 1
+
+[[sponsors]]
+member_id = "daley"
+palegis_name = "DALEY"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "howard"
+palegis_name = "HOWARD"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "webster"
+palegis_name = "WEBSTER"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "sims"
+palegis_name = "SIMS"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "herrin"
+palegis_name = "HERRIN"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "sanchez"
+palegis_name = "SANCHEZ"
+role = "co"
+seq = 5

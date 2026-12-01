@@ -1,0 +1,112 @@
+bill_id = "hb1150"
+chamber = "house"
+outcome = "died"
+palegis_id = "20230HB1150"
+prime_sponsor = "kulik"
+session_year = "2023"
+status = "Laid on the table, Sept. 30, 2024 [House]"
+title = "An Act amending Title 44 (Law and Justice) of the Pennsylvania Consolidated Statutes, in preliminary provisions, establishing the Domestic Violence Prevention and Services Program and the Domestic Violence Prevention and Services Fund; imposing duties on the Pennsylvania Commission on Crime and Delinquency; and making an interfund transfer."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2023/hb1150"
+
+[[actions]]
+action = "Referred to"
+body = "JUDICIARY"
+chamber = "house"
+date = "2023-05-10"
+full_action = "Referred to JUDICIARY, May 10, 2023 [House]"
+pn = "1205"
+seq = 1
+
+[[actions]]
+action = "Reported as amended"
+body = "JUDICIARY"
+chamber = "house"
+date = "2024-09-30"
+full_action = "Reported as amended, Sept. 30, 2024 [House]"
+pn = "3672"
+seq = 2
+
+[[actions]]
+action = "First consideration"
+chamber = "house"
+date = "2024-09-30"
+full_action = "First consideration, Sept. 30, 2024 [House]"
+pn = "3672"
+seq = 3
+
+[[actions]]
+action = "Laid on the table"
+chamber = "house"
+date = "2024-09-30"
+full_action = "Laid on the table, Sept. 30, 2024 [House]"
+pn = "3672"
+seq = 4
+
+[[printers_numbers]]
+pn = "3672"
+seq = 1
+
+[[printers_numbers]]
+pn = "1205"
+seq = 2
+
+[[sponsors]]
+member_id = "kulik"
+palegis_name = "KULIK"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "mihalek"
+palegis_name = "MIHALEK"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "hill_evans"
+palegis_name = "HILL-EVANS"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "guenst"
+palegis_name = "GUENST"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "sanchez"
+palegis_name = "SANCHEZ"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "deasy"
+palegis_name = "DEASY"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "jozwiak"
+palegis_name = "JOZWIAK"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "marshall"
+palegis_name = "MARSHALL"
+role = "co"
+seq = 7
+
+[[sponsors]]
+member_id = "james"
+palegis_name = "JAMES"
+role = "co"
+seq = 8
+
+[[sponsors]]
+member_id = "gillen"
+palegis_name = "GILLEN"
+role = "co"
+seq = 9

@@ -1,0 +1,59 @@
+bill_id = "hr763"
+chamber = "house"
+outcome = "died"
+palegis_id = "20150HR0763"
+prime_sponsor = "rozzi"
+session_year = "2015"
+status = "Referred to JUDICIARY, March 24, 2016 [House]"
+title = "A Resolution urging the district attorneys of the respective counties to request that the Office of Attorney General investigate the Roman Catholic dioceses of Pennsylvania for evidence of the sexual abuse of children and recommend any legislative remedies the office deems appropriate in order to ensure that child victims of sexual abuse find justice."
+type = "House Resolution"
+url = "https://www.palegis.us/legislation/bills/2015/hr763"
+
+[[actions]]
+action = "Referred to"
+body = "JUDICIARY"
+chamber = "house"
+date = "2016-03-24"
+full_action = "Referred to JUDICIARY, March 24, 2016 [House]"
+pn = "3026"
+seq = 1
+
+[[printers_numbers]]
+pn = "3026"
+seq = 1
+
+[[sponsors]]
+member_id = "rozzi"
+palegis_name = "ROZZI"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "kinsey"
+palegis_name = "KINSEY"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "davis"
+palegis_name = "DAVIS"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "burns"
+palegis_name = "BURNS"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "o_brien"
+palegis_name = "O'BRIEN"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "mcclinton"
+palegis_name = "MCCLINTON"
+role = "co"
+seq = 5

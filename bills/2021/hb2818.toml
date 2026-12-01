@@ -1,0 +1,47 @@
+bill_id = "hb2818"
+chamber = "house"
+outcome = "died"
+palegis_id = "20210HB2818"
+prime_sponsor = "ecker"
+session_year = "2021"
+status = "Referred to JUDICIARY, Sept. 14, 2022 [House]"
+title = "An Act amending Title 42 (Judiciary and Judicial Procedure) of the Pennsylvania Consolidated Statutes, in facilities and supplies, further providing for deposits into account and for surcharge; in access to justice, further providing for distribution of funds; and making related repeals."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2021/hb2818"
+
+[[actions]]
+action = "Referred to"
+body = "JUDICIARY"
+chamber = "house"
+date = "2022-09-14"
+full_action = "Referred to JUDICIARY, Sept. 14, 2022 [House]"
+pn = "3464"
+seq = 1
+
+[[printers_numbers]]
+pn = "3464"
+seq = 1
+
+[[sponsors]]
+member_id = "ecker"
+palegis_name = "ECKER"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "moul"
+palegis_name = "MOUL"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "conklin"
+palegis_name = "CONKLIN"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "hershey"
+palegis_name = "HERSHEY"
+role = "co"
+seq = 3

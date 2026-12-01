@@ -1,0 +1,59 @@
+bill_id = "hb1744"
+chamber = "house"
+outcome = "died"
+palegis_id = "20230HB1744"
+prime_sponsor = "gregory"
+session_year = "2023"
+status = "Referred to JUDICIARY, Oct. 4, 2023 [House]"
+title = "An Act amending Title 18 (Crimes and Offenses) of the Pennsylvania Consolidated Statutes, in wiretapping and electronic surveillance, further providing for exceptions to prohibition of interception and disclosure of communications."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2023/hb1744"
+
+[[actions]]
+action = "Referred to"
+body = "JUDICIARY"
+chamber = "house"
+date = "2023-10-04"
+full_action = "Referred to JUDICIARY, Oct. 4, 2023 [House]"
+pn = "2113"
+seq = 1
+
+[[printers_numbers]]
+pn = "2113"
+seq = 1
+
+[[sponsors]]
+member_id = "gregory"
+palegis_name = "GREGORY"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "bernstine"
+palegis_name = "BERNSTINE"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "moul"
+palegis_name = "MOUL"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "rozzi"
+palegis_name = "ROZZI"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "smith"
+palegis_name = "SMITH"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "gillen"
+palegis_name = "GILLEN"
+role = "co"
+seq = 5

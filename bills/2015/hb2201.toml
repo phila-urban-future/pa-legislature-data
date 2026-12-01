@@ -1,0 +1,101 @@
+bill_id = "hb2201"
+chamber = "house"
+outcome = "died"
+palegis_id = "20150HB2201"
+prime_sponsor = "barbin"
+session_year = "2015"
+status = "Referred to HEALTH, June 22, 2016 [House]"
+title = "An Act amending Title 35 (Health and Safety) of the Pennsylvania Consolidated Statutes, providing for emergency overdose involuntary commitment."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2015/hb2201"
+
+[[actions]]
+action = "Referred to"
+body = "HEALTH"
+chamber = "house"
+date = "2016-06-22"
+full_action = "Referred to HEALTH, June 22, 2016 [House]"
+pn = "3597"
+seq = 1
+
+[[printers_numbers]]
+pn = "3597"
+seq = 1
+
+[[sponsors]]
+member_id = "barbin"
+palegis_name = "BARBIN"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "readshaw"
+palegis_name = "READSHAW"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "snyder"
+palegis_name = "SNYDER"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "mustio"
+palegis_name = "MUSTIO"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "gibbons"
+palegis_name = "GIBBONS"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "millard"
+palegis_name = "MILLARD"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "caltagirone"
+palegis_name = "CALTAGIRONE"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "o_brien"
+palegis_name = "O'BRIEN"
+role = "co"
+seq = 7
+
+[[sponsors]]
+member_id = "godshall"
+palegis_name = "GODSHALL"
+role = "co"
+seq = 8
+
+[[sponsors]]
+member_id = "mcneill"
+palegis_name = "McNEILL"
+role = "co"
+seq = 9
+
+[[sponsors]]
+member_id = "murt"
+palegis_name = "MURT"
+role = "co"
+seq = 10
+
+[[sponsors]]
+member_id = "farry_h142"
+palegis_name = "FARRY"
+role = "co"
+seq = 11
+
+[[sponsors]]
+member_id = "savage"
+palegis_name = "SAVAGE"
+role = "co"
+seq = 12

@@ -1,0 +1,29 @@
+bill_id = "hr254"
+chamber = "house"
+outcome = "died"
+palegis_id = "20230HR0254"
+prime_sponsor = "cutler"
+session_year = "2023"
+status = "Referred to RULES, Oct. 31, 2023 [House]"
+title = "A Resolution amending House Rule 21(b), further providing for consideration of bills."
+type = "House Resolution"
+url = "https://www.palegis.us/legislation/bills/2023/hr254"
+
+[[actions]]
+action = "Referred to"
+body = "RULES"
+chamber = "house"
+date = "2023-10-31"
+full_action = "Referred to RULES, Oct. 31, 2023 [House]"
+pn = "2239"
+seq = 1
+
+[[printers_numbers]]
+pn = "2239"
+seq = 1
+
+[[sponsors]]
+member_id = "cutler"
+palegis_name = "CUTLER"
+role = "prime"
+seq = 0

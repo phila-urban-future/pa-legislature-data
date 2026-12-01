@@ -1,0 +1,41 @@
+bill_id = "hb809"
+chamber = "house"
+outcome = "died"
+palegis_id = "20170HB0809"
+prime_sponsor = "murt"
+session_year = "2017"
+status = "Referred to GAMING OVERSIGHT, March 10, 2017 [House]"
+title = "An Act amending Title 4 (Amusements) of the Pennsylvania Consolidated Statutes, in Pennsylvania Gaming Control Board, further providing for collection of fees and fines; and, in revenues, further providing for slot machine licensee deposits."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2017/hb809"
+
+[[actions]]
+action = "Referred to"
+body = "GAMING OVERSIGHT"
+chamber = "house"
+date = "2017-03-10"
+full_action = "Referred to GAMING OVERSIGHT, March 10, 2017 [House]"
+pn = "0888"
+seq = 1
+
+[[printers_numbers]]
+pn = "0888"
+seq = 1
+
+[[sponsors]]
+member_id = "murt"
+palegis_name = "MURT"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "baker_h68"
+palegis_name = "BAKER"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "tallman"
+palegis_name = "TALLMAN"
+role = "co"
+seq = 2

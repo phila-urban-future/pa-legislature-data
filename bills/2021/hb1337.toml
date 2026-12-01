@@ -1,0 +1,95 @@
+bill_id = "hb1337"
+chamber = "house"
+outcome = "died"
+palegis_id = "20210HB1337"
+prime_sponsor = "sims"
+session_year = "2021"
+status = "Referred to STATE GOVERNMENT, May 5, 2021 [House]"
+title = "An Act amending Title 25 (Elections) of the Pennsylvania Consolidated Statutes, in records, providing for electronic database."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2021/hb1337"
+
+[[actions]]
+action = "Referred to"
+body = "STATE GOVERNMENT"
+chamber = "house"
+date = "2021-05-05"
+full_action = "Referred to STATE GOVERNMENT, May 5, 2021 [House]"
+pn = "1434"
+seq = 1
+
+[[printers_numbers]]
+pn = "1434"
+seq = 1
+
+[[sponsors]]
+member_id = "sims"
+palegis_name = "SIMS"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "hill_evans"
+palegis_name = "HILL-EVANS"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "sanchez"
+palegis_name = "SANCHEZ"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "isaacson"
+palegis_name = "ISAACSON"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "schlossberg"
+palegis_name = "SCHLOSSBERG"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "lee"
+palegis_name = "LEE"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "webster"
+palegis_name = "WEBSTER"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "innamorato"
+palegis_name = "INNAMORATO"
+role = "co"
+seq = 7
+
+[[sponsors]]
+member_id = "schweyer_h22"
+palegis_name = "SCHWEYER"
+role = "co"
+seq = 8
+
+[[sponsors]]
+member_id = "mcclinton"
+palegis_name = "McCLINTON"
+role = "co"
+seq = 9
+
+[[sponsors]]
+member_id = "kinkead"
+palegis_name = "KINKEAD"
+role = "co"
+seq = 10
+
+[[sponsors]]
+member_id = "rozzi"
+palegis_name = "ROZZI"
+role = "co"
+seq = 11

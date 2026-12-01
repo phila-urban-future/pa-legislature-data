@@ -1,0 +1,47 @@
+bill_id = "hb1591"
+chamber = "house"
+outcome = "died"
+palegis_id = "20230HB1591"
+prime_sponsor = "conklin"
+session_year = "2023"
+status = "Referred to JUDICIARY, July 25, 2023 [House]"
+title = "An Act requiring persons convicted of arson and related offenses to register with local authorities; providing for duties of the Pennsylvania State Police and the Pennsylvania Parole Board; and imposing a penalty."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2023/hb1591"
+
+[[actions]]
+action = "Referred to"
+body = "JUDICIARY"
+chamber = "house"
+date = "2023-07-25"
+full_action = "Referred to JUDICIARY, July 25, 2023 [House]"
+pn = "1871"
+seq = 1
+
+[[printers_numbers]]
+pn = "1871"
+seq = 1
+
+[[sponsors]]
+member_id = "conklin"
+palegis_name = "CONKLIN"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "hill_evans"
+palegis_name = "HILL-EVANS"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "kinsey"
+palegis_name = "KINSEY"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "probst"
+palegis_name = "PROBST"
+role = "co"
+seq = 3

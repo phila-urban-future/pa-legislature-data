@@ -1,0 +1,47 @@
+bill_id = "sb761"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20190SB0761"
+prime_sponsor = "gordner"
+session_year = "2019"
+status = "Referred to BANKING AND INSURANCE, June 12, 2019 [Senate]"
+title = "An Act amending the act of March 20, 2002 (P.L.154, No.13), known as the Medical Care Availability and Reduction of Error (Mcare) Act, in medical professional liability, further providing for informed consent."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2019/sb761"
+
+[[actions]]
+action = "Referred to"
+body = "BANKING AND INSURANCE"
+chamber = "senate"
+date = "2019-06-12"
+full_action = "Referred to BANKING AND INSURANCE, June 12, 2019 [Senate]"
+pn = "0960"
+seq = 1
+
+[[printers_numbers]]
+pn = "0960"
+seq = 1
+
+[[sponsors]]
+member_id = "gordner"
+palegis_name = "GORDNER"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "baker"
+palegis_name = "BAKER"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "mensch"
+palegis_name = "MENSCH"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "ward_kim"
+palegis_name = "K. WARD"
+role = "co"
+seq = 3

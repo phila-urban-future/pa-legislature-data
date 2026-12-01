@@ -1,0 +1,65 @@
+bill_id = "sb998"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20170SB0998"
+prime_sponsor = "costa"
+session_year = "2017"
+status = "Referred to EDUCATION, Sept. 17, 2018 [Senate]"
+title = "An Act establishing the School Counselor Loan Forgiveness Program and providing for the powers and duties of the Pennsylvania Higher Education Assistance Agency."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2017/sb998"
+
+[[actions]]
+action = "Referred to"
+body = "EDUCATION"
+chamber = "senate"
+date = "2018-09-17"
+full_action = "Referred to EDUCATION, Sept. 17, 2018 [Senate]"
+pn = "1981"
+seq = 1
+
+[[printers_numbers]]
+pn = "1981"
+seq = 1
+
+[[sponsors]]
+member_id = "costa"
+palegis_name = "COSTA"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "schwank"
+palegis_name = "SCHWANK"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "street"
+palegis_name = "STREET"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "rafferty"
+palegis_name = "RAFFERTY"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "yudichak"
+palegis_name = "YUDICHAK"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "reschenthaler"
+palegis_name = "RESCHENTHALER"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "brewster"
+palegis_name = "BREWSTER"
+role = "co"
+seq = 6

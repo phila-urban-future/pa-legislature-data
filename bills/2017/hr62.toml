@@ -1,0 +1,53 @@
+bill_id = "hr62"
+chamber = "house"
+outcome = "died"
+palegis_id = "20170HR0062"
+prime_sponsor = "costa_h21"
+session_year = "2017"
+status = "Referred to RULES, Feb. 3, 2017 [House]"
+title = "A Resolution amending House Rule 56."
+type = "House Resolution"
+url = "https://www.palegis.us/legislation/bills/2017/hr62"
+
+[[actions]]
+action = "Referred to"
+body = "RULES"
+chamber = "house"
+date = "2017-02-03"
+full_action = "Referred to RULES, Feb. 3, 2017 [House]"
+pn = "0296"
+seq = 1
+
+[[printers_numbers]]
+pn = "0296"
+seq = 1
+
+[[sponsors]]
+member_id = "costa_h21"
+palegis_name = "D. COSTA"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "snyder"
+palegis_name = "SNYDER"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "mcneill"
+palegis_name = "McNEILL"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "deluca"
+palegis_name = "DeLUCA"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "thomas"
+palegis_name = "THOMAS"
+role = "co"
+seq = 4

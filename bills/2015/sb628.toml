@@ -1,0 +1,41 @@
+bill_id = "sb628"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20150SB0628"
+prime_sponsor = "wozniak"
+session_year = "2015"
+status = "Referred to PUBLIC HEALTH AND WELFARE, March 13, 2015 [Senate]"
+title = "An Act amending the act of April 9, 1929 (P.L.177, No.175), known as The Administrative Code of 1929, in administrative organization, abolishing the Department of Drug and Alcohol programs; in powers and duties of the Department of Health and its departmental Administrative and Advisory Board, transferring the Department of Drug and Alcohol's powers and duties to the Department of Health; and, in powers and duties of the Department of Drug and Alcohol Programs, making a repeal."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2015/sb628"
+
+[[actions]]
+action = "Referred to"
+body = "PUBLIC HEALTH AND WELFARE"
+chamber = "senate"
+date = "2015-03-13"
+full_action = "Referred to PUBLIC HEALTH AND WELFARE, March 13, 2015 [Senate]"
+pn = "0624"
+seq = 1
+
+[[printers_numbers]]
+pn = "0624"
+seq = 1
+
+[[sponsors]]
+member_id = "wozniak"
+palegis_name = "WOZNIAK"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "folmer"
+palegis_name = "FOLMER"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "vance"
+palegis_name = "VANCE"
+role = "co"
+seq = 2

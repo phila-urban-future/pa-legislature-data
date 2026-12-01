@@ -1,0 +1,47 @@
+bill_id = "hr214"
+chamber = "house"
+outcome = "died"
+palegis_id = "20210HR0214"
+prime_sponsor = "rabb"
+session_year = "2021"
+status = "Referred to LABOR AND INDUSTRY, June 24, 2022 [House]"
+title = "A Resolution directing the Legislative Budget and Finance Committee to conduct a study of implementing a four-day workweek or other flexible work schedules for certain executive branch nonsecurity employees."
+type = "House Resolution"
+url = "https://www.palegis.us/legislation/bills/2021/hr214"
+
+[[actions]]
+action = "Referred to"
+body = "LABOR AND INDUSTRY"
+chamber = "house"
+date = "2022-06-24"
+full_action = "Referred to LABOR AND INDUSTRY, June 24, 2022 [House]"
+pn = "3308"
+seq = 1
+
+[[printers_numbers]]
+pn = "3308"
+seq = 1
+
+[[sponsors]]
+member_id = "rabb"
+palegis_name = "RABB"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "innamorato"
+palegis_name = "INNAMORATO"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "sanchez"
+palegis_name = "SANCHEZ"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "gillen"
+palegis_name = "GILLEN"
+role = "co"
+seq = 3

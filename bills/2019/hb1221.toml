@@ -1,0 +1,59 @@
+bill_id = "hb1221"
+chamber = "house"
+outcome = "died"
+palegis_id = "20190HB1221"
+prime_sponsor = "cruz"
+session_year = "2019"
+status = "Referred to COMMERCE, April 15, 2019 [House]"
+title = "An Act providing for bisphenol A-free container products."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2019/hb1221"
+
+[[actions]]
+action = "Referred to"
+body = "COMMERCE"
+chamber = "house"
+date = "2019-04-15"
+full_action = "Referred to COMMERCE, April 15, 2019 [House]"
+pn = "1427"
+seq = 1
+
+[[printers_numbers]]
+pn = "1427"
+seq = 1
+
+[[sponsors]]
+member_id = "cruz"
+palegis_name = "CRUZ"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "schweyer_h22"
+palegis_name = "SCHWEYER"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "hill_evans"
+palegis_name = "HILL-EVANS"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "mcneill"
+palegis_name = "McNEILL"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "otten"
+palegis_name = "OTTEN"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "millard"
+palegis_name = "MILLARD"
+role = "co"
+seq = 5

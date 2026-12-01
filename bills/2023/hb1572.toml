@@ -1,0 +1,59 @@
+bill_id = "hb1572"
+chamber = "house"
+outcome = "died"
+palegis_id = "20230HB1572"
+prime_sponsor = "ciresi"
+session_year = "2023"
+status = "Referred to GAME AND FISHERIES, July 18, 2023 [House]"
+title = "An Act amending Title 34 (Game) of the Pennsylvania Consolidated Statutes, in Pennsylvania Game Commission, further providing for organization of commission and for meetings of commission."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2023/hb1572"
+
+[[actions]]
+action = "Referred to"
+body = "GAME AND FISHERIES"
+chamber = "house"
+date = "2023-07-18"
+full_action = "Referred to GAME AND FISHERIES, July 18, 2023 [House]"
+pn = "1848"
+seq = 1
+
+[[printers_numbers]]
+pn = "1848"
+seq = 1
+
+[[sponsors]]
+member_id = "ciresi"
+palegis_name = "CIRESI"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "rozzi"
+palegis_name = "ROZZI"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "sanchez"
+palegis_name = "SANCHEZ"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "madden"
+palegis_name = "MADDEN"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "neilson"
+palegis_name = "NEILSON"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "green"
+palegis_name = "GREEN"
+role = "co"
+seq = 5

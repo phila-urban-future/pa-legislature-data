@@ -1,0 +1,41 @@
+bill_id = "hb314"
+chamber = "house"
+outcome = "died"
+palegis_id = "20150HB0314"
+prime_sponsor = "thomas"
+session_year = "2015"
+status = "Referred to JUDICIARY, Feb. 3, 2015 [House]"
+title = "An Act amending Title 23 (Domestic Relations) of the Pennsylvania Consolidated Statutes, in liability for tortious acts of children, further providing for establishing liability in criminal or juvenile proceedings."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2015/hb314"
+
+[[actions]]
+action = "Referred to"
+body = "JUDICIARY"
+chamber = "house"
+date = "2015-02-03"
+full_action = "Referred to JUDICIARY, Feb. 3, 2015 [House]"
+pn = "0321"
+seq = 1
+
+[[printers_numbers]]
+pn = "0321"
+seq = 1
+
+[[sponsors]]
+member_id = "thomas"
+palegis_name = "THOMAS"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "bishop"
+palegis_name = "BISHOP"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "cohen"
+palegis_name = "COHEN"
+role = "co"
+seq = 2

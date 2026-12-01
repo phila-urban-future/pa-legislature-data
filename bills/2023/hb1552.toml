@@ -1,0 +1,29 @@
+bill_id = "hb1552"
+chamber = "house"
+outcome = "died"
+palegis_id = "20230HB1552"
+prime_sponsor = "j_harris"
+session_year = "2023"
+status = "Referred to APPROPRIATIONS, June 29, 2023 [House]"
+title = "An Act to provide appropriations from the General Fund for the expenses of the Executive, Legislative and Judicial Departments of the Commonwealth, the public debt and the public schools for the fiscal year July 1, 2023, to June 30, 2024, and for the payment of bills incurred and remaining unpaid at the close of the fiscal year ending June 30, 2023; to provide appropriations from special funds and accounts to the Executive and Judicial Departments for the fiscal year July 1, 2023, to June 30, 2024, and for the payment of bills remaining unpaid at the close of the fiscal year ending June 30, 2023; to provide for the appropriation of Federal funds to the Executive and Judicial Departments for the fiscal year July 1, 2023, to June 30, 2024, and for the payment of bills remaining unpaid at the close of the fiscal year ending June 30, 2023."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2023/hb1552"
+
+[[actions]]
+action = "Referred to"
+body = "APPROPRIATIONS"
+chamber = "house"
+date = "2023-06-29"
+full_action = "Referred to APPROPRIATIONS, June 29, 2023 [House]"
+pn = "1800"
+seq = 1
+
+[[printers_numbers]]
+pn = "1800"
+seq = 1
+
+[[sponsors]]
+member_id = "j_harris"
+palegis_name = "J.HARRIS"
+role = "prime"
+seq = 0

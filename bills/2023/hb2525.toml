@@ -1,0 +1,96 @@
+bill_id = "hb2525"
+chamber = "house"
+outcome = "died"
+palegis_id = "20230HB2525"
+prime_sponsor = "rabb"
+session_year = "2023"
+status = "Laid on the table, Oct. 2, 2024 [House]"
+title = "An Act amending the act of December 17, 1968 (P.L.1224, No.387), known as the Unfair Trade Practices and Consumer Protection Law, further providing for definitions and for private actions."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2023/hb2525"
+
+[[actions]]
+action = "Referred to"
+body = "JUDICIARY"
+chamber = "house"
+date = "2024-08-06"
+full_action = "Referred to JUDICIARY, Aug. 6, 2024 [House]"
+pn = "3551"
+seq = 1
+
+[[actions]]
+action = "Reported as committed"
+body = "JUDICIARY"
+chamber = "house"
+date = "2024-10-02"
+full_action = "Reported as committed, Oct. 2, 2024 [House]"
+pn = "3551"
+seq = 2
+
+[[actions]]
+action = "First consideration"
+chamber = "house"
+date = "2024-10-02"
+full_action = "First consideration, Oct. 2, 2024 [House]"
+pn = "3551"
+seq = 3
+
+[[actions]]
+action = "Laid on the table"
+chamber = "house"
+date = "2024-10-02"
+full_action = "Laid on the table, Oct. 2, 2024 [House]"
+pn = "3551"
+seq = 4
+
+[[printers_numbers]]
+pn = "3551"
+seq = 1
+
+[[sponsors]]
+member_id = "rabb"
+palegis_name = "RABB"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "sanchez"
+palegis_name = "SANCHEZ"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "waxman"
+palegis_name = "WAXMAN"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "munroe"
+palegis_name = "MUNROE"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "isaacson"
+palegis_name = "ISAACSON"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "daley"
+palegis_name = "DALEY"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "green"
+palegis_name = "GREEN"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "pielli"
+palegis_name = "PIELLI"
+role = "co"
+seq = 7

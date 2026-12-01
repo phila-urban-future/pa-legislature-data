@@ -1,0 +1,59 @@
+bill_id = "hb1999"
+chamber = "house"
+outcome = "died"
+palegis_id = "20190HB1999"
+prime_sponsor = "withdrew"
+session_year = "2019"
+status = "Referred to AGRICULTURE AND RURAL AFFAIRS, Oct. 25, 2019 [House]"
+title = "An Act amending the act of July 10, 1981 (P.L.234, No.76), known as the Donated Food Limited Liability Act, further providing for donor immunity."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2019/hb1999"
+
+[[actions]]
+action = "Referred to"
+body = "AGRICULTURE AND RURAL AFFAIRS"
+chamber = "house"
+date = "2019-10-25"
+full_action = "Referred to AGRICULTURE AND RURAL AFFAIRS, Oct. 25, 2019 [House]"
+pn = "2800"
+seq = 1
+
+[[printers_numbers]]
+pn = "2800"
+seq = 1
+
+[[sponsors]]
+member_id = "withdrew"
+palegis_name = "PRIME SPONSOR WITHDREW"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "driscoll"
+palegis_name = "DRISCOLL"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "howard"
+palegis_name = "HOWARD"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "solomon"
+palegis_name = "SOLOMON"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "youngblood"
+palegis_name = "YOUNGBLOOD"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "malagari"
+palegis_name = "MALAGARI"
+role = "co"
+seq = 5

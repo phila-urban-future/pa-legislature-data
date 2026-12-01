@@ -1,0 +1,59 @@
+bill_id = "hb855"
+chamber = "house"
+outcome = "died"
+palegis_id = "20170HB0855"
+prime_sponsor = "tallman"
+session_year = "2017"
+status = "Referred to CHILDREN AND YOUTH, March 13, 2017 [House]"
+title = "An Act providing for parental rights protection."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2017/hb855"
+
+[[actions]]
+action = "Referred to"
+body = "CHILDREN AND YOUTH"
+chamber = "house"
+date = "2017-03-13"
+full_action = "Referred to CHILDREN AND YOUTH, March 13, 2017 [House]"
+pn = "0937"
+seq = 1
+
+[[printers_numbers]]
+pn = "0937"
+seq = 1
+
+[[sponsors]]
+member_id = "tallman"
+palegis_name = "TALLMAN"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "pickett"
+palegis_name = "PICKETT"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "miller_brett"
+palegis_name = "B. MILLER"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "moul"
+palegis_name = "MOUL"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "zimmerman"
+palegis_name = "ZIMMERMAN"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "metcalfe"
+palegis_name = "METCALFE"
+role = "co"
+seq = 5

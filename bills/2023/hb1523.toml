@@ -1,0 +1,35 @@
+bill_id = "hb1523"
+chamber = "house"
+outcome = "died"
+palegis_id = "20230HB1523"
+prime_sponsor = "delozier"
+session_year = "2023"
+status = "Referred to JUDICIARY, June 27, 2023 [House]"
+title = "An Act amending Title 42 (Judiciary and Judicial Procedure) of the Pennsylvania Consolidated Statutes, in bonds and recognizances, providing for use of cash bail."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2023/hb1523"
+
+[[actions]]
+action = "Referred to"
+body = "JUDICIARY"
+chamber = "house"
+date = "2023-06-27"
+full_action = "Referred to JUDICIARY, June 27, 2023 [House]"
+pn = "1746"
+seq = 1
+
+[[printers_numbers]]
+pn = "1746"
+seq = 1
+
+[[sponsors]]
+member_id = "delozier"
+palegis_name = "DELOZIER"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "gillen"
+palegis_name = "GILLEN"
+role = "co"
+seq = 1

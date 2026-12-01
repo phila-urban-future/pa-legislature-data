@@ -1,0 +1,69 @@
+bill_id = "hr653"
+chamber = "house"
+outcome = "passed"
+palegis_id = "20150HR0653"
+prime_sponsor = "matzie"
+session_year = "2015"
+status = "(Remarks see House Journal Page 74-75), Jan. 27, 2016 [House]"
+title = "A Resolution recognizing the 100th anniversary of the awarding of Old Economy Village to the Commonwealth."
+type = "House Resolution"
+url = "https://www.palegis.us/legislation/bills/2015/hr653"
+
+[[actions]]
+action = "INTRODUCED AS NONCONTROVERSIAL RESOLUTION UNDER RULE 35"
+chamber = "house"
+date = "2016-01-25"
+full_action = "INTRODUCED AS NONCONTROVERSIAL RESOLUTION UNDER RULE 35, Jan. 25, 2016 [House]"
+pn = "2752"
+seq = 1
+
+[[actions]]
+action = "Adopted"
+chamber = "house"
+date = "2016-01-27"
+full_action = "Adopted, Jan. 27, 2016 (190-0) [House]"
+pn = "2752"
+seq = 2
+tally = "190-0"
+
+[[actions]]
+action = "(Remarks see House Journal Page"
+chamber = "house"
+date = "2016-01-27"
+full_action = "(Remarks see House Journal Page 74-75), Jan. 27, 2016 [House]"
+pn = "2752"
+seq = 3
+
+[[printers_numbers]]
+pn = "2752"
+seq = 1
+
+[[sponsors]]
+member_id = "matzie"
+palegis_name = "MATZIE"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "gibbons"
+palegis_name = "GIBBONS"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "christiana"
+palegis_name = "CHRISTIANA"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "marshall"
+palegis_name = "MARSHALL"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "rapp"
+palegis_name = "RAPP"
+role = "co"
+seq = 4

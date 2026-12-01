@@ -1,0 +1,41 @@
+bill_id = "hb1548"
+chamber = "house"
+outcome = "died"
+palegis_id = "20150HB1548"
+prime_sponsor = "dush_h66"
+session_year = "2015"
+status = "Referred to JUDICIARY, Sept. 29, 2015 [House]"
+title = "An Act amending the act of October 15, 1980 (P.L.950, No.164), known as the Commonwealth Attorneys Act, in Office of Attorney General, further providing for legal advice and civil matters."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2015/hb1548"
+
+[[actions]]
+action = "Referred to"
+body = "JUDICIARY"
+chamber = "house"
+date = "2015-09-29"
+full_action = "Referred to JUDICIARY, Sept. 29, 2015 [House]"
+pn = "2231"
+seq = 1
+
+[[printers_numbers]]
+pn = "2231"
+seq = 1
+
+[[sponsors]]
+member_id = "dush_h66"
+palegis_name = "DUSH"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "farry_h142"
+palegis_name = "FARRY"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "murt"
+palegis_name = "MURT"
+role = "co"
+seq = 2

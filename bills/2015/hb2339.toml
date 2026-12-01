@@ -1,0 +1,29 @@
+bill_id = "hb2339"
+chamber = "house"
+outcome = "died"
+palegis_id = "20150HB2339"
+prime_sponsor = "petrarca"
+session_year = "2015"
+status = "Referred to FINANCE, Sept. 15, 2016 [House]"
+title = "An Act amending the act of March 4, 1971 (P.L.6, No.2), known as the Tax Reform Code of 1971, in tobacco products tax, eliminating the tax on electronic cigarettes."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2015/hb2339"
+
+[[actions]]
+action = "Referred to"
+body = "FINANCE"
+chamber = "house"
+date = "2016-09-15"
+full_action = "Referred to FINANCE, Sept. 15, 2016 [House]"
+pn = "3851"
+seq = 1
+
+[[printers_numbers]]
+pn = "3851"
+seq = 1
+
+[[sponsors]]
+member_id = "petrarca"
+palegis_name = "PETRARCA"
+role = "prime"
+seq = 0

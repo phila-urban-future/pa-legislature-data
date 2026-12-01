@@ -1,0 +1,90 @@
+bill_id = "hb2640"
+chamber = "house"
+outcome = "died"
+palegis_id = "20170HB2640"
+prime_sponsor = "mako"
+session_year = "2017"
+status = "Laid on the table, Sept. 25, 2018 [House]"
+title = "An Act amending the act of July 7, 1980 (P.L.380, No.97), known as the Solid Waste Management Act, in general provisions, further providing for powers and duties of the department."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2017/hb2640"
+
+[[actions]]
+action = "Referred to"
+body = "ENVIRONMENTAL RESOURCES AND ENERGY"
+chamber = "house"
+date = "2018-09-13"
+full_action = "Referred to ENVIRONMENTAL RESOURCES AND ENERGY, Sept. 13, 2018 [House]"
+pn = "3988"
+seq = 1
+
+[[actions]]
+action = "Reported as committed"
+body = "ENVIRONMENTAL RESOURCES AND ENERGY"
+chamber = "house"
+date = "2018-09-25"
+full_action = "Reported as committed, Sept. 25, 2018 [House]"
+pn = "3988"
+seq = 2
+
+[[actions]]
+action = "First consideration"
+chamber = "house"
+date = "2018-09-25"
+full_action = "First consideration, Sept. 25, 2018 [House]"
+pn = "3988"
+seq = 3
+
+[[actions]]
+action = "Laid on the table"
+chamber = "house"
+date = "2018-09-25"
+full_action = "Laid on the table, Sept. 25, 2018 [House]"
+pn = "3988"
+seq = 4
+
+[[printers_numbers]]
+pn = "3988"
+seq = 1
+
+[[sponsors]]
+member_id = "mako"
+palegis_name = "MAKO"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "ward_h80"
+palegis_name = "WARD"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "hill_evans"
+palegis_name = "HILL-EVANS"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "bernstine_h10"
+palegis_name = "BERNSTINE"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "rothman_h87"
+palegis_name = "ROTHMAN"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "keefer_h92"
+palegis_name = "KEEFER"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "mcneill"
+palegis_name = "J. McNEILL"
+role = "co"
+seq = 6

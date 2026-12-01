@@ -1,0 +1,65 @@
+bill_id = "sb1260"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20170SB1260"
+prime_sponsor = "argall"
+session_year = "2017"
+status = "Referred to STATE GOVERNMENT, Sept. 21, 2018 [Senate]"
+title = "An Act amending the act of April 9, 1929 (P.L.177, No.175), known as The Administrative Code of 1929, in powers and duties of the Department of General Services and its departmental administrative and advisory boards and commissions, providing for report of State facilities owned or leased."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2017/sb1260"
+
+[[actions]]
+action = "Referred to"
+body = "STATE GOVERNMENT"
+chamber = "senate"
+date = "2018-09-21"
+full_action = "Referred to STATE GOVERNMENT, Sept. 21, 2018 [Senate]"
+pn = "1990"
+seq = 1
+
+[[printers_numbers]]
+pn = "1990"
+seq = 1
+
+[[sponsors]]
+member_id = "argall"
+palegis_name = "ARGALL"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "vulakovich"
+palegis_name = "VULAKOVICH"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "martin"
+palegis_name = "MARTIN"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "eichelberger"
+palegis_name = "EICHELBERGER"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "browne"
+palegis_name = "BROWNE"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "folmer"
+palegis_name = "FOLMER"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "regan"
+palegis_name = "REGAN"
+role = "co"
+seq = 6

@@ -1,0 +1,65 @@
+bill_id = "hb2403"
+chamber = "house"
+outcome = "died"
+palegis_id = "20150HB2403"
+prime_sponsor = "santora"
+session_year = "2015"
+status = "Referred to ENVIRONMENTAL RESOURCES AND ENERGY, Oct. 17, 2016 [House]"
+title = "An Act amending the act of June 22, 1937 (P.L.1987, No.394), known as The Clean Streams Law, in other pollutions and potential pollution, further providing for potential pollution."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2015/hb2403"
+
+[[actions]]
+action = "Referred to"
+body = "ENVIRONMENTAL RESOURCES AND ENERGY"
+chamber = "house"
+date = "2016-10-17"
+full_action = "Referred to ENVIRONMENTAL RESOURCES AND ENERGY, Oct. 17, 2016 [House]"
+pn = "4023"
+seq = 1
+
+[[printers_numbers]]
+pn = "4023"
+seq = 1
+
+[[sponsors]]
+member_id = "santora"
+palegis_name = "SANTORA"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "james"
+palegis_name = "JAMES"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "pickett"
+palegis_name = "PICKETT"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "saylor"
+palegis_name = "SAYLOR"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "deasy"
+palegis_name = "DEASY"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "grove"
+palegis_name = "GROVE"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "zimmerman"
+palegis_name = "ZIMMERMAN"
+role = "co"
+seq = 6

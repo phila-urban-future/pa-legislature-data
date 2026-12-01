@@ -1,0 +1,47 @@
+bill_id = "hb1533"
+chamber = "house"
+outcome = "died"
+palegis_id = "20230HB1533"
+prime_sponsor = "pisciottano_h38"
+session_year = "2023"
+status = "Referred to TRANSPORTATION, June 28, 2023 [House]"
+title = "An Act amending Title 75 (Vehicles) of the Pennsylvania Consolidated Statutes, in equipment standards, further providing for unlawful activities; in other required equipment, further providing for restraint systems; and abrogating regulations."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2023/hb1533"
+
+[[actions]]
+action = "Referred to"
+body = "TRANSPORTATION"
+chamber = "house"
+date = "2023-06-28"
+full_action = "Referred to TRANSPORTATION, June 28, 2023 [House]"
+pn = "1775"
+seq = 1
+
+[[printers_numbers]]
+pn = "1775"
+seq = 1
+
+[[sponsors]]
+member_id = "pisciottano_h38"
+palegis_name = "PISCIOTTANO"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "sanchez"
+palegis_name = "SANCHEZ"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "ciresi"
+palegis_name = "CIRESI"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "marshall"
+palegis_name = "MARSHALL"
+role = "co"
+seq = 3

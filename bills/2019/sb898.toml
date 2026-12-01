@@ -1,0 +1,47 @@
+bill_id = "sb898"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20190SB0898"
+prime_sponsor = "schwank"
+session_year = "2019"
+status = "Referred to HEALTH AND HUMAN SERVICES, Oct. 15, 2019 [Senate]"
+title = "An Act amending the act of April 9, 1929 (P.L.177, No.175), known as The Administrative Code of 1929, in powers and duties of the Department of Drug and Alcohol Programs, further providing for department powers and duties and establishing the Drug and Alcohol Facility License Account; and making inconsistent repeals of certain provisions of the Human Services Code."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2019/sb898"
+
+[[actions]]
+action = "Referred to"
+body = "HEALTH AND HUMAN SERVICES"
+chamber = "senate"
+date = "2019-10-15"
+full_action = "Referred to HEALTH AND HUMAN SERVICES, Oct. 15, 2019 [Senate]"
+pn = "1254"
+seq = 1
+
+[[printers_numbers]]
+pn = "1254"
+seq = 1
+
+[[sponsors]]
+member_id = "schwank"
+palegis_name = "SCHWANK"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "yaw"
+palegis_name = "YAW"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "blake"
+palegis_name = "BLAKE"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "yudichak"
+palegis_name = "YUDICHAK"
+role = "co"
+seq = 3

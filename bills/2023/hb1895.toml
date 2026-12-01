@@ -1,0 +1,47 @@
+bill_id = "hb1895"
+chamber = "house"
+outcome = "died"
+palegis_id = "20230HB1895"
+prime_sponsor = "major"
+session_year = "2023"
+status = "Referred to FINANCE, Dec. 8, 2023 [House]"
+title = "An Act amending Title 11 (Cities) of the Pennsylvania Consolidated Statutes, in taxation, further providing for tax levies."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2023/hb1895"
+
+[[actions]]
+action = "Referred to"
+body = "FINANCE"
+chamber = "house"
+date = "2023-12-08"
+full_action = "Referred to FINANCE, Dec. 8, 2023 [House]"
+pn = "2380"
+seq = 1
+
+[[printers_numbers]]
+pn = "2380"
+seq = 1
+
+[[sponsors]]
+member_id = "major"
+palegis_name = "MAJOR"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "oberlander"
+palegis_name = "OBERLANDER"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "daley"
+palegis_name = "DALEY"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "mcneill"
+palegis_name = "McNEILL"
+role = "co"
+seq = 3

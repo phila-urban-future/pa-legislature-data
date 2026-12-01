@@ -1,0 +1,35 @@
+bill_id = "sb1212"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20230SB1212"
+prime_sponsor = "williams_anthony"
+session_year = "2023"
+status = "Referred to LAW AND JUSTICE, May 28, 2024 [Senate]"
+title = "An Act amending Title 53 (Municipalities Generally) of the Pennsylvania Consolidated Statutes, in employees, providing for mandatory firearms training for certain law enforcement agencies."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2023/sb1212"
+
+[[actions]]
+action = "Referred to"
+body = "LAW AND JUSTICE"
+chamber = "senate"
+date = "2024-05-28"
+full_action = "Referred to LAW AND JUSTICE, May 28, 2024 [Senate]"
+pn = "1639"
+seq = 1
+
+[[printers_numbers]]
+pn = "1639"
+seq = 1
+
+[[sponsors]]
+member_id = "williams_anthony"
+palegis_name = "A. WILLIAMS"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "kane"
+palegis_name = "KANE"
+role = "co"
+seq = 1

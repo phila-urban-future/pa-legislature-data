@@ -1,0 +1,296 @@
+act_number = 20
+bill_id = "hb73"
+chamber = "house"
+outcome = "passed"
+palegis_id = "20150HB0073"
+prime_sponsor = "farry_h142"
+session_year = "2015"
+status = "Act No. 20"
+title = "An Act amending Title 42 (Judiciary and Judicial Procedure) of the Pennsylvania Consolidated Statutes, in sentencing, further providing for counseling of sexually violent predators."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2015/hb73"
+
+[[actions]]
+action = "Referred to"
+body = "JUDICIARY"
+chamber = "house"
+date = "2015-01-21"
+full_action = "Referred to JUDICIARY, Jan. 21, 2015 [House]"
+pn = "0064"
+seq = 1
+
+[[actions]]
+action = "Reported as committed"
+body = "JUDICIARY"
+chamber = "house"
+date = "2015-02-24"
+full_action = "Reported as committed, Feb. 24, 2015 [House]"
+pn = "0064"
+seq = 2
+
+[[actions]]
+action = "First consideration"
+chamber = "house"
+date = "2015-02-24"
+full_action = "First consideration, Feb. 24, 2015 [House]"
+pn = "0064"
+seq = 3
+
+[[actions]]
+action = "Laid on the table"
+chamber = "house"
+date = "2015-02-24"
+full_action = "Laid on the table, Feb. 24, 2015 [House]"
+pn = "0064"
+seq = 4
+
+[[actions]]
+action = "Removed from table"
+chamber = "house"
+date = "2015-02-25"
+full_action = "Removed from table, Feb. 25, 2015 [House]"
+pn = "0064"
+seq = 5
+
+[[actions]]
+action = "Second consideration"
+chamber = "house"
+date = "2015-02-26"
+full_action = "Second consideration, Feb. 26, 2015 [House]"
+pn = "0064"
+seq = 6
+
+[[actions]]
+action = "Re-committed to"
+body = "APPROPRIATIONS"
+chamber = "house"
+date = "2015-02-26"
+full_action = "Re-committed to APPROPRIATIONS, Feb. 26, 2015 [House]"
+pn = "0064"
+seq = 7
+
+[[actions]]
+action = "Re-reported as committed"
+body = "APPROPRIATIONS"
+chamber = "house"
+date = "2015-03-02"
+full_action = "Re-reported as committed, March 2, 2015 [House]"
+pn = "0064"
+seq = 8
+
+[[actions]]
+action = "Third consideration and final passage"
+chamber = "house"
+date = "2015-03-02"
+full_action = "Third consideration and final passage, March 2, 2015 (198-0) [House]"
+pn = "0064"
+seq = 9
+tally = "198-0"
+
+[[actions]]
+action = "In the Senate"
+chamber = "senate"
+full_action = "In the Senate [Senate]"
+pn = "0064"
+seq = 10
+
+[[actions]]
+action = "Referred to"
+body = "JUDICIARY"
+chamber = "senate"
+date = "2015-03-06"
+full_action = "Referred to JUDICIARY, March 6, 2015 [Senate]"
+pn = "0064"
+seq = 11
+
+[[actions]]
+action = "Reported as committed"
+body = "JUDICIARY"
+chamber = "senate"
+date = "2015-06-16"
+full_action = "Reported as committed, June 16, 2015 [Senate]"
+pn = "0064"
+seq = 12
+
+[[actions]]
+action = "First consideration"
+chamber = "senate"
+date = "2015-06-16"
+full_action = "First consideration, June 16, 2015 [Senate]"
+pn = "0064"
+seq = 13
+
+[[actions]]
+action = "Second consideration"
+chamber = "senate"
+date = "2015-06-28"
+full_action = "Second consideration, June 28, 2015 [Senate]"
+pn = "0064"
+seq = 14
+
+[[actions]]
+action = "Third consideration and final passage"
+chamber = "senate"
+date = "2015-06-29"
+full_action = "Third consideration and final passage, June 29, 2015 (49-0) [Senate]"
+pn = "0064"
+seq = 15
+tally = "49-0"
+
+[[actions]]
+action = "Signed in House"
+chamber = "house"
+date = "2015-06-29"
+full_action = "Signed in House, June 29, 2015 [House]"
+pn = "0064"
+seq = 16
+
+[[actions]]
+action = "Signed in Senate"
+chamber = "senate"
+date = "2015-06-30"
+full_action = "Signed in Senate, June 30, 2015 [Senate]"
+pn = "0064"
+seq = 17
+
+[[actions]]
+action = "Presented to the Governor"
+chamber = "governor"
+date = "2015-06-30"
+full_action = "Presented to the Governor, June 30, 2015"
+pn = "0064"
+seq = 18
+
+[[actions]]
+action = "Approved by the Governor"
+chamber = "governor"
+date = "2015-07-10"
+full_action = "Approved by the Governor, July 10, 2015"
+pn = "0064"
+seq = 19
+
+[[actions]]
+action = "Act No."
+chamber = "governor"
+date = "2015-07-10"
+full_action = "Act No. 20"
+pn = "0064"
+seq = 20
+
+[[printers_numbers]]
+pn = "0064"
+seq = 1
+
+[[sponsors]]
+member_id = "farry_h142"
+palegis_name = "FARRY"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "stephens"
+palegis_name = "STEPHENS"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "baker_h68"
+palegis_name = "BAKER"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "millard"
+palegis_name = "MILLARD"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "caltagirone"
+palegis_name = "CALTAGIRONE"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "o_brien"
+palegis_name = "O'BRIEN"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "costa_h21"
+palegis_name = "D. COSTA"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "keller_h86"
+palegis_name = "M. K. KELLER"
+role = "co"
+seq = 7
+
+[[sponsors]]
+member_id = "readshaw"
+palegis_name = "READSHAW"
+role = "co"
+seq = 8
+
+[[sponsors]]
+member_id = "murt"
+palegis_name = "MURT"
+role = "co"
+seq = 9
+
+[[sponsors]]
+member_id = "cohen"
+palegis_name = "COHEN"
+role = "co"
+seq = 10
+
+[[sponsors]]
+member_id = "kortz"
+palegis_name = "KORTZ"
+role = "co"
+seq = 11
+
+[[sponsors]]
+member_id = "harhart"
+palegis_name = "HARHART"
+role = "co"
+seq = 12
+
+[[sponsors]]
+member_id = "watson"
+palegis_name = "WATSON"
+role = "co"
+seq = 13
+
+[[sponsors]]
+member_id = "gillen"
+palegis_name = "GILLEN"
+role = "co"
+seq = 14
+
+[[sponsors]]
+member_id = "moul"
+palegis_name = "MOUL"
+role = "co"
+seq = 15
+
+[[sponsors]]
+member_id = "petri"
+palegis_name = "PETRI"
+role = "co"
+seq = 16
+
+[[sponsors]]
+member_id = "davis"
+palegis_name = "DAVIS"
+role = "co"
+seq = 17
+
+[[sponsors]]
+member_id = "jozwiak"
+palegis_name = "JOZWIAK"
+role = "co"
+seq = 18

@@ -1,0 +1,83 @@
+bill_id = "hr111"
+chamber = "house"
+outcome = "died"
+palegis_id = "20230HR0111"
+prime_sponsor = "shusterman"
+session_year = "2023"
+status = "Referred to HUMAN SERVICES, May 18, 2023 [House]"
+title = "A Resolution urging the Department of Human Services to increase the fee paid to guardians of incapacitated individuals."
+type = "House Resolution"
+url = "https://www.palegis.us/legislation/bills/2023/hr111"
+
+[[actions]]
+action = "Referred to"
+body = "HUMAN SERVICES"
+chamber = "house"
+date = "2023-05-18"
+full_action = "Referred to HUMAN SERVICES, May 18, 2023 [House]"
+pn = "1260"
+seq = 1
+
+[[printers_numbers]]
+pn = "1260"
+seq = 1
+
+[[sponsors]]
+member_id = "shusterman"
+palegis_name = "SHUSTERMAN"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "madden"
+palegis_name = "MADDEN"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "hanbidge"
+palegis_name = "HANBIDGE"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "hill_evans"
+palegis_name = "HILL-EVANS"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "sanchez"
+palegis_name = "SANCHEZ"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "khan"
+palegis_name = "KHAN"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "green"
+palegis_name = "GREEN"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "cepeda_freytiz"
+palegis_name = "CEPEDA-FREYTIZ"
+role = "co"
+seq = 7
+
+[[sponsors]]
+member_id = "rozzi"
+palegis_name = "ROZZI"
+role = "co"
+seq = 8
+
+[[sponsors]]
+member_id = "otten"
+palegis_name = "OTTEN"
+role = "co"
+seq = 9

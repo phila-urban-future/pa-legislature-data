@@ -1,0 +1,59 @@
+bill_id = "hb970"
+chamber = "house"
+outcome = "died"
+palegis_id = "20230HB0970"
+prime_sponsor = "gaydos"
+session_year = "2023"
+status = "Referred to STATE GOVERNMENT, April 24, 2023 [House]"
+title = "An Act amending Title 25 (Elections) of the Pennsylvania Consolidated Statutes, in preliminary provisions relating to voter registration, further providing for standardized forms and for applications; and, in voter registration, further providing for preparation and distribution of applications and providing for government service facilitation."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2023/hb970"
+
+[[actions]]
+action = "Referred to"
+body = "STATE GOVERNMENT"
+chamber = "house"
+date = "2023-04-24"
+full_action = "Referred to STATE GOVERNMENT, April 24, 2023 [House]"
+pn = "0990"
+seq = 1
+
+[[printers_numbers]]
+pn = "0990"
+seq = 1
+
+[[sponsors]]
+member_id = "gaydos"
+palegis_name = "GAYDOS"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "jozwiak"
+palegis_name = "JOZWIAK"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "zimmerman"
+palegis_name = "ZIMMERMAN"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "nelson_napoleon"
+palegis_name = "N. NELSON"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "deasy"
+palegis_name = "DEASY"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "bernstine"
+palegis_name = "BERNSTINE"
+role = "co"
+seq = 5

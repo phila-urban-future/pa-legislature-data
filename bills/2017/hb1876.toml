@@ -1,0 +1,89 @@
+bill_id = "hb1876"
+chamber = "house"
+outcome = "died"
+palegis_id = "20170HB1876"
+prime_sponsor = "rothman_h87"
+session_year = "2017"
+status = "Referred to HEALTH, Oct. 23, 2017 [House]"
+title = "An Act providing for the duty of health care providers to publish the cost of health care procedures."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2017/hb1876"
+
+[[actions]]
+action = "Referred to"
+body = "HEALTH"
+chamber = "house"
+date = "2017-10-23"
+full_action = "Referred to HEALTH, Oct. 23, 2017 [House]"
+pn = "2619"
+seq = 1
+
+[[printers_numbers]]
+pn = "2619"
+seq = 1
+
+[[sponsors]]
+member_id = "rothman_h87"
+palegis_name = "ROTHMAN"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "day"
+palegis_name = "DAY"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "stephens"
+palegis_name = "STEPHENS"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "bernstine_h10"
+palegis_name = "BERNSTINE"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "ward_h80"
+palegis_name = "WARD"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "harris_h82"
+palegis_name = "A. HARRIS"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "cox"
+palegis_name = "COX"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "grove"
+palegis_name = "GROVE"
+role = "co"
+seq = 7
+
+[[sponsors]]
+member_id = "lawrence"
+palegis_name = "LAWRENCE"
+role = "co"
+seq = 8
+
+[[sponsors]]
+member_id = "keefer_h92"
+palegis_name = "KEEFER"
+role = "co"
+seq = 9
+
+[[sponsors]]
+member_id = "irvin"
+palegis_name = "IRVIN"
+role = "co"
+seq = 10

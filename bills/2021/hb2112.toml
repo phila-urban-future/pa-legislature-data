@@ -1,0 +1,53 @@
+bill_id = "hb2112"
+chamber = "house"
+outcome = "died"
+palegis_id = "20210HB2112"
+prime_sponsor = "rabb"
+session_year = "2021"
+status = "Referred to COMMERCE, Nov. 23, 2021 [House]"
+title = "An Act amending the act of November 30, 1965 (P.L.847, No.356), known as the Banking Code of 1965, in general provisions, further providing for legal holidays; and making a related repeal."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2021/hb2112"
+
+[[actions]]
+action = "Referred to"
+body = "COMMERCE"
+chamber = "house"
+date = "2021-11-23"
+full_action = "Referred to COMMERCE, Nov. 23, 2021 [House]"
+pn = "2451"
+seq = 1
+
+[[printers_numbers]]
+pn = "2451"
+seq = 1
+
+[[sponsors]]
+member_id = "rabb"
+palegis_name = "RABB"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "nelson_napoleon"
+palegis_name = "N. NELSON"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "schlossberg"
+palegis_name = "SCHLOSSBERG"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "sanchez"
+palegis_name = "SANCHEZ"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "otten"
+palegis_name = "OTTEN"
+role = "co"
+seq = 4

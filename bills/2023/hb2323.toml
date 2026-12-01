@@ -1,0 +1,71 @@
+bill_id = "hb2323"
+chamber = "house"
+outcome = "died"
+palegis_id = "20230HB2323"
+prime_sponsor = "rozzi"
+session_year = "2023"
+status = "Referred to TRANSPORTATION, May 28, 2024 [House]"
+title = "An Act designating the bridge, identified as Bridge Key 5059, carrying State Route 2021 over Mineral Springs Creek in the City of Reading, Berks County, as the PFC Lawrence J. Deisher Memorial Bridge."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2023/hb2323"
+
+[[actions]]
+action = "Referred to"
+body = "TRANSPORTATION"
+chamber = "house"
+date = "2024-05-28"
+full_action = "Referred to TRANSPORTATION, May 28, 2024 [House]"
+pn = "3170"
+seq = 1
+
+[[printers_numbers]]
+pn = "3170"
+seq = 1
+
+[[sponsors]]
+member_id = "rozzi"
+palegis_name = "ROZZI"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "hill_evans"
+palegis_name = "HILL-EVANS"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "sanchez"
+palegis_name = "SANCHEZ"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "vitali"
+palegis_name = "VITALI"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "kinsey"
+palegis_name = "KINSEY"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "burgos"
+palegis_name = "BURGOS"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "giral"
+palegis_name = "GIRAL"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "green"
+palegis_name = "GREEN"
+role = "co"
+seq = 7

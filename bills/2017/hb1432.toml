@@ -1,0 +1,53 @@
+bill_id = "hb1432"
+chamber = "house"
+outcome = "died"
+palegis_id = "20170HB1432"
+prime_sponsor = "caltagirone"
+session_year = "2017"
+status = "Referred to FINANCE, May 24, 2017 [House]"
+title = "A Joint Resolution proposing an amendment to the Constitution of the Commonwealth of Pennsylvania, in declaration of rights, providing for prohibition against taking homes."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2017/hb1432"
+
+[[actions]]
+action = "Referred to"
+body = "FINANCE"
+chamber = "house"
+date = "2017-05-24"
+full_action = "Referred to FINANCE, May 24, 2017 [House]"
+pn = "1825"
+seq = 1
+
+[[printers_numbers]]
+pn = "1825"
+seq = 1
+
+[[sponsors]]
+member_id = "caltagirone"
+palegis_name = "CALTAGIRONE"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "gillen"
+palegis_name = "GILLEN"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "mcneill"
+palegis_name = "McNEILL"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "kinsey"
+palegis_name = "KINSEY"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "keefer_h92"
+palegis_name = "KEEFER"
+role = "co"
+seq = 4

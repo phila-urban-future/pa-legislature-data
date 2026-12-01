@@ -1,0 +1,59 @@
+bill_id = "hb1156"
+chamber = "house"
+outcome = "died"
+palegis_id = "20170HB1156"
+prime_sponsor = "cephas"
+session_year = "2017"
+status = "Referred to LIQUOR CONTROL, April 12, 2017 [House]"
+title = "An Act amending the act of April 12, 1951 (P.L.90, No.21), known as the Liquor Code, in licenses and regulations and liquor, alcohol and malt and brewed beverages, further providing for issuance, transfer or extension of hotel, restaurant and club liquor licenses."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2017/hb1156"
+
+[[actions]]
+action = "Referred to"
+body = "LIQUOR CONTROL"
+chamber = "house"
+date = "2017-04-12"
+full_action = "Referred to LIQUOR CONTROL, April 12, 2017 [House]"
+pn = "1379"
+seq = 1
+
+[[printers_numbers]]
+pn = "1379"
+seq = 1
+
+[[sponsors]]
+member_id = "cephas"
+palegis_name = "CEPHAS"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "kinsey"
+palegis_name = "KINSEY"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "bullock"
+palegis_name = "BULLOCK"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "mcclinton"
+palegis_name = "McCLINTON"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "fitzgerald"
+palegis_name = "FITZGERALD"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "donatucci"
+palegis_name = "DONATUCCI"
+role = "co"
+seq = 5

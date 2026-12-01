@@ -1,0 +1,59 @@
+bill_id = "hb1259"
+chamber = "house"
+outcome = "died"
+palegis_id = "20170HB1259"
+prime_sponsor = "freeman"
+session_year = "2017"
+status = "Referred to JUDICIARY, April 20, 2017 [House]"
+title = "An Act amending the act of June 29, 1953 (P.L.304, No.66), known as the Vital Statistics Law of 1953, in registration district administration, further providing for local registrars' compensation."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2017/hb1259"
+
+[[actions]]
+action = "Referred to"
+body = "JUDICIARY"
+chamber = "house"
+date = "2017-04-20"
+full_action = "Referred to JUDICIARY, April 20, 2017 [House]"
+pn = "1511"
+seq = 1
+
+[[printers_numbers]]
+pn = "1511"
+seq = 1
+
+[[sponsors]]
+member_id = "freeman"
+palegis_name = "FREEMAN"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "thomas"
+palegis_name = "THOMAS"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "readshaw"
+palegis_name = "READSHAW"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "schweyer_h22"
+palegis_name = "SCHWEYER"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "mcneill"
+palegis_name = "McNEILL"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "deluca"
+palegis_name = "DeLUCA"
+role = "co"
+seq = 5

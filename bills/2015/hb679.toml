@@ -1,0 +1,29 @@
+bill_id = "hb679"
+chamber = "house"
+outcome = "died"
+palegis_id = "20150HB0679"
+prime_sponsor = "hanna"
+session_year = "2015"
+status = "Referred to TRANSPORTATION, March 2, 2015 [House]"
+title = "An Act amending Title 75 (Vehicles) of the Pennsylvania Consolidated Statutes, in fees, further providing for certificate of title and for security interest."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2015/hb679"
+
+[[actions]]
+action = "Referred to"
+body = "TRANSPORTATION"
+chamber = "house"
+date = "2015-03-02"
+full_action = "Referred to TRANSPORTATION, March 2, 2015 [House]"
+pn = "0784"
+seq = 1
+
+[[printers_numbers]]
+pn = "0784"
+seq = 1
+
+[[sponsors]]
+member_id = "hanna"
+palegis_name = "HANNA"
+role = "prime"
+seq = 0

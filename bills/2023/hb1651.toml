@@ -1,0 +1,41 @@
+bill_id = "hb1651"
+chamber = "house"
+outcome = "died"
+palegis_id = "20230HB1651"
+prime_sponsor = "wentling"
+session_year = "2023"
+status = "Referred to LABOR AND INDUSTRY, Aug. 30, 2023 [House]"
+title = "An Act amending the act of June 27, 1996 (P.L.403, No.58), known as the Community and Economic Development Enhancement Act, in transfers of functions, transferring functions, duties and entities to Department of Community and Economic Development; in restructuring of certain administrative entities, providing for State Apprenticeship and Training Council; in restructuring of certain memberships and participation, providing for membership on State Apprenticeship and Training Council; and making a repeal."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2023/hb1651"
+
+[[actions]]
+action = "Referred to"
+body = "LABOR AND INDUSTRY"
+chamber = "house"
+date = "2023-08-30"
+full_action = "Referred to LABOR AND INDUSTRY, Aug. 30, 2023 [House]"
+pn = "1949"
+seq = 1
+
+[[printers_numbers]]
+pn = "1949"
+seq = 1
+
+[[sponsors]]
+member_id = "wentling"
+palegis_name = "WENTLING"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "pickett"
+palegis_name = "PICKETT"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "jones_mike"
+palegis_name = "M. JONES"
+role = "co"
+seq = 2

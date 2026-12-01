@@ -1,0 +1,35 @@
+bill_id = "hb307"
+chamber = "house"
+outcome = "died"
+palegis_id = "20210HB0307"
+prime_sponsor = "diamond"
+session_year = "2021"
+status = "Referred to FINANCE, Jan. 27, 2021 [House]"
+title = "An Act amending the act of March 4, 1971 (P.L.6, No.2), known as the Tax Reform Code of 1971, in sales and use tax, further providing for definitions, for imposition of tax and for computation of tax, repealing provisions relating to exclusions from tax and further providing for alternate imposition of tax and credits and for transfers to Public Transportation Assistance Fund; and, in special taxing authority, further providing for special taxing authority."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2021/hb307"
+
+[[actions]]
+action = "Referred to"
+body = "FINANCE"
+chamber = "house"
+date = "2021-01-27"
+full_action = "Referred to FINANCE, Jan. 27, 2021 [House]"
+pn = "0276"
+seq = 1
+
+[[printers_numbers]]
+pn = "0276"
+seq = 1
+
+[[sponsors]]
+member_id = "diamond"
+palegis_name = "DIAMOND"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "rowe"
+palegis_name = "ROWE"
+role = "co"
+seq = 1

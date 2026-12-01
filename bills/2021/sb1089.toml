@@ -1,0 +1,41 @@
+bill_id = "sb1089"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20210SB1089"
+prime_sponsor = "mastriano"
+session_year = "2021"
+status = "Referred to INTERGOVERNMENTAL OPERATIONS, Feb. 23, 2022 [Senate]"
+title = "An Act amending Title 71 (State Government) of the Pennsylvania Consolidated Statutes, in boards and offices, providing for Commonwealth Office of Management and Budget."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2021/sb1089"
+
+[[actions]]
+action = "Referred to"
+body = "INTERGOVERNMENTAL OPERATIONS"
+chamber = "senate"
+date = "2022-02-23"
+full_action = "Referred to INTERGOVERNMENTAL OPERATIONS, Feb. 23, 2022 [Senate]"
+pn = "1428"
+seq = 1
+
+[[printers_numbers]]
+pn = "1428"
+seq = 1
+
+[[sponsors]]
+member_id = "mastriano"
+palegis_name = "MASTRIANO"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "pittman"
+palegis_name = "PITTMAN"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "stefano"
+palegis_name = "STEFANO"
+role = "co"
+seq = 2

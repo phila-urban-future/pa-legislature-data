@@ -1,0 +1,41 @@
+bill_id = "hb2042"
+chamber = "house"
+outcome = "died"
+palegis_id = "20170HB2042"
+prime_sponsor = "thomas"
+session_year = "2017"
+status = "Referred to PROFESSIONAL LICENSURE, Jan. 30, 2018 [House]"
+title = 'An Act amending the act of July 2, 1993 (P.L.345, No.48), entitled "An act empowering the General Counsel or his designee to issue subpoenas for certain licensing board activities; providing for hearing examiners in the Bureau of Professional and Occupational Affairs; providing additional powers to the Commissioner of Professional and Occupational Affairs; and further providing for civil penalties and license suspension," providing for protections for licensees with mental health history.'
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2017/hb2042"
+
+[[actions]]
+action = "Referred to"
+body = "PROFESSIONAL LICENSURE"
+chamber = "house"
+date = "2018-01-30"
+full_action = "Referred to PROFESSIONAL LICENSURE, Jan. 30, 2018 [House]"
+pn = "2949"
+seq = 1
+
+[[printers_numbers]]
+pn = "2949"
+seq = 1
+
+[[sponsors]]
+member_id = "thomas"
+palegis_name = "THOMAS"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "murt"
+palegis_name = "MURT"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "ryan"
+palegis_name = "RYAN"
+role = "co"
+seq = 2

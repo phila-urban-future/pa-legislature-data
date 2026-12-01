@@ -1,0 +1,94 @@
+bill_id = "sb454"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20230SB0454"
+prime_sponsor = "dush"
+session_year = "2023"
+status = "Laid on the table (Pursuant to Senate Rule 9), May 8, 2024 [Senate]"
+title = "An Act amending the act of March 10, 1949 (P.L.30, No.14), known as the Public School Code of 1949, in terms and courses of study, further providing for physical education."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2023/sb454"
+
+[[actions]]
+action = "Referred to"
+body = "EDUCATION"
+chamber = "senate"
+date = "2023-03-14"
+full_action = "Referred to EDUCATION, March 14, 2023 [Senate]"
+pn = "0435"
+seq = 1
+
+[[actions]]
+action = "Reported as amended"
+body = "EDUCATION"
+chamber = "senate"
+date = "2024-03-19"
+full_action = "Reported as amended, March 19, 2024 [Senate]"
+pn = "1430"
+seq = 2
+
+[[actions]]
+action = "First consideration"
+chamber = "senate"
+date = "2024-03-19"
+full_action = "First consideration, March 19, 2024 [Senate]"
+pn = "1430"
+seq = 3
+
+[[actions]]
+action = "Laid on the table (Pursuant to Senate Rule 9)"
+chamber = "senate"
+date = "2024-05-08"
+full_action = "Laid on the table (Pursuant to Senate Rule 9), May 8, 2024 [Senate]"
+pn = "1430"
+seq = 4
+
+[[printers_numbers]]
+pn = "1430"
+seq = 1
+
+[[printers_numbers]]
+pn = "0435"
+seq = 2
+
+[[sponsors]]
+member_id = "dush"
+palegis_name = "DUSH"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "bartolotta"
+palegis_name = "BARTOLOTTA"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "laughlin"
+palegis_name = "LAUGHLIN"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "pennycuick"
+palegis_name = "PENNYCUICK"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "dillon"
+palegis_name = "DILLON"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "regan"
+palegis_name = "REGAN"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "argall"
+palegis_name = "ARGALL"
+role = "co"
+seq = 6

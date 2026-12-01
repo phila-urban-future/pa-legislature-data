@@ -1,0 +1,83 @@
+bill_id = "hr226"
+chamber = "house"
+outcome = "passed"
+palegis_id = "20210HR0226"
+prime_sponsor = "stephens"
+session_year = "2021"
+status = "Referred to VETERANS AFFAIRS AND EMERGENCY PREPAREDNESS, Sept. 21, 2022 [Senate]"
+title = 'A Concurrent Resolution recognizing the month of September 2022 as "UD Strong Month" in Pennsylvania.'
+type = "House Resolution"
+url = "https://www.palegis.us/legislation/bills/2021/hr226"
+
+[[actions]]
+action = "Referred to"
+body = "VETERANS AFFAIRS AND EMERGENCY PREPAREDNESS"
+chamber = "house"
+date = "2022-09-13"
+full_action = "Referred to VETERANS AFFAIRS AND EMERGENCY PREPAREDNESS, Sept. 13, 2022 [House]"
+pn = "3459"
+seq = 1
+
+[[actions]]
+action = "Reported as committed"
+body = "VETERANS AFFAIRS AND EMERGENCY PREPAREDNESS"
+chamber = "house"
+date = "2022-09-14"
+full_action = "Reported as committed, Sept. 14, 2022 [House]"
+pn = "3459"
+seq = 2
+
+[[actions]]
+action = "Adopted"
+chamber = "house"
+date = "2022-09-21"
+full_action = "Adopted, Sept. 21, 2022 (202-0) [House]"
+pn = "3459"
+seq = 3
+tally = "202-0"
+
+[[actions]]
+action = "(Remarks see House Journal Page"
+chamber = "house"
+date = "2022-09-21"
+full_action = "(Remarks see House Journal Page ), Sept. 21, 2022 [House]"
+pn = "3459"
+seq = 4
+
+[[actions]]
+action = "In the Senate"
+chamber = "senate"
+full_action = "In the Senate [Senate]"
+pn = "3459"
+seq = 5
+
+[[actions]]
+action = "Referred to"
+body = "VETERANS AFFAIRS AND EMERGENCY PREPAREDNESS"
+chamber = "senate"
+date = "2022-09-21"
+full_action = "Referred to VETERANS AFFAIRS AND EMERGENCY PREPAREDNESS, Sept. 21, 2022 [Senate]"
+pn = "3459"
+seq = 6
+
+[[printers_numbers]]
+pn = "3459"
+seq = 1
+
+[[sponsors]]
+member_id = "stephens"
+palegis_name = "STEPHENS"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "guenst"
+palegis_name = "GUENST"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "sanchez"
+palegis_name = "SANCHEZ"
+role = "co"
+seq = 2

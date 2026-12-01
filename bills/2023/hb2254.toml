@@ -1,0 +1,76 @@
+bill_id = "hb2254"
+chamber = "house"
+outcome = "died"
+palegis_id = "20230HB2254"
+prime_sponsor = "benninghoff"
+session_year = "2023"
+status = "Laid on the table, Sept. 23, 2024 [House]"
+title = "An Act amending the act of November 10, 1999 (P.L.491, No.45), known as the Pennsylvania Construction Code Act, in adoption and enforcement by municipalities, further providing for administration and enforcement."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2023/hb2254"
+
+[[actions]]
+action = "Referred to"
+body = "HOUSING AND COMMUNITY DEVELOPMENT"
+chamber = "house"
+date = "2024-05-01"
+full_action = "Referred to HOUSING AND COMMUNITY DEVELOPMENT, May 1, 2024 [House]"
+pn = "3028"
+seq = 1
+
+[[actions]]
+action = "Reported as amended"
+body = "HOUSING AND COMMUNITY DEVELOPMENT"
+chamber = "house"
+date = "2024-06-11"
+full_action = "Reported as amended, June 11, 2024 [House]"
+pn = "3291"
+seq = 2
+
+[[actions]]
+action = "First consideration"
+chamber = "house"
+date = "2024-06-11"
+full_action = "First consideration, June 11, 2024 [House]"
+pn = "3291"
+seq = 3
+
+[[actions]]
+action = "Re-committed to"
+body = "RULES"
+chamber = "house"
+date = "2024-06-11"
+full_action = "Re-committed to RULES, June 11, 2024 [House]"
+pn = "3291"
+seq = 4
+
+[[actions]]
+action = "Re-reported as committed"
+body = "RULES"
+chamber = "house"
+date = "2024-09-23"
+full_action = "Re-reported as committed, Sept. 23, 2024 [House]"
+pn = "3291"
+seq = 5
+
+[[actions]]
+action = "Laid on the table"
+chamber = "house"
+date = "2024-09-23"
+full_action = "Laid on the table, Sept. 23, 2024 [House]"
+pn = "3291"
+seq = 6
+
+[[printers_numbers]]
+pn = "3291"
+seq = 1
+
+[[printers_numbers]]
+pn = "3028"
+seq = 2
+
+[[sponsors]]
+member_id = "benninghoff"
+palegis_name = "BENNINGHOFF"
+role = "prime"
+seq = 0

@@ -1,0 +1,37 @@
+bill_id = "sr365"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20210SR0365"
+prime_sponsor = "stefano"
+session_year = "2021"
+status = "(Remarks see Senate Journal Page ....), Oct. 24, 2022 [Senate]"
+title = "A Resolution designating the day before Thanksgiving, the Sunday after Christmas and New Year's Day, at 6 p.m., a time to ring bells throughout this Commonwealth for five minutes as a sign of thanks, praise and unity."
+type = "Senate Resolution"
+url = "https://www.palegis.us/legislation/bills/2021/sr365"
+
+[[actions]]
+action = "Referred to"
+body = "RULES AND EXECUTIVE NOMINATIONS"
+chamber = "senate"
+date = "2022-10-24"
+full_action = "Referred to RULES AND EXECUTIVE NOMINATIONS, Oct. 24, 2022 [Senate]"
+pn = "1991"
+seq = 1
+
+[[actions]]
+action = "(Remarks see Senate Journal Page"
+chamber = "senate"
+date = "2022-10-24"
+full_action = "(Remarks see Senate Journal Page ....), Oct. 24, 2022 [Senate]"
+pn = "1991"
+seq = 2
+
+[[printers_numbers]]
+pn = "1991"
+seq = 1
+
+[[sponsors]]
+member_id = "stefano"
+palegis_name = "STEFANO"
+role = "prime"
+seq = 0

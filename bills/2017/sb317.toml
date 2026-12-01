@@ -1,0 +1,29 @@
+bill_id = "sb317"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20170SB0317"
+prime_sponsor = "hughes"
+session_year = "2017"
+status = "Referred to APPROPRIATIONS, March 16, 2017 [Senate]"
+title = "An Act making an appropriation from the Public School Employees' Retirement Fund to provide for expenses of the Public School Employees' Retirement Board for the fiscal year July 1, 2017, to June 30, 2018, and for the payment of bills incurred and remaining unpaid at the close of the fiscal year ending June 30, 2017."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2017/sb317"
+
+[[actions]]
+action = "Referred to"
+body = "APPROPRIATIONS"
+chamber = "senate"
+date = "2017-03-16"
+full_action = "Referred to APPROPRIATIONS, March 16, 2017 [Senate]"
+pn = "0511"
+seq = 1
+
+[[printers_numbers]]
+pn = "0511"
+seq = 1
+
+[[sponsors]]
+member_id = "hughes"
+palegis_name = "HUGHES"
+role = "prime"
+seq = 0

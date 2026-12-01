@@ -1,0 +1,191 @@
+bill_id = "sb598"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20230SB0598"
+prime_sponsor = "baker"
+session_year = "2023"
+status = "Laid on the table, Sept. 27, 2023 [House]"
+title = "An Act amending Title 18 (Crimes and Offenses) of the Pennsylvania Consolidated Statutes, in wiretapping and electronic surveillance, further providing for expiration of chapter."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2023/sb598"
+
+[[actions]]
+action = "Referred to"
+body = "JUDICIARY"
+chamber = "senate"
+date = "2023-04-17"
+full_action = "Referred to JUDICIARY, April 17, 2023 [Senate]"
+pn = "0593"
+seq = 1
+
+[[actions]]
+action = "Reported as amended"
+body = "JUDICIARY"
+chamber = "senate"
+date = "2023-04-25"
+full_action = "Reported as amended, April 25, 2023 [Senate]"
+pn = "0636"
+seq = 2
+
+[[actions]]
+action = "First consideration"
+chamber = "senate"
+date = "2023-04-25"
+full_action = "First consideration, April 25, 2023 [Senate]"
+pn = "0636"
+seq = 3
+
+[[actions]]
+action = "Second consideration"
+chamber = "senate"
+date = "2023-04-26"
+full_action = "Second consideration, April 26, 2023 [Senate]"
+pn = "0636"
+seq = 4
+
+[[actions]]
+action = "Third consideration and final passage"
+chamber = "senate"
+date = "2023-05-03"
+full_action = "Third consideration and final passage, May 3, 2023 (49-0) [Senate]"
+pn = "0636"
+seq = 5
+tally = "49-0"
+
+[[actions]]
+action = "(Remarks see Senate Journal Page"
+chamber = "senate"
+date = "2023-05-03"
+full_action = "(Remarks see Senate Journal Page 383-384), May 3, 2023 [Senate]"
+pn = "0636"
+seq = 6
+
+[[actions]]
+action = "Vote on final passage reconsidered"
+chamber = "senate"
+date = "2023-05-09"
+full_action = "Vote on final passage reconsidered, May 9, 2023 [Senate]"
+pn = "0636"
+seq = 7
+
+[[actions]]
+action = "Vote on third consideration reconsidered"
+chamber = "senate"
+date = "2023-05-09"
+full_action = "Vote on third consideration reconsidered, May 9, 2023 [Senate]"
+pn = "0636"
+seq = 8
+
+[[actions]]
+action = "Corrective Reprint, Printer's No."
+chamber = "senate"
+date = "2023-05-08"
+full_action = "Corrective Reprint, Printer's No. 721, May 8, 2023 [Senate]"
+pn = "0721"
+seq = 9
+
+[[actions]]
+action = "Third consideration and final passage"
+chamber = "senate"
+date = "2023-05-09"
+full_action = "Third consideration and final passage, May 9, 2023 (49-0) [Senate]"
+pn = "0721"
+seq = 10
+tally = "49-0"
+
+[[actions]]
+action = "(Remarks see Senate Journal Page"
+chamber = "senate"
+date = "2023-05-09"
+full_action = "(Remarks see Senate Journal Page 425-426), May 9, 2023 [Senate]"
+pn = "0721"
+seq = 11
+
+[[actions]]
+action = "In the House"
+chamber = "house"
+full_action = "In the House [House]"
+pn = "0721"
+seq = 12
+
+[[actions]]
+action = "Referred to"
+body = "JUDICIARY"
+chamber = "house"
+date = "2023-05-18"
+full_action = "Referred to JUDICIARY, May 18, 2023 [House]"
+pn = "0721"
+seq = 13
+
+[[actions]]
+action = "Reported as committed"
+body = "JUDICIARY"
+chamber = "house"
+date = "2023-09-27"
+full_action = "Reported as committed, Sept. 27, 2023 [House]"
+pn = "0721"
+seq = 14
+
+[[actions]]
+action = "First consideration"
+chamber = "house"
+date = "2023-09-27"
+full_action = "First consideration, Sept. 27, 2023 [House]"
+pn = "0721"
+seq = 15
+
+[[actions]]
+action = "Laid on the table"
+chamber = "house"
+date = "2023-09-27"
+full_action = "Laid on the table, Sept. 27, 2023 [House]"
+pn = "0721"
+seq = 16
+
+[[printers_numbers]]
+pn = "0721"
+seq = 1
+
+[[printers_numbers]]
+pn = "0636"
+seq = 2
+
+[[printers_numbers]]
+pn = "0593"
+seq = 3
+
+[[sponsors]]
+member_id = "baker"
+palegis_name = "BAKER"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "farry"
+palegis_name = "FARRY"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "santarsiero"
+palegis_name = "SANTARSIERO"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "laughlin"
+palegis_name = "LAUGHLIN"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "langerholc"
+palegis_name = "LANGERHOLC"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "brewster"
+palegis_name = "BREWSTER"
+role = "co"
+seq = 5

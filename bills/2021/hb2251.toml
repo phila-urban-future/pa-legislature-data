@@ -1,0 +1,59 @@
+bill_id = "hb2251"
+chamber = "house"
+outcome = "died"
+palegis_id = "20210HB2251"
+prime_sponsor = "kim_h103"
+session_year = "2021"
+status = "Referred to STATE GOVERNMENT, Jan. 14, 2022 [House]"
+title = 'An Act amending the act of January 10, 1968 (1967 P.L.925, No.417), entitled "An act relating to officers and employes of the General Assembly; fixing the number, qualifications, compensation, mileage and duties of the officers and employes of the Senate and of the House of Representatives; providing for their election or appointment, term of office, or of service, removal and manner of filling vacancies; fixing the salary of the Director of the Legislative Reference Bureau; providing for compilation of lists of employes," providing for electronic posting of expenses.'
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2021/hb2251"
+
+[[actions]]
+action = "Referred to"
+body = "STATE GOVERNMENT"
+chamber = "house"
+date = "2022-01-14"
+full_action = "Referred to STATE GOVERNMENT, Jan. 14, 2022 [House]"
+pn = "2608"
+seq = 1
+
+[[printers_numbers]]
+pn = "2608"
+seq = 1
+
+[[sponsors]]
+member_id = "kim_h103"
+palegis_name = "KIM"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "kinsey"
+palegis_name = "KINSEY"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "galloway"
+palegis_name = "GALLOWAY"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "solomon"
+palegis_name = "SOLOMON"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "herrin"
+palegis_name = "HERRIN"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "o_mara"
+palegis_name = "O'MARA"
+role = "co"
+seq = 5

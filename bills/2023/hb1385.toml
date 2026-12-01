@@ -1,0 +1,53 @@
+bill_id = "hb1385"
+chamber = "house"
+outcome = "died"
+palegis_id = "20230HB1385"
+prime_sponsor = "james"
+session_year = "2023"
+status = "Referred to LOCAL GOVERNMENT, June 12, 2023 [House]"
+title = "An Act amending Title 53 (Municipalities Generally) of the Pennsylvania Consolidated Statutes, in general provisions relating to home rule and optional plan government, further providing for definitions, providing for appointment of government study commission in distressed municipality and further providing for first meeting of commission, for function and duty of commission, for hearings and public forums, for report of findings and recommendations, for limitation on enactment of ordinance or filing of petition and for limitation on municipal powers."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2023/hb1385"
+
+[[actions]]
+action = "Referred to"
+body = "LOCAL GOVERNMENT"
+chamber = "house"
+date = "2023-06-12"
+full_action = "Referred to LOCAL GOVERNMENT, June 12, 2023 [House]"
+pn = "1544"
+seq = 1
+
+[[printers_numbers]]
+pn = "1544"
+seq = 1
+
+[[sponsors]]
+member_id = "james"
+palegis_name = "JAMES"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "freeman"
+palegis_name = "FREEMAN"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "sappey"
+palegis_name = "SAPPEY"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "smith_wade_el"
+palegis_name = "SMITH-WADE-EL"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "moul"
+palegis_name = "MOUL"
+role = "co"
+seq = 4

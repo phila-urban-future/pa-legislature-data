@@ -1,0 +1,53 @@
+bill_id = "hr895"
+chamber = "house"
+outcome = "died"
+palegis_id = "20190HR0895"
+prime_sponsor = "gaydos"
+session_year = "2019"
+status = "Referred to STATE GOVERNMENT, June 23, 2020 [House]"
+title = "A Resolution directing the Joint State Government Commission to conduct a study on the impact of common interest ownership communities on local governments and the Commonwealth, the challenges facing residents and governing bodies of common interest ownership communities and opportunities for the Commonwealth to assist local governments and common interest ownership communities to deliver adequate services to their residents at an affordable cost."
+type = "House Resolution"
+url = "https://www.palegis.us/legislation/bills/2019/hr895"
+
+[[actions]]
+action = "Referred to"
+body = "STATE GOVERNMENT"
+chamber = "house"
+date = "2020-06-23"
+full_action = "Referred to STATE GOVERNMENT, June 23, 2020 [House]"
+pn = "3983"
+seq = 1
+
+[[printers_numbers]]
+pn = "3983"
+seq = 1
+
+[[sponsors]]
+member_id = "gaydos"
+palegis_name = "GAYDOS"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "readshaw"
+palegis_name = "READSHAW"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "caltagirone"
+palegis_name = "CALTAGIRONE"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "jozwiak"
+palegis_name = "JOZWIAK"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "hennessey"
+palegis_name = "HENNESSEY"
+role = "co"
+seq = 4

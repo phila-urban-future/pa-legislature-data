@@ -1,0 +1,65 @@
+bill_id = "hb1315"
+chamber = "house"
+outcome = "died"
+palegis_id = "20170HB1315"
+prime_sponsor = "gillespie"
+session_year = "2017"
+status = "Referred to EDUCATION, May 2, 2017 [House]"
+title = "An Act amending the act of March 10, 1949 (P.L.30, No.14), known as the Public School Code of 1949, in grounds and buildings, providing for a prototypical school facility design clearinghouse."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2017/hb1315"
+
+[[actions]]
+action = "Referred to"
+body = "EDUCATION"
+chamber = "house"
+date = "2017-05-02"
+full_action = "Referred to EDUCATION, May 2, 2017 [House]"
+pn = "1624"
+seq = 1
+
+[[printers_numbers]]
+pn = "1624"
+seq = 1
+
+[[sponsors]]
+member_id = "gillespie"
+palegis_name = "GILLESPIE"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "gabler"
+palegis_name = "GABLER"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "mentzer"
+palegis_name = "MENTZER"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "lawrence"
+palegis_name = "LAWRENCE"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "zimmerman"
+palegis_name = "ZIMMERMAN"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "benninghoff"
+palegis_name = "BENNINGHOFF"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "gillen"
+palegis_name = "GILLEN"
+role = "co"
+seq = 6

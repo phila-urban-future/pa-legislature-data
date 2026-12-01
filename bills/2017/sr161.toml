@@ -1,0 +1,44 @@
+bill_id = "sr161"
+chamber = "senate"
+outcome = "passed"
+palegis_id = "20170SR0161"
+prime_sponsor = "disanto"
+session_year = "2017"
+status = "Transmitted as directed, July 5, 2017 [Senate]"
+title = "A Resolution commending the Pennsylvania Utility Contractors Association, doing business as the National Utility Contractors Association of Pennsylvania, and recognizing its 50th anniversary as a trade association."
+type = "Senate Resolution"
+url = "https://www.palegis.us/legislation/bills/2017/sr161"
+
+[[actions]]
+action = "Introduced and adopted"
+chamber = "senate"
+date = "2017-06-29"
+full_action = "Introduced and adopted, June 29, 2017 [Senate]"
+pn = "1064"
+seq = 1
+
+[[actions]]
+action = "(Remarks see Senate Journal Page"
+chamber = "senate"
+date = "2017-06-29"
+full_action = "(Remarks see Senate Journal Page 778), June 29, 2017 [Senate]"
+pn = "1064"
+seq = 2
+
+[[actions]]
+action = "Transmitted as directed"
+chamber = "senate"
+date = "2017-07-05"
+full_action = "Transmitted as directed, July 5, 2017 [Senate]"
+pn = "1064"
+seq = 3
+
+[[printers_numbers]]
+pn = "1064"
+seq = 1
+
+[[sponsors]]
+member_id = "disanto"
+palegis_name = "DiSANTO"
+role = "prime"
+seq = 0

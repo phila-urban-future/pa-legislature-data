@@ -1,0 +1,71 @@
+bill_id = "hb2060"
+chamber = "house"
+outcome = "died"
+palegis_id = "20230HB2060"
+prime_sponsor = "flood"
+session_year = "2023"
+status = "Referred to STATE GOVERNMENT, Feb. 23, 2024 [House]"
+title = "An Act amending the act of June 3, 1937 (P.L.1333, No.320), known as the Pennsylvania Election Code, in electronic voting systems, further providing for election day procedures and the process of voting."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2023/hb2060"
+
+[[actions]]
+action = "Referred to"
+body = "STATE GOVERNMENT"
+chamber = "house"
+date = "2024-02-23"
+full_action = "Referred to STATE GOVERNMENT, Feb. 23, 2024 [House]"
+pn = "2629"
+seq = 1
+
+[[printers_numbers]]
+pn = "2629"
+seq = 1
+
+[[sponsors]]
+member_id = "flood"
+palegis_name = "FLOOD"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "mako"
+palegis_name = "MAKO"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "emrick"
+palegis_name = "EMRICK"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "banta"
+palegis_name = "BANTA"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "grove"
+palegis_name = "GROVE"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "moul"
+palegis_name = "MOUL"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "smith"
+palegis_name = "SMITH"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "gillen"
+palegis_name = "GILLEN"
+role = "co"
+seq = 7

@@ -1,0 +1,53 @@
+bill_id = "hb819"
+chamber = "house"
+outcome = "died"
+palegis_id = "20190HB0819"
+prime_sponsor = "conklin"
+session_year = "2019"
+status = "Referred to LABOR AND INDUSTRY, March 14, 2019 [House]"
+title = "An Act providing for the establishment of response teams relating to certain well operations and for the powers and duties of the Secretary of Labor and Industry."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2019/hb819"
+
+[[actions]]
+action = "Referred to"
+body = "LABOR AND INDUSTRY"
+chamber = "house"
+date = "2019-03-14"
+full_action = "Referred to LABOR AND INDUSTRY, March 14, 2019 [House]"
+pn = "0921"
+seq = 1
+
+[[printers_numbers]]
+pn = "0921"
+seq = 1
+
+[[sponsors]]
+member_id = "conklin"
+palegis_name = "CONKLIN"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "harkins"
+palegis_name = "HARKINS"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "hill_evans"
+palegis_name = "HILL-EVANS"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "murt"
+palegis_name = "MURT"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "hohenstein"
+palegis_name = "HOHENSTEIN"
+role = "co"
+seq = 4

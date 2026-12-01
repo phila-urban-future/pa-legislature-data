@@ -1,0 +1,47 @@
+bill_id = "sb39"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20150SB0039"
+prime_sponsor = "williams_anthony"
+session_year = "2015"
+status = "Referred to JUDICIARY, Jan. 14, 2015 [Senate]"
+title = "An Act amending Title 23 (Domestic Relations) of the Pennsylvania Consolidated Statutes, in support matters generally, further providing for information to consumer reporting agency, for general administration of support matters and for expedited procedure."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2015/sb39"
+
+[[actions]]
+action = "Referred to"
+body = "JUDICIARY"
+chamber = "senate"
+date = "2015-01-14"
+full_action = "Referred to JUDICIARY, Jan. 14, 2015 [Senate]"
+pn = "0022"
+seq = 1
+
+[[printers_numbers]]
+pn = "0022"
+seq = 1
+
+[[sponsors]]
+member_id = "williams_anthony"
+palegis_name = "WILLIAMS"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "hughes"
+palegis_name = "HUGHES"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "schwank"
+palegis_name = "SCHWANK"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "boscola"
+palegis_name = "BOSCOLA"
+role = "co"
+seq = 3

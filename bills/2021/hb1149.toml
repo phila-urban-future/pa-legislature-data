@@ -1,0 +1,47 @@
+bill_id = "hb1149"
+chamber = "house"
+outcome = "died"
+palegis_id = "20210HB1149"
+prime_sponsor = "burns"
+session_year = "2021"
+status = "Referred to LIQUOR CONTROL, April 12, 2021 [House]"
+title = "An Act amending the act of April 12, 1951 (P.L.90, No.21), known as the Liquor Code, in Pennsylvania Liquor Control Board, further providing for appointment of members, terms and salaries."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2021/hb1149"
+
+[[actions]]
+action = "Referred to"
+body = "LIQUOR CONTROL"
+chamber = "house"
+date = "2021-04-12"
+full_action = "Referred to LIQUOR CONTROL, April 12, 2021 [House]"
+pn = "1205"
+seq = 1
+
+[[printers_numbers]]
+pn = "1205"
+seq = 1
+
+[[sponsors]]
+member_id = "burns"
+palegis_name = "BURNS"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "rothman_h87"
+palegis_name = "ROTHMAN"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "nelson_napoleon"
+palegis_name = "N. NELSON"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "rowe"
+palegis_name = "ROWE"
+role = "co"
+seq = 3

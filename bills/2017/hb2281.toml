@@ -1,0 +1,65 @@
+bill_id = "hb2281"
+chamber = "house"
+outcome = "died"
+palegis_id = "20170HB2281"
+prime_sponsor = "knowles"
+session_year = "2017"
+status = "Referred to ENVIRONMENTAL RESOURCES AND ENERGY, April 23, 2018 [House]"
+title = "An Act providing for municipal regulation of the deposit, disposal or land application of biosolid material; and requiring a public referendum under certain circumstances."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2017/hb2281"
+
+[[actions]]
+action = "Referred to"
+body = "ENVIRONMENTAL RESOURCES AND ENERGY"
+chamber = "house"
+date = "2018-04-23"
+full_action = "Referred to ENVIRONMENTAL RESOURCES AND ENERGY, April 23, 2018 [House]"
+pn = "3415"
+seq = 1
+
+[[printers_numbers]]
+pn = "3415"
+seq = 1
+
+[[sponsors]]
+member_id = "knowles"
+palegis_name = "KNOWLES"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "emrick"
+palegis_name = "EMRICK"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "mcginnis"
+palegis_name = "McGINNIS"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "helm"
+palegis_name = "HELM"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "heffley"
+palegis_name = "HEFFLEY"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "rader"
+palegis_name = "RADER"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "hahn"
+palegis_name = "HAHN"
+role = "co"
+seq = 6

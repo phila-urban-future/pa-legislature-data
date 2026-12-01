@@ -1,0 +1,89 @@
+bill_id = "hb444"
+chamber = "house"
+outcome = "died"
+palegis_id = "20230HB0444"
+prime_sponsor = "gaydos"
+session_year = "2023"
+status = "Referred to STATE GOVERNMENT, March 16, 2023 [House]"
+title = "A Joint Resolution proposing an amendment to the Constitution of the Commonwealth of Pennsylvania, further providing for legislative districts."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2023/hb444"
+
+[[actions]]
+action = "Referred to"
+body = "STATE GOVERNMENT"
+chamber = "house"
+date = "2023-03-16"
+full_action = "Referred to STATE GOVERNMENT, March 16, 2023 [House]"
+pn = "0412"
+seq = 1
+
+[[printers_numbers]]
+pn = "0412"
+seq = 1
+
+[[sponsors]]
+member_id = "gaydos"
+palegis_name = "GAYDOS"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "flick"
+palegis_name = "FLICK"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "hamm"
+palegis_name = "HAMM"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "mackenzie_h187"
+palegis_name = "R. MACKENZIE"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "roae"
+palegis_name = "ROAE"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "kauffman"
+palegis_name = "KAUFFMAN"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "mentzer"
+palegis_name = "MENTZER"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "gleim"
+palegis_name = "GLEIM"
+role = "co"
+seq = 7
+
+[[sponsors]]
+member_id = "scialabba"
+palegis_name = "SCIALABBA"
+role = "co"
+seq = 8
+
+[[sponsors]]
+member_id = "barton"
+palegis_name = "BARTON"
+role = "co"
+seq = 9
+
+[[sponsors]]
+member_id = "bonner"
+palegis_name = "BONNER"
+role = "co"
+seq = 10

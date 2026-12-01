@@ -1,0 +1,65 @@
+bill_id = "sb1309"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20210SB1309"
+prime_sponsor = "costa"
+session_year = "2021"
+status = "Referred to HEALTH AND HUMAN SERVICES, Aug. 10, 2022 [Senate]"
+title = "An Act amending the act of June 13, 2008 (P.L.182, No.27), known as the Clean Indoor Air Act, further providing for title of act, for definitions, for prohibition, for signage, for enforcement, for annual reports, for administration, for preemption of local ordinances and for repeal; and making editorial changes."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2021/sb1309"
+
+[[actions]]
+action = "Referred to"
+body = "HEALTH AND HUMAN SERVICES"
+chamber = "senate"
+date = "2022-08-10"
+full_action = "Referred to HEALTH AND HUMAN SERVICES, Aug. 10, 2022 [Senate]"
+pn = "1870"
+seq = 1
+
+[[printers_numbers]]
+pn = "1870"
+seq = 1
+
+[[sponsors]]
+member_id = "costa"
+palegis_name = "COSTA"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "santarsiero"
+palegis_name = "SANTARSIERO"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "cappelletti"
+palegis_name = "CAPPELLETTI"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "comitta"
+palegis_name = "COMITTA"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "schwank"
+palegis_name = "SCHWANK"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "brewster"
+palegis_name = "BREWSTER"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "muth"
+palegis_name = "MUTH"
+role = "co"
+seq = 6

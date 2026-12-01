@@ -1,0 +1,77 @@
+bill_id = "hb1740"
+chamber = "house"
+outcome = "died"
+palegis_id = "20190HB1740"
+prime_sponsor = "hershey"
+session_year = "2019"
+status = "Referred to HEALTH, Aug. 16, 2019 [House]"
+title = "An Act amending Title 35 (Health and Safety) of the Pennsylvania Consolidated Statutes, in public safety, providing for opioid treatment agreements."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2019/hb1740"
+
+[[actions]]
+action = "Referred to"
+body = "HEALTH"
+chamber = "house"
+date = "2019-08-16"
+full_action = "Referred to HEALTH, Aug. 16, 2019 [House]"
+pn = "2331"
+seq = 1
+
+[[printers_numbers]]
+pn = "2331"
+seq = 1
+
+[[sponsors]]
+member_id = "hershey"
+palegis_name = "HERSHEY"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "bernstine_h10"
+palegis_name = "BERNSTINE"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "hahn"
+palegis_name = "HAHN"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "moul"
+palegis_name = "MOUL"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "owlett"
+palegis_name = "OWLETT"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "pashinski"
+palegis_name = "PASHINSKI"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "pyle"
+palegis_name = "PYLE"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "readshaw"
+palegis_name = "READSHAW"
+role = "co"
+seq = 7
+
+[[sponsors]]
+member_id = "saylor"
+palegis_name = "SAYLOR"
+role = "co"
+seq = 8

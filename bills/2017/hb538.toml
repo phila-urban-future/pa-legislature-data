@@ -1,0 +1,41 @@
+bill_id = "hb538"
+chamber = "house"
+outcome = "died"
+palegis_id = "20170HB0538"
+prime_sponsor = "thomas"
+session_year = "2017"
+status = "Referred to TRANSPORTATION, Feb. 17, 2017 [House]"
+title = "An Act providing for parking for individuals with a handicap."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2017/hb538"
+
+[[actions]]
+action = "Referred to"
+body = "TRANSPORTATION"
+chamber = "house"
+date = "2017-02-17"
+full_action = "Referred to TRANSPORTATION, Feb. 17, 2017 [House]"
+pn = "0564"
+seq = 1
+
+[[printers_numbers]]
+pn = "0564"
+seq = 1
+
+[[sponsors]]
+member_id = "thomas"
+palegis_name = "THOMAS"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "brown_h190"
+palegis_name = "V. BROWN"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "mcneill"
+palegis_name = "McNEILL"
+role = "co"
+seq = 2

@@ -1,0 +1,53 @@
+bill_id = "hb572"
+chamber = "house"
+outcome = "died"
+palegis_id = "20230HB0572"
+prime_sponsor = "zimmerman"
+session_year = "2023"
+status = "Referred to LOCAL GOVERNMENT, March 20, 2023 [House]"
+title = "An Act amending Title 11 (Cities) of the Pennsylvania Consolidated Statutes, in city engineer, further providing for appointment of city engineer, providing for waiver and further providing for control of engineering matters, for duties, for certifying commencement and completion of municipal improvements and for entering upon property for surveys; in surveys and surface support in coal mining areas, further providing for survey of mines and for operators to furnish maps and contents; and, in corporate powers, further providing for regulation of division fences, party walls and foundations."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2023/hb572"
+
+[[actions]]
+action = "Referred to"
+body = "LOCAL GOVERNMENT"
+chamber = "house"
+date = "2023-03-20"
+full_action = "Referred to LOCAL GOVERNMENT, March 20, 2023 [House]"
+pn = "0544"
+seq = 1
+
+[[printers_numbers]]
+pn = "0544"
+seq = 1
+
+[[sponsors]]
+member_id = "zimmerman"
+palegis_name = "ZIMMERMAN"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "davis"
+palegis_name = "T. DAVIS"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "greiner"
+palegis_name = "GREINER"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "burgos"
+palegis_name = "BURGOS"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "jones_mike"
+palegis_name = "M. JONES"
+role = "co"
+seq = 4

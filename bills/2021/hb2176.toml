@@ -1,0 +1,53 @@
+bill_id = "hb2176"
+chamber = "house"
+outcome = "died"
+palegis_id = "20210HB2176"
+prime_sponsor = "mercuri"
+session_year = "2021"
+status = "Referred to EDUCATION, Dec. 16, 2021 [House]"
+title = "An Act amending the act of March 10, 1949 (P.L.30, No.14), known as the Public School Code of 1949, establishing the Pennsylvania Opportunity Pathways Program to distribute grants to schools in need and underrepresented schools; providing for duties of Department of Community and Economic Development; and establishing the Pennsylvania Opportunity Pathways Program Fund."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2021/hb2176"
+
+[[actions]]
+action = "Referred to"
+body = "EDUCATION"
+chamber = "house"
+date = "2021-12-16"
+full_action = "Referred to EDUCATION, Dec. 16, 2021 [House]"
+pn = "2546"
+seq = 1
+
+[[printers_numbers]]
+pn = "2546"
+seq = 1
+
+[[sponsors]]
+member_id = "mercuri"
+palegis_name = "MERCURI"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "nelson_napoleon"
+palegis_name = "N. NELSON"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "ciresi"
+palegis_name = "CIRESI"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "struzzi"
+palegis_name = "STRUZZI"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "gleim"
+palegis_name = "GLEIM"
+role = "co"
+seq = 4

@@ -1,0 +1,65 @@
+bill_id = "hb2019"
+chamber = "house"
+outcome = "died"
+palegis_id = "20230HB2019"
+prime_sponsor = "greiner"
+session_year = "2023"
+status = "Referred to LOCAL GOVERNMENT, Feb. 7, 2024 [House]"
+title = "An Act amending the act of May 1, 1933 (P.L.103, No.69), known as The Second Class Township Code, in auditors and accountants, further providing for appointment of accountant and providing for appointment of independent auditor and abolishment of office of elected auditor."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2023/hb2019"
+
+[[actions]]
+action = "Referred to"
+body = "LOCAL GOVERNMENT"
+chamber = "house"
+date = "2024-02-07"
+full_action = "Referred to LOCAL GOVERNMENT, Feb. 7, 2024 [House]"
+pn = "2582"
+seq = 1
+
+[[printers_numbers]]
+pn = "2582"
+seq = 1
+
+[[sponsors]]
+member_id = "greiner"
+palegis_name = "GREINER"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "fee"
+palegis_name = "FEE"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "mentzer"
+palegis_name = "MENTZER"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "zimmerman"
+palegis_name = "ZIMMERMAN"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "jones_tom"
+palegis_name = "T. JONES"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "mako"
+palegis_name = "MAKO"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "rader"
+palegis_name = "RADER"
+role = "co"
+seq = 6

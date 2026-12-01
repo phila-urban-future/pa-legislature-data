@@ -1,0 +1,77 @@
+bill_id = "hr308"
+chamber = "house"
+outcome = "died"
+palegis_id = "20230HR0308"
+prime_sponsor = "mackenzie_h187"
+session_year = "2023"
+status = "Referred to STATE GOVERNMENT, Jan. 31, 2024 [House]"
+title = 'A Resolution designating the month of March 2024 as "Greek-American Heritage Month" in Pennsylvania and recognizing the constructive role Greek Americans continue to play in the economic and cultural development of our nation and this Commonwealth.'
+type = "House Resolution"
+url = "https://www.palegis.us/legislation/bills/2023/hr308"
+
+[[actions]]
+action = "Referred to"
+body = "STATE GOVERNMENT"
+chamber = "house"
+date = "2024-01-31"
+full_action = "Referred to STATE GOVERNMENT, Jan. 31, 2024 [House]"
+pn = "2553"
+seq = 1
+
+[[printers_numbers]]
+pn = "2553"
+seq = 1
+
+[[sponsors]]
+member_id = "mackenzie_h187"
+palegis_name = "R. MACKENZIE"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "hill_evans"
+palegis_name = "HILL-EVANS"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "kazeem"
+palegis_name = "KAZEEM"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "mackenzie"
+palegis_name = "M. MACKENZIE"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "malagari"
+palegis_name = "MALAGARI"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "mentzer"
+palegis_name = "MENTZER"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "pickett"
+palegis_name = "PICKETT"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "rowe"
+palegis_name = "ROWE"
+role = "co"
+seq = 7
+
+[[sponsors]]
+member_id = "williams_dan"
+palegis_name = "D. WILLIAMS"
+role = "co"
+seq = 8

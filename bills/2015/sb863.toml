@@ -1,0 +1,53 @@
+bill_id = "sb863"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20150SB0863"
+prime_sponsor = "argall"
+session_year = "2015"
+status = "Referred to CONSUMER PROTECTION AND PROFESSIONAL LICENSURE, June 1, 2015 [Senate]"
+title = "An Act amending Title 66 (Public Utilities) of the Pennsylvania Consolidated Statutes, in contract carrier by motor vehicle and broker, further providing for declaration of policy and definitions and for regulation and classification of contract carrier and broker."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2015/sb863"
+
+[[actions]]
+action = "Referred to"
+body = "CONSUMER PROTECTION AND PROFESSIONAL LICENSURE"
+chamber = "senate"
+date = "2015-06-01"
+full_action = "Referred to CONSUMER PROTECTION AND PROFESSIONAL LICENSURE, June 1, 2015 [Senate]"
+pn = "0982"
+seq = 1
+
+[[printers_numbers]]
+pn = "0982"
+seq = 1
+
+[[sponsors]]
+member_id = "argall"
+palegis_name = "ARGALL"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "greenleaf"
+palegis_name = "GREENLEAF"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "mcilhinney"
+palegis_name = "McILHINNEY"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "eichelberger"
+palegis_name = "EICHELBERGER"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "browne"
+palegis_name = "BROWNE"
+role = "co"
+seq = 4

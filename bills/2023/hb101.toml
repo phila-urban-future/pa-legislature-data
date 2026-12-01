@@ -1,0 +1,71 @@
+bill_id = "hb101"
+chamber = "house"
+outcome = "died"
+palegis_id = "20230HB0101"
+prime_sponsor = "causer"
+session_year = "2023"
+status = "Referred to HEALTH, March 7, 2023 [House]"
+title = "An Act establishing the Distressed Hospital Grant Program to award grants to distressed hospitals to prevent the reduction of services or cessation of operations; and making an appropriation."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2023/hb101"
+
+[[actions]]
+action = "Referred to"
+body = "HEALTH"
+chamber = "house"
+date = "2023-03-07"
+full_action = "Referred to HEALTH, March 7, 2023 [House]"
+pn = "0009"
+seq = 1
+
+[[printers_numbers]]
+pn = "0009"
+seq = 1
+
+[[sponsors]]
+member_id = "causer"
+palegis_name = "CAUSER"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "ciresi"
+palegis_name = "CIRESI"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "gillen"
+palegis_name = "GILLEN"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "james"
+palegis_name = "JAMES"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "nelson_napoleon"
+palegis_name = "N. NELSON"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "oberlander"
+palegis_name = "OBERLANDER"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "pickett"
+palegis_name = "PICKETT"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "williams_dan"
+palegis_name = "D. WILLIAMS"
+role = "co"
+seq = 7

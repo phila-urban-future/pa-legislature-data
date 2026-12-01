@@ -1,0 +1,29 @@
+bill_id = "hr309"
+chamber = "house"
+outcome = "died"
+palegis_id = "20190HR0309"
+prime_sponsor = "kim_h103"
+session_year = "2019"
+status = "Referred to STATE GOVERNMENT, May 6, 2019 [House]"
+title = "A Concurrent Resolution endorsing the establishment of a monument upon the grounds of the Pennsylvania State Capitol Complex that is dedicated to the 15th Amendment to the Constitution of the United States and requesting that the Department of General Services take action to allow installation of the monument upon the Capitol grounds."
+type = "House Resolution"
+url = "https://www.palegis.us/legislation/bills/2019/hr309"
+
+[[actions]]
+action = "Referred to"
+body = "STATE GOVERNMENT"
+chamber = "house"
+date = "2019-05-06"
+full_action = "Referred to STATE GOVERNMENT, May 6, 2019 [House]"
+pn = "1703"
+seq = 1
+
+[[printers_numbers]]
+pn = "1703"
+seq = 1
+
+[[sponsors]]
+member_id = "kim_h103"
+palegis_name = "KIM"
+role = "prime"
+seq = 0

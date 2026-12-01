@@ -1,0 +1,41 @@
+bill_id = "sb1202"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20170SB1202"
+prime_sponsor = "laughlin"
+session_year = "2017"
+status = "Referred to GAME AND FISHERIES, June 11, 2018 [Senate]"
+title = "An Act amending Title 34 (Game) of the Pennsylvania Consolidated Statutes, in hunting and furtaking, further providing for hunting on Sunday prohibited, providing for hunting on Sunday, and further providing for trespass on private property while hunting."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2017/sb1202"
+
+[[actions]]
+action = "Referred to"
+body = "GAME AND FISHERIES"
+chamber = "senate"
+date = "2018-06-11"
+full_action = "Referred to GAME AND FISHERIES, June 11, 2018 [Senate]"
+pn = "1846"
+seq = 1
+
+[[printers_numbers]]
+pn = "1846"
+seq = 1
+
+[[sponsors]]
+member_id = "laughlin"
+palegis_name = "LAUGHLIN"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "brewster"
+palegis_name = "BREWSTER"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "street"
+palegis_name = "STREET"
+role = "co"
+seq = 2

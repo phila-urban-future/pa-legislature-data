@@ -1,0 +1,59 @@
+bill_id = "hb179"
+chamber = "house"
+outcome = "died"
+palegis_id = "20190HB0179"
+prime_sponsor = "quinn_h168"
+session_year = "2019"
+status = "Referred to ENVIRONMENTAL RESOURCES AND ENERGY, Jan. 28, 2019 [House]"
+title = "An Act amending the act of November 23, 2010 (P.L.1083, No.108), known as the Covered Device Recycling Act, in preliminary provisions, further providing for definitions; in duties of manufacturers and retailers, further providing for registration and for manufacturer plan and reporting; establishing the Supplementary Program and the Supplementary Program Fund; and, in administration, further providing for duties of department, for fees for collection or recycling of covered devices and for enforcement."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2019/hb179"
+
+[[actions]]
+action = "Referred to"
+body = "ENVIRONMENTAL RESOURCES AND ENERGY"
+chamber = "house"
+date = "2019-01-28"
+full_action = "Referred to ENVIRONMENTAL RESOURCES AND ENERGY, Jan. 28, 2019 [House]"
+pn = "0151"
+seq = 1
+
+[[printers_numbers]]
+pn = "0151"
+seq = 1
+
+[[sponsors]]
+member_id = "quinn_h168"
+palegis_name = "QUINN"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "solomon"
+palegis_name = "SOLOMON"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "mcneill"
+palegis_name = "McNEILL"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "freeman"
+palegis_name = "FREEMAN"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "barrar"
+palegis_name = "BARRAR"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "rabb"
+palegis_name = "RABB"
+role = "co"
+seq = 5

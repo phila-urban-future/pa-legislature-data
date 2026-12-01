@@ -1,0 +1,47 @@
+bill_id = "sb73"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20190SB0073"
+prime_sponsor = "street"
+session_year = "2019"
+status = "Referred to TRANSPORTATION, Jan. 23, 2019 [Senate]"
+title = "An Act amending Title 75 (Vehicles) of the Pennsylvania Consolidated Statutes, in general provisions, providing for certain limitations in cities of the first class."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2019/sb73"
+
+[[actions]]
+action = "Referred to"
+body = "TRANSPORTATION"
+chamber = "senate"
+date = "2019-01-23"
+full_action = "Referred to TRANSPORTATION, Jan. 23, 2019 [Senate]"
+pn = "0050"
+seq = 1
+
+[[printers_numbers]]
+pn = "0050"
+seq = 1
+
+[[sponsors]]
+member_id = "street"
+palegis_name = "STREET"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "costa"
+palegis_name = "COSTA"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "tartaglione"
+palegis_name = "TARTAGLIONE"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "haywood"
+palegis_name = "HAYWOOD"
+role = "co"
+seq = 3

@@ -1,0 +1,41 @@
+bill_id = "hb246"
+chamber = "house"
+outcome = "died"
+palegis_id = "20190HB0246"
+prime_sponsor = "kenyatta"
+session_year = "2019"
+status = "Referred to COMMERCE, Jan. 28, 2019 [House]"
+title = "An Act regulating electronic mail solicitations; protecting privacy of Internet consumers; regulating use of data about Internet users; and prescribing penalties."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2019/hb246"
+
+[[actions]]
+action = "Referred to"
+body = "COMMERCE"
+chamber = "house"
+date = "2019-01-28"
+full_action = "Referred to COMMERCE, Jan. 28, 2019 [House]"
+pn = "0215"
+seq = 1
+
+[[printers_numbers]]
+pn = "0215"
+seq = 1
+
+[[sponsors]]
+member_id = "kenyatta"
+palegis_name = "KENYATTA"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "merski"
+palegis_name = "MERSKI"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "donatucci"
+palegis_name = "DONATUCCI"
+role = "co"
+seq = 2

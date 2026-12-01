@@ -1,0 +1,83 @@
+bill_id = "hb2006"
+chamber = "house"
+outcome = "died"
+palegis_id = "20170HB2006"
+prime_sponsor = "cox"
+session_year = "2017"
+status = "Referred to LOCAL GOVERNMENT, Nov. 29, 2017 [House]"
+title = "An Act amending the act of May 1, 1933 (P.L.103, No.69), known as The Second Class Township Code, in township supervisors, further providing for compensation of supervisors."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2017/hb2006"
+
+[[actions]]
+action = "Referred to"
+body = "LOCAL GOVERNMENT"
+chamber = "house"
+date = "2017-11-29"
+full_action = "Referred to LOCAL GOVERNMENT, Nov. 29, 2017 [House]"
+pn = "2761"
+seq = 1
+
+[[printers_numbers]]
+pn = "2761"
+seq = 1
+
+[[sponsors]]
+member_id = "cox"
+palegis_name = "COX"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "barrar"
+palegis_name = "BARRAR"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "gillen"
+palegis_name = "GILLEN"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "james"
+palegis_name = "JAMES"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "mcginnis"
+palegis_name = "McGINNIS"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "murt"
+palegis_name = "MURT"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "peifer"
+palegis_name = "PEIFER"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "rader"
+palegis_name = "RADER"
+role = "co"
+seq = 7
+
+[[sponsors]]
+member_id = "rozzi"
+palegis_name = "ROZZI"
+role = "co"
+seq = 8
+
+[[sponsors]]
+member_id = "zimmerman"
+palegis_name = "ZIMMERMAN"
+role = "co"
+seq = 9

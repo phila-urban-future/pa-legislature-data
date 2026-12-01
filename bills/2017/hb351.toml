@@ -1,0 +1,65 @@
+bill_id = "hb351"
+chamber = "house"
+outcome = "died"
+palegis_id = "20170HB0351"
+prime_sponsor = "deluca"
+session_year = "2017"
+status = "Referred to EDUCATION, Feb. 3, 2017 [House]"
+title = "An Act amending the act of March 10, 1949 (P.L.30, No.14), known as the Public School Code of 1949, in school finances, further providing for limitations on certain unreserved fund balances."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2017/hb351"
+
+[[actions]]
+action = "Referred to"
+body = "EDUCATION"
+chamber = "house"
+date = "2017-02-03"
+full_action = "Referred to EDUCATION, Feb. 3, 2017 [House]"
+pn = "0338"
+seq = 1
+
+[[printers_numbers]]
+pn = "0338"
+seq = 1
+
+[[sponsors]]
+member_id = "deluca"
+palegis_name = "DeLUCA"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "carroll_h118"
+palegis_name = "CARROLL"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "readshaw"
+palegis_name = "READSHAW"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "caltagirone"
+palegis_name = "CALTAGIRONE"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "schweyer_h22"
+palegis_name = "SCHWEYER"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "costa_h21"
+palegis_name = "D. COSTA"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "roebuck"
+palegis_name = "ROEBUCK"
+role = "co"
+seq = 6

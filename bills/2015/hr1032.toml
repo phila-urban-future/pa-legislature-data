@@ -1,0 +1,71 @@
+bill_id = "hr1032"
+chamber = "house"
+outcome = "died"
+palegis_id = "20150HR1032"
+prime_sponsor = "dean"
+session_year = "2015"
+status = "Referred to JUDICIARY, Sept. 27, 2016 [House]"
+title = "A Resolution urging the Supreme Court of Pennsylvania to require pro bono legal service as a condition of admission to the Pennsylvania Bar."
+type = "House Resolution"
+url = "https://www.palegis.us/legislation/bills/2015/hr1032"
+
+[[actions]]
+action = "Referred to"
+body = "JUDICIARY"
+chamber = "house"
+date = "2016-09-27"
+full_action = "Referred to JUDICIARY, Sept. 27, 2016 [House]"
+pn = "3939"
+seq = 1
+
+[[printers_numbers]]
+pn = "3939"
+seq = 1
+
+[[sponsors]]
+member_id = "dean"
+palegis_name = "DEAN"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "rozzi"
+palegis_name = "ROZZI"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "helm"
+palegis_name = "HELM"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "keller"
+palegis_name = "W. KELLER"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "mahoney"
+palegis_name = "MAHONEY"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "barbin"
+palegis_name = "BARBIN"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "bishop"
+palegis_name = "BISHOP"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "mcneill"
+palegis_name = "McNEILL"
+role = "co"
+seq = 7

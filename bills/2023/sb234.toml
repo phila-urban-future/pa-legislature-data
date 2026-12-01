@@ -1,0 +1,29 @@
+bill_id = "sb234"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20230SB0234"
+prime_sponsor = "mastriano"
+session_year = "2023"
+status = "Referred to STATE GOVERNMENT, Jan. 30, 2023 [Senate]"
+title = "A Joint Resolution proposing an amendment to the Constitution of the Commonwealth of Pennsylvania, further providing for tenure of justices, judges and justices of the peace."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2023/sb234"
+
+[[actions]]
+action = "Referred to"
+body = "STATE GOVERNMENT"
+chamber = "senate"
+date = "2023-01-30"
+full_action = "Referred to STATE GOVERNMENT, Jan. 30, 2023 [Senate]"
+pn = "0171"
+seq = 1
+
+[[printers_numbers]]
+pn = "0171"
+seq = 1
+
+[[sponsors]]
+member_id = "mastriano"
+palegis_name = "MASTRIANO"
+role = "prime"
+seq = 0

@@ -1,0 +1,59 @@
+bill_id = "hb136"
+chamber = "house"
+outcome = "died"
+palegis_id = "20170HB0136"
+prime_sponsor = "moul"
+session_year = "2017"
+status = "Referred to COMMERCE, Jan. 23, 2017 [House]"
+title = "An Act amending Title 13 (Commercial Code) of the Pennsylvania Consolidated Statutes, in dishonor of negotiable instruments, further providing for presentment of negotiable instruments."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2017/hb136"
+
+[[actions]]
+action = "Referred to"
+body = "COMMERCE"
+chamber = "house"
+date = "2017-01-23"
+full_action = "Referred to COMMERCE, Jan. 23, 2017 [House]"
+pn = "0100"
+seq = 1
+
+[[printers_numbers]]
+pn = "0100"
+seq = 1
+
+[[sponsors]]
+member_id = "moul"
+palegis_name = "MOUL"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "bullock"
+palegis_name = "BULLOCK"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "kinsey"
+palegis_name = "KINSEY"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "millard"
+palegis_name = "MILLARD"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "mcneill"
+palegis_name = "McNEILL"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "kortz"
+palegis_name = "KORTZ"
+role = "co"
+seq = 5

@@ -1,0 +1,65 @@
+bill_id = "hb949"
+chamber = "house"
+outcome = "died"
+palegis_id = "20150HB0949"
+prime_sponsor = "tallman"
+session_year = "2015"
+status = "Referred to HEALTH, April 10, 2015 [House]"
+title = "An Act amending the act of June 13, 1967 (P.L.31, No.21), known as the Public Welfare Code, in human services block grant pilot program, further providing for allocation."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2015/hb949"
+
+[[actions]]
+action = "Referred to"
+body = "HEALTH"
+chamber = "house"
+date = "2015-04-10"
+full_action = "Referred to HEALTH, April 10, 2015 [House]"
+pn = "1165"
+seq = 1
+
+[[printers_numbers]]
+pn = "1165"
+seq = 1
+
+[[sponsors]]
+member_id = "tallman"
+palegis_name = "TALLMAN"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "hickernell"
+palegis_name = "HICKERNELL"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "kauffman"
+palegis_name = "KAUFFMAN"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "moul"
+palegis_name = "MOUL"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "murt"
+palegis_name = "MURT"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "grove"
+palegis_name = "GROVE"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "phillips_hill_h93"
+palegis_name = "PHILLIPS-HILL"
+role = "co"
+seq = 6

@@ -1,0 +1,37 @@
+bill_id = "sr56"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20230SR0056"
+prime_sponsor = "brown_rosemary"
+session_year = "2023"
+status = "(Remarks see Senate Journal Page 429), May 9, 2023 [Senate]"
+title = 'A Resolution designating the month of February 2023 as "Atherosclerotic Cardiovascular Disease Month" in Pennsylvania.'
+type = "Senate Resolution"
+url = "https://www.palegis.us/legislation/bills/2023/sr56"
+
+[[actions]]
+action = "Referred to"
+body = "RULES AND EXECUTIVE NOMINATIONS"
+chamber = "senate"
+date = "2023-03-14"
+full_action = "Referred to RULES AND EXECUTIVE NOMINATIONS, March 14, 2023 [Senate]"
+pn = "0471"
+seq = 1
+
+[[actions]]
+action = "(Remarks see Senate Journal Page"
+chamber = "senate"
+date = "2023-05-09"
+full_action = "(Remarks see Senate Journal Page 429), May 9, 2023 [Senate]"
+pn = "0471"
+seq = 2
+
+[[printers_numbers]]
+pn = "0471"
+seq = 1
+
+[[sponsors]]
+member_id = "brown_rosemary"
+palegis_name = "BROWN"
+role = "prime"
+seq = 0

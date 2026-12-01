@@ -1,0 +1,47 @@
+bill_id = "hb2223"
+chamber = "house"
+outcome = "died"
+palegis_id = "20150HB2223"
+prime_sponsor = "hanna"
+session_year = "2015"
+status = "Referred to ENVIRONMENTAL RESOURCES AND ENERGY, June 28, 2016 [House]"
+title = "An Act amending Titles 27 (Environmental Resources) and 58 (Oil and Gas) of the Pennsylvania Consolidated Statutes, in environmental stewardship and watershed protection, further providing for definitions and for extension of fees; in disposal fee, further providing for disposal fee for municipal waste landfills, for deposit of disposal fee and for surcharge; in Oil and Gas Lease Fund, further providing for funds; and making editorial changes."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2015/hb2223"
+
+[[actions]]
+action = "Referred to"
+body = "ENVIRONMENTAL RESOURCES AND ENERGY"
+chamber = "house"
+date = "2016-06-28"
+full_action = "Referred to ENVIRONMENTAL RESOURCES AND ENERGY, June 28, 2016 [House]"
+pn = "3651"
+seq = 1
+
+[[printers_numbers]]
+pn = "3651"
+seq = 1
+
+[[sponsors]]
+member_id = "hanna"
+palegis_name = "HANNA"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "mcneill"
+palegis_name = "McNEILL"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "o_brien"
+palegis_name = "O'BRIEN"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "sturla"
+palegis_name = "STURLA"
+role = "co"
+seq = 3

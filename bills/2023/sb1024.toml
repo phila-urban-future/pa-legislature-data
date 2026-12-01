@@ -1,0 +1,71 @@
+bill_id = "sb1024"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20230SB1024"
+prime_sponsor = "street"
+session_year = "2023"
+status = "Referred to STATE GOVERNMENT, Jan. 2, 2024 [Senate]"
+title = "An Act providing for the annual designation and holiday observance of the first day of the Islamic lunar month of Shawwal as Eid al-Fitr Day in this Commonwealth."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2023/sb1024"
+
+[[actions]]
+action = "Referred to"
+body = "STATE GOVERNMENT"
+chamber = "senate"
+date = "2024-01-02"
+full_action = "Referred to STATE GOVERNMENT, Jan. 2, 2024 [Senate]"
+pn = "1305"
+seq = 1
+
+[[printers_numbers]]
+pn = "1305"
+seq = 1
+
+[[sponsors]]
+member_id = "street"
+palegis_name = "STREET"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "haywood"
+palegis_name = "HAYWOOD"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "hughes"
+palegis_name = "HUGHES"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "tartaglione"
+palegis_name = "TARTAGLIONE"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "costa"
+palegis_name = "COSTA"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "comitta"
+palegis_name = "COMITTA"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "miller_nick"
+palegis_name = "MILLER"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "collett"
+palegis_name = "COLLETT"
+role = "co"
+seq = 7

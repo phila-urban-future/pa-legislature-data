@@ -1,0 +1,29 @@
+bill_id = "hb1572"
+chamber = "house"
+outcome = "died"
+palegis_id = "20150HB1572"
+prime_sponsor = "santarsiero_h31"
+session_year = "2015"
+status = "Referred to STATE GOVERNMENT, Sept. 30, 2015 [House]"
+title = "An Act amending the act of September 30, 1983 (P.L.160, No.39), known as the Public Official Compensation Law, further providing for the compensation of members of the General Assembly."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2015/hb1572"
+
+[[actions]]
+action = "Referred to"
+body = "STATE GOVERNMENT"
+chamber = "house"
+date = "2015-09-30"
+full_action = "Referred to STATE GOVERNMENT, Sept. 30, 2015 [House]"
+pn = "2266"
+seq = 1
+
+[[printers_numbers]]
+pn = "2266"
+seq = 1
+
+[[sponsors]]
+member_id = "santarsiero_h31"
+palegis_name = "SANTARSIERO"
+role = "prime"
+seq = 0

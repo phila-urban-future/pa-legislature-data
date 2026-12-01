@@ -1,0 +1,35 @@
+bill_id = "hb499"
+chamber = "house"
+outcome = "died"
+palegis_id = "20230HB0499"
+prime_sponsor = "smith"
+session_year = "2023"
+status = "Referred to LOCAL GOVERNMENT, March 17, 2023 [House]"
+title = "An Act amending Title 53 (Municipalities Generally) of the Pennsylvania Consolidated Statutes, in general provisions relating to area government and intergovernmental cooperation, further providing for definitions and providing for agreements with community associations."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2023/hb499"
+
+[[actions]]
+action = "Referred to"
+body = "LOCAL GOVERNMENT"
+chamber = "house"
+date = "2023-03-17"
+full_action = "Referred to LOCAL GOVERNMENT, March 17, 2023 [House]"
+pn = "0468"
+seq = 1
+
+[[printers_numbers]]
+pn = "0468"
+seq = 1
+
+[[sponsors]]
+member_id = "smith"
+palegis_name = "SMITH"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "zimmerman"
+palegis_name = "ZIMMERMAN"
+role = "co"
+seq = 1

@@ -1,0 +1,28 @@
+bill_id = "sr129"
+chamber = "senate"
+outcome = "passed"
+palegis_id = "20170SR0129"
+prime_sponsor = "eichelberger"
+session_year = "2017"
+status = "Introduced and adopted, May 23, 2017 [Senate]"
+title = """A Resolution designating May 23, 2017, as "Teacher Education Day" in Pennsylvania and recognizing the outstanding service of teacher educators who prepare teachers for this Commonwealth's classrooms."""
+type = "Senate Resolution"
+url = "https://www.palegis.us/legislation/bills/2017/sr129"
+
+[[actions]]
+action = "Introduced and adopted"
+chamber = "senate"
+date = "2017-05-23"
+full_action = "Introduced and adopted, May 23, 2017 [Senate]"
+pn = "0881"
+seq = 1
+
+[[printers_numbers]]
+pn = "0881"
+seq = 1
+
+[[sponsors]]
+member_id = "eichelberger"
+palegis_name = "EICHELBERGER"
+role = "prime"
+seq = 0

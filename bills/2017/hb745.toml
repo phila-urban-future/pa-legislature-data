@@ -1,0 +1,65 @@
+bill_id = "hb745"
+chamber = "house"
+outcome = "died"
+palegis_id = "20170HB0745"
+prime_sponsor = "cruz"
+session_year = "2017"
+status = "Referred to TRANSPORTATION, March 7, 2017 [House]"
+title = "An Act amending Title 75 (Vehicles) of the Pennsylvania Consolidated Statutes, in registration of vehicles, further providing for surrender of registration plates and cards upon suspension or revocation and providing for suspension of registration for failure to respond to citation; and, in fees, further providing for reinstatement of operating privilege or vehicle registration."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2017/hb745"
+
+[[actions]]
+action = "Referred to"
+body = "TRANSPORTATION"
+chamber = "house"
+date = "2017-03-07"
+full_action = "Referred to TRANSPORTATION, March 7, 2017 [House]"
+pn = "0811"
+seq = 1
+
+[[printers_numbers]]
+pn = "0811"
+seq = 1
+
+[[sponsors]]
+member_id = "cruz"
+palegis_name = "CRUZ"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "youngblood"
+palegis_name = "YOUNGBLOOD"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "readshaw"
+palegis_name = "READSHAW"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "costa_h21"
+palegis_name = "D. COSTA"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "millard"
+palegis_name = "MILLARD"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "murt"
+palegis_name = "MURT"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "neilson"
+palegis_name = "NEILSON"
+role = "co"
+seq = 6

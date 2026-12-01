@@ -1,0 +1,35 @@
+bill_id = "hb2667"
+chamber = "house"
+outcome = "died"
+palegis_id = "20190HB2667"
+prime_sponsor = "grove"
+session_year = "2019"
+status = "Referred to VETERANS AFFAIRS AND EMERGENCY PREPAREDNESS, July 8, 2020 [House]"
+title = "An Act amending Title 35 (Health and Safety) of the Pennsylvania Consolidated Statutes, in Commonwealth services, further providing for general authority of Governor."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2019/hb2667"
+
+[[actions]]
+action = "Referred to"
+body = "VETERANS AFFAIRS AND EMERGENCY PREPAREDNESS"
+chamber = "house"
+date = "2020-07-08"
+full_action = "Referred to VETERANS AFFAIRS AND EMERGENCY PREPAREDNESS, July 8, 2020 [House]"
+pn = "4093"
+seq = 1
+
+[[printers_numbers]]
+pn = "4093"
+seq = 1
+
+[[sponsors]]
+member_id = "grove"
+palegis_name = "GROVE"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "quinn_h168"
+palegis_name = "QUINN"
+role = "co"
+seq = 1

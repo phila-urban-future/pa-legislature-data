@@ -1,0 +1,55 @@
+bill_id = "sr238"
+chamber = "senate"
+outcome = "passed"
+palegis_id = "20150SR0238"
+prime_sponsor = "williams_anthony"
+session_year = "2015"
+status = "Transmitted as directed, Dec. 10, 2015 [Senate]"
+title = "A Resolution directing the Joint State Government Commission to conduct a study regarding the use of unmanned drones by State and local agencies, including law enforcement agencies."
+type = "Senate Resolution"
+url = "https://www.palegis.us/legislation/bills/2015/sr238"
+
+[[actions]]
+action = "Referred to"
+body = "STATE GOVERNMENT"
+chamber = "senate"
+date = "2015-11-13"
+full_action = "Referred to STATE GOVERNMENT, Nov. 13, 2015 [Senate]"
+pn = "1395"
+seq = 1
+
+[[actions]]
+action = "Reported as committed"
+body = "STATE GOVERNMENT"
+chamber = "senate"
+date = "2015-11-17"
+full_action = "Reported as committed, Nov. 17, 2015 [Senate]"
+pn = "1395"
+seq = 2
+
+[[actions]]
+action = "Adopted"
+chamber = "senate"
+date = "2015-12-09"
+full_action = "Adopted, Dec. 9, 2015 (50-0) [Senate]"
+pn = "1395"
+seq = 3
+tally = "50-0"
+
+[[actions]]
+action = "Transmitted as directed"
+chamber = "senate"
+date = "2015-12-10"
+full_action = "Transmitted as directed, Dec. 10, 2015 [Senate]"
+pn = "1395"
+seq = 4
+
+[[printers_numbers]]
+pn = "1395"
+seq = 1
+
+[[sponsors]]
+member_id = "williams_anthony"
+palegis_name = "WILLIAMS"
+role = "prime"
+seq = 0

@@ -1,0 +1,116 @@
+bill_id = "hb1921"
+chamber = "house"
+outcome = "died"
+palegis_id = "20210HB1921"
+prime_sponsor = "struzzi"
+session_year = "2021"
+status = "Laid on the table, April 11, 2022 [House]"
+title = "An Act amending Title 20 (Decedents, Estates and Fiduciaries) of the Pennsylvania Consolidated Statutes, in dispositions independent of letters, family exemption and probate of wills and grant of letters, further providing for payments to family and funeral directors."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2021/hb1921"
+
+[[actions]]
+action = "Referred to"
+body = "FINANCE"
+chamber = "house"
+date = "2021-09-28"
+full_action = "Referred to FINANCE, Sept. 28, 2021 [House]"
+pn = "2183"
+seq = 1
+
+[[actions]]
+action = "Reported as amended"
+body = "FINANCE"
+chamber = "house"
+date = "2021-12-14"
+full_action = "Reported as amended, Dec. 14, 2021 [House]"
+pn = "2519"
+seq = 2
+
+[[actions]]
+action = "First consideration"
+chamber = "house"
+date = "2021-12-14"
+full_action = "First consideration, Dec. 14, 2021 [House]"
+pn = "2519"
+seq = 3
+
+[[actions]]
+action = "Laid on the table"
+chamber = "house"
+date = "2021-12-14"
+full_action = "Laid on the table, Dec. 14, 2021 [House]"
+pn = "2519"
+seq = 4
+
+[[actions]]
+action = "Removed from table"
+chamber = "house"
+date = "2022-04-11"
+full_action = "Removed from table, April 11, 2022 [House]"
+pn = "2519"
+seq = 5
+
+[[actions]]
+action = "Laid on the table"
+chamber = "house"
+date = "2022-04-11"
+full_action = "Laid on the table, April 11, 2022 [House]"
+pn = "2519"
+seq = 6
+
+[[printers_numbers]]
+pn = "2519"
+seq = 1
+
+[[printers_numbers]]
+pn = "2183"
+seq = 2
+
+[[sponsors]]
+member_id = "struzzi"
+palegis_name = "STRUZZI"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "pickett"
+palegis_name = "PICKETT"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "ryan"
+palegis_name = "RYAN"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "hill_evans"
+palegis_name = "HILL-EVANS"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "ciresi"
+palegis_name = "CIRESI"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "burgos"
+palegis_name = "BURGOS"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "jozwiak"
+palegis_name = "JOZWIAK"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "rowe"
+palegis_name = "ROWE"
+role = "co"
+seq = 7

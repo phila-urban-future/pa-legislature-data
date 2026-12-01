@@ -1,0 +1,53 @@
+bill_id = "sb555"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20170SB0555"
+prime_sponsor = "haywood"
+session_year = "2017"
+status = "Referred to FINANCE, June 5, 2017 [Senate]"
+title = "An Act amending the act of March 4, 1971 (P.L.6, No.2), known as the Tax Reform Code of 1971, in personal income tax, further providing for imposition of tax and for amount of withholding tax."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2017/sb555"
+
+[[actions]]
+action = "Referred to"
+body = "FINANCE"
+chamber = "senate"
+date = "2017-06-05"
+full_action = "Referred to FINANCE, June 5, 2017 [Senate]"
+pn = "0906"
+seq = 1
+
+[[printers_numbers]]
+pn = "0906"
+seq = 1
+
+[[sponsors]]
+member_id = "haywood"
+palegis_name = "HAYWOOD"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "hughes"
+palegis_name = "HUGHES"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "costa"
+palegis_name = "COSTA"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "tartaglione"
+palegis_name = "TARTAGLIONE"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "street"
+palegis_name = "STREET"
+role = "co"
+seq = 4

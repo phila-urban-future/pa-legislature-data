@@ -1,0 +1,29 @@
+bill_id = "hb150"
+chamber = "house"
+outcome = "died"
+palegis_id = "20230HB0150"
+prime_sponsor = "ortitay"
+session_year = "2023"
+status = "Referred to JUDICIARY, March 8, 2023 [House]"
+title = "An Act amending Title 18 (Crimes and Offenses) of the Pennsylvania Consolidated Statutes, in burglary and other criminal intrusion, further providing for the offense of criminal trespass."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2023/hb150"
+
+[[actions]]
+action = "Referred to"
+body = "JUDICIARY"
+chamber = "house"
+date = "2023-03-08"
+full_action = "Referred to JUDICIARY, March 8, 2023 [House]"
+pn = "0127"
+seq = 1
+
+[[printers_numbers]]
+pn = "0127"
+seq = 1
+
+[[sponsors]]
+member_id = "ortitay"
+palegis_name = "ORTITAY"
+role = "prime"
+seq = 0

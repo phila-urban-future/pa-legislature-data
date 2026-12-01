@@ -1,0 +1,232 @@
+act_number = 13
+bill_id = "sb709"
+chamber = "senate"
+outcome = "passed"
+palegis_id = "20230SB0709"
+prime_sponsor = "boscola"
+session_year = "2023"
+status = "Act No. 13 of 2024"
+title = "An Act amending Title 34 (Game) of the Pennsylvania Consolidated Statutes, in game or wildlife protection, further providing for the offense of unlawful taking and possession of protected birds and for endangered or threatened species."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2023/sb709"
+
+[[actions]]
+action = "Referred to"
+body = "GAME AND FISHERIES"
+chamber = "senate"
+date = "2023-05-17"
+full_action = "Referred to GAME AND FISHERIES, May 17, 2023 [Senate]"
+pn = "0768"
+seq = 1
+
+[[actions]]
+action = "Reported as amended"
+body = "GAME AND FISHERIES"
+chamber = "senate"
+date = "2023-06-06"
+full_action = "Reported as amended, June 6, 2023 [Senate]"
+pn = "0841"
+seq = 2
+
+[[actions]]
+action = "First consideration"
+chamber = "senate"
+date = "2023-06-06"
+full_action = "First consideration, June 6, 2023 [Senate]"
+pn = "0841"
+seq = 3
+
+[[actions]]
+action = "Second consideration"
+chamber = "senate"
+date = "2023-06-07"
+full_action = "Second consideration, June 7, 2023 [Senate]"
+pn = "0841"
+seq = 4
+
+[[actions]]
+action = "Third consideration and final passage"
+chamber = "senate"
+date = "2023-06-20"
+full_action = "Third consideration and final passage, June 20, 2023 (48-2) [Senate]"
+pn = "0841"
+seq = 5
+tally = "48-2"
+
+[[actions]]
+action = "(Remarks see Senate Journal Page"
+chamber = "senate"
+date = "2023-06-20"
+full_action = "(Remarks see Senate Journal Page 580), June 20, 2023 [Senate]"
+pn = "0841"
+seq = 6
+
+[[actions]]
+action = "In the House"
+chamber = "house"
+full_action = "In the House [House]"
+pn = "0841"
+seq = 7
+
+[[actions]]
+action = "Referred to"
+body = "GAME AND FISHERIES"
+chamber = "house"
+date = "2023-06-21"
+full_action = "Referred to GAME AND FISHERIES, June 21, 2023 [House]"
+pn = "0841"
+seq = 8
+
+[[actions]]
+action = "Reported as committed"
+body = "GAME AND FISHERIES"
+chamber = "house"
+date = "2023-11-14"
+full_action = "Reported as committed, Nov. 14, 2023 [House]"
+pn = "0841"
+seq = 9
+
+[[actions]]
+action = "First consideration"
+chamber = "house"
+date = "2023-11-14"
+full_action = "First consideration, Nov. 14, 2023 [House]"
+pn = "0841"
+seq = 10
+
+[[actions]]
+action = "Laid on the table"
+chamber = "house"
+date = "2023-11-14"
+full_action = "Laid on the table, Nov. 14, 2023 [House]"
+pn = "0841"
+seq = 11
+
+[[actions]]
+action = "Removed from table"
+chamber = "house"
+date = "2024-04-09"
+full_action = "Removed from table, April 9, 2024 [House]"
+pn = "0841"
+seq = 12
+
+[[actions]]
+action = "Second consideration"
+chamber = "house"
+date = "2024-04-10"
+full_action = "Second consideration, April 10, 2024 [House]"
+pn = "0841"
+seq = 13
+
+[[actions]]
+action = "Re-referred to"
+body = "APPROPRIATIONS"
+chamber = "house"
+date = "2024-04-10"
+full_action = "Re-referred to APPROPRIATIONS, April 10, 2024 [House]"
+pn = "0841"
+seq = 14
+
+[[actions]]
+action = "Re-reported as committed"
+body = "APPROPRIATIONS"
+chamber = "house"
+date = "2024-04-15"
+full_action = "Re-reported as committed, April 15, 2024 [House]"
+pn = "0841"
+seq = 15
+
+[[actions]]
+action = "Third consideration and final passage"
+chamber = "house"
+date = "2024-04-15"
+full_action = "Third consideration and final passage, April 15, 2024 (171-30) [House]"
+pn = "0841"
+seq = 16
+tally = "171-30"
+
+[[actions]]
+action = "(Remarks see House Journal Page"
+chamber = "house"
+date = "2024-04-15"
+full_action = "(Remarks see House Journal Page 327-328), April 15, 2024 [House]"
+pn = "0841"
+seq = 17
+
+[[actions]]
+action = "Signed in Senate"
+chamber = "senate"
+date = "2024-04-29"
+full_action = "Signed in Senate, April 29, 2024 [Senate]"
+pn = "0841"
+seq = 18
+
+[[actions]]
+action = "Signed in House"
+chamber = "house"
+date = "2024-04-29"
+full_action = "Signed in House, April 29, 2024 [House]"
+pn = "0841"
+seq = 19
+
+[[actions]]
+action = "Presented to the Governor"
+chamber = "governor"
+date = "2024-04-29"
+full_action = "Presented to the Governor, April 29, 2024"
+pn = "0841"
+seq = 20
+
+[[actions]]
+action = "Approved by the Governor"
+chamber = "governor"
+date = "2024-05-08"
+full_action = "Approved by the Governor, May 8, 2024"
+pn = "0841"
+seq = 21
+
+[[actions]]
+action = "Act No."
+chamber = "governor"
+date = "2024-05-08"
+full_action = "Act No. 13 of 2024, May 8, 2024"
+pn = "0841"
+seq = 22
+
+[[printers_numbers]]
+pn = "0841"
+seq = 1
+
+[[printers_numbers]]
+pn = "0768"
+seq = 2
+
+[[sponsors]]
+member_id = "boscola"
+palegis_name = "BOSCOLA"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "tartaglione"
+palegis_name = "TARTAGLIONE"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "dush"
+palegis_name = "DUSH"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "costa"
+palegis_name = "COSTA"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "schwank"
+palegis_name = "SCHWANK"
+role = "co"
+seq = 4

@@ -1,0 +1,137 @@
+bill_id = "sb927"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20150SB0927"
+prime_sponsor = "scavello"
+session_year = "2015"
+status = "Referred to TRANSPORTATION, Nov. 19, 2015 [House]"
+title = "An Act amending the act of June 25, 1931 (P.L.1352, No.332), referred to as the Delaware River Joint Toll Bridge Compact, further providing for the Delaware River Joint Toll Bridge Compact; providing for majority approval; and prohibiting the entrance into a compact until passage of a similar act."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2015/sb927"
+
+[[actions]]
+action = "Referred to"
+body = "TRANSPORTATION"
+chamber = "senate"
+date = "2015-06-24"
+full_action = "Referred to TRANSPORTATION, June 24, 2015 [Senate]"
+pn = "1112"
+seq = 1
+
+[[actions]]
+action = "Reported as amended"
+body = "TRANSPORTATION"
+chamber = "senate"
+date = "2015-09-29"
+full_action = "Reported as amended, Sept. 29, 2015 [Senate]"
+pn = "1281"
+seq = 2
+
+[[actions]]
+action = "First consideration"
+chamber = "senate"
+date = "2015-09-29"
+full_action = "First consideration, Sept. 29, 2015 [Senate]"
+pn = "1281"
+seq = 3
+
+[[actions]]
+action = "Re-referred to"
+body = "APPROPRIATIONS"
+chamber = "senate"
+date = "2015-09-30"
+full_action = "Re-referred to APPROPRIATIONS, Sept. 30, 2015 [Senate]"
+pn = "1281"
+seq = 4
+
+[[actions]]
+action = "Re-reported as committed"
+body = "APPROPRIATIONS"
+chamber = "senate"
+date = "2015-10-26"
+full_action = "Re-reported as committed, Oct. 26, 2015 [Senate]"
+pn = "1281"
+seq = 5
+
+[[actions]]
+action = "Second consideration"
+chamber = "senate"
+date = "2015-10-27"
+full_action = "Second consideration, Oct. 27, 2015 [Senate]"
+pn = "1281"
+seq = 6
+
+[[actions]]
+action = "Third consideration and final passage"
+chamber = "senate"
+date = "2015-11-17"
+full_action = "Third consideration and final passage, Nov. 17, 2015 (49-0) [Senate]"
+pn = "1281"
+seq = 7
+tally = "49-0"
+
+[[actions]]
+action = "In the House"
+chamber = "house"
+full_action = "In the House [House]"
+pn = "1281"
+seq = 8
+
+[[actions]]
+action = "Referred to"
+body = "TRANSPORTATION"
+chamber = "house"
+date = "2015-11-19"
+full_action = "Referred to TRANSPORTATION, Nov. 19, 2015 [House]"
+pn = "1281"
+seq = 9
+
+[[printers_numbers]]
+pn = "1281"
+seq = 1
+
+[[printers_numbers]]
+pn = "1112"
+seq = 2
+
+[[sponsors]]
+member_id = "scavello"
+palegis_name = "SCAVELLO"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "rafferty"
+palegis_name = "RAFFERTY"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "pileggi"
+palegis_name = "PILEGGI"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "eichelberger"
+palegis_name = "EICHELBERGER"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "argall"
+palegis_name = "ARGALL"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "hutchinson"
+palegis_name = "HUTCHINSON"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "vulakovich"
+palegis_name = "VULAKOVICH"
+role = "co"
+seq = 6

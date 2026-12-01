@@ -1,0 +1,59 @@
+bill_id = "hb2854"
+chamber = "house"
+outcome = "died"
+palegis_id = "20210HB2854"
+prime_sponsor = "burns"
+session_year = "2021"
+status = "Referred to STATE GOVERNMENT, Sept. 26, 2022 [House]"
+title = "An Act amending the act of March 3, 1978 (P.L.6, No.3), known as the Steel Products Procurement Act, further providing for contracts for public works to use or supply steel products and for restrictions on payments by public agencies under certain circumstances."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2021/hb2854"
+
+[[actions]]
+action = "Referred to"
+body = "STATE GOVERNMENT"
+chamber = "house"
+date = "2022-09-26"
+full_action = "Referred to STATE GOVERNMENT, Sept. 26, 2022 [House]"
+pn = "3524"
+seq = 1
+
+[[printers_numbers]]
+pn = "3524"
+seq = 1
+
+[[sponsors]]
+member_id = "burns"
+palegis_name = "BURNS"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "schlossberg"
+palegis_name = "SCHLOSSBERG"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "davis_h35"
+palegis_name = "A. DAVIS"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "delloso"
+palegis_name = "DELLOSO"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "millard"
+palegis_name = "MILLARD"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "neilson"
+palegis_name = "NEILSON"
+role = "co"
+seq = 5

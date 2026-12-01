@@ -1,0 +1,147 @@
+bill_id = "hb787"
+chamber = "house"
+outcome = "died"
+palegis_id = "20230HB0787"
+prime_sponsor = "pisciottano_h38"
+session_year = "2023"
+status = "Referred to LOCAL GOVERNMENT, June 6, 2023 [Senate]"
+title = "An Act amending Title 8 (Boroughs and Incorporated Towns) of the Pennsylvania Consolidated Statutes, in powers, duties and rights of appointed officers and employees, further providing for appointments and incompatible offices."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2023/hb787"
+
+[[actions]]
+action = "Referred to"
+body = "LOCAL GOVERNMENT"
+chamber = "house"
+date = "2023-03-30"
+full_action = "Referred to LOCAL GOVERNMENT, March 30, 2023 [House]"
+pn = "0736"
+seq = 1
+
+[[actions]]
+action = "Reported as committed"
+body = "LOCAL GOVERNMENT"
+chamber = "house"
+date = "2023-05-03"
+full_action = "Reported as committed, May 3, 2023 [House]"
+pn = "0736"
+seq = 2
+
+[[actions]]
+action = "First consideration"
+chamber = "house"
+date = "2023-05-03"
+full_action = "First consideration, May 3, 2023 [House]"
+pn = "0736"
+seq = 3
+
+[[actions]]
+action = "Laid on the table"
+chamber = "house"
+date = "2023-05-03"
+full_action = "Laid on the table, May 3, 2023 [House]"
+pn = "0736"
+seq = 4
+
+[[actions]]
+action = "Removed from table"
+chamber = "house"
+date = "2023-05-24"
+full_action = "Removed from table, May 24, 2023 [House]"
+pn = "0736"
+seq = 5
+
+[[actions]]
+action = "Second consideration"
+chamber = "house"
+date = "2023-06-05"
+full_action = "Second consideration, June 5, 2023 [House]"
+pn = "0736"
+seq = 6
+
+[[actions]]
+action = "Re-committed to"
+body = "APPROPRIATIONS"
+chamber = "house"
+date = "2023-06-05"
+full_action = "Re-committed to APPROPRIATIONS, June 5, 2023 [House]"
+pn = "0736"
+seq = 7
+
+[[actions]]
+action = "(Remarks see House Journal Page"
+chamber = "house"
+date = "2023-06-05"
+full_action = "(Remarks see House Journal Page 537-538), June 5, 2023 [House]"
+pn = "0736"
+seq = 8
+
+[[actions]]
+action = "Re-reported as committed"
+body = "APPROPRIATIONS"
+chamber = "house"
+date = "2023-06-06"
+full_action = "Re-reported as committed, June 6, 2023 [House]"
+pn = "0736"
+seq = 9
+
+[[actions]]
+action = "Third consideration and final passage"
+chamber = "house"
+date = "2023-06-06"
+full_action = "Third consideration and final passage, June 6, 2023 (125-78) [House]"
+pn = "0736"
+seq = 10
+tally = "125-78"
+
+[[actions]]
+action = "(Remarks see House Journal Page"
+chamber = "house"
+date = "2023-06-06"
+full_action = "(Remarks see House Journal Page 576-578), June 6, 2023 [House]"
+pn = "0736"
+seq = 11
+
+[[actions]]
+action = "In the Senate"
+chamber = "senate"
+full_action = "In the Senate [Senate]"
+pn = "0736"
+seq = 12
+
+[[actions]]
+action = "Referred to"
+body = "LOCAL GOVERNMENT"
+chamber = "senate"
+date = "2023-06-06"
+full_action = "Referred to LOCAL GOVERNMENT, June 6, 2023 [Senate]"
+pn = "0736"
+seq = 13
+
+[[printers_numbers]]
+pn = "0736"
+seq = 1
+
+[[sponsors]]
+member_id = "pisciottano_h38"
+palegis_name = "PISCIOTTANO"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "hill_evans"
+palegis_name = "HILL-EVANS"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "sanchez"
+palegis_name = "SANCHEZ"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "madden"
+palegis_name = "MADDEN"
+role = "co"
+seq = 3

@@ -1,0 +1,99 @@
+bill_id = "sb1335"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20150SB1335"
+prime_sponsor = "tartaglione"
+session_year = "2015"
+status = "Re-referred to APPROPRIATIONS, Sept. 27, 2016 [Senate]"
+title = "An Act amending the act of December 5, 1936 (2nd Sp.Sess., 1937 P.L.2897, No.1), known as the Unemployment Compensation Law, in contributions by employers and employees, further providing for contributions by employees and for Service and Infrastructure Improvement Fund."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2015/sb1335"
+
+[[actions]]
+action = "Referred to"
+body = "LABOR AND INDUSTRY"
+chamber = "senate"
+date = "2016-06-28"
+full_action = "Referred to LABOR AND INDUSTRY, June 28, 2016 [Senate]"
+pn = "1993"
+seq = 1
+
+[[actions]]
+action = "Reported as committed"
+body = "LABOR AND INDUSTRY"
+chamber = "senate"
+date = "2016-09-26"
+full_action = "Reported as committed, Sept. 26, 2016 [Senate]"
+pn = "1993"
+seq = 2
+
+[[actions]]
+action = "First consideration"
+chamber = "senate"
+date = "2016-09-26"
+full_action = "First consideration, Sept. 26, 2016 [Senate]"
+pn = "1993"
+seq = 3
+
+[[actions]]
+action = "Second consideration"
+chamber = "senate"
+date = "2016-09-27"
+full_action = "Second consideration, Sept. 27, 2016 [Senate]"
+pn = "1993"
+seq = 4
+
+[[actions]]
+action = "Re-referred to"
+body = "APPROPRIATIONS"
+chamber = "senate"
+date = "2016-09-27"
+full_action = "Re-referred to APPROPRIATIONS, Sept. 27, 2016 [Senate]"
+pn = "1993"
+seq = 5
+
+[[printers_numbers]]
+pn = "1993"
+seq = 1
+
+[[sponsors]]
+member_id = "tartaglione"
+palegis_name = "TARTAGLIONE"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "teplitz"
+palegis_name = "TEPLITZ"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "costa"
+palegis_name = "COSTA"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "sabatina_s5"
+palegis_name = "SABATINA"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "schwank"
+palegis_name = "SCHWANK"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "yudichak"
+palegis_name = "YUDICHAK"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "fontana"
+palegis_name = "FONTANA"
+role = "co"
+seq = 6

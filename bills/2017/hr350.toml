@@ -1,0 +1,61 @@
+bill_id = "hr350"
+chamber = "house"
+outcome = "passed"
+palegis_id = "20170HR0350"
+prime_sponsor = "ward_h80"
+session_year = "2017"
+status = "Adopted, May 24, 2017 (193-0) [House]"
+title = "A Resolution recognizing Gold Star Families and honoring the sacrifices made by families of fallen members of the armed forces of the United States."
+type = "House Resolution"
+url = "https://www.palegis.us/legislation/bills/2017/hr350"
+
+[[actions]]
+action = "INTRODUCED AS NONCONTROVERSIAL RESOLUTION UNDER RULE 35"
+chamber = "house"
+date = "2017-05-23"
+full_action = "INTRODUCED AS NONCONTROVERSIAL RESOLUTION UNDER RULE 35, May 23, 2017 [House]"
+pn = "1808"
+seq = 1
+
+[[actions]]
+action = "Adopted"
+chamber = "house"
+date = "2017-05-24"
+full_action = "Adopted, May 24, 2017 (193-0) [House]"
+pn = "1808"
+seq = 2
+tally = "193-0"
+
+[[printers_numbers]]
+pn = "1808"
+seq = 1
+
+[[sponsors]]
+member_id = "ward_h80"
+palegis_name = "WARD"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "mcginnis"
+palegis_name = "McGINNIS"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "dush_h66"
+palegis_name = "DUSH"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "barbin"
+palegis_name = "BARBIN"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "ortitay"
+palegis_name = "ORTITAY"
+role = "co"
+seq = 4

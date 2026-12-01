@@ -1,0 +1,47 @@
+bill_id = "sb1287"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20190SB1287"
+prime_sponsor = "haywood"
+session_year = "2019"
+status = "Referred to JUDICIARY, Sept. 8, 2020 [Senate]"
+title = "An Act amending Title 18 (Crimes and Offenses) of the Pennsylvania Consolidated Statutes, in assault, further providing for the offense of recklessly endangering another person."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2019/sb1287"
+
+[[actions]]
+action = "Referred to"
+body = "JUDICIARY"
+chamber = "senate"
+date = "2020-09-08"
+full_action = "Referred to JUDICIARY, Sept. 8, 2020 [Senate]"
+pn = "1926"
+seq = 1
+
+[[printers_numbers]]
+pn = "1926"
+seq = 1
+
+[[sponsors]]
+member_id = "haywood"
+palegis_name = "HAYWOOD"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "muth"
+palegis_name = "MUTH"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "tartaglione"
+palegis_name = "TARTAGLIONE"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "williams_anthony"
+palegis_name = "A. WILLIAMS"
+role = "co"
+seq = 3

@@ -1,7 +1,7 @@
 """Build the leadership sheet for a session from Transit Forward Philly's compilation.
 
     python3 scripts/import_leadership.py --session 2027 \\
-        --tfp ~/projects/tfp-data/datasets/pennsylvania \\
+        --tfp <tfp-data checkout>/datasets/pennsylvania \\
         --roster build/rosters/2027.ndjson \\
         [--members build/ndjson/members.ndjson]
 
@@ -130,6 +130,12 @@ def main():
         if rec["post_id"] in out:
             sys.exit(f"{rec['post_id']}: in both TFP datasets")
         out[rec["post_id"]] = rec
+    # Every record names its original source. Stop rather than publish an unnamed one;
+    # fix the compilation, or the committed record, instead.
+    unnamed = sorted(k for k, r in out.items()
+                     if "no outlet" in r["source"].lower() or "brief" in (r["source"] + r.get("note", "")).lower())
+    if unnamed:
+        sys.exit(f"leadership: {len(unnamed)} posts cite an unnamed source: {', '.join(unnamed)}")
     os.makedirs(a.out, exist_ok=True)
     path = os.path.join(a.out, "leadership.ndjson")
     with open(path, "w", encoding="utf-8") as fh:

@@ -1,0 +1,35 @@
+bill_id = "hb2355"
+chamber = "house"
+outcome = "died"
+palegis_id = "20210HB2355"
+prime_sponsor = "mentzer"
+session_year = "2021"
+status = "Referred to HEALTH, March 8, 2022 [House]"
+title = "An Act amending Title 35 (Health and Safety) of the Pennsylvania Consolidated Statutes, providing for COVID-19 antibodies data."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2021/hb2355"
+
+[[actions]]
+action = "Referred to"
+body = "HEALTH"
+chamber = "house"
+date = "2022-03-08"
+full_action = "Referred to HEALTH, March 8, 2022 [House]"
+pn = "2769"
+seq = 1
+
+[[printers_numbers]]
+pn = "2769"
+seq = 1
+
+[[sponsors]]
+member_id = "mentzer"
+palegis_name = "MENTZER"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "greiner"
+palegis_name = "GREINER"
+role = "co"
+seq = 1

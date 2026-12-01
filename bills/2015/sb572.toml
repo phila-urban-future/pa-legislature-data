@@ -1,0 +1,35 @@
+bill_id = "sb572"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20150SB0572"
+prime_sponsor = "mcilhinney"
+session_year = "2015"
+status = "Referred to LOCAL GOVERNMENT, March 2, 2015 [Senate]"
+title = "An Act amending the act of July 31, 1968 (P.L.805, No.247), known as the Pennsylvania Municipalities Planning Code, in appeals to court, further providing for intervention."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2015/sb572"
+
+[[actions]]
+action = "Referred to"
+body = "LOCAL GOVERNMENT"
+chamber = "senate"
+date = "2015-03-02"
+full_action = "Referred to LOCAL GOVERNMENT, March 2, 2015 [Senate]"
+pn = "0545"
+seq = 1
+
+[[printers_numbers]]
+pn = "0545"
+seq = 1
+
+[[sponsors]]
+member_id = "mcilhinney"
+palegis_name = "McILHINNEY"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "greenleaf"
+palegis_name = "GREENLEAF"
+role = "co"
+seq = 1

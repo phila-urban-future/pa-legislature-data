@@ -1,0 +1,47 @@
+bill_id = "hb2486"
+chamber = "house"
+outcome = "died"
+palegis_id = "20210HB2486"
+prime_sponsor = "puskaric"
+session_year = "2021"
+status = "Referred to INSURANCE, April 5, 2022 [House]"
+title = "An Act amending the act of July 31, 1968 (P.L.738, No.233), known as The Pennsylvania Fair Plan Act, repealing provisions relating to Pennsylvania Civil Disorder Authority and to basic property insurance assessment; and, in miscellaneous, further providing for effective date."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2021/hb2486"
+
+[[actions]]
+action = "Referred to"
+body = "INSURANCE"
+chamber = "house"
+date = "2022-04-05"
+full_action = "Referred to INSURANCE, April 5, 2022 [House]"
+pn = "2934"
+seq = 1
+
+[[printers_numbers]]
+pn = "2934"
+seq = 1
+
+[[sponsors]]
+member_id = "puskaric"
+palegis_name = "PUSKARIC"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "rothman_h87"
+palegis_name = "ROTHMAN"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "zimmerman"
+palegis_name = "ZIMMERMAN"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "james"
+palegis_name = "JAMES"
+role = "co"
+seq = 3

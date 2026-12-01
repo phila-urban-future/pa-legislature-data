@@ -1,0 +1,37 @@
+bill_id = "hr558"
+chamber = "house"
+outcome = "passed"
+palegis_id = "20230HR0558"
+prime_sponsor = "flick"
+session_year = "2023"
+status = "Adopted, Oct. 8, 2024 (201-0) [House]"
+title = "A Resolution remembering the Honorable Robert C. Wise, a five-term former member of the House of Representatives from the 83rd District, Lycoming County, who died September 3, 2024, at 99 years of age."
+type = "House Resolution"
+url = "https://www.palegis.us/legislation/bills/2023/hr558"
+
+[[actions]]
+action = "INTRODUCED AS NONCONTROVERSIAL RESOLUTION UNDER RULE 35"
+chamber = "house"
+date = "2024-10-07"
+full_action = "INTRODUCED AS NONCONTROVERSIAL RESOLUTION UNDER RULE 35, Oct. 7, 2024 [House]"
+pn = "3725"
+seq = 1
+
+[[actions]]
+action = "Adopted"
+chamber = "house"
+date = "2024-10-08"
+full_action = "Adopted, Oct. 8, 2024 (201-0) [House]"
+pn = "3725"
+seq = 2
+tally = "201-0"
+
+[[printers_numbers]]
+pn = "3725"
+seq = 1
+
+[[sponsors]]
+member_id = "flick"
+palegis_name = "FLICK"
+role = "prime"
+seq = 0

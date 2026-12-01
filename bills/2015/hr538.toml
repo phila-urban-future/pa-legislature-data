@@ -1,0 +1,35 @@
+bill_id = "hr538"
+chamber = "house"
+outcome = "died"
+palegis_id = "20150HR0538"
+prime_sponsor = "cruz"
+session_year = "2015"
+status = "Referred to STATE GOVERNMENT, Oct. 14, 2015 [House]"
+title = "A Resolution urging the Congress of the United States to designate Spanish as the official language of the United States and to mandate its use in all official acts of the Federal Government."
+type = "House Resolution"
+url = "https://www.palegis.us/legislation/bills/2015/hr538"
+
+[[actions]]
+action = "Referred to"
+body = "STATE GOVERNMENT"
+chamber = "house"
+date = "2015-10-14"
+full_action = "Referred to STATE GOVERNMENT, Oct. 14, 2015 [House]"
+pn = "2340"
+seq = 1
+
+[[printers_numbers]]
+pn = "2340"
+seq = 1
+
+[[sponsors]]
+member_id = "cruz"
+palegis_name = "CRUZ"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "o_brien"
+palegis_name = "O'BRIEN"
+role = "co"
+seq = 1

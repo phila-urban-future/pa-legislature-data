@@ -1,0 +1,29 @@
+bill_id = "hb1433"
+chamber = "house"
+outcome = "died"
+palegis_id = "20230HB1433"
+prime_sponsor = "james"
+session_year = "2023"
+status = "Referred to TRANSPORTATION, June 20, 2023 [House]"
+title = "An Act designating a bridge, identified as Bridge Key 33758, carrying Pennsylvania Route 427 over Sugar Creek in Sugarcreek Borough, Venango County, as the Staff Sergeant Richard James Mulholland Memorial Bridge."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2023/hb1433"
+
+[[actions]]
+action = "Referred to"
+body = "TRANSPORTATION"
+chamber = "house"
+date = "2023-06-20"
+full_action = "Referred to TRANSPORTATION, June 20, 2023 [House]"
+pn = "1612"
+seq = 1
+
+[[printers_numbers]]
+pn = "1612"
+seq = 1
+
+[[sponsors]]
+member_id = "james"
+palegis_name = "JAMES"
+role = "prime"
+seq = 0

@@ -1,0 +1,65 @@
+bill_id = "hb624"
+chamber = "house"
+outcome = "died"
+palegis_id = "20170HB0624"
+prime_sponsor = "murt"
+session_year = "2017"
+status = "Referred to INSURANCE, Feb. 24, 2017 [House]"
+title = "An Act providing for enforceability of certain indemnity provisions in snow removal and ice control services contracts."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2017/hb624"
+
+[[actions]]
+action = "Referred to"
+body = "INSURANCE"
+chamber = "house"
+date = "2017-02-24"
+full_action = "Referred to INSURANCE, Feb. 24, 2017 [House]"
+pn = "0661"
+seq = 1
+
+[[printers_numbers]]
+pn = "0661"
+seq = 1
+
+[[sponsors]]
+member_id = "murt"
+palegis_name = "MURT"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "pickett"
+palegis_name = "PICKETT"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "driscoll"
+palegis_name = "DRISCOLL"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "toepel"
+palegis_name = "TOEPEL"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "keller_h85"
+palegis_name = "F. KELLER"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "everett"
+palegis_name = "EVERETT"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "daley"
+palegis_name = "DALEY"
+role = "co"
+seq = 6

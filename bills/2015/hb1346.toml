@@ -1,0 +1,53 @@
+bill_id = "hb1346"
+chamber = "house"
+outcome = "died"
+palegis_id = "20150HB1346"
+prime_sponsor = "daley_h49"
+session_year = "2015"
+status = "Referred to CONSUMER AFFAIRS, June 24, 2015 [House]"
+title = "An Act amending Titles 12 (Commerce and Trade) and 42 (Judiciary and Judicial Procedure) of the Pennsylvania Consolidated Statutes, providing for fair franchises; and, in limitation of time, further providing for one year limitation and for four year limitation."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2015/hb1346"
+
+[[actions]]
+action = "Referred to"
+body = "CONSUMER AFFAIRS"
+chamber = "house"
+date = "2015-06-24"
+full_action = "Referred to CONSUMER AFFAIRS, June 24, 2015 [House]"
+pn = "1898"
+seq = 1
+
+[[printers_numbers]]
+pn = "1898"
+seq = 1
+
+[[sponsors]]
+member_id = "daley_h49"
+palegis_name = "P. DALEY"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "mcneill"
+palegis_name = "McNEILL"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "youngblood"
+palegis_name = "YOUNGBLOOD"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "thomas"
+palegis_name = "THOMAS"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "cohen"
+palegis_name = "COHEN"
+role = "co"
+seq = 4

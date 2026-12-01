@@ -1,0 +1,35 @@
+bill_id = "sb1362"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20210SB1362"
+prime_sponsor = "dush"
+session_year = "2021"
+status = "Referred to TRANSPORTATION, Nov. 14, 2022 [Senate]"
+title = "An Act amending Title 75 (Vehicles) of the Pennsylvania Consolidated Statutes, in liquid fuels and fuels tax, providing for report to General Assembly."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2021/sb1362"
+
+[[actions]]
+action = "Referred to"
+body = "TRANSPORTATION"
+chamber = "senate"
+date = "2022-11-14"
+full_action = "Referred to TRANSPORTATION, Nov. 14, 2022 [Senate]"
+pn = "2017"
+seq = 1
+
+[[printers_numbers]]
+pn = "2017"
+seq = 1
+
+[[sponsors]]
+member_id = "dush"
+palegis_name = "DUSH"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "stefano"
+palegis_name = "STEFANO"
+role = "co"
+seq = 1

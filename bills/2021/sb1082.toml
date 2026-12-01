@@ -1,0 +1,65 @@
+bill_id = "sb1082"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20210SB1082"
+prime_sponsor = "scavello"
+session_year = "2021"
+status = "Referred to FINANCE, Feb. 28, 2022 [Senate]"
+title = "An Act amending the act of March 4, 1971 (P.L.6, No.2), known as the Tax Reform Code of 1971, in personal income tax, providing for alternative special tax provisions for poverty."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2021/sb1082"
+
+[[actions]]
+action = "Referred to"
+body = "FINANCE"
+chamber = "senate"
+date = "2022-02-28"
+full_action = "Referred to FINANCE, Feb. 28, 2022 [Senate]"
+pn = "1450"
+seq = 1
+
+[[printers_numbers]]
+pn = "1450"
+seq = 1
+
+[[sponsors]]
+member_id = "scavello"
+palegis_name = "SCAVELLO"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "pittman"
+palegis_name = "PITTMAN"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "kearney"
+palegis_name = "KEARNEY"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "schwank"
+palegis_name = "SCHWANK"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "mastriano"
+palegis_name = "MASTRIANO"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "yudichak"
+palegis_name = "YUDICHAK"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "brewster"
+palegis_name = "BREWSTER"
+role = "co"
+seq = 6

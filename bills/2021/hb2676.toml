@@ -1,0 +1,53 @@
+bill_id = "hb2676"
+chamber = "house"
+outcome = "died"
+palegis_id = "20210HB2676"
+prime_sponsor = "freeman"
+session_year = "2021"
+status = "Referred to URBAN AFFAIRS, June 15, 2022 [House]"
+title = "An Act amending the act of May 28, 1937 (P.L.955, No.265), referred to as the Housing Authorities Law, further providing for powers of authority."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2021/hb2676"
+
+[[actions]]
+action = "Referred to"
+body = "URBAN AFFAIRS"
+chamber = "house"
+date = "2022-06-15"
+full_action = "Referred to URBAN AFFAIRS, June 15, 2022 [House]"
+pn = "3250"
+seq = 1
+
+[[printers_numbers]]
+pn = "3250"
+seq = 1
+
+[[sponsors]]
+member_id = "freeman"
+palegis_name = "FREEMAN"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "sanchez"
+palegis_name = "SANCHEZ"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "neilson"
+palegis_name = "NEILSON"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "delloso"
+palegis_name = "DELLOSO"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "kim_h103"
+palegis_name = "KIM"
+role = "co"
+seq = 4

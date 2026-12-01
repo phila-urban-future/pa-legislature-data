@@ -1,0 +1,47 @@
+bill_id = "hr347"
+chamber = "house"
+outcome = "died"
+palegis_id = "20170HR0347"
+prime_sponsor = "pashinski"
+session_year = "2017"
+status = "Referred to COMMERCE, May 23, 2017 [House]"
+title = "A Resolution urging the Congress of the United States to study and take action to ensure the effectiveness of the merger review process and the Premerger Notification Program to foster fair market competition and prevent anticompetitive, monopolistic merges."
+type = "House Resolution"
+url = "https://www.palegis.us/legislation/bills/2017/hr347"
+
+[[actions]]
+action = "Referred to"
+body = "COMMERCE"
+chamber = "house"
+date = "2017-05-23"
+full_action = "Referred to COMMERCE, May 23, 2017 [House]"
+pn = "1807"
+seq = 1
+
+[[printers_numbers]]
+pn = "1807"
+seq = 1
+
+[[sponsors]]
+member_id = "pashinski"
+palegis_name = "PASHINSKI"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "caltagirone"
+palegis_name = "CALTAGIRONE"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "donatucci"
+palegis_name = "DONATUCCI"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "kortz"
+palegis_name = "KORTZ"
+role = "co"
+seq = 3

@@ -1,0 +1,102 @@
+bill_id = "hb1926"
+chamber = "house"
+outcome = "died"
+palegis_id = "20230HB1926"
+prime_sponsor = "hill_evans"
+session_year = "2023"
+status = "Laid on the table, May 7, 2024 [House]"
+title = "An Act amending the act of August 9, 1955 (P.L.323, No.130), known as The County Code, in coroner, further providing for records."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2023/hb1926"
+
+[[actions]]
+action = "Referred to"
+body = "STATE GOVERNMENT"
+chamber = "house"
+date = "2023-12-28"
+full_action = "Referred to STATE GOVERNMENT, Dec. 28, 2023 [House]"
+pn = "2458"
+seq = 1
+
+[[actions]]
+action = "Reported as committed"
+body = "STATE GOVERNMENT"
+chamber = "house"
+date = "2024-05-07"
+full_action = "Reported as committed, May 7, 2024 [House]"
+pn = "2458"
+seq = 2
+
+[[actions]]
+action = "First consideration"
+chamber = "house"
+date = "2024-05-07"
+full_action = "First consideration, May 7, 2024 [House]"
+pn = "2458"
+seq = 3
+
+[[actions]]
+action = "Laid on the table"
+chamber = "house"
+date = "2024-05-07"
+full_action = "Laid on the table, May 7, 2024 [House]"
+pn = "2458"
+seq = 4
+
+[[printers_numbers]]
+pn = "2458"
+seq = 1
+
+[[sponsors]]
+member_id = "hill_evans"
+palegis_name = "HILL-EVANS"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "fink"
+palegis_name = "FINK"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "kinsey"
+palegis_name = "KINSEY"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "brennan"
+palegis_name = "BRENNAN"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "jozwiak"
+palegis_name = "JOZWIAK"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "daley"
+palegis_name = "DALEY"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "green"
+palegis_name = "GREEN"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "cepeda_freytiz"
+palegis_name = "CEPEDA-FREYTIZ"
+role = "co"
+seq = 7
+
+[[sponsors]]
+member_id = "probst"
+palegis_name = "PROBST"
+role = "co"
+seq = 8

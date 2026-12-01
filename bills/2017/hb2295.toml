@@ -1,0 +1,59 @@
+bill_id = "hb2295"
+chamber = "house"
+outcome = "died"
+palegis_id = "20170HB2295"
+prime_sponsor = "daley"
+session_year = "2017"
+status = "Referred to EDUCATION, April 23, 2018 [House]"
+title = "An Act amending the act of March 10, 1949 (P.L.30, No.14), known as the Public School Code of 1949, in terms and courses of study, further providing for days schools not to be kept open."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2017/hb2295"
+
+[[actions]]
+action = "Referred to"
+body = "EDUCATION"
+chamber = "house"
+date = "2018-04-23"
+full_action = "Referred to EDUCATION, April 23, 2018 [House]"
+pn = "3423"
+seq = 1
+
+[[printers_numbers]]
+pn = "3423"
+seq = 1
+
+[[sponsors]]
+member_id = "daley"
+palegis_name = "DALEY"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "madden"
+palegis_name = "MADDEN"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "kinsey"
+palegis_name = "KINSEY"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "dean"
+palegis_name = "DEAN"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "youngblood"
+palegis_name = "YOUNGBLOOD"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "mcclinton"
+palegis_name = "McCLINTON"
+role = "co"
+seq = 5

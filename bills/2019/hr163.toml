@@ -1,0 +1,49 @@
+bill_id = "hr163"
+chamber = "house"
+outcome = "died"
+palegis_id = "20190HR0163"
+prime_sponsor = "wheatley"
+session_year = "2019"
+status = "Referred to VETERANS AFFAIRS AND EMERGENCY PREPAREDNESS, Sept. 23, 2019 [House]"
+title = "A Resolution recognizing the 15th anniversary of the fire at Ebenezer Baptist Church in the Hill District of Pittsburgh, Pennsylvania."
+type = "House Resolution"
+url = "https://www.palegis.us/legislation/bills/2019/hr163"
+
+[[actions]]
+action = "INTRODUCED AS NONCONTROVERSIAL RESOLUTION UNDER RULE 35"
+chamber = "house"
+date = "2019-03-19"
+full_action = "INTRODUCED AS NONCONTROVERSIAL RESOLUTION UNDER RULE 35, March 19, 2019 [House]"
+pn = "1000"
+seq = 1
+
+[[actions]]
+action = "Referred to"
+body = "VETERANS AFFAIRS AND EMERGENCY PREPAREDNESS"
+chamber = "house"
+date = "2019-09-23"
+full_action = "Referred to VETERANS AFFAIRS AND EMERGENCY PREPAREDNESS, Sept. 23, 2019 [House]"
+pn = "1000"
+seq = 2
+
+[[printers_numbers]]
+pn = "1000"
+seq = 1
+
+[[sponsors]]
+member_id = "wheatley"
+palegis_name = "WHEATLEY"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "sainato"
+palegis_name = "SAINATO"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "malagari"
+palegis_name = "MALAGARI"
+role = "co"
+seq = 2

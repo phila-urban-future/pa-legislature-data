@@ -1,0 +1,47 @@
+bill_id = "sb336"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20230SB0336"
+prime_sponsor = "laughlin"
+session_year = "2023"
+status = "Referred to JUDICIARY, Jan. 31, 2023 [Senate]"
+title = "An Act amending Title 42 (Judiciary and Judicial Procedure) of the Pennsylvania Consolidated Statutes, in limitation of time, further providing for construction projects."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2023/sb336"
+
+[[actions]]
+action = "Referred to"
+body = "JUDICIARY"
+chamber = "senate"
+date = "2023-01-31"
+full_action = "Referred to JUDICIARY, Jan. 31, 2023 [Senate]"
+pn = "0256"
+seq = 1
+
+[[printers_numbers]]
+pn = "0256"
+seq = 1
+
+[[sponsors]]
+member_id = "laughlin"
+palegis_name = "LAUGHLIN"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "stefano"
+palegis_name = "STEFANO"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "hutchinson"
+palegis_name = "HUTCHINSON"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "disanto"
+palegis_name = "DiSANTO"
+role = "co"
+seq = 3

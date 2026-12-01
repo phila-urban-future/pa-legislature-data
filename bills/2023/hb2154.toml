@@ -1,0 +1,71 @@
+bill_id = "hb2154"
+chamber = "house"
+outcome = "died"
+palegis_id = "20230HB2154"
+prime_sponsor = "rozzi"
+session_year = "2023"
+status = "Referred to EDUCATION, March 25, 2024 [House]"
+title = "An Act amending the act of March 10, 1949 (P.L.30, No.14), known as the Public School Code of 1949, in reimbursements by Commonwealth and between school districts, providing for reimbursements for merged school districts."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2023/hb2154"
+
+[[actions]]
+action = "Referred to"
+body = "EDUCATION"
+chamber = "house"
+date = "2024-03-25"
+full_action = "Referred to EDUCATION, March 25, 2024 [House]"
+pn = "2778"
+seq = 1
+
+[[printers_numbers]]
+pn = "2778"
+seq = 1
+
+[[sponsors]]
+member_id = "rozzi"
+palegis_name = "ROZZI"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "khan"
+palegis_name = "KHAN"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "hill_evans"
+palegis_name = "HILL-EVANS"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "cepeda_freytiz"
+palegis_name = "CEPEDA-FREYTIZ"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "bellmon"
+palegis_name = "BELLMON"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "delloso"
+palegis_name = "DELLOSO"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "scott"
+palegis_name = "SCOTT"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "conklin"
+palegis_name = "CONKLIN"
+role = "co"
+seq = 7

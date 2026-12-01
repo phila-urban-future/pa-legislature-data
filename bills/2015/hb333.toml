@@ -1,0 +1,65 @@
+bill_id = "hb333"
+chamber = "house"
+outcome = "died"
+palegis_id = "20150HB0333"
+prime_sponsor = "davis"
+session_year = "2015"
+status = "Referred to ENVIRONMENTAL RESOURCES AND ENERGY, June 10, 2015 [House]"
+title = "An Act providing for hearing on purchase of wetlands and for notice of purchase of wetlands."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2015/hb333"
+
+[[actions]]
+action = "Referred to"
+body = "ENVIRONMENTAL RESOURCES AND ENERGY"
+chamber = "house"
+date = "2015-06-10"
+full_action = "Referred to ENVIRONMENTAL RESOURCES AND ENERGY, June 10, 2015 [House]"
+pn = "1761"
+seq = 1
+
+[[printers_numbers]]
+pn = "1761"
+seq = 1
+
+[[sponsors]]
+member_id = "davis"
+palegis_name = "DAVIS"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "thomas"
+palegis_name = "THOMAS"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "cohen"
+palegis_name = "COHEN"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "brownlee"
+palegis_name = "BROWNLEE"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "matzie"
+palegis_name = "MATZIE"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "mcneill"
+palegis_name = "McNEILL"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "kortz"
+palegis_name = "KORTZ"
+role = "co"
+seq = 6

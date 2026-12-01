@@ -1,0 +1,41 @@
+bill_id = "hb1484"
+chamber = "house"
+outcome = "died"
+palegis_id = "20170HB1484"
+prime_sponsor = "ellis"
+session_year = "2017"
+status = "Referred to FINANCE, June 2, 2017 [House]"
+title = "An Act amending the act of March 4, 1971 (P.L.6, No.2), known as the Tax Reform Code of 1971, in entertainment production tax credit, further providing for definitions, establishing the Multimedia Tax Credit Fund, providing for State-certified production companies and making an inconsistent repeal."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2017/hb1484"
+
+[[actions]]
+action = "Referred to"
+body = "FINANCE"
+chamber = "house"
+date = "2017-06-02"
+full_action = "Referred to FINANCE, June 2, 2017 [House]"
+pn = "1891"
+seq = 1
+
+[[printers_numbers]]
+pn = "1891"
+seq = 1
+
+[[sponsors]]
+member_id = "ellis"
+palegis_name = "ELLIS"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "o_brien"
+palegis_name = "O'BRIEN"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "millard"
+palegis_name = "MILLARD"
+role = "co"
+seq = 2

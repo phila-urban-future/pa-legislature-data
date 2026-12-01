@@ -1,0 +1,77 @@
+bill_id = "hb1008"
+chamber = "house"
+outcome = "died"
+palegis_id = "20150HB1008"
+prime_sponsor = "murt"
+session_year = "2015"
+status = "Referred to FINANCE, April 20, 2015 [House]"
+title = "An Act amending the act of April 9, 1929 (P.L.343, No.176), known as The Fiscal Code, in Local Government Capital Project Loan Fund, further providing for assistance to municipalities."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2015/hb1008"
+
+[[actions]]
+action = "Referred to"
+body = "FINANCE"
+chamber = "house"
+date = "2015-04-20"
+full_action = "Referred to FINANCE, April 20, 2015 [House]"
+pn = "1290"
+seq = 1
+
+[[printers_numbers]]
+pn = "1290"
+seq = 1
+
+[[sponsors]]
+member_id = "murt"
+palegis_name = "MURT"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "cohen"
+palegis_name = "COHEN"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "davis"
+palegis_name = "DAVIS"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "gibbons"
+palegis_name = "GIBBONS"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "harkins"
+palegis_name = "HARKINS"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "james"
+palegis_name = "JAMES"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "keller_h86"
+palegis_name = "M. K. KELLER"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "longietti"
+palegis_name = "LONGIETTI"
+role = "co"
+seq = 7
+
+[[sponsors]]
+member_id = "ross"
+palegis_name = "ROSS"
+role = "co"
+seq = 8

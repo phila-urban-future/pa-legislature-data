@@ -1,0 +1,127 @@
+bill_id = "hb2415"
+chamber = "house"
+outcome = "died"
+palegis_id = "20190HB2415"
+prime_sponsor = "lewis_h105"
+session_year = "2019"
+status = "Referred to INTERGOVERNMENTAL OPERATIONS, May 7, 2020 [Senate]"
+title = "An Act amending the act of April 9, 1929 (P.L.177, No.175), known as The Administrative Code of 1929, providing for COVID-19 emergency statutory and regulatory suspensions and waivers reporting requirements."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2019/hb2415"
+
+[[actions]]
+action = "Referred to"
+body = "STATE GOVERNMENT"
+chamber = "house"
+date = "2020-04-17"
+full_action = "Referred to STATE GOVERNMENT, April 17, 2020 [House]"
+pn = "3578"
+seq = 1
+
+[[actions]]
+action = "Reported as committed"
+body = "STATE GOVERNMENT"
+chamber = "house"
+date = "2020-04-20"
+full_action = "Reported as committed, April 20, 2020 [House]"
+pn = "3578"
+seq = 2
+
+[[actions]]
+action = "First consideration"
+chamber = "house"
+date = "2020-04-20"
+full_action = "First consideration, April 20, 2020 [House]"
+pn = "3578"
+seq = 3
+
+[[actions]]
+action = "Laid on the table"
+chamber = "house"
+date = "2020-04-20"
+full_action = "Laid on the table, April 20, 2020 [House]"
+pn = "3578"
+seq = 4
+
+[[actions]]
+action = "Removed from table"
+chamber = "house"
+date = "2020-04-21"
+full_action = "Removed from table, April 21, 2020 [House]"
+pn = "3578"
+seq = 5
+
+[[actions]]
+action = "Second consideration"
+chamber = "house"
+date = "2020-04-27"
+full_action = "Second consideration, April 27, 2020 [House]"
+pn = "3578"
+seq = 6
+
+[[actions]]
+action = "Re-committed to"
+body = "APPROPRIATIONS"
+chamber = "house"
+date = "2020-04-27"
+full_action = "Re-committed to APPROPRIATIONS, April 27, 2020 [House]"
+pn = "3578"
+seq = 7
+
+[[actions]]
+action = "Re-reported as committed"
+body = "APPROPRIATIONS"
+chamber = "house"
+date = "2020-04-28"
+full_action = "Re-reported as committed, April 28, 2020 [House]"
+pn = "3578"
+seq = 8
+
+[[actions]]
+action = "Third consideration and final passage"
+chamber = "house"
+date = "2020-04-28"
+full_action = "Third consideration and final passage, April 28, 2020 (128-74) [House]"
+pn = "3578"
+seq = 9
+tally = "128-74"
+
+[[actions]]
+action = "(Remarks see House Journal Page"
+chamber = "house"
+date = "2020-04-28"
+full_action = "(Remarks see House Journal Page 497-498), April 28, 2020 [House]"
+pn = "3578"
+seq = 10
+
+[[actions]]
+action = "In the Senate"
+chamber = "senate"
+full_action = "In the Senate [Senate]"
+pn = "3578"
+seq = 11
+
+[[actions]]
+action = "Referred to"
+body = "INTERGOVERNMENTAL OPERATIONS"
+chamber = "senate"
+date = "2020-05-07"
+full_action = "Referred to INTERGOVERNMENTAL OPERATIONS, May 7, 2020 [Senate]"
+pn = "3578"
+seq = 12
+
+[[printers_numbers]]
+pn = "3578"
+seq = 1
+
+[[sponsors]]
+member_id = "lewis_h105"
+palegis_name = "LEWIS"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "ryan"
+palegis_name = "RYAN"
+role = "co"
+seq = 1

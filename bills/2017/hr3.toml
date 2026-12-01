@@ -1,0 +1,34 @@
+bill_id = "hr3"
+chamber = "house"
+outcome = "passed"
+palegis_id = "20170HR0003"
+prime_sponsor = "godshall"
+session_year = "2017"
+status = "Introduced and adopted, Jan. 23, 2017 [House]"
+title = "A Resolution providing for the appointment of members to the Standing Committees of the House of Representatives."
+type = "House Resolution"
+url = "https://www.palegis.us/legislation/bills/2017/hr3"
+
+[[actions]]
+action = "Introduced and adopted"
+chamber = "house"
+date = "2017-01-23"
+full_action = "Introduced and adopted, Jan. 23, 2017 [House]"
+pn = "0011"
+seq = 1
+
+[[printers_numbers]]
+pn = "0011"
+seq = 1
+
+[[sponsors]]
+member_id = "godshall"
+palegis_name = "GODSHALL"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "miccarelli"
+palegis_name = "MICCARELLI"
+role = "co"
+seq = 1

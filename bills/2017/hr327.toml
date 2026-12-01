@@ -1,0 +1,77 @@
+bill_id = "hr327"
+chamber = "house"
+outcome = "died"
+palegis_id = "20170HR0327"
+prime_sponsor = "wheatley"
+session_year = "2017"
+status = "(Remarks see House Journal Page 1077-1079), June 19, 2017 [House]"
+title = "A Resolution establishing the select subcommittee on tax modernization and reform to investigate, review and make recommendations concerning the process, rates and methods by which revenue in this Commonwealth is collected and assessed on taxpayers."
+type = "House Resolution"
+url = "https://www.palegis.us/legislation/bills/2017/hr327"
+
+[[actions]]
+action = "Referred to"
+body = "FINANCE"
+chamber = "house"
+date = "2017-05-11"
+full_action = "Referred to FINANCE, May 11, 2017 [House]"
+pn = "1715"
+seq = 1
+
+[[actions]]
+action = "Reported as committed"
+body = "FINANCE"
+chamber = "house"
+date = "2017-06-13"
+full_action = "Reported as committed, June 13, 2017 [House]"
+pn = "1715"
+seq = 2
+
+[[actions]]
+action = "Amended and Adopted"
+chamber = "house"
+date = "2017-06-19"
+full_action = "Amended and Adopted, June 19, 2017 (190-0) [House]"
+pn = "2067"
+seq = 3
+tally = "190-0"
+
+[[actions]]
+action = "(Remarks see House Journal Page"
+chamber = "house"
+date = "2017-06-19"
+full_action = "(Remarks see House Journal Page 1077-1079), June 19, 2017 [House]"
+pn = "2067"
+seq = 4
+
+[[printers_numbers]]
+pn = "2067"
+seq = 1
+
+[[printers_numbers]]
+pn = "1715"
+seq = 2
+
+[[sponsors]]
+member_id = "wheatley"
+palegis_name = "WHEATLEY"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "o_neill"
+palegis_name = "B. O'NEILL"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "barbin"
+palegis_name = "BARBIN"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "miccarelli"
+palegis_name = "MICCARELLI"
+role = "co"
+seq = 3

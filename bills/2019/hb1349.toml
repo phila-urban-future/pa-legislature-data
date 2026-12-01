@@ -1,0 +1,101 @@
+bill_id = "hb1349"
+chamber = "house"
+outcome = "died"
+palegis_id = "20190HB1349"
+prime_sponsor = "white"
+session_year = "2019"
+status = "Re-referred to HUMAN SERVICES, June 11, 2019 [House]"
+title = "An Act amending the act of July 9, 1976 (P.L.817, No.143), known as the Mental Health Procedures Act, in involuntary examination and treatment, further providing for persons who may be subject to involuntary emergency examination and treatment, for involuntary emergency examination and treatment authorized by a physician - not to exceed one hundred twenty hours, for extended involuntary emergency treatment certified by a judge or mental health review officer - not to exceed twenty days, for court-ordered involuntary treatment not to exceed ninety days; and, in determinations affecting those charged with crime, or under sentence, further providing for incompetence to proceed on criminal charges and lack of criminal responsibility as defense."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2019/hb1349"
+
+[[actions]]
+action = "Referred to"
+body = "JUDICIARY"
+chamber = "house"
+date = "2019-05-01"
+full_action = "Referred to JUDICIARY, May 1, 2019 [House]"
+pn = "1643"
+seq = 1
+
+[[actions]]
+action = "Reported with request to re-refer to"
+body = "HUMAN SERVICES"
+chamber = "house"
+date = "2019-06-11"
+full_action = "Reported with request to re-refer to HUMAN SERVICES, June 11, 2019 [House]"
+pn = "1643"
+seq = 2
+
+[[actions]]
+action = "Re-referred to"
+body = "HUMAN SERVICES"
+chamber = "house"
+date = "2019-06-11"
+full_action = "Re-referred to HUMAN SERVICES, June 11, 2019 [House]"
+pn = "1643"
+seq = 3
+
+[[printers_numbers]]
+pn = "1643"
+seq = 1
+
+[[sponsors]]
+member_id = "white"
+palegis_name = "WHITE"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "millard"
+palegis_name = "MILLARD"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "kirkland"
+palegis_name = "KIRKLAND"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "masser"
+palegis_name = "MASSER"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "deluca"
+palegis_name = "DeLUCA"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "readshaw"
+palegis_name = "READSHAW"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "kaufer"
+palegis_name = "KAUFER"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "zimmerman"
+palegis_name = "ZIMMERMAN"
+role = "co"
+seq = 7
+
+[[sponsors]]
+member_id = "struzzi"
+palegis_name = "STRUZZI"
+role = "co"
+seq = 8
+
+[[sponsors]]
+member_id = "hohenstein"
+palegis_name = "HOHENSTEIN"
+role = "co"
+seq = 9

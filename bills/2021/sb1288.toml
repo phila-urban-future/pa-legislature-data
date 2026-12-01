@@ -1,0 +1,59 @@
+bill_id = "sb1288"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20210SB1288"
+prime_sponsor = "mastriano"
+session_year = "2021"
+status = "Referred to EDUCATION, July 21, 2022 [Senate]"
+title = "An Act amending the act of March 10, 1949 (P.L.30, No.14), known as the Public School Code of 1949, in school security, providing for school safety certification."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2021/sb1288"
+
+[[actions]]
+action = "Referred to"
+body = "EDUCATION"
+chamber = "senate"
+date = "2022-07-21"
+full_action = "Referred to EDUCATION, July 21, 2022 [Senate]"
+pn = "1865"
+seq = 1
+
+[[printers_numbers]]
+pn = "1865"
+seq = 1
+
+[[sponsors]]
+member_id = "mastriano"
+palegis_name = "MASTRIANO"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "hutchinson"
+palegis_name = "HUTCHINSON"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "mensch"
+palegis_name = "MENSCH"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "phillips_hill"
+palegis_name = "PHILLIPS-HILL"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "pittman"
+palegis_name = "PITTMAN"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "dush"
+palegis_name = "DUSH"
+role = "co"
+seq = 5

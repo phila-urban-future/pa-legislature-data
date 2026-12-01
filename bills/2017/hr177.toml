@@ -1,0 +1,37 @@
+bill_id = "hr177"
+chamber = "house"
+outcome = "passed"
+palegis_id = "20170HR0177"
+prime_sponsor = "boback"
+session_year = "2017"
+status = "Adopted, March 22, 2017 (196-0) [House]"
+title = 'A Resolution designating March 22, 2017, as "Small Business Development Center Day" in Pennsylvania.'
+type = "House Resolution"
+url = "https://www.palegis.us/legislation/bills/2017/hr177"
+
+[[actions]]
+action = "INTRODUCED AS NONCONTROVERSIAL RESOLUTION UNDER RULE 35"
+chamber = "house"
+date = "2017-03-22"
+full_action = "INTRODUCED AS NONCONTROVERSIAL RESOLUTION UNDER RULE 35, March 22, 2017 [House]"
+pn = "1049"
+seq = 1
+
+[[actions]]
+action = "Adopted"
+chamber = "house"
+date = "2017-03-22"
+full_action = "Adopted, March 22, 2017 (196-0) [House]"
+pn = "1049"
+seq = 2
+tally = "196-0"
+
+[[printers_numbers]]
+pn = "1049"
+seq = 1
+
+[[sponsors]]
+member_id = "boback"
+palegis_name = "BOBACK"
+role = "prime"
+seq = 0

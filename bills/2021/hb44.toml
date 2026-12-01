@@ -1,0 +1,59 @@
+bill_id = "hb44"
+chamber = "house"
+outcome = "died"
+palegis_id = "20210HB0044"
+prime_sponsor = "grove"
+session_year = "2021"
+status = "Referred to HEALTH, Jan. 11, 2021 [House]"
+title = "An Act amending the act of June 13, 1967 (P.L.31, No.21), known as the Human Services Code, in health care outcomes, further providing for establishment, for value-based models relating to the Hospital Outcomes Program, for value-based models relating to the Managed Care Organization Outcomes Program and for managed care organization Medicaid contracts."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2021/hb44"
+
+[[actions]]
+action = "Referred to"
+body = "HEALTH"
+chamber = "house"
+date = "2021-01-11"
+full_action = "Referred to HEALTH, Jan. 11, 2021 [House]"
+pn = "0023"
+seq = 1
+
+[[printers_numbers]]
+pn = "0023"
+seq = 1
+
+[[sponsors]]
+member_id = "grove"
+palegis_name = "GROVE"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "mentzer"
+palegis_name = "MENTZER"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "zimmerman"
+palegis_name = "ZIMMERMAN"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "gleim"
+palegis_name = "GLEIM"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "keefer_h92"
+palegis_name = "KEEFER"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "cox"
+palegis_name = "COX"
+role = "co"
+seq = 5

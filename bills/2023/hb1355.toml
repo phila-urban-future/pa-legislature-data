@@ -1,0 +1,47 @@
+bill_id = "hb1355"
+chamber = "house"
+outcome = "died"
+palegis_id = "20230HB1355"
+prime_sponsor = "kutz"
+session_year = "2023"
+status = "Referred to JUDICIARY, June 9, 2023 [House]"
+title = "An Act amending the act of June 13, 1967 (P.L.31, No.21), known as the Human Services Code, in fraud and abuse control, further providing for definitions and for provider prohibited acts, criminal penalties and civil remedies."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2023/hb1355"
+
+[[actions]]
+action = "Referred to"
+body = "JUDICIARY"
+chamber = "house"
+date = "2023-06-09"
+full_action = "Referred to JUDICIARY, June 9, 2023 [House]"
+pn = "1500"
+seq = 1
+
+[[printers_numbers]]
+pn = "1500"
+seq = 1
+
+[[sponsors]]
+member_id = "kutz"
+palegis_name = "KUTZ"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "ecker"
+palegis_name = "ECKER"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "grove"
+palegis_name = "GROVE"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "kauffman"
+palegis_name = "KAUFFMAN"
+role = "co"
+seq = 3

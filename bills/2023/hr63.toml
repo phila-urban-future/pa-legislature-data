@@ -1,0 +1,59 @@
+bill_id = "hr63"
+chamber = "house"
+outcome = "died"
+palegis_id = "20230HR0063"
+prime_sponsor = "giral"
+session_year = "2023"
+status = "Referred to VETERANS AFFAIRS AND EMERGENCY PREPAREDNESS, April 3, 2023 [House]"
+title = "A Resolution urging the Congress of the United States to amend the Military Selective Service Act to require both men and women to register for the draft."
+type = "House Resolution"
+url = "https://www.palegis.us/legislation/bills/2023/hr63"
+
+[[actions]]
+action = "Referred to"
+body = "VETERANS AFFAIRS AND EMERGENCY PREPAREDNESS"
+chamber = "house"
+date = "2023-04-03"
+full_action = "Referred to VETERANS AFFAIRS AND EMERGENCY PREPAREDNESS, April 3, 2023 [House]"
+pn = "0788"
+seq = 1
+
+[[printers_numbers]]
+pn = "0788"
+seq = 1
+
+[[sponsors]]
+member_id = "giral"
+palegis_name = "GIRAL"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "madden"
+palegis_name = "MADDEN"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "sanchez"
+palegis_name = "SANCHEZ"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "williams_dan"
+palegis_name = "D. WILLIAMS"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "burgos"
+palegis_name = "BURGOS"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "green"
+palegis_name = "GREEN"
+role = "co"
+seq = 5

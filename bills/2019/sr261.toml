@@ -1,0 +1,35 @@
+bill_id = "sr261"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20190SR0261"
+prime_sponsor = "leach"
+session_year = "2019"
+status = "Referred to EDUCATION, Oct. 31, 2019 [Senate]"
+title = "A Resolution condemning the use of performance-enhancing drugs by athletes, rebuking any organization that knowingly allows or encourages athletes to use performance-enhancing drugs and urging all high school and college coaches and athletic directors in this Commonwealth to educate themselves and their athletes about the dangers of performance-enhancing drugs."
+type = "Senate Resolution"
+url = "https://www.palegis.us/legislation/bills/2019/sr261"
+
+[[actions]]
+action = "Referred to"
+body = "EDUCATION"
+chamber = "senate"
+date = "2019-10-31"
+full_action = "Referred to EDUCATION, Oct. 31, 2019 [Senate]"
+pn = "1360"
+seq = 1
+
+[[printers_numbers]]
+pn = "1360"
+seq = 1
+
+[[sponsors]]
+member_id = "leach"
+palegis_name = "LEACH"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "browne"
+palegis_name = "BROWNE"
+role = "co"
+seq = 1

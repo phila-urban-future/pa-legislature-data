@@ -1,0 +1,53 @@
+bill_id = "hb1152"
+chamber = "house"
+outcome = "died"
+palegis_id = "20230HB1152"
+prime_sponsor = "green"
+session_year = "2023"
+status = "Referred to HEALTH, May 18, 2023 [House]"
+title = "An Act amending the act of March 20, 2002 (P.L.154, No.13), known as the Medical Care Availability and Reduction of Error (Mcare) Act, in medical professional liability, further providing for informed consent."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2023/hb1152"
+
+[[actions]]
+action = "Referred to"
+body = "HEALTH"
+chamber = "house"
+date = "2023-05-18"
+full_action = "Referred to HEALTH, May 18, 2023 [House]"
+pn = "1220"
+seq = 1
+
+[[printers_numbers]]
+pn = "1220"
+seq = 1
+
+[[sponsors]]
+member_id = "green"
+palegis_name = "GREEN"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "sanchez"
+palegis_name = "SANCHEZ"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "hill_evans"
+palegis_name = "HILL-EVANS"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "freeman"
+palegis_name = "FREEMAN"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "brennan"
+palegis_name = "BRENNAN"
+role = "co"
+seq = 4

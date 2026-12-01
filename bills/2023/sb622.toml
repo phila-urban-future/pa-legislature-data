@@ -1,0 +1,81 @@
+bill_id = "sb622"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20230SB0622"
+prime_sponsor = "comitta"
+session_year = "2023"
+status = "(Remarks see Senate Journal Page 220), April 29, 2024 [Senate]"
+title = "An Act amending the act of March 10, 1949 (P.L.30, No.14), known as the Public School Code of 1949, providing for Pennsylvania student journalism protection; and abrogating regulations."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2023/sb622"
+
+[[actions]]
+action = "Referred to"
+body = "EDUCATION"
+chamber = "senate"
+date = "2023-04-25"
+full_action = "Referred to EDUCATION, April 25, 2023 [Senate]"
+pn = "0648"
+seq = 1
+
+[[actions]]
+action = "(Remarks see Senate Journal Page"
+chamber = "senate"
+date = "2023-06-22"
+full_action = "(Remarks see Senate Journal Page 617), June 22, 2023 [Senate]"
+pn = "0648"
+seq = 2
+
+[[actions]]
+action = "(Remarks see Senate Journal Page"
+chamber = "senate"
+date = "2024-04-29"
+full_action = "(Remarks see Senate Journal Page 220), April 29, 2024 [Senate]"
+pn = "0648"
+seq = 3
+
+[[printers_numbers]]
+pn = "0648"
+seq = 1
+
+[[sponsors]]
+member_id = "comitta"
+palegis_name = "COMITTA"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "fontana"
+palegis_name = "FONTANA"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "costa"
+palegis_name = "COSTA"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "schwank"
+palegis_name = "SCHWANK"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "dillon"
+palegis_name = "DILLON"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "brewster"
+palegis_name = "BREWSTER"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "cappelletti"
+palegis_name = "CAPPELLETTI"
+role = "co"
+seq = 6

@@ -1,0 +1,29 @@
+bill_id = "hb886"
+chamber = "house"
+outcome = "died"
+palegis_id = "20150HB0886"
+prime_sponsor = "hahn"
+session_year = "2015"
+status = "Referred to STATE GOVERNMENT, April 6, 2015 [House]"
+title = 'An Act amending the act of June 26, 2014 (P.L.783, No.73), entitled "An act designating the Piper J-3 Cub as the official State aircraft of the Commonwealth of Pennsylvania; and designating the Pennsylvania Long Rifle as the official firearm of the Commonwealth of Pennsylvania," providing for findings and declarations; and making editorial changes.'
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2015/hb886"
+
+[[actions]]
+action = "Referred to"
+body = "STATE GOVERNMENT"
+chamber = "house"
+date = "2015-04-06"
+full_action = "Referred to STATE GOVERNMENT, April 6, 2015 [House]"
+pn = "1088"
+seq = 1
+
+[[printers_numbers]]
+pn = "1088"
+seq = 1
+
+[[sponsors]]
+member_id = "hahn"
+palegis_name = "HAHN"
+role = "prime"
+seq = 0

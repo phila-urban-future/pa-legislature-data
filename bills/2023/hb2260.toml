@@ -1,0 +1,47 @@
+bill_id = "hb2260"
+chamber = "house"
+outcome = "died"
+palegis_id = "20230HB2260"
+prime_sponsor = "jozwiak"
+session_year = "2023"
+status = "Referred to LOCAL GOVERNMENT, May 1, 2024 [House]"
+title = "An Act amending Titles 8 (Boroughs and Incorporated Towns) and 11 (Cities) of the Pennsylvania Consolidated Statutes, in powers, duties and rights of appointed officers and employees, further providing for council's powers concerning police; and, in police force, further providing for appointment, number, rank, compensation and qualifications of police officers."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2023/hb2260"
+
+[[actions]]
+action = "Referred to"
+body = "LOCAL GOVERNMENT"
+chamber = "house"
+date = "2024-05-01"
+full_action = "Referred to LOCAL GOVERNMENT, May 1, 2024 [House]"
+pn = "3035"
+seq = 1
+
+[[printers_numbers]]
+pn = "3035"
+seq = 1
+
+[[sponsors]]
+member_id = "jozwiak"
+palegis_name = "JOZWIAK"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "harkins"
+palegis_name = "HARKINS"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "miller_dan"
+palegis_name = "D. MILLER"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "james"
+palegis_name = "JAMES"
+role = "co"
+seq = 3

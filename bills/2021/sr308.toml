@@ -1,0 +1,79 @@
+bill_id = "sr308"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20210SR0308"
+prime_sponsor = "kane"
+session_year = "2021"
+status = "(Remarks see Senate Journal Page 481), Oct. 13, 2022 [Senate]"
+title = 'A Resolution designating June 10, 2022, as "Delco Day" in Pennsylvania.'
+type = "Senate Resolution"
+url = "https://www.palegis.us/legislation/bills/2021/sr308"
+
+[[actions]]
+action = "Referred to"
+body = "RULES AND EXECUTIVE NOMINATIONS"
+chamber = "senate"
+date = "2022-06-10"
+full_action = "Referred to RULES AND EXECUTIVE NOMINATIONS, June 10, 2022 [Senate]"
+pn = "1741"
+seq = 1
+
+[[actions]]
+action = "(Remarks see Senate Journal Page"
+chamber = "senate"
+date = "2022-10-13"
+full_action = "(Remarks see Senate Journal Page 481), Oct. 13, 2022 [Senate]"
+pn = "1741"
+seq = 2
+
+[[printers_numbers]]
+pn = "1741"
+seq = 1
+
+[[sponsors]]
+member_id = "kane"
+palegis_name = "KANE"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "kearney"
+palegis_name = "KEARNEY"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "fontana"
+palegis_name = "FONTANA"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "cappelletti"
+palegis_name = "CAPPELLETTI"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "collett"
+palegis_name = "COLLETT"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "martin"
+palegis_name = "MARTIN"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "schwank"
+palegis_name = "SCHWANK"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "costa"
+palegis_name = "COSTA"
+role = "co"
+seq = 7

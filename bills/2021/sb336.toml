@@ -1,0 +1,59 @@
+bill_id = "sb336"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20210SB0336"
+prime_sponsor = "boscola"
+session_year = "2021"
+status = "Referred to STATE GOVERNMENT, March 3, 2021 [Senate]"
+title = "An Act amending Title 25 (Elections) of the Pennsylvania Consolidated Statutes, in voter registration, further providing for application with driver's license application."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2021/sb336"
+
+[[actions]]
+action = "Referred to"
+body = "STATE GOVERNMENT"
+chamber = "senate"
+date = "2021-03-03"
+full_action = "Referred to STATE GOVERNMENT, March 3, 2021 [Senate]"
+pn = "0297"
+seq = 1
+
+[[printers_numbers]]
+pn = "0297"
+seq = 1
+
+[[sponsors]]
+member_id = "boscola"
+palegis_name = "BOSCOLA"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "fontana"
+palegis_name = "FONTANA"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "blake"
+palegis_name = "BLAKE"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "haywood"
+palegis_name = "HAYWOOD"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "kane"
+palegis_name = "KANE"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "street"
+palegis_name = "STREET"
+role = "co"
+seq = 5

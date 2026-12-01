@@ -1,0 +1,47 @@
+bill_id = "hb1496"
+chamber = "house"
+outcome = "died"
+palegis_id = "20230HB1496"
+prime_sponsor = "fink"
+session_year = "2023"
+status = "Referred to STATE GOVERNMENT, June 22, 2023 [House]"
+title = "An Act amending Title 20 (Decedents, Estates and Fiduciaries) of the Pennsylvania Consolidated Statutes, providing for training of public pension fund and State fund fiduciaries."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2023/hb1496"
+
+[[actions]]
+action = "Referred to"
+body = "STATE GOVERNMENT"
+chamber = "house"
+date = "2023-06-22"
+full_action = "Referred to STATE GOVERNMENT, June 22, 2023 [House]"
+pn = "1702"
+seq = 1
+
+[[printers_numbers]]
+pn = "1702"
+seq = 1
+
+[[sponsors]]
+member_id = "fink"
+palegis_name = "FINK"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "ecker"
+palegis_name = "ECKER"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "kauffman"
+palegis_name = "KAUFFMAN"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "zimmerman"
+palegis_name = "ZIMMERMAN"
+role = "co"
+seq = 3

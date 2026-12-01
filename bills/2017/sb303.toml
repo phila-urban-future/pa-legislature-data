@@ -1,0 +1,95 @@
+bill_id = "sb303"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20170SB0303"
+prime_sponsor = "schwank"
+session_year = "2017"
+status = "Referred to STATE GOVERNMENT, June 14, 2017 [House]"
+title = "An Act authorizing the release of Project 70 restrictions on certain lands owned by the Borough of Topton, Berks County, in exchange for the imposition of Project 70 restrictions on other lands to be acquired by the Borough of Topton, Berks County."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2017/sb303"
+
+[[actions]]
+action = "Referred to"
+body = "STATE GOVERNMENT"
+chamber = "senate"
+date = "2017-02-15"
+full_action = "Referred to STATE GOVERNMENT, Feb. 15, 2017 [Senate]"
+pn = "0317"
+seq = 1
+
+[[actions]]
+action = "Reported as committed"
+body = "STATE GOVERNMENT"
+chamber = "senate"
+date = "2017-03-21"
+full_action = "Reported as committed, March 21, 2017 [Senate]"
+pn = "0317"
+seq = 2
+
+[[actions]]
+action = "First consideration"
+chamber = "senate"
+date = "2017-03-21"
+full_action = "First consideration, March 21, 2017 [Senate]"
+pn = "0317"
+seq = 3
+
+[[actions]]
+action = "Second consideration"
+chamber = "senate"
+date = "2017-05-08"
+full_action = "Second consideration, May 8, 2017 [Senate]"
+pn = "0317"
+seq = 4
+
+[[actions]]
+action = "Laid on the table"
+chamber = "senate"
+date = "2017-05-08"
+full_action = "Laid on the table, May 8, 2017 [Senate]"
+pn = "0317"
+seq = 5
+
+[[actions]]
+action = "Removed from table"
+chamber = "senate"
+date = "2017-05-08"
+full_action = "Removed from table, May 8, 2017 [Senate]"
+pn = "0317"
+seq = 6
+
+[[actions]]
+action = "Third consideration and final passage"
+chamber = "senate"
+date = "2017-06-13"
+full_action = "Third consideration and final passage, June 13, 2017 (49-0) [Senate]"
+pn = "0317"
+seq = 7
+tally = "49-0"
+
+[[actions]]
+action = "In the House"
+chamber = "house"
+full_action = "In the House [House]"
+pn = "0317"
+seq = 8
+
+[[actions]]
+action = "Referred to"
+body = "STATE GOVERNMENT"
+chamber = "house"
+date = "2017-06-14"
+full_action = "Referred to STATE GOVERNMENT, June 14, 2017 [House]"
+pn = "0317"
+seq = 9
+
+[[printers_numbers]]
+pn = "0317"
+seq = 1
+
+[[sponsors]]
+member_id = "schwank"
+palegis_name = "SCHWANK"
+role = "prime"
+seq = 0

@@ -1,0 +1,41 @@
+bill_id = "hb1222"
+chamber = "house"
+outcome = "died"
+palegis_id = "20230HB1222"
+prime_sponsor = "warren"
+session_year = "2023"
+status = "Referred to FINANCE, May 24, 2023 [House]"
+title = "An Act amending the act of March 4, 1971 (P.L.6, No.2), known as the Tax Reform Code of 1971, providing for a commuter and commerce toll tax credit."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2023/hb1222"
+
+[[actions]]
+action = "Referred to"
+body = "FINANCE"
+chamber = "house"
+date = "2023-05-24"
+full_action = "Referred to FINANCE, May 24, 2023 [House]"
+pn = "1313"
+seq = 1
+
+[[printers_numbers]]
+pn = "1313"
+seq = 1
+
+[[sponsors]]
+member_id = "warren"
+palegis_name = "WARREN"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "sanchez"
+palegis_name = "SANCHEZ"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "brennan"
+palegis_name = "BRENNAN"
+role = "co"
+seq = 2

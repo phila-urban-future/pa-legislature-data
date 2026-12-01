@@ -1,0 +1,37 @@
+bill_id = "sr10"
+chamber = "senate"
+outcome = "passed"
+palegis_id = "20230SR0010"
+prime_sponsor = "williams_lindsey"
+session_year = "2023"
+status = "(Remarks see Senate Journal Page 52-53), Jan. 9, 2023 [Senate]"
+title = "A Resolution honoring the life and service of Brackenridge Police Chief, Justin McIntire."
+type = "Senate Resolution"
+url = "https://www.palegis.us/legislation/bills/2023/sr10"
+
+[[actions]]
+action = "Introduced and adopted"
+chamber = "senate"
+date = "2023-01-09"
+full_action = "Introduced and adopted, Jan. 9, 2023 (49-0) [Senate]"
+pn = "0020"
+seq = 1
+tally = "49-0"
+
+[[actions]]
+action = "(Remarks see Senate Journal Page"
+chamber = "senate"
+date = "2023-01-09"
+full_action = "(Remarks see Senate Journal Page 52-53), Jan. 9, 2023 [Senate]"
+pn = "0020"
+seq = 2
+
+[[printers_numbers]]
+pn = "0020"
+seq = 1
+
+[[sponsors]]
+member_id = "williams_lindsey"
+palegis_name = "L. WILLIAMS"
+role = "prime"
+seq = 0

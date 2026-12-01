@@ -1,0 +1,104 @@
+bill_id = "hb2476"
+chamber = "house"
+outcome = "died"
+palegis_id = "20190HB2476"
+prime_sponsor = "grove"
+session_year = "2019"
+status = "Removed from table, Sept. 30, 2020 [House]"
+title = "An Act amending the act of June 13, 1967 (P.L.31, No.21), known as the Human Services Code, in health care outcomes, further providing for establishment, for value-based models relating to the Hospital Outcomes Program, for value-based models relating to the Managed Care Organization Outcomes Program and for managed care organization Medicaid contracts."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2019/hb2476"
+
+[[actions]]
+action = "Referred to"
+body = "HEALTH"
+chamber = "house"
+date = "2020-04-30"
+full_action = "Referred to HEALTH, April 30, 2020 [House]"
+pn = "3689"
+seq = 1
+
+[[actions]]
+action = "Reported as committed"
+body = "HEALTH"
+chamber = "house"
+date = "2020-09-29"
+full_action = "Reported as committed, Sept. 29, 2020 [House]"
+pn = "3689"
+seq = 2
+
+[[actions]]
+action = "First consideration"
+chamber = "house"
+date = "2020-09-29"
+full_action = "First consideration, Sept. 29, 2020 [House]"
+pn = "3689"
+seq = 3
+
+[[actions]]
+action = "Laid on the table"
+chamber = "house"
+date = "2020-09-29"
+full_action = "Laid on the table, Sept. 29, 2020 [House]"
+pn = "3689"
+seq = 4
+
+[[actions]]
+action = "Removed from table"
+chamber = "house"
+date = "2020-09-30"
+full_action = "Removed from table, Sept. 30, 2020 [House]"
+pn = "3689"
+seq = 5
+
+[[printers_numbers]]
+pn = "3689"
+seq = 1
+
+[[sponsors]]
+member_id = "grove"
+palegis_name = "GROVE"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "ryan"
+palegis_name = "RYAN"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "jones_mike"
+palegis_name = "JONES"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "gaydos"
+palegis_name = "GAYDOS"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "deluca"
+palegis_name = "DeLUCA"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "keefer_h92"
+palegis_name = "KEEFER"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "saylor"
+palegis_name = "SAYLOR"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "gleim"
+palegis_name = "GLEIM"
+role = "co"
+seq = 7

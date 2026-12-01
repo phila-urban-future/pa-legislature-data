@@ -1,0 +1,96 @@
+bill_id = "hb1238"
+chamber = "house"
+outcome = "died"
+palegis_id = "20230HB1238"
+prime_sponsor = "greiner"
+session_year = "2023"
+status = "Laid on the table, Oct. 4, 2023 [House]"
+title = "An Act amending the act of March 4, 1971 (P.L.6, No.2), known as the Tax Reform Code of 1971, in manufacturing and investment tax credit, further providing for rural growth funds, for business firms, for tax credit certificates and for claiming the tax credit."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2023/hb1238"
+
+[[actions]]
+action = "Referred to"
+body = "FINANCE"
+chamber = "house"
+date = "2023-05-24"
+full_action = "Referred to FINANCE, May 24, 2023 [House]"
+pn = "1329"
+seq = 1
+
+[[actions]]
+action = "Reported as committed"
+body = "FINANCE"
+chamber = "house"
+date = "2023-10-04"
+full_action = "Reported as committed, Oct. 4, 2023 [House]"
+pn = "1329"
+seq = 2
+
+[[actions]]
+action = "First consideration"
+chamber = "house"
+date = "2023-10-04"
+full_action = "First consideration, Oct. 4, 2023 [House]"
+pn = "1329"
+seq = 3
+
+[[actions]]
+action = "Laid on the table"
+chamber = "house"
+date = "2023-10-04"
+full_action = "Laid on the table, Oct. 4, 2023 [House]"
+pn = "1329"
+seq = 4
+
+[[printers_numbers]]
+pn = "1329"
+seq = 1
+
+[[sponsors]]
+member_id = "greiner"
+palegis_name = "GREINER"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "mentzer"
+palegis_name = "MENTZER"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "ecker"
+palegis_name = "ECKER"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "zimmerman"
+palegis_name = "ZIMMERMAN"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "conklin"
+palegis_name = "CONKLIN"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "burgos"
+palegis_name = "BURGOS"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "james"
+palegis_name = "JAMES"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "webster"
+palegis_name = "WEBSTER"
+role = "co"
+seq = 7

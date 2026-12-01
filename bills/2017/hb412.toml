@@ -1,0 +1,41 @@
+bill_id = "hb412"
+chamber = "house"
+outcome = "died"
+palegis_id = "20170HB0412"
+prime_sponsor = "murt"
+session_year = "2017"
+status = "Referred to PROFESSIONAL LICENSURE, Feb. 8, 2017 [House]"
+title = "An Act amending the act of May 1, 1933 (P.L.216, No.76), known as The Dental Law, further providing for dental technicians and prescriptions."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2017/hb412"
+
+[[actions]]
+action = "Referred to"
+body = "PROFESSIONAL LICENSURE"
+chamber = "house"
+date = "2017-02-08"
+full_action = "Referred to PROFESSIONAL LICENSURE, Feb. 8, 2017 [House]"
+pn = "0418"
+seq = 1
+
+[[printers_numbers]]
+pn = "0418"
+seq = 1
+
+[[sponsors]]
+member_id = "murt"
+palegis_name = "MURT"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "costa_h21"
+palegis_name = "D. COSTA"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "neilson"
+palegis_name = "NEILSON"
+role = "co"
+seq = 2

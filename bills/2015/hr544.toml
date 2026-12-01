@@ -1,0 +1,45 @@
+bill_id = "hr544"
+chamber = "house"
+outcome = "passed"
+palegis_id = "20150HR0544"
+prime_sponsor = "petrarca"
+session_year = "2015"
+status = "(Remarks see House Journal Page 1830), Oct. 26, 2015 [House]"
+title = 'A Resolution designating the week of November 2 through 6, 2015, as "Pennsylvania Education for Youth Experiencing Homelessness Awareness Week" and November 6, 2015, as "Red Shirt Day" in Pennsylvania.'
+type = "House Resolution"
+url = "https://www.palegis.us/legislation/bills/2015/hr544"
+
+[[actions]]
+action = "INTRODUCED AS NONCONTROVERSIAL RESOLUTION UNDER RULE 35"
+chamber = "house"
+date = "2015-10-19"
+full_action = "INTRODUCED AS NONCONTROVERSIAL RESOLUTION UNDER RULE 35, Oct. 19, 2015 [House]"
+pn = "2376"
+seq = 1
+
+[[actions]]
+action = "Adopted"
+chamber = "house"
+date = "2015-10-26"
+full_action = "Adopted, Oct. 26, 2015 (198-0) [House]"
+pn = "2376"
+seq = 2
+tally = "198-0"
+
+[[actions]]
+action = "(Remarks see House Journal Page"
+chamber = "house"
+date = "2015-10-26"
+full_action = "(Remarks see House Journal Page 1830), Oct. 26, 2015 [House]"
+pn = "2376"
+seq = 3
+
+[[printers_numbers]]
+pn = "2376"
+seq = 1
+
+[[sponsors]]
+member_id = "petrarca"
+palegis_name = "PETRARCA"
+role = "prime"
+seq = 0

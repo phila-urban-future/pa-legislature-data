@@ -1,0 +1,53 @@
+bill_id = "hb1388"
+chamber = "house"
+outcome = "died"
+palegis_id = "20230HB1388"
+prime_sponsor = "grove"
+session_year = "2023"
+status = "Referred to APPROPRIATIONS, June 14, 2023 [House]"
+title = "An Act amending Title 72 (Taxation and Fiscal Affairs) of the Pennsylvania Consolidated Statutes, providing for Commonwealth capital improvement plans, for duties of State agencies, for debt limit for capital projects, for prohibition on exceeding debt limit for capital projects and for legislative oversight; and making editorial changes."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2023/hb1388"
+
+[[actions]]
+action = "Referred to"
+body = "APPROPRIATIONS"
+chamber = "house"
+date = "2023-06-14"
+full_action = "Referred to APPROPRIATIONS, June 14, 2023 [House]"
+pn = "1573"
+seq = 1
+
+[[printers_numbers]]
+pn = "1573"
+seq = 1
+
+[[sponsors]]
+member_id = "grove"
+palegis_name = "GROVE"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "kauffman"
+palegis_name = "KAUFFMAN"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "zimmerman"
+palegis_name = "ZIMMERMAN"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "james"
+palegis_name = "JAMES"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "rowe"
+palegis_name = "ROWE"
+role = "co"
+seq = 4

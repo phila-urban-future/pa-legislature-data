@@ -1,0 +1,36 @@
+bill_id = "sr316"
+chamber = "senate"
+outcome = "passed"
+palegis_id = "20230SR0316"
+prime_sponsor = "muth"
+session_year = "2023"
+status = "(Remarks see Senate Journal Page 634-635), July 8, 2024 [Senate]"
+title = "A Resolution honoring the life and service of Toty Boley."
+type = "Senate Resolution"
+url = "https://www.palegis.us/legislation/bills/2023/sr316"
+
+[[actions]]
+action = "Introduced and adopted"
+chamber = "senate"
+date = "2024-07-08"
+full_action = "Introduced and adopted, July 8, 2024 [Senate]"
+pn = "1807"
+seq = 1
+
+[[actions]]
+action = "(Remarks see Senate Journal Page"
+chamber = "senate"
+date = "2024-07-08"
+full_action = "(Remarks see Senate Journal Page 634-635), July 8, 2024 [Senate]"
+pn = "1807"
+seq = 2
+
+[[printers_numbers]]
+pn = "1807"
+seq = 1
+
+[[sponsors]]
+member_id = "muth"
+palegis_name = "MUTH"
+role = "prime"
+seq = 0

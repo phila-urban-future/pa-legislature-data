@@ -1,0 +1,35 @@
+bill_id = "sb968"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20230SB0968"
+prime_sponsor = "bartolotta"
+session_year = "2023"
+status = "Referred to CONSUMER PROTECTION AND PROFESSIONAL LICENSURE, Oct. 31, 2023 [Senate]"
+title = "An Act amending the act of May 3, 1933 (P.L.242, No.86), referred to as the Cosmetology Law, further providing for duration and renewal of licenses."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2023/sb968"
+
+[[actions]]
+action = "Referred to"
+body = "CONSUMER PROTECTION AND PROFESSIONAL LICENSURE"
+chamber = "senate"
+date = "2023-10-31"
+full_action = "Referred to CONSUMER PROTECTION AND PROFESSIONAL LICENSURE, Oct. 31, 2023 [Senate]"
+pn = "1195"
+seq = 1
+
+[[printers_numbers]]
+pn = "1195"
+seq = 1
+
+[[sponsors]]
+member_id = "bartolotta"
+palegis_name = "BARTOLOTTA"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "schwank"
+palegis_name = "SCHWANK"
+role = "co"
+seq = 1

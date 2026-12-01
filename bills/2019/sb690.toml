@@ -1,0 +1,230 @@
+act_number = 2
+bill_id = "sb690"
+chamber = "senate"
+outcome = "passed"
+palegis_id = "20190SB0690"
+prime_sponsor = "hutchinson"
+session_year = "2019"
+status = "Act No. 2"
+title = 'An Act amending the act of May 27, 1953 (P.L.244, No.34), entitled "An act relating to and regulating the contracts of incorporated towns and providing penalties," further providing for power to convey.'
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2019/sb690"
+
+[[actions]]
+action = "Referred to"
+body = "LOCAL GOVERNMENT"
+chamber = "senate"
+date = "2019-05-31"
+full_action = "Referred to LOCAL GOVERNMENT, May 31, 2019 [Senate]"
+pn = "0829"
+seq = 1
+
+[[actions]]
+action = "Reported as committed"
+body = "LOCAL GOVERNMENT"
+chamber = "senate"
+date = "2019-06-18"
+full_action = "Reported as committed, June 18, 2019 [Senate]"
+pn = "0829"
+seq = 2
+
+[[actions]]
+action = "First consideration"
+chamber = "senate"
+date = "2019-06-18"
+full_action = "First consideration, June 18, 2019 [Senate]"
+pn = "0829"
+seq = 3
+
+[[actions]]
+action = "Second consideration"
+chamber = "senate"
+date = "2019-06-24"
+full_action = "Second consideration, June 24, 2019 [Senate]"
+pn = "0829"
+seq = 4
+
+[[actions]]
+action = "Re-referred to"
+body = "APPROPRIATIONS"
+chamber = "senate"
+date = "2019-06-24"
+full_action = "Re-referred to APPROPRIATIONS, June 24, 2019 [Senate]"
+pn = "0829"
+seq = 5
+
+[[actions]]
+action = "Re-reported as committed"
+body = "APPROPRIATIONS"
+chamber = "senate"
+date = "2019-09-23"
+full_action = "Re-reported as committed, Sept. 23, 2019 [Senate]"
+pn = "0829"
+seq = 6
+
+[[actions]]
+action = "Third consideration and final passage"
+chamber = "senate"
+date = "2019-10-21"
+full_action = "Third consideration and final passage, Oct. 21, 2019 (49-0) [Senate]"
+pn = "0829"
+seq = 7
+tally = "49-0"
+
+[[actions]]
+action = "In the House"
+chamber = "house"
+full_action = "In the House [House]"
+pn = "0829"
+seq = 8
+
+[[actions]]
+action = "Referred to"
+body = "LOCAL GOVERNMENT"
+chamber = "house"
+date = "2019-10-22"
+full_action = "Referred to LOCAL GOVERNMENT, Oct. 22, 2019 [House]"
+pn = "0829"
+seq = 9
+
+[[actions]]
+action = "Reported as committed"
+body = "LOCAL GOVERNMENT"
+chamber = "house"
+date = "2019-12-17"
+full_action = "Reported as committed, Dec. 17, 2019 [House]"
+pn = "0829"
+seq = 10
+
+[[actions]]
+action = "First consideration"
+chamber = "house"
+date = "2019-12-17"
+full_action = "First consideration, Dec. 17, 2019 [House]"
+pn = "0829"
+seq = 11
+
+[[actions]]
+action = "Laid on the table"
+chamber = "house"
+date = "2019-12-17"
+full_action = "Laid on the table, Dec. 17, 2019 [House]"
+pn = "0829"
+seq = 12
+
+[[actions]]
+action = "Removed from table"
+chamber = "house"
+date = "2019-12-18"
+full_action = "Removed from table, Dec. 18, 2019 [House]"
+pn = "0829"
+seq = 13
+
+[[actions]]
+action = "Second consideration"
+chamber = "house"
+date = "2020-01-13"
+full_action = "Second consideration, Jan. 13, 2020 [House]"
+pn = "0829"
+seq = 14
+
+[[actions]]
+action = "Re-referred to"
+body = "APPROPRIATIONS"
+chamber = "house"
+date = "2020-01-13"
+full_action = "Re-referred to APPROPRIATIONS, Jan. 13, 2020 [House]"
+pn = "0829"
+seq = 15
+
+[[actions]]
+action = "Re-reported as committed"
+body = "APPROPRIATIONS"
+chamber = "house"
+date = "2020-01-14"
+full_action = "Re-reported as committed, Jan. 14, 2020 [House]"
+pn = "0829"
+seq = 16
+
+[[actions]]
+action = "Third consideration and final passage"
+chamber = "house"
+date = "2020-01-14"
+full_action = "Third consideration and final passage, Jan. 14, 2020 (196-0) [House]"
+pn = "0829"
+seq = 17
+tally = "196-0"
+
+[[actions]]
+action = "Signed in Senate"
+chamber = "senate"
+date = "2020-01-27"
+full_action = "Signed in Senate, Jan. 27, 2020 [Senate]"
+pn = "0829"
+seq = 18
+
+[[actions]]
+action = "Signed in House"
+chamber = "house"
+date = "2020-01-21"
+full_action = "Signed in House, Jan. 21, 2020 [House]"
+pn = "0829"
+seq = 19
+
+[[actions]]
+action = "Presented to the Governor"
+chamber = "governor"
+date = "2020-01-27"
+full_action = "Presented to the Governor, Jan. 27, 2020"
+pn = "0829"
+seq = 20
+
+[[actions]]
+action = "Approved by the Governor"
+chamber = "governor"
+date = "2020-02-05"
+full_action = "Approved by the Governor, Feb. 5, 2020"
+pn = "0829"
+seq = 21
+
+[[actions]]
+action = "Act No."
+chamber = "governor"
+date = "2020-02-05"
+full_action = "Act No. 2"
+pn = "0829"
+seq = 22
+
+[[printers_numbers]]
+pn = "0829"
+seq = 1
+
+[[sponsors]]
+member_id = "hutchinson"
+palegis_name = "HUTCHINSON"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "martin"
+palegis_name = "MARTIN"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "ward_judy"
+palegis_name = "J. WARD"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "schwank"
+palegis_name = "SCHWANK"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "kearney"
+palegis_name = "KEARNEY"
+role = "co"
+seq = 4
