@@ -1,0 +1,34 @@
+chamber = "house"
+circulated_date = "2026-12-01"
+circulated_to = "All House Members"
+circulated_utc = "2026-12-01T19:16:00Z"
+memo_id = "49874"
+prime_sponsor = "fiedler"
+session_year = "2027"
+text = """
+In Pennsylvania, families are facing some of the highest energy cost increases in years. While we work to address broader energy supply challenges, we should also provide homeowners with tools to reduce their monthly bills and gain greater control over their energy costs.
+
+This legislation will establish a refundable state tax credit for qualifying residential clean energy investments, including solar energy systems, geothermal heat pumps, and energy storage technologies. By helping offset upfront installation costs, the credit will make it easier for more Pennsylvanians to invest in technologies that can lower household energy expenses for years to come.
+
+In addition to supporting energy affordability, the tax credit will strengthen local economies by creating demand for electricians, contractors, installers, and other skilled trades professionals whose work cannot be outsourced. The result is lower energy bills, greater energy independence for Pennsylvania families, a stronger and more resilient energy grid, and good-paying jobs in communities across the Commonwealth.
+
+Please join us in co-sponsoring this important legislation."""
+title = "Helping Residents Take Control of their Energy Costs"
+url = "https://www.palegis.us/house/co-sponsorship/memo?memoID=49874"
+
+[[sponsors]]
+district = "184"
+member_id = "fiedler"
+palegis_bio_id = "1861"
+palegis_name = "Elizabeth Fiedler"
+party = "D"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+district = "195"
+palegis_bio_id = "2073"
+palegis_name = "Sierra McNeil"
+party = "D"
+role = "prime"
+seq = 1

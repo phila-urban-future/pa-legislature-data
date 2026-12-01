@@ -1,0 +1,45 @@
+chamber = "house"
+circulated_date = "2026-12-01"
+circulated_to = "All House Members"
+circulated_utc = "2026-12-01T19:23:00Z"
+last_updated_utc = "2026-12-01T19:24:00Z"
+memo_id = "49878"
+prime_sponsor = "hanbidge"
+session_year = "2027"
+text = """
+In Pennsylvania, juveniles charged as adults may be housed in adult facilities. This is deeply concerning, as research shows that placing juveniles in adult facilities increases their risk of sexual victimization and significantly raises their likelihood of suicide compared to youth housed in juvenile facilities.
+
+For this reason, we will be introducing legislation to ensure that juveniles are not housed with adults unless it is determined that they cannot be safely accommodated in a juvenile facility.
+
+This legislation will help protect vulnerable youth and support their healthy development, as juvenile facilities are better equipped to provide age-appropriate services, education, and rehabilitative resources.
+
+Please join us in supporting this legislation to enhance the safety of juveniles and promote more successful reentry outcomes."""
+title = "Banning the Housing of Juveniles in Adult Facilities"
+url = "https://www.palegis.us/house/co-sponsorship/memo?memoID=49878"
+
+[[sponsors]]
+district = "61"
+member_id = "hanbidge"
+palegis_bio_id = "1834"
+palegis_name = "Liz Hanbidge"
+party = "D"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+district = "20"
+member_id = "kinkead"
+palegis_bio_id = "1896"
+palegis_name = "Emily Kinkead"
+party = "D"
+role = "prime"
+seq = 1
+
+[[sponsors]]
+district = "163"
+member_id = "kinkead"
+palegis_bio_id = "1896"
+palegis_name = "Heather Boyd"
+party = "D"
+role = "prime"
+seq = 2

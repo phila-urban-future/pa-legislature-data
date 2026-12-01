@@ -1,0 +1,32 @@
+chamber = "house"
+circulated_date = "2026-12-01"
+circulated_to = "All House Members"
+circulated_utc = "2026-12-01T18:52:00Z"
+memo_id = "49847"
+prime_sponsor = "stambaugh"
+session_year = "2027"
+text = """
+I am reintroducing legislation (House Bill 298 from last session) that directs the PA Department of Human Services (DHS) to seek federal demonstration waivers under the Social Security Act. If approved, these waivers would enable Pennsylvania to better promote personal responsibility, protect taxpayer resources, and strengthen the integrity of our medical assistance program by keeping fraudsters out of the system.
+
+Specifically, my legislation will add section 443.13 to the Human Services Code and require DHS to annually apply for waivers for the following:
+
+Fraud lockout — prohibit re-enrollment and deny eligibility for up to six months for non-disabled, non-pregnant adults between the ages of 19-64 years who fail to report changes in circumstances impacting their eligibility. In other words, if someone deliberately fails to notify DHS that their income has increased or their household has changed, they can no longer expect continued benefits without consequences.
+
+Redetermination waiver — enable DHS to redetermine eligibility every six months instead of annually.
+
+Suspend eligibility based solely on available data and remove the requirement to use a prepopulated renewal form. This change will reduce administrative errors and improve the accuracy of eligibility reviews.
+
+The bill also includes transparency measures. It requires DHS to notify the PA Attorney General, PA Auditor General, PA Inspector General, and members of the General Assembly once a waiver is approved. In the event a waiver is denied, DHS must resubmit the request within 24 months — ensuring persistence in efforts to reform.
+
+These three simple, common-sense waivers will make sure our finite tax dollars only go to those who truly need assistance. I hope you will join me in this legislative proposal to restore integrity to our medical assistance program."""
+title = "Medical Assistance Integrity Waivers (former HB 298)"
+url = "https://www.palegis.us/house/co-sponsorship/memo?memoID=49847"
+
+[[sponsors]]
+district = "86"
+member_id = "stambaugh"
+palegis_bio_id = "1905"
+palegis_name = "Perry A. Stambaugh"
+party = "R"
+role = "prime"
+seq = 0

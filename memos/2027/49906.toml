@@ -1,0 +1,71 @@
+chamber = "house"
+circulated_date = "2026-12-01"
+circulated_to = "All House Members"
+circulated_utc = "2026-12-01T20:22:00Z"
+memo_id = "49906"
+prime_sponsor = "shusterman"
+session_year = "2027"
+text = """
+A recent Quinnipiac University poll found that 91% of Americans think that guardrails for AI systems should be established by government, and that 86% support requiring AI companies to meet independent safety standards[1]. We’re not aware of Americans agreeing this much on any other topic!
+
+On Oct 19, 2026, the House Communications & Technology Committee held a Public Hearing on Mitigating Risks from Frontier AI Models. Artificial Intelligence (AI) experts testified about the urgent need for independent 3rd party evaluation of frontier AI models.
+
+Frontier models are the largest and most advanced AI systems. Development of AI models is moving incredibly fast, and with each passing week, it’s increasingly evident and necessary that government enact comprehensive safety frameworks to protect citizens and our country’s critical infrastructure. With the risk of AI being used to disrupt our water, sewer, utility, financial, healthcare, and emergency response systems, responsible action is needed. Even AI companies themselves are calling for regulation.[2]
+
+Specific legislation is needed to ensure that frontier models are properly and expertly audited and evaluated, with transparency and accountability key benchmarks used to avoid harm and a potential crisis.
+
+Government agencies have a pivotal role to play in regulating AI. No industry should be permitted to police itself nor grade its own homework. And the urgent need to protect against bad actors using advanced models, we cannot wait until a disaster strikes and people, or our critical infrastructure, are harmed[3],[4]. With lack of action at the federal level, states are stepping up to fill the gap[5],[6]. Pennsylvania cannot afford to be left behind.
+
+Our legislation will create a framework for Independent Verification Organizations (IVOs) that would, among other measures:
+
+Protect against conflicts of interest
+
+Ensure expertise in evaluations
+
+Create accountability safeguards
+
+We call on our colleagues to join us in enacting commonsense safeguards for frontier AI model development.
+
+[1]
+
+9/30/26 - The Age Of Artificial Intelligence: 73% Concerned About Potential Threat To Human Survival, Quinnipiac University Poll On AI Finds; 86% Support Independent Safety Standards For AI Companies | Quinnipiac University Poll
+
+[2]
+
+Anthropic cofounder renews call for robust regulation of frontier AI
+
+[3]
+
+The OpenAI-Hugging Face hack was just the beginning, experts say: "Even more powerful" AI is coming - CBS News
+
+[4]
+
+‘Black October’: cybersecurity experts sound the alarm over new era of AI-enabled hacking | Technology | The Guardian
+
+[5]
+
+Gov. Pritzker Signs Nation-Leading Artificial Intelligence Safety Law
+
+[6]
+
+Governor Newsom signs first-in-the-nation AI safeguards to protect Californians, calls on the federal government to do its part | Governor of California"""
+title = "Establishing a Framework for Independent Verification of Frontier AI Models to Guard Against Safety Risks and Harm"
+url = "https://www.palegis.us/house/co-sponsorship/memo?memoID=49906"
+
+[[sponsors]]
+district = "157"
+member_id = "shusterman"
+palegis_bio_id = "1851"
+palegis_name = "Melissa Shusterman"
+party = "D"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+district = "127"
+member_id = "guzman"
+palegis_bio_id = "1908"
+palegis_name = "Manuel Guzman"
+party = "D"
+role = "prime"
+seq = 1

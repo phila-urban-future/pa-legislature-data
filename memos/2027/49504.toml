@@ -2,6 +2,7 @@ chamber = "senate"
 circulated_date = "2026-12-01"
 circulated_to = "All Senate Members"
 circulated_utc = "2026-12-01T14:19:00Z"
+last_updated_utc = "2026-12-01T21:24:00Z"
 memo_id = "49504"
 prime_sponsor = "street"
 session_year = "2027"
@@ -20,12 +21,3 @@ palegis_name = "Sharif Street"
 party = "D"
 role = "prime"
 seq = 0
-
-[[sponsors]]
-district = "2"
-member_id = "tartaglione"
-palegis_bio_id = "277"
-palegis_name = "Christine Tartaglione"
-party = "D"
-role = "prime"
-seq = 1

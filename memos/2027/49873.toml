@@ -1,0 +1,33 @@
+chamber = "house"
+circulated_date = "2026-12-01"
+circulated_to = "All House Members"
+circulated_utc = "2026-12-01T19:13:00Z"
+memo_id = "49873"
+prime_sponsor = "rusnock"
+session_year = "2027"
+text = """
+n the near future, I will be re-introducing a resolution urging Congress to pass H.R. 3023, known as the Treatment and Relief through Emerging and Accessible Therapy for Post-Traumatic Stress Disorder Act (TREAT PTSD Act), should it be re-introduced, or similar legislation, during the 119th United States Congress.
+
+The Treat PTSD Act will provide veterans suffering from PTSD with access to a lifesaving therapy known as stellate ganglion block (SGB). SGB works by applying an injection into the bundle of nerves that send signals of fight or flight to the body. The treatment reduces feelings of stress quickly for those with PTSD and provides them with a renewed chance to heal. The procedure has been used for nearly 100 years for pain conditions, including shingles and phantom limb pain.
+
+Our veterans who suffer from trauma on our behalf deserve the best care that is available. I ask you to join me in supporting this resolution which will ensure that they have access to every resource available as they transition back into civilian life."""
+title = "Urging Congress to Pass the PTSD Treatment Act for Veterans"
+url = "https://www.palegis.us/house/co-sponsorship/memo?memoID=49873"
+
+[[sponsors]]
+district = "126"
+member_id = "rusnock"
+palegis_bio_id = "2034"
+palegis_name = "Jacklyn Rusnock"
+party = "D"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+district = "99"
+member_id = "zimmerman"
+palegis_bio_id = "1711"
+palegis_name = "David Zimmerman"
+party = "R"
+role = "prime"
+seq = 1

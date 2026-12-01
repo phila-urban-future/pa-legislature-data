@@ -1,0 +1,40 @@
+chamber = "senate"
+circulated_date = "2026-12-01"
+circulated_to = "All Senate Members"
+circulated_utc = "2026-12-01T20:42:00Z"
+memo_id = "49916"
+prime_sponsor = "phillips_hill"
+session_year = "2027"
+text = """
+In the near future, I plan to introduce legislation to strengthen Pennsylvania’s ability to investigate, prosecute, and recover taxpayer dollars lost to Medicaid fraud, waste, and abuse while maintaining due process protection and keeping enforcement firmly in the hands of elected and appointed state officials.
+
+Medicaid fraud is a massive drain on Pennsylvania taxpayers and threatens resources meant for our most vulnerable residents. When serving as Attorney General in 2020, Governor Josh Shapiro stated, “It's possible, no, likely, that Pennsylvania is losing $3 billion a year to fraud.” More recently, in his February 2026 Budget Address, Governor Shapiro noted that while Pennsylvania recovered over $11 million across 119 Medicaid fraud cases in 2024, "we can build on those strong safeguards, and give ourselves more tools to prosecute waste, fraud, and abuse to collect additional damages and recoup more state dollars that would otherwise be lost to fraud.”
+
+At the same time, we cannot combat fraud by subjecting Pennsylvania’s doctors, nurses, hospitals, and community providers to frivolous lawsuits driven by private trial lawyers or honest billing mistakes. My legislation answers the call for stronger enforcement without exposing healthcare professionals to frivolous litigation.
+
+While Governor Shapiro and other lawmakers have pushed for a broad, federal-style False Claims Act, this legislation takes a more targeted, state-led approach that is designed to prevent abusive litigation while directly funding fraud investigators.
+
+My proposal will do several key things:
+
+No Private Qui Tam Lawsuits: Unlike previously introduced legislation on this subject, which authorizes private whistleblowers to file qui tam lawsuits on behalf of the Commonwealth and collect a percentage of the recovery, this bill restricts civil enforcement strictly to the Attorney General. This prevents profit-driven bounty litigation against legitimate Pennsylvania healthcare providers while ensuring public accountability.
+
+Higher Evidentiary & Intent Standards: My proposal requires the Commonwealth to prove all essential elements of a violation, including damages, by clear and convincing evidence, and explicitly requires proving "intent to defraud" for most prohibited acts. By contrast, similar legislation mirrors the federal False Claims Act standard, which generally relies on a lower preponderance of the evidence burden and does not require proof of specific intent to defraud.
+
+Targeted Scope & Statute of Limitations: This legislation focuses specifically on false or fraudulent Medicaid claims (including reverse false claims and knowingly retaining overpayments) and sets a clear three-year statute of limitations from the date of the violation.
+
+Dedicated Reinvestment in Investigators: Rather than routing penalties into general funds or private relator payouts, this bill creates the restricted Medicaid Fraud Control Unit Fund to directly expand investigative personnel.
+
+As Governor Shapiro himself stated when calling for bipartisan action on anti-fraud tools, "Let's finally get it done.” By pairing strong financial penalties with fair evidentiary standards and dedicated investigative resources, this bill strikes the right balance between aggressive fraud enforcement and protecting legitimate and valuable healthcare providers.
+
+Please join me in cosponsoring this important piece of legislation."""
+title = "Protecting Taxpayers and Healthcare Professionals from Medicaid Fraud"
+url = "https://www.palegis.us/senate/co-sponsorship/memo?memoID=49916"
+
+[[sponsors]]
+district = "28"
+member_id = "phillips_hill"
+palegis_bio_id = "1801"
+palegis_name = "Kristin Phillips-Hill"
+party = "R"
+role = "prime"
+seq = 0

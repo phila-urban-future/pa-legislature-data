@@ -1,0 +1,38 @@
+chamber = "senate"
+circulated_date = "2026-12-01"
+circulated_to = "All Senate Members"
+circulated_utc = "2026-12-01T18:44:00Z"
+last_updated_utc = "2026-12-01T18:45:00Z"
+memo_id = "49834"
+prime_sponsor = "saval"
+session_year = "2027"
+text = """
+In the near future, we will be reintroducing SB 678, the General Contractor Responsibility Bill, from the previous session. Modeled after laws in Maryland and New Jersey, this legislation holds general contractors responsible for paying any employees up and down a worksite, even if they are hired by a subcontractor. In doing so, it offers subcontracted employees additional means of collecting when they are not paid for the work they have done. This was a final recommendation made by the Pennsylvania Department of Labor’s Joint Task Force on Misclassification of Employees.
+
+Although most general and subcontractors follow wage and hour laws, workers in the industry are often not paid for all their work. General contractors sometimes hire subcontractors who either misclassify workers or fail to pay accurate wages outright. Those workers, in turn, have little recourse. Subcontractors might have few assets or can declare bankruptcy to avoid money judgments entered against them. Cumulatively, such practices undermine good businesses and efforts to be fiscally responsible.
+
+This legislation would allow workers who were not paid by subcontractors to seek their wages from the general contractor, making it more likely that these workers will be paid for their labor. It also provides a way for general contractors to recoup these wages from subcontractors who are found to have acted irresponsibly. Our bill underscores commonsense conventions and affirms practices widely held by quality contractors. These practices include keeping track of the subcontractors working on a particular job site, vetting subcontractors to weed out unscrupulous actors, and recording the payment of wages.
+
+This bill will ensure workers are paid for their labor while highlighting the work of good business owners. It will also help increase demand for businesses with clean records and no past labor violations. Last, should general contractors hold government contracts, this bill ensures that public funds are properly used on a given project.
+
+In addition to the prime sponsors, this legislation was cosponsored last term by Senators Street, Hughes, Schwank, Fontana, Comitta, Collett, Kane, Kearney, Costa, Haywood, Muth, L. Williams, Cappelletti, Santarsiero, Pisciottano, Flynn, Kim, Boscola, Miller, A. Williams, and Malone."""
+title = "General Contractor Responsibility"
+url = "https://www.palegis.us/senate/co-sponsorship/memo?memoID=49834"
+
+[[sponsors]]
+district = "1"
+member_id = "saval"
+palegis_bio_id = "1921"
+palegis_name = "Nikil Saval"
+party = "D"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+district = "2"
+member_id = "tartaglione"
+palegis_bio_id = "277"
+palegis_name = "Christine Tartaglione"
+party = "D"
+role = "prime"
+seq = 1

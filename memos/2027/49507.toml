@@ -2,6 +2,7 @@ chamber = "senate"
 circulated_date = "2026-12-01"
 circulated_to = "All Senate Members"
 circulated_utc = "2026-12-01T14:20:00Z"
+last_updated_utc = "2026-12-01T21:24:00Z"
 memo_id = "49507"
 prime_sponsor = "street"
 session_year = "2027"
@@ -39,22 +40,13 @@ role = "prime"
 seq = 1
 
 [[sponsors]]
-district = "2"
+district = "7"
 member_id = "schwank"
 palegis_bio_id = "1234"
-palegis_name = "Christine Tartaglione"
-party = "D"
-role = "prime"
-seq = 2
-
-[[sponsors]]
-district = "7"
-member_id = "tartaglione"
-palegis_bio_id = "277"
 palegis_name = "Vincent Hughes"
 party = "D"
 role = "prime"
-seq = 3
+seq = 2
 
 [[sponsors]]
 district = "5"
@@ -63,4 +55,4 @@ palegis_bio_id = "152"
 palegis_name = "Joe Picozzi"
 party = "R"
 role = "prime"
-seq = 4
+seq = 3

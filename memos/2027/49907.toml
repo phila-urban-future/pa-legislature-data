@@ -1,0 +1,40 @@
+chamber = "house"
+circulated_date = "2026-12-01"
+circulated_to = "All House Members"
+circulated_utc = "2026-12-01T20:23:00Z"
+last_updated_utc = "2026-12-01T20:25:00Z"
+memo_id = "49907"
+prime_sponsor = "rapp"
+session_year = "2027"
+text = """
+For years, a public health crisis has been worsening within Pennsylvania’s rural communities: a crisis of access to healthcare. For a variety of reasons, hospitals and other facilities in rural communities across the Commonwealth have been forced to either shut their doors or close specific hospital units that provide essential healthcare, such as maternity units.
+
+One way to address both the healthcare practitioner shortage and rural access to healthcare crisis is to provide incentives for licensed nurses and physicians to live and work in rural communities, thereby investing not only in the future of rural healthcare, but also in the communities they serve. Our proposed Rural Healthcare Grant Program would provide financial incentives through the Department of Health to do just that.
+
+Under our proposal, hospitals and other facilities in rural counties or in designated medically underserved areas may apply for grants from the Department of Health to assist with the hiring of healthcare practitioners at their facility. These facilities may then use this funding to incentivize licensed nurses and physicians to apply for open positions, as the money from the grant will assist in paying off their student loans.
+
+To be eligible to receive grant dollars, licensed nurses and physicians will be required to begin practicing at a rural facility within 6 months of accepting a position, be classified as full-time by working 30 hours or more per week, or 130 hours per month, and work in the facility for a minimum of three years.
+
+This program will be extremely valuable to rural facilities and young healthcare practitioners.
+
+Please join us in cosponsoring this important piece of legislation."""
+title = "Rural Healthcare Grant Program - Prior Session House Bill 157"
+url = "https://www.palegis.us/house/co-sponsorship/memo?memoID=49907"
+
+[[sponsors]]
+district = "65"
+member_id = "rapp"
+palegis_bio_id = "1028"
+palegis_name = "Kathy Rapp"
+party = "R"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+district = "23"
+member_id = "frankel"
+palegis_bio_id = "84"
+palegis_name = "Dan Frankel"
+party = "D"
+role = "prime"
+seq = 1

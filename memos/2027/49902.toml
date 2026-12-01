@@ -1,0 +1,44 @@
+chamber = "house"
+circulated_date = "2026-12-01"
+circulated_to = "All House Members"
+circulated_utc = "2026-12-01T20:19:00Z"
+memo_id = "49902"
+prime_sponsor = "smith_wade_el"
+session_year = "2027"
+text = """
+From 2021 to 2025, approximately 22,810 books were banned in public schools across the nation, including 737 books that were banned in Pennsylvania’s public schools. Many removals are not driven by a legal requirement, but by districts' fear of running afoul of vague laws and political pressure. Often, these bans target books that include topics that some may find controversial. Of the individual books that were banned in the 2024-25 school year nationwide, 44 percent were centered around characters of color and 39 percent included an LGBTQ+ character. However, these books often represent the challenges that marginalized communities face.
+
+When school boards ban these books, students are deprived of an opportunity to learn about the lived experiences of someone different than them. It is time we established uniform procedures that school boards must follow before they can eliminate access to books for students. That is why we are introducing legislation that will establish a streamlined process for school boards to adhere to before voting to ban, or require, any book in public school libraries or curricula.
+
+Our proposal would prohibit school districts from banning books simply because they discuss topics like race and LGBTQ+ issues. Further, this legislation will ensure that teachers, students, and community members are adequately heard when school boards are making these important decisions.
+
+Pennsylvania has no uniform safeguards to prevent the next wave of book bans. Join us in protecting the rights of students to read and learn in public schools across the Commonwealth."""
+title = "Limiting Book Bans in Public Schools"
+url = "https://www.palegis.us/house/co-sponsorship/memo?memoID=49902"
+
+[[sponsors]]
+district = "49"
+member_id = "smith_wade_el"
+palegis_bio_id = "1948"
+palegis_name = "Ismail Smith-Wade-El"
+party = "D"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+district = "189"
+member_id = "probst"
+palegis_bio_id = "1982"
+palegis_name = "Tarah Probst"
+party = "D"
+role = "prime"
+seq = 1
+
+[[sponsors]]
+district = "95"
+member_id = "probst"
+palegis_bio_id = "1982"
+palegis_name = "Carol Hill-Evans"
+party = "D"
+role = "prime"
+seq = 2

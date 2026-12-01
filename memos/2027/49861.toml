@@ -1,0 +1,27 @@
+chamber = "house"
+circulated_date = "2026-12-01"
+circulated_to = "All House Members"
+circulated_utc = "2026-12-01T18:59:00Z"
+last_updated_utc = "2026-12-01T19:00:00Z"
+memo_id = "49861"
+prime_sponsor = "stambaugh"
+session_year = "2027"
+text = """
+I will reintroduce legislation (House Resolution 184 from last session) directing the Legislative Budget and Finance Committee (LBFC) to conduct or contract a study evaluating Pennsylvania’s trespassing laws and their enforcement, with the goal of more effectively deterring trespassing on private properties.
+
+This study would include both trespass on private property while hunting under Title 34 (Game) and non-hunting trespass under Title 18 (Crimes Code), evaluate enforcement and effectiveness of our current trespass laws, as well as offer suggestions for possible improvements.
+
+As you may know, trespass on private property while hunting was made a primary offense with penalties increased under Act 107 of 2019. Even though Act 107 strengthened penalties to be more in line with those contained in Title 18, we still consistently hear complaints about both hunting and non-hunting trespass from our constituents.
+
+Thank you for your consideration of this proposal."""
+title = "Effectively Deterring Trespassing on Private Property (former HR 184)"
+url = "https://www.palegis.us/house/co-sponsorship/memo?memoID=49861"
+
+[[sponsors]]
+district = "86"
+member_id = "stambaugh"
+palegis_bio_id = "1905"
+palegis_name = "Perry A. Stambaugh"
+party = "R"
+role = "prime"
+seq = 0

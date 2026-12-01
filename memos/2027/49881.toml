@@ -1,0 +1,35 @@
+chamber = "house"
+circulated_date = "2026-12-01"
+circulated_to = "All House Members"
+circulated_utc = "2026-12-01T19:31:00Z"
+memo_id = "49881"
+prime_sponsor = "hanbidge"
+session_year = "2027"
+text = """
+Hearing aids can cost thousands of dollars per pair, with the average pair costing between $2,000 and $3,000. For many Pennsylvanians, this expense creates an insurmountable barrier to accessing the care they need. Currently, Pennsylvania only requires Medicaid coverage for hearing aids for individuals under the age of 21, leaving millions of Pennsylvanians without guaranteed coverage.
+
+No one should have to choose between their financial well-being and their ability to hear, communicate, and fully participate in everyday life.
+
+We will be reintroducing a legislative package to address the high cost of hearing aids by requiring health insurance policies to provide coverage for hearing aids and urging Congress to expand Medicare coverage to include them.
+
+These commonsense measures would help reduce the financial burden on individuals with hearing loss, particularly older Pennsylvanians living on fixed incomes, and make essential hearing care more accessible and affordable. Access to hearing aids should not depend on someone's age, income, or ability to pay out of pocket."""
+title = "Insurance Coverage of Hearing Aids"
+url = "https://www.palegis.us/house/co-sponsorship/memo?memoID=49881"
+
+[[sponsors]]
+district = "61"
+member_id = "hanbidge"
+palegis_bio_id = "1834"
+palegis_name = "Liz Hanbidge"
+party = "D"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+district = "177"
+member_id = "hohenstein"
+palegis_bio_id = "1858"
+palegis_name = "Joseph Hohenstein"
+party = "D"
+role = "prime"
+seq = 1

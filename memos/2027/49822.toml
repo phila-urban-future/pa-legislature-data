@@ -1,0 +1,27 @@
+chamber = "house"
+circulated_date = "2026-12-01"
+circulated_to = "All House Members"
+circulated_utc = "2026-12-01T18:38:00Z"
+last_updated_utc = "2026-12-01T18:39:00Z"
+memo_id = "49822"
+prime_sponsor = "parker"
+session_year = "2027"
+text = """
+For every firearm sale conducted in Pennsylvania, licensed sellers request a background check on the potential purchaser or transferee through Pennsylvania State Police’s (PSP) Instant Check System (PICS). Unfortunately, there is a dangerous exception in our statute that allows a licensed seller to transfer a firearm to someone without first conducting a proper background check if there is an electronic failure, scheduled computer downtime, or similar event beyond the control of the PSP that lasts for longer than 48 hours. Further, according to a March 2026 Legislative Budget and Finance Committee (LBFC) report, the current fee and surcharge structure that funds PICS is insufficient and inadequate – during the 2024-2025 fiscal year, the fee and surcharge funded less than 30% of the actual costs of operation.
+
+To address these shortcomings, I will be introducing legislation to remove the 48-hour limitation that the PSP currently has when the PICS system is unavailable, prohibiting firearm purchases during these times. Additionally, my bill would increase the fee that firearm sellers are required to pay from $2 to $6 and the surcharge that firearm purchasers are required to pay from $3 to $10. Doing so would ensure that PICS has a built-in funding mechanism that does not rely so heavily on the PSP’s General Appropriation.
+
+I look forward to your support for this legislation, which will protect our residents from the potential of a person unlawfully obtaining a firearm during PICS outages and ensure that PICS has the money it needs to operate efficiently and provide background checks in a timely manner.
+
+Previous Co-Sponsors: Khan, Hill-Evans, Burgos, Madden, Sanchez, Mayes, Malagari, Williams, Bellmon, Cerrato, Rivera, Schlossberg, Green"""
+title = "Improving the Pennsylvania Instant Check System (PICS)"
+url = "https://www.palegis.us/house/co-sponsorship/memo?memoID=49822"
+
+[[sponsors]]
+district = "198"
+member_id = "parker"
+palegis_bio_id = "1920"
+palegis_name = "Darisha K. Parker"
+party = "D"
+role = "prime"
+seq = 0

@@ -1,0 +1,52 @@
+chamber = "house"
+circulated_date = "2026-12-01"
+circulated_to = "All House Members"
+circulated_utc = "2026-12-01T21:03:00Z"
+last_updated_utc = "2026-12-01T21:04:00Z"
+memo_id = "49927"
+prime_sponsor = "khan"
+session_year = "2027"
+text = """
+High housing and rental costs are a barrier for many older adults throughout the commonwealth as they struggle to make ends meet while on fixed incomes. Housing insecurity can affect Pennsylvanians of all ages as residents struggle to secure housing. One promising model, however, innovatively addresses the critical issue of housing insecurity. Established in 2017 and funded entirely by federal grants, the SHARE program is a home-sharing program where homeowners with room to spare are matched with home seekers. At least one person in the match must be at least 60 years old, and the home seeker can never pay more than 30% of their income in rent. Since its inception in Pennsylvania, SHARE has matched over 200 people. However, this program, which considers financial needs and individuals’ preferences on where they will be matched, is currently not codified in state law.
+
+As our older adult population grows and struggles with affordable housing, we must support creative solutions such as the SHARE program to support Pennsylvanians, particularly our older adults. Our bill will make the SHARE program permanent and allow for funding to help the program assist more Pennsylvanians who need housing.
+
+This bill was introduced in a previous session with bipartisan support. Please join us in co-sponsoring this legislation to help our older adult constituents remain in their communities."""
+title = "Increasing Access to Affordable Housing with the Shared Housing and Resource Exchange (SHARE) Program (Former HB614)"
+url = "https://www.palegis.us/house/co-sponsorship/memo?memoID=49927"
+
+[[sponsors]]
+district = "194"
+member_id = "khan"
+palegis_bio_id = "1983"
+palegis_name = "Tarik Khan"
+party = "D"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+district = "60"
+member_id = "major"
+palegis_bio_id = "1926"
+palegis_name = "Abby Major"
+party = "R"
+role = "prime"
+seq = 1
+
+[[sponsors]]
+district = "201"
+member_id = "major"
+palegis_bio_id = "1926"
+palegis_name = "Andre Carroll"
+party = "D"
+role = "prime"
+seq = 2
+
+[[sponsors]]
+district = "21"
+member_id = "carroll"
+palegis_bio_id = "2019"
+palegis_name = "Lindsay Powell"
+party = "D"
+role = "prime"
+seq = 3

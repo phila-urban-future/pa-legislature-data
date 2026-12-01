@@ -1,0 +1,35 @@
+chamber = "house"
+circulated_date = "2026-12-01"
+circulated_to = "All House Members"
+circulated_utc = "2026-12-01T21:09:00Z"
+memo_id = "49942"
+prime_sponsor = "kazeem"
+session_year = "2027"
+text = """
+In the near future, we intend to introduce legislation allowing local courts to extend the period for the expiration of emergency PFA relief.
+
+Under current law, victims of domestic abuse may seek emergency relief from a Magisterial District Judge after regular business hours. The emergency relief, however, expires at the close of the next business day when the Court of Common Pleas is available. Although the Courts of Common Pleas are open during weekdays, they often schedule PFA hearings for specific days of the week. Presently, in order to maintain emergency relief, the domestic violence victim must return to court multiple times until a final hearing occurs in the Court of Common Pleas.
+
+Our legislation would allow the Court of Common Pleas to adopt a rule to extend the time period for emergency orders. Under this bill, instead of expiring at the end of the next business day, emergency relief would expire upon the commencement of a hearing in the Court of Common Pleas within 10 business days. A petitioner may still request a temporary order from the Court of Common Pleas at any time prior to the final hearing.
+
+We believe strongly that this bill will more easily allow for domestic violence victims to obtain a protection from abuse order, benefitting people in communities all throughout the Commonwealth and further building upon the successful efforts we have made in protecting these victims. Please join us in protecting victims of domestic violence from further harm, and join us in cosponsoring this critical legislation."""
+title = "Emergency Protection from Abuse (PFA) Orders"
+url = "https://www.palegis.us/house/co-sponsorship/memo?memoID=49942"
+
+[[sponsors]]
+district = "159"
+member_id = "kazeem"
+palegis_bio_id = "1976"
+palegis_name = "Carol Kazeem"
+party = "D"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+district = "194"
+member_id = "khan"
+palegis_bio_id = "1983"
+palegis_name = "Tarik Khan"
+party = "D"
+role = "prime"
+seq = 1

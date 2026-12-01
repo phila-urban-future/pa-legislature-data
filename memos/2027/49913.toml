@@ -1,0 +1,42 @@
+chamber = "house"
+circulated_date = "2026-12-01"
+circulated_to = "All House Members"
+circulated_utc = "2026-12-01T20:31:00Z"
+memo_id = "49913"
+prime_sponsor = "smith_wade_el"
+session_year = "2027"
+text = """
+According to the Pennsylvania Department of Education, more than 50,000 children were identified as experiencing homelessness during the 2024-25 school year. Without supportive intervention, these students face profound barriers that undermine their ability to attend school consistently, perform academically, and ultimately graduate. Further, youth who do not complete high school face steep economic consequences as adults compared to their peers who graduate, as they are nearly twice as likely to be unemployed, earn approximately $6,000 less per year, and are more likely to experience negative health outcomes.
+
+To help prevent the damaging effects of homelessness, we are proposing legislation that will create the Homeless Education AWARDS (Assisting With Academic Resources for Displaced Students) grant program to give schools the resources they need to provide meaningful intervention and supports to students experiencing homelessness. The Homeless Education AWARDS will be a multi-year grant program to give money to schools and partnering community organizations to assist these students. These targeted investments will help give students experiencing homelessness the stability and assistance that they need to stay engaged in school, succeed academically, and graduate ready for postsecondary education and meaningful employment.
+
+Please consider co-sponsoring this important legislation to help our schools better support students experiencing homelessness"""
+title = "Supporting Students Experiencing Homelessness with Homeless Education AWARDS"
+url = "https://www.palegis.us/house/co-sponsorship/memo?memoID=49913"
+
+[[sponsors]]
+district = "49"
+member_id = "smith_wade_el"
+palegis_bio_id = "1948"
+palegis_name = "Ismail Smith-Wade-El"
+party = "D"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+district = "164"
+member_id = "curry"
+palegis_bio_id = "1932"
+palegis_name = "Gina Curry"
+party = "D"
+role = "prime"
+seq = 1
+
+[[sponsors]]
+district = "21"
+member_id = "curry"
+palegis_bio_id = "1932"
+palegis_name = "Lindsay Powell"
+party = "D"
+role = "prime"
+seq = 2

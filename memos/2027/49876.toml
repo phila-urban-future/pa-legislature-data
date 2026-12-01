@@ -1,0 +1,35 @@
+chamber = "house"
+circulated_date = "2026-12-01"
+circulated_to = "All House Members"
+circulated_utc = "2026-12-01T19:22:00Z"
+memo_id = "49876"
+prime_sponsor = "hanbidge"
+session_year = "2027"
+text = """
+Pennsylvania has one of the highest rates of youth incarceration in the United States, with 91 youth per 100,000 being detained or committed to a juvenile detention facility. Being incarcerated drastically impacts a youth’s future for the worse. Research has proven that youth incarceration worsens education outcomes, harms youth’s mental and physical health, and reduces youth’s ability to find high-paying employment in adulthood. Ultimately, many of them will end up recidivating. It’s well past time for Pennsylvania to do better for our youth and ensure that small mistakes don’t cost them their futures.
+
+To that end, we plan to introduce legislation that would implement Ohio’s highly successful RECLAIM Initiative in Pennsylvania. This program provides funding to local courts so that they can develop diversion and community-centered alternatives to incarceration for felony delinquent youth. The program was found to reduce juvenile commitments to detention facilities, drastically lower recidivism rates for participating youth, and save the state tens of millions of dollars. Our legislation would develop the same funding program for Pennsylvania juvenile courts, allowing them to develop diversion programs that are backed by research and proven to provide better outcomes for delinquent youth.
+
+Research, including a report done by the Pennsylvania Juvenile Justice Task Force, shows that diversion is underutilized in this Commonwealth. Let’s change how we treat delinquent youth in Pennsylvania and provide them with the opportunity to change their futures for the better.
+
+Please join us in co-sponsoring this important legislation to support Pennsylvania’s youth."""
+title = "Reclaiming the Future of Pennsylvania’s Delinquent Youth"
+url = "https://www.palegis.us/house/co-sponsorship/memo?memoID=49876"
+
+[[sponsors]]
+district = "61"
+member_id = "hanbidge"
+palegis_bio_id = "1834"
+palegis_name = "Liz Hanbidge"
+party = "D"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+district = "20"
+member_id = "kinkead"
+palegis_bio_id = "1896"
+palegis_name = "Emily Kinkead"
+party = "D"
+role = "prime"
+seq = 1

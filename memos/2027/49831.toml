@@ -1,0 +1,35 @@
+chamber = "house"
+circulated_date = "2026-12-01"
+circulated_to = "All House Members"
+circulated_utc = "2026-12-01T18:43:00Z"
+memo_id = "49831"
+prime_sponsor = "venkat"
+session_year = "2027"
+text = """
+While Pennsylvania has expanded treatment options for opioid use disorder, stimulant use disorder (including cocaine and methamphetamine) remains a growing public health concern. Unlike opioid use disorder, stimulant use disorder has no FDA-approved medication-assisted treatment. Evidence-based behavioral interventions are therefore critical.
+
+Contingency Management (CM) is widely recognized as one of the most effective approaches for stimulant use disorder. It provides modest, non-cash incentives (e.g., gift cards, transit or food vouchers) when participants achieve treatment goals, such as negative drug screens and consistent counseling attendance. Research shows CM improves treatment retention, reduces stimulant use, and supports recovery.
+
+Our legislation establishes the Contingency Management Support Grant Program within the Department of Drug and Alcohol Programs (DDAP), enabling Single County Authorities to apply for grants to design, expand, and evaluate CM programs. Grants may support staff training, drug-testing supplies, incentive tracking systems, evaluation, and non-cash incentives. Programs must tie incentives to objectively verified treatment goals and provide at least three months of continued recovery support after the incentive phase ends. DDAP will oversee program integrity, reporting, and technical assistance to ensure accountability and measurable outcomes.
+
+Pennsylvania needs new tools to address stimulant use disorder. Please join us in co-sponsoring this legislation to equip counties and individuals with evidence-based supports that promote lasting recovery."""
+title = "Contingency Management Support Grant Program"
+url = "https://www.palegis.us/house/co-sponsorship/memo?memoID=49831"
+
+[[sponsors]]
+district = "30"
+member_id = "venkat"
+palegis_bio_id = "1944"
+palegis_name = "Arvind Venkat"
+party = "D"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+district = "83"
+member_id = "flick"
+palegis_bio_id = "1954"
+palegis_name = "Jamie Flick"
+party = "R"
+role = "prime"
+seq = 1

@@ -1,0 +1,64 @@
+chamber = "senate"
+circulated_date = "2026-12-01"
+circulated_to = "All Senate Members"
+circulated_utc = "2026-12-01T20:39:00Z"
+memo_id = "49915"
+prime_sponsor = "saval"
+session_year = "2027"
+text = """
+In the near future, we intend to introduce legislation to require that municipalities provide adequate indoor spaces for people experiencing homelessness before the municipality can enforce any ordinance that would criminalize living outside.
+
+Our Commonwealth, like much of our country, faces an unprecedented housing crisis. Stagnant wages, high costs of living, and skyrocketing housing costs have stretched unprecedented numbers of households dangerously thin. Nearly a quarter of U.S. homeowners and half of U.S. renters are cost-burdened, often placing them one commonplace emergency away from disaster, including the singular hardship of living outside. People who are unsheltered are at increased risk for chronic disease, mental illness, substance use issues, and early death. The hardships experienced by people who are unsheltered, including increased incidence of chronic homelessness, are compounded when the only response of their governments is via criminal and civil penalties. When we consider how to prevent any of our neighbors from experiencing homelessness, we find that the most compassionate solutions are also the simplest and the most effective: Shelter First.
+
+This legislation clarifies that threatening or imposing civil or criminal punishments on people experiencing homelessness for undertaking life-sustaining activities in the absence of adequate alternative indoor spaces violates Article I, Section 13 of the Constitution of Pennsylvania, which protects people from excessive bail, excessive fines, and cruel punishments. Before imposing any penalties, municipalities must first provide adequate shelter. Proper indoor shelter spaces are the best way to keep our public spaces available to the community and prevent undue burdens on our justice system with issues it is not equipped to address. Most importantly, the provision of adequate indoor shelter allows individuals and families to regain crucial stability in their lives and seek permanent housing.
+
+This bill upholds the dignity and rights of all Pennsylvanians and clearly affirms that our communities are made stronger when everyone has a safe place to sleep.
+
+Please join us in cosponsoring this important piece of legislation."""
+title = "The Shelter First Act"
+url = "https://www.palegis.us/senate/co-sponsorship/memo?memoID=49915"
+
+[[sponsors]]
+district = "1"
+member_id = "saval"
+palegis_bio_id = "1921"
+palegis_name = "Nikil Saval"
+party = "D"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+district = "17"
+member_id = "cappelletti"
+palegis_bio_id = "1923"
+palegis_name = "Amanda Cappelletti"
+party = "D"
+role = "prime"
+seq = 1
+
+[[sponsors]]
+district = "7"
+member_id = "cappelletti"
+palegis_bio_id = "1923"
+palegis_name = "Vincent Hughes"
+party = "D"
+role = "prime"
+seq = 2
+
+[[sponsors]]
+district = "26"
+member_id = "hughes"
+palegis_bio_id = "152"
+palegis_name = "Timothy Kearney"
+party = "D"
+role = "prime"
+seq = 3
+
+[[sponsors]]
+district = "11"
+member_id = "kearney"
+palegis_bio_id = "1800"
+palegis_name = "Judith Schwank"
+party = "D"
+role = "prime"
+seq = 4
