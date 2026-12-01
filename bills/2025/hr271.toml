@@ -1,0 +1,124 @@
+bill_id = "hr271"
+chamber = "house"
+cosponsorship_memo_title = "Indoor Air Quality Study Resolution"
+cosponsorship_memo_url = "https://www.palegis.us/house/co-sponsorship/memo?memoID=46708&document=HR271"
+outcome = "passed"
+palegis_id = "20250HR0271"
+prime_sponsor = "benham"
+session_year = "2025"
+status = "(Remarks see House Journal Page 1455-1456)"
+title = "A Resolution directing the Joint State Government Commission to establish an advisory committee and conduct a comprehensive study regarding the indoor air quality for seniors and children in this Commonwealth."
+type = "House Resolution"
+url = "https://www.palegis.us/legislation/bills/2025/hr271"
+
+[[actions]]
+action = "Referred to"
+body = "HEALTH"
+chamber = "house"
+date = "2025-06-25"
+full_action = "Referred to HEALTH, June 25, 2025"
+pn = "2020"
+seq = 1
+
+[[actions]]
+action = "Reported as amended"
+body = "HEALTH"
+chamber = "house"
+date = "2025-09-30"
+full_action = "Reported as amended, Sept. 30, 2025"
+pn = "2376"
+seq = 2
+
+[[actions]]
+action = "Adopted"
+chamber = "house"
+date = "2025-10-08"
+full_action = "Adopted, Oct. 8, 2025 (108-95)"
+pn = "2376"
+seq = 3
+tally = "108-95"
+
+[[actions]]
+action = "(Remarks see House Journal Page"
+chamber = "house"
+date = "2026-06-05"
+full_action = "(Remarks see House Journal Page 1455-1456), Oct. 8, 2025"
+pn = "2376"
+seq = 4
+
+[[amendments]]
+amends_pn = "2020"
+chamber = "house"
+date = "2025-09-30"
+number = "A01756"
+url = "https://www.palegis.us/legislation/amendments/text/2025/0/A01756"
+
+[[printers_numbers]]
+pdf_url = "https://www.palegis.us/legislation/bills/text/PDF/2025/0/HR0271/PN2376"
+pn = "2376"
+seq = 1
+
+[[printers_numbers]]
+pdf_url = "https://www.palegis.us/legislation/bills/text/PDF/2025/0/HR0271/PN2020"
+pn = "2020"
+seq = 2
+
+[[sponsors]]
+member_id = "benham"
+palegis_name = "BENHAM"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "hill_evans"
+palegis_name = "HILL-EVANS"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "mayes"
+palegis_name = "MAYES"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "freeman"
+palegis_name = "FREEMAN"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "sanchez"
+palegis_name = "SANCHEZ"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "frankel"
+palegis_name = "FRANKEL"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "khan"
+palegis_name = "KHAN"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "davis"
+palegis_name = "T. DAVIS"
+role = "co"
+seq = 7
+
+[[sponsors]]
+member_id = "webster"
+palegis_name = "WEBSTER"
+role = "co"
+seq = 8
+
+[[sponsors]]
+member_id = "green"
+palegis_name = "GREEN"
+role = "co"
+seq = 9

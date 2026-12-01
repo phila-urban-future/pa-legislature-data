@@ -1,0 +1,42 @@
+bill_id = "hb2393"
+chamber = "house"
+outcome = "pending"
+palegis_id = "20250HB2393"
+prime_sponsor = "kauffman"
+session_year = "2025"
+status = "Referred to INSURANCE"
+title = "An Act amending the act of September 30, 1983 (P.L.160, No.39), known as the Public Official Compensation Law, further providing for the compensation of members of the General Assembly."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2025/hb2393"
+
+[[actions]]
+action = "Referred to"
+body = "INSURANCE"
+chamber = "house"
+date = "2026-04-16"
+full_action = "Referred to INSURANCE, April 16, 2026"
+pn = "3213"
+seq = 1
+
+[[printers_numbers]]
+pdf_url = "https://www.palegis.us/legislation/bills/text/PDF/2025/0/HB2393/PN3213"
+pn = "3213"
+seq = 1
+
+[[sponsors]]
+member_id = "kauffman"
+palegis_name = "KAUFFMAN"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "irvin"
+palegis_name = "IRVIN"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "reichard"
+palegis_name = "REICHARD"
+role = "co"
+seq = 2

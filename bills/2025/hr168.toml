@@ -1,0 +1,79 @@
+bill_id = "hr168"
+chamber = "house"
+cosponsorship_memo_title = 'A Resolution designating the month of April 2025 as "World Hypoxic Ischemic Encephalopathy Month" in Pennsylvania'
+cosponsorship_memo_url = "https://www.palegis.us/house/co-sponsorship/memo?memoID=46163&document=HR168"
+outcome = "pending"
+palegis_id = "20250HR0168"
+prime_sponsor = "labs"
+session_year = "2025"
+status = "Laid on the table (Pursuant to House Rule 71)"
+title = 'A Resolution recognizing the month of April 2025 as "World HIE Awareness Month" in Pennsylvania.'
+type = "House Resolution"
+url = "https://www.palegis.us/legislation/bills/2025/hr168"
+
+[[actions]]
+action = "Referred to"
+body = "HEALTH"
+chamber = "house"
+date = "2025-04-03"
+full_action = "Referred to HEALTH, April 3, 2025"
+pn = "1229"
+seq = 1
+
+[[actions]]
+action = "Reported as committed"
+body = "HEALTH"
+chamber = "house"
+date = "2025-04-09"
+full_action = "Reported as committed, April 9, 2025"
+pn = "1229"
+seq = 2
+
+[[actions]]
+action = "Laid on the table (Pursuant to House Rule 71)"
+chamber = "house"
+date = "2025-06-04"
+full_action = "Laid on the table (Pursuant to House Rule 71), June 4, 2025"
+pn = "1229"
+seq = 3
+
+[[printers_numbers]]
+pdf_url = "https://www.palegis.us/legislation/bills/text/PDF/2025/0/HR0168/PN1229"
+pn = "1229"
+seq = 1
+
+[[sponsors]]
+member_id = "labs"
+palegis_name = "LABS"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "venkat"
+palegis_name = "VENKAT"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "harris_keith"
+palegis_name = "K. HARRIS"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "gillen"
+palegis_name = "GILLEN"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "rivera"
+palegis_name = "RIVERA"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "rowe"
+palegis_name = "ROWE"
+role = "co"
+seq = 5

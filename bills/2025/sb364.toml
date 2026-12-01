@@ -1,0 +1,52 @@
+bill_id = "sb364"
+chamber = "senate"
+cosponsorship_memo_title = "Pennsylvania Daylight Protection Act, Adopting Atlantic Standard Time"
+cosponsorship_memo_url = "https://www.palegis.us/senate/co-sponsorship/memo?memoID=43477&document=SB364"
+outcome = "pending"
+palegis_id = "20250SB0364"
+prime_sponsor = "boscola"
+session_year = "2025"
+status = "(Remarks see Senate Journal Page 232-233)"
+title = 'An Act amending the act of April 13, 1887 (P.L.21, No.18), entitled "An act for the establishment of a uniform standard of time throughout the Commonwealth," providing for Atlantic standard time; and prohibiting the use of daylight saving time.'
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2025/sb364"
+
+[[actions]]
+action = "Referred to"
+body = "STATE GOVERNMENT"
+chamber = "senate"
+date = "2025-03-03"
+full_action = "Referred to STATE GOVERNMENT, March 3, 2025"
+pn = "0314"
+seq = 1
+
+[[actions]]
+action = "(Remarks see Senate Journal Page"
+chamber = "senate"
+date = "2025-07-02"
+full_action = "(Remarks see Senate Journal Page 232-233), March 26, 2025"
+pn = "0314"
+seq = 2
+
+[[printers_numbers]]
+pdf_url = "https://www.palegis.us/legislation/bills/text/PDF/2025/0/SB0364/PN0314"
+pn = "0314"
+seq = 1
+
+[[sponsors]]
+member_id = "boscola"
+palegis_name = "BOSCOLA"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "dush"
+palegis_name = "DUSH"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "yaw"
+palegis_name = "YAW"
+role = "co"
+seq = 2

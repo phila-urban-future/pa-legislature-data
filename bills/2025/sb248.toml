@@ -1,0 +1,44 @@
+bill_id = "sb248"
+chamber = "senate"
+cosponsorship_memo_title = "Pension Reform: Newly Elected Senators"
+cosponsorship_memo_url = "https://www.palegis.us/senate/co-sponsorship/memo?memoID=44115&document=SB248"
+outcome = "pending"
+palegis_id = "20250SB0248"
+prime_sponsor = "coleman"
+session_year = "2025"
+status = "Referred to FINANCE"
+title = "An Act amending Title 71 (State Government) of the Pennsylvania Consolidated Statutes, in membership, credited service, classes of service, and eligibility for benefits, further providing for mandatory and optional membership in the system and participation in the plan."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2025/sb248"
+
+[[actions]]
+action = "Referred to"
+body = "FINANCE"
+chamber = "senate"
+date = "2025-02-13"
+full_action = "Referred to FINANCE, Feb. 13, 2025"
+pn = "0200"
+seq = 1
+
+[[printers_numbers]]
+pdf_url = "https://www.palegis.us/legislation/bills/text/PDF/2025/0/SB0248/PN0200"
+pn = "0200"
+seq = 1
+
+[[sponsors]]
+member_id = "coleman"
+palegis_name = "COLEMAN"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "phillips_hill"
+palegis_name = "PHILLIPS-HILL"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "stefano"
+palegis_name = "STEFANO"
+role = "co"
+seq = 2

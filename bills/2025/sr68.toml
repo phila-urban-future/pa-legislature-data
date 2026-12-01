@@ -1,0 +1,50 @@
+bill_id = "sr68"
+chamber = "senate"
+cosponsorship_memo_title = "Eliminating the U.S. Department of Education"
+cosponsorship_memo_url = "https://www.palegis.us/senate/co-sponsorship/memo?memoID=46159&document=SR68"
+outcome = "pending"
+palegis_id = "20250SR0068"
+prime_sponsor = "keefer"
+session_year = "2025"
+status = "Referred to EDUCATION"
+title = "A Resolution urging the Congress of the United States to fully cooperate with Federal efforts to eliminate the United States Department of Education, reaffirming Pennsylvania's sovereign authority over its educational system and recognizing the need for State-led education solutions to improve outcomes for Pennsylvania students."
+type = "Senate Resolution"
+url = "https://www.palegis.us/legislation/bills/2025/sr68"
+
+[[actions]]
+action = "Referred to"
+body = "EDUCATION"
+chamber = "senate"
+date = "2025-04-02"
+full_action = "Referred to EDUCATION, April 2, 2025"
+pn = "0522"
+seq = 1
+
+[[printers_numbers]]
+pdf_url = "https://www.palegis.us/legislation/bills/text/PDF/2025/0/SR0068/PN0522"
+pn = "0522"
+seq = 1
+
+[[sponsors]]
+member_id = "keefer"
+palegis_name = "KEEFER"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "argall"
+palegis_name = "ARGALL"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "coleman"
+palegis_name = "COLEMAN"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "mastriano"
+palegis_name = "MASTRIANO"
+role = "co"
+seq = 3

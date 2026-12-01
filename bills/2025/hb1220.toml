@@ -1,0 +1,38 @@
+bill_id = "hb1220"
+chamber = "house"
+cosponsorship_memo_title = "K-12 Education Reform"
+cosponsorship_memo_url = "https://www.palegis.us/house/co-sponsorship/memo?memoID=44259&document=HB1220"
+outcome = "pending"
+palegis_id = "20250HB1220"
+prime_sponsor = "grove"
+session_year = "2025"
+status = "Referred to EDUCATION"
+title = "An Act amending the act of June 27, 2006 (1st Sp.Sess., P.L.1873, No.1), known as the Taxpayer Relief Act, in taxation by school districts, repealing provisions relating to local tax study commission and to adoption of further referendum."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2025/hb1220"
+
+[[actions]]
+action = "Referred to"
+body = "EDUCATION"
+chamber = "house"
+date = "2025-04-15"
+full_action = "Referred to EDUCATION, April 15, 2025"
+pn = "1368"
+seq = 1
+
+[[printers_numbers]]
+pdf_url = "https://www.palegis.us/legislation/bills/text/PDF/2025/0/HB1220/PN1368"
+pn = "1368"
+seq = 1
+
+[[sponsors]]
+member_id = "grove"
+palegis_name = "GROVE"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "pickett"
+palegis_name = "PICKETT"
+role = "co"
+seq = 1

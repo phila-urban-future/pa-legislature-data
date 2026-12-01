@@ -1,0 +1,50 @@
+bill_id = "sb552"
+chamber = "senate"
+cosponsorship_memo_title = "Fire Department Reimbursements"
+cosponsorship_memo_url = "https://www.palegis.us/senate/co-sponsorship/memo?memoID=44638&document=SB552"
+outcome = "pending"
+palegis_id = "20250SB0552"
+prime_sponsor = "dush"
+session_year = "2025"
+status = "Referred to VETERANS AFFAIRS AND EMERGENCY PREPAREDNESS"
+title = "An Act amending Title 35 (Health and Safety) of the Pennsylvania Consolidated Statutes, in emergency management services, providing for emergency response payment; and imposing penalties."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2025/sb552"
+
+[[actions]]
+action = "Referred to"
+body = "VETERANS AFFAIRS AND EMERGENCY PREPAREDNESS"
+chamber = "senate"
+date = "2025-04-04"
+full_action = "Referred to VETERANS AFFAIRS AND EMERGENCY PREPAREDNESS, April 4, 2025"
+pn = "0545"
+seq = 1
+
+[[printers_numbers]]
+pdf_url = "https://www.palegis.us/legislation/bills/text/PDF/2025/0/SB0552/PN0545"
+pn = "0545"
+seq = 1
+
+[[sponsors]]
+member_id = "dush"
+palegis_name = "DUSH"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "pennycuick"
+palegis_name = "PENNYCUICK"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "stefano"
+palegis_name = "STEFANO"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "farry"
+palegis_name = "FARRY"
+role = "co"
+seq = 3

@@ -1,0 +1,44 @@
+bill_id = "hb2230"
+chamber = "house"
+cosponsorship_memo_title = "GPS Navigation System Notice of Prohibitions"
+cosponsorship_memo_url = "https://www.palegis.us/house/co-sponsorship/memo?memoID=45817&document=HB2230"
+outcome = "pending"
+palegis_id = "20250HB2230"
+prime_sponsor = "flood"
+session_year = "2025"
+status = "Referred to COMMUNICATIONS AND TECHNOLOGY"
+title = "An Act amending Title 75 (Vehicles) of the Pennsylvania Consolidated Statutes, in traffic-control devices, further providing for obedience to traffic-control devices."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2025/hb2230"
+
+[[actions]]
+action = "Referred to"
+body = "COMMUNICATIONS AND TECHNOLOGY"
+chamber = "house"
+date = "2026-02-20"
+full_action = "Referred to COMMUNICATIONS AND TECHNOLOGY, Feb. 20, 2026"
+pn = "2923"
+seq = 1
+
+[[printers_numbers]]
+pdf_url = "https://www.palegis.us/legislation/bills/text/PDF/2025/0/HB2230/PN2923"
+pn = "2923"
+seq = 1
+
+[[sponsors]]
+member_id = "flood"
+palegis_name = "FLOOD"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "rader"
+palegis_name = "RADER"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "sappey"
+palegis_name = "SAPPEY"
+role = "co"
+seq = 2

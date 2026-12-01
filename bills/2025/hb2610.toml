@@ -1,0 +1,123 @@
+bill_id = "hb2610"
+chamber = "house"
+cosponsorship_memo_title = "Electronic Lien Filing Modernization"
+cosponsorship_memo_url = "https://www.palegis.us/house/co-sponsorship/memo?memoID=48847&document=HB2610"
+outcome = "pending"
+palegis_id = "20250HB2610"
+prime_sponsor = "fleming"
+session_year = "2025"
+status = "Laid on the table"
+title = "An Act amending the act of March 4, 1971 (P.L.6, No.2), known as the Tax Reform Code of 1971, in general provisions, providing for electronic tax lien filing and centralized repository; and making a repeal."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2025/hb2610"
+
+[[actions]]
+action = "Referred to"
+body = "FINANCE"
+chamber = "house"
+date = "2026-06-05"
+full_action = "Referred to FINANCE, June 5, 2026"
+pn = "3537"
+seq = 1
+
+[[actions]]
+action = "Reported as amended"
+body = "FINANCE"
+chamber = "house"
+date = "2026-06-16"
+full_action = "Reported as amended, June 16, 2026"
+pn = "3611"
+seq = 2
+
+[[actions]]
+action = "First consideration"
+chamber = "house"
+date = "2026-06-16"
+full_action = "First consideration, June 16, 2026"
+pn = "3611"
+seq = 3
+
+[[actions]]
+action = "Re-committed to"
+body = "RULES"
+chamber = "house"
+date = "2026-06-16"
+full_action = "Re-committed to RULES, June 16, 2026"
+pn = "3611"
+seq = 4
+
+[[actions]]
+action = "Re-reported as committed"
+body = "RULES"
+chamber = "house"
+date = "2026-09-08"
+full_action = "Re-reported as committed, Sept. 8, 2026"
+pn = "3611"
+seq = 5
+
+[[actions]]
+action = "Laid on the table"
+chamber = "house"
+date = "2026-09-08"
+full_action = "Laid on the table, Sept. 8, 2026"
+pn = "3611"
+seq = 6
+
+[[amendments]]
+amends_pn = "3537"
+chamber = "house"
+date = "2026-06-16"
+number = "A03612"
+url = "https://www.palegis.us/legislation/amendments/text/2025/0/A03612"
+
+[[printers_numbers]]
+pdf_url = "https://www.palegis.us/legislation/bills/text/PDF/2025/0/HB2610/PN3611"
+pn = "3611"
+seq = 1
+
+[[printers_numbers]]
+pdf_url = "https://www.palegis.us/legislation/bills/text/PDF/2025/0/HB2610/PN3537"
+pn = "3537"
+seq = 2
+
+[[sponsors]]
+member_id = "fleming"
+palegis_name = "FLEMING"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "samuelson"
+palegis_name = "SAMUELSON"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "guzman"
+palegis_name = "GUZMAN"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "neilson"
+palegis_name = "NEILSON"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "sanchez"
+palegis_name = "SANCHEZ"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "williams_dan"
+palegis_name = "D. WILLIAMS"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "ciresi"
+palegis_name = "CIRESI"
+role = "co"
+seq = 6

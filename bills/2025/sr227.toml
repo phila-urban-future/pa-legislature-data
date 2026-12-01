@@ -1,0 +1,50 @@
+bill_id = "sr227"
+chamber = "senate"
+cosponsorship_memo_title = "Resolution Designating The Day of Prayer and Fasting"
+cosponsorship_memo_url = "https://www.palegis.us/senate/co-sponsorship/memo?memoID=47799&document=SR227"
+outcome = "pending"
+palegis_id = "20250SR0227"
+prime_sponsor = "mastriano"
+session_year = "2025"
+status = "Referred to RULES AND EXECUTIVE NOMINATIONS"
+title = 'A Resolution designating May 7, 2026, as "The Day of Prayer and Fasting" in Pennsylvania.'
+type = "Senate Resolution"
+url = "https://www.palegis.us/legislation/bills/2025/sr227"
+
+[[actions]]
+action = "Referred to"
+body = "RULES AND EXECUTIVE NOMINATIONS"
+chamber = "senate"
+date = "2026-02-13"
+full_action = "Referred to RULES AND EXECUTIVE NOMINATIONS, Feb. 13, 2026"
+pn = "1438"
+seq = 1
+
+[[printers_numbers]]
+pdf_url = "https://www.palegis.us/legislation/bills/text/PDF/2025/0/SR0227/PN1438"
+pn = "1438"
+seq = 1
+
+[[sponsors]]
+member_id = "mastriano"
+palegis_name = "MASTRIANO"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "martin"
+palegis_name = "MARTIN"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "vogel"
+palegis_name = "VOGEL"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "culver"
+palegis_name = "CULVER"
+role = "co"
+seq = 3

@@ -1,0 +1,50 @@
+bill_id = "sb707"
+chamber = "senate"
+cosponsorship_memo_title = "Inclusion of Sales Tax in Advertised Prices"
+cosponsorship_memo_url = "https://www.palegis.us/senate/co-sponsorship/memo?memoID=44469&document=SB707"
+outcome = "pending"
+palegis_id = "20250SB0707"
+prime_sponsor = "brooks"
+session_year = "2025"
+status = "Referred to FINANCE"
+title = "An Act amending the act of March 4, 1971 (P.L.6, No.2), known as the Tax Reform Code of 1971, in sales and use tax, further providing for crimes."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2025/sb707"
+
+[[actions]]
+action = "Referred to"
+body = "FINANCE"
+chamber = "senate"
+date = "2025-05-05"
+full_action = "Referred to FINANCE, May 5, 2025"
+pn = "0744"
+seq = 1
+
+[[printers_numbers]]
+pdf_url = "https://www.palegis.us/legislation/bills/text/PDF/2025/0/SB0707/PN0744"
+pn = "0744"
+seq = 1
+
+[[sponsors]]
+member_id = "brooks"
+palegis_name = "BROOKS"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "bartolotta"
+palegis_name = "BARTOLOTTA"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "costa"
+palegis_name = "COSTA"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "dush"
+palegis_name = "DUSH"
+role = "co"
+seq = 3

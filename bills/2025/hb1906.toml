@@ -1,0 +1,74 @@
+bill_id = "hb1906"
+chamber = "house"
+cosponsorship_memo_title = "No Budget - No Pay Raise"
+cosponsorship_memo_url = "https://www.palegis.us/house/co-sponsorship/memo?memoID=47416&document=HB1906"
+outcome = "pending"
+palegis_id = "20250HB1906"
+prime_sponsor = "shaffer"
+session_year = "2025"
+status = "Referred to APPROPRIATIONS"
+title = "An Act amending the act of September 30, 1983 (P.L.160, No.39), known as the Public Official Compensation Law, further providing for compensation of Governor and Lieutenant Governor, State Treasurer, Auditor General, Attorney General, Commissioners of the Pennsylvania Public Utility Commission and heads of departments and for members of the General Assembly."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2025/hb1906"
+
+[[actions]]
+action = "Referred to"
+body = "APPROPRIATIONS"
+chamber = "house"
+date = "2025-09-30"
+full_action = "Referred to APPROPRIATIONS, Sept. 30, 2025"
+pn = "2383"
+seq = 1
+
+[[printers_numbers]]
+pdf_url = "https://www.palegis.us/legislation/bills/text/PDF/2025/0/HB1906/PN2383"
+pn = "2383"
+seq = 1
+
+[[sponsors]]
+member_id = "shaffer"
+palegis_name = "SHAFFER"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "pugh"
+palegis_name = "PUGH"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "gaydos"
+palegis_name = "GAYDOS"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "cooper"
+palegis_name = "COOPER"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "walsh"
+palegis_name = "WALSH"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "krupa"
+palegis_name = "KRUPA"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "gleim"
+palegis_name = "GLEIM"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "flick"
+palegis_name = "FLICK"
+role = "co"
+seq = 7

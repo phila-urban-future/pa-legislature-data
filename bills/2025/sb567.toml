@@ -1,0 +1,50 @@
+bill_id = "sb567"
+chamber = "senate"
+cosponsorship_memo_title = "Uniform Property Assessments"
+cosponsorship_memo_url = "https://www.palegis.us/senate/co-sponsorship/memo?memoID=44251&document=SB567"
+outcome = "pending"
+palegis_id = "20250SB0567"
+prime_sponsor = "fontana"
+session_year = "2025"
+status = "Referred to LOCAL GOVERNMENT"
+title = "An Act amending Titles 16 (Counties) and 53 (Municipalities Generally) of the Pennsylvania Consolidated Statutes, in fiscal affairs, further providing for operating reserve fund; providing for regular cyclical revision of assessment and for State Tax Equalization Board; and making a repeal."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2025/sb567"
+
+[[actions]]
+action = "Referred to"
+body = "LOCAL GOVERNMENT"
+chamber = "senate"
+date = "2025-07-31"
+full_action = "Referred to LOCAL GOVERNMENT, July 31, 2025"
+pn = "1099"
+seq = 1
+
+[[printers_numbers]]
+pdf_url = "https://www.palegis.us/legislation/bills/text/PDF/2025/0/SB0567/PN1099"
+pn = "1099"
+seq = 1
+
+[[sponsors]]
+member_id = "fontana"
+palegis_name = "FONTANA"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "kearney"
+palegis_name = "KEARNEY"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "costa"
+palegis_name = "COSTA"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "williams_lindsey"
+palegis_name = "L. WILLIAMS"
+role = "co"
+seq = 3

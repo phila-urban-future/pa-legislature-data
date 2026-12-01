@@ -1,0 +1,50 @@
+bill_id = "sb945"
+chamber = "senate"
+cosponsorship_memo_title = "Combating Wildlife Trafficking in Pennsylvania"
+cosponsorship_memo_url = "https://www.palegis.us/senate/co-sponsorship/memo?memoID=47029&document=SB945"
+outcome = "pending"
+palegis_id = "20250SB0945"
+prime_sponsor = "boscola"
+session_year = "2025"
+status = "Referred to GAME AND FISHERIES"
+title = "An Act amending Title 34 (Game) of the Pennsylvania Consolidated Statutes, in game or wildlife protection, prohibiting the purchase, sale, offer for sale or possession with intent to sell covered animal parts or products; and imposing penalties."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2025/sb945"
+
+[[actions]]
+action = "Referred to"
+body = "GAME AND FISHERIES"
+chamber = "senate"
+date = "2025-07-23"
+full_action = "Referred to GAME AND FISHERIES, July 23, 2025"
+pn = "1066"
+seq = 1
+
+[[printers_numbers]]
+pdf_url = "https://www.palegis.us/legislation/bills/text/PDF/2025/0/SB0945/PN1066"
+pn = "1066"
+seq = 1
+
+[[sponsors]]
+member_id = "boscola"
+palegis_name = "BOSCOLA"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "comitta"
+palegis_name = "COMITTA"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "schwank"
+palegis_name = "SCHWANK"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "cappelletti"
+palegis_name = "CAPPELLETTI"
+role = "co"
+seq = 3

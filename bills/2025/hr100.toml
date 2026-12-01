@@ -1,0 +1,80 @@
+bill_id = "hr100"
+chamber = "house"
+cosponsorship_memo_title = "Recognizing March as Colorectal Cancer Awareness Month"
+cosponsorship_memo_url = "https://www.palegis.us/house/co-sponsorship/memo?memoID=45426&document=HR100"
+outcome = "pending"
+palegis_id = "20250HR0100"
+prime_sponsor = "mihalek"
+session_year = "2025"
+status = "Referred to HEALTH"
+title = 'A Resolution designating the month of March 2025 as "Colorectal Cancer Awareness Month" in Pennsylvania.'
+type = "House Resolution"
+url = "https://www.palegis.us/legislation/bills/2025/hr100"
+
+[[actions]]
+action = "Referred to"
+body = "HEALTH"
+chamber = "house"
+date = "2025-03-04"
+full_action = "Referred to HEALTH, March 4, 2025"
+pn = "0837"
+seq = 1
+
+[[printers_numbers]]
+pdf_url = "https://www.palegis.us/legislation/bills/text/PDF/2025/0/HR0100/PN0837"
+pn = "0837"
+seq = 1
+
+[[sponsors]]
+member_id = "mihalek"
+palegis_name = "MIHALEK"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "reichard"
+palegis_name = "REICHARD"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "zimmerman"
+palegis_name = "ZIMMERMAN"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "venkat"
+palegis_name = "VENKAT"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "burgos"
+palegis_name = "BURGOS"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "pickett"
+palegis_name = "PICKETT"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "gillen"
+palegis_name = "GILLEN"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "deasy"
+palegis_name = "DEASY"
+role = "co"
+seq = 7
+
+[[sponsors]]
+member_id = "warren"
+palegis_name = "WARREN"
+role = "co"
+seq = 8

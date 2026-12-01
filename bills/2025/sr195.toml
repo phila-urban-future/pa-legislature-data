@@ -1,0 +1,37 @@
+bill_id = "sr195"
+chamber = "senate"
+outcome = "passed"
+palegis_id = "20250SR0195"
+prime_sponsor = "gebhard"
+session_year = "2025"
+status = "(Remarks see Senate Journal Page 1032-1033)"
+title = 'A Resolution celebrating the life and mourning the passing of David J. "Chip" Brightbill and expressing gratitude for his distinguished career of public service to the Commonwealth of Pennsylvania.'
+type = "Senate Resolution"
+url = "https://www.palegis.us/legislation/bills/2025/sr195"
+
+[[actions]]
+action = "Introduced and adopted"
+chamber = "senate"
+date = "2025-11-18"
+full_action = "Introduced and adopted, Nov. 18, 2025"
+pn = "1321"
+seq = 1
+
+[[actions]]
+action = "(Remarks see Senate Journal Page"
+chamber = "senate"
+date = "2026-03-25"
+full_action = "(Remarks see Senate Journal Page 1032-1033), Nov. 18, 2025"
+pn = "1321"
+seq = 2
+
+[[printers_numbers]]
+pdf_url = "https://www.palegis.us/legislation/bills/text/PDF/2025/0/SR0195/PN1321"
+pn = "1321"
+seq = 1
+
+[[sponsors]]
+member_id = "gebhard"
+palegis_name = "GEBHARD"
+role = "prime"
+seq = 0

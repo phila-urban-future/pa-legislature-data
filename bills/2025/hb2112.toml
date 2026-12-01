@@ -1,0 +1,44 @@
+bill_id = "hb2112"
+chamber = "house"
+cosponsorship_memo_title = "Sentencing Enhancement for Indecent Exposure of a Sexual Nature"
+cosponsorship_memo_url = "https://www.palegis.us/house/co-sponsorship/memo?memoID=44139&document=HB2112"
+outcome = "pending"
+palegis_id = "20250HB2112"
+prime_sponsor = "d_orsie"
+session_year = "2025"
+status = "Referred to JUDICIARY"
+title = "An Act amending Title 18 (Crimes and Offenses) of the Pennsylvania Consolidated Statutes, in sexual offenses relating to sentencing enhancement, further providing for the offense of indecent exposure."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2025/hb2112"
+
+[[actions]]
+action = "Referred to"
+body = "JUDICIARY"
+chamber = "house"
+date = "2026-01-05"
+full_action = "Referred to JUDICIARY, Jan. 5, 2026"
+pn = "2731"
+seq = 1
+
+[[printers_numbers]]
+pdf_url = "https://www.palegis.us/legislation/bills/text/PDF/2025/0/HB2112/PN2731"
+pn = "2731"
+seq = 1
+
+[[sponsors]]
+member_id = "d_orsie"
+palegis_name = "D'ORSIE"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "kauffman"
+palegis_name = "KAUFFMAN"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "gillen"
+palegis_name = "GILLEN"
+role = "co"
+seq = 2

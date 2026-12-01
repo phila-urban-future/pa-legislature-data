@@ -1,0 +1,139 @@
+bill_id = "sb311"
+chamber = "senate"
+cosponsorship_memo_title = "Energy Choice"
+cosponsorship_memo_url = "https://www.palegis.us/senate/co-sponsorship/memo?memoID=45132&document=SB311"
+outcome = "pending"
+palegis_id = "20250SB0311"
+prime_sponsor = "yaw"
+session_year = "2025"
+status = "Referred to ENERGY"
+title = "An Act amending Title 53 (Municipalities Generally) of the Pennsylvania Consolidated Statutes, in preemptions, providing for restrictions on utility services prohibited."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2025/sb311"
+
+[[actions]]
+action = "Referred to"
+body = "LOCAL GOVERNMENT"
+chamber = "senate"
+date = "2025-03-19"
+full_action = "Referred to LOCAL GOVERNMENT, March 19, 2025"
+pn = "0436"
+seq = 1
+
+[[actions]]
+action = "Reported as committed"
+body = "LOCAL GOVERNMENT"
+chamber = "senate"
+date = "2025-05-13"
+full_action = "Reported as committed, May 13, 2025"
+pn = "0436"
+seq = 2
+
+[[actions]]
+action = "First consideration"
+chamber = "senate"
+date = "2025-05-13"
+full_action = "First consideration, May 13, 2025"
+pn = "0436"
+seq = 3
+
+[[actions]]
+action = "Second consideration"
+chamber = "senate"
+date = "2025-06-04"
+full_action = "Second consideration, June 4, 2025"
+pn = "0436"
+seq = 4
+
+[[actions]]
+action = "Third consideration and final passage"
+chamber = "senate"
+date = "2025-06-11"
+full_action = "Third consideration and final passage, June 11, 2025 (34-15)"
+pn = "0436"
+seq = 5
+tally = "34-15"
+
+[[actions]]
+action = "(Remarks see Senate Journal Page"
+chamber = "senate"
+date = "2025-09-15"
+full_action = "(Remarks see Senate Journal Page 553), June 11, 2025"
+pn = "0436"
+seq = 6
+
+[[actions]]
+action = "In the House"
+chamber = "house"
+date = "2025-06-11"
+full_action = "In the House"
+pn = "0436"
+seq = 7
+
+[[actions]]
+action = "Referred to"
+body = "ENERGY"
+chamber = "house"
+date = "2025-06-11"
+full_action = "Referred to ENERGY, June 11, 2025"
+pn = "0436"
+seq = 8
+
+[[printers_numbers]]
+pdf_url = "https://www.palegis.us/legislation/bills/text/PDF/2025/0/SB0311/PN0436"
+pn = "0436"
+seq = 1
+
+[[sponsors]]
+member_id = "yaw"
+palegis_name = "YAW"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "brown_rosemary"
+palegis_name = "BROWN"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "hutchinson"
+palegis_name = "HUTCHINSON"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "martin"
+palegis_name = "MARTIN"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "pennycuick"
+palegis_name = "PENNYCUICK"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "laughlin"
+palegis_name = "LAUGHLIN"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "dush"
+palegis_name = "DUSH"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "stefano"
+palegis_name = "STEFANO"
+role = "co"
+seq = 7
+
+[[sponsors]]
+member_id = "rothman"
+palegis_name = "ROTHMAN"
+role = "co"
+seq = 8

@@ -1,0 +1,44 @@
+bill_id = "hb1973"
+chamber = "house"
+cosponsorship_memo_title = "Paternity Determination"
+cosponsorship_memo_url = "https://www.palegis.us/house/co-sponsorship/memo?memoID=44988&document=HB1973"
+outcome = "pending"
+palegis_id = "20250HB1973"
+prime_sponsor = "rigby"
+session_year = "2025"
+status = "Referred to CHILDREN AND YOUTH"
+title = "An Act amending Title 23 (Domestic Relations) of the Pennsylvania Consolidated Statutes, in support matters generally, further providing for paternity; and, in general provisions relating to children and minors, further providing for blood tests to determine paternity."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2025/hb1973"
+
+[[actions]]
+action = "Referred to"
+body = "CHILDREN AND YOUTH"
+chamber = "house"
+date = "2025-10-21"
+full_action = "Referred to CHILDREN AND YOUTH, Oct. 21, 2025"
+pn = "2491"
+seq = 1
+
+[[printers_numbers]]
+pdf_url = "https://www.palegis.us/legislation/bills/text/PDF/2025/0/HB1973/PN2491"
+pn = "2491"
+seq = 1
+
+[[sponsors]]
+member_id = "rigby"
+palegis_name = "RIGBY"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "kauffman"
+palegis_name = "KAUFFMAN"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "rader"
+palegis_name = "RADER"
+role = "co"
+seq = 2

@@ -1,0 +1,38 @@
+bill_id = "hr331"
+chamber = "house"
+cosponsorship_memo_title = "AI Use"
+cosponsorship_memo_url = "https://www.palegis.us/house/co-sponsorship/memo?memoID=47168&document=HR331"
+outcome = "pending"
+palegis_id = "20250HR0331"
+prime_sponsor = "krupa"
+session_year = "2025"
+status = "Referred to JUDICIARY"
+title = "A Resolution recognizing the exclusive constitutional authority of the Pennsylvania Supreme Court to regulate the practice of law in this Commonwealth and urging the Court to adopt safeguards governing the use of artificial intelligence by attorneys and judges."
+type = "House Resolution"
+url = "https://www.palegis.us/legislation/bills/2025/hr331"
+
+[[actions]]
+action = "Referred to"
+body = "JUDICIARY"
+chamber = "house"
+date = "2025-09-29"
+full_action = "Referred to JUDICIARY, Sept. 29, 2025"
+pn = "2361"
+seq = 1
+
+[[printers_numbers]]
+pdf_url = "https://www.palegis.us/legislation/bills/text/PDF/2025/0/HR0331/PN2361"
+pn = "2361"
+seq = 1
+
+[[sponsors]]
+member_id = "krupa"
+palegis_name = "KRUPA"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "banta"
+palegis_name = "BANTA"
+role = "co"
+seq = 1

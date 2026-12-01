@@ -1,0 +1,44 @@
+bill_id = "hb278"
+chamber = "house"
+cosponsorship_memo_title = "House Govt Oversight Committee Recommendations for Lobbying Disclosure Law Update"
+cosponsorship_memo_url = "https://www.palegis.us/house/co-sponsorship/memo?memoID=44299&document=HB278"
+outcome = "pending"
+palegis_id = "20250HB0278"
+prime_sponsor = "grove"
+session_year = "2025"
+status = "Referred to STATE GOVERNMENT"
+title = "An Act amending Title 65 (Public Officers) of the Pennsylvania Consolidated Statutes, in lobbying disclosure, further providing for registration, for reporting, for exemption from registration and reporting and for administration; and making an editorial change."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2025/hb278"
+
+[[actions]]
+action = "Referred to"
+body = "STATE GOVERNMENT"
+chamber = "house"
+date = "2025-01-22"
+full_action = "Referred to STATE GOVERNMENT, Jan. 22, 2025"
+pn = "0170"
+seq = 1
+
+[[printers_numbers]]
+pdf_url = "https://www.palegis.us/legislation/bills/text/PDF/2025/0/HB0278/PN0170"
+pn = "0170"
+seq = 1
+
+[[sponsors]]
+member_id = "grove"
+palegis_name = "GROVE"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "cutler"
+palegis_name = "CUTLER"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "gillen"
+palegis_name = "GILLEN"
+role = "co"
+seq = 2

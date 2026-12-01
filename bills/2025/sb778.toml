@@ -1,0 +1,50 @@
+bill_id = "sb778"
+chamber = "senate"
+cosponsorship_memo_title = "Reviving the CRIZ Program in PA"
+cosponsorship_memo_url = "https://www.palegis.us/senate/co-sponsorship/memo?memoID=44794&document=SB778"
+outcome = "pending"
+palegis_id = "20250SB0778"
+prime_sponsor = "flynn"
+session_year = "2025"
+status = "Referred to COMMUNITY, ECONOMIC AND RECREATIONAL DEVELOPMENT"
+title = "An Act amending the act of March 4, 1971 (P.L.6, No.2), known as the Tax Reform Code of 1971, in city revitalization and improvement zones, further providing for approval."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2025/sb778"
+
+[[actions]]
+action = "Referred to"
+body = "COMMUNITY, ECONOMIC AND RECREATIONAL DEVELOPMENT"
+chamber = "senate"
+date = "2025-05-22"
+full_action = "Referred to COMMUNITY, ECONOMIC AND RECREATIONAL DEVELOPMENT, May 22, 2025"
+pn = "0833"
+seq = 1
+
+[[printers_numbers]]
+pdf_url = "https://www.palegis.us/legislation/bills/text/PDF/2025/0/SB0778/PN0833"
+pn = "0833"
+seq = 1
+
+[[sponsors]]
+member_id = "flynn"
+palegis_name = "FLYNN"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "argall"
+palegis_name = "ARGALL"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "santarsiero"
+palegis_name = "SANTARSIERO"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "kane"
+palegis_name = "KANE"
+role = "co"
+seq = 3

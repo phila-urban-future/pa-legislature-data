@@ -1,0 +1,80 @@
+bill_id = "hb902"
+chamber = "house"
+cosponsorship_memo_title = "English Language -Official Language of the Commonwealth"
+cosponsorship_memo_url = "https://www.palegis.us/house/co-sponsorship/memo?memoID=45380&document=HB902"
+outcome = "pending"
+palegis_id = "20250HB0902"
+prime_sponsor = "davanzo"
+session_year = "2025"
+status = "Referred to STATE GOVERNMENT"
+title = "An Act providing for the English language as the official language of the Commonwealth; and imposing a certain restriction on use of appropriated funds."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2025/hb902"
+
+[[actions]]
+action = "Referred to"
+body = "STATE GOVERNMENT"
+chamber = "house"
+date = "2025-03-13"
+full_action = "Referred to STATE GOVERNMENT, March 13, 2025"
+pn = "0943"
+seq = 1
+
+[[printers_numbers]]
+pdf_url = "https://www.palegis.us/legislation/bills/text/PDF/2025/0/HB0902/PN0943"
+pn = "0943"
+seq = 1
+
+[[sponsors]]
+member_id = "davanzo"
+palegis_name = "DAVANZO"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "hamm"
+palegis_name = "HAMM"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "kauffman"
+palegis_name = "KAUFFMAN"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "kuzma"
+palegis_name = "KUZMA"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "mackenzie"
+palegis_name = "M. MACKENZIE"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "roae"
+palegis_name = "ROAE"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "twardzik"
+palegis_name = "TWARDZIK"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "warner"
+palegis_name = "WARNER"
+role = "co"
+seq = 7
+
+[[sponsors]]
+member_id = "zimmerman"
+palegis_name = "ZIMMERMAN"
+role = "co"
+seq = 8

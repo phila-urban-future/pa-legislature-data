@@ -1,0 +1,45 @@
+bill_id = "sr12"
+chamber = "senate"
+outcome = "passed"
+palegis_id = "20250SR0012"
+prime_sponsor = "costa"
+session_year = "2025"
+status = "Transmitted as directed"
+title = "A Resolution honoring the life and achievements of former President Jimmy Carter, the 39th President of the United States."
+type = "Senate Resolution"
+url = "https://www.palegis.us/legislation/bills/2025/sr12"
+
+[[actions]]
+action = "Introduced and adopted"
+chamber = "senate"
+date = "2025-01-27"
+full_action = "Introduced and adopted, Jan. 27, 2025"
+pn = "0127"
+seq = 1
+
+[[actions]]
+action = "(Remarks see Senate Journal Page"
+chamber = "senate"
+date = "2025-04-03"
+full_action = "(Remarks see Senate Journal Page 63), Jan. 27, 2025"
+pn = "0127"
+seq = 2
+
+[[actions]]
+action = "Transmitted as directed"
+chamber = "senate"
+date = "2025-01-29"
+full_action = "Transmitted as directed, Jan. 29, 2025"
+pn = "0127"
+seq = 3
+
+[[printers_numbers]]
+pdf_url = "https://www.palegis.us/legislation/bills/text/PDF/2025/0/SR0012/PN0127"
+pn = "0127"
+seq = 1
+
+[[sponsors]]
+member_id = "costa"
+palegis_name = "COSTA"
+role = "prime"
+seq = 0

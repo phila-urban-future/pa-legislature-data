@@ -1,0 +1,50 @@
+bill_id = "hb1958"
+chamber = "house"
+cosponsorship_memo_title = "Making the Fair Share Act fair again"
+cosponsorship_memo_url = "https://www.palegis.us/house/co-sponsorship/memo?memoID=46986&document=HB1958"
+outcome = "pending"
+palegis_id = "20250HB1958"
+prime_sponsor = "kauffman"
+session_year = "2025"
+status = "Referred to JUDICIARY"
+title = "An Act amending Title 42 (Judiciary and Judicial Procedure) of the Pennsylvania Consolidated Statutes, in general provisions relating to civil actions and proceedings, further providing for comparative negligence."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2025/hb1958"
+
+[[actions]]
+action = "Referred to"
+body = "JUDICIARY"
+chamber = "house"
+date = "2025-10-17"
+full_action = "Referred to JUDICIARY, Oct. 17, 2025"
+pn = "2474"
+seq = 1
+
+[[printers_numbers]]
+pdf_url = "https://www.palegis.us/legislation/bills/text/PDF/2025/0/HB1958/PN2474"
+pn = "2474"
+seq = 1
+
+[[sponsors]]
+member_id = "kauffman"
+palegis_name = "KAUFFMAN"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "olsommer"
+palegis_name = "OLSOMMER"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "zimmerman"
+palegis_name = "ZIMMERMAN"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "mentzer"
+palegis_name = "MENTZER"
+role = "co"
+seq = 3

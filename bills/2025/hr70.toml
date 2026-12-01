@@ -1,0 +1,103 @@
+bill_id = "hr70"
+chamber = "house"
+cosponsorship_memo_title = """Designating June 23, 2025 as "Widows' and Widowers' Day" in PA"""
+cosponsorship_memo_url = "https://www.palegis.us/house/co-sponsorship/memo?memoID=44630&document=HR70"
+outcome = "pending"
+palegis_id = "20250HR0070"
+prime_sponsor = "jones_tom"
+session_year = "2025"
+status = "Laid on the table (Pursuant to House Rule 71)"
+title = """A Resolution designating June 23, 2025, as "Widows' and Widowers' Day" in Pennsylvania."""
+type = "House Resolution"
+url = "https://www.palegis.us/legislation/bills/2025/hr70"
+
+[[actions]]
+action = "Referred to"
+body = "HEALTH"
+chamber = "house"
+date = "2025-02-11"
+full_action = "Referred to HEALTH, Feb. 11, 2025"
+pn = "0560"
+seq = 1
+
+[[actions]]
+action = "Reported as committed"
+body = "HEALTH"
+chamber = "house"
+date = "2025-04-09"
+full_action = "Reported as committed, April 9, 2025"
+pn = "0560"
+seq = 2
+
+[[actions]]
+action = "Laid on the table (Pursuant to House Rule 71)"
+chamber = "house"
+date = "2025-06-04"
+full_action = "Laid on the table (Pursuant to House Rule 71), June 4, 2025"
+pn = "0560"
+seq = 3
+
+[[printers_numbers]]
+pdf_url = "https://www.palegis.us/legislation/bills/text/PDF/2025/0/HR0070/PN0560"
+pn = "0560"
+seq = 1
+
+[[sponsors]]
+member_id = "jones_tom"
+palegis_name = "T. JONES"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "marcell"
+palegis_name = "MARCELL"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "cerrato"
+palegis_name = "CERRATO"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "kazeem"
+palegis_name = "KAZEEM"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "rowe"
+palegis_name = "ROWE"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "zimmerman"
+palegis_name = "ZIMMERMAN"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "green"
+palegis_name = "GREEN"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "daley"
+palegis_name = "DALEY"
+role = "co"
+seq = 7
+
+[[sponsors]]
+member_id = "curry"
+palegis_name = "CURRY"
+role = "co"
+seq = 8
+
+[[sponsors]]
+member_id = "khan"
+palegis_name = "KHAN"
+role = "co"
+seq = 9

@@ -1,0 +1,38 @@
+bill_id = "hb2670"
+chamber = "house"
+cosponsorship_memo_title = "Coordinated School Closure Boards"
+cosponsorship_memo_url = "https://www.palegis.us/house/co-sponsorship/memo?memoID=48755&document=HB2670"
+outcome = "pending"
+palegis_id = "20250HB2670"
+prime_sponsor = "delozier"
+session_year = "2025"
+status = "Referred to EDUCATION"
+title = "An Act amending the act of March 10, 1949 (P.L.30, No.14), known as the Public School Code of 1949, in terms and courses of study, providing for coordinated school closure board for inclement weather."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2025/hb2670"
+
+[[actions]]
+action = "Referred to"
+body = "EDUCATION"
+chamber = "house"
+date = "2026-06-24"
+full_action = "Referred to EDUCATION, June 24, 2026"
+pn = "3705"
+seq = 1
+
+[[printers_numbers]]
+pdf_url = "https://www.palegis.us/legislation/bills/text/PDF/2025/0/HB2670/PN3705"
+pn = "3705"
+seq = 1
+
+[[sponsors]]
+member_id = "delozier"
+palegis_name = "DELOZIER"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "pugh"
+palegis_name = "PUGH"
+role = "co"
+seq = 1

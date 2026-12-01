@@ -1,0 +1,44 @@
+bill_id = "hb2784"
+chamber = "house"
+cosponsorship_memo_title = "Violation of Bail Requirements"
+cosponsorship_memo_url = "https://www.palegis.us/house/co-sponsorship/memo?memoID=49248&document=HB2784"
+outcome = "pending"
+palegis_id = "20250HB2784"
+prime_sponsor = "delozier"
+session_year = "2025"
+status = "Referred to JUDICIARY"
+title = "An Act amending Title 42 (Judiciary and Judicial Procedure) of the Pennsylvania Consolidated Statutes, in commencement of proceedings, further providing for arrest without warrant."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2025/hb2784"
+
+[[actions]]
+action = "Referred to"
+body = "JUDICIARY"
+chamber = "house"
+date = "2026-09-22"
+full_action = "Referred to JUDICIARY, Sept. 22, 2026"
+pn = "3897"
+seq = 1
+
+[[printers_numbers]]
+pdf_url = "https://www.palegis.us/legislation/bills/text/PDF/2025/0/HB2784/PN3897"
+pn = "3897"
+seq = 1
+
+[[sponsors]]
+member_id = "delozier"
+palegis_name = "DELOZIER"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "verobish"
+palegis_name = "VEROBISH"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "kuzma"
+palegis_name = "KUZMA"
+role = "co"
+seq = 2

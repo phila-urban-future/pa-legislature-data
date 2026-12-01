@@ -1,0 +1,62 @@
+bill_id = "hb361"
+chamber = "house"
+cosponsorship_memo_title = "Collaborative Care Model Legislation"
+cosponsorship_memo_url = "https://www.palegis.us/house/co-sponsorship/memo?memoID=44362&document=HB361"
+outcome = "pending"
+palegis_id = "20250HB0361"
+prime_sponsor = "struzzi"
+session_year = "2025"
+status = "Referred to HUMAN SERVICES"
+title = "An Act amending the act of April 9, 1929 (P.L.343, No.176), known as The Fiscal Code, providing for Collaborative Care Model and Primary Care Behavioral Health Model Implementation Program."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2025/hb361"
+
+[[actions]]
+action = "Referred to"
+body = "HUMAN SERVICES"
+chamber = "house"
+date = "2025-01-27"
+full_action = "Referred to HUMAN SERVICES, Jan. 27, 2025"
+pn = "0315"
+seq = 1
+
+[[printers_numbers]]
+pdf_url = "https://www.palegis.us/legislation/bills/text/PDF/2025/0/HB0361/PN0315"
+pn = "0315"
+seq = 1
+
+[[sponsors]]
+member_id = "struzzi"
+palegis_name = "STRUZZI"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "guenst"
+palegis_name = "GUENST"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "marcell"
+palegis_name = "MARCELL"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "venkat"
+palegis_name = "VENKAT"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "daley"
+palegis_name = "DALEY"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "hogan"
+palegis_name = "HOGAN"
+role = "co"
+seq = 5

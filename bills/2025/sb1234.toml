@@ -1,0 +1,44 @@
+bill_id = "sb1234"
+chamber = "senate"
+cosponsorship_memo_title = "Codifying Scoliosis Screenings for School Children"
+cosponsorship_memo_url = "https://www.palegis.us/senate/co-sponsorship/memo?memoID=46872&document=SB1234"
+outcome = "pending"
+palegis_id = "20250SB1234"
+prime_sponsor = "brooks"
+session_year = "2025"
+status = "Referred to EDUCATION"
+title = "An Act amending the act of March 10, 1949 (P.L.30, No.14), known as the Public School Code of 1949, in school health services, providing for scoliosis screening and examination; and abrogating a regulation."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2025/sb1234"
+
+[[actions]]
+action = "Referred to"
+body = "EDUCATION"
+chamber = "senate"
+date = "2026-03-20"
+full_action = "Referred to EDUCATION, March 20, 2026"
+pn = "1526"
+seq = 1
+
+[[printers_numbers]]
+pdf_url = "https://www.palegis.us/legislation/bills/text/PDF/2025/0/SB1234/PN1526"
+pn = "1526"
+seq = 1
+
+[[sponsors]]
+member_id = "brooks"
+palegis_name = "BROOKS"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "flynn"
+palegis_name = "FLYNN"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "miller_nick"
+palegis_name = "MILLER"
+role = "co"
+seq = 2

@@ -1,0 +1,44 @@
+bill_id = "hb2016"
+chamber = "house"
+cosponsorship_memo_title = "Allowing Home Improvement Contractors to Seek Attorney Fees"
+cosponsorship_memo_url = "https://www.palegis.us/house/co-sponsorship/memo?memoID=47620&document=HB2016"
+outcome = "pending"
+palegis_id = "20250HB2016"
+prime_sponsor = "madsen"
+session_year = "2025"
+status = "Referred to HOUSING AND COMMUNITY DEVELOPMENT"
+title = "An Act amending the act of October 17, 2008 (P.L.1645, No.132), known as the Home Improvement Consumer Protection Act, further providing for home improvement contracts."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2025/hb2016"
+
+[[actions]]
+action = "Referred to"
+body = "HOUSING AND COMMUNITY DEVELOPMENT"
+chamber = "house"
+date = "2025-11-06"
+full_action = "Referred to HOUSING AND COMMUNITY DEVELOPMENT, Nov. 6, 2025"
+pn = "2570"
+seq = 1
+
+[[printers_numbers]]
+pdf_url = "https://www.palegis.us/legislation/bills/text/PDF/2025/0/HB2016/PN2570"
+pn = "2570"
+seq = 1
+
+[[sponsors]]
+member_id = "madsen"
+palegis_name = "MADSEN"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "hill_evans"
+palegis_name = "HILL-EVANS"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "brennan"
+palegis_name = "BRENNAN"
+role = "co"
+seq = 2

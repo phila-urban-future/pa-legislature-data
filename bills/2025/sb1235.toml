@@ -1,0 +1,189 @@
+bill_id = "sb1235"
+chamber = "senate"
+cosponsorship_memo_title = "Parole Board Member Succession"
+cosponsorship_memo_url = "https://www.palegis.us/senate/co-sponsorship/memo?memoID=48205&document=SB1235"
+outcome = "pending"
+palegis_id = "20250SB1235"
+prime_sponsor = "baker"
+session_year = "2025"
+status = "Re-referred to APPROPRIATIONS"
+title = "An Act amending Title 61 (Prisons and Parole) of the Pennsylvania Consolidated Statutes, in Pennsylvania Board of Probation and Parole, further providing for Pennsylvania Parole Board and for incompatible offices and removal."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2025/sb1235"
+
+[[actions]]
+action = "Referred to"
+body = "JUDICIARY"
+chamber = "senate"
+date = "2026-03-18"
+full_action = "Referred to JUDICIARY, March 18, 2026"
+pn = "1513"
+seq = 1
+
+[[actions]]
+action = "Reported as committed"
+body = "JUDICIARY"
+chamber = "senate"
+date = "2026-04-21"
+full_action = "Reported as committed, April 21, 2026"
+pn = "1513"
+seq = 2
+
+[[actions]]
+action = "First consideration"
+chamber = "senate"
+date = "2026-04-21"
+full_action = "First consideration, April 21, 2026"
+pn = "1513"
+seq = 3
+
+[[actions]]
+action = "Second consideration"
+chamber = "senate"
+date = "2026-06-01"
+full_action = "Second consideration, June 1, 2026"
+pn = "1513"
+seq = 4
+
+[[actions]]
+action = "Third consideration and final passage"
+chamber = "senate"
+date = "2026-06-02"
+full_action = "Third consideration and final passage, June 2, 2026 (50-0)"
+pn = "1513"
+seq = 5
+tally = "50-0"
+
+[[actions]]
+action = "(Remarks see Senate Journal Page"
+chamber = "senate"
+date = "2026-09-16"
+full_action = "(Remarks see Senate Journal Page 324-325), June 2, 2026"
+pn = "1513"
+seq = 6
+
+[[actions]]
+action = "In the House"
+chamber = "house"
+date = "2026-06-03"
+full_action = "In the House"
+pn = "1513"
+seq = 7
+
+[[actions]]
+action = "Referred to"
+body = "JUDICIARY"
+chamber = "house"
+date = "2026-06-03"
+full_action = "Referred to JUDICIARY, June 3, 2026"
+pn = "1513"
+seq = 8
+
+[[actions]]
+action = "Reported as amended"
+body = "JUDICIARY"
+chamber = "house"
+date = "2026-06-26"
+full_action = "Reported as amended, June 26, 2026"
+pn = "1860"
+seq = 9
+
+[[actions]]
+action = "First consideration"
+chamber = "house"
+date = "2026-06-26"
+full_action = "First consideration, June 26, 2026"
+pn = "1860"
+seq = 10
+
+[[actions]]
+action = "Laid on the table"
+chamber = "house"
+date = "2026-06-26"
+full_action = "Laid on the table, June 26, 2026"
+pn = "1860"
+seq = 11
+
+[[actions]]
+action = "Removed from table"
+chamber = "house"
+date = "2026-06-29"
+full_action = "Removed from table, June 29, 2026"
+pn = "1860"
+seq = 12
+
+[[actions]]
+action = "Second consideration"
+chamber = "house"
+date = "2026-06-30"
+full_action = "Second consideration, June 30, 2026"
+pn = "1860"
+seq = 13
+
+[[actions]]
+action = "Re-referred to"
+body = "APPROPRIATIONS"
+chamber = "house"
+date = "2026-06-30"
+full_action = "Re-referred to APPROPRIATIONS, June 30, 2026"
+pn = "1860"
+seq = 14
+
+[[amendments]]
+amends_pn = "1513"
+chamber = "house"
+date = "2026-06-25"
+number = "A03958"
+url = "https://www.palegis.us/legislation/amendments/text/2025/0/A03958"
+
+[[printers_numbers]]
+pdf_url = "https://www.palegis.us/legislation/bills/text/PDF/2025/0/SB1235/PN1860"
+pn = "1860"
+seq = 1
+
+[[printers_numbers]]
+pdf_url = "https://www.palegis.us/legislation/bills/text/PDF/2025/0/SB1235/PN1513"
+pn = "1513"
+seq = 2
+
+[[sponsors]]
+member_id = "baker"
+palegis_name = "BAKER"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "vogel"
+palegis_name = "VOGEL"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "street"
+palegis_name = "STREET"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "ward_judy"
+palegis_name = "J. WARD"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "pennycuick"
+palegis_name = "PENNYCUICK"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "dush"
+palegis_name = "DUSH"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "kane"
+palegis_name = "KANE"
+role = "co"
+seq = 6

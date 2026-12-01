@@ -1,0 +1,66 @@
+bill_id = "hr600"
+chamber = "house"
+outcome = "passed"
+palegis_id = "20250HR0600"
+prime_sponsor = "bradford"
+session_year = "2025"
+status = "Adopted, July 23, 2026 (201-0)"
+title = "A Resolution authorizing the House of Representatives of the Commonwealth of Pennsylvania to hold session on September 9, 2026, at 5:45 p.m., at Congress Hall in Philadelphia, in celebration of the momentous and historic occasion of the 250th anniversary of the Constitution of Pennsylvania and the United States Semiquincentennial."
+type = "House Resolution"
+url = "https://www.palegis.us/legislation/bills/2025/hr600"
+
+[[actions]]
+action = "Undefined Action"
+chamber = "house"
+date = "2026-11-10"
+full_action = "Originated in House Committee on Rules, July 23, 2026"
+pn = "3792"
+seq = 1
+
+[[actions]]
+action = "Reported as committed"
+chamber = "house"
+date = "2026-07-23"
+full_action = "Reported as committed, July 23, 2026"
+pn = "3792"
+seq = 2
+
+[[actions]]
+action = "Undefined Action"
+chamber = "house"
+date = "2026-07-23"
+full_action = "Referred to Session Calendar, July 23, 2026"
+pn = "3792"
+seq = 3
+
+[[actions]]
+action = "Adopted"
+chamber = "house"
+date = "2026-07-23"
+full_action = "Adopted, July 23, 2026 (201-0)"
+pn = "3792"
+seq = 4
+tally = "201-0"
+
+[[printers_numbers]]
+pdf_url = "https://www.palegis.us/legislation/bills/text/PDF/2025/0/HR0600/PN3792"
+pn = "3792"
+seq = 1
+
+[[sponsors]]
+member_id = "bradford"
+palegis_name = "BRADFORD"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "topper"
+palegis_name = "TOPPER"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "shaffer"
+palegis_name = "SHAFFER"
+role = "co"
+seq = 2

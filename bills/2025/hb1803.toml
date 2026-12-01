@@ -1,0 +1,80 @@
+bill_id = "hb1803"
+chamber = "house"
+cosponsorship_memo_title = "PANS and PANDAS"
+cosponsorship_memo_url = "https://www.palegis.us/house/co-sponsorship/memo?memoID=43552&document=HB1803"
+outcome = "pending"
+palegis_id = "20250HB1803"
+prime_sponsor = "cooper"
+session_year = "2025"
+status = "Referred to HEALTH"
+title = "An Act establishing the Advisory Council on PANDAS and PANS; and providing for the duties of the Advisory Council on PANDAS and PANS."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2025/hb1803"
+
+[[actions]]
+action = "Referred to"
+body = "HEALTH"
+chamber = "house"
+date = "2025-08-14"
+full_action = "Referred to HEALTH, Aug. 14, 2025"
+pn = "2217"
+seq = 1
+
+[[printers_numbers]]
+pdf_url = "https://www.palegis.us/legislation/bills/text/PDF/2025/0/HB1803/PN2217"
+pn = "2217"
+seq = 1
+
+[[sponsors]]
+member_id = "cooper"
+palegis_name = "COOPER"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "briggs"
+palegis_name = "BRIGGS"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "james"
+palegis_name = "JAMES"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "gaydos"
+palegis_name = "GAYDOS"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "steele"
+palegis_name = "STEELE"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "gillen"
+palegis_name = "GILLEN"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "labs"
+palegis_name = "LABS"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "staats"
+palegis_name = "STAATS"
+role = "co"
+seq = 7
+
+[[sponsors]]
+member_id = "brennan"
+palegis_name = "BRENNAN"
+role = "co"
+seq = 8

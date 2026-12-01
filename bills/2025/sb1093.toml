@@ -1,0 +1,50 @@
+bill_id = "sb1093"
+chamber = "senate"
+cosponsorship_memo_title = "Increasing the Minimum Wage"
+cosponsorship_memo_url = "https://www.palegis.us/senate/co-sponsorship/memo?memoID=47169&document=SB1093"
+outcome = "pending"
+palegis_id = "20250SB1093"
+prime_sponsor = "laughlin"
+session_year = "2025"
+status = "Referred to LABOR AND INDUSTRY"
+title = "An Act amending the act of January 17, 1968 (P.L.11, No.5), known as The Minimum Wage Act of 1968, further providing for minimum wages, for exemptions and for duty of employer."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2025/sb1093"
+
+[[actions]]
+action = "Referred to"
+body = "LABOR AND INDUSTRY"
+chamber = "senate"
+date = "2025-11-17"
+full_action = "Referred to LABOR AND INDUSTRY, Nov. 17, 2025"
+pn = "1315"
+seq = 1
+
+[[printers_numbers]]
+pdf_url = "https://www.palegis.us/legislation/bills/text/PDF/2025/0/SB1093/PN1315"
+pn = "1315"
+seq = 1
+
+[[sponsors]]
+member_id = "laughlin"
+palegis_name = "LAUGHLIN"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "pennycuick"
+palegis_name = "PENNYCUICK"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "vogel"
+palegis_name = "VOGEL"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "picozzi"
+palegis_name = "PICOZZI"
+role = "co"
+seq = 3

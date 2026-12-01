@@ -1,0 +1,38 @@
+bill_id = "sb34"
+chamber = "senate"
+cosponsorship_memo_title = "2100 W. Girard Avenue Land Transfer"
+cosponsorship_memo_url = "https://www.palegis.us/senate/co-sponsorship/memo?memoID=43336&document=SB34"
+outcome = "pending"
+palegis_id = "20250SB0034"
+prime_sponsor = "street"
+session_year = "2025"
+status = "Referred to STATE GOVERNMENT"
+title = "An Act authorizing the Department of General Services, with the approval of the Governor, to grant and convey to the Philadelphia Housing Authority certain lands situate in the City of Philadelphia, Philadelphia County."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2025/sb34"
+
+[[actions]]
+action = "Referred to"
+body = "STATE GOVERNMENT"
+chamber = "senate"
+date = "2025-01-22"
+full_action = "Referred to STATE GOVERNMENT, Jan. 22, 2025"
+pn = "0013"
+seq = 1
+
+[[printers_numbers]]
+pdf_url = "https://www.palegis.us/legislation/bills/text/PDF/2025/0/SB0034/PN0013"
+pn = "0013"
+seq = 1
+
+[[sponsors]]
+member_id = "street"
+palegis_name = "STREET"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "costa"
+palegis_name = "COSTA"
+role = "co"
+seq = 1

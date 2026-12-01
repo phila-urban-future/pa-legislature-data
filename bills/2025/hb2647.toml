@@ -1,0 +1,38 @@
+bill_id = "hb2647"
+chamber = "house"
+cosponsorship_memo_title = "Stablecoin Licensing"
+cosponsorship_memo_url = "https://www.palegis.us/house/co-sponsorship/memo?memoID=48911&document=HB2647"
+outcome = "pending"
+palegis_id = "20250HB2647"
+prime_sponsor = "conklin"
+session_year = "2025"
+status = "Referred to COMMERCE"
+title = "An Act amending Title 7 (Banks and Banking) of the Pennsylvania Consolidated Statutes, providing for stablecoin licensing; imposing duties on the Department of Banking and Securities and the Banking and Securities Commission; and imposing penalties."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2025/hb2647"
+
+[[actions]]
+action = "Referred to"
+body = "COMMERCE"
+chamber = "house"
+date = "2026-06-17"
+full_action = "Referred to COMMERCE, June 17, 2026"
+pn = "3643"
+seq = 1
+
+[[printers_numbers]]
+pdf_url = "https://www.palegis.us/legislation/bills/text/PDF/2025/0/HB2647/PN3643"
+pn = "3643"
+seq = 1
+
+[[sponsors]]
+member_id = "conklin"
+palegis_name = "CONKLIN"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "sanchez"
+palegis_name = "SANCHEZ"
+role = "co"
+seq = 1

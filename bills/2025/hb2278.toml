@@ -1,0 +1,56 @@
+bill_id = "hb2278"
+chamber = "house"
+cosponsorship_memo_title = "Digital-only Coupon Ban"
+cosponsorship_memo_url = "https://www.palegis.us/house/co-sponsorship/memo?memoID=48182&document=HB2278"
+outcome = "pending"
+palegis_id = "20250HB2278"
+prime_sponsor = "benham"
+session_year = "2025"
+status = "Referred to COMMERCE"
+title = "An Act providing for the use of paper coupons and digital coupons in retail establishments that sell grocery items; and prohibiting the exclusive use of digital coupons."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2025/hb2278"
+
+[[actions]]
+action = "Referred to"
+body = "COMMERCE"
+chamber = "house"
+date = "2026-03-11"
+full_action = "Referred to COMMERCE, March 11, 2026"
+pn = "2980"
+seq = 1
+
+[[printers_numbers]]
+pdf_url = "https://www.palegis.us/legislation/bills/text/PDF/2025/0/HB2278/PN2980"
+pn = "2980"
+seq = 1
+
+[[sponsors]]
+member_id = "benham"
+palegis_name = "BENHAM"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "neilson"
+palegis_name = "NEILSON"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "kenyatta"
+palegis_name = "KENYATTA"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "freeman"
+palegis_name = "FREEMAN"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "sanchez"
+palegis_name = "SANCHEZ"
+role = "co"
+seq = 4

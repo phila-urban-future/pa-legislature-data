@@ -1,0 +1,38 @@
+bill_id = "sb688"
+chamber = "senate"
+cosponsorship_memo_title = "Reforming the County Appointment Process"
+cosponsorship_memo_url = "https://www.palegis.us/senate/co-sponsorship/memo?memoID=44168&document=SB688"
+outcome = "pending"
+palegis_id = "20250SB0688"
+prime_sponsor = "stefano"
+session_year = "2025"
+status = "Referred to LOCAL GOVERNMENT"
+title = "An Act amending Title 16 (Counties) of the Pennsylvania Consolidated Statutes, in county commissioners and chief clerks, providing for voting by county commissioner on certain appointments."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2025/sb688"
+
+[[actions]]
+action = "Referred to"
+body = "LOCAL GOVERNMENT"
+chamber = "senate"
+date = "2025-04-28"
+full_action = "Referred to LOCAL GOVERNMENT, April 28, 2025"
+pn = "0667"
+seq = 1
+
+[[printers_numbers]]
+pdf_url = "https://www.palegis.us/legislation/bills/text/PDF/2025/0/SB0688/PN0667"
+pn = "0667"
+seq = 1
+
+[[sponsors]]
+member_id = "stefano"
+palegis_name = "STEFANO"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "bartolotta"
+palegis_name = "BARTOLOTTA"
+role = "co"
+seq = 1

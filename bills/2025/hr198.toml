@@ -1,0 +1,110 @@
+bill_id = "hr198"
+chamber = "house"
+cosponsorship_memo_title = 'A Resolution Designating May 6, 2025, as "AKA Day at the Capitol" in Pennsylvania'
+cosponsorship_memo_url = "https://www.palegis.us/house/co-sponsorship/memo?memoID=46448&document=HR198"
+outcome = "passed"
+palegis_id = "20250HR0198"
+prime_sponsor = "hill_evans"
+session_year = "2025"
+status = "Adopted, May 6, 2025 (197-6)"
+title = 'A Resolution designating May 6, 2025, as "AKA Day at the Capitol" in Pennsylvania in recognition of the Alpha Kappa Alpha Sorority, Inc.'
+type = "House Resolution"
+url = "https://www.palegis.us/legislation/bills/2025/hr198"
+
+[[actions]]
+action = "Referred to"
+body = "APPROPRIATIONS"
+chamber = "house"
+date = "2025-04-17"
+full_action = "Referred to APPROPRIATIONS, April 17, 2025"
+pn = "1382"
+seq = 1
+
+[[actions]]
+action = "Reported as committed"
+body = "APPROPRIATIONS"
+chamber = "house"
+date = "2025-05-05"
+full_action = "Reported as committed, May 5, 2025"
+pn = "1382"
+seq = 2
+
+[[actions]]
+action = "Adopted"
+chamber = "house"
+date = "2025-05-06"
+full_action = "Adopted, May 6, 2025 (197-6)"
+pn = "1382"
+seq = 3
+tally = "197-6"
+
+[[printers_numbers]]
+pdf_url = "https://www.palegis.us/legislation/bills/text/PDF/2025/0/HR0198/PN1382"
+pn = "1382"
+seq = 1
+
+[[sponsors]]
+member_id = "hill_evans"
+palegis_name = "HILL-EVANS"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "nelson_napoleon"
+palegis_name = "N. NELSON"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "sanchez"
+palegis_name = "SANCHEZ"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "guenst"
+palegis_name = "GUENST"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "powell"
+palegis_name = "POWELL"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "neilson"
+palegis_name = "NEILSON"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "rabb"
+palegis_name = "RABB"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "giral"
+palegis_name = "GIRAL"
+role = "co"
+seq = 7
+
+[[sponsors]]
+member_id = "cepeda_freytiz"
+palegis_name = "CEPEDA-FREYTIZ"
+role = "co"
+seq = 8
+
+[[sponsors]]
+member_id = "williams_dan"
+palegis_name = "D. WILLIAMS"
+role = "co"
+seq = 9
+
+[[sponsors]]
+member_id = "fleming"
+palegis_name = "FLEMING"
+role = "co"
+seq = 10

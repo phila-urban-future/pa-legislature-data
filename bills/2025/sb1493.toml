@@ -1,0 +1,44 @@
+bill_id = "sb1493"
+chamber = "senate"
+cosponsorship_memo_title = "Restoring electricity during prolonged outages"
+cosponsorship_memo_url = "https://www.palegis.us/senate/co-sponsorship/memo?memoID=49219&document=SB1493"
+outcome = "pending"
+palegis_id = "20250SB1493"
+prime_sponsor = "baker"
+session_year = "2025"
+status = "Referred to CONSUMER PROTECTION AND PROFESSIONAL LICENSURE"
+title = "An Act amending Title 66 (Public Utilities) of the Pennsylvania Consolidated Statutes, in services and facilities, providing for electricity outage responses."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2025/sb1493"
+
+[[actions]]
+action = "Referred to"
+body = "CONSUMER PROTECTION AND PROFESSIONAL LICENSURE"
+chamber = "senate"
+date = "2026-10-13"
+full_action = "Referred to CONSUMER PROTECTION AND PROFESSIONAL LICENSURE, Oct. 13, 2026"
+pn = "2038"
+seq = 1
+
+[[printers_numbers]]
+pdf_url = "https://www.palegis.us/legislation/bills/text/PDF/2025/0/SB1493/PN2038"
+pn = "2038"
+seq = 1
+
+[[sponsors]]
+member_id = "baker"
+palegis_name = "BAKER"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "tartaglione"
+palegis_name = "TARTAGLIONE"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "pennycuick"
+palegis_name = "PENNYCUICK"
+role = "co"
+seq = 2

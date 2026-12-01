@@ -1,0 +1,44 @@
+bill_id = "hb1793"
+chamber = "house"
+cosponsorship_memo_title = "mRNA Vaccines in Domestic Animals"
+cosponsorship_memo_url = "https://www.palegis.us/house/co-sponsorship/memo?memoID=47070&document=HB1793"
+outcome = "pending"
+palegis_id = "20250HB1793"
+prime_sponsor = "banta"
+session_year = "2025"
+status = "Referred to CONSUMER PROTECTION, TECHNOLOGY AND UTILITIES"
+title = "An Act amending Title 3 (Agriculture) of the Pennsylvania Consolidated Statutes, in domestic animals, further providing for definitions and for use of biologicals, antibiotics, genetic material, chemicals, diagnostic agents and other substances."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2025/hb1793"
+
+[[actions]]
+action = "Referred to"
+body = "CONSUMER PROTECTION, TECHNOLOGY AND UTILITIES"
+chamber = "house"
+date = "2025-08-10"
+full_action = "Referred to CONSUMER PROTECTION, TECHNOLOGY AND UTILITIES, Aug. 10, 2025"
+pn = "2203"
+seq = 1
+
+[[printers_numbers]]
+pdf_url = "https://www.palegis.us/legislation/bills/text/PDF/2025/0/HB1793/PN2203"
+pn = "2203"
+seq = 1
+
+[[sponsors]]
+member_id = "banta"
+palegis_name = "BANTA"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "zimmerman"
+palegis_name = "ZIMMERMAN"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "gleim"
+palegis_name = "GLEIM"
+role = "co"
+seq = 2

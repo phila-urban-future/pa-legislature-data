@@ -1,0 +1,44 @@
+bill_id = "hb666"
+chamber = "house"
+cosponsorship_memo_title = "Learning Loss Mitigation"
+cosponsorship_memo_url = "https://www.palegis.us/house/co-sponsorship/memo?memoID=45338&document=HB666"
+outcome = "pending"
+palegis_id = "20250HB0666"
+prime_sponsor = "webster"
+session_year = "2025"
+status = "Referred to EDUCATION"
+title = "An Act amending the act of March 10, 1949 (P.L.30, No.14), known as the Public School Code of 1949, in terms and courses of study, providing for learning loss plans."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2025/hb666"
+
+[[actions]]
+action = "Referred to"
+body = "EDUCATION"
+chamber = "house"
+date = "2025-02-20"
+full_action = "Referred to EDUCATION, Feb. 20, 2025"
+pn = "0673"
+seq = 1
+
+[[printers_numbers]]
+pdf_url = "https://www.palegis.us/legislation/bills/text/PDF/2025/0/HB0666/PN0673"
+pn = "0673"
+seq = 1
+
+[[sponsors]]
+member_id = "webster"
+palegis_name = "WEBSTER"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "hill_evans"
+palegis_name = "HILL-EVANS"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "sanchez"
+palegis_name = "SANCHEZ"
+role = "co"
+seq = 2

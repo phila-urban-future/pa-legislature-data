@@ -1,0 +1,219 @@
+bill_id = "sb1298"
+chamber = "senate"
+outcome = "pending"
+palegis_id = "20250SB1298"
+prime_sponsor = "langerholc"
+session_year = "2025"
+status = "Referred to TRANSPORTATION"
+title = "An Act amending Title 75 (Vehicles) of the Pennsylvania Consolidated Statutes, in inspection of vehicles, further providing for prohibition on expenditures for emission inspection program."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2025/sb1298"
+
+[[actions]]
+action = "Referred to"
+body = "TRANSPORTATION"
+chamber = "senate"
+date = "2026-04-17"
+full_action = "Referred to TRANSPORTATION, April 17, 2026"
+pn = "1616"
+seq = 1
+
+[[actions]]
+action = "Reported as committed"
+body = "TRANSPORTATION"
+chamber = "senate"
+date = "2026-04-20"
+full_action = "Reported as committed, April 20, 2026"
+pn = "1616"
+seq = 2
+
+[[actions]]
+action = "First consideration"
+chamber = "senate"
+date = "2026-04-20"
+full_action = "First consideration, April 20, 2026"
+pn = "1616"
+seq = 3
+
+[[actions]]
+action = "Second consideration"
+chamber = "senate"
+date = "2026-04-21"
+full_action = "Second consideration, April 21, 2026"
+pn = "1616"
+seq = 4
+
+[[actions]]
+action = "Re-referred to"
+body = "APPROPRIATIONS"
+chamber = "senate"
+date = "2026-04-21"
+full_action = "Re-referred to APPROPRIATIONS, April 21, 2026"
+pn = "1616"
+seq = 5
+
+[[actions]]
+action = "Re-reported as committed"
+body = "APPROPRIATIONS"
+chamber = "senate"
+date = "2026-05-04"
+full_action = "Re-reported as committed, May 4, 2026"
+pn = "1616"
+seq = 6
+
+[[actions]]
+action = "Amended on third consideration"
+chamber = "senate"
+date = "2026-05-06"
+full_action = "Amended on third consideration, May 6, 2026 (27-23)"
+pn = "1695"
+seq = 7
+tally = "27-23"
+
+[[actions]]
+action = "Third consideration and final passage"
+chamber = "senate"
+date = "2026-05-06"
+full_action = "Third consideration and final passage, May 6, 2026 (29-21)"
+pn = "1695"
+seq = 8
+tally = "29-21"
+
+[[actions]]
+action = "(Remarks see Senate Journal Page"
+chamber = "senate"
+date = "2026-07-01"
+full_action = "(Remarks see Senate Journal Page 272), May 6, 2026"
+pn = "1695"
+seq = 9
+
+[[actions]]
+action = "In the House"
+chamber = "house"
+date = "2026-05-07"
+full_action = "In the House"
+pn = "1695"
+seq = 10
+
+[[actions]]
+action = "Referred to"
+body = "TRANSPORTATION"
+chamber = "house"
+date = "2026-05-07"
+full_action = "Referred to TRANSPORTATION, May 7, 2026"
+pn = "1695"
+seq = 11
+
+[[amendments]]
+amends_pn = "1616"
+chamber = "senate"
+date = "2026-05-06"
+number = "A02999"
+url = "https://www.palegis.us/legislation/amendments/text/2025/0/A02999"
+
+[[amendments]]
+amends_pn = "1616"
+chamber = "senate"
+date = "2026-05-06"
+number = "A03248"
+url = "https://www.palegis.us/legislation/amendments/text/2025/0/A03248"
+
+[[printers_numbers]]
+pdf_url = "https://www.palegis.us/legislation/bills/text/PDF/2025/0/SB1298/PN1695"
+pn = "1695"
+seq = 1
+
+[[printers_numbers]]
+pdf_url = "https://www.palegis.us/legislation/bills/text/PDF/2025/0/SB1298/PN1616"
+pn = "1616"
+seq = 2
+
+[[sponsors]]
+member_id = "langerholc"
+palegis_name = "LANGERHOLC"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "ward_kim"
+palegis_name = "K. WARD"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "ward_judy"
+palegis_name = "J. WARD"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "bartolotta"
+palegis_name = "BARTOLOTTA"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "brooks"
+palegis_name = "BROOKS"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "gebhard"
+palegis_name = "GEBHARD"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "baker"
+palegis_name = "BAKER"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "mastriano"
+palegis_name = "MASTRIANO"
+role = "co"
+seq = 7
+
+[[sponsors]]
+member_id = "stefano"
+palegis_name = "STEFANO"
+role = "co"
+seq = 8
+
+[[sponsors]]
+member_id = "vogel"
+palegis_name = "VOGEL"
+role = "co"
+seq = 9
+
+[[sponsors]]
+member_id = "pennycuick"
+palegis_name = "PENNYCUICK"
+role = "co"
+seq = 10
+
+[[sponsors]]
+member_id = "culver"
+palegis_name = "CULVER"
+role = "co"
+seq = 11
+
+[[sponsors]]
+member_id = "rothman"
+palegis_name = "ROTHMAN"
+role = "co"
+seq = 12
+
+[[sponsors]]
+member_id = "hutchinson"
+palegis_name = "HUTCHINSON"
+role = "co"
+seq = 13
+
+[[sponsors]]
+member_id = "martin"
+palegis_name = "MARTIN"
+role = "co"
+seq = 14

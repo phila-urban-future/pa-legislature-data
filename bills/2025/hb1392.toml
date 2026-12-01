@@ -1,0 +1,38 @@
+bill_id = "hb1392"
+chamber = "house"
+cosponsorship_memo_title = "School Savings Contracting"
+cosponsorship_memo_url = "https://www.palegis.us/house/co-sponsorship/memo?memoID=45548&document=HB1392"
+outcome = "pending"
+palegis_id = "20250HB1392"
+prime_sponsor = "gaydos"
+session_year = "2025"
+status = "Referred to EDUCATION"
+title = "An Act amending the act of March 10, 1949 (P.L.30, No.14), known as the Public School Code of 1949, in duties and powers of boards of school directors, repealing provisions relating to third-party services; and, in terms and courses of study, further providing for pandemic of 2020."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2025/hb1392"
+
+[[actions]]
+action = "Referred to"
+body = "EDUCATION"
+chamber = "house"
+date = "2025-05-05"
+full_action = "Referred to EDUCATION, May 5, 2025"
+pn = "1587"
+seq = 1
+
+[[printers_numbers]]
+pdf_url = "https://www.palegis.us/legislation/bills/text/PDF/2025/0/HB1392/PN1587"
+pn = "1587"
+seq = 1
+
+[[sponsors]]
+member_id = "gaydos"
+palegis_name = "GAYDOS"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "zimmerman"
+palegis_name = "ZIMMERMAN"
+role = "co"
+seq = 1

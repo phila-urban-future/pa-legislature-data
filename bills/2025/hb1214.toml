@@ -1,0 +1,74 @@
+bill_id = "hb1214"
+chamber = "house"
+cosponsorship_memo_title = "Tax Relief Through Abatements for Dwelling Construction and Improvement"
+cosponsorship_memo_url = "https://www.palegis.us/house/co-sponsorship/memo?memoID=46183&document=HB1214"
+outcome = "pending"
+palegis_id = "20250HB1214"
+prime_sponsor = "solomon"
+session_year = "2025"
+status = "Re-referred to LOCAL GOVERNMENT"
+title = "An Act amending the act of May 22, 1933 (P.L.853, No.155), known as The General County Assessment Law, in subjects of taxation and exemptions, further providing for temporary tax exemption for residential construction."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2025/hb1214"
+
+[[actions]]
+action = "Referred to"
+body = "FINANCE"
+chamber = "house"
+date = "2025-04-15"
+full_action = "Referred to FINANCE, April 15, 2025"
+pn = "1362"
+seq = 1
+
+[[actions]]
+action = "Reported with request to re-refer to"
+body = "LOCAL GOVERNMENT"
+chamber = "house"
+date = "2025-10-28"
+full_action = "Reported with request to re-refer to LOCAL GOVERNMENT, Oct. 28, 2025"
+pn = "1362"
+seq = 2
+
+[[actions]]
+action = "Re-referred to"
+body = "LOCAL GOVERNMENT"
+chamber = "house"
+date = "2025-10-28"
+full_action = "Re-referred to LOCAL GOVERNMENT, Oct. 28, 2025"
+pn = "1362"
+seq = 3
+
+[[printers_numbers]]
+pdf_url = "https://www.palegis.us/legislation/bills/text/PDF/2025/0/HB1214/PN1362"
+pn = "1362"
+seq = 1
+
+[[sponsors]]
+member_id = "solomon"
+palegis_name = "SOLOMON"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "hill_evans"
+palegis_name = "HILL-EVANS"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "sanchez"
+palegis_name = "SANCHEZ"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "siegel"
+palegis_name = "SIEGEL"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "gallagher"
+palegis_name = "GALLAGHER"
+role = "co"
+seq = 4

@@ -1,0 +1,62 @@
+bill_id = "hb42"
+chamber = "house"
+cosponsorship_memo_title = "Well Operation Response Team Act"
+cosponsorship_memo_url = "https://www.palegis.us/house/co-sponsorship/memo?memoID=43665&document=HB42"
+outcome = "pending"
+palegis_id = "20250HB0042"
+prime_sponsor = "conklin"
+session_year = "2025"
+status = "Referred to ENVIRONMENTAL AND NATURAL RESOURCE PROTECTION"
+title = "An Act providing for the establishment of response teams relating to certain well operations and for powers and duties of the Secretary of Labor and Industry."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2025/hb42"
+
+[[actions]]
+action = "Referred to"
+body = "ENVIRONMENTAL AND NATURAL RESOURCE PROTECTION"
+chamber = "house"
+date = "2025-01-10"
+full_action = "Referred to ENVIRONMENTAL AND NATURAL RESOURCE PROTECTION, Jan. 10, 2025"
+pn = "0021"
+seq = 1
+
+[[printers_numbers]]
+pdf_url = "https://www.palegis.us/legislation/bills/text/PDF/2025/0/HB0042/PN0021"
+pn = "0021"
+seq = 1
+
+[[sponsors]]
+member_id = "conklin"
+palegis_name = "CONKLIN"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "khan"
+palegis_name = "KHAN"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "pielli"
+palegis_name = "PIELLI"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "hill_evans"
+palegis_name = "HILL-EVANS"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "harkins"
+palegis_name = "HARKINS"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "green"
+palegis_name = "GREEN"
+role = "co"
+seq = 5

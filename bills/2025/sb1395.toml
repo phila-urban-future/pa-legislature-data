@@ -1,0 +1,38 @@
+bill_id = "sb1395"
+chamber = "senate"
+cosponsorship_memo_title = "Freedom in Wages Act"
+cosponsorship_memo_url = "https://www.palegis.us/senate/co-sponsorship/memo?memoID=48272&document=SB1395"
+outcome = "pending"
+palegis_id = "20250SB1395"
+prime_sponsor = "coleman"
+session_year = "2025"
+status = "Referred to LABOR AND INDUSTRY"
+title = "An Act amending the act of January 17, 1968 (P.L.11, No.5), known as The Minimum Wage Act of 1968, further providing for preemption."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2025/sb1395"
+
+[[actions]]
+action = "Referred to"
+body = "LABOR AND INDUSTRY"
+chamber = "senate"
+date = "2026-06-26"
+full_action = "Referred to LABOR AND INDUSTRY, June 26, 2026"
+pn = "1852"
+seq = 1
+
+[[printers_numbers]]
+pdf_url = "https://www.palegis.us/legislation/bills/text/PDF/2025/0/SB1395/PN1852"
+pn = "1852"
+seq = 1
+
+[[sponsors]]
+member_id = "coleman"
+palegis_name = "COLEMAN"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "haywood"
+palegis_name = "HAYWOOD"
+role = "co"
+seq = 1

@@ -1,0 +1,38 @@
+bill_id = "hr667"
+chamber = "house"
+outcome = "passed"
+palegis_id = "20250HR0667"
+prime_sponsor = "mako"
+session_year = "2025"
+status = "Adopted, Oct. 20, 2026 (203-0)"
+title = "A Resolution mourning the loss of the Honorable Nicholas J. Maiale, former Member from the 183rd District of the House of Representatives, Philadelphia County."
+type = "House Resolution"
+url = "https://www.palegis.us/legislation/bills/2025/hr667"
+
+[[actions]]
+action = "INTRODUCED AS NONCONTROVERSIAL RESOLUTION UNDER RULE 35"
+chamber = "house"
+date = "2026-10-19"
+full_action = "INTRODUCED AS NONCONTROVERSIAL RESOLUTION UNDER RULE 35, Oct. 19, 2026"
+pn = "4068"
+seq = 1
+
+[[actions]]
+action = "Adopted"
+chamber = "house"
+date = "2026-10-20"
+full_action = "Adopted, Oct. 20, 2026 (203-0)"
+pn = "4068"
+seq = 2
+tally = "203-0"
+
+[[printers_numbers]]
+pdf_url = "https://www.palegis.us/legislation/bills/text/PDF/2025/0/HR0667/PN4068"
+pn = "4068"
+seq = 1
+
+[[sponsors]]
+member_id = "mako"
+palegis_name = "MAKO"
+role = "prime"
+seq = 0

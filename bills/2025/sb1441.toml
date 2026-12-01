@@ -1,0 +1,44 @@
+bill_id = "sb1441"
+chamber = "senate"
+cosponsorship_memo_title = "Reducing Financial Barriers to Youth Activity Participation"
+cosponsorship_memo_url = "https://www.palegis.us/senate/co-sponsorship/memo?memoID=48843&document=SB1441"
+outcome = "pending"
+palegis_id = "20250SB1441"
+prime_sponsor = "farry"
+session_year = "2025"
+status = "Referred to FINANCE"
+title = "An Act amending the act of March 4, 1971 (P.L.6, No.2), known as the Tax Reform Code of 1971, providing for youth activity participation tax credit."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2025/sb1441"
+
+[[actions]]
+action = "Referred to"
+body = "FINANCE"
+chamber = "senate"
+date = "2026-08-19"
+full_action = "Referred to FINANCE, Aug. 19, 2026"
+pn = "1910"
+seq = 1
+
+[[printers_numbers]]
+pdf_url = "https://www.palegis.us/legislation/bills/text/PDF/2025/0/SB1441/PN1910"
+pn = "1910"
+seq = 1
+
+[[sponsors]]
+member_id = "farry"
+palegis_name = "FARRY"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "picozzi"
+palegis_name = "PICOZZI"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "pennycuick"
+palegis_name = "PENNYCUICK"
+role = "co"
+seq = 2

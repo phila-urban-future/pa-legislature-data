@@ -1,0 +1,56 @@
+bill_id = "hb616"
+chamber = "house"
+cosponsorship_memo_title = "Oversize Load Operation 24 Hours a Day"
+cosponsorship_memo_url = "https://www.palegis.us/house/co-sponsorship/memo?memoID=45228&document=HB616"
+outcome = "pending"
+palegis_id = "20250HB0616"
+prime_sponsor = "diamond"
+session_year = "2025"
+status = "Referred to TRANSPORTATION"
+title = "An Act amending Title 75 (Vehicles) of the Pennsylvania Consolidated Statutes, in size, weight and load, further providing for conditions of permits and security for damages."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2025/hb616"
+
+[[actions]]
+action = "Referred to"
+body = "TRANSPORTATION"
+chamber = "house"
+date = "2025-02-20"
+full_action = "Referred to TRANSPORTATION, Feb. 20, 2025"
+pn = "0699"
+seq = 1
+
+[[printers_numbers]]
+pdf_url = "https://www.palegis.us/legislation/bills/text/PDF/2025/0/HB0616/PN0699"
+pn = "0699"
+seq = 1
+
+[[sponsors]]
+member_id = "diamond"
+palegis_name = "DIAMOND"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "smith"
+palegis_name = "SMITH"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "cook"
+palegis_name = "COOK"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "rowe"
+palegis_name = "ROWE"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "harris_keith"
+palegis_name = "K. HARRIS"
+role = "co"
+seq = 4

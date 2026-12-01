@@ -1,0 +1,38 @@
+bill_id = "sb1146"
+chamber = "senate"
+cosponsorship_memo_title = "Bringing Back the Flagship Niagara License Plate"
+cosponsorship_memo_url = "https://www.palegis.us/senate/co-sponsorship/memo?memoID=47712&document=SB1146"
+outcome = "pending"
+palegis_id = "20250SB1146"
+prime_sponsor = "laughlin"
+session_year = "2025"
+status = "Referred to TRANSPORTATION"
+title = "An Act amending Title 75 (Vehicles) of the Pennsylvania Consolidated Statutes, in registration of vehicles, providing for Flagship Niagara commemorative registration plate."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2025/sb1146"
+
+[[actions]]
+action = "Referred to"
+body = "TRANSPORTATION"
+chamber = "senate"
+date = "2026-01-20"
+full_action = "Referred to TRANSPORTATION, Jan. 20, 2026"
+pn = "1397"
+seq = 1
+
+[[printers_numbers]]
+pdf_url = "https://www.palegis.us/legislation/bills/text/PDF/2025/0/SB1146/PN1397"
+pn = "1397"
+seq = 1
+
+[[sponsors]]
+member_id = "laughlin"
+palegis_name = "LAUGHLIN"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "vogel"
+palegis_name = "VOGEL"
+role = "co"
+seq = 1
