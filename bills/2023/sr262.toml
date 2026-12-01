@@ -1,0 +1,85 @@
+bill_id = "sr262"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20230SR0262"
+prime_sponsor = "cappelletti"
+session_year = "2023"
+status = "(Remarks see Senate Journal Page 167-168), April 8, 2024 [Senate]"
+title = 'A Resolution designating the week of April 1 through 7, 2024, as "Public Health Week" in Pennsylvania.'
+type = "Senate Resolution"
+url = "https://www.palegis.us/legislation/bills/2023/sr262"
+
+[[actions]]
+action = "Referred to"
+body = "RULES AND EXECUTIVE NOMINATIONS"
+chamber = "senate"
+date = "2024-04-05"
+full_action = "Referred to RULES AND EXECUTIVE NOMINATIONS, April 5, 2024 [Senate]"
+pn = "1481"
+seq = 1
+
+[[actions]]
+action = "Corrective Reprint, Printer's No."
+chamber = "senate"
+date = "2024-04-05"
+full_action = "Corrective Reprint, Printer's No. 1490, April 5, 2024 [Senate]"
+pn = "1490"
+seq = 2
+
+[[actions]]
+action = "(Remarks see Senate Journal Page"
+chamber = "senate"
+date = "2024-04-08"
+full_action = "(Remarks see Senate Journal Page 167-168), April 8, 2024 [Senate]"
+pn = "1490"
+seq = 3
+
+[[printers_numbers]]
+pn = "1490"
+seq = 1
+
+[[printers_numbers]]
+pn = "1481"
+seq = 2
+
+[[sponsors]]
+member_id = "cappelletti"
+palegis_name = "CAPPELLETTI"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "haywood"
+palegis_name = "HAYWOOD"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "fontana"
+palegis_name = "FONTANA"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "schwank"
+palegis_name = "SCHWANK"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "tartaglione"
+palegis_name = "TARTAGLIONE"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "kane"
+palegis_name = "KANE"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "collett"
+palegis_name = "COLLETT"
+role = "co"
+seq = 6

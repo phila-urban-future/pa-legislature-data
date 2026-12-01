@@ -1,0 +1,83 @@
+bill_id = "hr1037"
+chamber = "house"
+outcome = "died"
+palegis_id = "20170HR1037"
+prime_sponsor = "wheatley"
+session_year = "2017"
+status = "Referred to HEALTH, Sept. 10, 2018 [House]"
+title = "A Resolution directing the Joint State Government Commission to conduct a study of the Commonwealth's statutes and policies regarding marijuana in light of the legalization of medial marijuana."
+type = "House Resolution"
+url = "https://www.palegis.us/legislation/bills/2017/hr1037"
+
+[[actions]]
+action = "Referred to"
+body = "HEALTH"
+chamber = "house"
+date = "2018-09-10"
+full_action = "Referred to HEALTH, Sept. 10, 2018 [House]"
+pn = "3955"
+seq = 1
+
+[[printers_numbers]]
+pn = "3955"
+seq = 1
+
+[[sponsors]]
+member_id = "wheatley"
+palegis_name = "WHEATLEY"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "thomas"
+palegis_name = "THOMAS"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "neilson"
+palegis_name = "NEILSON"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "davis_h35"
+palegis_name = "A. DAVIS"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "rabb"
+palegis_name = "RABB"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "schlossberg"
+palegis_name = "SCHLOSSBERG"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "youngblood"
+palegis_name = "YOUNGBLOOD"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "deluca"
+palegis_name = "DeLUCA"
+role = "co"
+seq = 7
+
+[[sponsors]]
+member_id = "daley"
+palegis_name = "DALEY"
+role = "co"
+seq = 8
+
+[[sponsors]]
+member_id = "sturla"
+palegis_name = "STURLA"
+role = "co"
+seq = 9

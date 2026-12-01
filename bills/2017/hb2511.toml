@@ -1,0 +1,108 @@
+bill_id = "hb2511"
+chamber = "house"
+outcome = "died"
+palegis_id = "20170HB2511"
+prime_sponsor = "kaufer"
+session_year = "2017"
+status = "Laid on the table, Sept. 26, 2018 [House]"
+title = "An Act amending the act of April 9, 1929 (P.L.343, No.176), known as The Fiscal Code, in Treasury Department, further providing for investment of moneys."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2017/hb2511"
+
+[[actions]]
+action = "Referred to"
+body = "FINANCE"
+chamber = "house"
+date = "2018-06-18"
+full_action = "Referred to FINANCE, June 18, 2018 [House]"
+pn = "3726"
+seq = 1
+
+[[actions]]
+action = "Reported as committed"
+body = "FINANCE"
+chamber = "house"
+date = "2018-09-26"
+full_action = "Reported as committed, Sept. 26, 2018 [House]"
+pn = "3726"
+seq = 2
+
+[[actions]]
+action = "First consideration"
+chamber = "house"
+date = "2018-09-26"
+full_action = "First consideration, Sept. 26, 2018 [House]"
+pn = "3726"
+seq = 3
+
+[[actions]]
+action = "Laid on the table"
+chamber = "house"
+date = "2018-09-26"
+full_action = "Laid on the table, Sept. 26, 2018 [House]"
+pn = "3726"
+seq = 4
+
+[[printers_numbers]]
+pn = "3726"
+seq = 1
+
+[[sponsors]]
+member_id = "kaufer"
+palegis_name = "KAUFER"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "readshaw"
+palegis_name = "READSHAW"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "bernstine_h10"
+palegis_name = "BERNSTINE"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "ryan"
+palegis_name = "RYAN"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "rothman_h87"
+palegis_name = "ROTHMAN"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "pickett"
+palegis_name = "PICKETT"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "saylor"
+palegis_name = "SAYLOR"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "millard"
+palegis_name = "MILLARD"
+role = "co"
+seq = 7
+
+[[sponsors]]
+member_id = "miller_brett"
+palegis_name = "B. MILLER"
+role = "co"
+seq = 8
+
+[[sponsors]]
+member_id = "maher"
+palegis_name = "MAHER"
+role = "co"
+seq = 9

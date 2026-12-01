@@ -1,0 +1,42 @@
+bill_id = "sr430"
+chamber = "senate"
+outcome = "passed"
+palegis_id = "20170SR0430"
+prime_sponsor = "tomlinson_s6"
+session_year = "2017"
+status = "(Remarks see Senate Journal Page 830), Sept. 24, 2018 [Senate]"
+title = 'A Resolution designating the month of September 2018 as "#UTILITYCAREERS Month" in Pennsylvania.'
+type = "Senate Resolution"
+url = "https://www.palegis.us/legislation/bills/2017/sr430"
+
+[[actions]]
+action = "Introduced and adopted"
+chamber = "senate"
+date = "2018-09-24"
+full_action = "Introduced and adopted, Sept. 24, 2018 [Senate]"
+pn = "2013"
+seq = 1
+
+[[actions]]
+action = "(Remarks see Senate Journal Page"
+chamber = "senate"
+date = "2018-09-24"
+full_action = "(Remarks see Senate Journal Page 830), Sept. 24, 2018 [Senate]"
+pn = "2013"
+seq = 2
+
+[[printers_numbers]]
+pn = "2013"
+seq = 1
+
+[[sponsors]]
+member_id = "tomlinson_s6"
+palegis_name = "TOMLINSON"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "boscola"
+palegis_name = "BOSCOLA"
+role = "co"
+seq = 1

@@ -1,0 +1,29 @@
+bill_id = "sb132"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20230SB0132"
+prime_sponsor = "mastriano"
+session_year = "2023"
+status = "Referred to FINANCE, Jan. 19, 2023 [Senate]"
+title = "An Act amending the act of March 4, 1971 (P.L.6, No.2), known as the Tax Reform Code of 1971, in personal income tax, further providing for special tax provisions for poverty and for returns and liability."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2023/sb132"
+
+[[actions]]
+action = "Referred to"
+body = "FINANCE"
+chamber = "senate"
+date = "2023-01-19"
+full_action = "Referred to FINANCE, Jan. 19, 2023 [Senate]"
+pn = "0114"
+seq = 1
+
+[[printers_numbers]]
+pn = "0114"
+seq = 1
+
+[[sponsors]]
+member_id = "mastriano"
+palegis_name = "MASTRIANO"
+role = "prime"
+seq = 0

@@ -1,0 +1,59 @@
+bill_id = "hb460"
+chamber = "house"
+outcome = "died"
+palegis_id = "20230HB0460"
+prime_sponsor = "kinsey"
+session_year = "2023"
+status = "Referred to TRANSPORTATION, March 16, 2023 [House]"
+title = "An Act amending Title 75 (Vehicles) of the Pennsylvania Consolidated Statutes, in licensing of drivers, further providing for persons ineligible for licensing, license issuance to minors and junior driver's license and for learners' permits."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2023/hb460"
+
+[[actions]]
+action = "Referred to"
+body = "TRANSPORTATION"
+chamber = "house"
+date = "2023-03-16"
+full_action = "Referred to TRANSPORTATION, March 16, 2023 [House]"
+pn = "0428"
+seq = 1
+
+[[printers_numbers]]
+pn = "0428"
+seq = 1
+
+[[sponsors]]
+member_id = "kinsey"
+palegis_name = "KINSEY"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "nelson_eric"
+palegis_name = "E. NELSON"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "burgos"
+palegis_name = "BURGOS"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "sanchez"
+palegis_name = "SANCHEZ"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "williams_dan"
+palegis_name = "D. WILLIAMS"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "khan"
+palegis_name = "KHAN"
+role = "co"
+seq = 5

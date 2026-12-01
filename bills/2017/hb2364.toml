@@ -1,0 +1,17 @@
+actions = []
+bill_id = "hb2364"
+chamber = "house"
+outcome = "died"
+palegis_id = "20170HB2364"
+prime_sponsor = "daley"
+printers_numbers = []
+session_year = "2017"
+title = "An Act amending Title 38 (Holidays and Observances) of the Pennsylvania Consolidated Statutes, providing for election day."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2017/hb2364"
+
+[[sponsors]]
+member_id = "daley"
+palegis_name = "DALEY"
+role = "prime"
+seq = 0

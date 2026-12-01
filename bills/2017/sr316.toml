@@ -1,0 +1,44 @@
+bill_id = "sr316"
+chamber = "senate"
+outcome = "passed"
+palegis_id = "20170SR0316"
+prime_sponsor = "hughes"
+session_year = "2017"
+status = "Transmitted as directed, April 19, 2018 [Senate]"
+title = "A Resolution honoring the 40th anniversary of Cheyney University's 1977-1978 men's Division II National Championship Basketball Team."
+type = "Senate Resolution"
+url = "https://www.palegis.us/legislation/bills/2017/sr316"
+
+[[actions]]
+action = "Introduced and adopted"
+chamber = "senate"
+date = "2018-04-17"
+full_action = "Introduced and adopted, April 17, 2018 [Senate]"
+pn = "1655"
+seq = 1
+
+[[actions]]
+action = "(Remarks see Senate Journal Page"
+chamber = "senate"
+date = "2018-04-17"
+full_action = "(Remarks see Senate Journal Page 294-295), April 17, 2018 [Senate]"
+pn = "1655"
+seq = 2
+
+[[actions]]
+action = "Transmitted as directed"
+chamber = "senate"
+date = "2018-04-19"
+full_action = "Transmitted as directed, April 19, 2018 [Senate]"
+pn = "1655"
+seq = 3
+
+[[printers_numbers]]
+pn = "1655"
+seq = 1
+
+[[sponsors]]
+member_id = "hughes"
+palegis_name = "HUGHES"
+role = "prime"
+seq = 0

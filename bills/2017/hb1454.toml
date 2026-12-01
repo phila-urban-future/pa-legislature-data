@@ -1,0 +1,71 @@
+bill_id = "hb1454"
+chamber = "house"
+outcome = "died"
+palegis_id = "20170HB1454"
+prime_sponsor = "rabb"
+session_year = "2017"
+status = "Referred to STATE GOVERNMENT, May 25, 2017 [House]"
+title = "An Act amending Title 25 (Elections) of the Pennsylvania Consolidated Statutes, in registration system, providing for pilot program for electronic collection of signatures."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2017/hb1454"
+
+[[actions]]
+action = "Referred to"
+body = "STATE GOVERNMENT"
+chamber = "house"
+date = "2017-05-25"
+full_action = "Referred to STATE GOVERNMENT, May 25, 2017 [House]"
+pn = "1854"
+seq = 1
+
+[[printers_numbers]]
+pn = "1854"
+seq = 1
+
+[[sponsors]]
+member_id = "rabb"
+palegis_name = "RABB"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "diamond"
+palegis_name = "DIAMOND"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "thomas"
+palegis_name = "THOMAS"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "brown_h190"
+palegis_name = "V. BROWN"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "vazquez"
+palegis_name = "VAZQUEZ"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "barrar"
+palegis_name = "BARRAR"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "rozzi"
+palegis_name = "ROZZI"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "mcclinton"
+palegis_name = "McCLINTON"
+role = "co"
+seq = 7

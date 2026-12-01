@@ -1,0 +1,77 @@
+bill_id = "sb803"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20230SB0803"
+prime_sponsor = "baker"
+session_year = "2023"
+status = "Referred to LABOR AND INDUSTRY, June 23, 2023 [Senate]"
+title = "An Act providing for statutory construction of Pennsylvania wage and hour laws."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2023/sb803"
+
+[[actions]]
+action = "Referred to"
+body = "LABOR AND INDUSTRY"
+chamber = "senate"
+date = "2023-06-23"
+full_action = "Referred to LABOR AND INDUSTRY, June 23, 2023 [Senate]"
+pn = "0944"
+seq = 1
+
+[[printers_numbers]]
+pn = "0944"
+seq = 1
+
+[[sponsors]]
+member_id = "baker"
+palegis_name = "BAKER"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "culver"
+palegis_name = "CULVER"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "vogel"
+palegis_name = "VOGEL"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "regan"
+palegis_name = "REGAN"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "pennycuick"
+palegis_name = "PENNYCUICK"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "hutchinson"
+palegis_name = "HUTCHINSON"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "argall"
+palegis_name = "ARGALL"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "aument"
+palegis_name = "AUMENT"
+role = "co"
+seq = 7
+
+[[sponsors]]
+member_id = "ward_judy"
+palegis_name = "J. WARD"
+role = "co"
+seq = 8

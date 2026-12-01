@@ -1,0 +1,53 @@
+bill_id = "sr312"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20170SR0312"
+prime_sponsor = "greenleaf"
+session_year = "2017"
+status = "Referred to JUDICIARY, April 13, 2018 [Senate]"
+title = "A Resolution urging the Supreme Court of Pennsylvania to adopt rules to clarify the duty of a prosecuting attorney to provide the defendant with pretrial discovery and access to the investigative case file and related non-work product materials and the duty of a prosecuting attorney to disclose exculpatory information and materials at any time when the information and materials bear on the innocence of the defendant."
+type = "Senate Resolution"
+url = "https://www.palegis.us/legislation/bills/2017/sr312"
+
+[[actions]]
+action = "Referred to"
+body = "JUDICIARY"
+chamber = "senate"
+date = "2018-04-13"
+full_action = "Referred to JUDICIARY, April 13, 2018 [Senate]"
+pn = "1646"
+seq = 1
+
+[[printers_numbers]]
+pn = "1646"
+seq = 1
+
+[[sponsors]]
+member_id = "greenleaf"
+palegis_name = "GREENLEAF"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "schwank"
+palegis_name = "SCHWANK"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "mensch"
+palegis_name = "MENSCH"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "vulakovich"
+palegis_name = "VULAKOVICH"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "leach"
+palegis_name = "LEACH"
+role = "co"
+seq = 4

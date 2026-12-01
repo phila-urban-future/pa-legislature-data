@@ -1,0 +1,65 @@
+bill_id = "sb386"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20170SB0386"
+prime_sponsor = "farnese"
+session_year = "2017"
+status = "Referred to JUDICIARY, Feb. 16, 2017 [Senate]"
+title = "An Act amending Title 18 (Crimes and Offenses) of the Pennsylvania Consolidated Statutes, in falsification and intimidation, further providing for the offense of unsworn falsification to authorities; and, in firearms and other dangerous articles, further providing for persons not to possess, use, manufacture, control, sell or transfer firearms, for licenses and for sale or transfer of firearms."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2017/sb386"
+
+[[actions]]
+action = "Referred to"
+body = "JUDICIARY"
+chamber = "senate"
+date = "2017-02-16"
+full_action = "Referred to JUDICIARY, Feb. 16, 2017 [Senate]"
+pn = "0386"
+seq = 1
+
+[[printers_numbers]]
+pn = "0386"
+seq = 1
+
+[[sponsors]]
+member_id = "farnese"
+palegis_name = "FARNESE"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "hughes"
+palegis_name = "HUGHES"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "leach"
+palegis_name = "LEACH"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "costa"
+palegis_name = "COSTA"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "haywood"
+palegis_name = "HAYWOOD"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "williams_anthony"
+palegis_name = "WILLIAMS"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "blake"
+palegis_name = "BLAKE"
+role = "co"
+seq = 6

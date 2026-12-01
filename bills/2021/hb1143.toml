@@ -1,0 +1,47 @@
+bill_id = "hb1143"
+chamber = "house"
+outcome = "died"
+palegis_id = "20210HB1143"
+prime_sponsor = "zimmerman"
+session_year = "2021"
+status = "Referred to EDUCATION, April 8, 2021 [House]"
+title = "An Act amending the act of January 28, 1988 (P.L.24, No.11), known as the Private Academic Schools Act, further providing for definitions, for State Board of Private Academic Schools, for powers and duties of board, for application for license, for issuance and renewal of license, for directory of private academic schools, for requirements for licensure and operation, for enforcement, refusal, suspension or revocation of license and for promulgation of rules and regulations."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2021/hb1143"
+
+[[actions]]
+action = "Referred to"
+body = "EDUCATION"
+chamber = "house"
+date = "2021-04-08"
+full_action = "Referred to EDUCATION, April 8, 2021 [House]"
+pn = "1198"
+seq = 1
+
+[[printers_numbers]]
+pn = "1198"
+seq = 1
+
+[[sponsors]]
+member_id = "zimmerman"
+palegis_name = "ZIMMERMAN"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "millard"
+palegis_name = "MILLARD"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "maloney"
+palegis_name = "MALONEY"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "hill_evans"
+palegis_name = "HILL-EVANS"
+role = "co"
+seq = 3

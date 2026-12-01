@@ -1,0 +1,65 @@
+bill_id = "hb1058"
+chamber = "house"
+outcome = "died"
+palegis_id = "20170HB1058"
+prime_sponsor = "sturla"
+session_year = "2017"
+status = "Referred to JUDICIARY, April 3, 2017 [House]"
+title = "An Act amending Title 42 (Judiciary and Judicial Procedure) of the Pennsylvania Consolidated Statutes, in budget and finance, further providing for Commonwealth portion of fines, etc."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2017/hb1058"
+
+[[actions]]
+action = "Referred to"
+body = "JUDICIARY"
+chamber = "house"
+date = "2017-04-03"
+full_action = "Referred to JUDICIARY, April 3, 2017 [House]"
+pn = "1229"
+seq = 1
+
+[[printers_numbers]]
+pn = "1229"
+seq = 1
+
+[[sponsors]]
+member_id = "sturla"
+palegis_name = "STURLA"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "neilson"
+palegis_name = "NEILSON"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "dunbar"
+palegis_name = "DUNBAR"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "readshaw"
+palegis_name = "READSHAW"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "donatucci"
+palegis_name = "DONATUCCI"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "freeman"
+palegis_name = "FREEMAN"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "costa_h21"
+palegis_name = "D. COSTA"
+role = "co"
+seq = 6

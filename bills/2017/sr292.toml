@@ -1,0 +1,86 @@
+bill_id = "sr292"
+chamber = "senate"
+outcome = "passed"
+palegis_id = "20170SR0292"
+prime_sponsor = "white_s41"
+session_year = "2017"
+status = "Adopted, Oct. 2, 2018 [Senate]"
+title = "A Resolution directing the Joint State Government Commission to study the issue of immunization policies for students residing at institutions of higher education, conduct a comprehensive analysis of compliance with existing immunization requirements, examine the need for updating immunization policies, suggest options for enhancing voluntary immunization rates for students and report its findings and recommendations to the Senate."
+type = "Senate Resolution"
+url = "https://www.palegis.us/legislation/bills/2017/sr292"
+
+[[actions]]
+action = "Referred to"
+body = "EDUCATION"
+chamber = "senate"
+date = "2018-03-28"
+full_action = "Referred to EDUCATION, March 28, 2018 [Senate]"
+pn = "1615"
+seq = 1
+
+[[actions]]
+action = "Reported as amended"
+body = "EDUCATION"
+chamber = "senate"
+date = "2018-09-25"
+full_action = "Reported as amended, Sept. 25, 2018 [Senate]"
+pn = "2023"
+seq = 2
+
+[[actions]]
+action = "Adopted"
+chamber = "senate"
+date = "2018-10-02"
+full_action = "Adopted, Oct. 2, 2018 [Senate]"
+pn = "2023"
+seq = 3
+
+[[printers_numbers]]
+pn = "2023"
+seq = 1
+
+[[printers_numbers]]
+pn = "1615"
+seq = 2
+
+[[sponsors]]
+member_id = "white_s41"
+palegis_name = "WHITE"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "eichelberger"
+palegis_name = "EICHELBERGER"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "rafferty"
+palegis_name = "RAFFERTY"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "mensch"
+palegis_name = "MENSCH"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "dinniman"
+palegis_name = "DINNIMAN"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "mcilhinney"
+palegis_name = "McILHINNEY"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "alloway"
+palegis_name = "ALLOWAY"
+role = "co"
+seq = 6

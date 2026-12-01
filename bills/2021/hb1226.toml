@@ -1,0 +1,65 @@
+bill_id = "hb1226"
+chamber = "house"
+outcome = "died"
+palegis_id = "20210HB1226"
+prime_sponsor = "sturla"
+session_year = "2021"
+status = "Referred to AGRICULTURE AND RURAL AFFAIRS, April 20, 2021 [House]"
+title = "An Act amending the act of December 19, 1974 (P.L.973, No.319), known as the Pennsylvania Farmland and Forest Land Assessment Act of 1974, further providing for applications for preferential assessments."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2021/hb1226"
+
+[[actions]]
+action = "Referred to"
+body = "AGRICULTURE AND RURAL AFFAIRS"
+chamber = "house"
+date = "2021-04-20"
+full_action = "Referred to AGRICULTURE AND RURAL AFFAIRS, April 20, 2021 [House]"
+pn = "1291"
+seq = 1
+
+[[printers_numbers]]
+pn = "1291"
+seq = 1
+
+[[sponsors]]
+member_id = "sturla"
+palegis_name = "STURLA"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "sanchez"
+palegis_name = "SANCHEZ"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "hill_evans"
+palegis_name = "HILL-EVANS"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "nelson_napoleon"
+palegis_name = "N. NELSON"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "isaacson"
+palegis_name = "ISAACSON"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "madden"
+palegis_name = "MADDEN"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "webster"
+palegis_name = "WEBSTER"
+role = "co"
+seq = 6

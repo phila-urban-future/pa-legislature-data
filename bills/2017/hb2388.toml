@@ -1,0 +1,23 @@
+actions = []
+bill_id = "hb2388"
+chamber = "house"
+outcome = "died"
+palegis_id = "20170HB2388"
+prime_sponsor = "deluca"
+printers_numbers = []
+session_year = "2017"
+title = "An Act amending the act of December 19, 1990 (P.L.1200, No.202), known as the Solicitation of Funds for Charitable Purposes Act, further providing for registration of charitable organizations and financial reports and fees and failure to file, for limitation on activities of charitable organizations and disclosure requirements and for prohibited acts."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2017/hb2388"
+
+[[sponsors]]
+member_id = "deluca"
+palegis_name = "DeLUCA"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "roebuck"
+palegis_name = "ROEBUCK"
+role = "co"
+seq = 1

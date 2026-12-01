@@ -1,0 +1,36 @@
+bill_id = "hr2"
+chamber = "house"
+outcome = "passed"
+palegis_id = "20190HR0002"
+prime_sponsor = "cutler"
+session_year = "2019"
+status = "(Remarks see House Journal Page 302), March 25, 2020 [House]"
+title = "A Resolution amending a temporary Rule of the House of Representatives, adopted March 16, 2020, relating to mass communication; and adopting a temporary Rule of the House of Representatives relating to members' and employees' expenses."
+type = "House Resolution"
+url = "https://www.palegis.us/legislation/bills/2019/hr2"
+
+[[actions]]
+action = "Introduced and adopted"
+chamber = "house"
+date = "2020-03-25"
+full_action = "Introduced and adopted, March 25, 2020 [House]"
+pn = "3502"
+seq = 1
+
+[[actions]]
+action = "(Remarks see House Journal Page"
+chamber = "house"
+date = "2020-03-25"
+full_action = "(Remarks see House Journal Page 302), March 25, 2020 [House]"
+pn = "3502"
+seq = 2
+
+[[printers_numbers]]
+pn = "3502"
+seq = 1
+
+[[sponsors]]
+member_id = "cutler"
+palegis_name = "CUTLER"
+role = "prime"
+seq = 0

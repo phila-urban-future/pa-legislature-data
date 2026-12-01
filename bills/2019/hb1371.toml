@@ -1,0 +1,79 @@
+bill_id = "hb1371"
+chamber = "house"
+outcome = "died"
+palegis_id = "20190HB1371"
+prime_sponsor = "saylor"
+session_year = "2019"
+status = "Re-committed to APPROPRIATIONS, May 15, 2019 [House]"
+title = "An Act making appropriations from the Public School Employees' Retirement Fund and from the PSERS Defined Contribution Fund to provide for expenses of the Public School Employees' Retirement Board for the fiscal year July 1, 2019, to June 30, 2020, and for the payment of bills incurred and remaining unpaid at the close of the fiscal year ending June 30, 2019."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2019/hb1371"
+
+[[actions]]
+action = "Referred to"
+body = "APPROPRIATIONS"
+chamber = "house"
+date = "2019-05-01"
+full_action = "Referred to APPROPRIATIONS, May 1, 2019 [House]"
+pn = "1662"
+seq = 1
+
+[[actions]]
+action = "Reported as committed"
+body = "APPROPRIATIONS"
+chamber = "house"
+date = "2019-05-13"
+full_action = "Reported as committed, May 13, 2019 [House]"
+pn = "1662"
+seq = 2
+
+[[actions]]
+action = "First consideration"
+chamber = "house"
+date = "2019-05-13"
+full_action = "First consideration, May 13, 2019 [House]"
+pn = "1662"
+seq = 3
+
+[[actions]]
+action = "Laid on the table"
+chamber = "house"
+date = "2019-05-13"
+full_action = "Laid on the table, May 13, 2019 [House]"
+pn = "1662"
+seq = 4
+
+[[actions]]
+action = "Removed from table"
+chamber = "house"
+date = "2019-05-14"
+full_action = "Removed from table, May 14, 2019 [House]"
+pn = "1662"
+seq = 5
+
+[[actions]]
+action = "Second consideration"
+chamber = "house"
+date = "2019-05-15"
+full_action = "Second consideration, May 15, 2019 [House]"
+pn = "1662"
+seq = 6
+
+[[actions]]
+action = "Re-committed to"
+body = "APPROPRIATIONS"
+chamber = "house"
+date = "2019-05-15"
+full_action = "Re-committed to APPROPRIATIONS, May 15, 2019 [House]"
+pn = "1662"
+seq = 7
+
+[[printers_numbers]]
+pn = "1662"
+seq = 1
+
+[[sponsors]]
+member_id = "saylor"
+palegis_name = "SAYLOR"
+role = "prime"
+seq = 0

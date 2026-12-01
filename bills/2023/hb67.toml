@@ -1,0 +1,53 @@
+bill_id = "hb67"
+chamber = "house"
+outcome = "died"
+palegis_id = "20230HB0067"
+prime_sponsor = "roae"
+session_year = "2023"
+status = "Referred to LOCAL GOVERNMENT, March 7, 2023 [House]"
+title = "An Act amending the act of August 9, 1955 (P.L.323, No.130), known as The County Code, in fiscal affairs, further providing for hotel room rental tax in third through eighth class counties."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2023/hb67"
+
+[[actions]]
+action = "Referred to"
+body = "LOCAL GOVERNMENT"
+chamber = "house"
+date = "2023-03-07"
+full_action = "Referred to LOCAL GOVERNMENT, March 7, 2023 [House]"
+pn = "0056"
+seq = 1
+
+[[printers_numbers]]
+pn = "0056"
+seq = 1
+
+[[sponsors]]
+member_id = "roae"
+palegis_name = "ROAE"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "conklin"
+palegis_name = "CONKLIN"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "leadbeter"
+palegis_name = "LEADBETER"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "rowe"
+palegis_name = "ROWE"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "krupa"
+palegis_name = "KRUPA"
+role = "co"
+seq = 4

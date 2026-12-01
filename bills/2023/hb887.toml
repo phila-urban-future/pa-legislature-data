@@ -1,0 +1,47 @@
+bill_id = "hb887"
+chamber = "house"
+outcome = "died"
+palegis_id = "20230HB0887"
+prime_sponsor = "grove"
+session_year = "2023"
+status = "Referred to EDUCATION, April 10, 2023 [House]"
+title = "An Act amending the act of March 10, 1949 (P.L.30, No.14), known as the Public School Code of 1949, in professional employees relating to revised rating system, further providing for definitions; and providing for Student-Centered Assessment Pilot Program."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2023/hb887"
+
+[[actions]]
+action = "Referred to"
+body = "EDUCATION"
+chamber = "house"
+date = "2023-04-10"
+full_action = "Referred to EDUCATION, April 10, 2023 [House]"
+pn = "0863"
+seq = 1
+
+[[printers_numbers]]
+pn = "0863"
+seq = 1
+
+[[sponsors]]
+member_id = "grove"
+palegis_name = "GROVE"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "ortitay"
+palegis_name = "ORTITAY"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "moul"
+palegis_name = "MOUL"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "rowe"
+palegis_name = "ROWE"
+role = "co"
+seq = 3

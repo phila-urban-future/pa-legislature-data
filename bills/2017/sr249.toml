@@ -1,0 +1,59 @@
+bill_id = "sr249"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20170SR0249"
+prime_sponsor = "greenleaf"
+session_year = "2017"
+status = "Referred to INTERGOVERNMENTAL OPERATIONS, Jan. 2, 2018 [Senate]"
+title = "A Resolution urging the President and the Congress of the United States to enact S. 1697 or H.R. 1164, legislation aimed at ending the Palestinian Authority's practice of providing monetary rewards to terrorists and their families who kill Americans and Israeli citizens."
+type = "Senate Resolution"
+url = "https://www.palegis.us/legislation/bills/2017/sr249"
+
+[[actions]]
+action = "Referred to"
+body = "INTERGOVERNMENTAL OPERATIONS"
+chamber = "senate"
+date = "2018-01-02"
+full_action = "Referred to INTERGOVERNMENTAL OPERATIONS, Jan. 2, 2018 [Senate]"
+pn = "1399"
+seq = 1
+
+[[printers_numbers]]
+pn = "1399"
+seq = 1
+
+[[sponsors]]
+member_id = "greenleaf"
+palegis_name = "GREENLEAF"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "reschenthaler"
+palegis_name = "RESCHENTHALER"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "rafferty"
+palegis_name = "RAFFERTY"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "schwank"
+palegis_name = "SCHWANK"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "scarnati"
+palegis_name = "SCARNATI"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "vulakovich"
+palegis_name = "VULAKOVICH"
+role = "co"
+seq = 5

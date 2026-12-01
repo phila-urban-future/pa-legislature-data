@@ -1,0 +1,65 @@
+bill_id = "sb72"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20190SB0072"
+prime_sponsor = "street"
+session_year = "2019"
+status = "Referred to JUDICIARY, Jan. 23, 2019 [Senate]"
+title = "An Act amending Title 42 (Judiciary and Judicial Procedure) of the Pennsylvania Consolidated Statutes, in facilities and supplies, further providing for surcharge; and, in forfeiture of assets, providing for legal representation in forfeiture proceedings."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2019/sb72"
+
+[[actions]]
+action = "Referred to"
+body = "JUDICIARY"
+chamber = "senate"
+date = "2019-01-23"
+full_action = "Referred to JUDICIARY, Jan. 23, 2019 [Senate]"
+pn = "0049"
+seq = 1
+
+[[printers_numbers]]
+pn = "0049"
+seq = 1
+
+[[sponsors]]
+member_id = "street"
+palegis_name = "STREET"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "costa"
+palegis_name = "COSTA"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "haywood"
+palegis_name = "HAYWOOD"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "tartaglione"
+palegis_name = "TARTAGLIONE"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "brewster"
+palegis_name = "BREWSTER"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "williams_anthony"
+palegis_name = "A. WILLIAMS"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "leach"
+palegis_name = "LEACH"
+role = "co"
+seq = 6

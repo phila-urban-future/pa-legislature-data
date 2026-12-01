@@ -1,0 +1,85 @@
+bill_id = "hr553"
+chamber = "house"
+outcome = "passed"
+palegis_id = "20230HR0553"
+prime_sponsor = "williams_dan"
+session_year = "2023"
+status = "(Remarks see House Journal Page ), Oct. 22, 2024 [House]"
+title = 'A Resolution recognizing October 22, 2024, as "Kappa Alpha Psi Day" in Pennsylvania.'
+type = "House Resolution"
+url = "https://www.palegis.us/legislation/bills/2023/hr553"
+
+[[actions]]
+action = "Referred to"
+body = "APPROPRIATIONS"
+chamber = "house"
+date = "2024-10-04"
+full_action = "Referred to APPROPRIATIONS, Oct. 4, 2024 [House]"
+pn = "3714"
+seq = 1
+
+[[actions]]
+action = "Reported as committed"
+body = "APPROPRIATIONS"
+chamber = "house"
+date = "2024-10-07"
+full_action = "Reported as committed, Oct. 7, 2024 [House]"
+pn = "3714"
+seq = 2
+
+[[actions]]
+action = "Adopted"
+chamber = "house"
+date = "2024-10-22"
+full_action = "Adopted, Oct. 22, 2024 (201-1) [House]"
+pn = "3714"
+seq = 3
+tally = "201-1"
+
+[[actions]]
+action = "(Remarks see House Journal Page"
+chamber = "house"
+date = "2024-10-22"
+full_action = "(Remarks see House Journal Page ), Oct. 22, 2024 [House]"
+pn = "3714"
+seq = 4
+
+[[printers_numbers]]
+pn = "3714"
+seq = 1
+
+[[sponsors]]
+member_id = "williams_dan"
+palegis_name = "D. WILLIAMS"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "hill_evans"
+palegis_name = "HILL-EVANS"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "merski"
+palegis_name = "MERSKI"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "khan"
+palegis_name = "KHAN"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "probst"
+palegis_name = "PROBST"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "green"
+palegis_name = "GREEN"
+role = "co"
+seq = 5

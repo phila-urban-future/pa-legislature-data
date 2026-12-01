@@ -1,0 +1,36 @@
+bill_id = "sr78"
+chamber = "senate"
+outcome = "passed"
+palegis_id = "20170SR0078"
+prime_sponsor = "tomlinson_s6"
+session_year = "2017"
+status = "(Remarks see Senate Journal Page 336), April 18, 2017 [Senate]"
+title = 'A Resolution designating the month of April 2017 as "Pennsylvania 8-1-1 Safe Digging Month."'
+type = "Senate Resolution"
+url = "https://www.palegis.us/legislation/bills/2017/sr78"
+
+[[actions]]
+action = "Introduced and adopted"
+chamber = "senate"
+date = "2017-04-18"
+full_action = "Introduced and adopted, April 18, 2017 [Senate]"
+pn = "0721"
+seq = 1
+
+[[actions]]
+action = "(Remarks see Senate Journal Page"
+chamber = "senate"
+date = "2017-04-18"
+full_action = "(Remarks see Senate Journal Page 336), April 18, 2017 [Senate]"
+pn = "0721"
+seq = 2
+
+[[printers_numbers]]
+pn = "0721"
+seq = 1
+
+[[sponsors]]
+member_id = "tomlinson_s6"
+palegis_name = "TOMLINSON"
+role = "prime"
+seq = 0

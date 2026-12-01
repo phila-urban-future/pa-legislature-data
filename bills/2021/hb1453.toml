@@ -1,0 +1,65 @@
+bill_id = "hb1453"
+chamber = "house"
+outcome = "died"
+palegis_id = "20210HB1453"
+prime_sponsor = "cruz"
+session_year = "2021"
+status = "Referred to JUDICIARY, May 21, 2021 [House]"
+title = "An Act amending Title 20 (Decedents, Estates and Fiduciaries) of the Pennsylvania Consolidated Statutes, providing for compassionate assisted dignified death; and imposing penalties."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2021/hb1453"
+
+[[actions]]
+action = "Referred to"
+body = "JUDICIARY"
+chamber = "house"
+date = "2021-05-21"
+full_action = "Referred to JUDICIARY, May 21, 2021 [House]"
+pn = "1584"
+seq = 1
+
+[[printers_numbers]]
+pn = "1584"
+seq = 1
+
+[[sponsors]]
+member_id = "cruz"
+palegis_name = "CRUZ"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "hill_evans"
+palegis_name = "HILL-EVANS"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "kinsey"
+palegis_name = "KINSEY"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "sanchez"
+palegis_name = "SANCHEZ"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "hanbidge"
+palegis_name = "HANBIDGE"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "rozzi"
+palegis_name = "ROZZI"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "frankel"
+palegis_name = "FRANKEL"
+role = "co"
+seq = 6

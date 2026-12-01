@@ -1,0 +1,65 @@
+bill_id = "sb83"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20230SB0083"
+prime_sponsor = "muth"
+session_year = "2023"
+status = "Referred to HEALTH AND HUMAN SERVICES, Jan. 12, 2023 [Senate]"
+title = "An Act amending the act of July 19, 1979 (P.L.130, No.48), known as the Health Care Facilities Act, in licensing of health care facilities, providing for hospital pricing transparency; providing for acquisition of health care facilities; and imposing duties on the Department of Health and the Attorney General."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2023/sb83"
+
+[[actions]]
+action = "Referred to"
+body = "HEALTH AND HUMAN SERVICES"
+chamber = "senate"
+date = "2023-01-12"
+full_action = "Referred to HEALTH AND HUMAN SERVICES, Jan. 12, 2023 [Senate]"
+pn = "0033"
+seq = 1
+
+[[printers_numbers]]
+pn = "0033"
+seq = 1
+
+[[sponsors]]
+member_id = "muth"
+palegis_name = "MUTH"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "fontana"
+palegis_name = "FONTANA"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "kane"
+palegis_name = "KANE"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "dillon"
+palegis_name = "DILLON"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "comitta"
+palegis_name = "COMITTA"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "collett"
+palegis_name = "COLLETT"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "street"
+palegis_name = "STREET"
+role = "co"
+seq = 6

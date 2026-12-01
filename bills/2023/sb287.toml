@@ -1,0 +1,35 @@
+bill_id = "sb287"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20230SB0287"
+prime_sponsor = "gebhard"
+session_year = "2023"
+status = "Referred to STATE GOVERNMENT, Jan. 31, 2023 [Senate]"
+title = 'An Act amending the act of June 3, 1937 (P.L.1333, No.320), known as the Pennsylvania Election Code, in district election officers, further providing for election officers to be sworn; in dates of elections and primaries and special elections, further providing for affidavits of candidates; in nomination of candidates, further providing for petition may consist of several sheets and statement of circulator, for affidavits of candidates, for examination of nomination petitions, certificates and papers and return of rejected nomination petitions, certificates and papers, for vacancy in party nomination by failure to pay filing fee or for failure to file loyalty oath, for affidavits of candidates, for filling of certain vacancies in public office by means of nomination certificates and nomination papers and for substituted nominations to fill certain vacancies for a November election; in ballots, further providing for form of ballots and printing ballots; in returns of primaries and elections, further providing for manner of computing irregular ballots; and replacing references to "justice of the peace" with "magisterial district judge."'
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2023/sb287"
+
+[[actions]]
+action = "Referred to"
+body = "STATE GOVERNMENT"
+chamber = "senate"
+date = "2023-01-31"
+full_action = "Referred to STATE GOVERNMENT, Jan. 31, 2023 [Senate]"
+pn = "0261"
+seq = 1
+
+[[printers_numbers]]
+pn = "0261"
+seq = 1
+
+[[sponsors]]
+member_id = "gebhard"
+palegis_name = "GEBHARD"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "stefano"
+palegis_name = "STEFANO"
+role = "co"
+seq = 1

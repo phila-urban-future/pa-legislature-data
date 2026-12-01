@@ -1,0 +1,265 @@
+bill_id = "hb2056"
+chamber = "house"
+outcome = "died"
+palegis_id = "20190HB2056"
+prime_sponsor = "struzzi"
+session_year = "2019"
+status = "Referred to JUDICIARY, May 25, 2020 [Senate]"
+title = "An Act amending Title 18 (Crimes and Offenses) of the Pennsylvania Consolidated Statutes, in assault, further providing for the offense of aggravated assault."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2019/hb2056"
+
+[[actions]]
+action = "Referred to"
+body = "JUDICIARY"
+chamber = "house"
+date = "2019-12-02"
+full_action = "Referred to JUDICIARY, Dec. 2, 2019 [House]"
+pn = "2969"
+seq = 1
+
+[[actions]]
+action = "Reported as committed"
+body = "JUDICIARY"
+chamber = "house"
+date = "2020-05-04"
+full_action = "Reported as committed, May 4, 2020 [House]"
+pn = "2969"
+seq = 2
+
+[[actions]]
+action = "First consideration"
+chamber = "house"
+date = "2020-05-04"
+full_action = "First consideration, May 4, 2020 [House]"
+pn = "2969"
+seq = 3
+
+[[actions]]
+action = "Laid on the table"
+chamber = "house"
+date = "2020-05-04"
+full_action = "Laid on the table, May 4, 2020 [House]"
+pn = "2969"
+seq = 4
+
+[[actions]]
+action = "Removed from table"
+chamber = "house"
+date = "2020-05-05"
+full_action = "Removed from table, May 5, 2020 [House]"
+pn = "2969"
+seq = 5
+
+[[actions]]
+action = "Second consideration, with amendments"
+chamber = "house"
+date = "2020-05-19"
+full_action = "Second consideration, with amendments, May 19, 2020 [House]"
+pn = "3800"
+seq = 6
+
+[[actions]]
+action = "Re-committed to"
+body = "APPROPRIATIONS"
+chamber = "house"
+date = "2020-05-19"
+full_action = "Re-committed to APPROPRIATIONS, May 19, 2020 [House]"
+pn = "3800"
+seq = 7
+
+[[actions]]
+action = "(Remarks see House Journal Page"
+chamber = "house"
+date = "2020-05-19"
+full_action = "(Remarks see House Journal Page 684-686), May 19, 2020 [House]"
+pn = "3800"
+seq = 8
+
+[[actions]]
+action = "Re-reported as committed"
+body = "APPROPRIATIONS"
+chamber = "house"
+date = "2020-05-20"
+full_action = "Re-reported as committed, May 20, 2020 [House]"
+pn = "3800"
+seq = 9
+
+[[actions]]
+action = "Third consideration and final passage"
+chamber = "house"
+date = "2020-05-20"
+full_action = "Third consideration and final passage, May 20, 2020 (167-35) [House]"
+pn = "3800"
+seq = 10
+tally = "167-35"
+
+[[actions]]
+action = "(Remarks see House Journal Page"
+chamber = "house"
+date = "2020-05-20"
+full_action = "(Remarks see House Journal Page 725-726), May 20, 2020 [House]"
+pn = "3800"
+seq = 11
+
+[[actions]]
+action = "In the Senate"
+chamber = "senate"
+full_action = "In the Senate [Senate]"
+pn = "3800"
+seq = 12
+
+[[actions]]
+action = "Referred to"
+body = "JUDICIARY"
+chamber = "senate"
+date = "2020-05-25"
+full_action = "Referred to JUDICIARY, May 25, 2020 [Senate]"
+pn = "3800"
+seq = 13
+
+[[printers_numbers]]
+pn = "3800"
+seq = 1
+
+[[printers_numbers]]
+pn = "2969"
+seq = 2
+
+[[sponsors]]
+member_id = "struzzi"
+palegis_name = "STRUZZI"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "bernstine_h10"
+palegis_name = "BERNSTINE"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "brooks_h54"
+palegis_name = "BROOKS"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "ecker"
+palegis_name = "ECKER"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "hershey"
+palegis_name = "HERSHEY"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "hill_evans"
+palegis_name = "HILL-EVANS"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "james"
+palegis_name = "JAMES"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "millard"
+palegis_name = "MILLARD"
+role = "co"
+seq = 7
+
+[[sponsors]]
+member_id = "moul"
+palegis_name = "MOUL"
+role = "co"
+seq = 8
+
+[[sponsors]]
+member_id = "mullery"
+palegis_name = "MULLERY"
+role = "co"
+seq = 9
+
+[[sponsors]]
+member_id = "roebuck"
+palegis_name = "ROEBUCK"
+role = "co"
+seq = 10
+
+[[sponsors]]
+member_id = "schmitt"
+palegis_name = "SCHMITT"
+role = "co"
+seq = 11
+
+[[sponsors]]
+member_id = "toepel"
+palegis_name = "TOEPEL"
+role = "co"
+seq = 12
+
+[[sponsors]]
+member_id = "neilson"
+palegis_name = "NEILSON"
+role = "co"
+seq = 13
+
+[[sponsors]]
+member_id = "keefer_h92"
+palegis_name = "KEEFER"
+role = "co"
+seq = 14
+
+[[sponsors]]
+member_id = "ravenstahl"
+palegis_name = "RAVENSTAHL"
+role = "co"
+seq = 15
+
+[[sponsors]]
+member_id = "marshall"
+palegis_name = "MARSHALL"
+role = "co"
+seq = 16
+
+[[sponsors]]
+member_id = "deluca"
+palegis_name = "DeLUCA"
+role = "co"
+seq = 17
+
+[[sponsors]]
+member_id = "gaydos"
+palegis_name = "GAYDOS"
+role = "co"
+seq = 18
+
+[[sponsors]]
+member_id = "mizgorski"
+palegis_name = "MIZGORSKI"
+role = "co"
+seq = 19
+
+[[sponsors]]
+member_id = "kortz"
+palegis_name = "KORTZ"
+role = "co"
+seq = 20
+
+[[sponsors]]
+member_id = "dush_h66"
+palegis_name = "DUSH"
+role = "co"
+seq = 21
+
+[[sponsors]]
+member_id = "farry_h142"
+palegis_name = "FARRY"
+role = "co"
+seq = 22

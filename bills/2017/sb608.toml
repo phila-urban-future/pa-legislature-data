@@ -1,0 +1,77 @@
+bill_id = "sb608"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20170SB0608"
+prime_sponsor = "hughes"
+session_year = "2017"
+status = "Referred to STATE GOVERNMENT, May 2, 2017 [Senate]"
+title = "An Act amending Title 25 (Elections) of the Pennsylvania Consolidated Statutes, in preliminary provisions, further providing for definitions; in registration system, further providing for departmental responsibilities and for SURE system; in voter registration, further providing for methods of voter registration and for application with driver's license application, providing for Commonwealth agencies and other entities and further providing for time, for preparation and distribution of applications and for approval of registration applications; and providing for privacy and security standards for voter registration in this Commonwealth."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2017/sb608"
+
+[[actions]]
+action = "Referred to"
+body = "STATE GOVERNMENT"
+chamber = "senate"
+date = "2017-05-02"
+full_action = "Referred to STATE GOVERNMENT, May 2, 2017 [Senate]"
+pn = "0773"
+seq = 1
+
+[[printers_numbers]]
+pn = "0773"
+seq = 1
+
+[[sponsors]]
+member_id = "hughes"
+palegis_name = "HUGHES"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "schwank"
+palegis_name = "SCHWANK"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "yudichak"
+palegis_name = "YUDICHAK"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "fontana"
+palegis_name = "FONTANA"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "haywood"
+palegis_name = "HAYWOOD"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "farnese"
+palegis_name = "FARNESE"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "leach"
+palegis_name = "LEACH"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "costa"
+palegis_name = "COSTA"
+role = "co"
+seq = 7
+
+[[sponsors]]
+member_id = "blake"
+palegis_name = "BLAKE"
+role = "co"
+seq = 8

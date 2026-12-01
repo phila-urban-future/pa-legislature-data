@@ -1,0 +1,35 @@
+bill_id = "hb1575"
+chamber = "house"
+outcome = "died"
+palegis_id = "20150HB1575"
+prime_sponsor = "ellis"
+session_year = "2015"
+status = "Referred to LABOR AND INDUSTRY, Sept. 30, 2015 [House]"
+title = "An Act amending the act of November 10, 1999 (P.L.491, No.45), known as the Pennsylvania Construction Code Act, in exemptions, applicability and penalties, further providing for exemptions."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2015/hb1575"
+
+[[actions]]
+action = "Referred to"
+body = "LABOR AND INDUSTRY"
+chamber = "house"
+date = "2015-09-30"
+full_action = "Referred to LABOR AND INDUSTRY, Sept. 30, 2015 [House]"
+pn = "2269"
+seq = 1
+
+[[printers_numbers]]
+pn = "2269"
+seq = 1
+
+[[sponsors]]
+member_id = "ellis"
+palegis_name = "ELLIS"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "james"
+palegis_name = "JAMES"
+role = "co"
+seq = 1

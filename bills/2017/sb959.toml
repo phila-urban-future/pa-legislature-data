@@ -1,0 +1,63 @@
+bill_id = "sb959"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20170SB0959"
+prime_sponsor = "mcilhinney"
+session_year = "2017"
+status = "Re-referred to APPROPRIATIONS, Dec. 11, 2017 [Senate]"
+title = "An Act amending Title 18 (Crimes and Offenses) of the Pennsylvania Consolidated Statutes, in minors, further providing for purchase, consumption, possession or transportation of liquor or malt or brewed beverages and for inducement of minors to buy liquor or malt or brewed beverages; and making a related repeal."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2017/sb959"
+
+[[actions]]
+action = "Referred to"
+body = "LAW AND JUSTICE"
+chamber = "senate"
+date = "2017-11-14"
+full_action = "Referred to LAW AND JUSTICE, Nov. 14, 2017 [Senate]"
+pn = "1320"
+seq = 1
+
+[[actions]]
+action = "Reported as committed"
+body = "LAW AND JUSTICE"
+chamber = "senate"
+date = "2017-11-15"
+full_action = "Reported as committed, Nov. 15, 2017 [Senate]"
+pn = "1320"
+seq = 2
+
+[[actions]]
+action = "First consideration"
+chamber = "senate"
+date = "2017-11-15"
+full_action = "First consideration, Nov. 15, 2017 [Senate]"
+pn = "1320"
+seq = 3
+
+[[actions]]
+action = "Second consideration"
+chamber = "senate"
+date = "2017-12-11"
+full_action = "Second consideration, Dec. 11, 2017 [Senate]"
+pn = "1320"
+seq = 4
+
+[[actions]]
+action = "Re-referred to"
+body = "APPROPRIATIONS"
+chamber = "senate"
+date = "2017-12-11"
+full_action = "Re-referred to APPROPRIATIONS, Dec. 11, 2017 [Senate]"
+pn = "1320"
+seq = 5
+
+[[printers_numbers]]
+pn = "1320"
+seq = 1
+
+[[sponsors]]
+member_id = "mcilhinney"
+palegis_name = "McILHINNEY"
+role = "prime"
+seq = 0

@@ -1,0 +1,71 @@
+bill_id = "hb2706"
+chamber = "house"
+outcome = "died"
+palegis_id = "20170HB2706"
+prime_sponsor = "gainey"
+session_year = "2017"
+status = "Referred to STATE GOVERNMENT, Oct. 12, 2018 [House]"
+title = "An Act amending Title 65 (Public Officers) of the Pennsylvania Consolidated Statutes, providing for ethics standards and controlled substance testing."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2017/hb2706"
+
+[[actions]]
+action = "Referred to"
+body = "STATE GOVERNMENT"
+chamber = "house"
+date = "2018-10-12"
+full_action = "Referred to STATE GOVERNMENT, Oct. 12, 2018 [House]"
+pn = "4223"
+seq = 1
+
+[[printers_numbers]]
+pn = "4223"
+seq = 1
+
+[[sponsors]]
+member_id = "gainey"
+palegis_name = "GAINEY"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "nelson_eric"
+palegis_name = "NELSON"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "harris_jordan"
+palegis_name = "J. HARRIS"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "dunbar"
+palegis_name = "DUNBAR"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "english"
+palegis_name = "ENGLISH"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "hill_evans"
+palegis_name = "HILL-EVANS"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "deasy"
+palegis_name = "DEASY"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "haggerty"
+palegis_name = "HAGGERTY"
+role = "co"
+seq = 7

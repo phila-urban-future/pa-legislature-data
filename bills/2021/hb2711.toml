@@ -1,0 +1,53 @@
+bill_id = "hb2711"
+chamber = "house"
+outcome = "died"
+palegis_id = "20210HB2711"
+prime_sponsor = "quinn_h168"
+session_year = "2021"
+status = "Referred to JUDICIARY, June 24, 2022 [House]"
+title = "An Act amending the act of April 14, 1972 (P.L.233, No.64), known as The Controlled Substance, Drug, Device and Cosmetic Act, further providing for schedules of controlled substances."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2021/hb2711"
+
+[[actions]]
+action = "Referred to"
+body = "JUDICIARY"
+chamber = "house"
+date = "2022-06-24"
+full_action = "Referred to JUDICIARY, June 24, 2022 [House]"
+pn = "3311"
+seq = 1
+
+[[printers_numbers]]
+pn = "3311"
+seq = 1
+
+[[sponsors]]
+member_id = "quinn_h168"
+palegis_name = "QUINN"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "schlossberg"
+palegis_name = "SCHLOSSBERG"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "millard"
+palegis_name = "MILLARD"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "culver_schlegel"
+palegis_name = "SCHLEGEL CULVER"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "hershey"
+palegis_name = "HERSHEY"
+role = "co"
+seq = 4

@@ -1,0 +1,77 @@
+bill_id = "hb1395"
+chamber = "house"
+outcome = "died"
+palegis_id = "20190HB1395"
+prime_sponsor = "ecker"
+session_year = "2019"
+status = "Referred to STATE GOVERNMENT, May 2, 2019 [House]"
+title = "An Act amending Title 71 (State Government) of the Pennsylvania Consolidated Statutes, providing for regulatory review; making a related repeal; and making an editorial change."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2019/hb1395"
+
+[[actions]]
+action = "Referred to"
+body = "STATE GOVERNMENT"
+chamber = "house"
+date = "2019-05-02"
+full_action = "Referred to STATE GOVERNMENT, May 2, 2019 [House]"
+pn = "1694"
+seq = 1
+
+[[printers_numbers]]
+pn = "1694"
+seq = 1
+
+[[sponsors]]
+member_id = "ecker"
+palegis_name = "ECKER"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "grove"
+palegis_name = "GROVE"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "hershey"
+palegis_name = "HERSHEY"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "zimmerman"
+palegis_name = "ZIMMERMAN"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "rothman_h87"
+palegis_name = "ROTHMAN"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "miller_brett"
+palegis_name = "B. MILLER"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "saylor"
+palegis_name = "SAYLOR"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "klunk"
+palegis_name = "KLUNK"
+role = "co"
+seq = 7
+
+[[sponsors]]
+member_id = "moul"
+palegis_name = "MOUL"
+role = "co"
+seq = 8

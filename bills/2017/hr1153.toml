@@ -1,0 +1,37 @@
+bill_id = "hr1153"
+chamber = "house"
+outcome = "passed"
+palegis_id = "20170HR1153"
+prime_sponsor = "nesbit"
+session_year = "2017"
+status = "Adopted, Oct. 15, 2018 (190-0) [House]"
+title = 'A Resolution designating the month of November 2018 as "Pulmonary Hypertension Awareness Month" in Pennsylvania and commending the work of the Pulmonary Hypertension Association.'
+type = "House Resolution"
+url = "https://www.palegis.us/legislation/bills/2017/hr1153"
+
+[[actions]]
+action = "INTRODUCED AS NONCONTROVERSIAL RESOLUTION UNDER RULE 35"
+chamber = "house"
+date = "2018-10-12"
+full_action = "INTRODUCED AS NONCONTROVERSIAL RESOLUTION UNDER RULE 35, Oct. 12, 2018 [House]"
+pn = "4216"
+seq = 1
+
+[[actions]]
+action = "Adopted"
+chamber = "house"
+date = "2018-10-15"
+full_action = "Adopted, Oct. 15, 2018 (190-0) [House]"
+pn = "4216"
+seq = 2
+tally = "190-0"
+
+[[printers_numbers]]
+pn = "4216"
+seq = 1
+
+[[sponsors]]
+member_id = "nesbit"
+palegis_name = "NESBIT"
+role = "prime"
+seq = 0

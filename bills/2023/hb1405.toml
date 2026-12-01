@@ -1,0 +1,83 @@
+bill_id = "hb1405"
+chamber = "house"
+outcome = "died"
+palegis_id = "20230HB1405"
+prime_sponsor = "green"
+session_year = "2023"
+status = "Referred to LABOR AND INDUSTRY, June 14, 2023 [House]"
+title = "An Act amending the act of January 17, 1968 (P.L.11, No.5), known as The Minimum Wage Act of 1968, further providing for definitions and for minimum wages; providing for tipped employees; and further providing for civil actions and for preemption."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2023/hb1405"
+
+[[actions]]
+action = "Referred to"
+body = "LABOR AND INDUSTRY"
+chamber = "house"
+date = "2023-06-14"
+full_action = "Referred to LABOR AND INDUSTRY, June 14, 2023 [House]"
+pn = "1575"
+seq = 1
+
+[[printers_numbers]]
+pn = "1575"
+seq = 1
+
+[[sponsors]]
+member_id = "green"
+palegis_name = "GREEN"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "sanchez"
+palegis_name = "SANCHEZ"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "isaacson"
+palegis_name = "ISAACSON"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "kinsey"
+palegis_name = "KINSEY"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "delloso"
+palegis_name = "DELLOSO"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "nelson_napoleon"
+palegis_name = "N. NELSON"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "fleming"
+palegis_name = "FLEMING"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "krajewski"
+palegis_name = "KRAJEWSKI"
+role = "co"
+seq = 7
+
+[[sponsors]]
+member_id = "otten"
+palegis_name = "OTTEN"
+role = "co"
+seq = 8
+
+[[sponsors]]
+member_id = "curry"
+palegis_name = "CURRY"
+role = "co"
+seq = 9

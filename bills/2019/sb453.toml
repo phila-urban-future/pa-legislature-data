@@ -1,0 +1,146 @@
+bill_id = "sb453"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20190SB0453"
+prime_sponsor = "ward_judy"
+session_year = "2019"
+status = "Referred to LABOR AND INDUSTRY, May 8, 2019 [House]"
+title = "An Act amending the act of November 10, 1999 (P.L.491, No.45), known as the Pennsylvania Construction Code Act, in preliminary provisions, further providing for definitions and for application."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2019/sb453"
+
+[[actions]]
+action = "Referred to"
+body = "LABOR AND INDUSTRY"
+chamber = "senate"
+date = "2019-03-19"
+full_action = "Referred to LABOR AND INDUSTRY, March 19, 2019 [Senate]"
+pn = "0448"
+seq = 1
+
+[[actions]]
+action = "Reported as committed"
+body = "LABOR AND INDUSTRY"
+chamber = "senate"
+date = "2019-04-09"
+full_action = "Reported as committed, April 9, 2019 [Senate]"
+pn = "0448"
+seq = 2
+
+[[actions]]
+action = "First consideration"
+chamber = "senate"
+date = "2019-04-09"
+full_action = "First consideration, April 9, 2019 [Senate]"
+pn = "0448"
+seq = 3
+
+[[actions]]
+action = "Second consideration"
+chamber = "senate"
+date = "2019-05-01"
+full_action = "Second consideration, May 1, 2019 [Senate]"
+pn = "0448"
+seq = 4
+
+[[actions]]
+action = "Amended on third consideration"
+chamber = "senate"
+date = "2019-05-06"
+full_action = "Amended on third consideration, May 6, 2019 (48-0) [Senate]"
+pn = "0716"
+seq = 5
+tally = "48-0"
+
+[[actions]]
+action = "Third consideration and final passage"
+chamber = "senate"
+date = "2019-05-07"
+full_action = "Third consideration and final passage, May 7, 2019 (27-20) [Senate]"
+pn = "0716"
+seq = 6
+tally = "27-20"
+
+[[actions]]
+action = "In the House"
+chamber = "house"
+full_action = "In the House [House]"
+pn = "0716"
+seq = 7
+
+[[actions]]
+action = "Referred to"
+body = "LABOR AND INDUSTRY"
+chamber = "house"
+date = "2019-05-08"
+full_action = "Referred to LABOR AND INDUSTRY, May 8, 2019 [House]"
+pn = "0716"
+seq = 8
+
+[[printers_numbers]]
+pn = "0716"
+seq = 1
+
+[[printers_numbers]]
+pn = "0448"
+seq = 2
+
+[[sponsors]]
+member_id = "ward_judy"
+palegis_name = "J. WARD"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "yaw"
+palegis_name = "YAW"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "phillips_hill"
+palegis_name = "PHILLIPS-HILL"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "folmer"
+palegis_name = "FOLMER"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "vogel"
+palegis_name = "VOGEL"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "martin"
+palegis_name = "MARTIN"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "stefano"
+palegis_name = "STEFANO"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "aument"
+palegis_name = "AUMENT"
+role = "co"
+seq = 7
+
+[[sponsors]]
+member_id = "baker"
+palegis_name = "BAKER"
+role = "co"
+seq = 8
+
+[[sponsors]]
+member_id = "brooks"
+palegis_name = "BROOKS"
+role = "co"
+seq = 9

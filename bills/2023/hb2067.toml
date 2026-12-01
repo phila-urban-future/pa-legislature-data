@@ -1,0 +1,47 @@
+bill_id = "hb2067"
+chamber = "house"
+outcome = "died"
+palegis_id = "20230HB2067"
+prime_sponsor = "brown_marla"
+session_year = "2023"
+status = "Referred to APPROPRIATIONS, Feb. 27, 2024 [House]"
+title = "An Act amending the act of April 9, 1929 (P.L.343, No.176), known as The Fiscal Code, establishing the Professional Nurse Grant Program; providing for duties of Department of Health; and making an appropriation."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2023/hb2067"
+
+[[actions]]
+action = "Referred to"
+body = "APPROPRIATIONS"
+chamber = "house"
+date = "2024-02-27"
+full_action = "Referred to APPROPRIATIONS, Feb. 27, 2024 [House]"
+pn = "2641"
+seq = 1
+
+[[printers_numbers]]
+pn = "2641"
+seq = 1
+
+[[sponsors]]
+member_id = "brown_marla"
+palegis_name = "M. BROWN"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "guenst"
+palegis_name = "GUENST"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "conklin"
+palegis_name = "CONKLIN"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "ciresi"
+palegis_name = "CIRESI"
+role = "co"
+seq = 3

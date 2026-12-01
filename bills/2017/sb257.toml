@@ -1,0 +1,236 @@
+bill_id = "sb257"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20170SB0257"
+prime_sponsor = "ward_kim"
+session_year = "2017"
+status = "Removed from table, Nov. 13, 2018 [House]"
+title = "An Act amending the act of May 17, 1921 (P.L.682, No.284), known as The Insurance Company Law of 1921, providing for quality eye care for insured Pennsylvanians."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2017/sb257"
+
+[[actions]]
+action = "Referred to"
+body = "BANKING AND INSURANCE"
+chamber = "senate"
+date = "2017-01-27"
+full_action = "Referred to BANKING AND INSURANCE, Jan. 27, 2017 [Senate]"
+pn = "0237"
+seq = 1
+
+[[actions]]
+action = "Reported as amended"
+body = "BANKING AND INSURANCE"
+chamber = "senate"
+date = "2018-03-27"
+full_action = "Reported as amended, March 27, 2018 [Senate]"
+pn = "1596"
+seq = 2
+
+[[actions]]
+action = "First consideration"
+chamber = "senate"
+date = "2018-03-27"
+full_action = "First consideration, March 27, 2018 [Senate]"
+pn = "1596"
+seq = 3
+
+[[actions]]
+action = "Second consideration, with amendments"
+chamber = "senate"
+date = "2018-05-21"
+full_action = "Second consideration, with amendments, May 21, 2018 [Senate]"
+pn = "1761"
+seq = 4
+
+[[actions]]
+action = "Re-referred to"
+body = "APPROPRIATIONS"
+chamber = "senate"
+date = "2018-05-21"
+full_action = "Re-referred to APPROPRIATIONS, May 21, 2018 [Senate]"
+pn = "1761"
+seq = 5
+
+[[actions]]
+action = "Re-reported as committed"
+body = "APPROPRIATIONS"
+chamber = "senate"
+date = "2018-05-22"
+full_action = "Re-reported as committed, May 22, 2018 [Senate]"
+pn = "1761"
+seq = 6
+
+[[actions]]
+action = "Third consideration and final passage"
+chamber = "senate"
+date = "2018-05-23"
+full_action = "Third consideration and final passage, May 23, 2018 (49-0) [Senate]"
+pn = "1761"
+seq = 7
+tally = "49-0"
+
+[[actions]]
+action = "In the House"
+chamber = "house"
+full_action = "In the House [House]"
+pn = "1761"
+seq = 8
+
+[[actions]]
+action = "Referred to"
+body = "INSURANCE"
+chamber = "house"
+date = "2018-05-24"
+full_action = "Referred to INSURANCE, May 24, 2018 [House]"
+pn = "1761"
+seq = 9
+
+[[actions]]
+action = "Reported as amended"
+body = "INSURANCE"
+chamber = "house"
+date = "2018-06-21"
+full_action = "Reported as amended, June 21, 2018 [House]"
+pn = "1907"
+seq = 10
+
+[[actions]]
+action = "First consideration"
+chamber = "house"
+date = "2018-06-21"
+full_action = "First consideration, June 21, 2018 [House]"
+pn = "1907"
+seq = 11
+
+[[actions]]
+action = "Laid on the table"
+chamber = "house"
+date = "2018-06-21"
+full_action = "Laid on the table, June 21, 2018 [House]"
+pn = "1907"
+seq = 12
+
+[[actions]]
+action = "Removed from table"
+chamber = "house"
+date = "2018-06-22"
+full_action = "Removed from table, June 22, 2018 [House]"
+pn = "1907"
+seq = 13
+
+[[actions]]
+action = "Laid on the table"
+chamber = "house"
+date = "2018-11-13"
+full_action = "Laid on the table, Nov. 13, 2018 [House]"
+pn = "1907"
+seq = 14
+
+[[actions]]
+action = "Removed from table"
+chamber = "house"
+date = "2018-11-13"
+full_action = "Removed from table, Nov. 13, 2018 [House]"
+pn = "1907"
+seq = 15
+
+[[printers_numbers]]
+pn = "1907"
+seq = 1
+
+[[printers_numbers]]
+pn = "1761"
+seq = 2
+
+[[printers_numbers]]
+pn = "1596"
+seq = 3
+
+[[printers_numbers]]
+pn = "0237"
+seq = 4
+
+[[sponsors]]
+member_id = "ward_kim"
+palegis_name = "WARD"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "white_s41"
+palegis_name = "WHITE"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "scarnati"
+palegis_name = "SCARNATI"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "gordner"
+palegis_name = "GORDNER"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "schwank"
+palegis_name = "SCHWANK"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "brooks"
+palegis_name = "BROOKS"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "folmer"
+palegis_name = "FOLMER"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "yudichak"
+palegis_name = "YUDICHAK"
+role = "co"
+seq = 7
+
+[[sponsors]]
+member_id = "hutchinson"
+palegis_name = "HUTCHINSON"
+role = "co"
+seq = 8
+
+[[sponsors]]
+member_id = "costa"
+palegis_name = "COSTA"
+role = "co"
+seq = 9
+
+[[sponsors]]
+member_id = "stefano"
+palegis_name = "STEFANO"
+role = "co"
+seq = 10
+
+[[sponsors]]
+member_id = "aument"
+palegis_name = "AUMENT"
+role = "co"
+seq = 11
+
+[[sponsors]]
+member_id = "boscola"
+palegis_name = "BOSCOLA"
+role = "co"
+seq = 12
+
+[[sponsors]]
+member_id = "rafferty"
+palegis_name = "RAFFERTY"
+role = "co"
+seq = 13

@@ -1,0 +1,55 @@
+bill_id = "hr287"
+chamber = "house"
+outcome = "passed"
+palegis_id = "20190HR0287"
+prime_sponsor = "briggs"
+session_year = "2019"
+status = "Adopted, May 1, 2019 (194-0) [House]"
+title = 'A Resolution designating April 30, 2019, as "Life Sciences Day" in Pennsylvania.'
+type = "House Resolution"
+url = "https://www.palegis.us/legislation/bills/2019/hr287"
+
+[[actions]]
+action = "INTRODUCED AS NONCONTROVERSIAL RESOLUTION UNDER RULE 35"
+chamber = "house"
+date = "2019-04-30"
+full_action = "INTRODUCED AS NONCONTROVERSIAL RESOLUTION UNDER RULE 35, April 30, 2019 [House]"
+pn = "1623"
+seq = 1
+
+[[actions]]
+action = "Adopted"
+chamber = "house"
+date = "2019-05-01"
+full_action = "Adopted, May 1, 2019 (194-0) [House]"
+pn = "1623"
+seq = 2
+tally = "194-0"
+
+[[printers_numbers]]
+pn = "1623"
+seq = 1
+
+[[sponsors]]
+member_id = "briggs"
+palegis_name = "BRIGGS"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "zimmerman"
+palegis_name = "ZIMMERMAN"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "longietti"
+palegis_name = "LONGIETTI"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "malagari"
+palegis_name = "MALAGARI"
+role = "co"
+seq = 3

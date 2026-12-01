@@ -1,0 +1,53 @@
+bill_id = "sb717"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20190SB0717"
+prime_sponsor = "stefano"
+session_year = "2019"
+status = "Referred to ENVIRONMENTAL RESOURCES AND ENERGY, June 5, 2019 [Senate]"
+title = "An Act amending the act of April 9, 1929 (P.L.343, No.176), known as The Fiscal Code, in oil and gas wells, further providing for legislative findings and for Oil and Gas Lease Fund and establishing the Green Infrastructure Fund."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2019/sb717"
+
+[[actions]]
+action = "Referred to"
+body = "ENVIRONMENTAL RESOURCES AND ENERGY"
+chamber = "senate"
+date = "2019-06-05"
+full_action = "Referred to ENVIRONMENTAL RESOURCES AND ENERGY, June 5, 2019 [Senate]"
+pn = "0877"
+seq = 1
+
+[[printers_numbers]]
+pn = "0877"
+seq = 1
+
+[[sponsors]]
+member_id = "stefano"
+palegis_name = "STEFANO"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "bartolotta"
+palegis_name = "BARTOLOTTA"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "scarnati"
+palegis_name = "SCARNATI"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "yaw"
+palegis_name = "YAW"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "ward_judy"
+palegis_name = "J. WARD"
+role = "co"
+seq = 4

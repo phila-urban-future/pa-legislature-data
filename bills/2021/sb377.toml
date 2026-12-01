@@ -1,0 +1,47 @@
+bill_id = "sb377"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20210SB0377"
+prime_sponsor = "fontana"
+session_year = "2021"
+status = "Referred to EDUCATION, June 7, 2021 [Senate]"
+title = "An Act amending the act of March 10, 1949 (P.L.30, No.14), known as the Public School Code of 1949, establishing the Nellie Bly Scholarship Program; providing for scholarship awards to students in State System of Higher Education institutions and for emergency grants for students; and imposing duties on Department of Education and State System of Higher Education."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2021/sb377"
+
+[[actions]]
+action = "Referred to"
+body = "EDUCATION"
+chamber = "senate"
+date = "2021-06-07"
+full_action = "Referred to EDUCATION, June 7, 2021 [Senate]"
+pn = "0866"
+seq = 1
+
+[[printers_numbers]]
+pn = "0866"
+seq = 1
+
+[[sponsors]]
+member_id = "fontana"
+palegis_name = "FONTANA"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "santarsiero"
+palegis_name = "SANTARSIERO"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "kane"
+palegis_name = "KANE"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "kearney"
+palegis_name = "KEARNEY"
+role = "co"
+seq = 3

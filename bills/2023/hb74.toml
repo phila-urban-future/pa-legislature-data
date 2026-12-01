@@ -1,0 +1,77 @@
+bill_id = "hb74"
+chamber = "house"
+outcome = "died"
+palegis_id = "20230HB0074"
+prime_sponsor = "kerwin"
+session_year = "2023"
+status = "Referred to FINANCE, March 7, 2023 [House]"
+title = "An Act repealing the act of July 13, 1953 (P.L.377, No.85), known as the Use and Storage Tax Act."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2023/hb74"
+
+[[actions]]
+action = "Referred to"
+body = "FINANCE"
+chamber = "house"
+date = "2023-03-07"
+full_action = "Referred to FINANCE, March 7, 2023 [House]"
+pn = "0063"
+seq = 1
+
+[[printers_numbers]]
+pn = "0063"
+seq = 1
+
+[[sponsors]]
+member_id = "kerwin"
+palegis_name = "KERWIN"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "flick"
+palegis_name = "FLICK"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "james"
+palegis_name = "JAMES"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "jozwiak"
+palegis_name = "JOZWIAK"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "moul"
+palegis_name = "MOUL"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "rowe"
+palegis_name = "ROWE"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "smith"
+palegis_name = "SMITH"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "zimmerman"
+palegis_name = "ZIMMERMAN"
+role = "co"
+seq = 7
+
+[[sponsors]]
+member_id = "gillen"
+palegis_name = "GILLEN"
+role = "co"
+seq = 8

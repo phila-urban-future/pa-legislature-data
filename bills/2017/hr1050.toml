@@ -1,0 +1,51 @@
+bill_id = "hr1050"
+chamber = "house"
+outcome = "passed"
+palegis_id = "20170HR1050"
+prime_sponsor = "youngblood"
+session_year = "2017"
+status = "(Remarks see House Journal Page 1120), Sept. 25, 2018 [House]"
+title = 'A Resolution designating the week of September 24 through 30, 2018, as "Diaper Need Awareness Week" in Pennsylvania.'
+type = "House Resolution"
+url = "https://www.palegis.us/legislation/bills/2017/hr1050"
+
+[[actions]]
+action = "INTRODUCED AS NONCONTROVERSIAL RESOLUTION UNDER RULE 35"
+chamber = "house"
+date = "2018-09-13"
+full_action = "INTRODUCED AS NONCONTROVERSIAL RESOLUTION UNDER RULE 35, Sept. 13, 2018 [House]"
+pn = "3986"
+seq = 1
+
+[[actions]]
+action = "Adopted"
+chamber = "house"
+date = "2018-09-25"
+full_action = "Adopted, Sept. 25, 2018 (194-0) [House]"
+pn = "3986"
+seq = 2
+tally = "194-0"
+
+[[actions]]
+action = "(Remarks see House Journal Page"
+chamber = "house"
+date = "2018-09-25"
+full_action = "(Remarks see House Journal Page 1120), Sept. 25, 2018 [House]"
+pn = "3986"
+seq = 3
+
+[[printers_numbers]]
+pn = "3986"
+seq = 1
+
+[[sponsors]]
+member_id = "youngblood"
+palegis_name = "YOUNGBLOOD"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "hill_evans"
+palegis_name = "HILL-EVANS"
+role = "co"
+seq = 1

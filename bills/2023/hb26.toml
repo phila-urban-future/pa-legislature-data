@@ -1,0 +1,83 @@
+bill_id = "hb26"
+chamber = "house"
+outcome = "died"
+palegis_id = "20230HB0026"
+prime_sponsor = "struzzi"
+session_year = "2023"
+status = "Referred to FINANCE, March 7, 2023 [House]"
+title = "An Act amending Title 20 (Decedents, Estates and Fiduciaries) of the Pennsylvania Consolidated Statutes, in dispositions independent of letters, family exemption and probate of wills and grant of letters, further providing for payments to family and funeral directors."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2023/hb26"
+
+[[actions]]
+action = "Referred to"
+body = "FINANCE"
+chamber = "house"
+date = "2023-03-07"
+full_action = "Referred to FINANCE, March 7, 2023 [House]"
+pn = "0016"
+seq = 1
+
+[[printers_numbers]]
+pn = "0016"
+seq = 1
+
+[[sponsors]]
+member_id = "struzzi"
+palegis_name = "STRUZZI"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "armanini"
+palegis_name = "ARMANINI"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "ciresi"
+palegis_name = "CIRESI"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "culver_schlegel"
+palegis_name = "SCHLEGEL CULVER"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "gillen"
+palegis_name = "GILLEN"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "heffley"
+palegis_name = "HEFFLEY"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "pickett"
+palegis_name = "PICKETT"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "rowe"
+palegis_name = "ROWE"
+role = "co"
+seq = 7
+
+[[sponsors]]
+member_id = "smith"
+palegis_name = "SMITH"
+role = "co"
+seq = 8
+
+[[sponsors]]
+member_id = "zimmerman"
+palegis_name = "ZIMMERMAN"
+role = "co"
+seq = 9

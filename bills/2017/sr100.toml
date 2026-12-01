@@ -1,0 +1,36 @@
+bill_id = "sr100"
+chamber = "senate"
+outcome = "passed"
+palegis_id = "20170SR0100"
+prime_sponsor = "yaw"
+session_year = "2017"
+status = "(Remarks see Senate Journal Page 420), April 26, 2017 [Senate]"
+title = 'A Resolution designating the week of May 7 through 13, 2017, as "Drinking Water Week" in Pennsylvania.'
+type = "Senate Resolution"
+url = "https://www.palegis.us/legislation/bills/2017/sr100"
+
+[[actions]]
+action = "Introduced and adopted"
+chamber = "senate"
+date = "2017-04-26"
+full_action = "Introduced and adopted, April 26, 2017 [Senate]"
+pn = "0771"
+seq = 1
+
+[[actions]]
+action = "(Remarks see Senate Journal Page"
+chamber = "senate"
+date = "2017-04-26"
+full_action = "(Remarks see Senate Journal Page 420), April 26, 2017 [Senate]"
+pn = "0771"
+seq = 2
+
+[[printers_numbers]]
+pn = "0771"
+seq = 1
+
+[[sponsors]]
+member_id = "yaw"
+palegis_name = "YAW"
+role = "prime"
+seq = 0

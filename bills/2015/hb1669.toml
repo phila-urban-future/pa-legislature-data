@@ -1,0 +1,59 @@
+bill_id = "hb1669"
+chamber = "house"
+outcome = "died"
+palegis_id = "20150HB1669"
+prime_sponsor = "gillespie"
+session_year = "2015"
+status = "Referred to INSURANCE, Oct. 28, 2015 [House]"
+title = "An Act amending the act of May 17, 1921 (P.L.789, No.285), known as The Insurance Department Act of 1921, providing for self-service storage facility insurance."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2015/hb1669"
+
+[[actions]]
+action = "Referred to"
+body = "INSURANCE"
+chamber = "house"
+date = "2015-10-28"
+full_action = "Referred to INSURANCE, Oct. 28, 2015 [House]"
+pn = "2470"
+seq = 1
+
+[[printers_numbers]]
+pn = "2470"
+seq = 1
+
+[[sponsors]]
+member_id = "gillespie"
+palegis_name = "GILLESPIE"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "zimmerman"
+palegis_name = "ZIMMERMAN"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "lawrence"
+palegis_name = "LAWRENCE"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "harris_h82"
+palegis_name = "A. HARRIS"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "schemel"
+palegis_name = "SCHEMEL"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "thomas"
+palegis_name = "THOMAS"
+role = "co"
+seq = 5

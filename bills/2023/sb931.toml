@@ -1,0 +1,47 @@
+bill_id = "sb931"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20230SB0931"
+prime_sponsor = "boscola"
+session_year = "2023"
+status = "Referred to EDUCATION, Sept. 14, 2023 [Senate]"
+title = "An Act amending the act of March 10, 1949 (P.L.30, No.14), known as the Public School Code of 1949, providing for School District Shared Services Incentive Grant Program."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2023/sb931"
+
+[[actions]]
+action = "Referred to"
+body = "EDUCATION"
+chamber = "senate"
+date = "2023-09-14"
+full_action = "Referred to EDUCATION, Sept. 14, 2023 [Senate]"
+pn = "1089"
+seq = 1
+
+[[printers_numbers]]
+pn = "1089"
+seq = 1
+
+[[sponsors]]
+member_id = "boscola"
+palegis_name = "BOSCOLA"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "fontana"
+palegis_name = "FONTANA"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "laughlin"
+palegis_name = "LAUGHLIN"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "kane"
+palegis_name = "KANE"
+role = "co"
+seq = 3

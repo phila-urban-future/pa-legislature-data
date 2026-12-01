@@ -1,0 +1,70 @@
+bill_id = "hb1390"
+chamber = "house"
+outcome = "died"
+palegis_id = "20170HB1390"
+prime_sponsor = "kavulich"
+session_year = "2017"
+status = "Laid on the table, June 28, 2017 [House]"
+title = "An Act amending the act of March 4, 1971 (P.L.6, No.2), known as the Tax Reform Code of 1971, in personal income tax, further providing for operational provisions."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2017/hb1390"
+
+[[actions]]
+action = "Referred to"
+body = "FINANCE"
+chamber = "house"
+date = "2017-05-18"
+full_action = "Referred to FINANCE, May 18, 2017 [House]"
+pn = "1751"
+seq = 1
+
+[[actions]]
+action = "Reported as committed"
+body = "FINANCE"
+chamber = "house"
+date = "2017-05-23"
+full_action = "Reported as committed, May 23, 2017 [House]"
+pn = "1751"
+seq = 2
+
+[[actions]]
+action = "First consideration"
+chamber = "house"
+date = "2017-05-23"
+full_action = "First consideration, May 23, 2017 [House]"
+pn = "1751"
+seq = 3
+
+[[actions]]
+action = "Laid on the table"
+chamber = "house"
+date = "2017-05-23"
+full_action = "Laid on the table, May 23, 2017 [House]"
+pn = "1751"
+seq = 4
+
+[[actions]]
+action = "Removed from table"
+chamber = "house"
+date = "2017-06-28"
+full_action = "Removed from table, June 28, 2017 [House]"
+pn = "1751"
+seq = 5
+
+[[actions]]
+action = "Laid on the table"
+chamber = "house"
+date = "2017-06-28"
+full_action = "Laid on the table, June 28, 2017 [House]"
+pn = "1751"
+seq = 6
+
+[[printers_numbers]]
+pn = "1751"
+seq = 1
+
+[[sponsors]]
+member_id = "kavulich"
+palegis_name = "KAVULICH"
+role = "prime"
+seq = 0

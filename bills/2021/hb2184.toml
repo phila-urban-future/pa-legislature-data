@@ -1,0 +1,59 @@
+bill_id = "hb2184"
+chamber = "house"
+outcome = "died"
+palegis_id = "20210HB2184"
+prime_sponsor = "cruz"
+session_year = "2021"
+status = "Referred to TRANSPORTATION, Dec. 22, 2021 [House]"
+title = "An Act amending Title 75 (Vehicles) of the Pennsylvania Consolidated Statutes, in miscellaneous provisions relating to offenses in general, further providing for obstruction to driving view or mechanism."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2021/hb2184"
+
+[[actions]]
+action = "Referred to"
+body = "TRANSPORTATION"
+chamber = "house"
+date = "2021-12-22"
+full_action = "Referred to TRANSPORTATION, Dec. 22, 2021 [House]"
+pn = "2550"
+seq = 1
+
+[[printers_numbers]]
+pn = "2550"
+seq = 1
+
+[[sponsors]]
+member_id = "cruz"
+palegis_name = "CRUZ"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "deluca"
+palegis_name = "DeLUCA"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "neilson"
+palegis_name = "NEILSON"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "mcneill"
+palegis_name = "McNEILL"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "mackenzie"
+palegis_name = "M. MACKENZIE"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "sanchez"
+palegis_name = "SANCHEZ"
+role = "co"
+seq = 5

@@ -1,0 +1,41 @@
+bill_id = "hb1282"
+chamber = "house"
+outcome = "died"
+palegis_id = "20170HB1282"
+prime_sponsor = "quinn"
+session_year = "2017"
+status = "Referred to GAMING OVERSIGHT, April 25, 2017 [House]"
+title = "An Act amending Title 4 (Amusements) of the Pennsylvania Consolidated Statutes, in Pennsylvania Gaming Control Board, providing for auction of slot machine license; and, in licensees, further providing for Category 2 slot machine license and for number of slot machine licenses."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2017/hb1282"
+
+[[actions]]
+action = "Referred to"
+body = "GAMING OVERSIGHT"
+chamber = "house"
+date = "2017-04-25"
+full_action = "Referred to GAMING OVERSIGHT, April 25, 2017 [House]"
+pn = "1559"
+seq = 1
+
+[[printers_numbers]]
+pn = "1559"
+seq = 1
+
+[[sponsors]]
+member_id = "quinn"
+palegis_name = "M. QUINN"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "dunbar"
+palegis_name = "DUNBAR"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "millard"
+palegis_name = "MILLARD"
+role = "co"
+seq = 2

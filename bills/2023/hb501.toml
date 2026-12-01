@@ -1,0 +1,77 @@
+bill_id = "hb501"
+chamber = "house"
+outcome = "died"
+palegis_id = "20230HB0501"
+prime_sponsor = "guenst"
+session_year = "2023"
+status = "Referred to VETERANS AFFAIRS AND EMERGENCY PREPAREDNESS, March 17, 2023 [House]"
+title = "An Act providing funding to the Department of Military and Veterans Affairs for the purpose of providing current service members and veterans with access to high-definition fiber tracking brain scans and supporting ongoing clinical research in this Commonwealth involving traumatic brain injuries; and making an appropriation."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2023/hb501"
+
+[[actions]]
+action = "Referred to"
+body = "VETERANS AFFAIRS AND EMERGENCY PREPAREDNESS"
+chamber = "house"
+date = "2023-03-17"
+full_action = "Referred to VETERANS AFFAIRS AND EMERGENCY PREPAREDNESS, March 17, 2023 [House]"
+pn = "0470"
+seq = 1
+
+[[printers_numbers]]
+pn = "0470"
+seq = 1
+
+[[sponsors]]
+member_id = "guenst"
+palegis_name = "GUENST"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "schlossberg"
+palegis_name = "SCHLOSSBERG"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "rabb"
+palegis_name = "RABB"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "hill_evans"
+palegis_name = "HILL-EVANS"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "sanchez"
+palegis_name = "SANCHEZ"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "madden"
+palegis_name = "MADDEN"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "freeman"
+palegis_name = "FREEMAN"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "sturla"
+palegis_name = "STURLA"
+role = "co"
+seq = 7
+
+[[sponsors]]
+member_id = "o_mara"
+palegis_name = "O'MARA"
+role = "co"
+seq = 8

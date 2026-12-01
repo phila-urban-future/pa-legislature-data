@@ -14,7 +14,7 @@ set -euo pipefail
 cd "$(git rev-parse --show-toplevel)"
 work="${1:-build/check}"
 axi="npx -y gitsheets-axi@2.11.0"
-sheets="members bills districts"
+sheets="members bills districts committees"
 
 rm -rf "$work"
 mkdir -p "$work/ndjson"

@@ -1,0 +1,47 @@
+bill_id = "hb1923"
+chamber = "house"
+outcome = "died"
+palegis_id = "20230HB1923"
+prime_sponsor = "mackenzie"
+session_year = "2023"
+status = "Referred to STATE GOVERNMENT, Dec. 28, 2023 [House]"
+title = "An Act selecting, designating and adopting the Pennsylvania March as the official march of the Commonwealth of Pennsylvania."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2023/hb1923"
+
+[[actions]]
+action = "Referred to"
+body = "STATE GOVERNMENT"
+chamber = "house"
+date = "2023-12-28"
+full_action = "Referred to STATE GOVERNMENT, Dec. 28, 2023 [House]"
+pn = "2455"
+seq = 1
+
+[[printers_numbers]]
+pn = "2455"
+seq = 1
+
+[[sponsors]]
+member_id = "mackenzie"
+palegis_name = "M. MACKENZIE"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "mackenzie_h187"
+palegis_name = "R. MACKENZIE"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "kauffman"
+palegis_name = "KAUFFMAN"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "neilson"
+palegis_name = "NEILSON"
+role = "co"
+seq = 3

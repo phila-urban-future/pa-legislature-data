@@ -1,0 +1,67 @@
+bill_id = "hr17-ss1"
+chamber = "house"
+outcome = "passed"
+palegis_id = "20231HR0017"
+prime_sponsor = "schweyer"
+session_year = "2023"
+special_session = 1
+status = "(Remarks see House Journal Page ), Feb. 21, 2023 [House]"
+title = "A Resolution providing for the adoption of a temporary rule relating to the consideration of a resolution providing for the Operating Rules For The Special Session On Providing Justice To Otherwise Barred Victims Of Childhood Sexual Abuse (Special Session No. 1)."
+type = "House Resolution"
+url = "https://www.palegis.us/legislation/bills/2023/hr17-ss1"
+
+[[actions]]
+action = "Introduced"
+chamber = "house"
+date = "2023-02-21"
+full_action = "Introduced, Feb. 21, 2023 [House]"
+pn = "0002"
+seq = 1
+
+[[actions]]
+action = "Motion for the previous question"
+chamber = "house"
+date = "2023-02-21"
+full_action = "Motion for the previous question, Feb. 21, 2023 (102-99) [House]"
+pn = "0002"
+seq = 2
+tally = "102-99"
+
+[[actions]]
+action = "Adopted"
+chamber = "house"
+date = "2023-02-21"
+full_action = "Adopted, Feb. 21, 2023 (102-99) [House]"
+pn = "0002"
+seq = 3
+tally = "102-99"
+
+[[actions]]
+action = "(Remarks see House Journal Page"
+chamber = "house"
+date = "2023-02-21"
+full_action = "(Remarks see House Journal Page ), Feb. 21, 2023 [House]"
+pn = "0002"
+seq = 4
+
+[[printers_numbers]]
+pn = "0002"
+seq = 1
+
+[[sponsors]]
+member_id = "schweyer"
+palegis_name = "SCHWEYER"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "briggs"
+palegis_name = "BRIGGS"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "cephas"
+palegis_name = "CEPHAS"
+role = "co"
+seq = 2

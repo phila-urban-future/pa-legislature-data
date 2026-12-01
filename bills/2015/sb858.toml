@@ -1,0 +1,59 @@
+bill_id = "sb858"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20150SB0858"
+prime_sponsor = "argall"
+session_year = "2015"
+status = "Referred to FINANCE, May 29, 2015 [Senate]"
+title = 'An Act amending the act of May 30, 1984 (P.L.345, No.69), known as the First Class City Business Tax Reform Act, further defining "business."'
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2015/sb858"
+
+[[actions]]
+action = "Referred to"
+body = "FINANCE"
+chamber = "senate"
+date = "2015-05-29"
+full_action = "Referred to FINANCE, May 29, 2015 [Senate]"
+pn = "0971"
+seq = 1
+
+[[printers_numbers]]
+pn = "0971"
+seq = 1
+
+[[sponsors]]
+member_id = "argall"
+palegis_name = "ARGALL"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "dinniman"
+palegis_name = "DINNIMAN"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "rafferty"
+palegis_name = "RAFFERTY"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "scarnati"
+palegis_name = "SCARNATI"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "scavello"
+palegis_name = "SCAVELLO"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "alloway"
+palegis_name = "ALLOWAY"
+role = "co"
+seq = 5

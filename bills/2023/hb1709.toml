@@ -1,0 +1,83 @@
+bill_id = "hb1709"
+chamber = "house"
+outcome = "died"
+palegis_id = "20230HB1709"
+prime_sponsor = "diamond"
+session_year = "2023"
+status = "Referred to STATE GOVERNMENT, Sept. 25, 2023 [House]"
+title = "An Act amending the act of June 3, 1937 (P.L.1333, No.320), known as the Pennsylvania Election Code, in nomination of candidates, further providing for affidavits of candidates and for nominations by political bodies."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2023/hb1709"
+
+[[actions]]
+action = "Referred to"
+body = "STATE GOVERNMENT"
+chamber = "house"
+date = "2023-09-25"
+full_action = "Referred to STATE GOVERNMENT, Sept. 25, 2023 [House]"
+pn = "2023"
+seq = 1
+
+[[printers_numbers]]
+pn = "2023"
+seq = 1
+
+[[sponsors]]
+member_id = "diamond"
+palegis_name = "DIAMOND"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "hamm"
+palegis_name = "HAMM"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "stehr"
+palegis_name = "STEHR"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "gillen"
+palegis_name = "GILLEN"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "rozzi"
+palegis_name = "ROZZI"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "kauffman"
+palegis_name = "KAUFFMAN"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "james"
+palegis_name = "JAMES"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "moul"
+palegis_name = "MOUL"
+role = "co"
+seq = 7
+
+[[sponsors]]
+member_id = "banta"
+palegis_name = "BANTA"
+role = "co"
+seq = 8
+
+[[sponsors]]
+member_id = "krupa"
+palegis_name = "KRUPA"
+role = "co"
+seq = 9

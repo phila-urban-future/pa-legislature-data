@@ -1,0 +1,53 @@
+bill_id = "hb2032"
+chamber = "house"
+outcome = "died"
+palegis_id = "20170HB2032"
+prime_sponsor = "evankovich"
+session_year = "2017"
+status = "Referred to TRANSPORTATION, Jan. 24, 2018 [House]"
+title = "An Act amending Title 75 (Vehicles) of the Pennsylvania Consolidated Statutes, in rules of the road in general, further providing for restrictions on use of limited access highways, providing for commuter lanes program and imposing penalties."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2017/hb2032"
+
+[[actions]]
+action = "Referred to"
+body = "TRANSPORTATION"
+chamber = "house"
+date = "2018-01-24"
+full_action = "Referred to TRANSPORTATION, Jan. 24, 2018 [House]"
+pn = "2933"
+seq = 1
+
+[[printers_numbers]]
+pn = "2933"
+seq = 1
+
+[[sponsors]]
+member_id = "evankovich"
+palegis_name = "EVANKOVICH"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "deluca"
+palegis_name = "DeLUCA"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "roebuck"
+palegis_name = "ROEBUCK"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "quinn"
+palegis_name = "M. QUINN"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "lawrence"
+palegis_name = "LAWRENCE"
+role = "co"
+seq = 4

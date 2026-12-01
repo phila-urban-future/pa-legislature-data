@@ -1,0 +1,101 @@
+bill_id = "hr23"
+chamber = "house"
+outcome = "died"
+palegis_id = "20210HR0023"
+prime_sponsor = "culver_schlegel"
+session_year = "2021"
+status = "Referred to HEALTH, Jan. 25, 2021 [House]"
+title = """A Resolution designating the month of April 2021 as "Sjogren's Syndrome Awareness Month" in Pennsylvania."""
+type = "House Resolution"
+url = "https://www.palegis.us/legislation/bills/2021/hr23"
+
+[[actions]]
+action = "Referred to"
+body = "HEALTH"
+chamber = "house"
+date = "2021-01-25"
+full_action = "Referred to HEALTH, Jan. 25, 2021 [House]"
+pn = "0221"
+seq = 1
+
+[[printers_numbers]]
+pn = "0221"
+seq = 1
+
+[[sponsors]]
+member_id = "culver_schlegel"
+palegis_name = "SCHLEGEL CULVER"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "ryan"
+palegis_name = "RYAN"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "boback"
+palegis_name = "BOBACK"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "schmitt"
+palegis_name = "SCHMITT"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "hennessey"
+palegis_name = "HENNESSEY"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "millard"
+palegis_name = "MILLARD"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "pickett"
+palegis_name = "PICKETT"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "kinsey"
+palegis_name = "KINSEY"
+role = "co"
+seq = 7
+
+[[sponsors]]
+member_id = "longietti"
+palegis_name = "LONGIETTI"
+role = "co"
+seq = 8
+
+[[sponsors]]
+member_id = "irvin"
+palegis_name = "IRVIN"
+role = "co"
+seq = 9
+
+[[sponsors]]
+member_id = "neilson"
+palegis_name = "NEILSON"
+role = "co"
+seq = 10
+
+[[sponsors]]
+member_id = "burns"
+palegis_name = "BURNS"
+role = "co"
+seq = 11
+
+[[sponsors]]
+member_id = "webster"
+palegis_name = "WEBSTER"
+role = "co"
+seq = 12

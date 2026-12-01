@@ -1,0 +1,53 @@
+bill_id = "hb1506"
+chamber = "house"
+outcome = "died"
+palegis_id = "20170HB1506"
+prime_sponsor = "brown_h190"
+session_year = "2017"
+status = "Referred to INSURANCE, June 6, 2017 [House]"
+title = "An Act amending the act of May 17, 1921 (P.L.789, No.285), known as The Insurance Department Act of 1921, in insurance producers, providing for use of credit history of insured."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2017/hb1506"
+
+[[actions]]
+action = "Referred to"
+body = "INSURANCE"
+chamber = "house"
+date = "2017-06-06"
+full_action = "Referred to INSURANCE, June 6, 2017 [House]"
+pn = "1925"
+seq = 1
+
+[[printers_numbers]]
+pn = "1925"
+seq = 1
+
+[[sponsors]]
+member_id = "brown_h190"
+palegis_name = "V. BROWN"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "bullock"
+palegis_name = "BULLOCK"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "thomas"
+palegis_name = "THOMAS"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "youngblood"
+palegis_name = "YOUNGBLOOD"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "vazquez"
+palegis_name = "VAZQUEZ"
+role = "co"
+seq = 4

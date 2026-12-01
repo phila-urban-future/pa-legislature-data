@@ -1,0 +1,53 @@
+bill_id = "sb480"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20150SB0480"
+prime_sponsor = "vogel"
+session_year = "2015"
+status = "Referred to FINANCE, Feb. 13, 2015 [Senate]"
+title = "An Act amending the act of March 4, 1971 (P.L.6, No.2), known as the Tax Reform Code of 1971, in tax for education, further providing for exclusions from tax."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2015/sb480"
+
+[[actions]]
+action = "Referred to"
+body = "FINANCE"
+chamber = "senate"
+date = "2015-02-13"
+full_action = "Referred to FINANCE, Feb. 13, 2015 [Senate]"
+pn = "0438"
+seq = 1
+
+[[printers_numbers]]
+pn = "0438"
+seq = 1
+
+[[sponsors]]
+member_id = "vogel"
+palegis_name = "VOGEL"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "scavello"
+palegis_name = "SCAVELLO"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "stefano"
+palegis_name = "STEFANO"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "ward_kim"
+palegis_name = "WARD"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "wozniak"
+palegis_name = "WOZNIAK"
+role = "co"
+seq = 4

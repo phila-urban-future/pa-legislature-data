@@ -1,0 +1,107 @@
+bill_id = "hr103"
+chamber = "house"
+outcome = "died"
+palegis_id = "20170HR0103"
+prime_sponsor = "dush_h66"
+session_year = "2017"
+status = "Referred to CONSUMER AFFAIRS, March 1, 2017 [House]"
+title = "A Resolution urging the Congress of the United States to take action to provide for the security and resilience of the nation's electric grid."
+type = "House Resolution"
+url = "https://www.palegis.us/legislation/bills/2017/hr103"
+
+[[actions]]
+action = "Referred to"
+body = "CONSUMER AFFAIRS"
+chamber = "house"
+date = "2017-03-01"
+full_action = "Referred to CONSUMER AFFAIRS, March 1, 2017 [House]"
+pn = "0707"
+seq = 1
+
+[[printers_numbers]]
+pn = "0707"
+seq = 1
+
+[[sponsors]]
+member_id = "dush_h66"
+palegis_name = "DUSH"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "baker_h68"
+palegis_name = "BAKER"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "barrar"
+palegis_name = "BARRAR"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "costa_h21"
+palegis_name = "D. COSTA"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "irvin"
+palegis_name = "IRVIN"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "longietti"
+palegis_name = "LONGIETTI"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "mcneill"
+palegis_name = "McNEILL"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "pickett"
+palegis_name = "PICKETT"
+role = "co"
+seq = 7
+
+[[sponsors]]
+member_id = "readshaw"
+palegis_name = "READSHAW"
+role = "co"
+seq = 8
+
+[[sponsors]]
+member_id = "ryan"
+palegis_name = "RYAN"
+role = "co"
+seq = 9
+
+[[sponsors]]
+member_id = "toepel"
+palegis_name = "TOEPEL"
+role = "co"
+seq = 10
+
+[[sponsors]]
+member_id = "ward_h80"
+palegis_name = "WARD"
+role = "co"
+seq = 11
+
+[[sponsors]]
+member_id = "zimmerman"
+palegis_name = "ZIMMERMAN"
+role = "co"
+seq = 12
+
+[[sponsors]]
+member_id = "gillen"
+palegis_name = "GILLEN"
+role = "co"
+seq = 13

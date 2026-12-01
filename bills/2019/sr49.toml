@@ -1,0 +1,94 @@
+bill_id = "sr49"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20190SR0049"
+prime_sponsor = "street"
+session_year = "2019"
+status = "Laid on the table (Pursuant to Senate Rule 9), Sept. 23, 2019 [Senate]"
+title = "A Resolution urging the President and the Congress of the United States to enact H.Res. 1595 or similar legislation to remove the obstacles preventing financial institutions from providing banking services to cannabis-related businesses operating under state law."
+type = "Senate Resolution"
+url = "https://www.palegis.us/legislation/bills/2019/sr49"
+
+[[actions]]
+action = "Referred to"
+body = "BANKING AND INSURANCE"
+chamber = "senate"
+date = "2019-03-28"
+full_action = "Referred to BANKING AND INSURANCE, March 28, 2019 [Senate]"
+pn = "0518"
+seq = 1
+
+[[actions]]
+action = "Reported as committed"
+body = "BANKING AND INSURANCE"
+chamber = "senate"
+date = "2019-06-10"
+full_action = "Reported as committed, June 10, 2019 [Senate]"
+pn = "0518"
+seq = 2
+
+[[actions]]
+action = "Laid on the table (Pursuant to Senate Rule 9)"
+chamber = "senate"
+date = "2019-09-23"
+full_action = "Laid on the table (Pursuant to Senate Rule 9), Sept. 23, 2019 [Senate]"
+pn = "0518"
+seq = 3
+
+[[printers_numbers]]
+pn = "0518"
+seq = 1
+
+[[sponsors]]
+member_id = "street"
+palegis_name = "STREET"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "folmer"
+palegis_name = "FOLMER"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "farnese"
+palegis_name = "FARNESE"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "collett"
+palegis_name = "COLLETT"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "leach"
+palegis_name = "LEACH"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "schwank"
+palegis_name = "SCHWANK"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "brewster"
+palegis_name = "BREWSTER"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "tartaglione"
+palegis_name = "TARTAGLIONE"
+role = "co"
+seq = 7
+
+[[sponsors]]
+member_id = "costa"
+palegis_name = "COSTA"
+role = "co"
+seq = 8

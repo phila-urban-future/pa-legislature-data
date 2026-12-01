@@ -1,0 +1,53 @@
+bill_id = "hb2869"
+chamber = "house"
+outcome = "died"
+palegis_id = "20210HB2869"
+prime_sponsor = "howard"
+session_year = "2021"
+status = "Referred to FINANCE, Oct. 6, 2022 [House]"
+title = "An Act amending the act of March 4, 1971 (P.L.6, No.2), known as the Tax Reform Code of 1971, providing for phoenix employee and returnship tax credits; and imposing penalties."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2021/hb2869"
+
+[[actions]]
+action = "Referred to"
+body = "FINANCE"
+chamber = "house"
+date = "2022-10-06"
+full_action = "Referred to FINANCE, Oct. 6, 2022 [House]"
+pn = "3542"
+seq = 1
+
+[[printers_numbers]]
+pn = "3542"
+seq = 1
+
+[[sponsors]]
+member_id = "howard"
+palegis_name = "HOWARD"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "schlossberg"
+palegis_name = "SCHLOSSBERG"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "sanchez"
+palegis_name = "SANCHEZ"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "delloso"
+palegis_name = "DELLOSO"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "madden"
+palegis_name = "MADDEN"
+role = "co"
+seq = 4

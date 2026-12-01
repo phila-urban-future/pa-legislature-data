@@ -1,0 +1,29 @@
+bill_id = "hr601"
+chamber = "house"
+outcome = "died"
+palegis_id = "20190HR0601"
+prime_sponsor = "grove"
+session_year = "2019"
+status = "Referred to RULES, Oct. 30, 2019 [House]"
+title = "A Resolution amending House Rule 17, further providing for order of business; adding House Rule 17(a), providing for special order of business; and amending House Rule 35, further providing for House and concurrent resolutions."
+type = "House Resolution"
+url = "https://www.palegis.us/legislation/bills/2019/hr601"
+
+[[actions]]
+action = "Referred to"
+body = "RULES"
+chamber = "house"
+date = "2019-10-30"
+full_action = "Referred to RULES, Oct. 30, 2019 [House]"
+pn = "2823"
+seq = 1
+
+[[printers_numbers]]
+pn = "2823"
+seq = 1
+
+[[sponsors]]
+member_id = "grove"
+palegis_name = "GROVE"
+role = "prime"
+seq = 0

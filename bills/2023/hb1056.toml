@@ -1,0 +1,77 @@
+bill_id = "hb1056"
+chamber = "house"
+outcome = "died"
+palegis_id = "20230HB1056"
+prime_sponsor = "malagari"
+session_year = "2023"
+status = "Referred to TRANSPORTATION, April 28, 2023 [House]"
+title = "An Act amending Title 75 (Vehicles) of the Pennsylvania Consolidated Statutes, in general provisions, further providing for definitions; in general provisions relating to operation of vehicles, further providing for traffic-control signals and for pedestrian-control signals; in special vehicles and pedestrians, further providing for right-of-way of pedestrians in crosswalks; and imposing penalties."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2023/hb1056"
+
+[[actions]]
+action = "Referred to"
+body = "TRANSPORTATION"
+chamber = "house"
+date = "2023-04-28"
+full_action = "Referred to TRANSPORTATION, April 28, 2023 [House]"
+pn = "1070"
+seq = 1
+
+[[printers_numbers]]
+pn = "1070"
+seq = 1
+
+[[sponsors]]
+member_id = "malagari"
+palegis_name = "MALAGARI"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "hohenstein"
+palegis_name = "HOHENSTEIN"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "sanchez"
+palegis_name = "SANCHEZ"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "kinsey"
+palegis_name = "KINSEY"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "hill_evans"
+palegis_name = "HILL-EVANS"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "warren"
+palegis_name = "WARREN"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "khan"
+palegis_name = "KHAN"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "ryncavage"
+palegis_name = "RYNCAVAGE"
+role = "co"
+seq = 7
+
+[[sponsors]]
+member_id = "green"
+palegis_name = "GREEN"
+role = "co"
+seq = 8

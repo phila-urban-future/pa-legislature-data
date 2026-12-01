@@ -1,0 +1,71 @@
+bill_id = "hb961"
+chamber = "house"
+outcome = "died"
+palegis_id = "20150HB0961"
+prime_sponsor = "longietti"
+session_year = "2015"
+status = "Referred to INSURANCE, April 10, 2015 [House]"
+title = "An Act amending the act of December 15, 1982 (P.L.1291, No.292), known as the Medicare Supplement Insurance Act, providing for the return of premium funds under certain circumstances."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2015/hb961"
+
+[[actions]]
+action = "Referred to"
+body = "INSURANCE"
+chamber = "house"
+date = "2015-04-10"
+full_action = "Referred to INSURANCE, April 10, 2015 [House]"
+pn = "1176"
+seq = 1
+
+[[printers_numbers]]
+pn = "1176"
+seq = 1
+
+[[sponsors]]
+member_id = "longietti"
+palegis_name = "LONGIETTI"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "harkins"
+palegis_name = "HARKINS"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "cohen"
+palegis_name = "COHEN"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "kotik"
+palegis_name = "KOTIK"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "mcneill"
+palegis_name = "McNEILL"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "thomas"
+palegis_name = "THOMAS"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "bradford"
+palegis_name = "BRADFORD"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "murt"
+palegis_name = "MURT"
+role = "co"
+seq = 7

@@ -1,0 +1,47 @@
+bill_id = "hr257"
+chamber = "house"
+outcome = "died"
+palegis_id = "20230HR0257"
+prime_sponsor = "rigby"
+session_year = "2023"
+status = "Referred to ENVIRONMENTAL RESOURCES AND ENERGY, Nov. 2, 2023 [House]"
+title = "A Resolution urging the Department of Environmental Protection, as a result of the findings of the Legislative Budget and Finance Committee's report, Proposed Revisions to Biosolids General Permits PAG-07, PAG-08, and PAG-09, not to implement the proposed revisions."
+type = "House Resolution"
+url = "https://www.palegis.us/legislation/bills/2023/hr257"
+
+[[actions]]
+action = "Referred to"
+body = "ENVIRONMENTAL RESOURCES AND ENERGY"
+chamber = "house"
+date = "2023-11-02"
+full_action = "Referred to ENVIRONMENTAL RESOURCES AND ENERGY, Nov. 2, 2023 [House]"
+pn = "2251"
+seq = 1
+
+[[printers_numbers]]
+pn = "2251"
+seq = 1
+
+[[sponsors]]
+member_id = "rigby"
+palegis_name = "RIGBY"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "oberlander"
+palegis_name = "OBERLANDER"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "causer"
+palegis_name = "CAUSER"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "zimmerman"
+palegis_name = "ZIMMERMAN"
+role = "co"
+seq = 3

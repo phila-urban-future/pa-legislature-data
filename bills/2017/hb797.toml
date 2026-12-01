@@ -1,0 +1,53 @@
+bill_id = "hb797"
+chamber = "house"
+outcome = "died"
+palegis_id = "20170HB0797"
+prime_sponsor = "davis"
+session_year = "2017"
+status = "Referred to ENVIRONMENTAL RESOURCES AND ENERGY, March 10, 2017 [House]"
+title = "An Act providing for hearing on purchase of wetlands and for notice of purchase of wetlands."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2017/hb797"
+
+[[actions]]
+action = "Referred to"
+body = "ENVIRONMENTAL RESOURCES AND ENERGY"
+chamber = "house"
+date = "2017-03-10"
+full_action = "Referred to ENVIRONMENTAL RESOURCES AND ENERGY, March 10, 2017 [House]"
+pn = "0876"
+seq = 1
+
+[[printers_numbers]]
+pn = "0876"
+seq = 1
+
+[[sponsors]]
+member_id = "davis"
+palegis_name = "DAVIS"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "matzie"
+palegis_name = "MATZIE"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "mcneill"
+palegis_name = "McNEILL"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "murt"
+palegis_name = "MURT"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "thomas"
+palegis_name = "THOMAS"
+role = "co"
+seq = 4

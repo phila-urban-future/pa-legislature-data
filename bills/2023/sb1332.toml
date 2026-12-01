@@ -1,0 +1,47 @@
+bill_id = "sb1332"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20230SB1332"
+prime_sponsor = "street"
+session_year = "2023"
+status = "Referred to STATE GOVERNMENT, Sept. 27, 2024 [Senate]"
+title = "An Act authorizing the Department of General Services, with the approval of the Governor, to grant and convey to the Philadelphia Housing Authority certain lands situate in the City of Philadelphia, Philadelphia County."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2023/sb1332"
+
+[[actions]]
+action = "Referred to"
+body = "STATE GOVERNMENT"
+chamber = "senate"
+date = "2024-09-27"
+full_action = "Referred to STATE GOVERNMENT, Sept. 27, 2024 [Senate]"
+pn = "1908"
+seq = 1
+
+[[printers_numbers]]
+pn = "1908"
+seq = 1
+
+[[sponsors]]
+member_id = "street"
+palegis_name = "STREET"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "fontana"
+palegis_name = "FONTANA"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "costa"
+palegis_name = "COSTA"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "brewster"
+palegis_name = "BREWSTER"
+role = "co"
+seq = 3

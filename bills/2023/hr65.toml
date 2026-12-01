@@ -1,0 +1,83 @@
+bill_id = "hr65"
+chamber = "house"
+outcome = "died"
+palegis_id = "20230HR0065"
+prime_sponsor = "howard"
+session_year = "2023"
+status = "Referred to GAME AND FISHERIES, April 4, 2023 [House]"
+title = "A Resolution directing the Joint State Government Commission to conduct a study on the current status of bat species located in this Commonwealth and management and conservation efforts that have been undertaken to protect and bolster bat populations and to issue a report of its findings and recommendations to the General Assembly."
+type = "House Resolution"
+url = "https://www.palegis.us/legislation/bills/2023/hr65"
+
+[[actions]]
+action = "Referred to"
+body = "GAME AND FISHERIES"
+chamber = "house"
+date = "2023-04-04"
+full_action = "Referred to GAME AND FISHERIES, April 4, 2023 [House]"
+pn = "0815"
+seq = 1
+
+[[printers_numbers]]
+pn = "0815"
+seq = 1
+
+[[sponsors]]
+member_id = "howard"
+palegis_name = "HOWARD"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "rabb"
+palegis_name = "RABB"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "madden"
+palegis_name = "MADDEN"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "sanchez"
+palegis_name = "SANCHEZ"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "sappey"
+palegis_name = "SAPPEY"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "khan"
+palegis_name = "KHAN"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "brennan"
+palegis_name = "BRENNAN"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "james"
+palegis_name = "JAMES"
+role = "co"
+seq = 7
+
+[[sponsors]]
+member_id = "o_mara"
+palegis_name = "O'MARA"
+role = "co"
+seq = 8
+
+[[sponsors]]
+member_id = "otten"
+palegis_name = "OTTEN"
+role = "co"
+seq = 9

@@ -1,0 +1,35 @@
+bill_id = "sb1192"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20190SB1192"
+prime_sponsor = "scavello"
+session_year = "2019"
+status = "Referred to TRANSPORTATION, June 5, 2020 [Senate]"
+title = "An Act designating a portion of State Route 2012 in Monroe County as the Reverend Dr. Bishop William Earl Lee Highway."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2019/sb1192"
+
+[[actions]]
+action = "Referred to"
+body = "TRANSPORTATION"
+chamber = "senate"
+date = "2020-06-05"
+full_action = "Referred to TRANSPORTATION, June 5, 2020 [Senate]"
+pn = "1752"
+seq = 1
+
+[[printers_numbers]]
+pn = "1752"
+seq = 1
+
+[[sponsors]]
+member_id = "scavello"
+palegis_name = "SCAVELLO"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "boscola"
+palegis_name = "BOSCOLA"
+role = "co"
+seq = 1

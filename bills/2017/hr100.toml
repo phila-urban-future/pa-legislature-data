@@ -1,0 +1,65 @@
+bill_id = "hr100"
+chamber = "house"
+outcome = "died"
+palegis_id = "20170HR0100"
+prime_sponsor = "dush_h66"
+session_year = "2017"
+status = "Referred to STATE GOVERNMENT, March 20, 2017 [House]"
+title = "A Concurrent Resolution establishing a delegation to a convention for proposing a balanced budget amendment pursuant to Article V of the Constitution of the United States, for duties of the General Assembly and for an Article V Convention Committee."
+type = "House Resolution"
+url = "https://www.palegis.us/legislation/bills/2017/hr100"
+
+[[actions]]
+action = "Referred to"
+body = "STATE GOVERNMENT"
+chamber = "house"
+date = "2017-03-20"
+full_action = "Referred to STATE GOVERNMENT, March 20, 2017 [House]"
+pn = "1003"
+seq = 1
+
+[[printers_numbers]]
+pn = "1003"
+seq = 1
+
+[[sponsors]]
+member_id = "dush_h66"
+palegis_name = "DUSH"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "cutler"
+palegis_name = "CUTLER"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "gillen"
+palegis_name = "GILLEN"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "grove"
+palegis_name = "GROVE"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "irvin"
+palegis_name = "IRVIN"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "masser"
+palegis_name = "MASSER"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "milne"
+palegis_name = "MILNE"
+role = "co"
+seq = 6

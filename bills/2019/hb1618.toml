@@ -1,0 +1,47 @@
+bill_id = "hb1618"
+chamber = "house"
+outcome = "died"
+palegis_id = "20190HB1618"
+prime_sponsor = "white"
+session_year = "2019"
+status = "Referred to JUDICIARY, June 11, 2019 [House]"
+title = "An Act amending Title 18 (Crimes and Offenses) of the Pennsylvania Consolidated Statutes, in firearms and other dangerous articles, further providing for persons not to possess, use, manufacture, control, sell or transfer firearms and for sale or transfer of firearms."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2019/hb1618"
+
+[[actions]]
+action = "Referred to"
+body = "JUDICIARY"
+chamber = "house"
+date = "2019-06-11"
+full_action = "Referred to JUDICIARY, June 11, 2019 [House]"
+pn = "2102"
+seq = 1
+
+[[printers_numbers]]
+pn = "2102"
+seq = 1
+
+[[sponsors]]
+member_id = "white"
+palegis_name = "WHITE"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "johnson_harrell"
+palegis_name = "JOHNSON-HARRELL"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "harris_jordan"
+palegis_name = "HARRIS"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "solomon"
+palegis_name = "SOLOMON"
+role = "co"
+seq = 3

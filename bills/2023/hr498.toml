@@ -1,0 +1,65 @@
+bill_id = "hr498"
+chamber = "house"
+outcome = "died"
+palegis_id = "20230HR0498"
+prime_sponsor = "grove"
+session_year = "2023"
+status = "Referred to STATE GOVERNMENT, July 23, 2024 [House]"
+title = 'A Resolution designating November 15, 2024, as "Articles of the Confederation Day" in Pennsylvania.'
+type = "House Resolution"
+url = "https://www.palegis.us/legislation/bills/2023/hr498"
+
+[[actions]]
+action = "Referred to"
+body = "STATE GOVERNMENT"
+chamber = "house"
+date = "2024-07-23"
+full_action = "Referred to STATE GOVERNMENT, July 23, 2024 [House]"
+pn = "3530"
+seq = 1
+
+[[printers_numbers]]
+pn = "3530"
+seq = 1
+
+[[sponsors]]
+member_id = "grove"
+palegis_name = "GROVE"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "d_orsie"
+palegis_name = "D'ORSIE"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "fink"
+palegis_name = "FINK"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "hill_evans"
+palegis_name = "HILL-EVANS"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "jones_mike"
+palegis_name = "M. JONES"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "keefer_h92"
+palegis_name = "KEEFER"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "klunk"
+palegis_name = "KLUNK"
+role = "co"
+seq = 6

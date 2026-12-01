@@ -1,0 +1,53 @@
+bill_id = "sb762"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20210SB0762"
+prime_sponsor = "ward_judy"
+session_year = "2021"
+status = "Referred to CONSUMER PROTECTION AND PROFESSIONAL LICENSURE, June 16, 2021 [Senate]"
+title = "An Act amending the act of March 20, 2002 (P.L.154, No.13), known as the Medical Care Availability and Reduction of Error (Mcare) Act, in medical professional liability, providing for enhanced information on breast implants."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2021/sb762"
+
+[[actions]]
+action = "Referred to"
+body = "CONSUMER PROTECTION AND PROFESSIONAL LICENSURE"
+chamber = "senate"
+date = "2021-06-16"
+full_action = "Referred to CONSUMER PROTECTION AND PROFESSIONAL LICENSURE, June 16, 2021 [Senate]"
+pn = "0916"
+seq = 1
+
+[[printers_numbers]]
+pn = "0916"
+seq = 1
+
+[[sponsors]]
+member_id = "ward_judy"
+palegis_name = "J. WARD"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "costa"
+palegis_name = "COSTA"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "yudichak"
+palegis_name = "YUDICHAK"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "mensch"
+palegis_name = "MENSCH"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "muth"
+palegis_name = "MUTH"
+role = "co"
+seq = 4

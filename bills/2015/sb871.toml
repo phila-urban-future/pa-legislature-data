@@ -1,0 +1,103 @@
+bill_id = "sb871"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20150SB0871"
+prime_sponsor = "eichelberger"
+session_year = "2015"
+status = "Referred to LOCAL GOVERNMENT, July 6, 2015 [House]"
+title = "An Act amending the act of June 24, 1931 (P.L.1206, No.331), known as The First Class Township Code, in corporate powers, further providing for the corporate power of first class townships vested in the board of township commissioners."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2015/sb871"
+
+[[actions]]
+action = "Referred to"
+body = "LOCAL GOVERNMENT"
+chamber = "senate"
+date = "2015-06-02"
+full_action = "Referred to LOCAL GOVERNMENT, June 2, 2015 [Senate]"
+pn = "1005"
+seq = 1
+
+[[actions]]
+action = "Reported as committed"
+body = "LOCAL GOVERNMENT"
+chamber = "senate"
+date = "2015-06-10"
+full_action = "Reported as committed, June 10, 2015 [Senate]"
+pn = "1005"
+seq = 2
+
+[[actions]]
+action = "First consideration"
+chamber = "senate"
+date = "2015-06-10"
+full_action = "First consideration, June 10, 2015 [Senate]"
+pn = "1005"
+seq = 3
+
+[[actions]]
+action = "Second consideration"
+chamber = "senate"
+date = "2015-06-17"
+full_action = "Second consideration, June 17, 2015 [Senate]"
+pn = "1005"
+seq = 4
+
+[[actions]]
+action = "Third consideration and final passage"
+chamber = "senate"
+date = "2015-06-29"
+full_action = "Third consideration and final passage, June 29, 2015 (49-0) [Senate]"
+pn = "1005"
+seq = 5
+tally = "49-0"
+
+[[actions]]
+action = "In the House"
+chamber = "house"
+full_action = "In the House [House]"
+pn = "1005"
+seq = 6
+
+[[actions]]
+action = "Referred to"
+body = "LOCAL GOVERNMENT"
+chamber = "house"
+date = "2015-07-06"
+full_action = "Referred to LOCAL GOVERNMENT, July 6, 2015 [House]"
+pn = "1005"
+seq = 7
+
+[[printers_numbers]]
+pn = "1005"
+seq = 1
+
+[[sponsors]]
+member_id = "eichelberger"
+palegis_name = "EICHELBERGER"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "hutchinson"
+palegis_name = "HUTCHINSON"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "mcgarrigle"
+palegis_name = "McGARRIGLE"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "blake"
+palegis_name = "BLAKE"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "wozniak"
+palegis_name = "WOZNIAK"
+role = "co"
+seq = 4

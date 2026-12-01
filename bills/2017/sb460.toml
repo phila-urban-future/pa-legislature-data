@@ -1,0 +1,35 @@
+bill_id = "sb460"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20170SB0460"
+prime_sponsor = "brewster"
+session_year = "2017"
+status = "Referred to GAME AND FISHERIES, Feb. 28, 2017 [Senate]"
+title = "An Act amending Title 30 (Fish) of the Pennsylvania Consolidated Statutes, in fishing licenses, further providing for nonresident and tourist licenses, for one-day resident fishing license and for license, permit and issuing agent fees; and, in special licenses and permits, further providing for permits for protection and management of particular fish, for Lake Erie fishing permits and for fishing guide and charter boat permits."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2017/sb460"
+
+[[actions]]
+action = "Referred to"
+body = "GAME AND FISHERIES"
+chamber = "senate"
+date = "2017-02-28"
+full_action = "Referred to GAME AND FISHERIES, Feb. 28, 2017 [Senate]"
+pn = "0453"
+seq = 1
+
+[[printers_numbers]]
+pn = "0453"
+seq = 1
+
+[[sponsors]]
+member_id = "brewster"
+palegis_name = "BREWSTER"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "alloway"
+palegis_name = "ALLOWAY"
+role = "co"
+seq = 1

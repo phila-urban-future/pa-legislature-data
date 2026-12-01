@@ -1,0 +1,29 @@
+bill_id = "hb705"
+chamber = "house"
+outcome = "died"
+palegis_id = "20150HB0705"
+prime_sponsor = "cohen"
+session_year = "2015"
+status = "Referred to STATE GOVERNMENT, March 4, 2015 [House]"
+title = "An Act relating to corporate political accountability; and providing for shareholder vote on corporate political activities, for notification to shareholders of corporate political activities, for public disclosure of corporate political duties, for board approval for corporate political expenditures and for applicability to foreign corporations."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2015/hb705"
+
+[[actions]]
+action = "Referred to"
+body = "STATE GOVERNMENT"
+chamber = "house"
+date = "2015-03-04"
+full_action = "Referred to STATE GOVERNMENT, March 4, 2015 [House]"
+pn = "0830"
+seq = 1
+
+[[printers_numbers]]
+pn = "0830"
+seq = 1
+
+[[sponsors]]
+member_id = "cohen"
+palegis_name = "COHEN"
+role = "prime"
+seq = 0

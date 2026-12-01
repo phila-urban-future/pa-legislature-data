@@ -1,0 +1,81 @@
+bill_id = "sb517"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20230SB0517"
+prime_sponsor = "argall"
+session_year = "2023"
+status = "Re-referred to APPROPRIATIONS, June 27, 2023 [Senate]"
+title = "An Act amending the act of April 8, 1982 (P.L.310, No.87), referred to as the Recorder of Deeds Fee Law, further providing for a fee imposed and used for demolition."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2023/sb517"
+
+[[actions]]
+action = "Referred to"
+body = "URBAN AFFAIRS AND HOUSING"
+chamber = "senate"
+date = "2023-03-15"
+full_action = "Referred to URBAN AFFAIRS AND HOUSING, March 15, 2023 [Senate]"
+pn = "0487"
+seq = 1
+
+[[actions]]
+action = "Reported as committed"
+body = "URBAN AFFAIRS AND HOUSING"
+chamber = "senate"
+date = "2023-05-09"
+full_action = "Reported as committed, May 9, 2023 [Senate]"
+pn = "0487"
+seq = 2
+
+[[actions]]
+action = "First consideration"
+chamber = "senate"
+date = "2023-05-09"
+full_action = "First consideration, May 9, 2023 [Senate]"
+pn = "0487"
+seq = 3
+
+[[actions]]
+action = "Second consideration"
+chamber = "senate"
+date = "2023-06-27"
+full_action = "Second consideration, June 27, 2023 [Senate]"
+pn = "0487"
+seq = 4
+
+[[actions]]
+action = "Re-referred to"
+body = "APPROPRIATIONS"
+chamber = "senate"
+date = "2023-06-27"
+full_action = "Re-referred to APPROPRIATIONS, June 27, 2023 [Senate]"
+pn = "0487"
+seq = 5
+
+[[printers_numbers]]
+pn = "0487"
+seq = 1
+
+[[sponsors]]
+member_id = "argall"
+palegis_name = "ARGALL"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "bartolotta"
+palegis_name = "BARTOLOTTA"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "brewster"
+palegis_name = "BREWSTER"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "kane"
+palegis_name = "KANE"
+role = "co"
+seq = 3

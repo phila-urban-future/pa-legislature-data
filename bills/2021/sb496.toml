@@ -1,0 +1,47 @@
+bill_id = "sb496"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20210SB0496"
+prime_sponsor = "sabatina_s5"
+session_year = "2021"
+status = "Referred to JUDICIARY, April 8, 2021 [Senate]"
+title = "An Act amending Title 18 (Crimes and Offenses) of the Pennsylvania Consolidated Statutes, in assault, further providing for the offense of aggravated assault."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2021/sb496"
+
+[[actions]]
+action = "Referred to"
+body = "JUDICIARY"
+chamber = "senate"
+date = "2021-04-08"
+full_action = "Referred to JUDICIARY, April 8, 2021 [Senate]"
+pn = "0523"
+seq = 1
+
+[[printers_numbers]]
+pn = "0523"
+seq = 1
+
+[[sponsors]]
+member_id = "sabatina_s5"
+palegis_name = "SABATINA"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "tartaglione"
+palegis_name = "TARTAGLIONE"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "costa"
+palegis_name = "COSTA"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "comitta"
+palegis_name = "COMITTA"
+role = "co"
+seq = 3

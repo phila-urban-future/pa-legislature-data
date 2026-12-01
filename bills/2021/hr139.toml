@@ -1,0 +1,198 @@
+bill_id = "hr139"
+chamber = "house"
+outcome = "passed"
+palegis_id = "20210HR0139"
+prime_sponsor = "labs"
+session_year = "2021"
+status = "Signed in Senate, Sept. 21, 2021 [Senate]"
+title = "A Concurrent Resolution extending in whole the disaster emergency declared on August 31, 2021, in response to the aftereffects of Hurricane Ida."
+type = "House Resolution"
+url = "https://www.palegis.us/legislation/bills/2021/hr139"
+
+[[actions]]
+action = "Referred to"
+body = "VETERANS AFFAIRS AND EMERGENCY PREPAREDNESS"
+chamber = "house"
+date = "2021-09-15"
+full_action = "Referred to VETERANS AFFAIRS AND EMERGENCY PREPAREDNESS, Sept. 15, 2021 [House]"
+pn = "2116"
+seq = 1
+
+[[actions]]
+action = "Reported as committed"
+body = "VETERANS AFFAIRS AND EMERGENCY PREPAREDNESS"
+chamber = "house"
+date = "2021-09-20"
+full_action = "Reported as committed, Sept. 20, 2021 [House]"
+pn = "2116"
+seq = 2
+
+[[actions]]
+action = "Amended"
+chamber = "house"
+date = "2021-09-21"
+full_action = "Amended, Sept. 21, 2021 (200-0) [House]"
+pn = "2150"
+seq = 3
+tally = "200-0"
+
+[[actions]]
+action = "Adopted"
+chamber = "house"
+date = "2021-09-21"
+full_action = "Adopted, Sept. 21, 2021 (201-0) [House]"
+pn = "2150"
+seq = 4
+tally = "201-0"
+
+[[actions]]
+action = "(Remarks see House Journal Page"
+chamber = "house"
+date = "2021-09-21"
+full_action = "(Remarks see House Journal Page 1219-1222), Sept. 21, 2021 [House]"
+pn = "2150"
+seq = 5
+
+[[actions]]
+action = "In the Senate"
+chamber = "senate"
+full_action = "In the Senate [Senate]"
+pn = "2150"
+seq = 6
+
+[[actions]]
+action = "Referred to"
+body = "VETERANS AFFAIRS AND EMERGENCY PREPAREDNESS"
+chamber = "senate"
+date = "2021-09-21"
+full_action = "Referred to VETERANS AFFAIRS AND EMERGENCY PREPAREDNESS, Sept. 21, 2021 [Senate]"
+pn = "2150"
+seq = 7
+
+[[actions]]
+action = "Reported as committed"
+body = "VETERANS AFFAIRS AND EMERGENCY PREPAREDNESS"
+chamber = "senate"
+date = "2021-09-21"
+full_action = "Reported as committed, Sept. 21, 2021 [Senate]"
+pn = "2150"
+seq = 8
+
+[[actions]]
+action = "Adopted"
+chamber = "senate"
+date = "2021-09-21"
+full_action = "Adopted, Sept. 21, 2021 (49-0) [Senate]"
+pn = "2150"
+seq = 9
+tally = "49-0"
+
+[[actions]]
+action = "(Remarks see Senate Journal Page"
+chamber = "senate"
+date = "2021-09-21"
+full_action = "(Remarks see Senate Journal Page 923-926), Sept. 21, 2021 [Senate]"
+pn = "2150"
+seq = 10
+
+[[actions]]
+action = "Signed in House"
+chamber = "house"
+date = "2021-09-21"
+full_action = "Signed in House, Sept. 21, 2021 [House]"
+pn = "2150"
+seq = 11
+
+[[actions]]
+action = "Signed in Senate"
+chamber = "senate"
+date = "2021-09-21"
+full_action = "Signed in Senate, Sept. 21, 2021 [Senate]"
+pn = "2150"
+seq = 12
+
+[[printers_numbers]]
+pn = "2150"
+seq = 1
+
+[[printers_numbers]]
+pn = "2116"
+seq = 2
+
+[[sponsors]]
+member_id = "labs"
+palegis_name = "LABS"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "farry_h142"
+palegis_name = "FARRY"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "white"
+palegis_name = "WHITE"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "pennycuick_h147"
+palegis_name = "PENNYCUICK"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "polinchock"
+palegis_name = "POLINCHOCK"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "quinn_h168"
+palegis_name = "QUINN"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "staats"
+palegis_name = "STAATS"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "stephens"
+palegis_name = "STEPHENS"
+role = "co"
+seq = 7
+
+[[sponsors]]
+member_id = "thomas_h178"
+palegis_name = "THOMAS"
+role = "co"
+seq = 8
+
+[[sponsors]]
+member_id = "tomlinson"
+palegis_name = "TOMLINSON"
+role = "co"
+seq = 9
+
+[[sponsors]]
+member_id = "williams_craig"
+palegis_name = "C. WILLIAMS"
+role = "co"
+seq = 10
+
+[[sponsors]]
+member_id = "williams_dan"
+palegis_name = "D. WILLIAMS"
+role = "co"
+seq = 11
+
+[[sponsors]]
+member_id = "briggs"
+palegis_name = "BRIGGS"
+role = "co"
+seq = 12

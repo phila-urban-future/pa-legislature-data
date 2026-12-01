@@ -1,0 +1,65 @@
+bill_id = "hr197"
+chamber = "house"
+outcome = "died"
+palegis_id = "20210HR0197"
+prime_sponsor = "webster"
+session_year = "2021"
+status = "Referred to RULES, April 25, 2022 [House]"
+title = "A Resolution amending House Rule 21, further providing for consideration of bills."
+type = "House Resolution"
+url = "https://www.palegis.us/legislation/bills/2021/hr197"
+
+[[actions]]
+action = "Referred to"
+body = "RULES"
+chamber = "house"
+date = "2022-04-25"
+full_action = "Referred to RULES, April 25, 2022 [House]"
+pn = "3029"
+seq = 1
+
+[[printers_numbers]]
+pn = "3029"
+seq = 1
+
+[[sponsors]]
+member_id = "webster"
+palegis_name = "WEBSTER"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "rabb"
+palegis_name = "RABB"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "madden"
+palegis_name = "MADDEN"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "kinkead"
+palegis_name = "KINKEAD"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "guenst"
+palegis_name = "GUENST"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "freeman"
+palegis_name = "FREEMAN"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "ciresi"
+palegis_name = "CIRESI"
+role = "co"
+seq = 6

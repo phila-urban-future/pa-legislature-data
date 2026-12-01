@@ -1,0 +1,85 @@
+bill_id = "sb590"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20170SB0590"
+prime_sponsor = "stefano"
+session_year = "2017"
+status = "Referred to COMMERCE, July 9, 2017 [House]"
+title = "An Act amending Title 18 (Crimes and Offenses) of the Pennsylvania Consolidated Statutes, in forgery and fraudulent practices, further providing for bad checks."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2017/sb590"
+
+[[actions]]
+action = "Referred to"
+body = "BANKING AND INSURANCE"
+chamber = "senate"
+date = "2017-04-13"
+full_action = "Referred to BANKING AND INSURANCE, April 13, 2017 [Senate]"
+pn = "0668"
+seq = 1
+
+[[actions]]
+action = "Reported as committed"
+body = "BANKING AND INSURANCE"
+chamber = "senate"
+date = "2017-06-13"
+full_action = "Reported as committed, June 13, 2017 [Senate]"
+pn = "0668"
+seq = 2
+
+[[actions]]
+action = "First consideration"
+chamber = "senate"
+date = "2017-06-13"
+full_action = "First consideration, June 13, 2017 [Senate]"
+pn = "0668"
+seq = 3
+
+[[actions]]
+action = "Second consideration"
+chamber = "senate"
+date = "2017-06-26"
+full_action = "Second consideration, June 26, 2017 [Senate]"
+pn = "0668"
+seq = 4
+
+[[actions]]
+action = "Third consideration and final passage"
+chamber = "senate"
+date = "2017-07-08"
+full_action = "Third consideration and final passage, July 8, 2017 (49-0) [Senate]"
+pn = "0668"
+seq = 5
+tally = "49-0"
+
+[[actions]]
+action = "In the House"
+chamber = "house"
+full_action = "In the House [House]"
+pn = "0668"
+seq = 6
+
+[[actions]]
+action = "Referred to"
+body = "COMMERCE"
+chamber = "house"
+date = "2017-07-09"
+full_action = "Referred to COMMERCE, July 9, 2017 [House]"
+pn = "0668"
+seq = 7
+
+[[printers_numbers]]
+pn = "0668"
+seq = 1
+
+[[sponsors]]
+member_id = "stefano"
+palegis_name = "STEFANO"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "wagner"
+palegis_name = "WAGNER"
+role = "co"
+seq = 1

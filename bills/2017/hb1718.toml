@@ -1,0 +1,35 @@
+bill_id = "hb1718"
+chamber = "house"
+outcome = "died"
+palegis_id = "20170HB1718"
+prime_sponsor = "neilson"
+session_year = "2017"
+status = "Referred to GAMING OVERSIGHT, Aug. 16, 2017 [House]"
+title = "An Act amending Title 4 (Amusements) of the Pennsylvania Consolidated Statutes, in licensees, providing for slot machines at nonprimary or ancillary locations."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2017/hb1718"
+
+[[actions]]
+action = "Referred to"
+body = "GAMING OVERSIGHT"
+chamber = "house"
+date = "2017-08-16"
+full_action = "Referred to GAMING OVERSIGHT, Aug. 16, 2017 [House]"
+pn = "2303"
+seq = 1
+
+[[printers_numbers]]
+pn = "2303"
+seq = 1
+
+[[sponsors]]
+member_id = "neilson"
+palegis_name = "NEILSON"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "davis"
+palegis_name = "DAVIS"
+role = "co"
+seq = 1

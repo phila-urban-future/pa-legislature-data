@@ -1,0 +1,36 @@
+bill_id = "sr45"
+chamber = "senate"
+outcome = "passed"
+palegis_id = "20150SR0045"
+prime_sponsor = "eichelberger"
+session_year = "2015"
+status = "(Remarks see Senate Journal Page 263), March 3, 2015 [Senate]"
+title = 'A Resolution recognizing the importance of finding the cause and cure for multiple sclerosis; expressing appreciation to the Pennsylvania chapters of the National Multiple Sclerosis Society for their work; and recognizing the week of March 2 through 8, 2015, as "Multiple Sclerosis Awareness Week" in Pennsylvania.'
+type = "Senate Resolution"
+url = "https://www.palegis.us/legislation/bills/2015/sr45"
+
+[[actions]]
+action = "Introduced and adopted"
+chamber = "senate"
+date = "2015-03-03"
+full_action = "Introduced and adopted, March 3, 2015 [Senate]"
+pn = "0572"
+seq = 1
+
+[[actions]]
+action = "(Remarks see Senate Journal Page"
+chamber = "senate"
+date = "2015-03-03"
+full_action = "(Remarks see Senate Journal Page 263), March 3, 2015 [Senate]"
+pn = "0572"
+seq = 2
+
+[[printers_numbers]]
+pn = "0572"
+seq = 1
+
+[[sponsors]]
+member_id = "eichelberger"
+palegis_name = "EICHELBERGER"
+role = "prime"
+seq = 0

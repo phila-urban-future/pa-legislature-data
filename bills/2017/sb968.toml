@@ -1,0 +1,59 @@
+bill_id = "sb968"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20170SB0968"
+prime_sponsor = "tomlinson_s6"
+session_year = "2017"
+status = "Referred to TRANSPORTATION, Dec. 1, 2017 [Senate]"
+title = "An Act amending Title 75 (Vehicles) of the Pennsylvania Consolidated Statutes, in size, weight and load, further providing for limits on number of towed vehicles, for length of vehicles and for application to tow trucks."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2017/sb968"
+
+[[actions]]
+action = "Referred to"
+body = "TRANSPORTATION"
+chamber = "senate"
+date = "2017-12-01"
+full_action = "Referred to TRANSPORTATION, Dec. 1, 2017 [Senate]"
+pn = "1356"
+seq = 1
+
+[[printers_numbers]]
+pn = "1356"
+seq = 1
+
+[[sponsors]]
+member_id = "tomlinson_s6"
+palegis_name = "TOMLINSON"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "mcilhinney"
+palegis_name = "McILHINNEY"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "rafferty"
+palegis_name = "RAFFERTY"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "mcgarrigle"
+palegis_name = "McGARRIGLE"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "martin"
+palegis_name = "MARTIN"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "mensch"
+palegis_name = "MENSCH"
+role = "co"
+seq = 5

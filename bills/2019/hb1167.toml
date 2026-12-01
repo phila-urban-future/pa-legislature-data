@@ -1,0 +1,41 @@
+bill_id = "hb1167"
+chamber = "house"
+outcome = "died"
+palegis_id = "20190HB1167"
+prime_sponsor = "caltagirone"
+session_year = "2019"
+status = "Referred to PROFESSIONAL LICENSURE, April 9, 2019 [House]"
+title = "An Act amending Title 9 (Burial Grounds) of the Pennsylvania Consolidated Statutes, providing for the restoration of cemeteries and establishing the State Board of Cemetery Relief Directors and the Cemetery Relief Fund."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2019/hb1167"
+
+[[actions]]
+action = "Referred to"
+body = "PROFESSIONAL LICENSURE"
+chamber = "house"
+date = "2019-04-09"
+full_action = "Referred to PROFESSIONAL LICENSURE, April 9, 2019 [House]"
+pn = "1345"
+seq = 1
+
+[[printers_numbers]]
+pn = "1345"
+seq = 1
+
+[[sponsors]]
+member_id = "caltagirone"
+palegis_name = "CALTAGIRONE"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "hill_evans"
+palegis_name = "HILL-EVANS"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "ciresi"
+palegis_name = "CIRESI"
+role = "co"
+seq = 2

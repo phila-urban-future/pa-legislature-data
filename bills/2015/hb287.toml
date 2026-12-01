@@ -1,0 +1,47 @@
+bill_id = "hb287"
+chamber = "house"
+outcome = "died"
+palegis_id = "20150HB0287"
+prime_sponsor = "thomas"
+session_year = "2015"
+status = "Referred to COMMERCE, Feb. 2, 2015 [House]"
+title = "An Act providing for the establishment of the Surety Bond Guarantee Program; imposing duties on the Department of Community and Economic Development; establishing the Surety Bond Guarantee Fund; providing for contracts eligible for guarantee and for participation by disadvantaged businesses; and making an appropriation."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2015/hb287"
+
+[[actions]]
+action = "Referred to"
+body = "COMMERCE"
+chamber = "house"
+date = "2015-02-02"
+full_action = "Referred to COMMERCE, Feb. 2, 2015 [House]"
+pn = "0286"
+seq = 1
+
+[[printers_numbers]]
+pn = "0286"
+seq = 1
+
+[[sponsors]]
+member_id = "thomas"
+palegis_name = "THOMAS"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "brown_h190"
+palegis_name = "V. BROWN"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "cohen"
+palegis_name = "COHEN"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "brownlee"
+palegis_name = "BROWNLEE"
+role = "co"
+seq = 3

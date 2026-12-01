@@ -1,0 +1,71 @@
+bill_id = "hb414"
+chamber = "house"
+outcome = "died"
+palegis_id = "20230HB0414"
+prime_sponsor = "galloway"
+session_year = "2023"
+status = "Referred to COMMERCE, March 14, 2023 [House]"
+title = "An Act amending the act of December 22, 2005 (P.L.474, No.94), known as the Breach of Personal Information Notification Act, further providing for definitions."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2023/hb414"
+
+[[actions]]
+action = "Referred to"
+body = "COMMERCE"
+chamber = "house"
+date = "2023-03-14"
+full_action = "Referred to COMMERCE, March 14, 2023 [House]"
+pn = "0382"
+seq = 1
+
+[[printers_numbers]]
+pn = "0382"
+seq = 1
+
+[[sponsors]]
+member_id = "galloway"
+palegis_name = "GALLOWAY"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "schlossberg"
+palegis_name = "SCHLOSSBERG"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "ciresi"
+palegis_name = "CIRESI"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "sanchez"
+palegis_name = "SANCHEZ"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "madden"
+palegis_name = "MADDEN"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "burgos"
+palegis_name = "BURGOS"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "neilson"
+palegis_name = "NEILSON"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "nelson_napoleon"
+palegis_name = "N. NELSON"
+role = "co"
+seq = 7

@@ -1,0 +1,36 @@
+bill_id = "sr80"
+chamber = "senate"
+outcome = "passed"
+palegis_id = "20170SR0080"
+prime_sponsor = "costa"
+session_year = "2017"
+status = "(Remarks see Senate Journal Page 356), April 19, 2017 [Senate]"
+title = 'A Resolution designating the week of April 23 through 29, 2017, as "Pennsylvania Family Center Network Week" in Pennsylvania.'
+type = "Senate Resolution"
+url = "https://www.palegis.us/legislation/bills/2017/sr80"
+
+[[actions]]
+action = "Introduced and adopted"
+chamber = "senate"
+date = "2017-04-19"
+full_action = "Introduced and adopted, April 19, 2017 [Senate]"
+pn = "0723"
+seq = 1
+
+[[actions]]
+action = "(Remarks see Senate Journal Page"
+chamber = "senate"
+date = "2017-04-19"
+full_action = "(Remarks see Senate Journal Page 356), April 19, 2017 [Senate]"
+pn = "0723"
+seq = 2
+
+[[printers_numbers]]
+pn = "0723"
+seq = 1
+
+[[sponsors]]
+member_id = "costa"
+palegis_name = "COSTA"
+role = "prime"
+seq = 0

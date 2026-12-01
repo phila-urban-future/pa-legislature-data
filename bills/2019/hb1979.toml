@@ -1,0 +1,65 @@
+bill_id = "hb1979"
+chamber = "house"
+outcome = "died"
+palegis_id = "20190HB1979"
+prime_sponsor = "readshaw"
+session_year = "2019"
+status = "Referred to LIQUOR CONTROL, Oct. 23, 2019 [House]"
+title = "An Act amending the act of April 12, 1951 (P.L.90, No.21), known as the Liquor Code, in licenses and regulations and liquor, alcohol and malt and brewed beverages, further providing for issuance, transfer or extension of hotel, restaurant and club liquor licenses, for limiting number of retail licenses to be issued in each county and for rights of municipalities preserved."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2019/hb1979"
+
+[[actions]]
+action = "Referred to"
+body = "LIQUOR CONTROL"
+chamber = "house"
+date = "2019-10-23"
+full_action = "Referred to LIQUOR CONTROL, Oct. 23, 2019 [House]"
+pn = "2776"
+seq = 1
+
+[[printers_numbers]]
+pn = "2776"
+seq = 1
+
+[[sponsors]]
+member_id = "readshaw"
+palegis_name = "READSHAW"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "kulik"
+palegis_name = "KULIK"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "mcneill"
+palegis_name = "McNEILL"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "hill_evans"
+palegis_name = "HILL-EVANS"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "youngblood"
+palegis_name = "YOUNGBLOOD"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "caltagirone"
+palegis_name = "CALTAGIRONE"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "deluca"
+palegis_name = "DeLUCA"
+role = "co"
+seq = 6

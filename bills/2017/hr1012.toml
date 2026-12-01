@@ -1,0 +1,17 @@
+actions = []
+bill_id = "hr1012"
+chamber = "house"
+outcome = "died"
+palegis_id = "20170HR1012"
+prime_sponsor = "hanna"
+printers_numbers = []
+session_year = "2017"
+title = 'A Resolution designating the month of May 2018 as "Multiple Chemical Sensitivity Awareness Month" in Pennsylvania.'
+type = "House Resolution"
+url = "https://www.palegis.us/legislation/bills/2017/hr1012"
+
+[[sponsors]]
+member_id = "hanna"
+palegis_name = "HANNA"
+role = "prime"
+seq = 0

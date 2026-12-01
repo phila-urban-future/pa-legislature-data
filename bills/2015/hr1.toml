@@ -1,0 +1,29 @@
+bill_id = "hr1"
+chamber = "house"
+outcome = "passed"
+palegis_id = "20150HR0001"
+prime_sponsor = "reed"
+session_year = "2015"
+status = "Introduced and adopted, Jan. 6, 2015 (197-0) [House]"
+title = "A Resolution adopting permanent rules for the House of Representatives; making an editorial change to the third consideration and final passage bills rule; and further providing for order of business, for introduction and printing of bills, for standing committees and subcommittees, for powers and duties of standing committees and subcommittees and for ethical conduct rules definitions and conduct."
+type = "House Resolution"
+url = "https://www.palegis.us/legislation/bills/2015/hr1"
+
+[[actions]]
+action = "Introduced and adopted"
+chamber = "house"
+date = "2015-01-06"
+full_action = "Introduced and adopted, Jan. 6, 2015 (197-0) [House]"
+pn = "0001"
+seq = 1
+tally = "197-0"
+
+[[printers_numbers]]
+pn = "0001"
+seq = 1
+
+[[sponsors]]
+member_id = "reed"
+palegis_name = "REED"
+role = "prime"
+seq = 0

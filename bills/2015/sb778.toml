@@ -1,0 +1,53 @@
+bill_id = "sb778"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20150SB0778"
+prime_sponsor = "wozniak"
+session_year = "2015"
+status = "Referred to LOCAL GOVERNMENT, May 15, 2015 [Senate]"
+title = 'An Act amending the act of October 27, 1979 (P.L.241, No.78), entitled "An act authorizing political subdivisions, municipality authorities and transportation authorities to enter into contracts for the purchase of goods and the sale of real and personal property where no bids are received," providing for contracts for services.'
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2015/sb778"
+
+[[actions]]
+action = "Referred to"
+body = "LOCAL GOVERNMENT"
+chamber = "senate"
+date = "2015-05-15"
+full_action = "Referred to LOCAL GOVERNMENT, May 15, 2015 [Senate]"
+pn = "0938"
+seq = 1
+
+[[printers_numbers]]
+pn = "0938"
+seq = 1
+
+[[sponsors]]
+member_id = "wozniak"
+palegis_name = "WOZNIAK"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "eichelberger"
+palegis_name = "EICHELBERGER"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "hutchinson"
+palegis_name = "HUTCHINSON"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "mcgarrigle"
+palegis_name = "McGARRIGLE"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "blake"
+palegis_name = "BLAKE"
+role = "co"
+seq = 4

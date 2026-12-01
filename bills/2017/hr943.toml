@@ -1,0 +1,38 @@
+bill_id = "hr943"
+chamber = "house"
+outcome = "died"
+palegis_id = "20170HR0943"
+prime_sponsor = "tallman"
+session_year = "2017"
+status = "Reported as committed, Sept. 25, 2018 [House]"
+title = "A Resolution urging the United States Food and Drug Administration to promptly consider candidates for Lyme disease vaccinations currently seeking approval under the drug approval process."
+type = "House Resolution"
+url = "https://www.palegis.us/legislation/bills/2017/hr943"
+
+[[actions]]
+action = "Referred to"
+body = "HEALTH"
+chamber = "house"
+date = "2018-05-24"
+full_action = "Referred to HEALTH, May 24, 2018 [House]"
+pn = "3570"
+seq = 1
+
+[[actions]]
+action = "Reported as committed"
+body = "HEALTH"
+chamber = "house"
+date = "2018-09-25"
+full_action = "Reported as committed, Sept. 25, 2018 [House]"
+pn = "3570"
+seq = 2
+
+[[printers_numbers]]
+pn = "3570"
+seq = 1
+
+[[sponsors]]
+member_id = "tallman"
+palegis_name = "TALLMAN"
+role = "prime"
+seq = 0

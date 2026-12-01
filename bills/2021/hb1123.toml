@@ -1,0 +1,205 @@
+bill_id = "hb1123"
+chamber = "house"
+outcome = "died"
+palegis_id = "20210HB1123"
+prime_sponsor = "neilson"
+session_year = "2021"
+status = "Referred to JUDICIARY, April 28, 2022 [Senate]"
+title = "An Act amending the act of November 22, 1978 (P.L.1166, No.274), referred to as the Pennsylvania Commission on Crime and Delinquency Law, further providing for definitions and for powers and duties of the commission; and establishing the Constable William Davidson Reward Fund."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2021/hb1123"
+
+[[actions]]
+action = "Referred to"
+body = "JUDICIARY"
+chamber = "house"
+date = "2021-04-07"
+full_action = "Referred to JUDICIARY, April 7, 2021 [House]"
+pn = "1171"
+seq = 1
+
+[[actions]]
+action = "Reported as committed"
+body = "JUDICIARY"
+chamber = "house"
+date = "2022-04-12"
+full_action = "Reported as committed, April 12, 2022 [House]"
+pn = "1171"
+seq = 2
+
+[[actions]]
+action = "First consideration"
+chamber = "house"
+date = "2022-04-12"
+full_action = "First consideration, April 12, 2022 [House]"
+pn = "1171"
+seq = 3
+
+[[actions]]
+action = "Laid on the table"
+chamber = "house"
+date = "2022-04-12"
+full_action = "Laid on the table, April 12, 2022 [House]"
+pn = "1171"
+seq = 4
+
+[[actions]]
+action = "Removed from table"
+chamber = "house"
+date = "2022-04-13"
+full_action = "Removed from table, April 13, 2022 [House]"
+pn = "1171"
+seq = 5
+
+[[actions]]
+action = "Second consideration, with amendments"
+chamber = "house"
+date = "2022-04-25"
+full_action = "Second consideration, with amendments, April 25, 2022 [House]"
+pn = "3030"
+seq = 6
+
+[[actions]]
+action = "Re-committed to"
+body = "APPROPRIATIONS"
+chamber = "house"
+date = "2022-04-25"
+full_action = "Re-committed to APPROPRIATIONS, April 25, 2022 [House]"
+pn = "3030"
+seq = 7
+
+[[actions]]
+action = "(Remarks see House Journal Page"
+chamber = "house"
+date = "2022-04-25"
+full_action = "(Remarks see House Journal Page 343-344), April 25, 2022 [House]"
+pn = "3030"
+seq = 8
+
+[[actions]]
+action = "Re-reported as committed"
+body = "APPROPRIATIONS"
+chamber = "house"
+date = "2022-04-26"
+full_action = "Re-reported as committed, April 26, 2022 [House]"
+pn = "3030"
+seq = 9
+
+[[actions]]
+action = "Third consideration, with amendments"
+chamber = "house"
+date = "2022-04-26"
+full_action = "Third consideration, with amendments, April 26, 2022 [House]"
+pn = "3049"
+seq = 10
+
+[[actions]]
+action = "Final passage"
+chamber = "house"
+date = "2022-04-26"
+full_action = "Final passage, April 26, 2022 (187-16) [House]"
+pn = "3049"
+seq = 11
+tally = "187-16"
+
+[[actions]]
+action = "(Remarks see House Journal Page"
+chamber = "house"
+date = "2022-04-26"
+full_action = "(Remarks see House Journal Page 370-372), April 26, 2022 [House]"
+pn = "3049"
+seq = 12
+
+[[actions]]
+action = "In the Senate"
+chamber = "senate"
+full_action = "In the Senate [Senate]"
+pn = "3049"
+seq = 13
+
+[[actions]]
+action = "Referred to"
+body = "JUDICIARY"
+chamber = "senate"
+date = "2022-04-28"
+full_action = "Referred to JUDICIARY, April 28, 2022 [Senate]"
+pn = "3049"
+seq = 14
+
+[[printers_numbers]]
+pn = "3049"
+seq = 1
+
+[[printers_numbers]]
+pn = "3030"
+seq = 2
+
+[[printers_numbers]]
+pn = "1171"
+seq = 3
+
+[[sponsors]]
+member_id = "neilson"
+palegis_name = "NEILSON"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "jozwiak"
+palegis_name = "JOZWIAK"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "mcneill"
+palegis_name = "McNEILL"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "hill_evans"
+palegis_name = "HILL-EVANS"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "delloso"
+palegis_name = "DELLOSO"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "schlossberg"
+palegis_name = "SCHLOSSBERG"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "ciresi"
+palegis_name = "CIRESI"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "malagari"
+palegis_name = "MALAGARI"
+role = "co"
+seq = 7
+
+[[sponsors]]
+member_id = "webster"
+palegis_name = "WEBSTER"
+role = "co"
+seq = 8
+
+[[sponsors]]
+member_id = "driscoll"
+palegis_name = "DRISCOLL"
+role = "co"
+seq = 9
+
+[[sponsors]]
+member_id = "boyle"
+palegis_name = "BOYLE"
+role = "co"
+seq = 10

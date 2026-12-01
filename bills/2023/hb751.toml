@@ -1,0 +1,78 @@
+bill_id = "hb751"
+chamber = "house"
+outcome = "died"
+palegis_id = "20230HB0751"
+prime_sponsor = "bonner"
+session_year = "2023"
+status = "Laid on the table, Oct. 31, 2023 [House]"
+title = "An Act amending Title 42 (Judiciary and Judicial Procedure) of the Pennsylvania Consolidated Statutes, in sentencing, further providing for sentencing procedure for murder of the first degree."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2023/hb751"
+
+[[actions]]
+action = "Referred to"
+body = "JUDICIARY"
+chamber = "house"
+date = "2023-03-28"
+full_action = "Referred to JUDICIARY, March 28, 2023 [House]"
+pn = "0700"
+seq = 1
+
+[[actions]]
+action = "Reported as committed"
+body = "JUDICIARY"
+chamber = "house"
+date = "2023-10-31"
+full_action = "Reported as committed, Oct. 31, 2023 [House]"
+pn = "0700"
+seq = 2
+
+[[actions]]
+action = "First consideration"
+chamber = "house"
+date = "2023-10-31"
+full_action = "First consideration, Oct. 31, 2023 [House]"
+pn = "0700"
+seq = 3
+
+[[actions]]
+action = "Laid on the table"
+chamber = "house"
+date = "2023-10-31"
+full_action = "Laid on the table, Oct. 31, 2023 [House]"
+pn = "0700"
+seq = 4
+
+[[printers_numbers]]
+pn = "0700"
+seq = 1
+
+[[sponsors]]
+member_id = "bonner"
+palegis_name = "BONNER"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "jozwiak"
+palegis_name = "JOZWIAK"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "zimmerman"
+palegis_name = "ZIMMERMAN"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "pielli"
+palegis_name = "PIELLI"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "briggs"
+palegis_name = "BRIGGS"
+role = "co"
+seq = 4

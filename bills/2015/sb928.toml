@@ -1,0 +1,113 @@
+bill_id = "sb928"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20150SB0928"
+prime_sponsor = "white_s41"
+session_year = "2015"
+status = "Referred to INSURANCE, July 6, 2015 [House]"
+title = "An Act amending Title 75 (Vehicles) of the Pennsylvania Consolidated Statutes, in financial responsibility, further providing for definitions; and, in fees, further providing for information concerning drivers and vehicles."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2015/sb928"
+
+[[actions]]
+action = "Referred to"
+body = "BANKING AND INSURANCE"
+chamber = "senate"
+date = "2015-06-24"
+full_action = "Referred to BANKING AND INSURANCE, June 24, 2015 [Senate]"
+pn = "1113"
+seq = 1
+
+[[actions]]
+action = "Reported as committed"
+body = "BANKING AND INSURANCE"
+chamber = "senate"
+date = "2015-06-25"
+full_action = "Reported as committed, June 25, 2015 [Senate]"
+pn = "1113"
+seq = 2
+
+[[actions]]
+action = "First consideration"
+chamber = "senate"
+date = "2015-06-25"
+full_action = "First consideration, June 25, 2015 [Senate]"
+pn = "1113"
+seq = 3
+
+[[actions]]
+action = "Re-referred to"
+body = "APPROPRIATIONS"
+chamber = "senate"
+date = "2015-06-26"
+full_action = "Re-referred to APPROPRIATIONS, June 26, 2015 [Senate]"
+pn = "1113"
+seq = 4
+
+[[actions]]
+action = "Re-reported as amended"
+body = "APPROPRIATIONS"
+chamber = "senate"
+date = "2015-06-29"
+full_action = "Re-reported as amended, June 29, 2015 [Senate]"
+pn = "1140"
+seq = 5
+
+[[actions]]
+action = "Second consideration"
+chamber = "senate"
+date = "2015-06-29"
+full_action = "Second consideration, June 29, 2015 [Senate]"
+pn = "1140"
+seq = 6
+
+[[actions]]
+action = "Third consideration and final passage"
+chamber = "senate"
+date = "2015-06-30"
+full_action = "Third consideration and final passage, June 30, 2015 (46-3) [Senate]"
+pn = "1140"
+seq = 7
+tally = "46-3"
+
+[[actions]]
+action = "In the House"
+chamber = "house"
+full_action = "In the House [House]"
+pn = "1140"
+seq = 8
+
+[[actions]]
+action = "Referred to"
+body = "INSURANCE"
+chamber = "house"
+date = "2015-07-06"
+full_action = "Referred to INSURANCE, July 6, 2015 [House]"
+pn = "1140"
+seq = 9
+
+[[printers_numbers]]
+pn = "1140"
+seq = 1
+
+[[printers_numbers]]
+pn = "1113"
+seq = 2
+
+[[sponsors]]
+member_id = "white_s41"
+palegis_name = "WHITE"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "hughes"
+palegis_name = "HUGHES"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "rafferty"
+palegis_name = "RAFFERTY"
+role = "co"
+seq = 2

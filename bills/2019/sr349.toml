@@ -1,0 +1,29 @@
+bill_id = "sr349"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20190SR0349"
+prime_sponsor = "mensch"
+session_year = "2019"
+status = "Referred to RULES AND EXECUTIVE NOMINATIONS, July 29, 2020 [Senate]"
+title = 'A Resolution designating May 30, 2020, as "America-Korea Alliance Day."'
+type = "Senate Resolution"
+url = "https://www.palegis.us/legislation/bills/2019/sr349"
+
+[[actions]]
+action = "Referred to"
+body = "RULES AND EXECUTIVE NOMINATIONS"
+chamber = "senate"
+date = "2020-07-29"
+full_action = "Referred to RULES AND EXECUTIVE NOMINATIONS, July 29, 2020 [Senate]"
+pn = "1866"
+seq = 1
+
+[[printers_numbers]]
+pn = "1866"
+seq = 1
+
+[[sponsors]]
+member_id = "mensch"
+palegis_name = "MENSCH"
+role = "prime"
+seq = 0

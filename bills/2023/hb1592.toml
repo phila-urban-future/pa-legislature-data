@@ -1,0 +1,59 @@
+bill_id = "hb1592"
+chamber = "house"
+outcome = "died"
+palegis_id = "20230HB1592"
+prime_sponsor = "tomlinson"
+session_year = "2023"
+status = "Referred to JUDICIARY, July 25, 2023 [House]"
+title = "An Act amending Title 42 (Judiciary and Judicial Procedure) of the Pennsylvania Consolidated Statutes, in sentencing, providing for sentences for persons not to possess, use, manufacture, control, sell or transfer firearms."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2023/hb1592"
+
+[[actions]]
+action = "Referred to"
+body = "JUDICIARY"
+chamber = "house"
+date = "2023-07-25"
+full_action = "Referred to JUDICIARY, July 25, 2023 [House]"
+pn = "1872"
+seq = 1
+
+[[printers_numbers]]
+pn = "1872"
+seq = 1
+
+[[sponsors]]
+member_id = "tomlinson"
+palegis_name = "TOMLINSON"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "guenst"
+palegis_name = "GUENST"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "grove"
+palegis_name = "GROVE"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "marcell"
+palegis_name = "MARCELL"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "hogan"
+palegis_name = "HOGAN"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "gillen"
+palegis_name = "GILLEN"
+role = "co"
+seq = 5

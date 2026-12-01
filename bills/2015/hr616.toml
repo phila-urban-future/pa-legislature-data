@@ -1,0 +1,57 @@
+bill_id = "hr616"
+chamber = "house"
+outcome = "passed"
+palegis_id = "20150HR0616"
+prime_sponsor = "causer"
+session_year = "2015"
+status = "Adopted, March 16, 2016 (191-0) [House]"
+title = "A Resolution directing the Joint State Government Commission, with assistance from the Independent Fiscal Office, to conduct a study on the impact of regulations and policies concerning Pennsylvania's horse racing industry."
+type = "House Resolution"
+url = "https://www.palegis.us/legislation/bills/2015/hr616"
+
+[[actions]]
+action = "Referred to"
+body = "AGRICULTURE AND RURAL AFFAIRS"
+chamber = "house"
+date = "2015-12-09"
+full_action = "Referred to AGRICULTURE AND RURAL AFFAIRS, Dec. 9, 2015 [House]"
+pn = "2637"
+seq = 1
+
+[[actions]]
+action = "Reported as amended"
+body = "AGRICULTURE AND RURAL AFFAIRS"
+chamber = "house"
+date = "2016-02-10"
+full_action = "Reported as amended, Feb. 10, 2016 [House]"
+pn = "2848"
+seq = 2
+
+[[actions]]
+action = "Adopted"
+chamber = "house"
+date = "2016-03-16"
+full_action = "Adopted, March 16, 2016 (191-0) [House]"
+pn = "2848"
+seq = 3
+tally = "191-0"
+
+[[printers_numbers]]
+pn = "2848"
+seq = 1
+
+[[printers_numbers]]
+pn = "2637"
+seq = 2
+
+[[sponsors]]
+member_id = "causer"
+palegis_name = "CAUSER"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "carroll_h118"
+palegis_name = "CARROLL"
+role = "co"
+seq = 1

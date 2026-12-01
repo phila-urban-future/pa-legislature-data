@@ -1,0 +1,36 @@
+bill_id = "sr279"
+chamber = "senate"
+outcome = "passed"
+palegis_id = "20190SR0279"
+prime_sponsor = "street"
+session_year = "2019"
+status = "(Remarks see Senate Journal Page 4-5), Jan. 7, 2020 [Senate]"
+title = 'A Resolution designating the week of January 13 through 19, 2020, as "Dr. Martin Luther King, Jr., Holiday Week" in Pennsylvania.'
+type = "Senate Resolution"
+url = "https://www.palegis.us/legislation/bills/2019/sr279"
+
+[[actions]]
+action = "Introduced and adopted"
+chamber = "senate"
+date = "2020-01-07"
+full_action = "Introduced and adopted, Jan. 7, 2020 [Senate]"
+pn = "1445"
+seq = 1
+
+[[actions]]
+action = "(Remarks see Senate Journal Page"
+chamber = "senate"
+date = "2020-01-07"
+full_action = "(Remarks see Senate Journal Page 4-5), Jan. 7, 2020 [Senate]"
+pn = "1445"
+seq = 2
+
+[[printers_numbers]]
+pn = "1445"
+seq = 1
+
+[[sponsors]]
+member_id = "street"
+palegis_name = "STREET"
+role = "prime"
+seq = 0

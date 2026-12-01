@@ -1,0 +1,41 @@
+bill_id = "sb918"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20190SB0918"
+prime_sponsor = "leach"
+session_year = "2019"
+status = "Referred to JUDICIARY, Oct. 23, 2019 [Senate]"
+title = "An Act amending Title 42 (Judiciary and Judicial Procedure) of the Pennsylvania Consolidated Statutes, in bonds and recognizances, further providing for right to bail; and making an appropriation."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2019/sb918"
+
+[[actions]]
+action = "Referred to"
+body = "JUDICIARY"
+chamber = "senate"
+date = "2019-10-23"
+full_action = "Referred to JUDICIARY, Oct. 23, 2019 [Senate]"
+pn = "1304"
+seq = 1
+
+[[printers_numbers]]
+pn = "1304"
+seq = 1
+
+[[sponsors]]
+member_id = "leach"
+palegis_name = "LEACH"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "hughes"
+palegis_name = "HUGHES"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "williams_anthony"
+palegis_name = "A. WILLIAMS"
+role = "co"
+seq = 2

@@ -1,0 +1,95 @@
+bill_id = "hr11"
+chamber = "house"
+outcome = "died"
+palegis_id = "20210HR0011"
+prime_sponsor = "grove"
+session_year = "2021"
+status = "Referred to RULES, Jan. 11, 2021 [House]"
+title = "A Resolution adopting permanent rules for the House of Representatives, further providing for order of business; providing for special order of business; and further providing for House and concurrent resolutions."
+type = "House Resolution"
+url = "https://www.palegis.us/legislation/bills/2021/hr11"
+
+[[actions]]
+action = "Referred to"
+body = "RULES"
+chamber = "house"
+date = "2021-01-11"
+full_action = "Referred to RULES, Jan. 11, 2021 [House]"
+pn = "0037"
+seq = 1
+
+[[printers_numbers]]
+pn = "0037"
+seq = 1
+
+[[sponsors]]
+member_id = "grove"
+palegis_name = "GROVE"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "rothman_h87"
+palegis_name = "ROTHMAN"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "greiner"
+palegis_name = "GREINER"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "ecker"
+palegis_name = "ECKER"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "millard"
+palegis_name = "MILLARD"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "toohil"
+palegis_name = "TOOHIL"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "keefer_h92"
+palegis_name = "KEEFER"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "sankey"
+palegis_name = "SANKEY"
+role = "co"
+seq = 7
+
+[[sponsors]]
+member_id = "gregory"
+palegis_name = "GREGORY"
+role = "co"
+seq = 8
+
+[[sponsors]]
+member_id = "james"
+palegis_name = "JAMES"
+role = "co"
+seq = 9
+
+[[sponsors]]
+member_id = "rowe"
+palegis_name = "ROWE"
+role = "co"
+seq = 10
+
+[[sponsors]]
+member_id = "armanini"
+palegis_name = "ARMANINI"
+role = "co"
+seq = 11

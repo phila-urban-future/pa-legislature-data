@@ -1,0 +1,79 @@
+bill_id = "sb989"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20150SB0989"
+prime_sponsor = "white_s41"
+session_year = "2015"
+status = "Referred to TRANSPORTATION, Nov. 17, 2015 [House]"
+title = "An Act designating a bridge on that portion of State Route 580 over the Susquehanna River, Cherry Tree Borough, Indiana County, as the Airman Second Class Gerald Emmett Johnson Memorial Bridge."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2015/sb989"
+
+[[actions]]
+action = "Referred to"
+body = "TRANSPORTATION"
+chamber = "senate"
+date = "2015-09-08"
+full_action = "Referred to TRANSPORTATION, Sept. 8, 2015 [Senate]"
+pn = "1224"
+seq = 1
+
+[[actions]]
+action = "Reported as committed"
+body = "TRANSPORTATION"
+chamber = "senate"
+date = "2015-09-29"
+full_action = "Reported as committed, Sept. 29, 2015 [Senate]"
+pn = "1224"
+seq = 2
+
+[[actions]]
+action = "First consideration"
+chamber = "senate"
+date = "2015-09-29"
+full_action = "First consideration, Sept. 29, 2015 [Senate]"
+pn = "1224"
+seq = 3
+
+[[actions]]
+action = "Second consideration"
+chamber = "senate"
+date = "2015-10-14"
+full_action = "Second consideration, Oct. 14, 2015 [Senate]"
+pn = "1224"
+seq = 4
+
+[[actions]]
+action = "Third consideration and final passage"
+chamber = "senate"
+date = "2015-11-16"
+full_action = "Third consideration and final passage, Nov. 16, 2015 (49-0) [Senate]"
+pn = "1224"
+seq = 5
+tally = "49-0"
+
+[[actions]]
+action = "In the House"
+chamber = "house"
+full_action = "In the House [House]"
+pn = "1224"
+seq = 6
+
+[[actions]]
+action = "Referred to"
+body = "TRANSPORTATION"
+chamber = "house"
+date = "2015-11-17"
+full_action = "Referred to TRANSPORTATION, Nov. 17, 2015 [House]"
+pn = "1224"
+seq = 7
+
+[[printers_numbers]]
+pn = "1224"
+seq = 1
+
+[[sponsors]]
+member_id = "white_s41"
+palegis_name = "WHITE"
+role = "prime"
+seq = 0

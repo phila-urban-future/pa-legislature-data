@@ -1,0 +1,60 @@
+bill_id = "hb1781"
+chamber = "house"
+outcome = "died"
+palegis_id = "20230HB1781"
+prime_sponsor = "klunk"
+session_year = "2023"
+status = "Laid on the table, Nov. 14, 2023 [House]"
+title = "An Act amending Title 75 (Vehicles) of the Pennsylvania Consolidated Statutes, in driving after imbibing alcohol or utilizing drugs, further providing for accelerated rehabilitative disposition and for drug and alcohol assessments."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2023/hb1781"
+
+[[actions]]
+action = "Referred to"
+body = "JUDICIARY"
+chamber = "house"
+date = "2023-10-24"
+full_action = "Referred to JUDICIARY, Oct. 24, 2023 [House]"
+pn = "2191"
+seq = 1
+
+[[actions]]
+action = "Reported as committed"
+body = "JUDICIARY"
+chamber = "house"
+date = "2023-11-14"
+full_action = "Reported as committed, Nov. 14, 2023 [House]"
+pn = "2191"
+seq = 2
+
+[[actions]]
+action = "First consideration"
+chamber = "house"
+date = "2023-11-14"
+full_action = "First consideration, Nov. 14, 2023 [House]"
+pn = "2191"
+seq = 3
+
+[[actions]]
+action = "Laid on the table"
+chamber = "house"
+date = "2023-11-14"
+full_action = "Laid on the table, Nov. 14, 2023 [House]"
+pn = "2191"
+seq = 4
+
+[[printers_numbers]]
+pn = "2191"
+seq = 1
+
+[[sponsors]]
+member_id = "klunk"
+palegis_name = "KLUNK"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "pickett"
+palegis_name = "PICKETT"
+role = "co"
+seq = 1

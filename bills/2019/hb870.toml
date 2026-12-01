@@ -1,0 +1,65 @@
+bill_id = "hb870"
+chamber = "house"
+outcome = "died"
+palegis_id = "20190HB0870"
+prime_sponsor = "knowles"
+session_year = "2019"
+status = "Referred to LABOR AND INDUSTRY, March 18, 2019 [House]"
+title = "An Act amending the act of July 23, 1970 (P.L.563, No.195), known as the Public Employe Relations Act, in representation, further providing for exclusivity and providing for separate bargaining."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2019/hb870"
+
+[[actions]]
+action = "Referred to"
+body = "LABOR AND INDUSTRY"
+chamber = "house"
+date = "2019-03-18"
+full_action = "Referred to LABOR AND INDUSTRY, March 18, 2019 [House]"
+pn = "0984"
+seq = 1
+
+[[printers_numbers]]
+pn = "0984"
+seq = 1
+
+[[sponsors]]
+member_id = "knowles"
+palegis_name = "KNOWLES"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "ryan"
+palegis_name = "RYAN"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "mackenzie_h134"
+palegis_name = "MACKENZIE"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "metcalfe"
+palegis_name = "METCALFE"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "miller_brett"
+palegis_name = "B. MILLER"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "gleim"
+palegis_name = "GLEIM"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "schemel"
+palegis_name = "SCHEMEL"
+role = "co"
+seq = 6

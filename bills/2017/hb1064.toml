@@ -1,0 +1,83 @@
+bill_id = "hb1064"
+chamber = "house"
+outcome = "died"
+palegis_id = "20170HB1064"
+prime_sponsor = "snyder"
+session_year = "2017"
+status = "Referred to TRANSPORTATION, April 4, 2017 [House]"
+title = "An Act amending Title 75 (Vehicles) of the Pennsylvania Consolidated Statutes, in taxes for highway maintenance and construction, further providing for allocation of proceeds."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2017/hb1064"
+
+[[actions]]
+action = "Referred to"
+body = "TRANSPORTATION"
+chamber = "house"
+date = "2017-04-04"
+full_action = "Referred to TRANSPORTATION, April 4, 2017 [House]"
+pn = "1256"
+seq = 1
+
+[[printers_numbers]]
+pn = "1256"
+seq = 1
+
+[[sponsors]]
+member_id = "snyder"
+palegis_name = "SNYDER"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "dunbar"
+palegis_name = "DUNBAR"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "caltagirone"
+palegis_name = "CALTAGIRONE"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "causer"
+palegis_name = "CAUSER"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "costa_h21"
+palegis_name = "D. COSTA"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "longietti"
+palegis_name = "LONGIETTI"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "matzie"
+palegis_name = "MATZIE"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "petrarca"
+palegis_name = "PETRARCA"
+role = "co"
+seq = 7
+
+[[sponsors]]
+member_id = "mccarter"
+palegis_name = "McCARTER"
+role = "co"
+seq = 8
+
+[[sponsors]]
+member_id = "kortz"
+palegis_name = "KORTZ"
+role = "co"
+seq = 9

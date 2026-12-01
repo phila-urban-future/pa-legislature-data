@@ -1,0 +1,53 @@
+bill_id = "sb337"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20170SB0337"
+prime_sponsor = "browne"
+session_year = "2017"
+status = "Referred to FINANCE, Feb. 15, 2017 [Senate]"
+title = 'An Act amending the act of July 11, 1990 (P.L.465, No.113), known as the Tax Increment Financing Act, further providing for the definitions of "tax increment" and "tax increment base."'
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2017/sb337"
+
+[[actions]]
+action = "Referred to"
+body = "FINANCE"
+chamber = "senate"
+date = "2017-02-15"
+full_action = "Referred to FINANCE, Feb. 15, 2017 [Senate]"
+pn = "0335"
+seq = 1
+
+[[printers_numbers]]
+pn = "0335"
+seq = 1
+
+[[sponsors]]
+member_id = "browne"
+palegis_name = "BROWNE"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "schwank"
+palegis_name = "SCHWANK"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "yudichak"
+palegis_name = "YUDICHAK"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "costa"
+palegis_name = "COSTA"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "brewster"
+palegis_name = "BREWSTER"
+role = "co"
+seq = 4

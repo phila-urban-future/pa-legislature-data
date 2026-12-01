@@ -1,0 +1,79 @@
+---
+import Layout from "../../layouts/Layout.astro";
+import { districtPath, type Member, billLabel, cap, getStore, rollCallId, rollCallLabel, sessionLabel } from "../../lib/data";
+import { stageOf } from "../../lib/stage";
+import { againstParty } from "../../lib/votes";
+import { VOTE_COLORS } from "../../lib/maps";
+
+export function getStaticPaths() {
+  return [...getStore().members.values()].map((m) => ({ params: { id: m.member_id }, props: { m } }));
+}
+interface Props { m: Member }
+const { m } = Astro.props;
+const base = import.meta.env.BASE_URL.replace(/\/$/, "");
+const { sponsoredBy, votesBy } = getStore();
+const sponsored = (sponsoredBy.get(m.member_id) ?? []).sort((a, b) =>
+  b.bill.session_year.localeCompare(a.bill.session_year) || (a.role === b.role ? 0 : a.role === "prime" ? -1 : 1));
+const prime = sponsored.filter((s) => s.role === "prime");
+const co = sponsored.filter((s) => s.role === "co");
+const votes = (votesBy.get(m.member_id) ?? []).sort((a, b) => (b.rc.date ?? "").localeCompare(a.rc.date ?? ""));
+const breaks = votes.filter((v) => againstParty(v.bill, v.rc, m.member_id, v.vote)).length;
+const t = m.terms[m.terms.length - 1];
+---
+<Layout title={m.full_name}>
+  <p class="small muted"><a href={`${base}/members/`}>Members</a></p>
+  <h1>{m.full_name}</h1>
+  <p><span class={`party-${t.party}`}>{t.party === "D" ? "Democrat" : t.party === "R" ? "Republican" : t.party}</span>, {cap(t.chamber)} District {t.district}</p>
+  {m.note && <p class="note small">{m.note}</p>}
+  <dl class="facts small">
+    <dt>Seats</dt>
+    <dd>{m.terms.map((x) => <div>{sessionLabel(x.session_year)}: {cap(x.chamber)} {districtPath(x) ? <a href={base + districtPath(x)}>District {x.district}</a> : `District ${x.district}`} ({x.party})</div>)}</dd>
+    {m.palegis_bio_id && <><dt>palegis</dt><dd><a href={`https://www.palegis.us/${t.chamber}/members/bio/${m.palegis_bio_id}`}>Member page</a></dd></>}
+  </dl>
+
+  <div class="stats">
+    <div class="stat"><div class="stat__n">{prime.length}</div><div class="stat__l">bills as prime sponsor</div></div>
+    <div class="stat"><div class="stat__n">{sponsored.length - prime.length}</div><div class="stat__l">as co-sponsor</div></div>
+    <div class="stat"><div class="stat__n">{votes.length}</div><div class="stat__l">roll-call votes in the record</div></div>
+    <div class="stat"><div class="stat__n">{breaks}</div><div class="stat__l">against most of own party</div></div>
+  </div>
+
+  <h2>Prime sponsor</h2>
+  {prime.length === 0 ? <p class="muted">None in the record.</p> : (
+    <div class="table-scroll"><table class="list">
+      <thead><tr><th>Bill</th><th>Title</th><th>Stage</th></tr></thead>
+      <tbody>{prime.map(({ bill }) => { const s = stageOf(bill); return (
+        <tr>
+          <td style="white-space:nowrap"><a href={`${base}/bills/${bill.session_year}/${bill.bill_id}/`}><b>{billLabel(bill.bill_id)}</b></a><br /><span class="muted small">{sessionLabel(bill.session_year)}</span></td>
+          <td class="small"><div class="clamp" title={bill.title}>{bill.title}</div></td>
+          <td><span class={`chip tone-${s.tone}`}>{s.label}</span></td>
+        </tr>); })}</tbody>
+    </table></div>
+  )}
+
+  {co.length > 0 && <>
+    <h2>Co-sponsor ({co.length})</h2>
+    <p class="small muted">Bills that passed a chamber are in bold.</p>
+    <p class="colist small">
+      {co.map(({ bill }) => <a href={`${base}/bills/${bill.session_year}/${bill.bill_id}/`} class={stageOf(bill).step >= 3 ? "far" : ""}>{billLabel(bill.bill_id)}</a>)}
+    </p>
+  </>}
+
+  <h2>Votes</h2>
+  {votes.length === 0 ? <p class="muted">No roll-call votes in the record.</p> : (
+    <div class="table-scroll"><table class="list">
+      <thead><tr><th>Bill</th><th>Roll call</th><th>Tally</th><th>Vote</th></tr></thead>
+      <tbody>{votes.map(({ bill, rc, vote }) => (
+        <tr>
+          <td><a href={`${base}/bills/${bill.session_year}/${bill.bill_id}/#${rollCallId(rc)}`}><b>{billLabel(bill.bill_id)}</b></a></td>
+          <td class="small">{rollCallLabel(bill, rc)}</td><td>{rc.tally.split(",")[0]}</td>
+          <td><b style={`color:${VOTE_COLORS[vote]}`}>{vote}</b>{againstParty(bill, rc, m.member_id, vote) && <span class="chip tone-warm" style="margin-left:6px">against party</span>}</td>
+        </tr>))}</tbody>
+    </table></div>
+  )}
+</Layout>
+<style>
+  .colist { display: flex; flex-wrap: wrap; gap: 2px 10px; }
+  .colist a { white-space: nowrap; }
+  .colist a.far { font-weight: 700; }
+</style>

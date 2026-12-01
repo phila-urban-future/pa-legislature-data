@@ -1,0 +1,91 @@
+bill_id = "sb1235"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20230SB1235"
+prime_sponsor = "argall"
+session_year = "2023"
+status = "Referred to STATE GOVERNMENT, Oct. 9, 2024 [House]"
+title = "An Act authorizing the Department of General Services, with the approval of the Department of Conservation and Natural Resources and the Governor, to grant and convey to the White Birch Golf Course and Restaurant, certain lands situate in Rush Township, Schuylkill County."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2023/sb1235"
+
+[[actions]]
+action = "Referred to"
+body = "STATE GOVERNMENT"
+chamber = "senate"
+date = "2024-05-30"
+full_action = "Referred to STATE GOVERNMENT, May 30, 2024 [Senate]"
+pn = "1656"
+seq = 1
+
+[[actions]]
+action = "Reported as committed"
+body = "STATE GOVERNMENT"
+chamber = "senate"
+date = "2024-10-01"
+full_action = "Reported as committed, Oct. 1, 2024 [Senate]"
+pn = "1656"
+seq = 2
+
+[[actions]]
+action = "First consideration"
+chamber = "senate"
+date = "2024-10-01"
+full_action = "First consideration, Oct. 1, 2024 [Senate]"
+pn = "1656"
+seq = 3
+
+[[actions]]
+action = "Second consideration"
+chamber = "senate"
+date = "2024-10-07"
+full_action = "Second consideration, Oct. 7, 2024 [Senate]"
+pn = "1656"
+seq = 4
+
+[[actions]]
+action = "Third consideration and final passage"
+chamber = "senate"
+date = "2024-10-08"
+full_action = "Third consideration and final passage, Oct. 8, 2024 (28-22) [Senate]"
+pn = "1656"
+seq = 5
+tally = "28-22"
+
+[[actions]]
+action = "In the House"
+chamber = "house"
+full_action = "In the House [House]"
+pn = "1656"
+seq = 6
+
+[[actions]]
+action = "Referred to"
+body = "STATE GOVERNMENT"
+chamber = "house"
+date = "2024-10-09"
+full_action = "Referred to STATE GOVERNMENT, Oct. 9, 2024 [House]"
+pn = "1656"
+seq = 7
+
+[[printers_numbers]]
+pn = "1656"
+seq = 1
+
+[[sponsors]]
+member_id = "argall"
+palegis_name = "ARGALL"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "hutchinson"
+palegis_name = "HUTCHINSON"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "vogel"
+palegis_name = "VOGEL"
+role = "co"
+seq = 2

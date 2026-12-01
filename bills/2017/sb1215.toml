@@ -1,0 +1,41 @@
+bill_id = "sb1215"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20170SB1215"
+prime_sponsor = "dinniman"
+session_year = "2017"
+status = "Referred to LOCAL GOVERNMENT, June 22, 2018 [Senate]"
+title = "An Act amending Title 26 (Eminent Domain) of the Pennsylvania Consolidated Statutes, in limitations on use of eminent domain, further providing for definitions and providing for eminent domain of land subject to conservation easement."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2017/sb1215"
+
+[[actions]]
+action = "Referred to"
+body = "LOCAL GOVERNMENT"
+chamber = "senate"
+date = "2018-06-22"
+full_action = "Referred to LOCAL GOVERNMENT, June 22, 2018 [Senate]"
+pn = "1927"
+seq = 1
+
+[[printers_numbers]]
+pn = "1927"
+seq = 1
+
+[[sponsors]]
+member_id = "dinniman"
+palegis_name = "DINNIMAN"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "rafferty"
+palegis_name = "RAFFERTY"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "leach"
+palegis_name = "LEACH"
+role = "co"
+seq = 2

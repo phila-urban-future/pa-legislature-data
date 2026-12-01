@@ -1,0 +1,83 @@
+bill_id = "sb1227"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20190SB1227"
+prime_sponsor = "schwank"
+session_year = "2019"
+status = "Referred to AGRICULTURE AND RURAL AFFAIRS, July 13, 2020 [Senate]"
+title = "An Act amending the act of March 4, 1971 (P.L.6, No.2), known as the Tax Reform Code of 1971, repealing provisions relating to fireworks."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2019/sb1227"
+
+[[actions]]
+action = "Referred to"
+body = "AGRICULTURE AND RURAL AFFAIRS"
+chamber = "senate"
+date = "2020-07-13"
+full_action = "Referred to AGRICULTURE AND RURAL AFFAIRS, July 13, 2020 [Senate]"
+pn = "1845"
+seq = 1
+
+[[printers_numbers]]
+pn = "1845"
+seq = 1
+
+[[sponsors]]
+member_id = "schwank"
+palegis_name = "SCHWANK"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "street"
+palegis_name = "STREET"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "collett"
+palegis_name = "COLLETT"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "tartaglione"
+palegis_name = "TARTAGLIONE"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "muth"
+palegis_name = "MUTH"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "dinniman"
+palegis_name = "DINNIMAN"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "iovino"
+palegis_name = "IOVINO"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "williams_anthony"
+palegis_name = "A. WILLIAMS"
+role = "co"
+seq = 7
+
+[[sponsors]]
+member_id = "blake"
+palegis_name = "BLAKE"
+role = "co"
+seq = 8
+
+[[sponsors]]
+member_id = "hughes"
+palegis_name = "HUGHES"
+role = "co"
+seq = 9

@@ -1,0 +1,103 @@
+bill_id = "sb586"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20210SB0586"
+prime_sponsor = "argall"
+session_year = "2021"
+status = "Re-referred to APPROPRIATIONS, June 25, 2021 [Senate]"
+title = "An Act amending the act of March 4, 1971 (P.L.6, No.2), known as the Tax Reform Code of 1971, in historic preservation incentive tax credit, further providing for definitions."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2021/sb586"
+
+[[actions]]
+action = "Referred to"
+body = "FINANCE"
+chamber = "senate"
+date = "2021-04-20"
+full_action = "Referred to FINANCE, April 20, 2021 [Senate]"
+pn = "0634"
+seq = 1
+
+[[actions]]
+action = "Reported as committed"
+body = "FINANCE"
+chamber = "senate"
+date = "2021-06-14"
+full_action = "Reported as committed, June 14, 2021 [Senate]"
+pn = "0634"
+seq = 2
+
+[[actions]]
+action = "First consideration"
+chamber = "senate"
+date = "2021-06-14"
+full_action = "First consideration, June 14, 2021 [Senate]"
+pn = "0634"
+seq = 3
+
+[[actions]]
+action = "Re-referred to"
+body = "APPROPRIATIONS"
+chamber = "senate"
+date = "2021-06-25"
+full_action = "Re-referred to APPROPRIATIONS, June 25, 2021 [Senate]"
+pn = "0634"
+seq = 4
+
+[[printers_numbers]]
+pn = "0634"
+seq = 1
+
+[[sponsors]]
+member_id = "argall"
+palegis_name = "ARGALL"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "fontana"
+palegis_name = "FONTANA"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "kane"
+palegis_name = "KANE"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "mastriano"
+palegis_name = "MASTRIANO"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "stefano"
+palegis_name = "STEFANO"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "yudichak"
+palegis_name = "YUDICHAK"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "aument"
+palegis_name = "AUMENT"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "ward_judy"
+palegis_name = "J. WARD"
+role = "co"
+seq = 7
+
+[[sponsors]]
+member_id = "street"
+palegis_name = "STREET"
+role = "co"
+seq = 8

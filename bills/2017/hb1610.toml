@@ -1,0 +1,94 @@
+bill_id = "hb1610"
+chamber = "house"
+outcome = "died"
+palegis_id = "20170HB1610"
+prime_sponsor = "harper"
+session_year = "2017"
+status = "Laid on the table, Dec. 11, 2017 [House]"
+title = "An Act amending the act of June 24, 1931 (P.L.1206, No.331), known as The First Class Township Code, in contracts, further providing for general regulations concerning contracts."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2017/hb1610"
+
+[[actions]]
+action = "Referred to"
+body = "LOCAL GOVERNMENT"
+chamber = "house"
+date = "2017-06-23"
+full_action = "Referred to LOCAL GOVERNMENT, June 23, 2017 [House]"
+pn = "2133"
+seq = 1
+
+[[actions]]
+action = "Reported as committed"
+body = "LOCAL GOVERNMENT"
+chamber = "house"
+date = "2017-10-04"
+full_action = "Reported as committed, Oct. 4, 2017 [House]"
+pn = "2133"
+seq = 2
+
+[[actions]]
+action = "First consideration"
+chamber = "house"
+date = "2017-10-04"
+full_action = "First consideration, Oct. 4, 2017 [House]"
+pn = "2133"
+seq = 3
+
+[[actions]]
+action = "Laid on the table"
+chamber = "house"
+date = "2017-10-04"
+full_action = "Laid on the table, Oct. 4, 2017 [House]"
+pn = "2133"
+seq = 4
+
+[[actions]]
+action = "Removed from table"
+chamber = "house"
+date = "2017-12-11"
+full_action = "Removed from table, Dec. 11, 2017 [House]"
+pn = "2133"
+seq = 5
+
+[[actions]]
+action = "Laid on the table"
+chamber = "house"
+date = "2017-12-11"
+full_action = "Laid on the table, Dec. 11, 2017 [House]"
+pn = "2133"
+seq = 6
+
+[[printers_numbers]]
+pn = "2133"
+seq = 1
+
+[[sponsors]]
+member_id = "harper"
+palegis_name = "HARPER"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "freeman"
+palegis_name = "FREEMAN"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "kampf"
+palegis_name = "KAMPF"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "james"
+palegis_name = "JAMES"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "daley"
+palegis_name = "DALEY"
+role = "co"
+seq = 4

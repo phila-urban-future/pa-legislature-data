@@ -1,0 +1,36 @@
+bill_id = "sr329"
+chamber = "senate"
+outcome = "passed"
+palegis_id = "20170SR0329"
+prime_sponsor = "yaw"
+session_year = "2017"
+status = "(Remarks see Senate Journal Page 344), April 23, 2018 [Senate]"
+title = 'A Resolution recognizing April 28, 2018, as "National Prescription Drug Take Back Day" in Pennsylvania.'
+type = "Senate Resolution"
+url = "https://www.palegis.us/legislation/bills/2017/sr329"
+
+[[actions]]
+action = "Introduced and adopted"
+chamber = "senate"
+date = "2018-04-23"
+full_action = "Introduced and adopted, April 23, 2018 [Senate]"
+pn = "1687"
+seq = 1
+
+[[actions]]
+action = "(Remarks see Senate Journal Page"
+chamber = "senate"
+date = "2018-04-23"
+full_action = "(Remarks see Senate Journal Page 344), April 23, 2018 [Senate]"
+pn = "1687"
+seq = 2
+
+[[printers_numbers]]
+pn = "1687"
+seq = 1
+
+[[sponsors]]
+member_id = "yaw"
+palegis_name = "YAW"
+role = "prime"
+seq = 0

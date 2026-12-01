@@ -1,0 +1,50 @@
+bill_id = "hr491"
+chamber = "house"
+outcome = "died"
+palegis_id = "20230HR0491"
+prime_sponsor = "cooper"
+session_year = "2023"
+status = "Reported as committed, Sept. 30, 2024 [House]"
+title = 'A Resolution recognizing August 17, 2024, as "International Geocaching Day" in Pennsylvania.'
+type = "House Resolution"
+url = "https://www.palegis.us/legislation/bills/2023/hr491"
+
+[[actions]]
+action = "Referred to"
+body = "TOURISM AND ECONOMIC AND RECREATIONAL DEVELOPMENT"
+chamber = "house"
+date = "2024-06-28"
+full_action = "Referred to TOURISM AND ECONOMIC AND RECREATIONAL DEVELOPMENT, June 28, 2024 [House]"
+pn = "3449"
+seq = 1
+
+[[actions]]
+action = "Reported as committed"
+body = "TOURISM AND ECONOMIC AND RECREATIONAL DEVELOPMENT"
+chamber = "house"
+date = "2024-09-30"
+full_action = "Reported as committed, Sept. 30, 2024 [House]"
+pn = "3449"
+seq = 2
+
+[[printers_numbers]]
+pn = "3449"
+seq = 1
+
+[[sponsors]]
+member_id = "cooper"
+palegis_name = "COOPER"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "kinsey"
+palegis_name = "KINSEY"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "rowe"
+palegis_name = "ROWE"
+role = "co"
+seq = 2

@@ -1,0 +1,85 @@
+bill_id = "sr178"
+chamber = "senate"
+outcome = "passed"
+palegis_id = "20230SR0178"
+prime_sponsor = "martin"
+session_year = "2023"
+status = "Transmitted as directed, Nov. 17, 2023 [Senate]"
+title = "A Resolution directing the Legislative Budget and Finance Committee to conduct a study evaluating the outcomes of Act 44 of 2018 and to issue a report of its findings and recommendations."
+type = "Senate Resolution"
+url = "https://www.palegis.us/legislation/bills/2023/sr178"
+
+[[actions]]
+action = "Referred to"
+body = "EDUCATION"
+chamber = "senate"
+date = "2023-10-03"
+full_action = "Referred to EDUCATION, Oct. 3, 2023 [Senate]"
+pn = "1139"
+seq = 1
+
+[[actions]]
+action = "Reported as amended"
+body = "EDUCATION"
+chamber = "senate"
+date = "2023-11-14"
+full_action = "Reported as amended, Nov. 14, 2023 [Senate]"
+pn = "1227"
+seq = 2
+
+[[actions]]
+action = "Adopted"
+chamber = "senate"
+date = "2023-11-15"
+full_action = "Adopted, Nov. 15, 2023 (50-0) [Senate]"
+pn = "1227"
+seq = 3
+tally = "50-0"
+
+[[actions]]
+action = "(Remarks see Senate Journal Page"
+chamber = "senate"
+date = "2023-11-15"
+full_action = "(Remarks see Senate Journal Page 1054-1055), Nov. 15, 2023 [Senate]"
+pn = "1227"
+seq = 4
+
+[[actions]]
+action = "Transmitted as directed"
+chamber = "senate"
+date = "2023-11-17"
+full_action = "Transmitted as directed, Nov. 17, 2023 [Senate]"
+pn = "1227"
+seq = 5
+
+[[printers_numbers]]
+pn = "1227"
+seq = 1
+
+[[printers_numbers]]
+pn = "1139"
+seq = 2
+
+[[sponsors]]
+member_id = "martin"
+palegis_name = "MARTIN"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "brown_rosemary"
+palegis_name = "BROWN"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "dush"
+palegis_name = "DUSH"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "schwank"
+palegis_name = "SCHWANK"
+role = "co"
+seq = 3

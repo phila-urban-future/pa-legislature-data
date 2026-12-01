@@ -1,0 +1,37 @@
+bill_id = "hr1101"
+chamber = "house"
+outcome = "passed"
+palegis_id = "20150HR1101"
+prime_sponsor = "adolph"
+session_year = "2015"
+status = "Adopted, Oct. 25, 2016 (197-0) [House]"
+title = 'A Resolution designating the week of October 23 through 29, 2016, as "Respiratory Care Week" in Pennsylvania and commending respiratory therapists for their outstanding contributions to health care.'
+type = "House Resolution"
+url = "https://www.palegis.us/legislation/bills/2015/hr1101"
+
+[[actions]]
+action = "INTRODUCED AS NONCONTROVERSIAL RESOLUTION UNDER RULE 35"
+chamber = "house"
+date = "2016-10-24"
+full_action = "INTRODUCED AS NONCONTROVERSIAL RESOLUTION UNDER RULE 35, Oct. 24, 2016 [House]"
+pn = "4099"
+seq = 1
+
+[[actions]]
+action = "Adopted"
+chamber = "house"
+date = "2016-10-25"
+full_action = "Adopted, Oct. 25, 2016 (197-0) [House]"
+pn = "4099"
+seq = 2
+tally = "197-0"
+
+[[printers_numbers]]
+pn = "4099"
+seq = 1
+
+[[sponsors]]
+member_id = "adolph"
+palegis_name = "ADOLPH"
+role = "prime"
+seq = 0

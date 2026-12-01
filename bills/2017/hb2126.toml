@@ -1,0 +1,77 @@
+bill_id = "hb2126"
+chamber = "house"
+outcome = "died"
+palegis_id = "20170HB2126"
+prime_sponsor = "ortitay"
+session_year = "2017"
+status = "Referred to HUMAN SERVICES, March 8, 2018 [House]"
+title = 'An Act amending the act of February 13, 1970 (P.L.19, No.10), entitled "An act enabling certain minors to consent to medical, dental and health services, declaring consent unnecessary under certain circumstances," providing for enforcement and penalties.'
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2017/hb2126"
+
+[[actions]]
+action = "Referred to"
+body = "HUMAN SERVICES"
+chamber = "house"
+date = "2018-03-08"
+full_action = "Referred to HUMAN SERVICES, March 8, 2018 [House]"
+pn = "3085"
+seq = 1
+
+[[printers_numbers]]
+pn = "3085"
+seq = 1
+
+[[sponsors]]
+member_id = "ortitay"
+palegis_name = "ORTITAY"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "bizzarro"
+palegis_name = "BIZZARRO"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "cruz"
+palegis_name = "CRUZ"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "hahn"
+palegis_name = "HAHN"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "miller_dan"
+palegis_name = "D. MILLER"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "walsh_h58"
+palegis_name = "WALSH"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "day"
+palegis_name = "DAY"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "toohil"
+palegis_name = "TOOHIL"
+role = "co"
+seq = 7
+
+[[sponsors]]
+member_id = "wheeland"
+palegis_name = "WHEELAND"
+role = "co"
+seq = 8

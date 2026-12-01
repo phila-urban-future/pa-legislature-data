@@ -1,0 +1,37 @@
+bill_id = "hr1"
+chamber = "house"
+outcome = "passed"
+palegis_id = "20170HR0001"
+prime_sponsor = "reed"
+session_year = "2017"
+status = "(Remarks see House Journal Page 14-19), Jan. 3, 2017 [House]"
+title = "A Resolution adopting permanent rules for the House of Representatives, further providing for general appropriation bills and non-preferred bills, for consideration of bills, for standing committees and subcommittees, for organization of standing committees and subcommittees, for powers and duties of standing committees and subcommittees, for ethics committee, for status of members indicted or convicted of a crime, for investigations and for ethical rules definitions and conduct; and providing for committee on ethics."
+type = "House Resolution"
+url = "https://www.palegis.us/legislation/bills/2017/hr1"
+
+[[actions]]
+action = "Introduced and adopted"
+chamber = "house"
+date = "2017-01-03"
+full_action = "Introduced and adopted, Jan. 3, 2017 (167-32) [House]"
+pn = "0001"
+seq = 1
+tally = "167-32"
+
+[[actions]]
+action = "(Remarks see House Journal Page"
+chamber = "house"
+date = "2017-01-03"
+full_action = "(Remarks see House Journal Page 14-19), Jan. 3, 2017 [House]"
+pn = "0001"
+seq = 2
+
+[[printers_numbers]]
+pn = "0001"
+seq = 1
+
+[[sponsors]]
+member_id = "reed"
+palegis_name = "REED"
+role = "prime"
+seq = 0

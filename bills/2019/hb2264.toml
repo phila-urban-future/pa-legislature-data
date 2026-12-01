@@ -1,0 +1,41 @@
+bill_id = "hb2264"
+chamber = "house"
+outcome = "died"
+palegis_id = "20190HB2264"
+prime_sponsor = "kail"
+session_year = "2019"
+status = "Referred to STATE GOVERNMENT, Jan. 31, 2020 [House]"
+title = "A Joint Resolution proposing an amendment to the Constitution of the Commonwealth of Pennsylvania, providing for eligibility for office of Governor."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2019/hb2264"
+
+[[actions]]
+action = "Referred to"
+body = "STATE GOVERNMENT"
+chamber = "house"
+date = "2020-01-31"
+full_action = "Referred to STATE GOVERNMENT, Jan. 31, 2020 [House]"
+pn = "3247"
+seq = 1
+
+[[printers_numbers]]
+pn = "3247"
+seq = 1
+
+[[sponsors]]
+member_id = "kail"
+palegis_name = "KAIL"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "hershey"
+palegis_name = "HERSHEY"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "rothman_h87"
+palegis_name = "ROTHMAN"
+role = "co"
+seq = 2

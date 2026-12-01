@@ -27,6 +27,8 @@ SHEETS = {
               lambda r: (r["session_year"], f'{r["session_year"]}/{r["bill_id"]}')),
     "districts": ("districts", "toml",
                   lambda r: (r["map"], f'{r["map"]}/{r["district_id"]}')),
+    "committees": ("committees", "toml",
+                   lambda r: (r["chamber"], f'{r["chamber"]}/{r["code"]}')),
 }
 
 

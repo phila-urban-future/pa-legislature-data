@@ -1,0 +1,157 @@
+bill_id = "sb1312"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20150SB1312"
+prime_sponsor = "smucker"
+session_year = "2015"
+status = "Referred to EDUCATION, July 1, 2016 [House]"
+title = "An Act amending the act of March 10, 1949 (P.L.30, No.14), known as the Public School Code of 1949, in certification of teachers, providing for a Substitute Teaching Permit for Prospective Teachers."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2015/sb1312"
+
+[[actions]]
+action = "Referred to"
+body = "EDUCATION"
+chamber = "senate"
+date = "2016-06-10"
+full_action = "Referred to EDUCATION, June 10, 2016 [Senate]"
+pn = "1910"
+seq = 1
+
+[[actions]]
+action = "Reported as amended"
+body = "EDUCATION"
+chamber = "senate"
+date = "2016-06-15"
+full_action = "Reported as amended, June 15, 2016 [Senate]"
+pn = "1938"
+seq = 2
+
+[[actions]]
+action = "First consideration"
+chamber = "senate"
+date = "2016-06-15"
+full_action = "First consideration, June 15, 2016 [Senate]"
+pn = "1938"
+seq = 3
+
+[[actions]]
+action = "Re-referred to"
+body = "APPROPRIATIONS"
+chamber = "senate"
+date = "2016-06-22"
+full_action = "Re-referred to APPROPRIATIONS, June 22, 2016 [Senate]"
+pn = "1938"
+seq = 4
+
+[[actions]]
+action = "Re-reported as committed"
+body = "APPROPRIATIONS"
+chamber = "senate"
+date = "2016-06-27"
+full_action = "Re-reported as committed, June 27, 2016 [Senate]"
+pn = "1938"
+seq = 5
+
+[[actions]]
+action = "Second consideration"
+chamber = "senate"
+date = "2016-06-29"
+full_action = "Second consideration, June 29, 2016 [Senate]"
+pn = "1938"
+seq = 6
+
+[[actions]]
+action = "Third consideration and final passage"
+chamber = "senate"
+date = "2016-06-30"
+full_action = "Third consideration and final passage, June 30, 2016 (48-2) [Senate]"
+pn = "1938"
+seq = 7
+tally = "48-2"
+
+[[actions]]
+action = "(Remarks see Senate Journal Page"
+chamber = "senate"
+date = "2016-06-30"
+full_action = "(Remarks see Senate Journal Page 701), June 30, 2016 [Senate]"
+pn = "1938"
+seq = 8
+
+[[actions]]
+action = "In the House"
+chamber = "house"
+full_action = "In the House [House]"
+pn = "1938"
+seq = 9
+
+[[actions]]
+action = "Referred to"
+body = "EDUCATION"
+chamber = "house"
+date = "2016-07-01"
+full_action = "Referred to EDUCATION, July 1, 2016 [House]"
+pn = "1938"
+seq = 10
+
+[[printers_numbers]]
+pn = "1938"
+seq = 1
+
+[[printers_numbers]]
+pn = "1910"
+seq = 2
+
+[[sponsors]]
+member_id = "smucker"
+palegis_name = "SMUCKER"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "eichelberger"
+palegis_name = "EICHELBERGER"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "aument"
+palegis_name = "AUMENT"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "argall"
+palegis_name = "ARGALL"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "reschenthaler"
+palegis_name = "RESCHENTHALER"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "greenleaf"
+palegis_name = "GREENLEAF"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "vance"
+palegis_name = "VANCE"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "rafferty"
+palegis_name = "RAFFERTY"
+role = "co"
+seq = 7
+
+[[sponsors]]
+member_id = "mensch"
+palegis_name = "MENSCH"
+role = "co"
+seq = 8

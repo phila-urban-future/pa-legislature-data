@@ -1,0 +1,77 @@
+bill_id = "hb905"
+chamber = "house"
+outcome = "died"
+palegis_id = "20190HB0905"
+prime_sponsor = "hohenstein"
+session_year = "2019"
+status = "Referred to TRANSPORTATION, March 20, 2019 [House]"
+title = "An Act providing for reimbursement of Pennsylvania Turnpike tolls for certain companies; establishing the Pennsylvania Turnpike-to-Port Freight Reimbursement Fund; and providing for duties of the Department of Transportation."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2019/hb905"
+
+[[actions]]
+action = "Referred to"
+body = "TRANSPORTATION"
+chamber = "house"
+date = "2019-03-20"
+full_action = "Referred to TRANSPORTATION, March 20, 2019 [House]"
+pn = "1026"
+seq = 1
+
+[[printers_numbers]]
+pn = "1026"
+seq = 1
+
+[[sponsors]]
+member_id = "hohenstein"
+palegis_name = "HOHENSTEIN"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "keller_h85"
+palegis_name = "F. KELLER"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "solomon"
+palegis_name = "SOLOMON"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "isaacson"
+palegis_name = "ISAACSON"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "hill_evans"
+palegis_name = "HILL-EVANS"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "millard"
+palegis_name = "MILLARD"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "masser"
+palegis_name = "MASSER"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "neilson"
+palegis_name = "NEILSON"
+role = "co"
+seq = 7
+
+[[sponsors]]
+member_id = "kenyatta"
+palegis_name = "KENYATTA"
+role = "co"
+seq = 8

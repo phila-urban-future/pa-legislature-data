@@ -1,0 +1,29 @@
+bill_id = "hr552"
+chamber = "house"
+outcome = "died"
+palegis_id = "20230HR0552"
+prime_sponsor = "lawrence"
+session_year = "2023"
+status = "Referred to PROFESSIONAL LICENSURE, Oct. 7, 2024 [House]"
+title = 'A Resolution recognizing the month of October 2024 as "National Chiropractic Health Month" in Pennsylvania to raise awareness of the importance of musculoskeletal health and to acknowledge the valuable contributions of the chiropractic profession in Pennsylvania.'
+type = "House Resolution"
+url = "https://www.palegis.us/legislation/bills/2023/hr552"
+
+[[actions]]
+action = "Referred to"
+body = "PROFESSIONAL LICENSURE"
+chamber = "house"
+date = "2024-10-07"
+full_action = "Referred to PROFESSIONAL LICENSURE, Oct. 7, 2024 [House]"
+pn = "3722"
+seq = 1
+
+[[printers_numbers]]
+pn = "3722"
+seq = 1
+
+[[sponsors]]
+member_id = "lawrence"
+palegis_name = "LAWRENCE"
+role = "prime"
+seq = 0

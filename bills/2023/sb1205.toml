@@ -1,0 +1,65 @@
+bill_id = "sb1205"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20230SB1205"
+prime_sponsor = "mastriano"
+session_year = "2023"
+status = "Referred to STATE GOVERNMENT, May 28, 2024 [Senate]"
+title = "A Joint Resolution proposing an amendment to the Constitution of the Commonwealth of Pennsylvania, further providing for qualifications of electors."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2023/sb1205"
+
+[[actions]]
+action = "Referred to"
+body = "STATE GOVERNMENT"
+chamber = "senate"
+date = "2024-05-28"
+full_action = "Referred to STATE GOVERNMENT, May 28, 2024 [Senate]"
+pn = "1635"
+seq = 1
+
+[[printers_numbers]]
+pn = "1635"
+seq = 1
+
+[[sponsors]]
+member_id = "mastriano"
+palegis_name = "MASTRIANO"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "phillips_hill"
+palegis_name = "PHILLIPS-HILL"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "argall"
+palegis_name = "ARGALL"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "rothman"
+palegis_name = "ROTHMAN"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "hutchinson"
+palegis_name = "HUTCHINSON"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "martin"
+palegis_name = "MARTIN"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "ward_judy"
+palegis_name = "J. WARD"
+role = "co"
+seq = 6

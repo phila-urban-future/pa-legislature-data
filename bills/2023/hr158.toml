@@ -1,0 +1,71 @@
+bill_id = "hr158"
+chamber = "house"
+outcome = "died"
+palegis_id = "20230HR0158"
+prime_sponsor = "solomon"
+session_year = "2023"
+status = "Referred to RULES, June 21, 2023 [House]"
+title = "A Resolution amending House Rule 14, further providing for members' and employees' expenses."
+type = "House Resolution"
+url = "https://www.palegis.us/legislation/bills/2023/hr158"
+
+[[actions]]
+action = "Referred to"
+body = "RULES"
+chamber = "house"
+date = "2023-06-21"
+full_action = "Referred to RULES, June 21, 2023 [House]"
+pn = "1674"
+seq = 1
+
+[[printers_numbers]]
+pn = "1674"
+seq = 1
+
+[[sponsors]]
+member_id = "solomon"
+palegis_name = "SOLOMON"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "kenyatta"
+palegis_name = "KENYATTA"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "rabb"
+palegis_name = "RABB"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "fleming"
+palegis_name = "FLEMING"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "borowski"
+palegis_name = "BOROWSKI"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "scott"
+palegis_name = "SCOTT"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "cepeda_freytiz"
+palegis_name = "CEPEDA-FREYTIZ"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "waxman"
+palegis_name = "WAXMAN"
+role = "co"
+seq = 7

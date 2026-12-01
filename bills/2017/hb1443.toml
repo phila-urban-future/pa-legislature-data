@@ -1,0 +1,29 @@
+bill_id = "hb1443"
+chamber = "house"
+outcome = "died"
+palegis_id = "20170HB1443"
+prime_sponsor = "roae"
+session_year = "2017"
+status = "Referred to JUDICIARY, May 24, 2017 [House]"
+title = "An Act amending Title 42 (Judiciary and Judicial Procedure) of the Pennsylvania Consolidated Statutes, in sentencing, providing for sentences for certain offenses involving theft from government or government-funded entities."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2017/hb1443"
+
+[[actions]]
+action = "Referred to"
+body = "JUDICIARY"
+chamber = "house"
+date = "2017-05-24"
+full_action = "Referred to JUDICIARY, May 24, 2017 [House]"
+pn = "1835"
+seq = 1
+
+[[printers_numbers]]
+pn = "1835"
+seq = 1
+
+[[sponsors]]
+member_id = "roae"
+palegis_name = "ROAE"
+role = "prime"
+seq = 0

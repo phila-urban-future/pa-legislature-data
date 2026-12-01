@@ -1,0 +1,47 @@
+bill_id = "hr121"
+chamber = "house"
+outcome = "passed"
+palegis_id = "20230HR0121"
+prime_sponsor = "young"
+session_year = "2023"
+status = "Adopted, June 22, 2023 (106-97) [House]"
+title = "A Resolution encouraging the creation of urban teaching programs."
+type = "House Resolution"
+url = "https://www.palegis.us/legislation/bills/2023/hr121"
+
+[[actions]]
+action = "Referred to"
+body = "EDUCATION"
+chamber = "house"
+date = "2023-05-24"
+full_action = "Referred to EDUCATION, May 24, 2023 [House]"
+pn = "1338"
+seq = 1
+
+[[actions]]
+action = "Reported as committed"
+body = "EDUCATION"
+chamber = "house"
+date = "2023-06-06"
+full_action = "Reported as committed, June 6, 2023 [House]"
+pn = "1338"
+seq = 2
+
+[[actions]]
+action = "Adopted"
+chamber = "house"
+date = "2023-06-22"
+full_action = "Adopted, June 22, 2023 (106-97) [House]"
+pn = "1338"
+seq = 3
+tally = "106-97"
+
+[[printers_numbers]]
+pn = "1338"
+seq = 1
+
+[[sponsors]]
+member_id = "young"
+palegis_name = "YOUNG"
+role = "prime"
+seq = 0

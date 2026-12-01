@@ -1,0 +1,47 @@
+bill_id = "hb2281"
+chamber = "house"
+outcome = "died"
+palegis_id = "20150HB2281"
+prime_sponsor = "cook_artis"
+session_year = "2015"
+status = "Referred to EDUCATION, Aug. 15, 2016 [House]"
+title = "An Act amending the act of March 10, 1949 (P.L.30, No.14), known as the Public School Code of 1949, in charter schools, further providing for facilities, for school staff and for annual reports and assessments and providing for authorizer fee, for charter school fund balance limit and for cyber charter school fund balance limit."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2015/hb2281"
+
+[[actions]]
+action = "Referred to"
+body = "EDUCATION"
+chamber = "house"
+date = "2016-08-15"
+full_action = "Referred to EDUCATION, Aug. 15, 2016 [House]"
+pn = "3758"
+seq = 1
+
+[[printers_numbers]]
+pn = "3758"
+seq = 1
+
+[[sponsors]]
+member_id = "cook_artis"
+palegis_name = "COOK-ARTIS"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "bullock"
+palegis_name = "BULLOCK"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "kinsey"
+palegis_name = "KINSEY"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "savage"
+palegis_name = "SAVAGE"
+role = "co"
+seq = 3

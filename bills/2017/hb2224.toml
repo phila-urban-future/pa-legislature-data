@@ -1,0 +1,59 @@
+bill_id = "hb2224"
+chamber = "house"
+outcome = "died"
+palegis_id = "20170HB2224"
+prime_sponsor = "knowles"
+session_year = "2017"
+status = "Referred to INSURANCE, April 24, 2018 [House]"
+title = "An Act amending Title 75 (Vehicles) of the Pennsylvania Consolidated Statutes, in financial responsibility, further providing for definitions."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2017/hb2224"
+
+[[actions]]
+action = "Referred to"
+body = "INSURANCE"
+chamber = "house"
+date = "2018-04-24"
+full_action = "Referred to INSURANCE, April 24, 2018 [House]"
+pn = "3440"
+seq = 1
+
+[[printers_numbers]]
+pn = "3440"
+seq = 1
+
+[[sponsors]]
+member_id = "knowles"
+palegis_name = "KNOWLES"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "mcginnis"
+palegis_name = "McGINNIS"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "jozwiak"
+palegis_name = "JOZWIAK"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "irvin"
+palegis_name = "IRVIN"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "ward_h80"
+palegis_name = "WARD"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "wheeland"
+palegis_name = "WHEELAND"
+role = "co"
+seq = 5

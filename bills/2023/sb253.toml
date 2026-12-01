@@ -1,0 +1,47 @@
+bill_id = "sb253"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20230SB0253"
+prime_sponsor = "langerholc"
+session_year = "2023"
+status = "Referred to JUDICIARY, Jan. 31, 2023 [Senate]"
+title = "An Act amending Titles 35 (Health and Safety), 42 (Judiciary and Judicial Procedure) and 61 (Prisons and Parole) of the Pennsylvania Consolidated Statutes, establishing the Nonnarcotic Medication Substance Use Disorder Treatment Program; in organization and jurisdiction of courts of common pleas, providing for court assessments for substance use disorder treatment; in other criminal provisions, further providing for supervisory relationship to offenders; and, in Pennsylvania Board of Probation and Parole, further providing for supervisory relationship to offenders."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2023/sb253"
+
+[[actions]]
+action = "Referred to"
+body = "JUDICIARY"
+chamber = "senate"
+date = "2023-01-31"
+full_action = "Referred to JUDICIARY, Jan. 31, 2023 [Senate]"
+pn = "0216"
+seq = 1
+
+[[printers_numbers]]
+pn = "0216"
+seq = 1
+
+[[sponsors]]
+member_id = "langerholc"
+palegis_name = "LANGERHOLC"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "bartolotta"
+palegis_name = "BARTOLOTTA"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "yaw"
+palegis_name = "YAW"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "stefano"
+palegis_name = "STEFANO"
+role = "co"
+seq = 3

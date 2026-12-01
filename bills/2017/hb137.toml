@@ -1,0 +1,53 @@
+bill_id = "hb137"
+chamber = "house"
+outcome = "died"
+palegis_id = "20170HB0137"
+prime_sponsor = "moul"
+session_year = "2017"
+status = "Referred to LOCAL GOVERNMENT, Jan. 23, 2017 [House]"
+title = 'An Act amending Title 53 (Municipalities Generally) of the Pennsylvania Consolidated Statutes, in general provisions relating to taxation and assessments, further defining "owner."'
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2017/hb137"
+
+[[actions]]
+action = "Referred to"
+body = "LOCAL GOVERNMENT"
+chamber = "house"
+date = "2017-01-23"
+full_action = "Referred to LOCAL GOVERNMENT, Jan. 23, 2017 [House]"
+pn = "0101"
+seq = 1
+
+[[printers_numbers]]
+pn = "0101"
+seq = 1
+
+[[sponsors]]
+member_id = "moul"
+palegis_name = "MOUL"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "metzgar"
+palegis_name = "METZGAR"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "irvin"
+palegis_name = "IRVIN"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "longietti"
+palegis_name = "LONGIETTI"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "gabler"
+palegis_name = "GABLER"
+role = "co"
+seq = 4

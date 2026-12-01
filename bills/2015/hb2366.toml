@@ -1,0 +1,53 @@
+bill_id = "hb2366"
+chamber = "house"
+outcome = "died"
+palegis_id = "20150HB2366"
+prime_sponsor = "matzie"
+session_year = "2015"
+status = "Referred to ENVIRONMENTAL RESOURCES AND ENERGY, Sept. 23, 2016 [House]"
+title = "An Act amending Title 58 (Oil and Gas) of the Pennsylvania Consolidated Statutes, in development, further providing for well location restrictions."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2015/hb2366"
+
+[[actions]]
+action = "Referred to"
+body = "ENVIRONMENTAL RESOURCES AND ENERGY"
+chamber = "house"
+date = "2016-09-23"
+full_action = "Referred to ENVIRONMENTAL RESOURCES AND ENERGY, Sept. 23, 2016 [House]"
+pn = "3912"
+seq = 1
+
+[[printers_numbers]]
+pn = "3912"
+seq = 1
+
+[[sponsors]]
+member_id = "matzie"
+palegis_name = "MATZIE"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "dermody"
+palegis_name = "DERMODY"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "marshall"
+palegis_name = "MARSHALL"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "vitali"
+palegis_name = "VITALI"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "daley"
+palegis_name = "M. DALEY"
+role = "co"
+seq = 4

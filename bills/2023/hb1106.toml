@@ -1,0 +1,47 @@
+bill_id = "hb1106"
+chamber = "house"
+outcome = "died"
+palegis_id = "20230HB1106"
+prime_sponsor = "scialabba"
+session_year = "2023"
+status = "Referred to STATE GOVERNMENT, May 5, 2023 [House]"
+title = "An Act amending Title 26 (Eminent Domain) of the Pennsylvania Consolidated Statutes, in procedure to condemn, further providing for notice to condemnee; and, in procedure for determining damages, further providing for appointment of viewers and for service of notice of view and hearing."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2023/hb1106"
+
+[[actions]]
+action = "Referred to"
+body = "STATE GOVERNMENT"
+chamber = "house"
+date = "2023-05-05"
+full_action = "Referred to STATE GOVERNMENT, May 5, 2023 [House]"
+pn = "1162"
+seq = 1
+
+[[printers_numbers]]
+pn = "1162"
+seq = 1
+
+[[sponsors]]
+member_id = "scialabba"
+palegis_name = "SCIALABBA"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "rowe"
+palegis_name = "ROWE"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "smith"
+palegis_name = "SMITH"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "gillen"
+palegis_name = "GILLEN"
+role = "co"
+seq = 3

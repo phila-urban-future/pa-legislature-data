@@ -1,0 +1,77 @@
+bill_id = "hb1638"
+chamber = "house"
+outcome = "died"
+palegis_id = "20170HB1638"
+prime_sponsor = "ortitay"
+session_year = "2017"
+status = "Referred to HEALTH, June 29, 2017 [House]"
+title = "An Act amending the act of June 13, 1967 (P.L.31, No.21), known as the Human Services Code, providing for patient-centered health care reform; and establishing the Keystone Care Fund."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2017/hb1638"
+
+[[actions]]
+action = "Referred to"
+body = "HEALTH"
+chamber = "house"
+date = "2017-06-29"
+full_action = "Referred to HEALTH, June 29, 2017 [House]"
+pn = "2189"
+seq = 1
+
+[[printers_numbers]]
+pn = "2189"
+seq = 1
+
+[[sponsors]]
+member_id = "ortitay"
+palegis_name = "ORTITAY"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "grove"
+palegis_name = "GROVE"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "harris_h82"
+palegis_name = "A. HARRIS"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "phillips_hill_h93"
+palegis_name = "PHILLIPS-HILL"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "kauffman"
+palegis_name = "KAUFFMAN"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "mentzer"
+palegis_name = "MENTZER"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "rader"
+palegis_name = "RADER"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "wheeland"
+palegis_name = "WHEELAND"
+role = "co"
+seq = 7
+
+[[sponsors]]
+member_id = "zimmerman"
+palegis_name = "ZIMMERMAN"
+role = "co"
+seq = 8

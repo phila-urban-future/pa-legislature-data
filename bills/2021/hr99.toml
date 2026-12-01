@@ -1,0 +1,83 @@
+bill_id = "hr99"
+chamber = "house"
+outcome = "passed"
+palegis_id = "20210HR0099"
+prime_sponsor = "knowles"
+session_year = "2021"
+status = "(Remarks see House Journal Page 1458-1459), Nov. 10, 2021 [House]"
+title = "A Resolution appointing and empowering the Judiciary Committee to conduct an investigation."
+type = "House Resolution"
+url = "https://www.palegis.us/legislation/bills/2021/hr99"
+
+[[actions]]
+action = "Referred to"
+body = "JUDICIARY"
+chamber = "house"
+date = "2021-05-07"
+full_action = "Referred to JUDICIARY, May 7, 2021 [House]"
+pn = "1477"
+seq = 1
+
+[[actions]]
+action = "Reported as committed"
+body = "JUDICIARY"
+chamber = "house"
+date = "2021-06-25"
+full_action = "Reported as committed, June 25, 2021 [House]"
+pn = "1477"
+seq = 2
+
+[[actions]]
+action = "Laid on the table"
+chamber = "house"
+date = "2021-11-09"
+full_action = "Laid on the table, Nov. 9, 2021 [House]"
+pn = "1477"
+seq = 3
+
+[[actions]]
+action = "Removed from table"
+chamber = "house"
+date = "2021-11-09"
+full_action = "Removed from table, Nov. 9, 2021 [House]"
+pn = "1477"
+seq = 4
+
+[[actions]]
+action = "Adopted"
+chamber = "house"
+date = "2021-11-10"
+full_action = "Adopted, Nov. 10, 2021 (200-0) [House]"
+pn = "1477"
+seq = 5
+tally = "200-0"
+
+[[actions]]
+action = "(Remarks see House Journal Page"
+chamber = "house"
+date = "2021-11-10"
+full_action = "(Remarks see House Journal Page 1458-1459), Nov. 10, 2021 [House]"
+pn = "1477"
+seq = 6
+
+[[printers_numbers]]
+pn = "1477"
+seq = 1
+
+[[sponsors]]
+member_id = "knowles"
+palegis_name = "KNOWLES"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "kerwin"
+palegis_name = "KERWIN"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "twardzik"
+palegis_name = "TWARDZIK"
+role = "co"
+seq = 2

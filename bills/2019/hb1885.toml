@@ -1,0 +1,47 @@
+bill_id = "hb1885"
+chamber = "house"
+outcome = "died"
+palegis_id = "20190HB1885"
+prime_sponsor = "murt"
+session_year = "2019"
+status = "Referred to GAMING OVERSIGHT, Sept. 26, 2019 [House]"
+title = "An Act amending Title 4 (Amusements) of the Pennsylvania Consolidated Statutes, in Pennsylvania Gaming Control Board, further providing for regulatory authority of board."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2019/hb1885"
+
+[[actions]]
+action = "Referred to"
+body = "GAMING OVERSIGHT"
+chamber = "house"
+date = "2019-09-26"
+full_action = "Referred to GAMING OVERSIGHT, Sept. 26, 2019 [House]"
+pn = "2620"
+seq = 1
+
+[[printers_numbers]]
+pn = "2620"
+seq = 1
+
+[[sponsors]]
+member_id = "murt"
+palegis_name = "MURT"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "caltagirone"
+palegis_name = "CALTAGIRONE"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "vitali"
+palegis_name = "VITALI"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "gaydos"
+palegis_name = "GAYDOS"
+role = "co"
+seq = 3

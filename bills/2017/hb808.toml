@@ -1,0 +1,65 @@
+bill_id = "hb808"
+chamber = "house"
+outcome = "died"
+palegis_id = "20170HB0808"
+prime_sponsor = "murt"
+session_year = "2017"
+status = "Referred to LOCAL GOVERNMENT, March 10, 2017 [House]"
+title = "An Act amending the act of April 9, 1929 (P.L.343, No.176), known as The Fiscal Code, in Local Government Capital Project Loan Fund, further providing for assistance to municipalities."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2017/hb808"
+
+[[actions]]
+action = "Referred to"
+body = "LOCAL GOVERNMENT"
+chamber = "house"
+date = "2017-03-10"
+full_action = "Referred to LOCAL GOVERNMENT, March 10, 2017 [House]"
+pn = "0887"
+seq = 1
+
+[[printers_numbers]]
+pn = "0887"
+seq = 1
+
+[[sponsors]]
+member_id = "murt"
+palegis_name = "MURT"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "conklin"
+palegis_name = "CONKLIN"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "freeman"
+palegis_name = "FREEMAN"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "james"
+palegis_name = "JAMES"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "longietti"
+palegis_name = "LONGIETTI"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "rozzi"
+palegis_name = "ROZZI"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "ward_h80"
+palegis_name = "WARD"
+role = "co"
+seq = 6

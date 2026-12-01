@@ -1,0 +1,47 @@
+bill_id = "hb807"
+chamber = "house"
+outcome = "died"
+palegis_id = "20170HB0807"
+prime_sponsor = "murt"
+session_year = "2017"
+status = "Referred to EDUCATION, March 10, 2017 [House]"
+title = 'An Act amending the act of March 10, 1949 (P.L.30, No.14), known as the Public School Code of 1949, in community colleges, further providing for the definition of "community college," for powers and duties of State Board of Education, for powers and duties of Board of Trustees, for degrees and for dissolution of certain community colleges.'
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2017/hb807"
+
+[[actions]]
+action = "Referred to"
+body = "EDUCATION"
+chamber = "house"
+date = "2017-03-10"
+full_action = "Referred to EDUCATION, March 10, 2017 [House]"
+pn = "0886"
+seq = 1
+
+[[printers_numbers]]
+pn = "0886"
+seq = 1
+
+[[sponsors]]
+member_id = "murt"
+palegis_name = "MURT"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "caltagirone"
+palegis_name = "CALTAGIRONE"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "donatucci"
+palegis_name = "DONATUCCI"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "dowling"
+palegis_name = "DOWLING"
+role = "co"
+seq = 3

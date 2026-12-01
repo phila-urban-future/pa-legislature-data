@@ -1,0 +1,53 @@
+bill_id = "hb2239"
+chamber = "house"
+outcome = "died"
+palegis_id = "20190HB2239"
+prime_sponsor = "rozzi"
+session_year = "2019"
+status = "Referred to JUDICIARY, Jan. 21, 2020 [House]"
+title = "An Act amending Title 18 (Crimes and Offenses) of the Pennsylvania Consolidated Statutes, in obstructing governmental operations, further providing for the offense of resisting arrest or other law enforcement."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2019/hb2239"
+
+[[actions]]
+action = "Referred to"
+body = "JUDICIARY"
+chamber = "house"
+date = "2020-01-21"
+full_action = "Referred to JUDICIARY, Jan. 21, 2020 [House]"
+pn = "3187"
+seq = 1
+
+[[printers_numbers]]
+pn = "3187"
+seq = 1
+
+[[sponsors]]
+member_id = "rozzi"
+palegis_name = "ROZZI"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "murt"
+palegis_name = "MURT"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "millard"
+palegis_name = "MILLARD"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "deluca"
+palegis_name = "DeLUCA"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "burns"
+palegis_name = "BURNS"
+role = "co"
+seq = 4

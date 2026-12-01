@@ -1,0 +1,77 @@
+bill_id = "hb1098"
+chamber = "house"
+outcome = "died"
+palegis_id = "20230HB1098"
+prime_sponsor = "rigby"
+session_year = "2023"
+status = "Referred to LABOR AND INDUSTRY, May 3, 2023 [House]"
+title = "An Act amending the act of June 24, 1976 (P.L.424, No.101), referred to as the Emergency and Law Enforcement Personnel Death Benefits Act, further providing for title of act; and adding provisions relating to telecommunicators."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2023/hb1098"
+
+[[actions]]
+action = "Referred to"
+body = "LABOR AND INDUSTRY"
+chamber = "house"
+date = "2023-05-03"
+full_action = "Referred to LABOR AND INDUSTRY, May 3, 2023 [House]"
+pn = "1145"
+seq = 1
+
+[[printers_numbers]]
+pn = "1145"
+seq = 1
+
+[[sponsors]]
+member_id = "rigby"
+palegis_name = "RIGBY"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "james"
+palegis_name = "JAMES"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "staats"
+palegis_name = "STAATS"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "causer"
+palegis_name = "CAUSER"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "zimmerman"
+palegis_name = "ZIMMERMAN"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "otten"
+palegis_name = "OTTEN"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "o_mara"
+palegis_name = "O'MARA"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "borowski"
+palegis_name = "BOROWSKI"
+role = "co"
+seq = 7
+
+[[sponsors]]
+member_id = "smith"
+palegis_name = "SMITH"
+role = "co"
+seq = 8

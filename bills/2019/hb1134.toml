@@ -1,0 +1,29 @@
+bill_id = "hb1134"
+chamber = "house"
+outcome = "died"
+palegis_id = "20190HB1134"
+prime_sponsor = "ortitay"
+session_year = "2019"
+status = "Referred to APPROPRIATIONS, April 8, 2019 [House]"
+title = "An Act making appropriations from the General Fund to the Department of Drug and Alcohol Programs for the fiscal year beginning July 1, 2019, and for the payment of bills incurred and remaining unpaid at the close of the fiscal year ending June 30, 2020."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2019/hb1134"
+
+[[actions]]
+action = "Referred to"
+body = "APPROPRIATIONS"
+chamber = "house"
+date = "2019-04-08"
+full_action = "Referred to APPROPRIATIONS, April 8, 2019 [House]"
+pn = "1292"
+seq = 1
+
+[[printers_numbers]]
+pn = "1292"
+seq = 1
+
+[[sponsors]]
+member_id = "ortitay"
+palegis_name = "ORTITAY"
+role = "prime"
+seq = 0

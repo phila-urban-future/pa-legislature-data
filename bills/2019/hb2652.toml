@@ -1,0 +1,35 @@
+bill_id = "hb2652"
+chamber = "house"
+outcome = "died"
+palegis_id = "20190HB2652"
+prime_sponsor = "murt"
+session_year = "2019"
+status = "Referred to LOCAL GOVERNMENT, July 1, 2020 [House]"
+title = "An Act amending Title 53 (Municipalities Generally) of the Pennsylvania Consolidated Statutes, in employees, providing for basic education and continuing education programs for municipal secretaries."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2019/hb2652"
+
+[[actions]]
+action = "Referred to"
+body = "LOCAL GOVERNMENT"
+chamber = "house"
+date = "2020-07-01"
+full_action = "Referred to LOCAL GOVERNMENT, July 1, 2020 [House]"
+pn = "4067"
+seq = 1
+
+[[printers_numbers]]
+pn = "4067"
+seq = 1
+
+[[sponsors]]
+member_id = "murt"
+palegis_name = "MURT"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "james"
+palegis_name = "JAMES"
+role = "co"
+seq = 1

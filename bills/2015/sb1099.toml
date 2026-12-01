@@ -1,0 +1,53 @@
+bill_id = "sb1099"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20150SB1099"
+prime_sponsor = "farnese"
+session_year = "2015"
+status = "Referred to JUDICIARY, Jan. 13, 2016 [Senate]"
+title = "An Act amending Title 18 (Crimes and Offenses) of the Pennsylvania Consolidated Statutes, in firearms and other dangerous articles, further providing for the offense of firearms not to be carried without a license."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2015/sb1099"
+
+[[actions]]
+action = "Referred to"
+body = "JUDICIARY"
+chamber = "senate"
+date = "2016-01-13"
+full_action = "Referred to JUDICIARY, Jan. 13, 2016 [Senate]"
+pn = "1494"
+seq = 1
+
+[[printers_numbers]]
+pn = "1494"
+seq = 1
+
+[[sponsors]]
+member_id = "farnese"
+palegis_name = "FARNESE"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "hughes"
+palegis_name = "HUGHES"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "costa"
+palegis_name = "COSTA"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "tartaglione"
+palegis_name = "TARTAGLIONE"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "leach"
+palegis_name = "LEACH"
+role = "co"
+seq = 4

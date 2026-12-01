@@ -1,0 +1,53 @@
+bill_id = "hb154"
+chamber = "house"
+outcome = "died"
+palegis_id = "20230HB0154"
+prime_sponsor = "ortitay"
+session_year = "2023"
+status = "Referred to JUDICIARY, March 8, 2023 [House]"
+title = "An Act amending Title 18 (Crimes and Offenses) of the Pennsylvania Consolidated Statutes, in firearms and other dangerous articles, further providing for definitions, for licenses, for sale or transfer of firearms and for Pennsylvania State Police, repealing provisions relating to firearm sales surcharge and to Firearm Records Check Fund and further providing for licensing of dealers and for administrative regulations."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2023/hb154"
+
+[[actions]]
+action = "Referred to"
+body = "JUDICIARY"
+chamber = "house"
+date = "2023-03-08"
+full_action = "Referred to JUDICIARY, March 8, 2023 [House]"
+pn = "0131"
+seq = 1
+
+[[printers_numbers]]
+pn = "0131"
+seq = 1
+
+[[sponsors]]
+member_id = "ortitay"
+palegis_name = "ORTITAY"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "hamm"
+palegis_name = "HAMM"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "zimmerman"
+palegis_name = "ZIMMERMAN"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "rowe"
+palegis_name = "ROWE"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "mercuri"
+palegis_name = "MERCURI"
+role = "co"
+seq = 4

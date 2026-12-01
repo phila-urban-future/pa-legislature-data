@@ -1,0 +1,36 @@
+bill_id = "sr205"
+chamber = "senate"
+outcome = "passed"
+palegis_id = "20190SR0205"
+prime_sponsor = "scarnati"
+session_year = "2019"
+status = "(Remarks see Senate Journal Page 882-883), Sept. 24, 2019 [Senate]"
+title = 'A Resolution recognizing the month of September 2019 as "Hunger Action Month" in Pennsylvania.'
+type = "Senate Resolution"
+url = "https://www.palegis.us/legislation/bills/2019/sr205"
+
+[[actions]]
+action = "Introduced and adopted"
+chamber = "senate"
+date = "2019-09-24"
+full_action = "Introduced and adopted, Sept. 24, 2019 [Senate]"
+pn = "1193"
+seq = 1
+
+[[actions]]
+action = "(Remarks see Senate Journal Page"
+chamber = "senate"
+date = "2019-09-24"
+full_action = "(Remarks see Senate Journal Page 882-883), Sept. 24, 2019 [Senate]"
+pn = "1193"
+seq = 2
+
+[[printers_numbers]]
+pn = "1193"
+seq = 1
+
+[[sponsors]]
+member_id = "scarnati"
+palegis_name = "SCARNATI"
+role = "prime"
+seq = 0

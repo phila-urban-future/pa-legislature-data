@@ -1,0 +1,101 @@
+bill_id = "hr459"
+chamber = "house"
+outcome = "died"
+palegis_id = "20230HR0459"
+prime_sponsor = "cepeda_freytiz"
+session_year = "2023"
+status = "Referred to STATE GOVERNMENT, June 3, 2024 [House]"
+title = 'A Resolution designating the month of May 2024 as "Haitian Heritage Month" in Pennsylvania.'
+type = "House Resolution"
+url = "https://www.palegis.us/legislation/bills/2023/hr459"
+
+[[actions]]
+action = "Referred to"
+body = "STATE GOVERNMENT"
+chamber = "house"
+date = "2024-06-03"
+full_action = "Referred to STATE GOVERNMENT, June 3, 2024 [House]"
+pn = "3210"
+seq = 1
+
+[[printers_numbers]]
+pn = "3210"
+seq = 1
+
+[[sponsors]]
+member_id = "cepeda_freytiz"
+palegis_name = "CEPEDA-FREYTIZ"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "sanchez"
+palegis_name = "SANCHEZ"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "mayes"
+palegis_name = "MAYES"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "hill_evans"
+palegis_name = "HILL-EVANS"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "kinsey"
+palegis_name = "KINSEY"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "giral"
+palegis_name = "GIRAL"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "vitali"
+palegis_name = "VITALI"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "davis"
+palegis_name = "T. DAVIS"
+role = "co"
+seq = 7
+
+[[sponsors]]
+member_id = "khan"
+palegis_name = "KHAN"
+role = "co"
+seq = 8
+
+[[sponsors]]
+member_id = "bellmon"
+palegis_name = "BELLMON"
+role = "co"
+seq = 9
+
+[[sponsors]]
+member_id = "kim_h103"
+palegis_name = "KIM"
+role = "co"
+seq = 10
+
+[[sponsors]]
+member_id = "williams_dan"
+palegis_name = "D. WILLIAMS"
+role = "co"
+seq = 11
+
+[[sponsors]]
+member_id = "green"
+palegis_name = "GREEN"
+role = "co"
+seq = 12

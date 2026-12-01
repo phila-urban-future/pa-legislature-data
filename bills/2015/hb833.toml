@@ -1,0 +1,239 @@
+bill_id = "hb833"
+chamber = "house"
+outcome = "died"
+palegis_id = "20150HB0833"
+prime_sponsor = "rapp"
+session_year = "2015"
+status = "Referred to EDUCATION, May 20, 2015 [Senate]"
+title = "An Act amending the act of March 10, 1949 (P.L.30, No.14), known as the Public School Code of 1949, in high schools, further providing for courses of study."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2015/hb833"
+
+[[actions]]
+action = "Referred to"
+body = "EDUCATION"
+chamber = "house"
+date = "2015-03-24"
+full_action = "Referred to EDUCATION, March 24, 2015 [House]"
+pn = "1001"
+seq = 1
+
+[[actions]]
+action = "Reported as committed"
+body = "EDUCATION"
+chamber = "house"
+date = "2015-04-22"
+full_action = "Reported as committed, April 22, 2015 [House]"
+pn = "1001"
+seq = 2
+
+[[actions]]
+action = "First consideration"
+chamber = "house"
+date = "2015-04-22"
+full_action = "First consideration, April 22, 2015 [House]"
+pn = "1001"
+seq = 3
+
+[[actions]]
+action = "Laid on the table"
+chamber = "house"
+date = "2015-04-22"
+full_action = "Laid on the table, April 22, 2015 [House]"
+pn = "1001"
+seq = 4
+
+[[actions]]
+action = "Removed from table"
+chamber = "house"
+date = "2015-05-11"
+full_action = "Removed from table, May 11, 2015 [House]"
+pn = "1001"
+seq = 5
+
+[[actions]]
+action = "Second consideration, with amendments"
+chamber = "house"
+date = "2015-05-12"
+full_action = "Second consideration, with amendments, May 12, 2015 [House]"
+pn = "1557"
+seq = 6
+
+[[actions]]
+action = "Re-committed to"
+body = "APPROPRIATIONS"
+chamber = "house"
+date = "2015-05-12"
+full_action = "Re-committed to APPROPRIATIONS, May 12, 2015 [House]"
+pn = "1557"
+seq = 7
+
+[[actions]]
+action = "(Remarks see House Journal Page"
+chamber = "house"
+date = "2015-05-12"
+full_action = "(Remarks see House Journal Page 771), May 12, 2015 [House]"
+pn = "1557"
+seq = 8
+
+[[actions]]
+action = "Re-reported as committed"
+body = "APPROPRIATIONS"
+chamber = "house"
+date = "2015-05-13"
+full_action = "Re-reported as committed, May 13, 2015 [House]"
+pn = "1557"
+seq = 9
+
+[[actions]]
+action = "Third consideration and final passage"
+chamber = "house"
+date = "2015-05-13"
+full_action = "Third consideration and final passage, May 13, 2015 (186-4) [House]"
+pn = "1557"
+seq = 10
+tally = "186-4"
+
+[[actions]]
+action = "In the Senate"
+chamber = "senate"
+full_action = "In the Senate [Senate]"
+pn = "1557"
+seq = 11
+
+[[actions]]
+action = "Referred to"
+body = "EDUCATION"
+chamber = "senate"
+date = "2015-05-20"
+full_action = "Referred to EDUCATION, May 20, 2015 [Senate]"
+pn = "1557"
+seq = 12
+
+[[printers_numbers]]
+pn = "1557"
+seq = 1
+
+[[printers_numbers]]
+pn = "1001"
+seq = 2
+
+[[sponsors]]
+member_id = "rapp"
+palegis_name = "RAPP"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "truitt"
+palegis_name = "TRUITT"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "phillips_hill_h93"
+palegis_name = "PHILLIPS-HILL"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "saylor"
+palegis_name = "SAYLOR"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "cutler"
+palegis_name = "CUTLER"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "pickett"
+palegis_name = "PICKETT"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "zimmerman"
+palegis_name = "ZIMMERMAN"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "knowles"
+palegis_name = "KNOWLES"
+role = "co"
+seq = 7
+
+[[sponsors]]
+member_id = "cohen"
+palegis_name = "COHEN"
+role = "co"
+seq = 8
+
+[[sponsors]]
+member_id = "mcneill"
+palegis_name = "McNEILL"
+role = "co"
+seq = 9
+
+[[sponsors]]
+member_id = "bloom"
+palegis_name = "BLOOM"
+role = "co"
+seq = 10
+
+[[sponsors]]
+member_id = "kauffman"
+palegis_name = "KAUFFMAN"
+role = "co"
+seq = 11
+
+[[sponsors]]
+member_id = "brown_h190"
+palegis_name = "V. BROWN"
+role = "co"
+seq = 12
+
+[[sponsors]]
+member_id = "grove"
+palegis_name = "GROVE"
+role = "co"
+seq = 13
+
+[[sponsors]]
+member_id = "ward_h80"
+palegis_name = "WARD"
+role = "co"
+seq = 14
+
+[[sponsors]]
+member_id = "farry_h142"
+palegis_name = "FARRY"
+role = "co"
+seq = 15
+
+[[sponsors]]
+member_id = "murt"
+palegis_name = "MURT"
+role = "co"
+seq = 16
+
+[[sponsors]]
+member_id = "watson"
+palegis_name = "WATSON"
+role = "co"
+seq = 17
+
+[[sponsors]]
+member_id = "readshaw"
+palegis_name = "READSHAW"
+role = "co"
+seq = 18
+
+[[sponsors]]
+member_id = "dush_h66"
+palegis_name = "DUSH"
+role = "co"
+seq = 19

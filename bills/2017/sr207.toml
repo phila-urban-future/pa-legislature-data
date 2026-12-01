@@ -1,0 +1,28 @@
+bill_id = "sr207"
+chamber = "senate"
+outcome = "passed"
+palegis_id = "20170SR0207"
+prime_sponsor = "costa"
+session_year = "2017"
+status = "Introduced and adopted, Sept. 20, 2017 [Senate]"
+title = 'A Resolution recognizing September 26, 2017, as "P.O.W.E.R. 4 Precision Medicine" in Pittsburgh and commemorating the contributions of Women In Bio in this Commonwealth.'
+type = "Senate Resolution"
+url = "https://www.palegis.us/legislation/bills/2017/sr207"
+
+[[actions]]
+action = "Introduced and adopted"
+chamber = "senate"
+date = "2017-09-20"
+full_action = "Introduced and adopted, Sept. 20, 2017 [Senate]"
+pn = "1193"
+seq = 1
+
+[[printers_numbers]]
+pn = "1193"
+seq = 1
+
+[[sponsors]]
+member_id = "costa"
+palegis_name = "COSTA"
+role = "prime"
+seq = 0

@@ -1,0 +1,65 @@
+bill_id = "hb1716"
+chamber = "house"
+outcome = "died"
+palegis_id = "20190HB1716"
+prime_sponsor = "davis_h35"
+session_year = "2019"
+status = "Referred to TRANSPORTATION, July 16, 2019 [House]"
+title = "An Act amending Title 75 (Vehicles) of the Pennsylvania Consolidated Statutes, in other required equipment, further providing for windshield obstructions and wipers; and abrogating regulations."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2019/hb1716"
+
+[[actions]]
+action = "Referred to"
+body = "TRANSPORTATION"
+chamber = "house"
+date = "2019-07-16"
+full_action = "Referred to TRANSPORTATION, July 16, 2019 [House]"
+pn = "2309"
+seq = 1
+
+[[printers_numbers]]
+pn = "2309"
+seq = 1
+
+[[sponsors]]
+member_id = "davis_h35"
+palegis_name = "A. DAVIS"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "hill_evans"
+palegis_name = "HILL-EVANS"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "warner"
+palegis_name = "WARNER"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "caltagirone"
+palegis_name = "CALTAGIRONE"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "mullery"
+palegis_name = "MULLERY"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "youngblood"
+palegis_name = "YOUNGBLOOD"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "kinsey"
+palegis_name = "KINSEY"
+role = "co"
+seq = 6

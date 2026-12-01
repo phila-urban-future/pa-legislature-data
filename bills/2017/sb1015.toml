@@ -1,0 +1,163 @@
+bill_id = "sb1015"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20170SB1015"
+prime_sponsor = "martin"
+session_year = "2017"
+status = "Referred to TRANSPORTATION, Feb. 1, 2018 [House]"
+title = 'An Act amending Title 75 (Vehicles) of the Pennsylvania Consolidated Statutes, in general provisions, further providing for the definitions of "emergency service responder" and "emergency vehicle"; and, in other required equipment, further providing for visual and audible signals on emergency vehicles.'
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2017/sb1015"
+
+[[actions]]
+action = "Referred to"
+body = "TRANSPORTATION"
+chamber = "senate"
+date = "2018-01-17"
+full_action = "Referred to TRANSPORTATION, Jan. 17, 2018 [Senate]"
+pn = "1408"
+seq = 1
+
+[[actions]]
+action = "Reported as committed"
+body = "TRANSPORTATION"
+chamber = "senate"
+date = "2018-01-24"
+full_action = "Reported as committed, Jan. 24, 2018 [Senate]"
+pn = "1408"
+seq = 2
+
+[[actions]]
+action = "First consideration"
+chamber = "senate"
+date = "2018-01-24"
+full_action = "First consideration, Jan. 24, 2018 [Senate]"
+pn = "1408"
+seq = 3
+
+[[actions]]
+action = "Second consideration"
+chamber = "senate"
+date = "2018-01-29"
+full_action = "Second consideration, Jan. 29, 2018 [Senate]"
+pn = "1408"
+seq = 4
+
+[[actions]]
+action = "Third consideration and final passage"
+chamber = "senate"
+date = "2018-01-30"
+full_action = "Third consideration and final passage, Jan. 30, 2018 (50-0) [Senate]"
+pn = "1408"
+seq = 5
+tally = "50-0"
+
+[[actions]]
+action = "In the House"
+chamber = "house"
+full_action = "In the House [House]"
+pn = "1408"
+seq = 6
+
+[[actions]]
+action = "Referred to"
+body = "TRANSPORTATION"
+chamber = "house"
+date = "2018-02-01"
+full_action = "Referred to TRANSPORTATION, Feb. 1, 2018 [House]"
+pn = "1408"
+seq = 7
+
+[[printers_numbers]]
+pn = "1408"
+seq = 1
+
+[[sponsors]]
+member_id = "martin"
+palegis_name = "MARTIN"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "aument"
+palegis_name = "AUMENT"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "rafferty"
+palegis_name = "RAFFERTY"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "yudichak"
+palegis_name = "YUDICHAK"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "bartolotta"
+palegis_name = "BARTOLOTTA"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "white_s41"
+palegis_name = "WHITE"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "schwank"
+palegis_name = "SCHWANK"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "costa"
+palegis_name = "COSTA"
+role = "co"
+seq = 7
+
+[[sponsors]]
+member_id = "browne"
+palegis_name = "BROWNE"
+role = "co"
+seq = 8
+
+[[sponsors]]
+member_id = "tartaglione"
+palegis_name = "TARTAGLIONE"
+role = "co"
+seq = 9
+
+[[sponsors]]
+member_id = "stefano"
+palegis_name = "STEFANO"
+role = "co"
+seq = 10
+
+[[sponsors]]
+member_id = "wagner"
+palegis_name = "WAGNER"
+role = "co"
+seq = 11
+
+[[sponsors]]
+member_id = "disanto"
+palegis_name = "DiSANTO"
+role = "co"
+seq = 12
+
+[[sponsors]]
+member_id = "langerholc"
+palegis_name = "LANGERHOLC"
+role = "co"
+seq = 13
+
+[[sponsors]]
+member_id = "regan"
+palegis_name = "REGAN"
+role = "co"
+seq = 14

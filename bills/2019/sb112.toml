@@ -1,0 +1,202 @@
+bill_id = "sb112"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20190SB0112"
+prime_sponsor = "yaw"
+session_year = "2019"
+status = "Referred to HEALTH, June 19, 2019 [House]"
+title = "An Act amending Title 35 (Health and Safety) of the Pennsylvania Consolidated Statutes, in prescribing opioids to minors, providing for prescribing opioids to individuals and further providing for definitions, for prohibition and for procedure; and making editorial changes."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2019/sb112"
+
+[[actions]]
+action = "Referred to"
+body = "CONSUMER PROTECTION AND PROFESSIONAL LICENSURE"
+chamber = "senate"
+date = "2019-01-23"
+full_action = "Referred to CONSUMER PROTECTION AND PROFESSIONAL LICENSURE, Jan. 23, 2019 [Senate]"
+pn = "0057"
+seq = 1
+
+[[actions]]
+action = "Reported as amended"
+body = "CONSUMER PROTECTION AND PROFESSIONAL LICENSURE"
+chamber = "senate"
+date = "2019-03-27"
+full_action = "Reported as amended, March 27, 2019 [Senate]"
+pn = "0508"
+seq = 2
+
+[[actions]]
+action = "First consideration"
+chamber = "senate"
+date = "2019-03-27"
+full_action = "First consideration, March 27, 2019 [Senate]"
+pn = "0508"
+seq = 3
+
+[[actions]]
+action = "Second consideration"
+chamber = "senate"
+date = "2019-04-08"
+full_action = "Second consideration, April 8, 2019 [Senate]"
+pn = "0508"
+seq = 4
+
+[[actions]]
+action = "Re-referred to"
+body = "APPROPRIATIONS"
+chamber = "senate"
+date = "2019-04-08"
+full_action = "Re-referred to APPROPRIATIONS, April 8, 2019 [Senate]"
+pn = "0508"
+seq = 5
+
+[[actions]]
+action = "Re-reported as committed"
+body = "APPROPRIATIONS"
+chamber = "senate"
+date = "2019-06-03"
+full_action = "Re-reported as committed, June 3, 2019 [Senate]"
+pn = "0508"
+seq = 6
+
+[[actions]]
+action = "Amended on third consideration"
+chamber = "senate"
+date = "2019-06-18"
+full_action = "Amended on third consideration, June 18, 2019 (28-22) [Senate]"
+pn = "1017"
+seq = 7
+tally = "28-22"
+
+[[actions]]
+action = "(Remarks see Senate Journal Page"
+chamber = "senate"
+date = "2019-06-18"
+full_action = "(Remarks see Senate Journal Page 639), June 18, 2019 [Senate]"
+pn = "1017"
+seq = 8
+
+[[actions]]
+action = "Third consideration and final passage"
+chamber = "senate"
+date = "2019-06-19"
+full_action = "Third consideration and final passage, June 19, 2019 (50-0) [Senate]"
+pn = "1017"
+seq = 9
+tally = "50-0"
+
+[[actions]]
+action = "(Remarks see Senate Journal Page"
+chamber = "senate"
+date = "2019-06-19"
+full_action = "(Remarks see Senate Journal Page 666), June 19, 2019 [Senate]"
+pn = "1017"
+seq = 10
+
+[[actions]]
+action = "In the House"
+chamber = "house"
+full_action = "In the House [House]"
+pn = "1017"
+seq = 11
+
+[[actions]]
+action = "Referred to"
+body = "HEALTH"
+chamber = "house"
+date = "2019-06-19"
+full_action = "Referred to HEALTH, June 19, 2019 [House]"
+pn = "1017"
+seq = 12
+
+[[printers_numbers]]
+pn = "1017"
+seq = 1
+
+[[printers_numbers]]
+pn = "0508"
+seq = 2
+
+[[printers_numbers]]
+pn = "0057"
+seq = 3
+
+[[sponsors]]
+member_id = "yaw"
+palegis_name = "YAW"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "scavello"
+palegis_name = "SCAVELLO"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "langerholc"
+palegis_name = "LANGERHOLC"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "folmer"
+palegis_name = "FOLMER"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "ward_kim"
+palegis_name = "K. WARD"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "stefano"
+palegis_name = "STEFANO"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "baker"
+palegis_name = "BAKER"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "costa"
+palegis_name = "COSTA"
+role = "co"
+seq = 7
+
+[[sponsors]]
+member_id = "killion_s9"
+palegis_name = "KILLION"
+role = "co"
+seq = 8
+
+[[sponsors]]
+member_id = "haywood"
+palegis_name = "HAYWOOD"
+role = "co"
+seq = 9
+
+[[sponsors]]
+member_id = "regan"
+palegis_name = "REGAN"
+role = "co"
+seq = 10
+
+[[sponsors]]
+member_id = "yudichak"
+palegis_name = "YUDICHAK"
+role = "co"
+seq = 11
+
+[[sponsors]]
+member_id = "browne"
+palegis_name = "BROWNE"
+role = "co"
+seq = 12

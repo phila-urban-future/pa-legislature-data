@@ -1,0 +1,117 @@
+bill_id = "hr248"
+chamber = "house"
+outcome = "passed"
+palegis_id = "20190HR0248"
+prime_sponsor = "keller_h86"
+session_year = "2019"
+status = "Referred to STATE GOVERNMENT, July 10, 2019 [Senate]"
+title = "A Concurrent Resolution urging the Congress of the United States to ratify the United States-Mexico-Canada Agreement on Trade."
+type = "House Resolution"
+url = "https://www.palegis.us/legislation/bills/2019/hr248"
+
+[[actions]]
+action = "Referred to"
+body = "COMMERCE"
+chamber = "house"
+date = "2019-04-25"
+full_action = "Referred to COMMERCE, April 25, 2019 [House]"
+pn = "1503"
+seq = 1
+
+[[actions]]
+action = "Reported as amended"
+body = "COMMERCE"
+chamber = "house"
+date = "2019-05-15"
+full_action = "Reported as amended, May 15, 2019 [House]"
+pn = "1853"
+seq = 2
+
+[[actions]]
+action = "Adopted"
+chamber = "house"
+date = "2019-06-20"
+full_action = "Adopted, June 20, 2019 (108-84) [House]"
+pn = "1853"
+seq = 3
+tally = "108-84"
+
+[[actions]]
+action = "(Remarks see House Journal Page"
+chamber = "house"
+date = "2019-06-20"
+full_action = "(Remarks see House Journal Page 1226-1229), June 20, 2019 [House]"
+pn = "1853"
+seq = 4
+
+[[actions]]
+action = "In the Senate"
+chamber = "senate"
+full_action = "In the Senate [Senate]"
+pn = "1853"
+seq = 5
+
+[[actions]]
+action = "Referred to"
+body = "STATE GOVERNMENT"
+chamber = "senate"
+date = "2019-07-10"
+full_action = "Referred to STATE GOVERNMENT, July 10, 2019 [Senate]"
+pn = "1853"
+seq = 6
+
+[[printers_numbers]]
+pn = "1853"
+seq = 1
+
+[[printers_numbers]]
+pn = "1503"
+seq = 2
+
+[[sponsors]]
+member_id = "keller_h86"
+palegis_name = "M. K. KELLER"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "turzai"
+palegis_name = "TURZAI"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "deluca"
+palegis_name = "DeLUCA"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "hershey"
+palegis_name = "HERSHEY"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "james"
+palegis_name = "JAMES"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "kauffman"
+palegis_name = "KAUFFMAN"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "pickett"
+palegis_name = "PICKETT"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "rapp"
+palegis_name = "RAPP"
+role = "co"
+seq = 7

@@ -1,0 +1,71 @@
+bill_id = "hb2865"
+chamber = "house"
+outcome = "died"
+palegis_id = "20190HB2865"
+prime_sponsor = "rabb"
+session_year = "2019"
+status = "Referred to COMMERCE, Sept. 17, 2020 [House]"
+title = "An Act authorizing the Commonwealth of Pennsylvania to join the Company-Specific Interstate Compact; providing for the form of the compact; establishing the Company-Specific Tax Incentives Prohibition Board; and imposing additional powers and duties on the Governor."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2019/hb2865"
+
+[[actions]]
+action = "Referred to"
+body = "COMMERCE"
+chamber = "house"
+date = "2020-09-17"
+full_action = "Referred to COMMERCE, Sept. 17, 2020 [House]"
+pn = "4385"
+seq = 1
+
+[[printers_numbers]]
+pn = "4385"
+seq = 1
+
+[[sponsors]]
+member_id = "rabb"
+palegis_name = "RABB"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "kenyatta"
+palegis_name = "KENYATTA"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "deluca"
+palegis_name = "DeLUCA"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "keefer_h92"
+palegis_name = "KEEFER"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "mcclinton"
+palegis_name = "McCLINTON"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "otten"
+palegis_name = "OTTEN"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "madden"
+palegis_name = "MADDEN"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "youngblood"
+palegis_name = "YOUNGBLOOD"
+role = "co"
+seq = 7

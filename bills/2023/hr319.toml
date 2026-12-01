@@ -1,0 +1,65 @@
+bill_id = "hr319"
+chamber = "house"
+outcome = "died"
+palegis_id = "20230HR0319"
+prime_sponsor = "rader"
+session_year = "2023"
+status = "Referred to COMMERCE, Feb. 9, 2024 [House]"
+title = 'A Resolution recognizing the week of February 11 through 17, 2024, as "National Future Business Leaders of America Week" in Pennsylvania.'
+type = "House Resolution"
+url = "https://www.palegis.us/legislation/bills/2023/hr319"
+
+[[actions]]
+action = "Referred to"
+body = "COMMERCE"
+chamber = "house"
+date = "2024-02-09"
+full_action = "Referred to COMMERCE, Feb. 9, 2024 [House]"
+pn = "2594"
+seq = 1
+
+[[printers_numbers]]
+pn = "2594"
+seq = 1
+
+[[sponsors]]
+member_id = "rader"
+palegis_name = "RADER"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "adams"
+palegis_name = "ADAMS"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "vitali"
+palegis_name = "VITALI"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "gillen"
+palegis_name = "GILLEN"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "zimmerman"
+palegis_name = "ZIMMERMAN"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "jozwiak"
+palegis_name = "JOZWIAK"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "daley"
+palegis_name = "DALEY"
+role = "co"
+seq = 6

@@ -1,0 +1,65 @@
+bill_id = "sb275"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20170SB0275"
+prime_sponsor = "folmer"
+session_year = "2017"
+status = "Referred to FINANCE, Jan. 31, 2017 [Senate]"
+title = "An Act amending the act of April 9, 1929 (P.L.343, No.176), known as The Fiscal Code, in special funds, establishing the Revenue Enhancement Fund."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2017/sb275"
+
+[[actions]]
+action = "Referred to"
+body = "FINANCE"
+chamber = "senate"
+date = "2017-01-31"
+full_action = "Referred to FINANCE, Jan. 31, 2017 [Senate]"
+pn = "0265"
+seq = 1
+
+[[printers_numbers]]
+pn = "0265"
+seq = 1
+
+[[sponsors]]
+member_id = "folmer"
+palegis_name = "FOLMER"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "reschenthaler"
+palegis_name = "RESCHENTHALER"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "eichelberger"
+palegis_name = "EICHELBERGER"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "wagner"
+palegis_name = "WAGNER"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "white_s41"
+palegis_name = "WHITE"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "stefano"
+palegis_name = "STEFANO"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "hutchinson"
+palegis_name = "HUTCHINSON"
+role = "co"
+seq = 6

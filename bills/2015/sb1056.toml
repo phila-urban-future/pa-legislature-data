@@ -1,0 +1,157 @@
+bill_id = "sb1056"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20150SB1056"
+prime_sponsor = "baker"
+session_year = "2015"
+status = "Referred to JUDICIARY, March 17, 2016 [House]"
+title = "An Act amending Titles 23 (Domestic Relations) and 51 (Military Affairs) of the Pennsylvania Consolidated Statutes, enacting the Uniform Deployed Parents Custody and Visitation Act; making related repeals; and making editorial changes."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2015/sb1056"
+
+[[actions]]
+action = "Referred to"
+body = "JUDICIARY"
+chamber = "senate"
+date = "2015-11-23"
+full_action = "Referred to JUDICIARY, Nov. 23, 2015 [Senate]"
+pn = "1438"
+seq = 1
+
+[[actions]]
+action = "Reported as committed"
+body = "JUDICIARY"
+chamber = "senate"
+date = "2016-01-19"
+full_action = "Reported as committed, Jan. 19, 2016 [Senate]"
+pn = "1438"
+seq = 2
+
+[[actions]]
+action = "First consideration"
+chamber = "senate"
+date = "2016-01-19"
+full_action = "First consideration, Jan. 19, 2016 [Senate]"
+pn = "1438"
+seq = 3
+
+[[actions]]
+action = "Second consideration"
+chamber = "senate"
+date = "2016-01-26"
+full_action = "Second consideration, Jan. 26, 2016 [Senate]"
+pn = "1438"
+seq = 4
+
+[[actions]]
+action = "Third consideration and final passage"
+chamber = "senate"
+date = "2016-03-14"
+full_action = "Third consideration and final passage, March 14, 2016 (49-0) [Senate]"
+pn = "1438"
+seq = 5
+tally = "49-0"
+
+[[actions]]
+action = "In the House"
+chamber = "house"
+full_action = "In the House [House]"
+pn = "1438"
+seq = 6
+
+[[actions]]
+action = "Referred to"
+body = "JUDICIARY"
+chamber = "house"
+date = "2016-03-17"
+full_action = "Referred to JUDICIARY, March 17, 2016 [House]"
+pn = "1438"
+seq = 7
+
+[[printers_numbers]]
+pn = "1438"
+seq = 1
+
+[[sponsors]]
+member_id = "baker"
+palegis_name = "BAKER"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "vance"
+palegis_name = "VANCE"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "pileggi"
+palegis_name = "PILEGGI"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "sabatina_s5"
+palegis_name = "SABATINA"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "fontana"
+palegis_name = "FONTANA"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "schwank"
+palegis_name = "SCHWANK"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "folmer"
+palegis_name = "FOLMER"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "farnese"
+palegis_name = "FARNESE"
+role = "co"
+seq = 7
+
+[[sponsors]]
+member_id = "mensch"
+palegis_name = "MENSCH"
+role = "co"
+seq = 8
+
+[[sponsors]]
+member_id = "rafferty"
+palegis_name = "RAFFERTY"
+role = "co"
+seq = 9
+
+[[sponsors]]
+member_id = "bartolotta"
+palegis_name = "BARTOLOTTA"
+role = "co"
+seq = 10
+
+[[sponsors]]
+member_id = "scarnati"
+palegis_name = "SCARNATI"
+role = "co"
+seq = 11
+
+[[sponsors]]
+member_id = "haywood"
+palegis_name = "HAYWOOD"
+role = "co"
+seq = 12
+
+[[sponsors]]
+member_id = "ward_kim"
+palegis_name = "WARD"
+role = "co"
+seq = 13

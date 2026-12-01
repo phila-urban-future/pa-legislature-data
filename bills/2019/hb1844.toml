@@ -1,0 +1,71 @@
+bill_id = "hb1844"
+chamber = "house"
+outcome = "died"
+palegis_id = "20190HB1844"
+prime_sponsor = "toohil"
+session_year = "2019"
+status = "Referred to STATE GOVERNMENT, Sept. 23, 2019 [House]"
+title = "An Act designating the Regal Fritillary butterfly (Speyeria idalia) as the official State butterfly of the Commonwealth of Pennsylvania."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2019/hb1844"
+
+[[actions]]
+action = "Referred to"
+body = "STATE GOVERNMENT"
+chamber = "house"
+date = "2019-09-23"
+full_action = "Referred to STATE GOVERNMENT, Sept. 23, 2019 [House]"
+pn = "2551"
+seq = 1
+
+[[printers_numbers]]
+pn = "2551"
+seq = 1
+
+[[sponsors]]
+member_id = "toohil"
+palegis_name = "TOOHIL"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "burgos"
+palegis_name = "BURGOS"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "schmitt"
+palegis_name = "SCHMITT"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "millard"
+palegis_name = "MILLARD"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "caltagirone"
+palegis_name = "CALTAGIRONE"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "readshaw"
+palegis_name = "READSHAW"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "pickett"
+palegis_name = "PICKETT"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "hohenstein"
+palegis_name = "HOHENSTEIN"
+role = "co"
+seq = 7

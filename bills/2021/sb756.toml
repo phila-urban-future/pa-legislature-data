@@ -1,0 +1,35 @@
+bill_id = "sb756"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20210SB0756"
+prime_sponsor = "yaw"
+session_year = "2021"
+status = "Referred to AGRICULTURE AND RURAL AFFAIRS, June 11, 2021 [Senate]"
+title = "An Act amending the act of March 4, 1971 (P.L.6, No.2), known as the Tax Reform Code of 1971, in fireworks, further providing for definitions, for use of display fireworks, for sales locations and for fees, granting of licenses and inspections, repealing provisions relating to temporary structures and providing for short-term structures."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2021/sb756"
+
+[[actions]]
+action = "Referred to"
+body = "AGRICULTURE AND RURAL AFFAIRS"
+chamber = "senate"
+date = "2021-06-11"
+full_action = "Referred to AGRICULTURE AND RURAL AFFAIRS, June 11, 2021 [Senate]"
+pn = "0884"
+seq = 1
+
+[[printers_numbers]]
+pn = "0884"
+seq = 1
+
+[[sponsors]]
+member_id = "yaw"
+palegis_name = "YAW"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "vogel"
+palegis_name = "VOGEL"
+role = "co"
+seq = 1

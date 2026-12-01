@@ -1,0 +1,47 @@
+bill_id = "hb511"
+chamber = "house"
+outcome = "died"
+palegis_id = "20230HB0511"
+prime_sponsor = "rader"
+session_year = "2023"
+status = "Referred to LOCAL GOVERNMENT, March 17, 2023 [House]"
+title = "An Act amending the act of May 25, 1945 (P.L.1050, No.394), known as the Local Tax Collection Law, further providing for bonds of tax collectors."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2023/hb511"
+
+[[actions]]
+action = "Referred to"
+body = "LOCAL GOVERNMENT"
+chamber = "house"
+date = "2023-03-17"
+full_action = "Referred to LOCAL GOVERNMENT, March 17, 2023 [House]"
+pn = "0480"
+seq = 1
+
+[[printers_numbers]]
+pn = "0480"
+seq = 1
+
+[[sponsors]]
+member_id = "rader"
+palegis_name = "RADER"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "guenst"
+palegis_name = "GUENST"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "zimmerman"
+palegis_name = "ZIMMERMAN"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "james"
+palegis_name = "JAMES"
+role = "co"
+seq = 3

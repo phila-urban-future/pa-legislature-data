@@ -1,0 +1,37 @@
+bill_id = "hr617"
+chamber = "house"
+outcome = "passed"
+palegis_id = "20150HR0617"
+prime_sponsor = "reed"
+session_year = "2015"
+status = "Adopted, Dec. 14, 2015 (174-23) [House]"
+title = "A Resolution adopting a temporary rule of the House of Representatives relating solely to amendments to the General Appropriation Bill for the fiscal year 2015-2016, Senate Bill 1073 (2015)."
+type = "House Resolution"
+url = "https://www.palegis.us/legislation/bills/2015/hr617"
+
+[[actions]]
+action = "Introduced"
+chamber = "house"
+date = "2015-12-14"
+full_action = "Introduced, Dec. 14, 2015 [House]"
+pn = "2664"
+seq = 1
+
+[[actions]]
+action = "Adopted"
+chamber = "house"
+date = "2015-12-14"
+full_action = "Adopted, Dec. 14, 2015 (174-23) [House]"
+pn = "2664"
+seq = 2
+tally = "174-23"
+
+[[printers_numbers]]
+pn = "2664"
+seq = 1
+
+[[sponsors]]
+member_id = "reed"
+palegis_name = "REED"
+role = "prime"
+seq = 0

@@ -1,0 +1,65 @@
+bill_id = "hb2584"
+chamber = "house"
+outcome = "died"
+palegis_id = "20210HB2584"
+prime_sponsor = "farry_h142"
+session_year = "2021"
+status = "Referred to STATE GOVERNMENT, May 6, 2022 [House]"
+title = "An Act amending the act of September 30, 1983 (P.L.160, No.39), known as the Public Official Compensation Law, further providing for compensation of members of the General Assembly."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2021/hb2584"
+
+[[actions]]
+action = "Referred to"
+body = "STATE GOVERNMENT"
+chamber = "house"
+date = "2022-05-06"
+full_action = "Referred to STATE GOVERNMENT, May 6, 2022 [House]"
+pn = "3097"
+seq = 1
+
+[[printers_numbers]]
+pn = "3097"
+seq = 1
+
+[[sponsors]]
+member_id = "farry_h142"
+palegis_name = "FARRY"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "labs"
+palegis_name = "LABS"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "thomas_h178"
+palegis_name = "THOMAS"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "solomon"
+palegis_name = "SOLOMON"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "topper"
+palegis_name = "TOPPER"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "kulik"
+palegis_name = "KULIK"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "jones_mike"
+palegis_name = "JONES"
+role = "co"
+seq = 6

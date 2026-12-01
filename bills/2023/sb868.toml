@@ -1,0 +1,29 @@
+bill_id = "sb868"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20230SB0868"
+prime_sponsor = "miller_nick"
+session_year = "2023"
+status = "Referred to TRANSPORTATION, July 17, 2023 [Senate]"
+title = "An Act designating a portion of State Route 2005, known as Lehigh Street, in Allentown, Lehigh County, from Segment 0060/Offset 1800 to the intersection with Vultee Street, as the Chief Christopher Kiskeravage Memorial Highway."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2023/sb868"
+
+[[actions]]
+action = "Referred to"
+body = "TRANSPORTATION"
+chamber = "senate"
+date = "2023-07-17"
+full_action = "Referred to TRANSPORTATION, July 17, 2023 [Senate]"
+pn = "1018"
+seq = 1
+
+[[printers_numbers]]
+pn = "1018"
+seq = 1
+
+[[sponsors]]
+member_id = "miller_nick"
+palegis_name = "MILLER"
+role = "prime"
+seq = 0

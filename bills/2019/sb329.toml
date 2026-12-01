@@ -1,0 +1,72 @@
+bill_id = "sb329"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20190SB0329"
+prime_sponsor = "dinniman"
+session_year = "2019"
+status = "Laid on the table (Pursuant to Senate Rule 9), Jan. 29, 2020 [Senate]"
+title = "An Act amending Title 53 (Municipalities Generally) of the Pennsylvania Consolidated Statutes, in neighborhood blight reclamation and revitalization, further providing for failure to comply with a code requirement."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2019/sb329"
+
+[[actions]]
+action = "Referred to"
+body = "URBAN AFFAIRS AND HOUSING"
+chamber = "senate"
+date = "2019-02-26"
+full_action = "Referred to URBAN AFFAIRS AND HOUSING, Feb. 26, 2019 [Senate]"
+pn = "0311"
+seq = 1
+
+[[actions]]
+action = "Reported as committed"
+body = "URBAN AFFAIRS AND HOUSING"
+chamber = "senate"
+date = "2019-10-23"
+full_action = "Reported as committed, Oct. 23, 2019 [Senate]"
+pn = "0311"
+seq = 2
+
+[[actions]]
+action = "First consideration"
+chamber = "senate"
+date = "2019-10-23"
+full_action = "First consideration, Oct. 23, 2019 [Senate]"
+pn = "0311"
+seq = 3
+
+[[actions]]
+action = "Laid on the table (Pursuant to Senate Rule 9)"
+chamber = "senate"
+date = "2020-01-29"
+full_action = "Laid on the table (Pursuant to Senate Rule 9), Jan. 29, 2020 [Senate]"
+pn = "0311"
+seq = 4
+
+[[printers_numbers]]
+pn = "0311"
+seq = 1
+
+[[sponsors]]
+member_id = "dinniman"
+palegis_name = "DINNIMAN"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "argall"
+palegis_name = "ARGALL"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "mensch"
+palegis_name = "MENSCH"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "yudichak"
+palegis_name = "YUDICHAK"
+role = "co"
+seq = 3

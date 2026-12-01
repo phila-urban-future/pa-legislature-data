@@ -1,0 +1,53 @@
+bill_id = "hb2102"
+chamber = "house"
+outcome = "died"
+palegis_id = "20230HB2102"
+prime_sponsor = "nelson_napoleon"
+session_year = "2023"
+status = "Referred to TRANSPORTATION, March 12, 2024 [House]"
+title = "An Act amending Title 75 (Vehicles) of the Pennsylvania Consolidated Statutes, in highly automated vehicles, further providing for certificate of compliance required."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2023/hb2102"
+
+[[actions]]
+action = "Referred to"
+body = "TRANSPORTATION"
+chamber = "house"
+date = "2024-03-12"
+full_action = "Referred to TRANSPORTATION, March 12, 2024 [House]"
+pn = "2685"
+seq = 1
+
+[[printers_numbers]]
+pn = "2685"
+seq = 1
+
+[[sponsors]]
+member_id = "nelson_napoleon"
+palegis_name = "N. NELSON"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "guenst"
+palegis_name = "GUENST"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "madden"
+palegis_name = "MADDEN"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "jones_mike"
+palegis_name = "M. JONES"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "sanchez"
+palegis_name = "SANCHEZ"
+role = "co"
+seq = 4

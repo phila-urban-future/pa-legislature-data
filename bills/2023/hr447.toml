@@ -1,0 +1,59 @@
+bill_id = "hr447"
+chamber = "house"
+outcome = "died"
+palegis_id = "20230HR0447"
+prime_sponsor = "mcandrew"
+session_year = "2023"
+status = "Referred to HEALTH, May 21, 2024 [House]"
+title = "A Resolution directing the Pennsylvania Department of Health to integrate Application Programming Interface (API) technology as required under section 701(c.1) of the act of April 17, 2016 (P.L.84, No.16), known as the Medical Marijuana Act, to enhance data interoperability and streamline data communication within the Medical Marijuana Program and ensure that all relevant measures are taken to achieve the intended goals of the act."
+type = "House Resolution"
+url = "https://www.palegis.us/legislation/bills/2023/hr447"
+
+[[actions]]
+action = "Referred to"
+body = "HEALTH"
+chamber = "house"
+date = "2024-05-21"
+full_action = "Referred to HEALTH, May 21, 2024 [House]"
+pn = "3152"
+seq = 1
+
+[[printers_numbers]]
+pn = "3152"
+seq = 1
+
+[[sponsors]]
+member_id = "mcandrew"
+palegis_name = "McANDREW"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "giral"
+palegis_name = "GIRAL"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "sanchez"
+palegis_name = "SANCHEZ"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "hanbidge"
+palegis_name = "HANBIDGE"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "hill_evans"
+palegis_name = "HILL-EVANS"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "green"
+palegis_name = "GREEN"
+role = "co"
+seq = 5

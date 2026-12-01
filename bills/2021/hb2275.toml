@@ -1,0 +1,233 @@
+bill_id = "hb2275"
+chamber = "house"
+outcome = "died"
+palegis_id = "20210HB2275"
+prime_sponsor = "white"
+session_year = "2021"
+status = "Referred to JUDICIARY, April 28, 2022 [Senate]"
+title = "An Act amending Title 18 (Crimes and Offenses) of the Pennsylvania Consolidated Statutes, in firearms and other dangerous articles, further providing for persons not to possess, use, manufacture, control, sell or transfer firearms and for sale or transfer of firearms and providing for Gun Violence Task Force in cities of the first class."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2021/hb2275"
+
+[[actions]]
+action = "Referred to"
+body = "JUDICIARY"
+chamber = "house"
+date = "2022-01-24"
+full_action = "Referred to JUDICIARY, Jan. 24, 2022 [House]"
+pn = "2637"
+seq = 1
+
+[[actions]]
+action = "Reported as amended"
+body = "JUDICIARY"
+chamber = "house"
+date = "2022-04-12"
+full_action = "Reported as amended, April 12, 2022 [House]"
+pn = "2977"
+seq = 2
+
+[[actions]]
+action = "First consideration"
+chamber = "house"
+date = "2022-04-12"
+full_action = "First consideration, April 12, 2022 [House]"
+pn = "2977"
+seq = 3
+
+[[actions]]
+action = "Laid on the table"
+chamber = "house"
+date = "2022-04-12"
+full_action = "Laid on the table, April 12, 2022 [House]"
+pn = "2977"
+seq = 4
+
+[[actions]]
+action = "Removed from table"
+chamber = "house"
+date = "2022-04-13"
+full_action = "Removed from table, April 13, 2022 [House]"
+pn = "2977"
+seq = 5
+
+[[actions]]
+action = "Second consideration, with amendments"
+chamber = "house"
+date = "2022-04-26"
+full_action = "Second consideration, with amendments, April 26, 2022 [House]"
+pn = "3050"
+seq = 6
+
+[[actions]]
+action = "Re-committed to"
+body = "APPROPRIATIONS"
+chamber = "house"
+date = "2022-04-26"
+full_action = "Re-committed to APPROPRIATIONS, April 26, 2022 [House]"
+pn = "3050"
+seq = 7
+
+[[actions]]
+action = "(Remarks see House Journal Page"
+chamber = "house"
+date = "2022-04-26"
+full_action = "(Remarks see House Journal Page 385-393), April 26, 2022 [House]"
+pn = "3050"
+seq = 8
+
+[[actions]]
+action = "Re-reported as committed"
+body = "APPROPRIATIONS"
+chamber = "house"
+date = "2022-04-27"
+full_action = "Re-reported as committed, April 27, 2022 [House]"
+pn = "3050"
+seq = 9
+
+[[actions]]
+action = "Third consideration and final passage"
+chamber = "house"
+date = "2022-04-27"
+full_action = "Third consideration and final passage, April 27, 2022 (151-49) [House]"
+pn = "3050"
+seq = 10
+tally = "151-49"
+
+[[actions]]
+action = "(Remarks see House Journal Page"
+chamber = "house"
+date = "2022-04-27"
+full_action = "(Remarks see House Journal Page 424-428), April 27, 2022 [House]"
+pn = "3050"
+seq = 11
+
+[[actions]]
+action = "In the Senate"
+chamber = "senate"
+full_action = "In the Senate [Senate]"
+pn = "3050"
+seq = 12
+
+[[actions]]
+action = "Referred to"
+body = "JUDICIARY"
+chamber = "senate"
+date = "2022-04-28"
+full_action = "Referred to JUDICIARY, April 28, 2022 [Senate]"
+pn = "3050"
+seq = 13
+
+[[printers_numbers]]
+pn = "3050"
+seq = 1
+
+[[printers_numbers]]
+pn = "2977"
+seq = 2
+
+[[printers_numbers]]
+pn = "2637"
+seq = 3
+
+[[sponsors]]
+member_id = "white"
+palegis_name = "WHITE"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "williams_craig"
+palegis_name = "C. WILLIAMS"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "kauffman"
+palegis_name = "KAUFFMAN"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "rothman_h87"
+palegis_name = "ROTHMAN"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "grove"
+palegis_name = "GROVE"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "staats"
+palegis_name = "STAATS"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "quinn_h168"
+palegis_name = "QUINN"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "neilson"
+palegis_name = "NEILSON"
+role = "co"
+seq = 7
+
+[[sponsors]]
+member_id = "flood"
+palegis_name = "FLOOD"
+role = "co"
+seq = 8
+
+[[sponsors]]
+member_id = "saylor"
+palegis_name = "SAYLOR"
+role = "co"
+seq = 9
+
+[[sponsors]]
+member_id = "gillen"
+palegis_name = "GILLEN"
+role = "co"
+seq = 10
+
+[[sponsors]]
+member_id = "bernstine_h10"
+palegis_name = "BERNSTINE"
+role = "co"
+seq = 11
+
+[[sponsors]]
+member_id = "moul"
+palegis_name = "MOUL"
+role = "co"
+seq = 12
+
+[[sponsors]]
+member_id = "zimmerman"
+palegis_name = "ZIMMERMAN"
+role = "co"
+seq = 13
+
+[[sponsors]]
+member_id = "keefer_h92"
+palegis_name = "KEEFER"
+role = "co"
+seq = 14
+
+[[sponsors]]
+member_id = "farry_h142"
+palegis_name = "FARRY"
+role = "co"
+seq = 15
+
+[[sponsors]]
+member_id = "boyle"
+palegis_name = "BOYLE"
+role = "co"
+seq = 16

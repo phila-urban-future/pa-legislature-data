@@ -1,0 +1,41 @@
+bill_id = "hb1069"
+chamber = "house"
+outcome = "died"
+palegis_id = "20170HB1069"
+prime_sponsor = "santora"
+session_year = "2017"
+status = "Referred to PROFESSIONAL LICENSURE, April 10, 2017 [House]"
+title = "An Act amending the act of August 14, 1963 (P.L.1059, No.459), referred to as the Cemetery and Funeral Merchandise Trust Fund Law, further providing for merchandise trust fund and for financial report."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2017/hb1069"
+
+[[actions]]
+action = "Referred to"
+body = "PROFESSIONAL LICENSURE"
+chamber = "house"
+date = "2017-04-10"
+full_action = "Referred to PROFESSIONAL LICENSURE, April 10, 2017 [House]"
+pn = "1314"
+seq = 1
+
+[[printers_numbers]]
+pn = "1314"
+seq = 1
+
+[[sponsors]]
+member_id = "santora"
+palegis_name = "SANTORA"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "millard"
+palegis_name = "MILLARD"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "readshaw"
+palegis_name = "READSHAW"
+role = "co"
+seq = 2

@@ -1,0 +1,59 @@
+bill_id = "hb459"
+chamber = "house"
+outcome = "died"
+palegis_id = "20170HB0459"
+prime_sponsor = "deluca"
+session_year = "2017"
+status = "Referred to JUDICIARY, Feb. 13, 2017 [House]"
+title = "An Act amending Title 18 (Crimes and Offenses) of the Pennsylvania Consolidated Statutes, in trade and commerce, imposing penalties on employers who engage in the unlawful employment of undocumented individuals."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2017/hb459"
+
+[[actions]]
+action = "Referred to"
+body = "JUDICIARY"
+chamber = "house"
+date = "2017-02-13"
+full_action = "Referred to JUDICIARY, Feb. 13, 2017 [House]"
+pn = "0480"
+seq = 1
+
+[[printers_numbers]]
+pn = "0480"
+seq = 1
+
+[[sponsors]]
+member_id = "deluca"
+palegis_name = "DeLUCA"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "millard"
+palegis_name = "MILLARD"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "mcneill"
+palegis_name = "McNEILL"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "costa_h21"
+palegis_name = "D. COSTA"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "neilson"
+palegis_name = "NEILSON"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "cook_h49"
+palegis_name = "COOK"
+role = "co"
+seq = 5

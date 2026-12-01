@@ -1,0 +1,65 @@
+bill_id = "hb1946"
+chamber = "house"
+outcome = "died"
+palegis_id = "20230HB1946"
+prime_sponsor = "kenyatta"
+session_year = "2023"
+status = "Referred to STATE GOVERNMENT, Jan. 9, 2024 [House]"
+title = "An Act amending the act of November 30, 1965 (P.L.847, No.356), known as the Banking Code of 1965, in general provisions, further providing for legal holidays."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2023/hb1946"
+
+[[actions]]
+action = "Referred to"
+body = "STATE GOVERNMENT"
+chamber = "house"
+date = "2024-01-09"
+full_action = "Referred to STATE GOVERNMENT, Jan. 9, 2024 [House]"
+pn = "2480"
+seq = 1
+
+[[printers_numbers]]
+pn = "2480"
+seq = 1
+
+[[sponsors]]
+member_id = "kenyatta"
+palegis_name = "KENYATTA"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "sanchez"
+palegis_name = "SANCHEZ"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "madden"
+palegis_name = "MADDEN"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "kinkead"
+palegis_name = "KINKEAD"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "krajewski"
+palegis_name = "KRAJEWSKI"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "green"
+palegis_name = "GREEN"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "pashinski"
+palegis_name = "PASHINSKI"
+role = "co"
+seq = 6

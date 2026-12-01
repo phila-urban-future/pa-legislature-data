@@ -1,0 +1,41 @@
+bill_id = "hb2554"
+chamber = "house"
+outcome = "died"
+palegis_id = "20170HB2554"
+prime_sponsor = "sonney"
+session_year = "2017"
+status = "Referred to LABOR AND INDUSTRY, July 10, 2018 [House]"
+title = "An Act amending the act of November 10, 1999 (P.L.491, No.45), known as the Pennsylvania Construction Code Act, in adoption and enforcement by municipalities, further providing for administration and enforcement."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2017/hb2554"
+
+[[actions]]
+action = "Referred to"
+body = "LABOR AND INDUSTRY"
+chamber = "house"
+date = "2018-07-10"
+full_action = "Referred to LABOR AND INDUSTRY, July 10, 2018 [House]"
+pn = "3860"
+seq = 1
+
+[[printers_numbers]]
+pn = "3860"
+seq = 1
+
+[[sponsors]]
+member_id = "sonney"
+palegis_name = "SONNEY"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "helm"
+palegis_name = "HELM"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "millard"
+palegis_name = "MILLARD"
+role = "co"
+seq = 2

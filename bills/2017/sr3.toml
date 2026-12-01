@@ -1,0 +1,34 @@
+bill_id = "sr3"
+chamber = "senate"
+outcome = "passed"
+palegis_id = "20170SR0003"
+prime_sponsor = "corman"
+session_year = "2017"
+status = "Introduced and adopted, Jan. 3, 2017 [Senate]"
+title = "A Resolution adopting the Rules of the Senate for the 201st and 202nd Regular Session."
+type = "Senate Resolution"
+url = "https://www.palegis.us/legislation/bills/2017/sr3"
+
+[[actions]]
+action = "Introduced and adopted"
+chamber = "senate"
+date = "2017-01-03"
+full_action = "Introduced and adopted, Jan. 3, 2017 [Senate]"
+pn = "0003"
+seq = 1
+
+[[printers_numbers]]
+pn = "0003"
+seq = 1
+
+[[sponsors]]
+member_id = "corman"
+palegis_name = "CORMAN"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "costa"
+palegis_name = "COSTA"
+role = "co"
+seq = 1

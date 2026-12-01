@@ -1,0 +1,230 @@
+act_number = 15
+bill_id = "sb979"
+chamber = "senate"
+outcome = "passed"
+palegis_id = "20230SB0979"
+prime_sponsor = "culver"
+session_year = "2023"
+status = "Act No. 15 of 2024"
+title = "An Act amending Title 3 (Agriculture) of the Pennsylvania Consolidated Statutes, in domestic animals, providing for posted notice with information on dangerous transmissible diseases."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2023/sb979"
+
+[[actions]]
+action = "Referred to"
+body = "AGRICULTURE AND RURAL AFFAIRS"
+chamber = "senate"
+date = "2023-11-06"
+full_action = "Referred to AGRICULTURE AND RURAL AFFAIRS, Nov. 6, 2023 [Senate]"
+pn = "1206"
+seq = 1
+
+[[actions]]
+action = "Reported as committed"
+body = "AGRICULTURE AND RURAL AFFAIRS"
+chamber = "senate"
+date = "2023-11-13"
+full_action = "Reported as committed, Nov. 13, 2023 [Senate]"
+pn = "1206"
+seq = 2
+
+[[actions]]
+action = "First consideration"
+chamber = "senate"
+date = "2023-11-13"
+full_action = "First consideration, Nov. 13, 2023 [Senate]"
+pn = "1206"
+seq = 3
+
+[[actions]]
+action = "Second consideration"
+chamber = "senate"
+date = "2023-11-14"
+full_action = "Second consideration, Nov. 14, 2023 [Senate]"
+pn = "1206"
+seq = 4
+
+[[actions]]
+action = "Re-referred to"
+body = "APPROPRIATIONS"
+chamber = "senate"
+date = "2023-11-14"
+full_action = "Re-referred to APPROPRIATIONS, Nov. 14, 2023 [Senate]"
+pn = "1206"
+seq = 5
+
+[[actions]]
+action = "Re-reported as committed"
+body = "APPROPRIATIONS"
+chamber = "senate"
+date = "2023-12-11"
+full_action = "Re-reported as committed, Dec. 11, 2023 [Senate]"
+pn = "1206"
+seq = 6
+
+[[actions]]
+action = "Third consideration and final passage"
+chamber = "senate"
+date = "2023-12-12"
+full_action = "Third consideration and final passage, Dec. 12, 2023 (50-0) [Senate]"
+pn = "1206"
+seq = 7
+tally = "50-0"
+
+[[actions]]
+action = "In the House"
+chamber = "house"
+full_action = "In the House [House]"
+pn = "1206"
+seq = 8
+
+[[actions]]
+action = "Referred to"
+body = "AGRICULTURE AND RURAL AFFAIRS"
+chamber = "house"
+date = "2023-12-12"
+full_action = "Referred to AGRICULTURE AND RURAL AFFAIRS, Dec. 12, 2023 [House]"
+pn = "1206"
+seq = 9
+
+[[actions]]
+action = "Reported as committed"
+body = "AGRICULTURE AND RURAL AFFAIRS"
+chamber = "house"
+date = "2024-03-18"
+full_action = "Reported as committed, March 18, 2024 [House]"
+pn = "1206"
+seq = 10
+
+[[actions]]
+action = "First consideration"
+chamber = "house"
+date = "2024-03-18"
+full_action = "First consideration, March 18, 2024 [House]"
+pn = "1206"
+seq = 11
+
+[[actions]]
+action = "Laid on the table"
+chamber = "house"
+date = "2024-03-18"
+full_action = "Laid on the table, March 18, 2024 [House]"
+pn = "1206"
+seq = 12
+
+[[actions]]
+action = "Removed from table"
+chamber = "house"
+date = "2024-04-10"
+full_action = "Removed from table, April 10, 2024 [House]"
+pn = "1206"
+seq = 13
+
+[[actions]]
+action = "Second consideration"
+chamber = "house"
+date = "2024-04-15"
+full_action = "Second consideration, April 15, 2024 [House]"
+pn = "1206"
+seq = 14
+
+[[actions]]
+action = "Re-referred to"
+body = "APPROPRIATIONS"
+chamber = "house"
+date = "2024-04-15"
+full_action = "Re-referred to APPROPRIATIONS, April 15, 2024 [House]"
+pn = "1206"
+seq = 15
+
+[[actions]]
+action = "Re-reported as committed"
+body = "APPROPRIATIONS"
+chamber = "house"
+date = "2024-04-16"
+full_action = "Re-reported as committed, April 16, 2024 [House]"
+pn = "1206"
+seq = 16
+
+[[actions]]
+action = "Third consideration and final passage"
+chamber = "house"
+date = "2024-04-16"
+full_action = "Third consideration and final passage, April 16, 2024 (166-34) [House]"
+pn = "1206"
+seq = 17
+tally = "166-34"
+
+[[actions]]
+action = "Signed in Senate"
+chamber = "senate"
+date = "2024-04-29"
+full_action = "Signed in Senate, April 29, 2024 [Senate]"
+pn = "1206"
+seq = 18
+
+[[actions]]
+action = "Signed in House"
+chamber = "house"
+date = "2024-04-29"
+full_action = "Signed in House, April 29, 2024 [House]"
+pn = "1206"
+seq = 19
+
+[[actions]]
+action = "Presented to the Governor"
+chamber = "governor"
+date = "2024-04-29"
+full_action = "Presented to the Governor, April 29, 2024"
+pn = "1206"
+seq = 20
+
+[[actions]]
+action = "Approved by the Governor"
+chamber = "governor"
+date = "2024-05-08"
+full_action = "Approved by the Governor, May 8, 2024"
+pn = "1206"
+seq = 21
+
+[[actions]]
+action = "Act No."
+chamber = "governor"
+date = "2024-05-08"
+full_action = "Act No. 15 of 2024, May 8, 2024"
+pn = "1206"
+seq = 22
+
+[[printers_numbers]]
+pn = "1206"
+seq = 1
+
+[[sponsors]]
+member_id = "culver"
+palegis_name = "CULVER"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "brown_rosemary"
+palegis_name = "BROWN"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "schwank"
+palegis_name = "SCHWANK"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "vogel"
+palegis_name = "VOGEL"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "costa"
+palegis_name = "COSTA"
+role = "co"
+seq = 4

@@ -1,0 +1,29 @@
+bill_id = "hb1331"
+chamber = "house"
+outcome = "died"
+palegis_id = "20170HB1331"
+prime_sponsor = "hanna"
+session_year = "2017"
+status = "Referred to GAME AND FISHERIES, May 2, 2017 [House]"
+title = "An Act amending Title 34 (Game) of the Pennsylvania Consolidated Statutes, in hunting and furtaking, further providing for unlawful acts concerning taking of furbearers."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2017/hb1331"
+
+[[actions]]
+action = "Referred to"
+body = "GAME AND FISHERIES"
+chamber = "house"
+date = "2017-05-02"
+full_action = "Referred to GAME AND FISHERIES, May 2, 2017 [House]"
+pn = "1634"
+seq = 1
+
+[[printers_numbers]]
+pn = "1634"
+seq = 1
+
+[[sponsors]]
+member_id = "hanna"
+palegis_name = "HANNA"
+role = "prime"
+seq = 0

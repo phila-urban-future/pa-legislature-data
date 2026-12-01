@@ -1,0 +1,83 @@
+bill_id = "sb739"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20170SB0739"
+prime_sponsor = "farnese"
+session_year = "2017"
+status = "Referred to FINANCE, June 5, 2017 [Senate]"
+title = "An Act amending the act of July 8, 1978 (P.L.752, No.140), known as the Public Employee Pension Forfeiture Act, extending the coverage of the act."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2017/sb739"
+
+[[actions]]
+action = "Referred to"
+body = "FINANCE"
+chamber = "senate"
+date = "2017-06-05"
+full_action = "Referred to FINANCE, June 5, 2017 [Senate]"
+pn = "0907"
+seq = 1
+
+[[printers_numbers]]
+pn = "0907"
+seq = 1
+
+[[sponsors]]
+member_id = "farnese"
+palegis_name = "FARNESE"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "yudichak"
+palegis_name = "YUDICHAK"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "rafferty"
+palegis_name = "RAFFERTY"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "tartaglione"
+palegis_name = "TARTAGLIONE"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "folmer"
+palegis_name = "FOLMER"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "reschenthaler"
+palegis_name = "RESCHENTHALER"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "vulakovich"
+palegis_name = "VULAKOVICH"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "mensch"
+palegis_name = "MENSCH"
+role = "co"
+seq = 7
+
+[[sponsors]]
+member_id = "stefano"
+palegis_name = "STEFANO"
+role = "co"
+seq = 8
+
+[[sponsors]]
+member_id = "vogel"
+palegis_name = "VOGEL"
+role = "co"
+seq = 9

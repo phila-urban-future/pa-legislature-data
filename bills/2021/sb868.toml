@@ -1,0 +1,53 @@
+bill_id = "sb868"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20210SB0868"
+prime_sponsor = "muth"
+session_year = "2021"
+status = "Referred to ENVIRONMENTAL RESOURCES AND ENERGY, Sept. 17, 2021 [Senate]"
+title = "An Act providing for registration of extraordinary water users; imposing a water resource fee; establishing the Water Use Fund; and providing for submission of a question to the electorate authorizing incurring of indebtedness for water-related environmental initiatives."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2021/sb868"
+
+[[actions]]
+action = "Referred to"
+body = "ENVIRONMENTAL RESOURCES AND ENERGY"
+chamber = "senate"
+date = "2021-09-17"
+full_action = "Referred to ENVIRONMENTAL RESOURCES AND ENERGY, Sept. 17, 2021 [Senate]"
+pn = "1073"
+seq = 1
+
+[[printers_numbers]]
+pn = "1073"
+seq = 1
+
+[[sponsors]]
+member_id = "muth"
+palegis_name = "MUTH"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "fontana"
+palegis_name = "FONTANA"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "collett"
+palegis_name = "COLLETT"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "kearney"
+palegis_name = "KEARNEY"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "cappelletti"
+palegis_name = "CAPPELLETTI"
+role = "co"
+seq = 4

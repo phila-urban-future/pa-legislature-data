@@ -1,0 +1,47 @@
+bill_id = "sb487"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20210SB0487"
+prime_sponsor = "sabatina_s5"
+session_year = "2021"
+status = "Referred to JUDICIARY, April 8, 2021 [Senate]"
+title = "An Act amending the act of April 14, 1972 (P.L.233, No.64), known as The Controlled Substance, Drug, Device and Cosmetic Act, further providing for administration of the act by requiring notification regarding theft or loss of controlled substances."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2021/sb487"
+
+[[actions]]
+action = "Referred to"
+body = "JUDICIARY"
+chamber = "senate"
+date = "2021-04-08"
+full_action = "Referred to JUDICIARY, April 8, 2021 [Senate]"
+pn = "0516"
+seq = 1
+
+[[printers_numbers]]
+pn = "0516"
+seq = 1
+
+[[sponsors]]
+member_id = "sabatina_s5"
+palegis_name = "SABATINA"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "fontana"
+palegis_name = "FONTANA"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "schwank"
+palegis_name = "SCHWANK"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "haywood"
+palegis_name = "HAYWOOD"
+role = "co"
+seq = 3

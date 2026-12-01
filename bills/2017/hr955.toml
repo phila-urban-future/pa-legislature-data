@@ -1,0 +1,41 @@
+bill_id = "hr955"
+chamber = "house"
+outcome = "died"
+palegis_id = "20170HR0955"
+prime_sponsor = "deluca"
+session_year = "2017"
+status = "Referred to RULES, June 6, 2018 [House]"
+title = "A Resolution amending House Rule 53, further providing for discharge of committees."
+type = "House Resolution"
+url = "https://www.palegis.us/legislation/bills/2017/hr955"
+
+[[actions]]
+action = "Referred to"
+body = "RULES"
+chamber = "house"
+date = "2018-06-06"
+full_action = "Referred to RULES, June 6, 2018 [House]"
+pn = "3627"
+seq = 1
+
+[[printers_numbers]]
+pn = "3627"
+seq = 1
+
+[[sponsors]]
+member_id = "deluca"
+palegis_name = "DeLUCA"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "costa_h21"
+palegis_name = "D. COSTA"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "davidson_h164"
+palegis_name = "DAVIDSON"
+role = "co"
+seq = 2

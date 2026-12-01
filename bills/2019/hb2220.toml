@@ -1,0 +1,53 @@
+bill_id = "hb2220"
+chamber = "house"
+outcome = "died"
+palegis_id = "20190HB2220"
+prime_sponsor = "deluca"
+session_year = "2019"
+status = "Referred to JUDICIARY, Jan. 15, 2020 [House]"
+title = "An Act amending Title 18 (Crimes and Offenses) of the Pennsylvania Consolidated Statutes, in general provisions relating to offenses involving danger to the person, further providing for definitions; and, in assault, further providing for simple assault and for aggravated assault."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2019/hb2220"
+
+[[actions]]
+action = "Referred to"
+body = "JUDICIARY"
+chamber = "house"
+date = "2020-01-15"
+full_action = "Referred to JUDICIARY, Jan. 15, 2020 [House]"
+pn = "3145"
+seq = 1
+
+[[printers_numbers]]
+pn = "3145"
+seq = 1
+
+[[sponsors]]
+member_id = "deluca"
+palegis_name = "DeLUCA"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "kinsey"
+palegis_name = "KINSEY"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "readshaw"
+palegis_name = "READSHAW"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "hill_evans"
+palegis_name = "HILL-EVANS"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "roebuck"
+palegis_name = "ROEBUCK"
+role = "co"
+seq = 4

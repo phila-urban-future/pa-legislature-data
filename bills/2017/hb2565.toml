@@ -1,0 +1,35 @@
+bill_id = "hb2565"
+chamber = "house"
+outcome = "died"
+palegis_id = "20170HB2565"
+prime_sponsor = "hanna"
+session_year = "2017"
+status = "Referred to TRANSPORTATION, July 18, 2018 [House]"
+title = "An Act designating the portion of Pennsylvania Route 192 from the intersection with Pennsylvania Route 477 in Miles Township, Centre County, to the intersection with Pennsylvania Route 144 in Centre Hall Borough, Centre County, as the Central Pennsylvania Vietnam Veterans Memorial Highway."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2017/hb2565"
+
+[[actions]]
+action = "Referred to"
+body = "TRANSPORTATION"
+chamber = "house"
+date = "2018-07-18"
+full_action = "Referred to TRANSPORTATION, July 18, 2018 [House]"
+pn = "3875"
+seq = 1
+
+[[printers_numbers]]
+pn = "3875"
+seq = 1
+
+[[sponsors]]
+member_id = "hanna"
+palegis_name = "HANNA"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "kim_h103"
+palegis_name = "KIM"
+role = "co"
+seq = 1

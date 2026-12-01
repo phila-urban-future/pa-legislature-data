@@ -1,0 +1,77 @@
+bill_id = "hb2421"
+chamber = "house"
+outcome = "died"
+palegis_id = "20210HB2421"
+prime_sponsor = "pennycuick_h147"
+session_year = "2021"
+status = "Referred to HEALTH, March 16, 2022 [House]"
+title = "An Act providing for research and clinical studies of psilocybin and psilocybin-assisted therapy."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2021/hb2421"
+
+[[actions]]
+action = "Referred to"
+body = "HEALTH"
+chamber = "house"
+date = "2022-03-16"
+full_action = "Referred to HEALTH, March 16, 2022 [House]"
+pn = "2832"
+seq = 1
+
+[[printers_numbers]]
+pn = "2832"
+seq = 1
+
+[[sponsors]]
+member_id = "pennycuick_h147"
+palegis_name = "PENNYCUICK"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "o_mara"
+palegis_name = "O'MARA"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "o_neal"
+palegis_name = "O'NEAL"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "ryan"
+palegis_name = "RYAN"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "schlossberg"
+palegis_name = "SCHLOSSBERG"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "culver_schlegel"
+palegis_name = "SCHLEGEL CULVER"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "rozzi"
+palegis_name = "ROZZI"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "rothman_h87"
+palegis_name = "ROTHMAN"
+role = "co"
+seq = 7
+
+[[sponsors]]
+member_id = "rowe"
+palegis_name = "ROWE"
+role = "co"
+seq = 8

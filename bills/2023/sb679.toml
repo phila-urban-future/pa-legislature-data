@@ -1,0 +1,77 @@
+bill_id = "sb679"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20230SB0679"
+prime_sponsor = "costa"
+session_year = "2023"
+status = "Referred to FINANCE, May 15, 2023 [Senate]"
+title = "An Act amending the act of March 4, 1971 (P.L.6, No.2), known as the Tax Reform Code of 1971, in mixed-use development tax credit, further providing for mixed-use development tax credits."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2023/sb679"
+
+[[actions]]
+action = "Referred to"
+body = "FINANCE"
+chamber = "senate"
+date = "2023-05-15"
+full_action = "Referred to FINANCE, May 15, 2023 [Senate]"
+pn = "0749"
+seq = 1
+
+[[printers_numbers]]
+pn = "0749"
+seq = 1
+
+[[sponsors]]
+member_id = "costa"
+palegis_name = "COSTA"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "brooks"
+palegis_name = "BROOKS"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "fontana"
+palegis_name = "FONTANA"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "kane"
+palegis_name = "KANE"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "boscola"
+palegis_name = "BOSCOLA"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "brewster"
+palegis_name = "BREWSTER"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "schwank"
+palegis_name = "SCHWANK"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "cappelletti"
+palegis_name = "CAPPELLETTI"
+role = "co"
+seq = 7
+
+[[sponsors]]
+member_id = "miller_nick"
+palegis_name = "MILLER"
+role = "co"
+seq = 8

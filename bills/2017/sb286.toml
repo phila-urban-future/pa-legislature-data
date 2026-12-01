@@ -1,0 +1,53 @@
+bill_id = "sb286"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20170SB0286"
+prime_sponsor = "boscola"
+session_year = "2017"
+status = "Referred to STATE GOVERNMENT, April 5, 2017 [Senate]"
+title = "A Joint Resolution proposing an amendment to the Constitution of the Commonwealth of Pennsylvania, authorizing the use of the indirect initiative and referendum as powers reserved to the people."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2017/sb286"
+
+[[actions]]
+action = "Referred to"
+body = "STATE GOVERNMENT"
+chamber = "senate"
+date = "2017-04-05"
+full_action = "Referred to STATE GOVERNMENT, April 5, 2017 [Senate]"
+pn = "0636"
+seq = 1
+
+[[printers_numbers]]
+pn = "0636"
+seq = 1
+
+[[sponsors]]
+member_id = "boscola"
+palegis_name = "BOSCOLA"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "schwank"
+palegis_name = "SCHWANK"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "dinniman"
+palegis_name = "DINNIMAN"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "folmer"
+palegis_name = "FOLMER"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "rafferty"
+palegis_name = "RAFFERTY"
+role = "co"
+seq = 4

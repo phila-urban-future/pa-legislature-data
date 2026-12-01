@@ -1,0 +1,115 @@
+bill_id = "hr1114"
+chamber = "house"
+outcome = "passed"
+palegis_id = "20170HR1114"
+prime_sponsor = "benninghoff"
+session_year = "2017"
+status = "Adopted, Oct. 1, 2018 (181-1) [House]"
+title = 'A Resolution designating the month of October 2018 as "Employee Ownership Month" in Pennsylvania.'
+type = "House Resolution"
+url = "https://www.palegis.us/legislation/bills/2017/hr1114"
+
+[[actions]]
+action = "INTRODUCED AS NONCONTROVERSIAL RESOLUTION UNDER RULE 35"
+chamber = "house"
+date = "2018-10-01"
+full_action = "INTRODUCED AS NONCONTROVERSIAL RESOLUTION UNDER RULE 35, Oct. 1, 2018 [House]"
+pn = "4114"
+seq = 1
+
+[[actions]]
+action = "Adopted"
+chamber = "house"
+date = "2018-10-01"
+full_action = "Adopted, Oct. 1, 2018 (181-1) [House]"
+pn = "4114"
+seq = 2
+tally = "181-1"
+
+[[printers_numbers]]
+pn = "4114"
+seq = 1
+
+[[sponsors]]
+member_id = "benninghoff"
+palegis_name = "BENNINGHOFF"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "hennessey"
+palegis_name = "HENNESSEY"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "hill_evans"
+palegis_name = "HILL-EVANS"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "kinsey"
+palegis_name = "KINSEY"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "longietti"
+palegis_name = "LONGIETTI"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "millard"
+palegis_name = "MILLARD"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "neilson"
+palegis_name = "NEILSON"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "readshaw"
+palegis_name = "READSHAW"
+role = "co"
+seq = 7
+
+[[sponsors]]
+member_id = "ryan"
+palegis_name = "RYAN"
+role = "co"
+seq = 8
+
+[[sponsors]]
+member_id = "ward_h80"
+palegis_name = "WARD"
+role = "co"
+seq = 9
+
+[[sponsors]]
+member_id = "marsico"
+palegis_name = "MARSICO"
+role = "co"
+seq = 10
+
+[[sponsors]]
+member_id = "roebuck"
+palegis_name = "ROEBUCK"
+role = "co"
+seq = 11
+
+[[sponsors]]
+member_id = "everett"
+palegis_name = "EVERETT"
+role = "co"
+seq = 12
+
+[[sponsors]]
+member_id = "farry_h142"
+palegis_name = "FARRY"
+role = "co"
+seq = 13

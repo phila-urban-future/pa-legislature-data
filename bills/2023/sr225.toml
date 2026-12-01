@@ -1,0 +1,41 @@
+bill_id = "sr225"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20230SR0225"
+prime_sponsor = "coleman"
+session_year = "2023"
+status = "Referred to STATE GOVERNMENT, Jan. 29, 2024 [Senate]"
+title = "A Concurrent Resolution calling for a convention under Article V of the Constitution of the United States to consider amendments that limit the number of terms that members of Congress may serve."
+type = "Senate Resolution"
+url = "https://www.palegis.us/legislation/bills/2023/sr225"
+
+[[actions]]
+action = "Referred to"
+body = "STATE GOVERNMENT"
+chamber = "senate"
+date = "2024-01-29"
+full_action = "Referred to STATE GOVERNMENT, Jan. 29, 2024 [Senate]"
+pn = "1341"
+seq = 1
+
+[[printers_numbers]]
+pn = "1341"
+seq = 1
+
+[[sponsors]]
+member_id = "coleman"
+palegis_name = "COLEMAN"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "pennycuick"
+palegis_name = "PENNYCUICK"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "disanto"
+palegis_name = "DiSANTO"
+role = "co"
+seq = 2

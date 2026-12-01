@@ -1,0 +1,35 @@
+bill_id = "hb958"
+chamber = "house"
+outcome = "died"
+palegis_id = "20190HB0958"
+prime_sponsor = "diamond"
+session_year = "2019"
+status = "Referred to EDUCATION, March 25, 2019 [House]"
+title = "An Act amending the act of March 10, 1949 (P.L.30, No.14), known as the Public School Code of 1949, in terms and courses of study, providing for alternative instruction without technology."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2019/hb958"
+
+[[actions]]
+action = "Referred to"
+body = "EDUCATION"
+chamber = "house"
+date = "2019-03-25"
+full_action = "Referred to EDUCATION, March 25, 2019 [House]"
+pn = "1083"
+seq = 1
+
+[[printers_numbers]]
+pn = "1083"
+seq = 1
+
+[[sponsors]]
+member_id = "diamond"
+palegis_name = "DIAMOND"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "bernstine_h10"
+palegis_name = "BERNSTINE"
+role = "co"
+seq = 1

@@ -1,0 +1,65 @@
+bill_id = "sb141"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20170SB0141"
+prime_sponsor = "yaw"
+session_year = "2017"
+status = "Referred to ENVIRONMENTAL RESOURCES AND ENERGY, Jan. 20, 2017 [Senate]"
+title = "An Act amending Title 58 (Oil and Gas) of the Pennsylvania Consolidated Statutes, in development, providing for lease extended by production."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2017/sb141"
+
+[[actions]]
+action = "Referred to"
+body = "ENVIRONMENTAL RESOURCES AND ENERGY"
+chamber = "senate"
+date = "2017-01-20"
+full_action = "Referred to ENVIRONMENTAL RESOURCES AND ENERGY, Jan. 20, 2017 [Senate]"
+pn = "0118"
+seq = 1
+
+[[printers_numbers]]
+pn = "0118"
+seq = 1
+
+[[sponsors]]
+member_id = "yaw"
+palegis_name = "YAW"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "vogel"
+palegis_name = "VOGEL"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "vulakovich"
+palegis_name = "VULAKOVICH"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "ward_kim"
+palegis_name = "WARD"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "baker"
+palegis_name = "BAKER"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "brewster"
+palegis_name = "BREWSTER"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "hughes"
+palegis_name = "HUGHES"
+role = "co"
+seq = 6

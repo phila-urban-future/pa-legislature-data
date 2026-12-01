@@ -1,0 +1,59 @@
+bill_id = "hb2143"
+chamber = "house"
+outcome = "died"
+palegis_id = "20150HB2143"
+prime_sponsor = "evankovich"
+session_year = "2015"
+status = "Referred to LABOR AND INDUSTRY, June 9, 2016 [House]"
+title = "An Act amending the act of November 10, 1999 (P.L.491, No.45), known as the Pennsylvania Construction Code Act, in adoption and enforcement by municipalities, further providing for administration and enforcement."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2015/hb2143"
+
+[[actions]]
+action = "Referred to"
+body = "LABOR AND INDUSTRY"
+chamber = "house"
+date = "2016-06-09"
+full_action = "Referred to LABOR AND INDUSTRY, June 9, 2016 [House]"
+pn = "3487"
+seq = 1
+
+[[printers_numbers]]
+pn = "3487"
+seq = 1
+
+[[sponsors]]
+member_id = "evankovich"
+palegis_name = "EVANKOVICH"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "millard"
+palegis_name = "MILLARD"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "pickett"
+palegis_name = "PICKETT"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "heffley"
+palegis_name = "HEFFLEY"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "phillips_hill_h93"
+palegis_name = "PHILLIPS-HILL"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "zimmerman"
+palegis_name = "ZIMMERMAN"
+role = "co"
+seq = 5

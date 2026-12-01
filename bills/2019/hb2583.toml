@@ -1,0 +1,59 @@
+bill_id = "hb2583"
+chamber = "house"
+outcome = "died"
+palegis_id = "20190HB2583"
+prime_sponsor = "zimmerman"
+session_year = "2019"
+status = "Referred to LOCAL GOVERNMENT, June 8, 2020 [House]"
+title = "An Act amending Title 53 (Municipalities Generally) of the Pennsylvania Consolidated Statutes, in municipal authorities, further providing for method of incorporation, for municipalities withdrawing from and joining in joint authorities, for amendment of articles and for governing body."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2019/hb2583"
+
+[[actions]]
+action = "Referred to"
+body = "LOCAL GOVERNMENT"
+chamber = "house"
+date = "2020-06-08"
+full_action = "Referred to LOCAL GOVERNMENT, June 8, 2020 [House]"
+pn = "3898"
+seq = 1
+
+[[printers_numbers]]
+pn = "3898"
+seq = 1
+
+[[sponsors]]
+member_id = "zimmerman"
+palegis_name = "ZIMMERMAN"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "bernstine_h10"
+palegis_name = "BERNSTINE"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "davis"
+palegis_name = "T. DAVIS"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "caltagirone"
+palegis_name = "CALTAGIRONE"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "heffley"
+palegis_name = "HEFFLEY"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "gillen"
+palegis_name = "GILLEN"
+role = "co"
+seq = 5

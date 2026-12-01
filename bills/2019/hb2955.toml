@@ -1,0 +1,47 @@
+bill_id = "hb2955"
+chamber = "house"
+outcome = "died"
+palegis_id = "20190HB2955"
+prime_sponsor = "murt"
+session_year = "2019"
+status = "Referred to TRANSPORTATION, Oct. 27, 2020 [House]"
+title = "An Act amending Title 75 (Vehicles) of the Pennsylvania Consolidated Statutes, in commercial drivers, further providing for type of driving certification requirements."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2019/hb2955"
+
+[[actions]]
+action = "Referred to"
+body = "TRANSPORTATION"
+chamber = "house"
+date = "2020-10-27"
+full_action = "Referred to TRANSPORTATION, Oct. 27, 2020 [House]"
+pn = "4589"
+seq = 1
+
+[[printers_numbers]]
+pn = "4589"
+seq = 1
+
+[[sponsors]]
+member_id = "murt"
+palegis_name = "MURT"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "james"
+palegis_name = "JAMES"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "hill_evans"
+palegis_name = "HILL-EVANS"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "deluca"
+palegis_name = "DeLUCA"
+role = "co"
+seq = 3

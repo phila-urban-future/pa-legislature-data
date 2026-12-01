@@ -1,0 +1,114 @@
+bill_id = "sr138"
+chamber = "senate"
+outcome = "passed"
+palegis_id = "20150SR0138"
+prime_sponsor = "vulakovich"
+session_year = "2015"
+status = "Transmitted as directed, June 25, 2015 [Senate]"
+title = "A Resolution directing the Legislative Budget and Finance Committee to study Commonwealth expenditures for salaries and other compensation and benefits of members of State boards and commissions."
+type = "Senate Resolution"
+url = "https://www.palegis.us/legislation/bills/2015/sr138"
+
+[[actions]]
+action = "Referred to"
+body = "STATE GOVERNMENT"
+chamber = "senate"
+date = "2015-06-01"
+full_action = "Referred to STATE GOVERNMENT, June 1, 2015 [Senate]"
+pn = "0986"
+seq = 1
+
+[[actions]]
+action = "Reported as committed"
+body = "STATE GOVERNMENT"
+chamber = "senate"
+date = "2015-06-17"
+full_action = "Reported as committed, June 17, 2015 [Senate]"
+pn = "0986"
+seq = 2
+
+[[actions]]
+action = "Adopted"
+chamber = "senate"
+date = "2015-06-24"
+full_action = "Adopted, June 24, 2015 [Senate]"
+pn = "0986"
+seq = 3
+
+[[actions]]
+action = "Transmitted as directed"
+chamber = "senate"
+date = "2015-06-25"
+full_action = "Transmitted as directed, June 25, 2015 [Senate]"
+pn = "0986"
+seq = 4
+
+[[printers_numbers]]
+pn = "0986"
+seq = 1
+
+[[sponsors]]
+member_id = "vulakovich"
+palegis_name = "VULAKOVICH"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "alloway"
+palegis_name = "ALLOWAY"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "bartolotta"
+palegis_name = "BARTOLOTTA"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "mensch"
+palegis_name = "MENSCH"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "pileggi"
+palegis_name = "PILEGGI"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "rafferty"
+palegis_name = "RAFFERTY"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "smucker"
+palegis_name = "SMUCKER"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "stefano"
+palegis_name = "STEFANO"
+role = "co"
+seq = 7
+
+[[sponsors]]
+member_id = "teplitz"
+palegis_name = "TEPLITZ"
+role = "co"
+seq = 8
+
+[[sponsors]]
+member_id = "vogel"
+palegis_name = "VOGEL"
+role = "co"
+seq = 9
+
+[[sponsors]]
+member_id = "ward_kim"
+palegis_name = "WARD"
+role = "co"
+seq = 10

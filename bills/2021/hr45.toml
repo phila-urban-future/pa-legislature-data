@@ -1,0 +1,59 @@
+bill_id = "hr45"
+chamber = "house"
+outcome = "died"
+palegis_id = "20210HR0045"
+prime_sponsor = "sims"
+session_year = "2021"
+status = "Referred to STATE GOVERNMENT, Feb. 8, 2021 [House]"
+title = "A Resolution urging elected officials to be cautious with their words and actions to avoid fomenting violence or seditious plots."
+type = "House Resolution"
+url = "https://www.palegis.us/legislation/bills/2021/hr45"
+
+[[actions]]
+action = "Referred to"
+body = "STATE GOVERNMENT"
+chamber = "house"
+date = "2021-02-08"
+full_action = "Referred to STATE GOVERNMENT, Feb. 8, 2021 [House]"
+pn = "0412"
+seq = 1
+
+[[printers_numbers]]
+pn = "0412"
+seq = 1
+
+[[sponsors]]
+member_id = "sims"
+palegis_name = "SIMS"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "sanchez"
+palegis_name = "SANCHEZ"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "cruz"
+palegis_name = "CRUZ"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "madden"
+palegis_name = "MADDEN"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "lee"
+palegis_name = "LEE"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "rabb"
+palegis_name = "RABB"
+role = "co"
+seq = 5

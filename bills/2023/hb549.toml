@@ -1,0 +1,67 @@
+bill_id = "hb549"
+chamber = "house"
+outcome = "died"
+palegis_id = "20230HB0549"
+prime_sponsor = "zimmerman"
+session_year = "2023"
+status = "Referred to AGRICULTURE AND RURAL AFFAIRS, March 20, 2023 [House]"
+title = "An Act amending the act of December 7, 1982 (P.L.784, No.225), known as the Dog Law, in licenses, tags and kennels, further providing for requirements for kennels; and abrogating a regulation."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2023/hb549"
+
+[[actions]]
+action = "Undefined Action"
+chamber = "house"
+date = "2023-03-20"
+full_action = "Referred to AGING AND OLDER ADULT SERVICES, March 20, 2023 [House]"
+pn = "0522"
+seq = 1
+
+[[actions]]
+action = "Corrective Reprint, Printer's No."
+chamber = "house"
+date = "2023-03-20"
+full_action = "Corrective Reprint, Printer's No. 549, March 20, 2023 [House]"
+pn = "0549"
+seq = 2
+
+[[actions]]
+action = "Referred to"
+body = "AGRICULTURE AND RURAL AFFAIRS"
+chamber = "house"
+date = "2023-03-20"
+full_action = "Referred to AGRICULTURE AND RURAL AFFAIRS, March 20, 2023 [House]"
+pn = "0549"
+seq = 3
+
+[[printers_numbers]]
+pn = "0549"
+seq = 1
+
+[[printers_numbers]]
+pn = "0522"
+seq = 2
+
+[[sponsors]]
+member_id = "zimmerman"
+palegis_name = "ZIMMERMAN"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "ciresi"
+palegis_name = "CIRESI"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "mustello"
+palegis_name = "MUSTELLO"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "neilson"
+palegis_name = "NEILSON"
+role = "co"
+seq = 3

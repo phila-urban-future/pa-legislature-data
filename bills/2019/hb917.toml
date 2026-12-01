@@ -1,0 +1,260 @@
+act_number = 96
+bill_id = "hb917"
+chamber = "house"
+outcome = "passed"
+palegis_id = "20190HB0917"
+prime_sponsor = "schmitt"
+session_year = "2019"
+status = "Act No. 96"
+title = """An Act repealing the act of May 17, 1929 (P.L.1805, No.598), entitled "An act authorizing municipalities other than townships to acquire by gift, devise, or bequest, lands, chattels, securities and funds for the establishment and maintenance of a hospital; to appoint trustees of such property and funds, subject to the approval of the orphans' court; to operate and maintain such hospital through and by means of such trustees; and to expend municipal funds to aid in the establishment and maintenance of such hospital.""""
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2019/hb917"
+
+[[actions]]
+action = "Referred to"
+body = "LOCAL GOVERNMENT"
+chamber = "house"
+date = "2019-03-25"
+full_action = "Referred to LOCAL GOVERNMENT, March 25, 2019 [House]"
+pn = "1055"
+seq = 1
+
+[[actions]]
+action = "Reported as committed"
+body = "LOCAL GOVERNMENT"
+chamber = "house"
+date = "2019-05-06"
+full_action = "Reported as committed, May 6, 2019 [House]"
+pn = "1055"
+seq = 2
+
+[[actions]]
+action = "First consideration"
+chamber = "house"
+date = "2019-05-06"
+full_action = "First consideration, May 6, 2019 [House]"
+pn = "1055"
+seq = 3
+
+[[actions]]
+action = "Laid on the table"
+chamber = "house"
+date = "2019-05-06"
+full_action = "Laid on the table, May 6, 2019 [House]"
+pn = "1055"
+seq = 4
+
+[[actions]]
+action = "Removed from table"
+chamber = "house"
+date = "2019-05-07"
+full_action = "Removed from table, May 7, 2019 [House]"
+pn = "1055"
+seq = 5
+
+[[actions]]
+action = "Second consideration"
+chamber = "house"
+date = "2019-05-08"
+full_action = "Second consideration, May 8, 2019 [House]"
+pn = "1055"
+seq = 6
+
+[[actions]]
+action = "Re-committed to"
+body = "APPROPRIATIONS"
+chamber = "house"
+date = "2019-05-08"
+full_action = "Re-committed to APPROPRIATIONS, May 8, 2019 [House]"
+pn = "1055"
+seq = 7
+
+[[actions]]
+action = "Re-reported as committed"
+body = "APPROPRIATIONS"
+chamber = "house"
+date = "2019-05-13"
+full_action = "Re-reported as committed, May 13, 2019 [House]"
+pn = "1055"
+seq = 8
+
+[[actions]]
+action = "Third consideration and final passage"
+chamber = "house"
+date = "2019-05-13"
+full_action = "Third consideration and final passage, May 13, 2019 (199-0) [House]"
+pn = "1055"
+seq = 9
+tally = "199-0"
+
+[[actions]]
+action = "In the Senate"
+chamber = "senate"
+full_action = "In the Senate [Senate]"
+pn = "1055"
+seq = 10
+
+[[actions]]
+action = "Referred to"
+body = "LOCAL GOVERNMENT"
+chamber = "senate"
+date = "2019-05-24"
+full_action = "Referred to LOCAL GOVERNMENT, May 24, 2019 [Senate]"
+pn = "1055"
+seq = 11
+
+[[actions]]
+action = "Reported as committed"
+body = "LOCAL GOVERNMENT"
+chamber = "senate"
+date = "2019-10-22"
+full_action = "Reported as committed, Oct. 22, 2019 [Senate]"
+pn = "1055"
+seq = 12
+
+[[actions]]
+action = "First consideration"
+chamber = "senate"
+date = "2019-10-22"
+full_action = "First consideration, Oct. 22, 2019 [Senate]"
+pn = "1055"
+seq = 13
+
+[[actions]]
+action = "Second consideration"
+chamber = "senate"
+date = "2019-11-20"
+full_action = "Second consideration, Nov. 20, 2019 [Senate]"
+pn = "1055"
+seq = 14
+
+[[actions]]
+action = "Third consideration and final passage"
+chamber = "senate"
+date = "2019-11-21"
+full_action = "Third consideration and final passage, Nov. 21, 2019 (48-1) [Senate]"
+pn = "1055"
+seq = 15
+tally = "48-1"
+
+[[actions]]
+action = "Signed in House"
+chamber = "house"
+date = "2019-11-21"
+full_action = "Signed in House, Nov. 21, 2019 [House]"
+pn = "1055"
+seq = 16
+
+[[actions]]
+action = "Signed in Senate"
+chamber = "senate"
+date = "2019-11-21"
+full_action = "Signed in Senate, Nov. 21, 2019 [Senate]"
+pn = "1055"
+seq = 17
+
+[[actions]]
+action = "Presented to the Governor"
+chamber = "governor"
+date = "2019-11-22"
+full_action = "Presented to the Governor, Nov. 22, 2019"
+pn = "1055"
+seq = 18
+
+[[actions]]
+action = "Approved by the Governor"
+chamber = "governor"
+date = "2019-11-27"
+full_action = "Approved by the Governor, Nov. 27, 2019"
+pn = "1055"
+seq = 19
+
+[[actions]]
+action = "Act No."
+chamber = "governor"
+date = "2019-11-27"
+full_action = "Act No. 96"
+pn = "1055"
+seq = 20
+
+[[printers_numbers]]
+pn = "1055"
+seq = 1
+
+[[sponsors]]
+member_id = "schmitt"
+palegis_name = "SCHMITT"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "diamond"
+palegis_name = "DIAMOND"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "ryan"
+palegis_name = "RYAN"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "kauffman"
+palegis_name = "KAUFFMAN"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "rigby"
+palegis_name = "RIGBY"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "irvin"
+palegis_name = "IRVIN"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "pickett"
+palegis_name = "PICKETT"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "zimmerman"
+palegis_name = "ZIMMERMAN"
+role = "co"
+seq = 7
+
+[[sponsors]]
+member_id = "neilson"
+palegis_name = "NEILSON"
+role = "co"
+seq = 8
+
+[[sponsors]]
+member_id = "keefer_h92"
+palegis_name = "KEEFER"
+role = "co"
+seq = 9
+
+[[sponsors]]
+member_id = "grove"
+palegis_name = "GROVE"
+role = "co"
+seq = 10
+
+[[sponsors]]
+member_id = "masser"
+palegis_name = "MASSER"
+role = "co"
+seq = 11
+
+[[sponsors]]
+member_id = "gillen"
+palegis_name = "GILLEN"
+role = "co"
+seq = 12

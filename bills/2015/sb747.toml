@@ -1,0 +1,244 @@
+bill_id = "sb747"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20150SB0747"
+prime_sponsor = "vogel"
+session_year = "2015"
+status = "Removed from table, Oct. 18, 2016 [House]"
+title = "An Act amending the act of March 20, 2002 (P.L.154, No.13), known as the Medical Care Availability and Reduction of Error (Mcare) Act, further providing for punitive damages; providing for punitive damages study; and imposing duties on the Insurance Commissioner."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2015/sb747"
+
+[[actions]]
+action = "Referred to"
+body = "BANKING AND INSURANCE"
+chamber = "senate"
+date = "2015-04-20"
+full_action = "Referred to BANKING AND INSURANCE, April 20, 2015 [Senate]"
+pn = "0774"
+seq = 1
+
+[[actions]]
+action = "Reported as amended"
+body = "BANKING AND INSURANCE"
+chamber = "senate"
+date = "2015-06-02"
+full_action = "Reported as amended, June 2, 2015 [Senate]"
+pn = "0992"
+seq = 2
+
+[[actions]]
+action = "First consideration"
+chamber = "senate"
+date = "2015-06-02"
+full_action = "First consideration, June 2, 2015 [Senate]"
+pn = "0992"
+seq = 3
+
+[[actions]]
+action = "Re-referred to"
+body = "APPROPRIATIONS"
+chamber = "senate"
+date = "2015-06-15"
+full_action = "Re-referred to APPROPRIATIONS, June 15, 2015 [Senate]"
+pn = "0992"
+seq = 4
+
+[[actions]]
+action = "Re-reported as amended"
+body = "APPROPRIATIONS"
+chamber = "senate"
+date = "2015-06-22"
+full_action = "Re-reported as amended, June 22, 2015 [Senate]"
+pn = "1077"
+seq = 5
+
+[[actions]]
+action = "Second consideration, with amendments"
+chamber = "senate"
+date = "2015-06-24"
+full_action = "Second consideration, with amendments, June 24, 2015 [Senate]"
+pn = "1115"
+seq = 6
+
+[[actions]]
+action = "Third consideration and final passage"
+chamber = "senate"
+date = "2015-06-25"
+full_action = "Third consideration and final passage, June 25, 2015 (40-9) [Senate]"
+pn = "1115"
+seq = 7
+tally = "40-9"
+
+[[actions]]
+action = "In the House"
+chamber = "house"
+full_action = "In the House [House]"
+pn = "1115"
+seq = 8
+
+[[actions]]
+action = "Referred to"
+body = "JUDICIARY"
+chamber = "house"
+date = "2015-06-26"
+full_action = "Referred to JUDICIARY, June 26, 2015 [House]"
+pn = "1115"
+seq = 9
+
+[[actions]]
+action = "Reported as committed"
+body = "JUDICIARY"
+chamber = "house"
+date = "2015-06-28"
+full_action = "Reported as committed, June 28, 2015 [House]"
+pn = "1115"
+seq = 10
+
+[[actions]]
+action = "First consideration"
+chamber = "house"
+date = "2015-06-28"
+full_action = "First consideration, June 28, 2015 [House]"
+pn = "1115"
+seq = 11
+
+[[actions]]
+action = "Laid on the table"
+chamber = "house"
+date = "2015-06-28"
+full_action = "Laid on the table, June 28, 2015 [House]"
+pn = "1115"
+seq = 12
+
+[[actions]]
+action = "Removed from table"
+chamber = "house"
+date = "2015-10-06"
+full_action = "Removed from table, Oct. 6, 2015 [House]"
+pn = "1115"
+seq = 13
+
+[[actions]]
+action = "Laid on the table"
+chamber = "house"
+date = "2015-10-06"
+full_action = "Laid on the table, Oct. 6, 2015 [House]"
+pn = "1115"
+seq = 14
+
+[[actions]]
+action = "Removed from table"
+chamber = "house"
+date = "2016-05-25"
+full_action = "Removed from table, May 25, 2016 [House]"
+pn = "1115"
+seq = 15
+
+[[actions]]
+action = "Laid on the table"
+chamber = "house"
+date = "2016-06-30"
+full_action = "Laid on the table, June 30, 2016 [House]"
+pn = "1115"
+seq = 16
+
+[[actions]]
+action = "Removed from table"
+chamber = "house"
+date = "2016-06-30"
+full_action = "Removed from table, June 30, 2016 [House]"
+pn = "1115"
+seq = 17
+
+[[actions]]
+action = "Laid on the table"
+chamber = "house"
+date = "2016-10-18"
+full_action = "Laid on the table, Oct. 18, 2016 [House]"
+pn = "1115"
+seq = 18
+
+[[actions]]
+action = "Removed from table"
+chamber = "house"
+date = "2016-10-18"
+full_action = "Removed from table, Oct. 18, 2016 [House]"
+pn = "1115"
+seq = 19
+
+[[printers_numbers]]
+pn = "1115"
+seq = 1
+
+[[printers_numbers]]
+pn = "1077"
+seq = 2
+
+[[printers_numbers]]
+pn = "0992"
+seq = 3
+
+[[printers_numbers]]
+pn = "0774"
+seq = 4
+
+[[sponsors]]
+member_id = "vogel"
+palegis_name = "VOGEL"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "white_s41"
+palegis_name = "WHITE"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "scarnati"
+palegis_name = "SCARNATI"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "stefano"
+palegis_name = "STEFANO"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "mensch"
+palegis_name = "MENSCH"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "ward_kim"
+palegis_name = "WARD"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "folmer"
+palegis_name = "FOLMER"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "bartolotta"
+palegis_name = "BARTOLOTTA"
+role = "co"
+seq = 7
+
+[[sponsors]]
+member_id = "mcilhinney"
+palegis_name = "McILHINNEY"
+role = "co"
+seq = 8
+
+[[sponsors]]
+member_id = "browne"
+palegis_name = "BROWNE"
+role = "co"
+seq = 9

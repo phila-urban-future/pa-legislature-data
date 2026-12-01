@@ -1,0 +1,35 @@
+bill_id = "hb518"
+chamber = "house"
+outcome = "died"
+palegis_id = "20210HB0518"
+prime_sponsor = "deluca"
+session_year = "2021"
+status = "Referred to JUDICIARY, Feb. 11, 2021 [House]"
+title = "An Act amending Titles 42 (Judiciary and Judicial Procedure) and 61 (Prisons and Parole) of the Pennsylvania Consolidated Statutes, in sentencing, further providing for sentences for second and subsequent offenses; and, in Pennsylvania Board of Probation and Parole, further providing for parole power."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2021/hb518"
+
+[[actions]]
+action = "Referred to"
+body = "JUDICIARY"
+chamber = "house"
+date = "2021-02-11"
+full_action = "Referred to JUDICIARY, Feb. 11, 2021 [House]"
+pn = "0482"
+seq = 1
+
+[[printers_numbers]]
+pn = "0482"
+seq = 1
+
+[[sponsors]]
+member_id = "deluca"
+palegis_name = "DeLUCA"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "gillen"
+palegis_name = "GILLEN"
+role = "co"
+seq = 1

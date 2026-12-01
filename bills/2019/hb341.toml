@@ -1,0 +1,59 @@
+bill_id = "hb341"
+chamber = "house"
+outcome = "died"
+palegis_id = "20190HB0341"
+prime_sponsor = "cruz"
+session_year = "2019"
+status = "Referred to HEALTH, Feb. 1, 2019 [House]"
+title = "An Act amending the act of March 10, 1949 (P.L.30, No.14), known as the Public School Code of 1949, in pupils and attendance, further providing for immunization required and penalty."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2019/hb341"
+
+[[actions]]
+action = "Referred to"
+body = "HEALTH"
+chamber = "house"
+date = "2019-02-01"
+full_action = "Referred to HEALTH, Feb. 1, 2019 [House]"
+pn = "0318"
+seq = 1
+
+[[printers_numbers]]
+pn = "0318"
+seq = 1
+
+[[sponsors]]
+member_id = "cruz"
+palegis_name = "CRUZ"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "youngblood"
+palegis_name = "YOUNGBLOOD"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "kinsey"
+palegis_name = "KINSEY"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "murt"
+palegis_name = "MURT"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "isaacson"
+palegis_name = "ISAACSON"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "hill_evans"
+palegis_name = "HILL-EVANS"
+role = "co"
+seq = 5

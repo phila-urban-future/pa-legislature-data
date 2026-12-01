@@ -1,0 +1,53 @@
+bill_id = "hb2409"
+chamber = "house"
+outcome = "died"
+palegis_id = "20230HB2409"
+prime_sponsor = "ortitay"
+session_year = "2023"
+status = "Referred to JUDICIARY, June 11, 2024 [House]"
+title = "An Act amending Title 42 (Judiciary and Judicial Procedure) of the Pennsylvania Consolidated Statutes, in sentencing, further providing for period of registration and for registration; and establishing the Registration of Sexual Offenders Restricted Account."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2023/hb2409"
+
+[[actions]]
+action = "Referred to"
+body = "JUDICIARY"
+chamber = "house"
+date = "2024-06-11"
+full_action = "Referred to JUDICIARY, June 11, 2024 [House]"
+pn = "3299"
+seq = 1
+
+[[printers_numbers]]
+pn = "3299"
+seq = 1
+
+[[sponsors]]
+member_id = "ortitay"
+palegis_name = "ORTITAY"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "mackenzie"
+palegis_name = "M. MACKENZIE"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "bernstine"
+palegis_name = "BERNSTINE"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "gillen"
+palegis_name = "GILLEN"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "marcell"
+palegis_name = "MARCELL"
+role = "co"
+seq = 4

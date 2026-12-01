@@ -1,0 +1,53 @@
+bill_id = "hb1819"
+chamber = "house"
+outcome = "died"
+palegis_id = "20170HB1819"
+prime_sponsor = "heffley"
+session_year = "2017"
+status = "Referred to ENVIRONMENTAL RESOURCES AND ENERGY, Oct. 11, 2017 [House]"
+title = "An Act amending the act of July 9, 2008 (1st Sp.Sess., P.L.1873, No.1), known as the Alternative Energy Investment Act, in Alternative Energy Development Program, further providing for consumer and small business solar energy projects."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2017/hb1819"
+
+[[actions]]
+action = "Referred to"
+body = "ENVIRONMENTAL RESOURCES AND ENERGY"
+chamber = "house"
+date = "2017-10-11"
+full_action = "Referred to ENVIRONMENTAL RESOURCES AND ENERGY, Oct. 11, 2017 [House]"
+pn = "2558"
+seq = 1
+
+[[printers_numbers]]
+pn = "2558"
+seq = 1
+
+[[sponsors]]
+member_id = "heffley"
+palegis_name = "HEFFLEY"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "metzgar"
+palegis_name = "METZGAR"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "wheeland"
+palegis_name = "WHEELAND"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "lawrence"
+palegis_name = "LAWRENCE"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "gabler"
+palegis_name = "GABLER"
+role = "co"
+seq = 4

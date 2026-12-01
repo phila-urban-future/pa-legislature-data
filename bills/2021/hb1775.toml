@@ -1,0 +1,41 @@
+bill_id = "hb1775"
+chamber = "house"
+outcome = "died"
+palegis_id = "20210HB1775"
+prime_sponsor = "rigby"
+session_year = "2021"
+status = "Referred to URBAN AFFAIRS, Aug. 11, 2021 [House]"
+title = "An Act amending the act of December 20, 2000 (P.L.724, No.99), known as the Municipal Code and Ordinance Compliance Act, further providing for definitions and for compliance requirement."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2021/hb1775"
+
+[[actions]]
+action = "Referred to"
+body = "URBAN AFFAIRS"
+chamber = "house"
+date = "2021-08-11"
+full_action = "Referred to URBAN AFFAIRS, Aug. 11, 2021 [House]"
+pn = "2012"
+seq = 1
+
+[[printers_numbers]]
+pn = "2012"
+seq = 1
+
+[[sponsors]]
+member_id = "rigby"
+palegis_name = "RIGBY"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "schmitt"
+palegis_name = "SCHMITT"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "brown_h189"
+palegis_name = "R. BROWN"
+role = "co"
+seq = 2

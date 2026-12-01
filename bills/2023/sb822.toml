@@ -1,0 +1,53 @@
+bill_id = "sb822"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20230SB0822"
+prime_sponsor = "ward_judy"
+session_year = "2023"
+status = "Referred to CONSUMER PROTECTION AND PROFESSIONAL LICENSURE, June 23, 2023 [Senate]"
+title = "An Act amending the act of May 22, 1951 (P.L.317, No.69), known as The Professional Nursing Law, establishing the Nurses Health Program."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2023/sb822"
+
+[[actions]]
+action = "Referred to"
+body = "CONSUMER PROTECTION AND PROFESSIONAL LICENSURE"
+chamber = "senate"
+date = "2023-06-23"
+full_action = "Referred to CONSUMER PROTECTION AND PROFESSIONAL LICENSURE, June 23, 2023 [Senate]"
+pn = "0955"
+seq = 1
+
+[[printers_numbers]]
+pn = "0955"
+seq = 1
+
+[[sponsors]]
+member_id = "ward_judy"
+palegis_name = "J. WARD"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "collett"
+palegis_name = "COLLETT"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "vogel"
+palegis_name = "VOGEL"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "culver"
+palegis_name = "CULVER"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "schwank"
+palegis_name = "SCHWANK"
+role = "co"
+seq = 4

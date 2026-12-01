@@ -1,0 +1,53 @@
+bill_id = "sb155"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20170SB0155"
+prime_sponsor = "folmer"
+session_year = "2017"
+status = "Referred to LABOR AND INDUSTRY, Jan. 20, 2017 [Senate]"
+title = "An Act establishing the State Apprenticeship and Training Commission; transferring functions of the State Apprenticeship and Training Council; providing for an Executive Director of Apprenticeship and Training and for subjects of transfer; and making repeals."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2017/sb155"
+
+[[actions]]
+action = "Referred to"
+body = "LABOR AND INDUSTRY"
+chamber = "senate"
+date = "2017-01-20"
+full_action = "Referred to LABOR AND INDUSTRY, Jan. 20, 2017 [Senate]"
+pn = "0129"
+seq = 1
+
+[[printers_numbers]]
+pn = "0129"
+seq = 1
+
+[[sponsors]]
+member_id = "folmer"
+palegis_name = "FOLMER"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "vulakovich"
+palegis_name = "VULAKOVICH"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "white_s41"
+palegis_name = "WHITE"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "aument"
+palegis_name = "AUMENT"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "boscola"
+palegis_name = "BOSCOLA"
+role = "co"
+seq = 4

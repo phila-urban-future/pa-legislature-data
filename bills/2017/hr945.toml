@@ -1,0 +1,77 @@
+bill_id = "hr945"
+chamber = "house"
+outcome = "died"
+palegis_id = "20170HR0945"
+prime_sponsor = "wheatley"
+session_year = "2017"
+status = "Referred to FINANCE, May 24, 2018 [House]"
+title = "A Resolution directing the Legislative Budget and Finance Committee to conduct a study of the requirements and implications of performing social impact assessments for each piece of legislation that pertains to health care for adults and children, felony crimes, public school finance and the change in structure or mission of institutions of higher education or the creation of institutions of higher education."
+type = "House Resolution"
+url = "https://www.palegis.us/legislation/bills/2017/hr945"
+
+[[actions]]
+action = "Referred to"
+body = "FINANCE"
+chamber = "house"
+date = "2018-05-24"
+full_action = "Referred to FINANCE, May 24, 2018 [House]"
+pn = "3572"
+seq = 1
+
+[[printers_numbers]]
+pn = "3572"
+seq = 1
+
+[[sponsors]]
+member_id = "wheatley"
+palegis_name = "WHEATLEY"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "kinsey"
+palegis_name = "KINSEY"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "brown_h190"
+palegis_name = "V. BROWN"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "hennessey"
+palegis_name = "HENNESSEY"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "rabb"
+palegis_name = "RABB"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "schlossberg"
+palegis_name = "SCHLOSSBERG"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "kirkland"
+palegis_name = "KIRKLAND"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "readshaw"
+palegis_name = "READSHAW"
+role = "co"
+seq = 7
+
+[[sponsors]]
+member_id = "mcclinton"
+palegis_name = "McCLINTON"
+role = "co"
+seq = 8

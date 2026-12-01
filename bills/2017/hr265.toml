@@ -1,0 +1,29 @@
+bill_id = "hr265"
+chamber = "house"
+outcome = "died"
+palegis_id = "20170HR0265"
+prime_sponsor = "wheatley"
+session_year = "2017"
+status = "Referred to STATE GOVERNMENT, April 19, 2017 [House]"
+title = "A Resolution directing the Legislative Budget and Finance Committee to conduct a study of the requirements and implications of performing social impact assessments for each piece of legislation that pertains to health care for adults and children, felony crimes, public school finance and the change in structure or mission of institutions of higher education or the creation of institutions of higher education."
+type = "House Resolution"
+url = "https://www.palegis.us/legislation/bills/2017/hr265"
+
+[[actions]]
+action = "Referred to"
+body = "STATE GOVERNMENT"
+chamber = "house"
+date = "2017-04-19"
+full_action = "Referred to STATE GOVERNMENT, April 19, 2017 [House]"
+pn = "1480"
+seq = 1
+
+[[printers_numbers]]
+pn = "1480"
+seq = 1
+
+[[sponsors]]
+member_id = "wheatley"
+palegis_name = "WHEATLEY"
+role = "prime"
+seq = 0

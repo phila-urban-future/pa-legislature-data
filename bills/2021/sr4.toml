@@ -1,0 +1,37 @@
+bill_id = "sr4"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20210SR0004"
+prime_sponsor = "muth"
+session_year = "2021"
+status = "(Remarks see Senate Journal Page 43-44), Jan. 5, 2021 [Senate]"
+title = "A Resolution adopting the Rules of the Senate for the 205th and 206th Regular Session."
+type = "Senate Resolution"
+url = "https://www.palegis.us/legislation/bills/2021/sr4"
+
+[[actions]]
+action = "Referred to"
+body = "RULES AND EXECUTIVE NOMINATIONS"
+chamber = "senate"
+date = "2021-01-05"
+full_action = "Referred to RULES AND EXECUTIVE NOMINATIONS, Jan. 5, 2021 [Senate]"
+pn = "0004"
+seq = 1
+
+[[actions]]
+action = "(Remarks see Senate Journal Page"
+chamber = "senate"
+date = "2021-01-05"
+full_action = "(Remarks see Senate Journal Page 43-44), Jan. 5, 2021 [Senate]"
+pn = "0004"
+seq = 2
+
+[[printers_numbers]]
+pn = "0004"
+seq = 1
+
+[[sponsors]]
+member_id = "muth"
+palegis_name = "MUTH"
+role = "prime"
+seq = 0

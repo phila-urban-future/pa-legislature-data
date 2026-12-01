@@ -1,0 +1,47 @@
+bill_id = "hb2886"
+chamber = "house"
+outcome = "died"
+palegis_id = "20190HB2886"
+prime_sponsor = "moul"
+session_year = "2019"
+status = "Referred to LOCAL GOVERNMENT, Sept. 23, 2020 [House]"
+title = "An Act amending the act of October 24, 2018 (P.L.751, No.124), known as the Intergovernmental Cooperation Authorities Act for Cities of the Third Class, in miscellaneous provisions, further providing for taxes and providing for expiration."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2019/hb2886"
+
+[[actions]]
+action = "Referred to"
+body = "LOCAL GOVERNMENT"
+chamber = "house"
+date = "2020-09-23"
+full_action = "Referred to LOCAL GOVERNMENT, Sept. 23, 2020 [House]"
+pn = "4415"
+seq = 1
+
+[[printers_numbers]]
+pn = "4415"
+seq = 1
+
+[[sponsors]]
+member_id = "moul"
+palegis_name = "MOUL"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "ryan"
+palegis_name = "RYAN"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "brooks_h54"
+palegis_name = "BROOKS"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "millard"
+palegis_name = "MILLARD"
+role = "co"
+seq = 3

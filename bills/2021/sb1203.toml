@@ -1,0 +1,200 @@
+bill_id = "sb1203"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20210SB1203"
+prime_sponsor = "argall"
+session_year = "2021"
+status = "Referred to STATE GOVERNMENT, Sept. 26, 2022 [House]"
+title = "An Act preventing the Commonwealth from dealing with persons associated with the Government of Russia or the Government of Belarus; and imposing duties on the Treasury Department and the Attorney General."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2021/sb1203"
+
+[[actions]]
+action = "Referred to"
+body = "STATE GOVERNMENT"
+chamber = "senate"
+date = "2022-04-22"
+full_action = "Referred to STATE GOVERNMENT, April 22, 2022 [Senate]"
+pn = "1611"
+seq = 1
+
+[[actions]]
+action = "Reported as amended"
+body = "STATE GOVERNMENT"
+chamber = "senate"
+date = "2022-06-14"
+full_action = "Reported as amended, June 14, 2022 [Senate]"
+pn = "1759"
+seq = 2
+
+[[actions]]
+action = "First consideration"
+chamber = "senate"
+date = "2022-06-14"
+full_action = "First consideration, June 14, 2022 [Senate]"
+pn = "1759"
+seq = 3
+
+[[actions]]
+action = "Second consideration, with amendments"
+chamber = "senate"
+date = "2022-06-22"
+full_action = "Second consideration, with amendments, June 22, 2022 [Senate]"
+pn = "1810"
+seq = 4
+
+[[actions]]
+action = "Re-referred to"
+body = "APPROPRIATIONS"
+chamber = "senate"
+date = "2022-06-22"
+full_action = "Re-referred to APPROPRIATIONS, June 22, 2022 [Senate]"
+pn = "1810"
+seq = 5
+
+[[actions]]
+action = "(Remarks see Senate Journal Page"
+chamber = "senate"
+date = "2022-06-22"
+full_action = "(Remarks see Senate Journal Page 653), June 22, 2022 [Senate]"
+pn = "1810"
+seq = 6
+
+[[actions]]
+action = "Re-reported as committed"
+body = "APPROPRIATIONS"
+chamber = "senate"
+date = "2022-06-29"
+full_action = "Re-reported as committed, June 29, 2022 [Senate]"
+pn = "1810"
+seq = 7
+
+[[actions]]
+action = "Amended on third consideration"
+chamber = "senate"
+date = "2022-09-20"
+full_action = "Amended on third consideration, Sept. 20, 2022 (49-1) [Senate]"
+pn = "1931"
+seq = 8
+tally = "49-1"
+
+[[actions]]
+action = "Third consideration and final passage"
+chamber = "senate"
+date = "2022-09-21"
+full_action = "Third consideration and final passage, Sept. 21, 2022 (47-2) [Senate]"
+pn = "1931"
+seq = 9
+tally = "47-2"
+
+[[actions]]
+action = "(Remarks see Senate Journal Page"
+chamber = "senate"
+date = "2022-09-21"
+full_action = "(Remarks see Senate Journal Page 920), Sept. 21, 2022 [Senate]"
+pn = "1931"
+seq = 10
+
+[[actions]]
+action = "In the House"
+chamber = "house"
+full_action = "In the House [House]"
+pn = "1931"
+seq = 11
+
+[[actions]]
+action = "Referred to"
+body = "STATE GOVERNMENT"
+chamber = "house"
+date = "2022-09-26"
+full_action = "Referred to STATE GOVERNMENT, Sept. 26, 2022 [House]"
+pn = "1931"
+seq = 12
+
+[[printers_numbers]]
+pn = "1931"
+seq = 1
+
+[[printers_numbers]]
+pn = "1810"
+seq = 2
+
+[[printers_numbers]]
+pn = "1759"
+seq = 3
+
+[[printers_numbers]]
+pn = "1611"
+seq = 4
+
+[[sponsors]]
+member_id = "argall"
+palegis_name = "ARGALL"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "schwank"
+palegis_name = "SCHWANK"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "gebhard"
+palegis_name = "GEBHARD"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "mensch"
+palegis_name = "MENSCH"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "bartolotta"
+palegis_name = "BARTOLOTTA"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "kane"
+palegis_name = "KANE"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "yudichak"
+palegis_name = "YUDICHAK"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "costa"
+palegis_name = "COSTA"
+role = "co"
+seq = 7
+
+[[sponsors]]
+member_id = "street"
+palegis_name = "STREET"
+role = "co"
+seq = 8
+
+[[sponsors]]
+member_id = "robinson"
+palegis_name = "ROBINSON"
+role = "co"
+seq = 9
+
+[[sponsors]]
+member_id = "pittman"
+palegis_name = "PITTMAN"
+role = "co"
+seq = 10
+
+[[sponsors]]
+member_id = "stefano"
+palegis_name = "STEFANO"
+role = "co"
+seq = 11

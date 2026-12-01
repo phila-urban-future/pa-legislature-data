@@ -1,0 +1,80 @@
+---
+import Layout from "../../layouts/Layout.astro";
+import { getStore, sessionLabel } from "../../lib/data";
+const base = import.meta.env.BASE_URL.replace(/\/$/, "");
+const { bills, sessions } = getStore();
+---
+<Layout title="Bills">
+  <h1>Bills and resolutions</h1>
+  <p class="muted">{bills.length.toLocaleString()} in the record. Filter, then open any bill for its sponsors, roll calls and full history.</p>
+  <form class="filters" id="filters" onsubmit="return false">
+    <input type="search" name="q" placeholder="Search number, title or sponsor" aria-label="Search" />
+    <select name="session" aria-label="Session">
+      <option value="">All sessions</option>
+      {sessions.map((s) => <option value={s}>{sessionLabel(s)}</option>)}
+    </select>
+    <select name="chamber" aria-label="Chamber"><option value="">Both chambers</option><option value="house">House</option><option value="senate">Senate</option></select>
+    <select name="kind" aria-label="Type"><option value="">Bills and resolutions</option><option value="Bill">Bills</option><option value="Resolution">Resolutions</option></select>
+    <select name="step" aria-label="Stage">
+      <option value="">Any stage</option>
+      <option value="1">Reached committee or further</option>
+      <option value="2">Out of committee</option>
+      <option value="3">Passed a chamber</option>
+      <option value="5">Became law / adopted</option>
+    </select>
+    <label class="small"><input type="checkbox" name="rc" /> Has roll calls</label>
+  </form>
+  <p class="small muted" id="count">Loading…</p>
+  <div class="table-scroll">
+    <table class="list" id="bills">
+      <thead><tr><th>Bill</th><th>Title</th><th>Prime sponsor</th><th>Stage</th><th>Last action</th></tr></thead>
+      <tbody></tbody>
+    </table>
+  </div>
+  <button id="more" type="button" hidden>Show more</button>
+  <script is:inline define:vars={{ base }}>
+    const PAGE = 100;
+    let shown = PAGE, rows = [], F = [];
+    const form = document.getElementById("filters");
+    const tbody = document.querySelector("#bills tbody");
+    const more = document.getElementById("more");
+    const esc = (s) => String(s).replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+    const fmt = (d) => d ? new Date(d + "T12:00:00Z").toLocaleDateString("en-US", { month: "short", day: "numeric", year: "numeric" }) : "";
+    const params = new URLSearchParams(location.search);
+    for (const [k, v] of params) { const el = form.elements[k]; if (el) el.type === "checkbox" ? (el.checked = v === "1") : (el.value = v); }
+    function render() {
+      const fd = new FormData(form);
+      const q = (fd.get("q") || "").toLowerCase().replace(/\s+/g, "");
+      const qWords = (fd.get("q") || "").toLowerCase().split(/\s+/).filter(Boolean);
+      const r = rows.filter((x) =>
+        (!fd.get("session") || x.session === fd.get("session")) &&
+        (!fd.get("chamber") || x.chamber === fd.get("chamber")) &&
+        (!fd.get("kind") || x.type.endsWith(fd.get("kind"))) &&
+        (!fd.get("step") || x.step >= Number(fd.get("step"))) &&
+        (!fd.get("rc") || x.rollCalls > 0) &&
+        (!q || x.id.includes(q) || qWords.every((w) => (x.title + " " + x.prime).toLowerCase().includes(w))));
+      r.sort((a, b) => b.lastDate.localeCompare(a.lastDate));
+      document.getElementById("count").textContent = `${r.length.toLocaleString()} match${r.length === 1 ? "" : "es"}, most recent action first`;
+      tbody.innerHTML = r.slice(0, shown).map((x) => `<tr>
+        <td style="white-space:nowrap"><a href="${base}/bills/${x.session}/${x.id}/"><b>${esc(x.label)}</b></a><br><span class="muted small">${x.session}–${String(+x.session + 1).slice(2)}</span></td>
+        <td class="small"><div class="clamp">${esc(x.title)}</div></td><td>${esc(x.prime)}${x.sponsors > 1 ? `<br><span class="muted small">+${x.sponsors - 1}</span>` : ""}</td>
+        <td><span class="chip tone-${x.tone}">${esc(x.stage)}</span>${x.rollCalls ? `<br><span class="muted small">${x.rollCalls} roll call${x.rollCalls > 1 ? "s" : ""}</span>` : ""}</td>
+        <td style="white-space:nowrap">${fmt(x.lastDate)}</td></tr>`).join("");
+      more.hidden = r.length <= shown;
+      const p = new URLSearchParams();
+      for (const [k, v] of fd) if (v) p.set(k, k === "rc" ? "1" : v);
+      history.replaceState(null, "", p.toString() ? `?${p}` : location.pathname);
+    }
+    fetch(`${base}/bills/index.json`).then((r) => r.json()).then((d) => {
+      F = d.fields; rows = d.rows.map((r) => Object.fromEntries(F.map((f, i) => [f, r[i]]))); render();
+    });
+    form.addEventListener("input", () => { shown = PAGE; render(); });
+    more.addEventListener("click", () => { shown += PAGE; render(); });
+  </script>
+</Layout>
+<style>
+  .filters { display: flex; flex-wrap: wrap; gap: 8px; margin: 16px 0 8px; align-items: center; }
+  .filters input[type="search"] { flex: 1 1 260px; padding: 6px 10px; font: inherit; border: 1px solid var(--line); border-radius: 6px; }
+  .filters select { padding: 6px; font: inherit; border: 1px solid var(--line); border-radius: 6px; background: #fff; }
+  #more { margin-top: 12px; padding: 6px 14px; font: inherit; }
+</style>

@@ -1,0 +1,45 @@
+bill_id = "hr141"
+chamber = "house"
+outcome = "passed"
+palegis_id = "20210HR0141"
+prime_sponsor = "benninghoff"
+session_year = "2021"
+status = "(Remarks see House Journal Page 1209-1211), Sept. 20, 2021 [House]"
+title = "A Resolution amending the temporary Rules of the House of Representatives, further providing for applicability, for voting by designation on the floor of the house, for voting by designation in committee, for consideration of bills, third consideration and final passage of bills and conference committee reports, for remote participation and for expiration."
+type = "House Resolution"
+url = "https://www.palegis.us/legislation/bills/2021/hr141"
+
+[[actions]]
+action = "Undefined Action"
+chamber = "house"
+date = "2021-09-20"
+full_action = "Originated in Rules Committee, Sept. 20, 2021 [House]"
+pn = "2133"
+seq = 1
+
+[[actions]]
+action = "Adopted"
+chamber = "house"
+date = "2021-09-20"
+full_action = "Adopted, Sept. 20, 2021 (141-40) [House]"
+pn = "2133"
+seq = 2
+tally = "141-40"
+
+[[actions]]
+action = "(Remarks see House Journal Page"
+chamber = "house"
+date = "2021-09-20"
+full_action = "(Remarks see House Journal Page 1209-1211), Sept. 20, 2021 [House]"
+pn = "2133"
+seq = 3
+
+[[printers_numbers]]
+pn = "2133"
+seq = 1
+
+[[sponsors]]
+member_id = "benninghoff"
+palegis_name = "BENNINGHOFF"
+role = "prime"
+seq = 0

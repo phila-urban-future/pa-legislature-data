@@ -1,0 +1,91 @@
+bill_id = "sb593"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20190SB0593"
+prime_sponsor = "laughlin"
+session_year = "2019"
+status = "Referred to TRANSPORTATION, June 14, 2019 [House]"
+title = "An Act designating a bridge, identified as Bridge Key 15986, on that portion of Interstate 79 northbound over West 16th Street in the City of Erie, Erie County, as the Thomas J. Kennedy, Jr., Memorial Bridge; and designating a bridge on that portion of State Route 4011 over Pine Creek, Hegins Township, Schuylkill County, as the A. Donald Buffington Memorial Bridge."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2019/sb593"
+
+[[actions]]
+action = "Referred to"
+body = "TRANSPORTATION"
+chamber = "senate"
+date = "2019-04-26"
+full_action = "Referred to TRANSPORTATION, April 26, 2019 [Senate]"
+pn = "0652"
+seq = 1
+
+[[actions]]
+action = "Reported as amended"
+body = "TRANSPORTATION"
+chamber = "senate"
+date = "2019-04-30"
+full_action = "Reported as amended, April 30, 2019 [Senate]"
+pn = "0678"
+seq = 2
+
+[[actions]]
+action = "First consideration"
+chamber = "senate"
+date = "2019-04-30"
+full_action = "First consideration, April 30, 2019 [Senate]"
+pn = "0678"
+seq = 3
+
+[[actions]]
+action = "Second consideration"
+chamber = "senate"
+date = "2019-05-07"
+full_action = "Second consideration, May 7, 2019 [Senate]"
+pn = "0678"
+seq = 4
+
+[[actions]]
+action = "Third consideration and final passage"
+chamber = "senate"
+date = "2019-06-12"
+full_action = "Third consideration and final passage, June 12, 2019 (50-0) [Senate]"
+pn = "0678"
+seq = 5
+tally = "50-0"
+
+[[actions]]
+action = "(Remarks see Senate Journal Page"
+chamber = "senate"
+date = "2019-06-12"
+full_action = "(Remarks see Senate Journal Page 596), June 12, 2019 [Senate]"
+pn = "0678"
+seq = 6
+
+[[actions]]
+action = "In the House"
+chamber = "house"
+full_action = "In the House [House]"
+pn = "0678"
+seq = 7
+
+[[actions]]
+action = "Referred to"
+body = "TRANSPORTATION"
+chamber = "house"
+date = "2019-06-14"
+full_action = "Referred to TRANSPORTATION, June 14, 2019 [House]"
+pn = "0678"
+seq = 8
+
+[[printers_numbers]]
+pn = "0678"
+seq = 1
+
+[[printers_numbers]]
+pn = "0652"
+seq = 2
+
+[[sponsors]]
+member_id = "laughlin"
+palegis_name = "LAUGHLIN"
+role = "prime"
+seq = 0

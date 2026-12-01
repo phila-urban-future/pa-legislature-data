@@ -1,0 +1,53 @@
+bill_id = "hb225"
+chamber = "house"
+outcome = "died"
+palegis_id = "20170HB0225"
+prime_sponsor = "sonney"
+session_year = "2017"
+status = "Referred to FINANCE, Jan. 31, 2017 [House]"
+title = "An Act amending the act of August 9, 1955 (P.L.323, No.130), known as The County Code, in fiscal affairs, further providing for tax levies."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2017/hb225"
+
+[[actions]]
+action = "Referred to"
+body = "FINANCE"
+chamber = "house"
+date = "2017-01-31"
+full_action = "Referred to FINANCE, Jan. 31, 2017 [House]"
+pn = "0194"
+seq = 1
+
+[[printers_numbers]]
+pn = "0194"
+seq = 1
+
+[[sponsors]]
+member_id = "sonney"
+palegis_name = "SONNEY"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "deluca"
+palegis_name = "DeLUCA"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "farry_h142"
+palegis_name = "FARRY"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "murt"
+palegis_name = "MURT"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "zimmerman"
+palegis_name = "ZIMMERMAN"
+role = "co"
+seq = 4

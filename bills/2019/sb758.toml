@@ -1,0 +1,71 @@
+bill_id = "sb758"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20190SB0758"
+prime_sponsor = "haywood"
+session_year = "2019"
+status = "Referred to FINANCE, June 12, 2019 [Senate]"
+title = "An Act amending the act of March 4, 1971 (P.L.6, No.2), known as the Tax Reform Code of 1971, in personal income tax, further providing for imposition of tax and for amount of withholding tax."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2019/sb758"
+
+[[actions]]
+action = "Referred to"
+body = "FINANCE"
+chamber = "senate"
+date = "2019-06-12"
+full_action = "Referred to FINANCE, June 12, 2019 [Senate]"
+pn = "0957"
+seq = 1
+
+[[printers_numbers]]
+pn = "0957"
+seq = 1
+
+[[sponsors]]
+member_id = "haywood"
+palegis_name = "HAYWOOD"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "hughes"
+palegis_name = "HUGHES"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "muth"
+palegis_name = "MUTH"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "street"
+palegis_name = "STREET"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "costa"
+palegis_name = "COSTA"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "tartaglione"
+palegis_name = "TARTAGLIONE"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "leach"
+palegis_name = "LEACH"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "kearney"
+palegis_name = "KEARNEY"
+role = "co"
+seq = 7

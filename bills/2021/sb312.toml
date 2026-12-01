@@ -1,0 +1,100 @@
+bill_id = "sb312"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20210SB0312"
+prime_sponsor = "brooks"
+session_year = "2021"
+status = "Laid on the table (Pursuant to Senate Rule 9), Sept. 21, 2021 [Senate]"
+title = "An Act amending the act of February 14, 2008 (P.L.6, No.3), known as the Right-to-Know Law, in preliminary provisions, further providing for definitions; in procedure, further providing for written requests; and, in judicial review, further providing for fee limitations."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2021/sb312"
+
+[[actions]]
+action = "Referred to"
+body = "STATE GOVERNMENT"
+chamber = "senate"
+date = "2021-03-10"
+full_action = "Referred to STATE GOVERNMENT, March 10, 2021 [Senate]"
+pn = "0322"
+seq = 1
+
+[[actions]]
+action = "Reported as committed"
+body = "STATE GOVERNMENT"
+chamber = "senate"
+date = "2021-04-27"
+full_action = "Reported as committed, April 27, 2021 [Senate]"
+pn = "0322"
+seq = 2
+
+[[actions]]
+action = "First consideration"
+chamber = "senate"
+date = "2021-04-27"
+full_action = "First consideration, April 27, 2021 [Senate]"
+pn = "0322"
+seq = 3
+
+[[actions]]
+action = "Laid on the table"
+chamber = "senate"
+date = "2021-06-09"
+full_action = "Laid on the table, June 9, 2021 [Senate]"
+pn = "0322"
+seq = 4
+
+[[actions]]
+action = "Removed from table"
+chamber = "senate"
+date = "2021-06-09"
+full_action = "Removed from table, June 9, 2021 [Senate]"
+pn = "0322"
+seq = 5
+
+[[actions]]
+action = "Laid on the table (Pursuant to Senate Rule 9)"
+chamber = "senate"
+date = "2021-09-21"
+full_action = "Laid on the table (Pursuant to Senate Rule 9), Sept. 21, 2021 [Senate]"
+pn = "0322"
+seq = 6
+
+[[printers_numbers]]
+pn = "0322"
+seq = 1
+
+[[sponsors]]
+member_id = "brooks"
+palegis_name = "BROOKS"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "mensch"
+palegis_name = "MENSCH"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "vogel"
+palegis_name = "VOGEL"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "mastriano"
+palegis_name = "MASTRIANO"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "stefano"
+palegis_name = "STEFANO"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "bartolotta"
+palegis_name = "BARTOLOTTA"
+role = "co"
+seq = 5

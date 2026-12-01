@@ -1,0 +1,59 @@
+bill_id = "sb843"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20170SB0843"
+prime_sponsor = "scavello"
+session_year = "2017"
+status = "Referred to LOCAL GOVERNMENT, Aug. 11, 2017 [Senate]"
+title = "An Act amending the act of July 31, 1968 (P.L.805, No.247), known as the Pennsylvania Municipalities Planning Code, in comprehensive plan, further providing for preparation of comprehensive plan."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2017/sb843"
+
+[[actions]]
+action = "Referred to"
+body = "LOCAL GOVERNMENT"
+chamber = "senate"
+date = "2017-08-11"
+full_action = "Referred to LOCAL GOVERNMENT, Aug. 11, 2017 [Senate]"
+pn = "1104"
+seq = 1
+
+[[printers_numbers]]
+pn = "1104"
+seq = 1
+
+[[sponsors]]
+member_id = "scavello"
+palegis_name = "SCAVELLO"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "scarnati"
+palegis_name = "SCARNATI"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "baker"
+palegis_name = "BAKER"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "reschenthaler"
+palegis_name = "RESCHENTHALER"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "mensch"
+palegis_name = "MENSCH"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "schwank"
+palegis_name = "SCHWANK"
+role = "co"
+seq = 5

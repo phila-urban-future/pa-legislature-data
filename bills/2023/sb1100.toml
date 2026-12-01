@@ -1,0 +1,90 @@
+bill_id = "sb1100"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20230SB1100"
+prime_sponsor = "mastriano"
+session_year = "2023"
+status = "Second consideration, Oct. 21, 2024 [Senate]"
+title = "An Act amending the act of March 10, 1949 (P.L.30, No.14), known as the Public School Code of 1949, in terms and courses of study, repealing provisions relating to Holocaust, genocide and human rights violations instruction and providing for Holocaust, genocide and human rights violations instruction required."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2023/sb1100"
+
+[[actions]]
+action = "Referred to"
+body = "EDUCATION"
+chamber = "senate"
+date = "2024-05-17"
+full_action = "Referred to EDUCATION, May 17, 2024 [Senate]"
+pn = "1611"
+seq = 1
+
+[[actions]]
+action = "(Remarks see Senate Journal Page"
+chamber = "senate"
+date = "2024-10-07"
+full_action = "(Remarks see Senate Journal Page ....), Oct. 7, 2024 [Senate]"
+pn = "1611"
+seq = 2
+
+[[actions]]
+action = "Reported as amended"
+body = "EDUCATION"
+chamber = "senate"
+date = "2024-10-09"
+full_action = "Reported as amended, Oct. 9, 2024 [Senate]"
+pn = "1953"
+seq = 3
+
+[[actions]]
+action = "First consideration"
+chamber = "senate"
+date = "2024-10-09"
+full_action = "First consideration, Oct. 9, 2024 [Senate]"
+pn = "1953"
+seq = 4
+
+[[actions]]
+action = "Second consideration"
+chamber = "senate"
+date = "2024-10-21"
+full_action = "Second consideration, Oct. 21, 2024 [Senate]"
+pn = "1953"
+seq = 5
+
+[[printers_numbers]]
+pn = "1953"
+seq = 1
+
+[[printers_numbers]]
+pn = "1611"
+seq = 2
+
+[[sponsors]]
+member_id = "mastriano"
+palegis_name = "MASTRIANO"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "argall"
+palegis_name = "ARGALL"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "brown_rosemary"
+palegis_name = "BROWN"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "hutchinson"
+palegis_name = "HUTCHINSON"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "aument"
+palegis_name = "AUMENT"
+role = "co"
+seq = 4

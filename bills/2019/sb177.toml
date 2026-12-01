@@ -1,0 +1,35 @@
+bill_id = "sb177"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20190SB0177"
+prime_sponsor = "browne"
+session_year = "2019"
+status = "Referred to FINANCE, Feb. 1, 2019 [Senate]"
+title = "An Act amending Title 64 (Public Authorities and Quasi-Public Corporations) of the Pennsylvania Consolidated Statutes, establishing the Delinquent Debt Intercept Authority."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2019/sb177"
+
+[[actions]]
+action = "Referred to"
+body = "FINANCE"
+chamber = "senate"
+date = "2019-02-01"
+full_action = "Referred to FINANCE, Feb. 1, 2019 [Senate]"
+pn = "0134"
+seq = 1
+
+[[printers_numbers]]
+pn = "0134"
+seq = 1
+
+[[sponsors]]
+member_id = "browne"
+palegis_name = "BROWNE"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "brewster"
+palegis_name = "BREWSTER"
+role = "co"
+seq = 1

@@ -1,0 +1,80 @@
+bill_id = "hr526"
+chamber = "house"
+outcome = "died"
+palegis_id = "20230HR0526"
+prime_sponsor = "stender"
+session_year = "2023"
+status = "Reported as committed, Oct. 7, 2024 [House]"
+title = "A Resolution directing the Joint State Government Commission to conduct a comprehensive study and assessment on the need, readiness and current state of operations of the Commonwealth's urban search and rescue capabilities and identify vulnerabilities, gaps and areas of necessary and appropriate improvement."
+type = "House Resolution"
+url = "https://www.palegis.us/legislation/bills/2023/hr526"
+
+[[actions]]
+action = "Referred to"
+body = "VETERANS AFFAIRS AND EMERGENCY PREPAREDNESS"
+chamber = "house"
+date = "2024-09-19"
+full_action = "Referred to VETERANS AFFAIRS AND EMERGENCY PREPAREDNESS, Sept. 19, 2024 [House]"
+pn = "3629"
+seq = 1
+
+[[actions]]
+action = "Reported as committed"
+body = "VETERANS AFFAIRS AND EMERGENCY PREPAREDNESS"
+chamber = "house"
+date = "2024-10-07"
+full_action = "Reported as committed, Oct. 7, 2024 [House]"
+pn = "3629"
+seq = 2
+
+[[printers_numbers]]
+pn = "3629"
+seq = 1
+
+[[sponsors]]
+member_id = "stender"
+palegis_name = "STENDER"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "stehr"
+palegis_name = "STEHR"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "marcell"
+palegis_name = "MARCELL"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "causer"
+palegis_name = "CAUSER"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "hamm"
+palegis_name = "HAMM"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "solomon"
+palegis_name = "SOLOMON"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "gallagher"
+palegis_name = "GALLAGHER"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "schlossberg"
+palegis_name = "SCHLOSSBERG"
+role = "co"
+seq = 7

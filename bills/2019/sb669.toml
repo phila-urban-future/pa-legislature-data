@@ -1,0 +1,121 @@
+bill_id = "sb669"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20190SB0669"
+prime_sponsor = "disanto"
+session_year = "2019"
+status = "Referred to CHILDREN AND YOUTH, June 25, 2019 [House]"
+title = "An Act amending Title 67 (Public Welfare) of the Pennsylvania Consolidated Statutes, in preliminary provisions, further providing for definitions; in medical assistance hearings and appeals, further providing for definitions; in public welfare generally, providing for adoption opportunities and for family finding and kinship care; establishing the Kinship Care Program and the Subsidized Permanent Legal Custodianship Program; making related repeals; and making editorial changes."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2019/sb669"
+
+[[actions]]
+action = "Referred to"
+body = "AGING AND YOUTH"
+chamber = "senate"
+date = "2019-05-24"
+full_action = "Referred to AGING AND YOUTH, May 24, 2019 [Senate]"
+pn = "0813"
+seq = 1
+
+[[actions]]
+action = "Reported as committed"
+body = "AGING AND YOUTH"
+chamber = "senate"
+date = "2019-06-03"
+full_action = "Reported as committed, June 3, 2019 [Senate]"
+pn = "0813"
+seq = 2
+
+[[actions]]
+action = "First consideration"
+chamber = "senate"
+date = "2019-06-03"
+full_action = "First consideration, June 3, 2019 [Senate]"
+pn = "0813"
+seq = 3
+
+[[actions]]
+action = "Second consideration"
+chamber = "senate"
+date = "2019-06-04"
+full_action = "Second consideration, June 4, 2019 [Senate]"
+pn = "0813"
+seq = 4
+
+[[actions]]
+action = "Re-referred to"
+body = "APPROPRIATIONS"
+chamber = "senate"
+date = "2019-06-04"
+full_action = "Re-referred to APPROPRIATIONS, June 4, 2019 [Senate]"
+pn = "0813"
+seq = 5
+
+[[actions]]
+action = "Re-reported as committed"
+body = "APPROPRIATIONS"
+chamber = "senate"
+date = "2019-06-12"
+full_action = "Re-reported as committed, June 12, 2019 [Senate]"
+pn = "0813"
+seq = 6
+
+[[actions]]
+action = "Third consideration and final passage"
+chamber = "senate"
+date = "2019-06-24"
+full_action = "Third consideration and final passage, June 24, 2019 (49-0) [Senate]"
+pn = "0813"
+seq = 7
+tally = "49-0"
+
+[[actions]]
+action = "In the House"
+chamber = "house"
+full_action = "In the House [House]"
+pn = "0813"
+seq = 8
+
+[[actions]]
+action = "Referred to"
+body = "CHILDREN AND YOUTH"
+chamber = "house"
+date = "2019-06-25"
+full_action = "Referred to CHILDREN AND YOUTH, June 25, 2019 [House]"
+pn = "0813"
+seq = 9
+
+[[printers_numbers]]
+pn = "0813"
+seq = 1
+
+[[sponsors]]
+member_id = "disanto"
+palegis_name = "DiSANTO"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "phillips_hill"
+palegis_name = "PHILLIPS-HILL"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "schwank"
+palegis_name = "SCHWANK"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "mensch"
+palegis_name = "MENSCH"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "ward_kim"
+palegis_name = "K. WARD"
+role = "co"
+seq = 4

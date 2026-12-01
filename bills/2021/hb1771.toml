@@ -1,0 +1,53 @@
+bill_id = "hb1771"
+chamber = "house"
+outcome = "died"
+palegis_id = "20210HB1771"
+prime_sponsor = "rabb"
+session_year = "2021"
+status = "Referred to STATE GOVERNMENT, Aug. 9, 2021 [House]"
+title = "An Act amending the act of June 3, 1937 (P.L.1333, No.320), known as the Pennsylvania Election Code, in nomination of party candidates at primaries, providing for candidate background check."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2021/hb1771"
+
+[[actions]]
+action = "Referred to"
+body = "STATE GOVERNMENT"
+chamber = "house"
+date = "2021-08-09"
+full_action = "Referred to STATE GOVERNMENT, Aug. 9, 2021 [House]"
+pn = "2008"
+seq = 1
+
+[[printers_numbers]]
+pn = "2008"
+seq = 1
+
+[[sponsors]]
+member_id = "rabb"
+palegis_name = "RABB"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "solomon"
+palegis_name = "SOLOMON"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "galloway"
+palegis_name = "GALLOWAY"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "ciresi"
+palegis_name = "CIRESI"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "neilson"
+palegis_name = "NEILSON"
+role = "co"
+seq = 4

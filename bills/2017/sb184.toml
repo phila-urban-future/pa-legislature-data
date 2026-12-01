@@ -1,0 +1,41 @@
+bill_id = "sb184"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20170SB0184"
+prime_sponsor = "mcgarrigle"
+session_year = "2017"
+status = "Referred to JUDICIARY, Jan. 27, 2017 [Senate]"
+title = 'An Act amending the act of March 29, 1803 (P.L.542, No.156), entitled "An act to establish a Board of Wardens for the port of Philadelphia, and for the regulation of pilots and pilotages, and for other purposes therein mentioned," providing for licensed pilot and apprentice liability.'
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2017/sb184"
+
+[[actions]]
+action = "Referred to"
+body = "JUDICIARY"
+chamber = "senate"
+date = "2017-01-27"
+full_action = "Referred to JUDICIARY, Jan. 27, 2017 [Senate]"
+pn = "0241"
+seq = 1
+
+[[printers_numbers]]
+pn = "0241"
+seq = 1
+
+[[sponsors]]
+member_id = "mcgarrigle"
+palegis_name = "McGARRIGLE"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "killion_s9"
+palegis_name = "KILLION"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "mensch"
+palegis_name = "MENSCH"
+role = "co"
+seq = 2

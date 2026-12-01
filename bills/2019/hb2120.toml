@@ -1,0 +1,80 @@
+bill_id = "hb2120"
+chamber = "house"
+outcome = "died"
+palegis_id = "20190HB2120"
+prime_sponsor = "hennessey"
+session_year = "2019"
+status = "Laid on the table, March 25, 2020 [House]"
+title = "An Act amending the act of June 13, 1967 (P.L.31, No.21), known as the Human Services Code, in medical assistance, further providing for nonemergency medical transportation services."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2019/hb2120"
+
+[[actions]]
+action = "Referred to"
+body = "TRANSPORTATION"
+chamber = "house"
+date = "2019-12-12"
+full_action = "Referred to TRANSPORTATION, Dec. 12, 2019 [House]"
+pn = "3016"
+seq = 1
+
+[[actions]]
+action = "Reported as amended"
+body = "TRANSPORTATION"
+chamber = "house"
+date = "2019-12-16"
+full_action = "Reported as amended, Dec. 16, 2019 [House]"
+pn = "3039"
+seq = 2
+
+[[actions]]
+action = "First consideration"
+chamber = "house"
+date = "2019-12-16"
+full_action = "First consideration, Dec. 16, 2019 [House]"
+pn = "3039"
+seq = 3
+
+[[actions]]
+action = "Laid on the table"
+chamber = "house"
+date = "2019-12-16"
+full_action = "Laid on the table, Dec. 16, 2019 [House]"
+pn = "3039"
+seq = 4
+
+[[actions]]
+action = "Removed from table"
+chamber = "house"
+date = "2020-03-25"
+full_action = "Removed from table, March 25, 2020 [House]"
+pn = "3039"
+seq = 5
+
+[[actions]]
+action = "Laid on the table"
+chamber = "house"
+date = "2020-03-25"
+full_action = "Laid on the table, March 25, 2020 [House]"
+pn = "3039"
+seq = 6
+
+[[printers_numbers]]
+pn = "3039"
+seq = 1
+
+[[printers_numbers]]
+pn = "3016"
+seq = 2
+
+[[sponsors]]
+member_id = "hennessey"
+palegis_name = "HENNESSEY"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "gainey"
+palegis_name = "GAINEY"
+role = "co"
+seq = 1

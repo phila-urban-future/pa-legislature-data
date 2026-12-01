@@ -1,0 +1,38 @@
+bill_id = "hr239"
+chamber = "house"
+outcome = "died"
+palegis_id = "20210HR0239"
+prime_sponsor = "lawrence"
+session_year = "2021"
+status = "Reported as committed, Oct. 25, 2022 [House]"
+title = "A Resolution directing the Legislative Budget and Finance Committee to conduct a comprehensive study and report of Federal, State and city funds and grants allocated to the Office of the Philadelphia District Attorney for the servicing and compensation of crime victims."
+type = "House Resolution"
+url = "https://www.palegis.us/legislation/bills/2021/hr239"
+
+[[actions]]
+action = "Referred to"
+body = "JUDICIARY"
+chamber = "house"
+date = "2022-10-24"
+full_action = "Referred to JUDICIARY, Oct. 24, 2022 [House]"
+pn = "3590"
+seq = 1
+
+[[actions]]
+action = "Reported as committed"
+body = "JUDICIARY"
+chamber = "house"
+date = "2022-10-25"
+full_action = "Reported as committed, Oct. 25, 2022 [House]"
+pn = "3590"
+seq = 2
+
+[[printers_numbers]]
+pn = "3590"
+seq = 1
+
+[[sponsors]]
+member_id = "lawrence"
+palegis_name = "LAWRENCE"
+role = "prime"
+seq = 0

@@ -1,0 +1,47 @@
+bill_id = "sb272"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20230SB0272"
+prime_sponsor = "mastriano"
+session_year = "2023"
+status = "Referred to STATE GOVERNMENT, Jan. 31, 2023 [Senate]"
+title = "An Act amending the act of June 3, 1937 (P.L.1333, No.320), known as the Pennsylvania Election Code, in voting machines, further providing for requirements of voting machines."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2023/sb272"
+
+[[actions]]
+action = "Referred to"
+body = "STATE GOVERNMENT"
+chamber = "senate"
+date = "2023-01-31"
+full_action = "Referred to STATE GOVERNMENT, Jan. 31, 2023 [Senate]"
+pn = "0235"
+seq = 1
+
+[[printers_numbers]]
+pn = "0235"
+seq = 1
+
+[[sponsors]]
+member_id = "mastriano"
+palegis_name = "MASTRIANO"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "dush"
+palegis_name = "DUSH"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "hutchinson"
+palegis_name = "HUTCHINSON"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "stefano"
+palegis_name = "STEFANO"
+role = "co"
+seq = 3

@@ -1,0 +1,71 @@
+bill_id = "hb1576"
+chamber = "house"
+outcome = "died"
+palegis_id = "20230HB1576"
+prime_sponsor = "smith"
+session_year = "2023"
+status = "Referred to TRANSPORTATION, July 18, 2023 [House]"
+title = "An Act designating a bridge, identified as Bridge Key 53848, carrying Pennsylvania Route 36 over Canoe Creek in Bell Township, Jefferson County, as the PFC Larry E. Frantz Memorial Bridge."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2023/hb1576"
+
+[[actions]]
+action = "Referred to"
+body = "TRANSPORTATION"
+chamber = "house"
+date = "2023-07-18"
+full_action = "Referred to TRANSPORTATION, July 18, 2023 [House]"
+pn = "1851"
+seq = 1
+
+[[printers_numbers]]
+pn = "1851"
+seq = 1
+
+[[sponsors]]
+member_id = "smith"
+palegis_name = "SMITH"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "kephart"
+palegis_name = "KEPHART"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "kinsey"
+palegis_name = "KINSEY"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "kauffman"
+palegis_name = "KAUFFMAN"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "struzzi"
+palegis_name = "STRUZZI"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "gleim"
+palegis_name = "GLEIM"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "gillen"
+palegis_name = "GILLEN"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "armanini"
+palegis_name = "ARMANINI"
+role = "co"
+seq = 7

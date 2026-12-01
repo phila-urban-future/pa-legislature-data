@@ -1,0 +1,77 @@
+bill_id = "hb1460"
+chamber = "house"
+outcome = "died"
+palegis_id = "20230HB1460"
+prime_sponsor = "mullins"
+session_year = "2023"
+status = "Referred to FINANCE, June 21, 2023 [House]"
+title = "An Act amending Title 20 (Decedents, Estates and Fiduciaries) of the Pennsylvania Consolidated Statutes, providing for training of public pension fund and State fund fiduciaries."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2023/hb1460"
+
+[[actions]]
+action = "Referred to"
+body = "FINANCE"
+chamber = "house"
+date = "2023-06-21"
+full_action = "Referred to FINANCE, June 21, 2023 [House]"
+pn = "1645"
+seq = 1
+
+[[printers_numbers]]
+pn = "1645"
+seq = 1
+
+[[sponsors]]
+member_id = "mullins"
+palegis_name = "MULLINS"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "sanchez"
+palegis_name = "SANCHEZ"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "madden"
+palegis_name = "MADDEN"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "khan"
+palegis_name = "KHAN"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "hill_evans"
+palegis_name = "HILL-EVANS"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "gallagher"
+palegis_name = "GALLAGHER"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "haddock"
+palegis_name = "HADDOCK"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "neilson"
+palegis_name = "NEILSON"
+role = "co"
+seq = 7
+
+[[sponsors]]
+member_id = "green"
+palegis_name = "GREEN"
+role = "co"
+seq = 8

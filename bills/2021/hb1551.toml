@@ -1,0 +1,65 @@
+bill_id = "hb1551"
+chamber = "house"
+outcome = "died"
+palegis_id = "20210HB1551"
+prime_sponsor = "harkins"
+session_year = "2021"
+status = "Referred to LABOR AND INDUSTRY, June 7, 2021 [House]"
+title = "An Act providing for legal protections from abusive work environments and for remedies."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2021/hb1551"
+
+[[actions]]
+action = "Referred to"
+body = "LABOR AND INDUSTRY"
+chamber = "house"
+date = "2021-06-07"
+full_action = "Referred to LABOR AND INDUSTRY, June 7, 2021 [House]"
+pn = "1684"
+seq = 1
+
+[[printers_numbers]]
+pn = "1684"
+seq = 1
+
+[[sponsors]]
+member_id = "harkins"
+palegis_name = "HARKINS"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "sanchez"
+palegis_name = "SANCHEZ"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "kinsey"
+palegis_name = "KINSEY"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "ciresi"
+palegis_name = "CIRESI"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "schlossberg"
+palegis_name = "SCHLOSSBERG"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "freeman"
+palegis_name = "FREEMAN"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "neilson"
+palegis_name = "NEILSON"
+role = "co"
+seq = 6

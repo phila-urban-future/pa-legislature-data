@@ -1,0 +1,71 @@
+bill_id = "sb927"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20230SB0927"
+prime_sponsor = "mastriano"
+session_year = "2023"
+status = "Referred to LOCAL GOVERNMENT, Sept. 19, 2023 [Senate]"
+title = "An Act amending the act of May 1, 1933 (P.L.103, No.69), known as The Second Class Township Code, in contracts, further providing for separate specifications for branches of work."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2023/sb927"
+
+[[actions]]
+action = "Referred to"
+body = "LOCAL GOVERNMENT"
+chamber = "senate"
+date = "2023-09-19"
+full_action = "Referred to LOCAL GOVERNMENT, Sept. 19, 2023 [Senate]"
+pn = "1108"
+seq = 1
+
+[[printers_numbers]]
+pn = "1108"
+seq = 1
+
+[[sponsors]]
+member_id = "mastriano"
+palegis_name = "MASTRIANO"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "hutchinson"
+palegis_name = "HUTCHINSON"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "coleman"
+palegis_name = "COLEMAN"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "pennycuick"
+palegis_name = "PENNYCUICK"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "rothman"
+palegis_name = "ROTHMAN"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "disanto"
+palegis_name = "DiSANTO"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "dush"
+palegis_name = "DUSH"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "brooks"
+palegis_name = "BROOKS"
+role = "co"
+seq = 7

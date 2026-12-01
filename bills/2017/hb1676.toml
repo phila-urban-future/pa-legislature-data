@@ -1,0 +1,101 @@
+bill_id = "hb1676"
+chamber = "house"
+outcome = "died"
+palegis_id = "20170HB1676"
+prime_sponsor = "petri"
+session_year = "2017"
+status = "Re-referred to LOCAL GOVERNMENT, Sept. 26, 2017 [House]"
+title = "An Act amending Title 53 (Municipalities Generally) of the Pennsylvania Consolidated Statutes, providing for cultural improvement district advisory committees and for neighborhood improvement districts; and repealing the Neighborhood Improvement District Act."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2017/hb1676"
+
+[[actions]]
+action = "Referred to"
+body = "URBAN AFFAIRS"
+chamber = "house"
+date = "2017-07-21"
+full_action = "Referred to URBAN AFFAIRS, July 21, 2017 [House]"
+pn = "2245"
+seq = 1
+
+[[actions]]
+action = "Reported with request to re-refer to"
+body = "LOCAL GOVERNMENT"
+chamber = "house"
+date = "2017-09-26"
+full_action = "Reported with request to re-refer to LOCAL GOVERNMENT, Sept. 26, 2017 [House]"
+pn = "2245"
+seq = 2
+
+[[actions]]
+action = "Re-referred to"
+body = "LOCAL GOVERNMENT"
+chamber = "house"
+date = "2017-09-26"
+full_action = "Re-referred to LOCAL GOVERNMENT, Sept. 26, 2017 [House]"
+pn = "2245"
+seq = 3
+
+[[printers_numbers]]
+pn = "2245"
+seq = 1
+
+[[sponsors]]
+member_id = "petri"
+palegis_name = "PETRI"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "brown_h190"
+palegis_name = "V. BROWN"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "caltagirone"
+palegis_name = "CALTAGIRONE"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "costa_h21"
+palegis_name = "D. COSTA"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "freeman"
+palegis_name = "FREEMAN"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "longietti"
+palegis_name = "LONGIETTI"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "millard"
+palegis_name = "MILLARD"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "o_brien"
+palegis_name = "O'BRIEN"
+role = "co"
+seq = 7
+
+[[sponsors]]
+member_id = "schlossberg"
+palegis_name = "SCHLOSSBERG"
+role = "co"
+seq = 8
+
+[[sponsors]]
+member_id = "schweyer_h22"
+palegis_name = "SCHWEYER"
+role = "co"
+seq = 9

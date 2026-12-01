@@ -1,0 +1,62 @@
+bill_id = "sb895"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20190SB0895"
+prime_sponsor = "corman"
+session_year = "2019"
+status = "Laid on the table, Nov. 21, 2019 [Senate]"
+title = "An Act authorizing the Department of General Services, with the approval of the Governor, to grant and convey to Centre County Industrial Development Corporation, certain lands situate in Benner Township, Centre County."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2019/sb895"
+
+[[actions]]
+action = "Referred to"
+body = "STATE GOVERNMENT"
+chamber = "senate"
+date = "2019-10-15"
+full_action = "Referred to STATE GOVERNMENT, Oct. 15, 2019 [Senate]"
+pn = "1251"
+seq = 1
+
+[[actions]]
+action = "Reported as committed"
+body = "STATE GOVERNMENT"
+chamber = "senate"
+date = "2019-10-29"
+full_action = "Reported as committed, Oct. 29, 2019 [Senate]"
+pn = "1251"
+seq = 2
+
+[[actions]]
+action = "First consideration"
+chamber = "senate"
+date = "2019-10-29"
+full_action = "First consideration, Oct. 29, 2019 [Senate]"
+pn = "1251"
+seq = 3
+
+[[actions]]
+action = "Second consideration"
+chamber = "senate"
+date = "2019-10-30"
+full_action = "Second consideration, Oct. 30, 2019 [Senate]"
+pn = "1251"
+seq = 4
+
+[[actions]]
+action = "Laid on the table"
+chamber = "senate"
+date = "2019-11-21"
+full_action = "Laid on the table, Nov. 21, 2019 [Senate]"
+pn = "1251"
+seq = 5
+
+[[printers_numbers]]
+pn = "1251"
+seq = 1
+
+[[sponsors]]
+member_id = "corman"
+palegis_name = "CORMAN"
+role = "prime"
+seq = 0

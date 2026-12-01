@@ -1,0 +1,83 @@
+bill_id = "hb1001"
+chamber = "house"
+outcome = "died"
+palegis_id = "20150HB1001"
+prime_sponsor = "murt"
+session_year = "2015"
+status = "Referred to FINANCE, April 20, 2015 [House]"
+title = "An Act amending the act of March 4, 1971 (P.L.6, No.2), known as the Tax Reform Code of 1971, in personal income tax, further providing for classes of income."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2015/hb1001"
+
+[[actions]]
+action = "Referred to"
+body = "FINANCE"
+chamber = "house"
+date = "2015-04-20"
+full_action = "Referred to FINANCE, April 20, 2015 [House]"
+pn = "1284"
+seq = 1
+
+[[printers_numbers]]
+pn = "1284"
+seq = 1
+
+[[sponsors]]
+member_id = "murt"
+palegis_name = "MURT"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "barrar"
+palegis_name = "BARRAR"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "gabler"
+palegis_name = "GABLER"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "grove"
+palegis_name = "GROVE"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "kortz"
+palegis_name = "KORTZ"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "kotik"
+palegis_name = "KOTIK"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "o_neill"
+palegis_name = "O'NEILL"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "peifer"
+palegis_name = "PEIFER"
+role = "co"
+seq = 7
+
+[[sponsors]]
+member_id = "santarsiero_h31"
+palegis_name = "SANTARSIERO"
+role = "co"
+seq = 8
+
+[[sponsors]]
+member_id = "parker_h115"
+palegis_name = "D. PARKER"
+role = "co"
+seq = 9

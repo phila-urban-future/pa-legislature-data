@@ -1,0 +1,53 @@
+bill_id = "sr339"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20230SR0339"
+prime_sponsor = "boscola"
+session_year = "2023"
+status = "Referred to RULES AND EXECUTIVE NOMINATIONS, Sept. 27, 2024 [Senate]"
+title = 'A Resolution recognizing the month of September 2024 as "Vertebral Subluxation Awareness Month" in Pennsylvania.'
+type = "Senate Resolution"
+url = "https://www.palegis.us/legislation/bills/2023/sr339"
+
+[[actions]]
+action = "Referred to"
+body = "RULES AND EXECUTIVE NOMINATIONS"
+chamber = "senate"
+date = "2024-09-27"
+full_action = "Referred to RULES AND EXECUTIVE NOMINATIONS, Sept. 27, 2024 [Senate]"
+pn = "1909"
+seq = 1
+
+[[printers_numbers]]
+pn = "1909"
+seq = 1
+
+[[sponsors]]
+member_id = "boscola"
+palegis_name = "BOSCOLA"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "vogel"
+palegis_name = "VOGEL"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "kane"
+palegis_name = "KANE"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "cappelletti"
+palegis_name = "CAPPELLETTI"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "costa"
+palegis_name = "COSTA"
+role = "co"
+seq = 4

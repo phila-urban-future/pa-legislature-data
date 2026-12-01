@@ -1,0 +1,65 @@
+bill_id = "sb842"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20170SB0842"
+prime_sponsor = "hughes"
+session_year = "2017"
+status = "Referred to LABOR AND INDUSTRY, Aug. 11, 2017 [Senate]"
+title = "An Act providing for employer prescreening and for administration of act and rulemaking authority; imposing penalties; establishing the Ex-offender Increased Access to Employment Enforcement Fund; making an appropriation; and providing for construction of act."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2017/sb842"
+
+[[actions]]
+action = "Referred to"
+body = "LABOR AND INDUSTRY"
+chamber = "senate"
+date = "2017-08-11"
+full_action = "Referred to LABOR AND INDUSTRY, Aug. 11, 2017 [Senate]"
+pn = "1103"
+seq = 1
+
+[[printers_numbers]]
+pn = "1103"
+seq = 1
+
+[[sponsors]]
+member_id = "hughes"
+palegis_name = "HUGHES"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "fontana"
+palegis_name = "FONTANA"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "costa"
+palegis_name = "COSTA"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "blake"
+palegis_name = "BLAKE"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "street"
+palegis_name = "STREET"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "leach"
+palegis_name = "LEACH"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "tartaglione"
+palegis_name = "TARTAGLIONE"
+role = "co"
+seq = 6

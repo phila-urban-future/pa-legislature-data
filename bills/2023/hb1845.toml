@@ -1,0 +1,41 @@
+bill_id = "hb1845"
+chamber = "house"
+outcome = "died"
+palegis_id = "20230HB1845"
+prime_sponsor = "white"
+session_year = "2023"
+status = "Referred to STATE GOVERNMENT, Nov. 30, 2023 [House]"
+title = "An Act authorizing the Department of Conservation and Natural Resources, with the approval of the Governor, to grant and convey to the City of Philadelphia a right-of-way easement situate in the City of Philadelphia, Philadelphia County, in exchange for improvements to Benjamin Rush State Park and monetary consideration to the Commonwealth to be used toward the acquisition and conveyance of a tract of land to be added to French Creek State Park."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2023/hb1845"
+
+[[actions]]
+action = "Referred to"
+body = "STATE GOVERNMENT"
+chamber = "house"
+date = "2023-11-30"
+full_action = "Referred to STATE GOVERNMENT, Nov. 30, 2023 [House]"
+pn = "2336"
+seq = 1
+
+[[printers_numbers]]
+pn = "2336"
+seq = 1
+
+[[sponsors]]
+member_id = "white"
+palegis_name = "WHITE"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "jozwiak"
+palegis_name = "JOZWIAK"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "gillen"
+palegis_name = "GILLEN"
+role = "co"
+seq = 2

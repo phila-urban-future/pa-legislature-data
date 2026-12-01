@@ -1,0 +1,71 @@
+bill_id = "hb1352"
+chamber = "house"
+outcome = "died"
+palegis_id = "20210HB1352"
+prime_sponsor = "jozwiak"
+session_year = "2021"
+status = "Referred to HEALTH, May 7, 2021 [House]"
+title = "An Act establishing the Advisory Council on PANDAS and PANS; and providing for the duties of the Advisory Council on PANDAS and PANS."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2021/hb1352"
+
+[[actions]]
+action = "Referred to"
+body = "HEALTH"
+chamber = "house"
+date = "2021-05-07"
+full_action = "Referred to HEALTH, May 7, 2021 [House]"
+pn = "1467"
+seq = 1
+
+[[printers_numbers]]
+pn = "1467"
+seq = 1
+
+[[sponsors]]
+member_id = "jozwiak"
+palegis_name = "JOZWIAK"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "mackenzie_h134"
+palegis_name = "R. MACKENZIE"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "sanchez"
+palegis_name = "SANCHEZ"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "brooks_h54"
+palegis_name = "BROOKS"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "hennessey"
+palegis_name = "HENNESSEY"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "thomas_h178"
+palegis_name = "THOMAS"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "neilson"
+palegis_name = "NEILSON"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "williams_craig"
+palegis_name = "C. WILLIAMS"
+role = "co"
+seq = 7

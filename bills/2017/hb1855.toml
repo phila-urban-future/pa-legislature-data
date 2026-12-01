@@ -1,0 +1,65 @@
+bill_id = "hb1855"
+chamber = "house"
+outcome = "died"
+palegis_id = "20170HB1855"
+prime_sponsor = "bloom"
+session_year = "2017"
+status = "Referred to COMMERCE, Oct. 11, 2017 [House]"
+title = 'An Act amending the act of December 19, 1975 (P.L.604, No.173), entitled "An act to facilitate the use of electronic funds transfer systems by providing that credits to accounts in financial institutions designated by recipients shall satisfy legal requirements for payments by cash or checks," providing for short title; further providing for electronic funds transfers, for consumer protections and for payroll card accounts; and making editorial changes.'
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2017/hb1855"
+
+[[actions]]
+action = "Referred to"
+body = "COMMERCE"
+chamber = "house"
+date = "2017-10-11"
+full_action = "Referred to COMMERCE, Oct. 11, 2017 [House]"
+pn = "2561"
+seq = 1
+
+[[printers_numbers]]
+pn = "2561"
+seq = 1
+
+[[sponsors]]
+member_id = "bloom"
+palegis_name = "BLOOM"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "mcginnis"
+palegis_name = "McGINNIS"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "ryan"
+palegis_name = "RYAN"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "ortitay"
+palegis_name = "ORTITAY"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "knowles"
+palegis_name = "KNOWLES"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "grove"
+palegis_name = "GROVE"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "wheeland"
+palegis_name = "WHEELAND"
+role = "co"
+seq = 6

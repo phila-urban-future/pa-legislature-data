@@ -1,0 +1,95 @@
+bill_id = "hr130"
+chamber = "house"
+outcome = "passed"
+palegis_id = "20230HR0130"
+prime_sponsor = "shusterman"
+session_year = "2023"
+status = "Adopted, Oct. 4, 2023 (202-1) [House]"
+title = 'A Resolution recognizing October 10, 2023, as "National Day of the Republic of China (Taiwan)" in Pennsylvania.'
+type = "House Resolution"
+url = "https://www.palegis.us/legislation/bills/2023/hr130"
+
+[[actions]]
+action = "Referred to"
+body = "STATE GOVERNMENT"
+chamber = "house"
+date = "2023-05-30"
+full_action = "Referred to STATE GOVERNMENT, May 30, 2023 [House]"
+pn = "1380"
+seq = 1
+
+[[actions]]
+action = "Reported as committed"
+body = "STATE GOVERNMENT"
+chamber = "house"
+date = "2023-10-03"
+full_action = "Reported as committed, Oct. 3, 2023 [House]"
+pn = "1380"
+seq = 2
+
+[[actions]]
+action = "Adopted"
+chamber = "house"
+date = "2023-10-04"
+full_action = "Adopted, Oct. 4, 2023 (202-1) [House]"
+pn = "1380"
+seq = 3
+tally = "202-1"
+
+[[printers_numbers]]
+pn = "1380"
+seq = 1
+
+[[sponsors]]
+member_id = "shusterman"
+palegis_name = "SHUSTERMAN"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "sanchez"
+palegis_name = "SANCHEZ"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "pielli"
+palegis_name = "PIELLI"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "madden"
+palegis_name = "MADDEN"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "mackenzie_h187"
+palegis_name = "R. MACKENZIE"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "o_mara"
+palegis_name = "O'MARA"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "gillen"
+palegis_name = "GILLEN"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "green"
+palegis_name = "GREEN"
+role = "co"
+seq = 7
+
+[[sponsors]]
+member_id = "rowe"
+palegis_name = "ROWE"
+role = "co"
+seq = 8

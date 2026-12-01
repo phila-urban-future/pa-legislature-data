@@ -1,0 +1,59 @@
+bill_id = "hb421"
+chamber = "house"
+outcome = "died"
+palegis_id = "20170HB0421"
+prime_sponsor = "gabler"
+session_year = "2017"
+status = "Referred to TRANSPORTATION, Feb. 10, 2017 [House]"
+title = "An Act amending Title 75 (Vehicles) of the Pennsylvania Consolidated Statutes, in registration of vehicles, further providing for special registration plates."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2017/hb421"
+
+[[actions]]
+action = "Referred to"
+body = "TRANSPORTATION"
+chamber = "house"
+date = "2017-02-10"
+full_action = "Referred to TRANSPORTATION, Feb. 10, 2017 [House]"
+pn = "0437"
+seq = 1
+
+[[printers_numbers]]
+pn = "0437"
+seq = 1
+
+[[sponsors]]
+member_id = "gabler"
+palegis_name = "GABLER"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "gillen"
+palegis_name = "GILLEN"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "phillips_hill_h93"
+palegis_name = "PHILLIPS-HILL"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "irvin"
+palegis_name = "IRVIN"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "sankey"
+palegis_name = "SANKEY"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "ward_h80"
+palegis_name = "WARD"
+role = "co"
+seq = 5

@@ -8,8 +8,9 @@ Bills and resolutions in the Pennsylvania House and Senate, with:
 - amendments;
 - floor and committee roll calls with each member's vote.
 
-The record also covers the legislators involved and every House and Senate
-district. Each record is a plain-text file you can read, diff and cite.
+The record also covers the legislators involved, every House and Senate
+district, and the committees of both chambers. Each record is a plain-text
+file you can read, diff and cite.
 
 Published by the **Center for Philadelphia's Urban Future** as the companion
 to [`phl-council-data`](https://github.com/phila-urban-future/phl-council-data)
@@ -29,6 +30,7 @@ names and conventions. The data comes from
 | [`members/`](members) `<member_id>.toml` | legislator who sponsored or voted on one of those bills, with their seats | 263 |
 | [`districts/`](districts) `<map>/<district_id>.toml` | House or Senate district under the 2022 map, with population, counties, municipalities and Census facts | 253 |
 | [`district_shapes/`](district_shapes) `<map>/<chamber>.geojson` | district boundaries, one file per chamber | 2 |
+| [`committees/`](committees) `<chamber>/<code>.toml` | House or Senate committee, with its name and palegis page in each session, 2023-24 and 2025-26 | 56 |
 
 The records are a [gitsheets](https://github.com/JarvusInnovations/gitsheets)
 store. Each folder is a *sheet* declared in [`.gitsheets/`](.gitsheets),
@@ -55,7 +57,13 @@ Bill IDs follow palegis's URLs: `bills/2025/hb2186.toml` is
 npx -y gitsheets-axi read bills 2025/hb2186
 npx -y gitsheets-axi query bills --filter session_year=2025 --filter outcome=passed
 npx -y gitsheets-axi read districts 2022/house-182
+npx -y gitsheets-axi read committees house/65
 ```
+
+To browse the records, see the site at
+[phila-urban-future.github.io/pa-legislature-data](https://phila-urban-future.github.io/pa-legislature-data/).
+It has a page for every bill, member and district, and maps of each roll
+call and sponsor list. It's built from this repository by [`site/`](site).
 
 Read [`docs/DATA_NOTES.md`](docs/DATA_NOTES.md) before drawing conclusions.
 It says what is and isn't covered yet.
@@ -71,6 +79,10 @@ district. Its other inputs are:
   [PA Housing Votes](https://github.com/jongeeting/pa-housing-votes) and
   [Transit Forward Philly](https://github.com/transit-forward-philly/data).
 
+[`scripts/import_committees.py`](scripts/import_committees.py) reads
+palegis's House and Senate committee list pages for the sessions it is
+given and writes one JSON record per committee.
+
 [`scripts/load.sh`](scripts/load.sh) loads the records with `gitsheets-axi
 upsert`, one partition at a time. A load stops before writing anything if
 a sheet would lose more than 25 records. CI runs
@@ -79,7 +91,8 @@ every record validates and is in canonical form.
 
 ## License
 
-- **Data** (`bills/`, `members/`, `districts/`, `district_shapes/`) is
+- **Data** (`bills/`, `members/`, `districts/`, `district_shapes/`,
+  `committees/`) is
   licensed under [Creative Commons Attribution 4.0](LICENSE-DATA) (CC BY
   4.0). Credit *"Center for Philadelphia's Urban Future, Pennsylvania
   General Assembly legislative record"* and link to this repository.

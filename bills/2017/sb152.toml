@@ -1,0 +1,59 @@
+bill_id = "sb152"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20170SB0152"
+prime_sponsor = "boscola"
+session_year = "2017"
+status = "Referred to EDUCATION, Jan. 20, 2017 [Senate]"
+title = "An Act amending the act of March 10, 1949 (P.L.30, No.14), known as the Public School Code of 1949, in terms and courses of study, providing for blood donation education."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2017/sb152"
+
+[[actions]]
+action = "Referred to"
+body = "EDUCATION"
+chamber = "senate"
+date = "2017-01-20"
+full_action = "Referred to EDUCATION, Jan. 20, 2017 [Senate]"
+pn = "0126"
+seq = 1
+
+[[printers_numbers]]
+pn = "0126"
+seq = 1
+
+[[sponsors]]
+member_id = "boscola"
+palegis_name = "BOSCOLA"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "costa"
+palegis_name = "COSTA"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "farnese"
+palegis_name = "FARNESE"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "brewster"
+palegis_name = "BREWSTER"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "vulakovich"
+palegis_name = "VULAKOVICH"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "browne"
+palegis_name = "BROWNE"
+role = "co"
+seq = 5

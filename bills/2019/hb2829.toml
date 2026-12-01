@@ -1,0 +1,59 @@
+bill_id = "hb2829"
+chamber = "house"
+outcome = "died"
+palegis_id = "20190HB2829"
+prime_sponsor = "murt"
+session_year = "2019"
+status = "Referred to APPROPRIATIONS, Aug. 28, 2020 [House]"
+title = "An Act amending the act of April 9, 1929 (P.L.177, No.175), known as The Administrative Code of 1929, in Commonwealth budget procedures, providing for essential service payments during budget impasse."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2019/hb2829"
+
+[[actions]]
+action = "Referred to"
+body = "APPROPRIATIONS"
+chamber = "house"
+date = "2020-08-28"
+full_action = "Referred to APPROPRIATIONS, Aug. 28, 2020 [House]"
+pn = "4295"
+seq = 1
+
+[[printers_numbers]]
+pn = "4295"
+seq = 1
+
+[[sponsors]]
+member_id = "murt"
+palegis_name = "MURT"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "sappey"
+palegis_name = "SAPPEY"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "thomas_h178"
+palegis_name = "THOMAS"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "rader"
+palegis_name = "RADER"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "green"
+palegis_name = "GREEN"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "hohenstein"
+palegis_name = "HOHENSTEIN"
+role = "co"
+seq = 5

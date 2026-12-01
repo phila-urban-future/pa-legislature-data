@@ -1,0 +1,53 @@
+bill_id = "hb1346"
+chamber = "house"
+outcome = "died"
+palegis_id = "20230HB1346"
+prime_sponsor = "miller_brett"
+session_year = "2023"
+status = "Referred to TRANSPORTATION, June 7, 2023 [House]"
+title = "An Act amending Title 75 (Vehicles) of the Pennsylvania Consolidated Statutes, in general provisions, further providing for definitions; in licensing of drivers, further providing for suspension of operating privilege; in rules of the road in general, further providing for overtaking vehicle on the left and providing for vehicles passing pedestrians on a highway; in special vehicles and pedestrians, further providing for penalty for violation of subchapter; and, in miscellaneous provisions, further providing for the offense of careless driving."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2023/hb1346"
+
+[[actions]]
+action = "Referred to"
+body = "TRANSPORTATION"
+chamber = "house"
+date = "2023-06-07"
+full_action = "Referred to TRANSPORTATION, June 7, 2023 [House]"
+pn = "1489"
+seq = 1
+
+[[printers_numbers]]
+pn = "1489"
+seq = 1
+
+[[sponsors]]
+member_id = "miller_brett"
+palegis_name = "B. MILLER"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "ciresi"
+palegis_name = "CIRESI"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "conklin"
+palegis_name = "CONKLIN"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "zimmerman"
+palegis_name = "ZIMMERMAN"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "khan"
+palegis_name = "KHAN"
+role = "co"
+seq = 4

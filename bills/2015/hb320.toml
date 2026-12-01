@@ -1,0 +1,65 @@
+bill_id = "hb320"
+chamber = "house"
+outcome = "died"
+palegis_id = "20150HB0320"
+prime_sponsor = "caltagirone"
+session_year = "2015"
+status = "Referred to JUDICIARY, Feb. 4, 2015 [House]"
+title = "A Joint Resolution proposing an amendment to the Constitution of the Commonwealth of Pennsylvania, in Judiciary, providing for financial affairs and budgets."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2015/hb320"
+
+[[actions]]
+action = "Referred to"
+body = "JUDICIARY"
+chamber = "house"
+date = "2015-02-04"
+full_action = "Referred to JUDICIARY, Feb. 4, 2015 [House]"
+pn = "0340"
+seq = 1
+
+[[printers_numbers]]
+pn = "0340"
+seq = 1
+
+[[sponsors]]
+member_id = "caltagirone"
+palegis_name = "CALTAGIRONE"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "thomas"
+palegis_name = "THOMAS"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "cohen"
+palegis_name = "COHEN"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "kotik"
+palegis_name = "KOTIK"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "harkins"
+palegis_name = "HARKINS"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "murt"
+palegis_name = "MURT"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "gingrich"
+palegis_name = "GINGRICH"
+role = "co"
+seq = 6

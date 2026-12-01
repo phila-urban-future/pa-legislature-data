@@ -1,0 +1,103 @@
+bill_id = "hr1150"
+chamber = "house"
+outcome = "passed"
+palegis_id = "20170HR1150"
+prime_sponsor = "wheatley"
+session_year = "2017"
+status = "(Remarks see House Journal Page 1421), Oct. 17, 2018 [House]"
+title = "A Resolution reestablishing the select subcommittee on tax modernization and reform to investigate, review and make recommendations concerning the process, rates and methods by which revenue in this Commonwealth is collected and assessed on taxpayers."
+type = "House Resolution"
+url = "https://www.palegis.us/legislation/bills/2017/hr1150"
+
+[[actions]]
+action = "Referred to"
+body = "FINANCE"
+chamber = "house"
+date = "2018-10-10"
+full_action = "Referred to FINANCE, Oct. 10, 2018 [House]"
+pn = "4203"
+seq = 1
+
+[[actions]]
+action = "Reported as committed"
+body = "FINANCE"
+chamber = "house"
+date = "2018-10-15"
+full_action = "Reported as committed, Oct. 15, 2018 [House]"
+pn = "4203"
+seq = 2
+
+[[actions]]
+action = "Adopted"
+chamber = "house"
+date = "2018-10-17"
+full_action = "Adopted, Oct. 17, 2018 (187-0) [House]"
+pn = "4203"
+seq = 3
+tally = "187-0"
+
+[[actions]]
+action = "(Remarks see House Journal Page"
+chamber = "house"
+date = "2018-10-17"
+full_action = "(Remarks see House Journal Page 1421), Oct. 17, 2018 [House]"
+pn = "4203"
+seq = 4
+
+[[printers_numbers]]
+pn = "4203"
+seq = 1
+
+[[sponsors]]
+member_id = "wheatley"
+palegis_name = "WHEATLEY"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "millard"
+palegis_name = "MILLARD"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "davis_h35"
+palegis_name = "A. DAVIS"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "kinsey"
+palegis_name = "KINSEY"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "youngblood"
+palegis_name = "YOUNGBLOOD"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "vazquez"
+palegis_name = "VAZQUEZ"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "driscoll"
+palegis_name = "DRISCOLL"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "hill_evans"
+palegis_name = "HILL-EVANS"
+role = "co"
+seq = 7
+
+[[sponsors]]
+member_id = "barbin"
+palegis_name = "BARBIN"
+role = "co"
+seq = 8

@@ -1,0 +1,47 @@
+bill_id = "hb1914"
+chamber = "house"
+outcome = "died"
+palegis_id = "20190HB1914"
+prime_sponsor = "dush_h66"
+session_year = "2019"
+status = "Referred to ENVIRONMENTAL RESOURCES AND ENERGY, Oct. 15, 2019 [House]"
+title = "An Act amending Title 1 (General Provisions) of the Pennsylvania Consolidated Statutes, in rules of construction, further providing for definitions."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2019/hb1914"
+
+[[actions]]
+action = "Referred to"
+body = "ENVIRONMENTAL RESOURCES AND ENERGY"
+chamber = "house"
+date = "2019-10-15"
+full_action = "Referred to ENVIRONMENTAL RESOURCES AND ENERGY, Oct. 15, 2019 [House]"
+pn = "2677"
+seq = 1
+
+[[printers_numbers]]
+pn = "2677"
+seq = 1
+
+[[sponsors]]
+member_id = "dush_h66"
+palegis_name = "DUSH"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "neilson"
+palegis_name = "NEILSON"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "everett"
+palegis_name = "EVERETT"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "pickett"
+palegis_name = "PICKETT"
+role = "co"
+seq = 3

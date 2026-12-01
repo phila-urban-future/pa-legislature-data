@@ -1,0 +1,263 @@
+bill_id = "hb2012"
+chamber = "house"
+outcome = "died"
+palegis_id = "20230HB2012"
+prime_sponsor = "pisciottano_h38"
+session_year = "2023"
+status = "Referred to JUDICIARY, July 12, 2024 [Senate]"
+title = "An Act amending Title 12 (Commerce and Trade) of the Pennsylvania Consolidated Statutes, providing for cause of action for antitrust conduct, for indirect purchaser recovery under State antitrust laws and for premerger notice of health care mergers and transactions; and imposing penalties."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2023/hb2012"
+
+[[actions]]
+action = "Referred to"
+body = "JUDICIARY"
+chamber = "house"
+date = "2024-02-05"
+full_action = "Referred to JUDICIARY, Feb. 5, 2024 [House]"
+pn = "2571"
+seq = 1
+
+[[actions]]
+action = "Reported as amended"
+body = "JUDICIARY"
+chamber = "house"
+date = "2024-04-17"
+full_action = "Reported as amended, April 17, 2024 [House]"
+pn = "2971"
+seq = 2
+
+[[actions]]
+action = "First consideration"
+chamber = "house"
+date = "2024-04-17"
+full_action = "First consideration, April 17, 2024 [House]"
+pn = "2971"
+seq = 3
+
+[[actions]]
+action = "Laid on the table"
+chamber = "house"
+date = "2024-04-17"
+full_action = "Laid on the table, April 17, 2024 [House]"
+pn = "2971"
+seq = 4
+
+[[actions]]
+action = "Removed from table"
+chamber = "house"
+date = "2024-06-28"
+full_action = "Removed from table, June 28, 2024 [House]"
+pn = "2971"
+seq = 5
+
+[[actions]]
+action = "Second consideration, with amendments"
+chamber = "house"
+date = "2024-07-01"
+full_action = "Second consideration, with amendments, July 1, 2024 [House]"
+pn = "3461"
+seq = 6
+
+[[actions]]
+action = "Re-committed to"
+body = "APPROPRIATIONS"
+chamber = "house"
+date = "2024-07-01"
+full_action = "Re-committed to APPROPRIATIONS, July 1, 2024 [House]"
+pn = "3461"
+seq = 7
+
+[[actions]]
+action = "(Remarks see House Journal Page"
+chamber = "house"
+date = "2024-07-01"
+full_action = "(Remarks see House Journal Page ), July 1, 2024 [House]"
+pn = "3461"
+seq = 8
+
+[[actions]]
+action = "Re-reported as committed"
+body = "APPROPRIATIONS"
+chamber = "house"
+date = "2024-07-02"
+full_action = "Re-reported as committed, July 2, 2024 [House]"
+pn = "3461"
+seq = 9
+
+[[actions]]
+action = "Third consideration and final passage"
+chamber = "house"
+date = "2024-07-02"
+full_action = "Third consideration and final passage, July 2, 2024 (112-89) [House]"
+pn = "3461"
+seq = 10
+tally = "112-89"
+
+[[actions]]
+action = "(Remarks see House Journal Page"
+chamber = "house"
+date = "2024-07-02"
+full_action = "(Remarks see House Journal Page ), July 2, 2024 [House]"
+pn = "3461"
+seq = 11
+
+[[actions]]
+action = "In the Senate"
+chamber = "senate"
+full_action = "In the Senate [Senate]"
+pn = "3461"
+seq = 12
+
+[[actions]]
+action = "Referred to"
+body = "JUDICIARY"
+chamber = "senate"
+date = "2024-07-12"
+full_action = "Referred to JUDICIARY, July 12, 2024 [Senate]"
+pn = "3461"
+seq = 13
+
+[[printers_numbers]]
+pn = "3461"
+seq = 1
+
+[[printers_numbers]]
+pn = "2971"
+seq = 2
+
+[[printers_numbers]]
+pn = "2571"
+seq = 3
+
+[[sponsors]]
+member_id = "pisciottano_h38"
+palegis_name = "PISCIOTTANO"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "venkat"
+palegis_name = "VENKAT"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "isaacson"
+palegis_name = "ISAACSON"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "madden"
+palegis_name = "MADDEN"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "sanchez"
+palegis_name = "SANCHEZ"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "schlossberg"
+palegis_name = "SCHLOSSBERG"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "khan"
+palegis_name = "KHAN"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "delloso"
+palegis_name = "DELLOSO"
+role = "co"
+seq = 7
+
+[[sponsors]]
+member_id = "howard"
+palegis_name = "HOWARD"
+role = "co"
+seq = 8
+
+[[sponsors]]
+member_id = "merski"
+palegis_name = "MERSKI"
+role = "co"
+seq = 9
+
+[[sponsors]]
+member_id = "nelson_napoleon"
+palegis_name = "N. NELSON"
+role = "co"
+seq = 10
+
+[[sponsors]]
+member_id = "boyd"
+palegis_name = "BOYD"
+role = "co"
+seq = 11
+
+[[sponsors]]
+member_id = "krajewski"
+palegis_name = "KRAJEWSKI"
+role = "co"
+seq = 12
+
+[[sponsors]]
+member_id = "green"
+palegis_name = "GREEN"
+role = "co"
+seq = 13
+
+[[sponsors]]
+member_id = "cerrato"
+palegis_name = "CERRATO"
+role = "co"
+seq = 14
+
+[[sponsors]]
+member_id = "matzie"
+palegis_name = "MATZIE"
+role = "co"
+seq = 15
+
+[[sponsors]]
+member_id = "briggs"
+palegis_name = "BRIGGS"
+role = "co"
+seq = 16
+
+[[sponsors]]
+member_id = "madsen"
+palegis_name = "MADSEN"
+role = "co"
+seq = 17
+
+[[sponsors]]
+member_id = "davis"
+palegis_name = "T. DAVIS"
+role = "co"
+seq = 18
+
+[[sponsors]]
+member_id = "fleming"
+palegis_name = "FLEMING"
+role = "co"
+seq = 19
+
+[[sponsors]]
+member_id = "webster"
+palegis_name = "WEBSTER"
+role = "co"
+seq = 20
+
+[[sponsors]]
+member_id = "kenyatta"
+palegis_name = "KENYATTA"
+role = "co"
+seq = 21

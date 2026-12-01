@@ -1,0 +1,77 @@
+bill_id = "sb850"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20210SB0850"
+prime_sponsor = "ward_judy"
+session_year = "2021"
+status = "Referred to BANKING AND INSURANCE, Sept. 13, 2021 [Senate]"
+title = "An Act amending the act of May 17, 1921 (P.L.682, No.284), known as The Insurance Company Law of 1921, in uniform health insurance claim form, further providing for forms for health insurance claims."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2021/sb850"
+
+[[actions]]
+action = "Referred to"
+body = "BANKING AND INSURANCE"
+chamber = "senate"
+date = "2021-09-13"
+full_action = "Referred to BANKING AND INSURANCE, Sept. 13, 2021 [Senate]"
+pn = "1055"
+seq = 1
+
+[[printers_numbers]]
+pn = "1055"
+seq = 1
+
+[[sponsors]]
+member_id = "ward_judy"
+palegis_name = "J. WARD"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "martin"
+palegis_name = "MARTIN"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "stefano"
+palegis_name = "STEFANO"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "mensch"
+palegis_name = "MENSCH"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "phillips_hill"
+palegis_name = "PHILLIPS-HILL"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "boscola"
+palegis_name = "BOSCOLA"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "laughlin"
+palegis_name = "LAUGHLIN"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "brewster"
+palegis_name = "BREWSTER"
+role = "co"
+seq = 7
+
+[[sponsors]]
+member_id = "browne"
+palegis_name = "BROWNE"
+role = "co"
+seq = 8

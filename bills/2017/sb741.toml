@@ -1,0 +1,251 @@
+bill_id = "sb741"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20170SB0741"
+prime_sponsor = "greenleaf"
+session_year = "2017"
+status = "Referred to RULES AND EXECUTIVE NOMINATIONS, Oct. 18, 2017 [Senate]"
+title = "An Act amending Title 42 (Judiciary and Judicial Procedure) of the Pennsylvania Consolidated Statutes, in facilities and supplies, further providing for deposits into account; and repealing provisions relating to expiration of chapter."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2017/sb741"
+
+[[actions]]
+action = "Referred to"
+body = "JUDICIARY"
+chamber = "senate"
+date = "2017-06-04"
+full_action = "Referred to JUDICIARY, June 4, 2017 [Senate]"
+pn = "0903"
+seq = 1
+
+[[actions]]
+action = "Reported as committed"
+body = "JUDICIARY"
+chamber = "senate"
+date = "2017-06-06"
+full_action = "Reported as committed, June 6, 2017 [Senate]"
+pn = "0903"
+seq = 2
+
+[[actions]]
+action = "First consideration"
+chamber = "senate"
+date = "2017-06-06"
+full_action = "First consideration, June 6, 2017 [Senate]"
+pn = "0903"
+seq = 3
+
+[[actions]]
+action = "Second consideration"
+chamber = "senate"
+date = "2017-06-12"
+full_action = "Second consideration, June 12, 2017 [Senate]"
+pn = "0903"
+seq = 4
+
+[[actions]]
+action = "Re-referred to"
+body = "APPROPRIATIONS"
+chamber = "senate"
+date = "2017-06-12"
+full_action = "Re-referred to APPROPRIATIONS, June 12, 2017 [Senate]"
+pn = "0903"
+seq = 5
+
+[[actions]]
+action = "Re-reported as committed"
+body = "APPROPRIATIONS"
+chamber = "senate"
+date = "2017-06-19"
+full_action = "Re-reported as committed, June 19, 2017 [Senate]"
+pn = "0903"
+seq = 6
+
+[[actions]]
+action = "Third consideration and final passage"
+chamber = "senate"
+date = "2017-06-20"
+full_action = "Third consideration and final passage, June 20, 2017 (49-0) [Senate]"
+pn = "0903"
+seq = 7
+tally = "49-0"
+
+[[actions]]
+action = "In the House"
+chamber = "house"
+full_action = "In the House [House]"
+pn = "0903"
+seq = 8
+
+[[actions]]
+action = "Referred to"
+body = "JUDICIARY"
+chamber = "house"
+date = "2017-06-22"
+full_action = "Referred to JUDICIARY, June 22, 2017 [House]"
+pn = "0903"
+seq = 9
+
+[[actions]]
+action = "Reported as amended"
+body = "JUDICIARY"
+chamber = "house"
+date = "2017-10-03"
+full_action = "Reported as amended, Oct. 3, 2017 [House]"
+pn = "1221"
+seq = 10
+
+[[actions]]
+action = "First consideration"
+chamber = "house"
+date = "2017-10-03"
+full_action = "First consideration, Oct. 3, 2017 [House]"
+pn = "1221"
+seq = 11
+
+[[actions]]
+action = "Laid on the table"
+chamber = "house"
+date = "2017-10-03"
+full_action = "Laid on the table, Oct. 3, 2017 [House]"
+pn = "1221"
+seq = 12
+
+[[actions]]
+action = "Removed from table"
+chamber = "house"
+date = "2017-10-04"
+full_action = "Removed from table, Oct. 4, 2017 [House]"
+pn = "1221"
+seq = 13
+
+[[actions]]
+action = "Second consideration, with amendments"
+chamber = "house"
+date = "2017-10-16"
+full_action = "Second consideration, with amendments, Oct. 16, 2017 [House]"
+pn = "1243"
+seq = 14
+
+[[actions]]
+action = "Re-referred to"
+body = "APPROPRIATIONS"
+chamber = "house"
+date = "2017-10-16"
+full_action = "Re-referred to APPROPRIATIONS, Oct. 16, 2017 [House]"
+pn = "1243"
+seq = 15
+
+[[actions]]
+action = "(Remarks see House Journal Page"
+chamber = "house"
+date = "2017-10-16"
+full_action = "(Remarks see House Journal Page 1631), Oct. 16, 2017 [House]"
+pn = "1243"
+seq = 16
+
+[[actions]]
+action = "Re-reported as committed"
+body = "APPROPRIATIONS"
+chamber = "house"
+date = "2017-10-17"
+full_action = "Re-reported as committed, Oct. 17, 2017 [House]"
+pn = "1243"
+seq = 17
+
+[[actions]]
+action = "Third consideration and final passage"
+chamber = "house"
+date = "2017-10-17"
+full_action = "Third consideration and final passage, Oct. 17, 2017 (124-63) [House]"
+pn = "1243"
+seq = 18
+tally = "124-63"
+
+[[actions]]
+action = "In the Senate"
+chamber = "senate"
+full_action = "In the Senate [Senate]"
+pn = "1243"
+seq = 19
+
+[[actions]]
+action = "Referred to"
+body = "RULES AND EXECUTIVE NOMINATIONS"
+chamber = "senate"
+date = "2017-10-18"
+full_action = "Referred to RULES AND EXECUTIVE NOMINATIONS, Oct. 18, 2017 [Senate]"
+pn = "1243"
+seq = 20
+
+[[printers_numbers]]
+pn = "1243"
+seq = 1
+
+[[printers_numbers]]
+pn = "1221"
+seq = 2
+
+[[printers_numbers]]
+pn = "0903"
+seq = 3
+
+[[sponsors]]
+member_id = "greenleaf"
+palegis_name = "GREENLEAF"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "leach"
+palegis_name = "LEACH"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "hughes"
+palegis_name = "HUGHES"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "costa"
+palegis_name = "COSTA"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "rafferty"
+palegis_name = "RAFFERTY"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "farnese"
+palegis_name = "FARNESE"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "yudichak"
+palegis_name = "YUDICHAK"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "street"
+palegis_name = "STREET"
+role = "co"
+seq = 7
+
+[[sponsors]]
+member_id = "reschenthaler"
+palegis_name = "RESCHENTHALER"
+role = "co"
+seq = 8
+
+[[sponsors]]
+member_id = "haywood"
+palegis_name = "HAYWOOD"
+role = "co"
+seq = 9

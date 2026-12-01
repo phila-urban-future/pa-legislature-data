@@ -1,0 +1,77 @@
+bill_id = "hb1970"
+chamber = "house"
+outcome = "died"
+palegis_id = "20210HB1970"
+prime_sponsor = "rigby"
+session_year = "2021"
+status = "Corrective Reprint, Printer's No. 2264, Oct. 14, 2021 [House]"
+title = 'An Act amending the act of March 30, 1811 (P.L.145, No.99), entitled "An act to amend and consolidate the several acts relating to the settlement of the public accounts and the payment of the public monies, and for other purposes," deleting or repealing obsolete provisions relating to the settlement of public accounts and payment of public monies.'
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2021/hb1970"
+
+[[actions]]
+action = "Referred to"
+body = "APPROPRIATIONS"
+chamber = "house"
+date = "2021-10-12"
+full_action = "Referred to APPROPRIATIONS, Oct. 12, 2021 [House]"
+pn = "2258"
+seq = 1
+
+[[actions]]
+action = "Corrective Reprint, Printer's No."
+chamber = "house"
+date = "2021-10-14"
+full_action = "Corrective Reprint, Printer's No. 2264, Oct. 14, 2021 [House]"
+pn = "2264"
+seq = 2
+
+[[printers_numbers]]
+pn = "2264"
+seq = 1
+
+[[printers_numbers]]
+pn = "2258"
+seq = 2
+
+[[sponsors]]
+member_id = "rigby"
+palegis_name = "RIGBY"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "schmitt"
+palegis_name = "SCHMITT"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "ryan"
+palegis_name = "RYAN"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "grove"
+palegis_name = "GROVE"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "millard"
+palegis_name = "MILLARD"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "jozwiak"
+palegis_name = "JOZWIAK"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "neilson"
+palegis_name = "NEILSON"
+role = "co"
+seq = 6

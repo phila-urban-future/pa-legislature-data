@@ -1,0 +1,36 @@
+bill_id = "sr69"
+chamber = "senate"
+outcome = "passed"
+palegis_id = "20150SR0069"
+prime_sponsor = "tomlinson_s6"
+session_year = "2015"
+status = "(Remarks see Senate Journal Page 339), April 14, 2015 [Senate]"
+title = 'A Resolution designating the month of April 2015 as "Pennsylvania 8-1-1 Safe Digging Month."'
+type = "Senate Resolution"
+url = "https://www.palegis.us/legislation/bills/2015/sr69"
+
+[[actions]]
+action = "Introduced and adopted"
+chamber = "senate"
+date = "2015-04-14"
+full_action = "Introduced and adopted, April 14, 2015 [Senate]"
+pn = "0740"
+seq = 1
+
+[[actions]]
+action = "(Remarks see Senate Journal Page"
+chamber = "senate"
+date = "2015-04-14"
+full_action = "(Remarks see Senate Journal Page 339), April 14, 2015 [Senate]"
+pn = "0740"
+seq = 2
+
+[[printers_numbers]]
+pn = "0740"
+seq = 1
+
+[[sponsors]]
+member_id = "tomlinson_s6"
+palegis_name = "TOMLINSON"
+role = "prime"
+seq = 0

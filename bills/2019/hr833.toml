@@ -1,0 +1,115 @@
+bill_id = "hr833"
+chamber = "house"
+outcome = "passed"
+palegis_id = "20190HR0833"
+prime_sponsor = "deluca"
+session_year = "2019"
+status = "(Remarks see House Journal Page 1059), July 8, 2020 [House]"
+title = "A Resolution honoring the life of Barbara Elaine Smith and expressing condolences upon her passing."
+type = "House Resolution"
+url = "https://www.palegis.us/legislation/bills/2019/hr833"
+
+[[actions]]
+action = "Referred to"
+body = "STATE GOVERNMENT"
+chamber = "house"
+date = "2020-03-23"
+full_action = "Referred to STATE GOVERNMENT, March 23, 2020 [House]"
+pn = "3494"
+seq = 1
+
+[[actions]]
+action = "Reported as committed"
+body = "STATE GOVERNMENT"
+chamber = "house"
+date = "2020-06-24"
+full_action = "Reported as committed, June 24, 2020 [House]"
+pn = "3494"
+seq = 2
+
+[[actions]]
+action = "Adopted"
+chamber = "house"
+date = "2020-07-08"
+full_action = "Adopted, July 8, 2020 (201-0) [House]"
+pn = "3494"
+seq = 3
+tally = "201-0"
+
+[[actions]]
+action = "(Remarks see House Journal Page"
+chamber = "house"
+date = "2020-07-08"
+full_action = "(Remarks see House Journal Page 1059), July 8, 2020 [House]"
+pn = "3494"
+seq = 4
+
+[[printers_numbers]]
+pn = "3494"
+seq = 1
+
+[[sponsors]]
+member_id = "deluca"
+palegis_name = "DeLUCA"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "kortz"
+palegis_name = "KORTZ"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "donatucci"
+palegis_name = "DONATUCCI"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "merski"
+palegis_name = "MERSKI"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "kinsey"
+palegis_name = "KINSEY"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "burns"
+palegis_name = "BURNS"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "readshaw"
+palegis_name = "READSHAW"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "hill_evans"
+palegis_name = "HILL-EVANS"
+role = "co"
+seq = 7
+
+[[sponsors]]
+member_id = "millard"
+palegis_name = "MILLARD"
+role = "co"
+seq = 8
+
+[[sponsors]]
+member_id = "youngblood"
+palegis_name = "YOUNGBLOOD"
+role = "co"
+seq = 9
+
+[[sponsors]]
+member_id = "neilson"
+palegis_name = "NEILSON"
+role = "co"
+seq = 10

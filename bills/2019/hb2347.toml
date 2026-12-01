@@ -1,0 +1,53 @@
+bill_id = "hb2347"
+chamber = "house"
+outcome = "died"
+palegis_id = "20190HB2347"
+prime_sponsor = "zimmerman"
+session_year = "2019"
+status = "Referred to GAME AND FISHERIES, March 13, 2020 [House]"
+title = "An Act amending Title 34 (Game) of the Pennsylvania Consolidated Statutes, in permits relating to wildlife, further providing for definitions."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2019/hb2347"
+
+[[actions]]
+action = "Referred to"
+body = "GAME AND FISHERIES"
+chamber = "house"
+date = "2020-03-13"
+full_action = "Referred to GAME AND FISHERIES, March 13, 2020 [House]"
+pn = "3453"
+seq = 1
+
+[[printers_numbers]]
+pn = "3453"
+seq = 1
+
+[[sponsors]]
+member_id = "zimmerman"
+palegis_name = "ZIMMERMAN"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "lewis_h105"
+palegis_name = "LEWIS"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "hershey"
+palegis_name = "HERSHEY"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "ecker"
+palegis_name = "ECKER"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "otten"
+palegis_name = "OTTEN"
+role = "co"
+seq = 4

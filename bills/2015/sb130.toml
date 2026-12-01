@@ -1,0 +1,272 @@
+act_number = 72
+bill_id = "sb130"
+chamber = "senate"
+outcome = "passed"
+palegis_id = "20150SB0130"
+prime_sponsor = "gordner"
+session_year = "2015"
+status = "Act No. 72"
+title = "An Act amending Title 42 (Judiciary and Judicial Procedure) of the Pennsylvania Consolidated Statutes, providing for sentence of community service."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2015/sb130"
+
+[[actions]]
+action = "Referred to"
+body = "JUDICIARY"
+chamber = "senate"
+date = "2015-01-14"
+full_action = "Referred to JUDICIARY, Jan. 14, 2015 [Senate]"
+pn = "0077"
+seq = 1
+
+[[actions]]
+action = "Reported as committed"
+body = "JUDICIARY"
+chamber = "senate"
+date = "2015-02-17"
+full_action = "Reported as committed, Feb. 17, 2015 [Senate]"
+pn = "0077"
+seq = 2
+
+[[actions]]
+action = "First consideration"
+chamber = "senate"
+date = "2015-02-17"
+full_action = "First consideration, Feb. 17, 2015 [Senate]"
+pn = "0077"
+seq = 3
+
+[[actions]]
+action = "Second consideration"
+chamber = "senate"
+date = "2015-02-24"
+full_action = "Second consideration, Feb. 24, 2015 [Senate]"
+pn = "0077"
+seq = 4
+
+[[actions]]
+action = "Third consideration and final passage"
+chamber = "senate"
+date = "2015-03-02"
+full_action = "Third consideration and final passage, March 2, 2015 (48-0) [Senate]"
+pn = "0077"
+seq = 5
+tally = "48-0"
+
+[[actions]]
+action = "In the House"
+chamber = "house"
+full_action = "In the House [House]"
+pn = "0077"
+seq = 6
+
+[[actions]]
+action = "Referred to"
+body = "JUDICIARY"
+chamber = "house"
+date = "2015-03-04"
+full_action = "Referred to JUDICIARY, March 4, 2015 [House]"
+pn = "0077"
+seq = 7
+
+[[actions]]
+action = "Reported as committed"
+body = "JUDICIARY"
+chamber = "house"
+date = "2015-11-17"
+full_action = "Reported as committed, Nov. 17, 2015 [House]"
+pn = "0077"
+seq = 8
+
+[[actions]]
+action = "First consideration"
+chamber = "house"
+date = "2015-11-17"
+full_action = "First consideration, Nov. 17, 2015 [House]"
+pn = "0077"
+seq = 9
+
+[[actions]]
+action = "Laid on the table"
+chamber = "house"
+date = "2015-11-17"
+full_action = "Laid on the table, Nov. 17, 2015 [House]"
+pn = "0077"
+seq = 10
+
+[[actions]]
+action = "Removed from table"
+chamber = "house"
+date = "2015-11-18"
+full_action = "Removed from table, Nov. 18, 2015 [House]"
+pn = "0077"
+seq = 11
+
+[[actions]]
+action = "Second consideration"
+chamber = "house"
+date = "2015-11-19"
+full_action = "Second consideration, Nov. 19, 2015 [House]"
+pn = "0077"
+seq = 12
+
+[[actions]]
+action = "Re-referred to"
+body = "APPROPRIATIONS"
+chamber = "house"
+date = "2015-11-19"
+full_action = "Re-referred to APPROPRIATIONS, Nov. 19, 2015 [House]"
+pn = "0077"
+seq = 13
+
+[[actions]]
+action = "Re-reported as committed"
+body = "APPROPRIATIONS"
+chamber = "house"
+date = "2015-11-23"
+full_action = "Re-reported as committed, Nov. 23, 2015 [House]"
+pn = "0077"
+seq = 14
+
+[[actions]]
+action = "Third consideration and final passage"
+chamber = "house"
+date = "2015-11-23"
+full_action = "Third consideration and final passage, Nov. 23, 2015 (196-0) [House]"
+pn = "0077"
+seq = 15
+tally = "196-0"
+
+[[actions]]
+action = "Signed in Senate"
+chamber = "senate"
+date = "2015-11-23"
+full_action = "Signed in Senate, Nov. 23, 2015 [Senate]"
+pn = "0077"
+seq = 16
+
+[[actions]]
+action = "Signed in House"
+chamber = "house"
+date = "2015-11-24"
+full_action = "Signed in House, Nov. 24, 2015 [House]"
+pn = "0077"
+seq = 17
+
+[[actions]]
+action = "Presented to the Governor"
+chamber = "governor"
+date = "2015-11-24"
+full_action = "Presented to the Governor, Nov. 24, 2015"
+pn = "0077"
+seq = 18
+
+[[actions]]
+action = "Approved by the Governor"
+chamber = "governor"
+date = "2015-12-04"
+full_action = "Approved by the Governor, Dec. 4, 2015"
+pn = "0077"
+seq = 19
+
+[[actions]]
+action = "Act No."
+chamber = "governor"
+date = "2015-12-04"
+full_action = "Act No. 72"
+pn = "0077"
+seq = 20
+
+[[printers_numbers]]
+pn = "0077"
+seq = 1
+
+[[sponsors]]
+member_id = "gordner"
+palegis_name = "GORDNER"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "greenleaf"
+palegis_name = "GREENLEAF"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "brewster"
+palegis_name = "BREWSTER"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "hughes"
+palegis_name = "HUGHES"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "costa"
+palegis_name = "COSTA"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "schwank"
+palegis_name = "SCHWANK"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "wiley"
+palegis_name = "WILEY"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "fontana"
+palegis_name = "FONTANA"
+role = "co"
+seq = 7
+
+[[sponsors]]
+member_id = "boscola"
+palegis_name = "BOSCOLA"
+role = "co"
+seq = 8
+
+[[sponsors]]
+member_id = "folmer"
+palegis_name = "FOLMER"
+role = "co"
+seq = 9
+
+[[sponsors]]
+member_id = "vulakovich"
+palegis_name = "VULAKOVICH"
+role = "co"
+seq = 10
+
+[[sponsors]]
+member_id = "williams_anthony"
+palegis_name = "WILLIAMS"
+role = "co"
+seq = 11
+
+[[sponsors]]
+member_id = "rafferty"
+palegis_name = "RAFFERTY"
+role = "co"
+seq = 12
+
+[[sponsors]]
+member_id = "alloway"
+palegis_name = "ALLOWAY"
+role = "co"
+seq = 13
+
+[[sponsors]]
+member_id = "yudichak"
+palegis_name = "YUDICHAK"
+role = "co"
+seq = 14

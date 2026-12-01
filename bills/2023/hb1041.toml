@@ -1,0 +1,47 @@
+bill_id = "hb1041"
+chamber = "house"
+outcome = "died"
+palegis_id = "20230HB1041"
+prime_sponsor = "rigby"
+session_year = "2023"
+status = "Referred to PROFESSIONAL LICENSURE, April 28, 2023 [House]"
+title = "An Act amending the act of May 3, 1933 (P.L.242, No.86), referred to as the Cosmetology Law, further providing for definitions and for fees."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2023/hb1041"
+
+[[actions]]
+action = "Referred to"
+body = "PROFESSIONAL LICENSURE"
+chamber = "house"
+date = "2023-04-28"
+full_action = "Referred to PROFESSIONAL LICENSURE, April 28, 2023 [House]"
+pn = "1055"
+seq = 1
+
+[[printers_numbers]]
+pn = "1055"
+seq = 1
+
+[[sponsors]]
+member_id = "rigby"
+palegis_name = "RIGBY"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "probst"
+palegis_name = "PROBST"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "ciresi"
+palegis_name = "CIRESI"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "struzzi"
+palegis_name = "STRUZZI"
+role = "co"
+seq = 3

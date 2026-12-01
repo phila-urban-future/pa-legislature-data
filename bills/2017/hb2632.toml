@@ -1,0 +1,59 @@
+bill_id = "hb2632"
+chamber = "house"
+outcome = "died"
+palegis_id = "20170HB2632"
+prime_sponsor = "dush_h66"
+session_year = "2017"
+status = "Referred to TRANSPORTATION, Sept. 11, 2018 [House]"
+title = "An Act amending Title 75 (Vehicles) of the Pennsylvania Consolidated Statutes, in licensing of drivers, further providing for occupational limited license."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2017/hb2632"
+
+[[actions]]
+action = "Referred to"
+body = "TRANSPORTATION"
+chamber = "house"
+date = "2018-09-11"
+full_action = "Referred to TRANSPORTATION, Sept. 11, 2018 [House]"
+pn = "3978"
+seq = 1
+
+[[printers_numbers]]
+pn = "3978"
+seq = 1
+
+[[sponsors]]
+member_id = "dush_h66"
+palegis_name = "DUSH"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "grove"
+palegis_name = "GROVE"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "mcneill"
+palegis_name = "J. McNEILL"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "pickett"
+palegis_name = "PICKETT"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "readshaw"
+palegis_name = "READSHAW"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "deluca"
+palegis_name = "DeLUCA"
+role = "co"
+seq = 5

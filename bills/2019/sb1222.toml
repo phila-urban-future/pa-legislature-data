@@ -1,0 +1,53 @@
+bill_id = "sb1222"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20190SB1222"
+prime_sponsor = "disanto"
+session_year = "2019"
+status = "Referred to LOCAL GOVERNMENT, June 30, 2020 [Senate]"
+title = "An Act amending Title 45 (Legal Notices) of the Pennsylvania Consolidated Statutes, in legal advertising, providing for methods for advertising."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2019/sb1222"
+
+[[actions]]
+action = "Referred to"
+body = "LOCAL GOVERNMENT"
+chamber = "senate"
+date = "2020-06-30"
+full_action = "Referred to LOCAL GOVERNMENT, June 30, 2020 [Senate]"
+pn = "1829"
+seq = 1
+
+[[printers_numbers]]
+pn = "1829"
+seq = 1
+
+[[sponsors]]
+member_id = "disanto"
+palegis_name = "DiSANTO"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "martin"
+palegis_name = "MARTIN"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "phillips_hill"
+palegis_name = "PHILLIPS-HILL"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "arnold"
+palegis_name = "ARNOLD"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "bartolotta"
+palegis_name = "BARTOLOTTA"
+role = "co"
+seq = 4

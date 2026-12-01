@@ -1,0 +1,65 @@
+bill_id = "hr238"
+chamber = "house"
+outcome = "passed"
+palegis_id = "20210HR0238"
+prime_sponsor = "mehaffie"
+session_year = "2021"
+status = "Adopted, Nov. 15, 2022 (197-0) [House]"
+title = "A Resolution directing the Joint State Government Commission to conduct a holistic study on the benefits of nuclear energy and small modular reactors."
+type = "House Resolution"
+url = "https://www.palegis.us/legislation/bills/2021/hr238"
+
+[[actions]]
+action = "Referred to"
+body = "CONSUMER AFFAIRS"
+chamber = "house"
+date = "2022-10-25"
+full_action = "Referred to CONSUMER AFFAIRS, Oct. 25, 2022 [House]"
+pn = "3602"
+seq = 1
+
+[[actions]]
+action = "Reported as committed"
+body = "CONSUMER AFFAIRS"
+chamber = "house"
+date = "2022-10-26"
+full_action = "Reported as committed, Oct. 26, 2022 [House]"
+pn = "3602"
+seq = 2
+
+[[actions]]
+action = "Adopted"
+chamber = "house"
+date = "2022-11-15"
+full_action = "Adopted, Nov. 15, 2022 (197-0) [House]"
+pn = "3602"
+seq = 3
+tally = "197-0"
+
+[[printers_numbers]]
+pn = "3602"
+seq = 1
+
+[[sponsors]]
+member_id = "mehaffie"
+palegis_name = "MEHAFFIE"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "struzzi"
+palegis_name = "STRUZZI"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "quinn_h168"
+palegis_name = "QUINN"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "gillen"
+palegis_name = "GILLEN"
+role = "co"
+seq = 3

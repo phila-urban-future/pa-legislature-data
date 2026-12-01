@@ -1,0 +1,65 @@
+bill_id = "hb2438"
+chamber = "house"
+outcome = "died"
+palegis_id = "20210HB2438"
+prime_sponsor = "mercuri"
+session_year = "2021"
+status = "Referred to FINANCE, March 22, 2022 [House]"
+title = "An Act amending the act of March 4, 1971 (P.L.6, No.2), known as the Tax Reform Code of 1971, in general provisions, providing for electronic tax lien filing and centralized repository; and making a related repeal."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2021/hb2438"
+
+[[actions]]
+action = "Referred to"
+body = "FINANCE"
+chamber = "house"
+date = "2022-03-22"
+full_action = "Referred to FINANCE, March 22, 2022 [House]"
+pn = "2852"
+seq = 1
+
+[[printers_numbers]]
+pn = "2852"
+seq = 1
+
+[[sponsors]]
+member_id = "mercuri"
+palegis_name = "MERCURI"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "james"
+palegis_name = "JAMES"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "millard"
+palegis_name = "MILLARD"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "mizgorski"
+palegis_name = "MIZGORSKI"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "rothman_h87"
+palegis_name = "ROTHMAN"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "ryan"
+palegis_name = "RYAN"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "rowe"
+palegis_name = "ROWE"
+role = "co"
+seq = 6

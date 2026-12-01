@@ -1,0 +1,125 @@
+bill_id = "hr152"
+chamber = "house"
+outcome = "passed"
+palegis_id = "20210HR0152"
+prime_sponsor = "brown_h189"
+session_year = "2021"
+status = "Adopted, Nov. 17, 2021 (152-48) [House]"
+title = "A Resolution urging the Congress of the United States, the United States Department of Transportation and the Governor of the Commonwealth of Pennsylvania to take action on the nationwide school bus driver shortage."
+type = "House Resolution"
+url = "https://www.palegis.us/legislation/bills/2021/hr152"
+
+[[actions]]
+action = "Referred to"
+body = "TRANSPORTATION"
+chamber = "house"
+date = "2021-10-28"
+full_action = "Referred to TRANSPORTATION, Oct. 28, 2021 [House]"
+pn = "2342"
+seq = 1
+
+[[actions]]
+action = "Reported as committed"
+body = "TRANSPORTATION"
+chamber = "house"
+date = "2021-11-10"
+full_action = "Reported as committed, Nov. 10, 2021 [House]"
+pn = "2342"
+seq = 2
+
+[[actions]]
+action = "Adopted"
+chamber = "house"
+date = "2021-11-17"
+full_action = "Adopted, Nov. 17, 2021 (152-48) [House]"
+pn = "2342"
+seq = 3
+tally = "152-48"
+
+[[printers_numbers]]
+pn = "2342"
+seq = 1
+
+[[sponsors]]
+member_id = "brown_h189"
+palegis_name = "R. BROWN"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "hennessey"
+palegis_name = "HENNESSEY"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "pickett"
+palegis_name = "PICKETT"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "boback"
+palegis_name = "BOBACK"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "owlett"
+palegis_name = "OWLETT"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "pennycuick_h147"
+palegis_name = "PENNYCUICK"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "carroll_h118"
+palegis_name = "CARROLL"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "hill_evans"
+palegis_name = "HILL-EVANS"
+role = "co"
+seq = 7
+
+[[sponsors]]
+member_id = "rigby"
+palegis_name = "RIGBY"
+role = "co"
+seq = 8
+
+[[sponsors]]
+member_id = "sonney"
+palegis_name = "SONNEY"
+role = "co"
+seq = 9
+
+[[sponsors]]
+member_id = "rothman_h87"
+palegis_name = "ROTHMAN"
+role = "co"
+seq = 10
+
+[[sponsors]]
+member_id = "gleim"
+palegis_name = "GLEIM"
+role = "co"
+seq = 11
+
+[[sponsors]]
+member_id = "rossi"
+palegis_name = "ROSSI"
+role = "co"
+seq = 12
+
+[[sponsors]]
+member_id = "mentzer"
+palegis_name = "MENTZER"
+role = "co"
+seq = 13

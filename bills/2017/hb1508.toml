@@ -1,0 +1,29 @@
+bill_id = "hb1508"
+chamber = "house"
+outcome = "died"
+palegis_id = "20170HB1508"
+prime_sponsor = "nesbit"
+session_year = "2017"
+status = "Referred to HEALTH, June 12, 2017 [House]"
+title = "An Act amending the act of September 27, 1961 (P.L.1700, No.699), known as the Pharmacy Act, providing for professional prescription, administration and dispensing."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2017/hb1508"
+
+[[actions]]
+action = "Referred to"
+body = "HEALTH"
+chamber = "house"
+date = "2017-06-12"
+full_action = "Referred to HEALTH, June 12, 2017 [House]"
+pn = "1971"
+seq = 1
+
+[[printers_numbers]]
+pn = "1971"
+seq = 1
+
+[[sponsors]]
+member_id = "nesbit"
+palegis_name = "NESBIT"
+role = "prime"
+seq = 0

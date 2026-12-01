@@ -1,0 +1,59 @@
+bill_id = "hr10"
+chamber = "house"
+outcome = "died"
+palegis_id = "20170HR0010"
+prime_sponsor = "dush_h66"
+session_year = "2017"
+status = "Referred to STATE GOVERNMENT, Feb. 2, 2017 [House]"
+title = "A Concurrent Resolution directing the Congress of the United States to call for an amendment convention pursuant to Article V of the Constitution of the United States that shall be entitled the Countermand Amendment Convention and limited to proposing an amendment to the Constitution of the United States to grant state legislatures authority to countermand and rescind any mandate issued by any branch of the Federal Government or its agencies that encroaches on states' rights and the personal liberties of their citizens."
+type = "House Resolution"
+url = "https://www.palegis.us/legislation/bills/2017/hr10"
+
+[[actions]]
+action = "Referred to"
+body = "STATE GOVERNMENT"
+chamber = "house"
+date = "2017-02-02"
+full_action = "Referred to STATE GOVERNMENT, Feb. 2, 2017 [House]"
+pn = "0272"
+seq = 1
+
+[[printers_numbers]]
+pn = "0272"
+seq = 1
+
+[[sponsors]]
+member_id = "dush_h66"
+palegis_name = "DUSH"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "grove"
+palegis_name = "GROVE"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "reese"
+palegis_name = "REESE"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "gillen"
+palegis_name = "GILLEN"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "gabler"
+palegis_name = "GABLER"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "diamond"
+palegis_name = "DIAMOND"
+role = "co"
+seq = 5

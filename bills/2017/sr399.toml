@@ -1,0 +1,85 @@
+bill_id = "sr399"
+chamber = "senate"
+outcome = "passed"
+palegis_id = "20170SR0399"
+prime_sponsor = "scarnati"
+session_year = "2017"
+status = "Transmitted as directed, June 25, 2018 [Senate]"
+title = "A Concurrent Resolution honoring the life and service of Carl L. Mease."
+type = "Senate Resolution"
+url = "https://www.palegis.us/legislation/bills/2017/sr399"
+
+[[actions]]
+action = "Introduced and adopted"
+chamber = "senate"
+date = "2018-06-20"
+full_action = "Introduced and adopted, June 20, 2018 [Senate]"
+pn = "1898"
+seq = 1
+
+[[actions]]
+action = "In the House"
+chamber = "house"
+full_action = "In the House [House]"
+pn = "1898"
+seq = 2
+
+[[actions]]
+action = "Referred to"
+body = "RULES"
+chamber = "house"
+date = "2018-06-21"
+full_action = "Referred to RULES, June 21, 2018 [House]"
+pn = "1898"
+seq = 3
+
+[[actions]]
+action = "Reported as committed"
+body = "RULES"
+chamber = "house"
+date = "2018-06-21"
+full_action = "Reported as committed, June 21, 2018 [House]"
+pn = "1898"
+seq = 4
+
+[[actions]]
+action = "Adopted"
+chamber = "house"
+date = "2018-06-22"
+full_action = "Adopted, June 22, 2018 (195-0) [House]"
+pn = "1898"
+seq = 5
+tally = "195-0"
+
+[[actions]]
+action = "(Remarks see House Journal Page"
+chamber = "house"
+date = "2018-06-22"
+full_action = "(Remarks see House Journal Page 994), June 22, 2018 [House]"
+pn = "1898"
+seq = 6
+
+[[actions]]
+action = "In the Senate"
+chamber = "senate"
+full_action = "In the Senate [Senate]"
+pn = "1898"
+seq = 7
+
+[[actions]]
+action = "Transmitted as directed"
+chamber = "senate"
+date = "2018-06-25"
+full_action = "Transmitted as directed, June 25, 2018 [Senate]"
+pn = "1898"
+seq = 8
+
+[[printers_numbers]]
+pn = "1898"
+seq = 1
+
+[[sponsors]]
+member_id = "scarnati"
+palegis_name = "SCARNATI"
+role = "prime"
+seq = 0

@@ -1,0 +1,53 @@
+bill_id = "sb612"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20150SB0612"
+prime_sponsor = "smith_s37"
+session_year = "2015"
+status = "Referred to TRANSPORTATION, April 7, 2015 [Senate]"
+title = "An Act providing for powers of local authorities to establish maximum speed limits on roadways and State-designated highways within their physical boundaries."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2015/sb612"
+
+[[actions]]
+action = "Referred to"
+body = "TRANSPORTATION"
+chamber = "senate"
+date = "2015-04-07"
+full_action = "Referred to TRANSPORTATION, April 7, 2015 [Senate]"
+pn = "0690"
+seq = 1
+
+[[printers_numbers]]
+pn = "0690"
+seq = 1
+
+[[sponsors]]
+member_id = "smith_s37"
+palegis_name = "SMITH"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "fontana"
+palegis_name = "FONTANA"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "tartaglione"
+palegis_name = "TARTAGLIONE"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "costa"
+palegis_name = "COSTA"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "browne"
+palegis_name = "BROWNE"
+role = "co"
+seq = 4

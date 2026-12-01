@@ -1,0 +1,59 @@
+bill_id = "hb384"
+chamber = "house"
+outcome = "died"
+palegis_id = "20210HB0384"
+prime_sponsor = "davis_h35"
+session_year = "2021"
+status = "Referred to JUDICIARY, Feb. 3, 2021 [House]"
+title = "An Act amending Title 20 (Decedents, Estates and Fiduciaries) of the Pennsylvania Consolidated Statutes, in incapacitated persons, further providing for provisions concerning powers, duties and liabilities."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2021/hb384"
+
+[[actions]]
+action = "Referred to"
+body = "JUDICIARY"
+chamber = "house"
+date = "2021-02-03"
+full_action = "Referred to JUDICIARY, Feb. 3, 2021 [House]"
+pn = "0356"
+seq = 1
+
+[[printers_numbers]]
+pn = "0356"
+seq = 1
+
+[[sponsors]]
+member_id = "davis_h35"
+palegis_name = "A. DAVIS"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "sanchez"
+palegis_name = "SANCHEZ"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "harris_jordan"
+palegis_name = "HARRIS"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "deluca"
+palegis_name = "DeLUCA"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "o_mara"
+palegis_name = "O'MARA"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "burgos"
+palegis_name = "BURGOS"
+role = "co"
+seq = 5

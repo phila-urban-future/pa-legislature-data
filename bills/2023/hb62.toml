@@ -1,0 +1,53 @@
+bill_id = "hb62"
+chamber = "house"
+outcome = "died"
+palegis_id = "20230HB0062"
+prime_sponsor = "mercuri"
+session_year = "2023"
+status = "Referred to JUDICIARY, March 7, 2023 [House]"
+title = "An Act amending Title 68 (Real and Personal Property) of the Pennsylvania Consolidated Statutes, in protection of purchasers relating to condominiums, further providing for public offering statement and general provisions and for resales of units; in protection of cooperative interest purchasers, further providing for public offering statement and general provisions and for resales of cooperative interests; and, in protection of purchasers relating to planned communities, further providing for public offering statement and general provisions and for resales of units."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2023/hb62"
+
+[[actions]]
+action = "Referred to"
+body = "JUDICIARY"
+chamber = "house"
+date = "2023-03-07"
+full_action = "Referred to JUDICIARY, March 7, 2023 [House]"
+pn = "0051"
+seq = 1
+
+[[printers_numbers]]
+pn = "0051"
+seq = 1
+
+[[sponsors]]
+member_id = "mercuri"
+palegis_name = "MERCURI"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "ciresi"
+palegis_name = "CIRESI"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "jozwiak"
+palegis_name = "JOZWIAK"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "mackenzie"
+palegis_name = "M. MACKENZIE"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "smith"
+palegis_name = "SMITH"
+role = "co"
+seq = 4

@@ -1,0 +1,59 @@
+bill_id = "hb843"
+chamber = "house"
+outcome = "died"
+palegis_id = "20170HB0843"
+prime_sponsor = "murt"
+session_year = "2017"
+status = "Referred to PROFESSIONAL LICENSURE, March 13, 2017 [House]"
+title = "An Act amending the act of December 20, 1985 (P.L.457, No.112), known as the Medical Practice Act of 1985, further providing for definitions and for State Board of Medicine; and providing for recreational therapists."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2017/hb843"
+
+[[actions]]
+action = "Referred to"
+body = "PROFESSIONAL LICENSURE"
+chamber = "house"
+date = "2017-03-13"
+full_action = "Referred to PROFESSIONAL LICENSURE, March 13, 2017 [House]"
+pn = "0925"
+seq = 1
+
+[[printers_numbers]]
+pn = "0925"
+seq = 1
+
+[[sponsors]]
+member_id = "murt"
+palegis_name = "MURT"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "costa_h21"
+palegis_name = "D. COSTA"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "driscoll"
+palegis_name = "DRISCOLL"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "harper"
+palegis_name = "HARPER"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "mcneill"
+palegis_name = "McNEILL"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "ravenstahl"
+palegis_name = "RAVENSTAHL"
+role = "co"
+seq = 5

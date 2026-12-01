@@ -1,0 +1,65 @@
+bill_id = "hr29"
+chamber = "house"
+outcome = "died"
+palegis_id = "20230HR0029"
+prime_sponsor = "webster"
+session_year = "2023"
+status = "Referred to EDUCATION, March 10, 2023 [House]"
+title = "A Resolution directing the Joint State Government Commission to conduct a comprehensive study of the viability, benefits and costs of establishing consolidated, county-led busing of all private and public school students."
+type = "House Resolution"
+url = "https://www.palegis.us/legislation/bills/2023/hr29"
+
+[[actions]]
+action = "Referred to"
+body = "EDUCATION"
+chamber = "house"
+date = "2023-03-10"
+full_action = "Referred to EDUCATION, March 10, 2023 [House]"
+pn = "0269"
+seq = 1
+
+[[printers_numbers]]
+pn = "0269"
+seq = 1
+
+[[sponsors]]
+member_id = "webster"
+palegis_name = "WEBSTER"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "burgos"
+palegis_name = "BURGOS"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "madden"
+palegis_name = "MADDEN"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "sanchez"
+palegis_name = "SANCHEZ"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "hill_evans"
+palegis_name = "HILL-EVANS"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "deasy"
+palegis_name = "DEASY"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "ciresi"
+palegis_name = "CIRESI"
+role = "co"
+seq = 6

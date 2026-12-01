@@ -1,0 +1,79 @@
+---
+import Layout from "../layouts/Layout.astro";
+import BillCard from "../components/BillCard.astro";
+import RollCall from "../components/RollCall.astro";
+import { billLabel, getStore, lastAction, rollCallId, rollCallLabel, sessionLabel } from "../lib/data";
+import { stageOf } from "../lib/stage";
+import { allRollCalls, partySplit } from "../lib/votes";
+
+const base = import.meta.env.BASE_URL.replace(/\/$/, "");
+const { bills, members, sessions } = getStore();
+const current = sessions[0];
+const cur = bills.filter((b) => b.session_year === current);
+const stages = cur.map((b) => ({ b, s: stageOf(b) }));
+const n = (f: (x: (typeof stages)[number]) => boolean) => stages.filter(f).length;
+const rcs = allRollCalls();
+const floor = rcs.filter((x) => x.rc.kind === "floor" && x.rc.date);
+const featured = floor[0];
+const recentlyMoved = [...cur].sort((a, b) => (lastAction(b)?.date ?? "").localeCompare(lastAction(a)?.date ?? "")).slice(0, 9);
+const furthest = stages.filter((x) => x.s.step >= 3 && x.b.outcome === "pending")
+  .sort((a, b) => b.s.step - a.s.step || (lastAction(b.b)?.date ?? "").localeCompare(lastAction(a.b)?.date ?? "")).slice(0, 9);
+const billsWithRc = new Set(rcs.map((x) => `${x.bill.session_year}/${x.bill.bill_id}`)).size;
+---
+<Layout title="Overview" description="Bills, sponsors, roll calls and districts of the Pennsylvania General Assembly, as plain-text open data.">
+  <h1>Pennsylvania General Assembly, {sessionLabel(current)}</h1>
+  <p class="lede">Every bill and resolution in the record, who sponsored it, where it stands, and how each member voted, mapped by district.</p>
+
+  <div class="stats">
+    <div class="stat"><div class="stat__n">{cur.length.toLocaleString()}</div><div class="stat__l">bills and resolutions</div></div>
+    <div class="stat"><div class="stat__n">{n((x) => x.s.step >= 2).toLocaleString()}</div><div class="stat__l">out of committee</div></div>
+    <div class="stat"><div class="stat__n">{n((x) => x.s.passed.length > 0).toLocaleString()}</div><div class="stat__l">passed a chamber</div></div>
+    <div class="stat"><div class="stat__n">{n((x) => x.b.outcome === "passed").toLocaleString()}</div><div class="stat__l">became law or adopted</div></div>
+    <div class="stat"><div class="stat__n">{rcs.length.toLocaleString()}</div><div class="stat__l">roll calls with each member&rsquo;s vote, on {billsWithRc} bills</div></div>
+  </div>
+
+  {featured && <>
+    <h2>Latest floor vote: <a href={`${base}/bills/${featured.bill.session_year}/${featured.bill.bill_id}/`}>{billLabel(featured.bill.bill_id)}</a></h2>
+    <p class="small">{featured.bill.title}</p>
+    <RollCall bill={featured.bill} rc={featured.rc} />
+  </>}
+
+  <h2>Recent floor votes</h2>
+  <div class="table-scroll">
+    <table class="list">
+      <thead><tr><th>Date</th><th>Bill</th><th>Vote</th><th>Tally</th><th>By party</th></tr></thead>
+      <tbody>
+        {floor.slice(0, 10).map(({ bill, rc }) => (
+          <tr>
+            <td style="white-space:nowrap">{rc.date}</td>
+            <td><a href={`${base}/bills/${bill.session_year}/${bill.bill_id}/#${rollCallId(rc)}`}><b>{billLabel(bill.bill_id)}</b></a></td>
+            <td>{rollCallLabel(bill, rc).split(",")[0]}{rc.motion && <span class="muted small"><br />{rc.motion.slice(0, 90)}</span>}</td>
+            <td>{rc.tally.split(",")[0]}</td>
+            <td class="small">{Object.entries(partySplit(bill, rc)).map(([p, s]) => <span style="margin-right:8px"><b class={`party-${p}`}>{p}</b> {s.Ayes}–{s.Nays}</span>)}</td>
+          </tr>
+        ))}
+      </tbody>
+    </table>
+  </div>
+  <p class="small"><a href={`${base}/votes/`}>All roll calls →</a></p>
+
+  {furthest.length > 0 && <>
+    <h2>Furthest along, still pending</h2>
+    <div class="grid">{furthest.map(({ b }) => <BillCard bill={b} />)}</div>
+    <p class="small"><a href={`${base}/bills/?session=${current}&step=3`}>Every bill that has passed a chamber →</a></p>
+  </>}
+
+  <h2>Most recent action</h2>
+  <div class="grid">{recentlyMoved.map((b) => <BillCard bill={b} />)}</div>
+  <p class="small"><a href={`${base}/bills/?session=${current}`}>All {sessionLabel(current)} bills →</a></p>
+
+  <h2>What&rsquo;s in the record</h2>
+  <p class="small">
+    {bills.length.toLocaleString()} bills across {sessions.map(sessionLabel).join(" and ")}, {members.size.toLocaleString()} legislators and every House and Senate district under the 2022 map.
+    Roll calls with per-member votes are collected bill by bill, so most bills don&rsquo;t have them yet; a bill&rsquo;s action history still shows each tally palegis printed.
+    See the <a href={`${base}/data/`}>data page</a> for downloads and caveats.
+  </p>
+</Layout>
+<style>
+  .lede { font-size: 1.05rem; max-width: 760px; color: #374151; }
+</style>

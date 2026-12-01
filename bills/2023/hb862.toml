@@ -1,0 +1,53 @@
+bill_id = "hb862"
+chamber = "house"
+outcome = "died"
+palegis_id = "20230HB0862"
+prime_sponsor = "williams_dan"
+session_year = "2023"
+status = "Referred to AGRICULTURE AND RURAL AFFAIRS, April 10, 2023 [House]"
+title = "An Act amending Title 3 (Agriculture) of the Pennsylvania Consolidated Statutes, providing for licensing and regulation of agricultural commodity handlers; creating the Agricultural Commodity Indemnity Fund; and providing for penalties and enforcement."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2023/hb862"
+
+[[actions]]
+action = "Referred to"
+body = "AGRICULTURE AND RURAL AFFAIRS"
+chamber = "house"
+date = "2023-04-10"
+full_action = "Referred to AGRICULTURE AND RURAL AFFAIRS, April 10, 2023 [House]"
+pn = "0838"
+seq = 1
+
+[[printers_numbers]]
+pn = "0838"
+seq = 1
+
+[[sponsors]]
+member_id = "williams_dan"
+palegis_name = "D. WILLIAMS"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "freeman"
+palegis_name = "FREEMAN"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "kinsey"
+palegis_name = "KINSEY"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "madden"
+palegis_name = "MADDEN"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "sanchez"
+palegis_name = "SANCHEZ"
+role = "co"
+seq = 4

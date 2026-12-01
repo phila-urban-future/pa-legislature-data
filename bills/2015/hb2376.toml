@@ -1,0 +1,35 @@
+bill_id = "hb2376"
+chamber = "house"
+outcome = "died"
+palegis_id = "20150HB2376"
+prime_sponsor = "everett"
+session_year = "2015"
+status = "Referred to TRANSPORTATION, Sept. 27, 2016 [House]"
+title = """An Act amending the act of July 20, 2016 (P.L. , No.90), entitled "An act designating a portion of State Route 74 in Cumberland County as the Marine Lance Corporal Gary Lee Ream Memorial Highway; designating a bridge on that portion of State Route 4010 over the Sugar Creek, Sugarcreek Borough, Venango County, as the Lieutenant Andrew J. White Memorial Bridge; designating a portion of State Route 220 in Lycoming and Sullivan Counties as the Lieutenant Commander John J. Peterman Memorial Highway; designating a portion of State Route 220 in Lycoming County as the Thomas A. Paternostro Memorial Highway; designating a bridge on that portion of State Route 74 over the Sherman's Creek, Spring Township, Perry County, as the PFC William Oscar Stambaugh Memorial Bridge; designating a portion of State Route 309 in Upper Saucon Township, Lehigh County, as the Officer David M. Petzold Memorial Highway; designating the pedestrian walkways on the Matsonford Bridge, located on State Route 3016 over the Schuylkill River, connecting the Boroughs of West Conshohocken and Conshohocken, Montgomery County, as the Clay-Doc Walk in memory of West Conshohocken Borough Police Chief Joseph G. Clayborne III and Conshohocken Borough Police Chief James H. Dougherty, Sr.; and designating a portion of State Route 1030 in the Borough of Donora, Washington County, as the Ken Griffey Sr. &amp; Jr. Drive," further providing for Lieutenant Commander John J. Peterman Memorial Highway and for Thomas A. Paternostro Memorial Highway."""
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2015/hb2376"
+
+[[actions]]
+action = "Referred to"
+body = "TRANSPORTATION"
+chamber = "house"
+date = "2016-09-27"
+full_action = "Referred to TRANSPORTATION, Sept. 27, 2016 [House]"
+pn = "3942"
+seq = 1
+
+[[printers_numbers]]
+pn = "3942"
+seq = 1
+
+[[sponsors]]
+member_id = "everett"
+palegis_name = "EVERETT"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "pickett"
+palegis_name = "PICKETT"
+role = "co"
+seq = 1

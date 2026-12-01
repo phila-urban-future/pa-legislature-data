@@ -1,0 +1,71 @@
+bill_id = "hb1694"
+chamber = "house"
+outcome = "died"
+palegis_id = "20230HB1694"
+prime_sponsor = "kuzma"
+session_year = "2023"
+status = "Re-referred to HUMAN SERVICES, Oct. 18, 2023 [House]"
+title = "An Act amending Title 35 (Health and Safety) of the Pennsylvania Consolidated Statutes, providing for opioid settlements."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2023/hb1694"
+
+[[actions]]
+action = "Referred to"
+body = "HEALTH"
+chamber = "house"
+date = "2023-09-25"
+full_action = "Referred to HEALTH, Sept. 25, 2023 [House]"
+pn = "2022"
+seq = 1
+
+[[actions]]
+action = "Reported with request to re-refer to"
+body = "HUMAN SERVICES"
+chamber = "house"
+date = "2023-10-18"
+full_action = "Reported with request to re-refer to HUMAN SERVICES, Oct. 18, 2023 [House]"
+pn = "2022"
+seq = 2
+
+[[actions]]
+action = "Re-referred to"
+body = "HUMAN SERVICES"
+chamber = "house"
+date = "2023-10-18"
+full_action = "Re-referred to HUMAN SERVICES, Oct. 18, 2023 [House]"
+pn = "2022"
+seq = 3
+
+[[printers_numbers]]
+pn = "2022"
+seq = 1
+
+[[sponsors]]
+member_id = "kuzma"
+palegis_name = "KUZMA"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "heffley"
+palegis_name = "HEFFLEY"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "kauffman"
+palegis_name = "KAUFFMAN"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "marcell"
+palegis_name = "MARCELL"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "rowe"
+palegis_name = "ROWE"
+role = "co"
+seq = 4

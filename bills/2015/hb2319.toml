@@ -1,0 +1,41 @@
+bill_id = "hb2319"
+chamber = "house"
+outcome = "died"
+palegis_id = "20150HB2319"
+prime_sponsor = "dush_h66"
+session_year = "2015"
+status = "Referred to ENVIRONMENTAL RESOURCES AND ENERGY, Sept. 9, 2016 [House]"
+title = "An Act amending the act of July 20, 1979 (P.L.183, No.60), known as the Oil and Gas Lease Act, further providing for definitions."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2015/hb2319"
+
+[[actions]]
+action = "Referred to"
+body = "ENVIRONMENTAL RESOURCES AND ENERGY"
+chamber = "house"
+date = "2016-09-09"
+full_action = "Referred to ENVIRONMENTAL RESOURCES AND ENERGY, Sept. 9, 2016 [House]"
+pn = "3817"
+seq = 1
+
+[[printers_numbers]]
+pn = "3817"
+seq = 1
+
+[[sponsors]]
+member_id = "dush_h66"
+palegis_name = "DUSH"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "grove"
+palegis_name = "GROVE"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "millard"
+palegis_name = "MILLARD"
+role = "co"
+seq = 2

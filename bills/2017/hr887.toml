@@ -1,0 +1,17 @@
+actions = []
+bill_id = "hr887"
+chamber = "house"
+outcome = "died"
+palegis_id = "20170HR0887"
+prime_sponsor = "cruz"
+printers_numbers = []
+session_year = "2017"
+title = """A Resolution urging the Citizens' Stamp Advisory Committee of the United States Postal Service to issue a United States postal stamp honoring the heroism of the 65th Infantry Regiment "Borinqueneers" of the United States Army, the only all-Hispanic unit in the history of the United States Army."""
+type = "House Resolution"
+url = "https://www.palegis.us/legislation/bills/2017/hr887"
+
+[[sponsors]]
+member_id = "cruz"
+palegis_name = "CRUZ"
+role = "prime"
+seq = 0

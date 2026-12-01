@@ -1,0 +1,47 @@
+bill_id = "sb765"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20190SB0765"
+prime_sponsor = "bartolotta"
+session_year = "2019"
+status = "Referred to JUDICIARY, June 27, 2019 [Senate]"
+title = "An Act amending Titles 18 (Crimes and Offenses) and 35 (Health and Safety) of the Pennsylvania Consolidated Statutes, in minors, providing for sale of e-liquids and vapor products to minors prohibited; in trade and commerce, providing for the offense of illegal sales of e-liquids and vapor products; and providing for vapor products regulation and licensing and establishing the Vapor Products Compliance Fund."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2019/sb765"
+
+[[actions]]
+action = "Referred to"
+body = "JUDICIARY"
+chamber = "senate"
+date = "2019-06-27"
+full_action = "Referred to JUDICIARY, June 27, 2019 [Senate]"
+pn = "1086"
+seq = 1
+
+[[printers_numbers]]
+pn = "1086"
+seq = 1
+
+[[sponsors]]
+member_id = "bartolotta"
+palegis_name = "BARTOLOTTA"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "brewster"
+palegis_name = "BREWSTER"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "ward_kim"
+palegis_name = "K. WARD"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "killion_s9"
+palegis_name = "KILLION"
+role = "co"
+seq = 3

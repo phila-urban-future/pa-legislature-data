@@ -1,0 +1,35 @@
+bill_id = "sr407"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20190SR0407"
+prime_sponsor = "leach"
+session_year = "2019"
+status = "Referred to RULES AND EXECUTIVE NOMINATIONS, Nov. 9, 2020 [Senate]"
+title = "A Resolution condemning attacks by Azerbaijan against civilians in the Artsakh Republic."
+type = "Senate Resolution"
+url = "https://www.palegis.us/legislation/bills/2019/sr407"
+
+[[actions]]
+action = "Referred to"
+body = "RULES AND EXECUTIVE NOMINATIONS"
+chamber = "senate"
+date = "2020-11-09"
+full_action = "Referred to RULES AND EXECUTIVE NOMINATIONS, Nov. 9, 2020 [Senate]"
+pn = "2122"
+seq = 1
+
+[[printers_numbers]]
+pn = "2122"
+seq = 1
+
+[[sponsors]]
+member_id = "leach"
+palegis_name = "LEACH"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "killion_s9"
+palegis_name = "KILLION"
+role = "co"
+seq = 1

@@ -1,0 +1,35 @@
+bill_id = "hb2635"
+chamber = "house"
+outcome = "died"
+palegis_id = "20190HB2635"
+prime_sponsor = "grove"
+session_year = "2019"
+status = "Referred to APPROPRIATIONS, June 29, 2020 [House]"
+title = "An Act amending the act of April 9, 1929 (P.L.177, No.175), known as The Administrative Code of 1929, providing for COVID-19 emergency liquidity."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2019/hb2635"
+
+[[actions]]
+action = "Referred to"
+body = "APPROPRIATIONS"
+chamber = "house"
+date = "2020-06-29"
+full_action = "Referred to APPROPRIATIONS, June 29, 2020 [House]"
+pn = "4044"
+seq = 1
+
+[[printers_numbers]]
+pn = "4044"
+seq = 1
+
+[[sponsors]]
+member_id = "grove"
+palegis_name = "GROVE"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "ryan"
+palegis_name = "RYAN"
+role = "co"
+seq = 1

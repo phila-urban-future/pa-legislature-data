@@ -1,0 +1,63 @@
+bill_id = "sr359"
+chamber = "senate"
+outcome = "passed"
+palegis_id = "20230SR0359"
+prime_sponsor = "pittman"
+session_year = "2023"
+status = "(Remarks see Senate Journal Page ....), Oct. 22, 2024 [Senate]"
+title = "A Resolution proposing a special rule of practice and procedure in the Senate when sitting on the refusal to comply with a subpoena issued by a Senate standing committee."
+type = "Senate Resolution"
+url = "https://www.palegis.us/legislation/bills/2023/sr359"
+
+[[actions]]
+action = "Referred to"
+body = "RULES AND EXECUTIVE NOMINATIONS"
+chamber = "senate"
+date = "2024-10-18"
+full_action = "Referred to RULES AND EXECUTIVE NOMINATIONS, Oct. 18, 2024 [Senate]"
+pn = "1967"
+seq = 1
+
+[[actions]]
+action = "Reported as committed"
+body = "RULES AND EXECUTIVE NOMINATIONS"
+chamber = "senate"
+date = "2024-10-21"
+full_action = "Reported as committed, Oct. 21, 2024 [Senate]"
+pn = "1967"
+seq = 2
+
+[[actions]]
+action = "Adopted"
+chamber = "senate"
+date = "2024-10-21"
+full_action = "Adopted, Oct. 21, 2024 (27-21) [Senate]"
+pn = "1967"
+seq = 3
+tally = "27-21"
+
+[[actions]]
+action = "(Remarks see Senate Journal Page"
+chamber = "senate"
+date = "2024-10-21"
+full_action = "(Remarks see Senate Journal Page ....), Oct. 21, 2024 [Senate]"
+pn = "1967"
+seq = 4
+
+[[actions]]
+action = "(Remarks see Senate Journal Page"
+chamber = "senate"
+date = "2024-10-22"
+full_action = "(Remarks see Senate Journal Page ....), Oct. 22, 2024 [Senate]"
+pn = "1967"
+seq = 5
+
+[[printers_numbers]]
+pn = "1967"
+seq = 1
+
+[[sponsors]]
+member_id = "pittman"
+palegis_name = "PITTMAN"
+role = "prime"
+seq = 0

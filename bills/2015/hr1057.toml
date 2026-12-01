@@ -1,0 +1,45 @@
+bill_id = "hr1057"
+chamber = "house"
+outcome = "passed"
+palegis_id = "20150HR1057"
+prime_sponsor = "donatucci"
+session_year = "2015"
+status = "(Remarks see House Journal Page 2037-2038), Oct. 25, 2016 [House]"
+title = 'A Resolution recognizing the month of October 2016 as "National Breast Cancer Awareness Month" in Pennsylvania and October 21, 2016, as "National Mammography Day" in Pennsylvania.'
+type = "House Resolution"
+url = "https://www.palegis.us/legislation/bills/2015/hr1057"
+
+[[actions]]
+action = "INTRODUCED AS NONCONTROVERSIAL RESOLUTION UNDER RULE 35"
+chamber = "house"
+date = "2016-10-05"
+full_action = "INTRODUCED AS NONCONTROVERSIAL RESOLUTION UNDER RULE 35, Oct. 5, 2016 [House]"
+pn = "3990"
+seq = 1
+
+[[actions]]
+action = "Adopted"
+chamber = "house"
+date = "2016-10-18"
+full_action = "Adopted, Oct. 18, 2016 (196-0) [House]"
+pn = "3990"
+seq = 2
+tally = "196-0"
+
+[[actions]]
+action = "(Remarks see House Journal Page"
+chamber = "house"
+date = "2016-10-25"
+full_action = "(Remarks see House Journal Page 2037-2038), Oct. 25, 2016 [House]"
+pn = "3990"
+seq = 3
+
+[[printers_numbers]]
+pn = "3990"
+seq = 1
+
+[[sponsors]]
+member_id = "donatucci"
+palegis_name = "DONATUCCI"
+role = "prime"
+seq = 0

@@ -1,0 +1,41 @@
+bill_id = "sb523"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20190SB0523"
+prime_sponsor = "stefano"
+session_year = "2019"
+status = "Referred to STATE GOVERNMENT, April 4, 2019 [Senate]"
+title = "An Act amending the act of April 9, 1929 (P.L.177, No.175), known as The Administrative Code of 1929, in administrative organization, further providing for qualifications."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2019/sb523"
+
+[[actions]]
+action = "Referred to"
+body = "STATE GOVERNMENT"
+chamber = "senate"
+date = "2019-04-04"
+full_action = "Referred to STATE GOVERNMENT, April 4, 2019 [Senate]"
+pn = "0554"
+seq = 1
+
+[[printers_numbers]]
+pn = "0554"
+seq = 1
+
+[[sponsors]]
+member_id = "stefano"
+palegis_name = "STEFANO"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "hutchinson"
+palegis_name = "HUTCHINSON"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "brewster"
+palegis_name = "BREWSTER"
+role = "co"
+seq = 2

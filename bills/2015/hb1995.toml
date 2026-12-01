@@ -1,0 +1,59 @@
+bill_id = "hb1995"
+chamber = "house"
+outcome = "died"
+palegis_id = "20150HB1995"
+prime_sponsor = "maloney"
+session_year = "2015"
+status = "Referred to ENVIRONMENTAL RESOURCES AND ENERGY, April 13, 2016 [House]"
+title = "An Act amending the act of January 24, 1966 (1965 P.L.1535, No.537), known as the Pennsylvania Sewage Facilities Act, further providing for official plans."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2015/hb1995"
+
+[[actions]]
+action = "Referred to"
+body = "ENVIRONMENTAL RESOURCES AND ENERGY"
+chamber = "house"
+date = "2016-04-13"
+full_action = "Referred to ENVIRONMENTAL RESOURCES AND ENERGY, April 13, 2016 [House]"
+pn = "3190"
+seq = 1
+
+[[printers_numbers]]
+pn = "3190"
+seq = 1
+
+[[sponsors]]
+member_id = "maloney"
+palegis_name = "MALONEY"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "watson"
+palegis_name = "WATSON"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "metcalfe"
+palegis_name = "METCALFE"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "moul"
+palegis_name = "MOUL"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "zimmerman"
+palegis_name = "ZIMMERMAN"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "everett"
+palegis_name = "EVERETT"
+role = "co"
+seq = 5

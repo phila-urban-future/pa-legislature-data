@@ -1,0 +1,36 @@
+bill_id = "sr268"
+chamber = "senate"
+outcome = "passed"
+palegis_id = "20170SR0268"
+prime_sponsor = "schwank"
+session_year = "2017"
+status = "(Remarks see Senate Journal Page 120), Feb. 5, 2018 [Senate]"
+title = 'A Resolution designating the week of February 5 through 9, 2018, as "School Counselors Week" in Pennsylvania.'
+type = "Senate Resolution"
+url = "https://www.palegis.us/legislation/bills/2017/sr268"
+
+[[actions]]
+action = "Introduced and adopted"
+chamber = "senate"
+date = "2018-02-05"
+full_action = "Introduced and adopted, Feb. 5, 2018 [Senate]"
+pn = "1460"
+seq = 1
+
+[[actions]]
+action = "(Remarks see Senate Journal Page"
+chamber = "senate"
+date = "2018-02-05"
+full_action = "(Remarks see Senate Journal Page 120), Feb. 5, 2018 [Senate]"
+pn = "1460"
+seq = 2
+
+[[printers_numbers]]
+pn = "1460"
+seq = 1
+
+[[sponsors]]
+member_id = "schwank"
+palegis_name = "SCHWANK"
+role = "prime"
+seq = 0

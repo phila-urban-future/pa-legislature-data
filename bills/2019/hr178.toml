@@ -1,0 +1,53 @@
+bill_id = "hr178"
+chamber = "house"
+outcome = "passed"
+palegis_id = "20190HR0178"
+prime_sponsor = "petrarca"
+session_year = "2019"
+status = "Adopted, Dec. 16, 2019 (196-0) [House]"
+title = "A Resolution recommending the Department of Corrections provide identification badges for corrections officers."
+type = "House Resolution"
+url = "https://www.palegis.us/legislation/bills/2019/hr178"
+
+[[actions]]
+action = "Referred to"
+body = "JUDICIARY"
+chamber = "house"
+date = "2019-03-26"
+full_action = "Referred to JUDICIARY, March 26, 2019 [House]"
+pn = "1094"
+seq = 1
+
+[[actions]]
+action = "Reported as committed"
+body = "JUDICIARY"
+chamber = "house"
+date = "2019-11-19"
+full_action = "Reported as committed, Nov. 19, 2019 [House]"
+pn = "1094"
+seq = 2
+
+[[actions]]
+action = "Adopted"
+chamber = "house"
+date = "2019-12-16"
+full_action = "Adopted, Dec. 16, 2019 (196-0) [House]"
+pn = "1094"
+seq = 3
+tally = "196-0"
+
+[[printers_numbers]]
+pn = "1094"
+seq = 1
+
+[[sponsors]]
+member_id = "petrarca"
+palegis_name = "PETRARCA"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "kortz"
+palegis_name = "KORTZ"
+role = "co"
+seq = 1

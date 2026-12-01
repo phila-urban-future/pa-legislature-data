@@ -1,0 +1,77 @@
+bill_id = "hb926"
+chamber = "house"
+outcome = "died"
+palegis_id = "20230HB0926"
+prime_sponsor = "neilson"
+session_year = "2023"
+status = "Referred to COMMERCE, April 17, 2023 [House]"
+title = "An Act providing for a requirement for commercial establishments to disclose the use and collection of biometric identifier information and providing for a private cause of action."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2023/hb926"
+
+[[actions]]
+action = "Referred to"
+body = "COMMERCE"
+chamber = "house"
+date = "2023-04-17"
+full_action = "Referred to COMMERCE, April 17, 2023 [House]"
+pn = "0914"
+seq = 1
+
+[[printers_numbers]]
+pn = "0914"
+seq = 1
+
+[[sponsors]]
+member_id = "neilson"
+palegis_name = "NEILSON"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "rabb"
+palegis_name = "RABB"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "khan"
+palegis_name = "KHAN"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "sanchez"
+palegis_name = "SANCHEZ"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "parker"
+palegis_name = "PARKER"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "hill_evans"
+palegis_name = "HILL-EVANS"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "green"
+palegis_name = "GREEN"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "waxman"
+palegis_name = "WAXMAN"
+role = "co"
+seq = 7
+
+[[sponsors]]
+member_id = "otten"
+palegis_name = "OTTEN"
+role = "co"
+seq = 8

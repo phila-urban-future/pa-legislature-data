@@ -1,0 +1,65 @@
+bill_id = "hb435"
+chamber = "house"
+outcome = "died"
+palegis_id = "20150HB0435"
+prime_sponsor = "cohen"
+session_year = "2015"
+status = "Referred to FINANCE, Feb. 10, 2015 [House]"
+title = "An Act amending the act of March 4, 1971 (P.L.6, No.2), known as the Tax Reform Code of 1971, providing for an electric vehicle charging corridor tax credit."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2015/hb435"
+
+[[actions]]
+action = "Referred to"
+body = "FINANCE"
+chamber = "house"
+date = "2015-02-10"
+full_action = "Referred to FINANCE, Feb. 10, 2015 [House]"
+pn = "0473"
+seq = 1
+
+[[printers_numbers]]
+pn = "0473"
+seq = 1
+
+[[sponsors]]
+member_id = "cohen"
+palegis_name = "COHEN"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "kinsey"
+palegis_name = "KINSEY"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "kirkland"
+palegis_name = "KIRKLAND"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "mccarter"
+palegis_name = "McCARTER"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "murt"
+palegis_name = "MURT"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "sainato"
+palegis_name = "SAINATO"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "thomas"
+palegis_name = "THOMAS"
+role = "co"
+seq = 6

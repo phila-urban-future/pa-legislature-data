@@ -1,0 +1,47 @@
+bill_id = "hb635"
+chamber = "house"
+outcome = "died"
+palegis_id = "20210HB0635"
+prime_sponsor = "deluca"
+session_year = "2021"
+status = "Referred to CONSUMER AFFAIRS, March 1, 2021 [House]"
+title = "An Act providing for notification of individuals regarding residential leasing practices that may violate housing discrimination law on the basis of familial status."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2021/hb635"
+
+[[actions]]
+action = "Referred to"
+body = "CONSUMER AFFAIRS"
+chamber = "house"
+date = "2021-03-01"
+full_action = "Referred to CONSUMER AFFAIRS, March 1, 2021 [House]"
+pn = "0666"
+seq = 1
+
+[[printers_numbers]]
+pn = "0666"
+seq = 1
+
+[[sponsors]]
+member_id = "deluca"
+palegis_name = "DeLUCA"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "neilson"
+palegis_name = "NEILSON"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "brooks_h54"
+palegis_name = "BROOKS"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "madden"
+palegis_name = "MADDEN"
+role = "co"
+seq = 3

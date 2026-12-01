@@ -1,0 +1,47 @@
+bill_id = "hb52"
+chamber = "house"
+outcome = "died"
+palegis_id = "20150HB0052"
+prime_sponsor = "payne"
+session_year = "2015"
+status = "Referred to LIQUOR CONTROL, Jan. 21, 2015 [House]"
+title = "An Act amending the act of April 12, 1951 (P.L.90, No.21), known as the Liquor Code, in Pennsylvania Liquor Control Board, further providing for enforcement; and, in licenses and regulations relating to liquor, alcohol and malt and brewed beverages, further providing for penalties and for identification cards, licensees and State Liquor Store employees saved from prosecution."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2015/hb52"
+
+[[actions]]
+action = "Referred to"
+body = "LIQUOR CONTROL"
+chamber = "house"
+date = "2015-01-21"
+full_action = "Referred to LIQUOR CONTROL, Jan. 21, 2015 [House]"
+pn = "0045"
+seq = 1
+
+[[printers_numbers]]
+pn = "0045"
+seq = 1
+
+[[sponsors]]
+member_id = "payne"
+palegis_name = "PAYNE"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "barrar"
+palegis_name = "BARRAR"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "cohen"
+palegis_name = "COHEN"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "millard"
+palegis_name = "MILLARD"
+role = "co"
+seq = 3

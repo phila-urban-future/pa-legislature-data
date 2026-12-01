@@ -1,0 +1,47 @@
+bill_id = "sb621"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20170SB0621"
+prime_sponsor = "rafferty"
+session_year = "2017"
+status = "Referred to JUDICIARY, April 13, 2017 [Senate]"
+title = "An Act amending the act of April 14, 1972 (P.L.233, No.64), known as The Controlled Substance, Drug, Device and Cosmetic Act, further providing for definitions; providing for the offense of tampering with package or receptacle; and prescribing a penalty."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2017/sb621"
+
+[[actions]]
+action = "Referred to"
+body = "JUDICIARY"
+chamber = "senate"
+date = "2017-04-13"
+full_action = "Referred to JUDICIARY, April 13, 2017 [Senate]"
+pn = "0695"
+seq = 1
+
+[[printers_numbers]]
+pn = "0695"
+seq = 1
+
+[[sponsors]]
+member_id = "rafferty"
+palegis_name = "RAFFERTY"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "vulakovich"
+palegis_name = "VULAKOVICH"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "costa"
+palegis_name = "COSTA"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "mensch"
+palegis_name = "MENSCH"
+role = "co"
+seq = 3

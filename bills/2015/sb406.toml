@@ -1,0 +1,59 @@
+bill_id = "sb406"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20150SB0406"
+prime_sponsor = "tomlinson_s6"
+session_year = "2015"
+status = "Referred to JUDICIARY, Feb. 4, 2015 [Senate]"
+title = "An Act amending Title 18 (Crimes and Offenses) of the Pennsylvania Consolidated Statutes, in offenses against the family, further providing for endangering welfare of children."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2015/sb406"
+
+[[actions]]
+action = "Referred to"
+body = "JUDICIARY"
+chamber = "senate"
+date = "2015-02-04"
+full_action = "Referred to JUDICIARY, Feb. 4, 2015 [Senate]"
+pn = "0322"
+seq = 1
+
+[[printers_numbers]]
+pn = "0322"
+seq = 1
+
+[[sponsors]]
+member_id = "tomlinson_s6"
+palegis_name = "TOMLINSON"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "fontana"
+palegis_name = "FONTANA"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "brewster"
+palegis_name = "BREWSTER"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "tartaglione"
+palegis_name = "TARTAGLIONE"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "farnese"
+palegis_name = "FARNESE"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "rafferty"
+palegis_name = "RAFFERTY"
+role = "co"
+seq = 5

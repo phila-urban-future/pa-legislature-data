@@ -1,0 +1,35 @@
+bill_id = "sb279"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20230SB0279"
+prime_sponsor = "yaw"
+session_year = "2023"
+status = "Referred to TRANSPORTATION, Feb. 21, 2023 [Senate]"
+title = "An Act amending Title 75 (Vehicles) of the Pennsylvania Consolidated Statutes, in miscellaneous provisions relating to operation of vehicles, providing for protection of children from second-hand smoke in vehicles; and imposing a penalty."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2023/sb279"
+
+[[actions]]
+action = "Referred to"
+body = "TRANSPORTATION"
+chamber = "senate"
+date = "2023-02-21"
+full_action = "Referred to TRANSPORTATION, Feb. 21, 2023 [Senate]"
+pn = "0303"
+seq = 1
+
+[[printers_numbers]]
+pn = "0303"
+seq = 1
+
+[[sponsors]]
+member_id = "yaw"
+palegis_name = "YAW"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "stefano"
+palegis_name = "STEFANO"
+role = "co"
+seq = 1

@@ -1,0 +1,59 @@
+bill_id = "hb2359"
+chamber = "house"
+outcome = "died"
+palegis_id = "20230HB2359"
+prime_sponsor = "rabb"
+session_year = "2023"
+status = "Referred to COMMERCE, June 3, 2024 [House]"
+title = "An Act amending Title 18 (Crimes and Offenses) of the Pennsylvania Consolidated Statutes, in theft and related offenses, further providing for the offense of theft of leased property."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2023/hb2359"
+
+[[actions]]
+action = "Referred to"
+body = "COMMERCE"
+chamber = "house"
+date = "2024-06-03"
+full_action = "Referred to COMMERCE, June 3, 2024 [House]"
+pn = "3194"
+seq = 1
+
+[[printers_numbers]]
+pn = "3194"
+seq = 1
+
+[[sponsors]]
+member_id = "rabb"
+palegis_name = "RABB"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "waxman"
+palegis_name = "WAXMAN"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "mcneill"
+palegis_name = "McNEILL"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "hohenstein"
+palegis_name = "HOHENSTEIN"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "curry"
+palegis_name = "CURRY"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "sanchez"
+palegis_name = "SANCHEZ"
+role = "co"
+seq = 5

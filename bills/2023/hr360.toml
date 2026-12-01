@@ -1,0 +1,37 @@
+bill_id = "hr360"
+chamber = "house"
+outcome = "passed"
+palegis_id = "20230HR0360"
+prime_sponsor = "banta"
+session_year = "2023"
+status = "Adopted, March 27, 2024 (201-0) [House]"
+title = "A Resolution honoring the life and achievements of former State Representative Harry Bowser."
+type = "House Resolution"
+url = "https://www.palegis.us/legislation/bills/2023/hr360"
+
+[[actions]]
+action = "INTRODUCED AS NONCONTROVERSIAL RESOLUTION UNDER RULE 35"
+chamber = "house"
+date = "2024-03-26"
+full_action = "INTRODUCED AS NONCONTROVERSIAL RESOLUTION UNDER RULE 35, March 26, 2024 [House]"
+pn = "2803"
+seq = 1
+
+[[actions]]
+action = "Adopted"
+chamber = "house"
+date = "2024-03-27"
+full_action = "Adopted, March 27, 2024 (201-0) [House]"
+pn = "2803"
+seq = 2
+tally = "201-0"
+
+[[printers_numbers]]
+pn = "2803"
+seq = 1
+
+[[sponsors]]
+member_id = "banta"
+palegis_name = "BANTA"
+role = "prime"
+seq = 0

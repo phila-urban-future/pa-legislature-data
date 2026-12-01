@@ -1,0 +1,35 @@
+bill_id = "hb37"
+chamber = "house"
+outcome = "died"
+palegis_id = "20170HB0037"
+prime_sponsor = "saccone"
+session_year = "2017"
+status = "Referred to STATE GOVERNMENT, Jan. 23, 2017 [House]"
+title = "An Act amending Title 65 (Public Officers) of the Pennsylvania Consolidated Statutes, in open meetings, further providing for definitions, for executive sessions and for penalties."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2017/hb37"
+
+[[actions]]
+action = "Referred to"
+body = "STATE GOVERNMENT"
+chamber = "house"
+date = "2017-01-23"
+full_action = "Referred to STATE GOVERNMENT, Jan. 23, 2017 [House]"
+pn = "0044"
+seq = 1
+
+[[printers_numbers]]
+pn = "0044"
+seq = 1
+
+[[sponsors]]
+member_id = "saccone"
+palegis_name = "SACCONE"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "metcalfe"
+palegis_name = "METCALFE"
+role = "co"
+seq = 1

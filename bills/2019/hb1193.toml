@@ -1,0 +1,59 @@
+bill_id = "hb1193"
+chamber = "house"
+outcome = "died"
+palegis_id = "20190HB1193"
+prime_sponsor = "sturla"
+session_year = "2019"
+status = "Referred to FINANCE, April 11, 2019 [House]"
+title = "An Act providing for the dedicated funding of higher education; and establishing the Higher Education Fund."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2019/hb1193"
+
+[[actions]]
+action = "Referred to"
+body = "FINANCE"
+chamber = "house"
+date = "2019-04-11"
+full_action = "Referred to FINANCE, April 11, 2019 [House]"
+pn = "1390"
+seq = 1
+
+[[printers_numbers]]
+pn = "1390"
+seq = 1
+
+[[sponsors]]
+member_id = "sturla"
+palegis_name = "STURLA"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "kinsey"
+palegis_name = "KINSEY"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "kirkland"
+palegis_name = "KIRKLAND"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "markosek"
+palegis_name = "MARKOSEK"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "sims"
+palegis_name = "SIMS"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "daley"
+palegis_name = "DALEY"
+role = "co"
+seq = 5

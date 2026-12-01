@@ -1,0 +1,59 @@
+bill_id = "hb2484"
+chamber = "house"
+outcome = "died"
+palegis_id = "20230HB2484"
+prime_sponsor = "white"
+session_year = "2023"
+status = "Referred to FINANCE, July 3, 2024 [House]"
+title = "An Act amending the act of April 9, 1929 (P.L.343, No.176), known as The Fiscal Code, providing for tax credit for Pennsylvania child learning investment."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2023/hb2484"
+
+[[actions]]
+action = "Referred to"
+body = "FINANCE"
+chamber = "house"
+date = "2024-07-03"
+full_action = "Referred to FINANCE, July 3, 2024 [House]"
+pn = "3484"
+seq = 1
+
+[[printers_numbers]]
+pn = "3484"
+seq = 1
+
+[[sponsors]]
+member_id = "white"
+palegis_name = "WHITE"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "leadbeter"
+palegis_name = "LEADBETER"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "banta"
+palegis_name = "BANTA"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "kauffman"
+palegis_name = "KAUFFMAN"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "topper"
+palegis_name = "TOPPER"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "jones_tom"
+palegis_name = "T. JONES"
+role = "co"
+seq = 5

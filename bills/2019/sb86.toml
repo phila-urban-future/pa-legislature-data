@@ -1,0 +1,157 @@
+bill_id = "sb86"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20190SB0086"
+prime_sponsor = "brooks"
+session_year = "2019"
+status = "Referred to JUDICIARY, March 27, 2019 [House]"
+title = "An Act amending Titles 18 (Crimes and Offenses) and 23 (Domestic Relations) of the Pennsylvania Consolidated Statutes, in offenses against the family, further providing for newborn protection; in child protective services, further providing for definitions and for taking child into protective custody; and, in newborn protection, further providing for definitions and for incubators for newborns, providing for health care providers at urgent care centers accepting newborns and further providing for reporting acceptance of newborns, for immunity and for duties of department."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2019/sb86"
+
+[[actions]]
+action = "Referred to"
+body = "JUDICIARY"
+chamber = "senate"
+date = "2019-01-24"
+full_action = "Referred to JUDICIARY, Jan. 24, 2019 [Senate]"
+pn = "0064"
+seq = 1
+
+[[actions]]
+action = "Reported as committed"
+body = "JUDICIARY"
+chamber = "senate"
+date = "2019-02-04"
+full_action = "Reported as committed, Feb. 4, 2019 [Senate]"
+pn = "0064"
+seq = 2
+
+[[actions]]
+action = "First consideration"
+chamber = "senate"
+date = "2019-02-04"
+full_action = "First consideration, Feb. 4, 2019 [Senate]"
+pn = "0064"
+seq = 3
+
+[[actions]]
+action = "Second consideration, with amendments"
+chamber = "senate"
+date = "2019-03-25"
+full_action = "Second consideration, with amendments, March 25, 2019 [Senate]"
+pn = "0485"
+seq = 4
+
+[[actions]]
+action = "Third consideration and final passage"
+chamber = "senate"
+date = "2019-03-26"
+full_action = "Third consideration and final passage, March 26, 2019 (45-0) [Senate]"
+pn = "0485"
+seq = 5
+tally = "45-0"
+
+[[actions]]
+action = "(Remarks see Senate Journal Page"
+chamber = "senate"
+date = "2019-03-26"
+full_action = "(Remarks see Senate Journal Page 236-237), March 26, 2019 [Senate]"
+pn = "0485"
+seq = 6
+
+[[actions]]
+action = "In the House"
+chamber = "house"
+full_action = "In the House [House]"
+pn = "0485"
+seq = 7
+
+[[actions]]
+action = "Referred to"
+body = "JUDICIARY"
+chamber = "house"
+date = "2019-03-27"
+full_action = "Referred to JUDICIARY, March 27, 2019 [House]"
+pn = "0485"
+seq = 8
+
+[[printers_numbers]]
+pn = "0485"
+seq = 1
+
+[[printers_numbers]]
+pn = "0064"
+seq = 2
+
+[[sponsors]]
+member_id = "brooks"
+palegis_name = "BROOKS"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "scarnati"
+palegis_name = "SCARNATI"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "phillips_hill"
+palegis_name = "PHILLIPS-HILL"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "bartolotta"
+palegis_name = "BARTOLOTTA"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "brewster"
+palegis_name = "BREWSTER"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "costa"
+palegis_name = "COSTA"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "ward_kim"
+palegis_name = "K. WARD"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "ward_judy"
+palegis_name = "J. WARD"
+role = "co"
+seq = 7
+
+[[sponsors]]
+member_id = "white_s41"
+palegis_name = "WHITE"
+role = "co"
+seq = 8
+
+[[sponsors]]
+member_id = "browne"
+palegis_name = "BROWNE"
+role = "co"
+seq = 9
+
+[[sponsors]]
+member_id = "haywood"
+palegis_name = "HAYWOOD"
+role = "co"
+seq = 10
+
+[[sponsors]]
+member_id = "muth"
+palegis_name = "MUTH"
+role = "co"
+seq = 11

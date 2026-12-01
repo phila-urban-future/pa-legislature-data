@@ -1,0 +1,53 @@
+bill_id = "sb1149"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20190SB1149"
+prime_sponsor = "mastriano"
+session_year = "2019"
+status = "Referred to GAME AND FISHERIES, May 11, 2020 [Senate]"
+title = "An Act amending Title 30 (Fish) of the Pennsylvania Consolidated Statutes, in fishing licenses, further providing for disabled veterans and former prisoners of war."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2019/sb1149"
+
+[[actions]]
+action = "Referred to"
+body = "GAME AND FISHERIES"
+chamber = "senate"
+date = "2020-05-11"
+full_action = "Referred to GAME AND FISHERIES, May 11, 2020 [Senate]"
+pn = "1691"
+seq = 1
+
+[[printers_numbers]]
+pn = "1691"
+seq = 1
+
+[[sponsors]]
+member_id = "mastriano"
+palegis_name = "MASTRIANO"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "costa"
+palegis_name = "COSTA"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "mensch"
+palegis_name = "MENSCH"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "phillips_hill"
+palegis_name = "PHILLIPS-HILL"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "stefano"
+palegis_name = "STEFANO"
+role = "co"
+seq = 4

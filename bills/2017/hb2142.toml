@@ -1,0 +1,59 @@
+bill_id = "hb2142"
+chamber = "house"
+outcome = "died"
+palegis_id = "20170HB2142"
+prime_sponsor = "deluca"
+session_year = "2017"
+status = "Referred to FINANCE, March 15, 2018 [House]"
+title = "An Act amending the act of June 27, 2006 (1st Sp.Sess., P.L.1873, No.1), known as the Taxpayer Relief Act, in taxation by school districts, further providing for public referendum requirements for increasing certain taxes."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2017/hb2142"
+
+[[actions]]
+action = "Referred to"
+body = "FINANCE"
+chamber = "house"
+date = "2018-03-15"
+full_action = "Referred to FINANCE, March 15, 2018 [House]"
+pn = "3180"
+seq = 1
+
+[[printers_numbers]]
+pn = "3180"
+seq = 1
+
+[[sponsors]]
+member_id = "deluca"
+palegis_name = "DeLUCA"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "barrar"
+palegis_name = "BARRAR"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "millard"
+palegis_name = "MILLARD"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "caltagirone"
+palegis_name = "CALTAGIRONE"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "thomas"
+palegis_name = "THOMAS"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "youngblood"
+palegis_name = "YOUNGBLOOD"
+role = "co"
+seq = 5

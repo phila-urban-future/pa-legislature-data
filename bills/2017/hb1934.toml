@@ -1,0 +1,59 @@
+bill_id = "hb1934"
+chamber = "house"
+outcome = "died"
+palegis_id = "20170HB1934"
+prime_sponsor = "flynn_h113"
+session_year = "2017"
+status = "Referred to JUDICIARY, Nov. 27, 2017 [House]"
+title = "An Act amending Title 42 (Judiciary and Judicial Procedure) of the Pennsylvania Consolidated Statutes, in sentencing, further providing for sentencing procedure for murder of the first degree."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2017/hb1934"
+
+[[actions]]
+action = "Referred to"
+body = "JUDICIARY"
+chamber = "house"
+date = "2017-11-27"
+full_action = "Referred to JUDICIARY, Nov. 27, 2017 [House]"
+pn = "2751"
+seq = 1
+
+[[printers_numbers]]
+pn = "2751"
+seq = 1
+
+[[sponsors]]
+member_id = "flynn_h113"
+palegis_name = "FLYNN"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "baker_h68"
+palegis_name = "BAKER"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "millard"
+palegis_name = "MILLARD"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "farry_h142"
+palegis_name = "FARRY"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "costa_h21"
+palegis_name = "D. COSTA"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "watson"
+palegis_name = "WATSON"
+role = "co"
+seq = 5

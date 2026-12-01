@@ -1,0 +1,59 @@
+bill_id = "hb2312"
+chamber = "house"
+outcome = "died"
+palegis_id = "20210HB2312"
+prime_sponsor = "lawrence"
+session_year = "2021"
+status = "Referred to STATE GOVERNMENT, Jan. 31, 2022 [House]"
+title = "An Act amending the act of June 3, 1937 (P.L.1333, No.320), known as the Pennsylvania Election Code, in preliminary provisions, further providing for definitions; in dates of elections and primaries and special elections, further providing for affidavits of candidates; and, in nomination of candidates, further providing for affidavits of candidates, for nominations by political bodies, for examination of nomination petitions, certificates and papers and return of rejected nomination petitions, certificates and papers and for affidavits of candidates."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2021/hb2312"
+
+[[actions]]
+action = "Referred to"
+body = "STATE GOVERNMENT"
+chamber = "house"
+date = "2022-01-31"
+full_action = "Referred to STATE GOVERNMENT, Jan. 31, 2022 [House]"
+pn = "2690"
+seq = 1
+
+[[printers_numbers]]
+pn = "2690"
+seq = 1
+
+[[sponsors]]
+member_id = "lawrence"
+palegis_name = "LAWRENCE"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "deluca"
+palegis_name = "DeLUCA"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "dunbar"
+palegis_name = "DUNBAR"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "kauffman"
+palegis_name = "KAUFFMAN"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "moul"
+palegis_name = "MOUL"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "roae"
+palegis_name = "ROAE"
+role = "co"
+seq = 5

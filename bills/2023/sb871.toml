@@ -1,0 +1,65 @@
+bill_id = "sb871"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20230SB0871"
+prime_sponsor = "phillips_hill"
+session_year = "2023"
+status = "Referred to STATE GOVERNMENT, July 27, 2023 [Senate]"
+title = "An Act amending Title 62 (Procurement) of the Pennsylvania Consolidated Statutes, in source selection and contract formation, further providing for debarment or suspension."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2023/sb871"
+
+[[actions]]
+action = "Referred to"
+body = "STATE GOVERNMENT"
+chamber = "senate"
+date = "2023-07-27"
+full_action = "Referred to STATE GOVERNMENT, July 27, 2023 [Senate]"
+pn = "1021"
+seq = 1
+
+[[printers_numbers]]
+pn = "1021"
+seq = 1
+
+[[sponsors]]
+member_id = "phillips_hill"
+palegis_name = "PHILLIPS-HILL"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "vogel"
+palegis_name = "VOGEL"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "farry"
+palegis_name = "FARRY"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "brown_rosemary"
+palegis_name = "BROWN"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "boscola"
+palegis_name = "BOSCOLA"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "rothman"
+palegis_name = "ROTHMAN"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "dush"
+palegis_name = "DUSH"
+role = "co"
+seq = 6

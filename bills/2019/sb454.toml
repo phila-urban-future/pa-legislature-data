@@ -1,0 +1,129 @@
+bill_id = "sb454"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20190SB0454"
+prime_sponsor = "ward_judy"
+session_year = "2019"
+status = "Re-referred to APPROPRIATIONS, June 18, 2019 [Senate]"
+title = "An Act amending the act of June 13, 1967 (P.L.31, No.21), known as the Human Services Code, in public assistance, providing for public notice of provider payment rates for individuals with an intellectual disability or autism."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2019/sb454"
+
+[[actions]]
+action = "Referred to"
+body = "HEALTH AND HUMAN SERVICES"
+chamber = "senate"
+date = "2019-03-19"
+full_action = "Referred to HEALTH AND HUMAN SERVICES, March 19, 2019 [Senate]"
+pn = "0449"
+seq = 1
+
+[[actions]]
+action = "Reported as committed"
+body = "HEALTH AND HUMAN SERVICES"
+chamber = "senate"
+date = "2019-06-04"
+full_action = "Reported as committed, June 4, 2019 [Senate]"
+pn = "0449"
+seq = 2
+
+[[actions]]
+action = "First consideration"
+chamber = "senate"
+date = "2019-06-04"
+full_action = "First consideration, June 4, 2019 [Senate]"
+pn = "0449"
+seq = 3
+
+[[actions]]
+action = "Second consideration"
+chamber = "senate"
+date = "2019-06-18"
+full_action = "Second consideration, June 18, 2019 [Senate]"
+pn = "0449"
+seq = 4
+
+[[actions]]
+action = "Re-referred to"
+body = "APPROPRIATIONS"
+chamber = "senate"
+date = "2019-06-18"
+full_action = "Re-referred to APPROPRIATIONS, June 18, 2019 [Senate]"
+pn = "0449"
+seq = 5
+
+[[printers_numbers]]
+pn = "0449"
+seq = 1
+
+[[sponsors]]
+member_id = "ward_judy"
+palegis_name = "J. WARD"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "martin"
+palegis_name = "MARTIN"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "mensch"
+palegis_name = "MENSCH"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "yudichak"
+palegis_name = "YUDICHAK"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "disanto"
+palegis_name = "DiSANTO"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "hutchinson"
+palegis_name = "HUTCHINSON"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "argall"
+palegis_name = "ARGALL"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "sabatina_s5"
+palegis_name = "SABATINA"
+role = "co"
+seq = 7
+
+[[sponsors]]
+member_id = "blake"
+palegis_name = "BLAKE"
+role = "co"
+seq = 8
+
+[[sponsors]]
+member_id = "baker"
+palegis_name = "BAKER"
+role = "co"
+seq = 9
+
+[[sponsors]]
+member_id = "costa"
+palegis_name = "COSTA"
+role = "co"
+seq = 10
+
+[[sponsors]]
+member_id = "fontana"
+palegis_name = "FONTANA"
+role = "co"
+seq = 11

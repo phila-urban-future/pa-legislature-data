@@ -1,0 +1,123 @@
+bill_id = "sb287"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20150SB0287"
+prime_sponsor = "rafferty"
+session_year = "2015"
+status = "Referred to TRANSPORTATION, April 15, 2015 [House]"
+title = 'An Act amending the act of June 12, 1931 (P.L.575, No.200), entitled "An act providing for joint action by Pennsylvania and New Jersey in the development of the ports on the lower Delaware River, and the improvement of the facilities for transportation across the river; authorizing the Governor, for these purposes, to enter into an agreement with New Jersey; creating The Delaware River Joint Commission and specifying the powers and duties thereof, including the power to finance projects by the issuance of revenue bonds; transferring to the new commission all the powers of the Delaware River Bridge Joint Commission; and making an appropriation," providing for gubernatorial veto.'
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2015/sb287"
+
+[[actions]]
+action = "Referred to"
+body = "TRANSPORTATION"
+chamber = "senate"
+date = "2015-01-16"
+full_action = "Referred to TRANSPORTATION, Jan. 16, 2015 [Senate]"
+pn = "0165"
+seq = 1
+
+[[actions]]
+action = "Reported as committed"
+body = "TRANSPORTATION"
+chamber = "senate"
+date = "2015-01-21"
+full_action = "Reported as committed, Jan. 21, 2015 [Senate]"
+pn = "0165"
+seq = 2
+
+[[actions]]
+action = "First consideration"
+chamber = "senate"
+date = "2015-01-21"
+full_action = "First consideration, Jan. 21, 2015 [Senate]"
+pn = "0165"
+seq = 3
+
+[[actions]]
+action = "Re-referred to"
+body = "APPROPRIATIONS"
+chamber = "senate"
+date = "2015-01-22"
+full_action = "Re-referred to APPROPRIATIONS, Jan. 22, 2015 [Senate]"
+pn = "0165"
+seq = 4
+
+[[actions]]
+action = "Re-reported as committed"
+body = "APPROPRIATIONS"
+chamber = "senate"
+date = "2015-02-23"
+full_action = "Re-reported as committed, Feb. 23, 2015 [Senate]"
+pn = "0165"
+seq = 5
+
+[[actions]]
+action = "Second consideration"
+chamber = "senate"
+date = "2015-04-13"
+full_action = "Second consideration, April 13, 2015 [Senate]"
+pn = "0165"
+seq = 6
+
+[[actions]]
+action = "Third consideration and final passage"
+chamber = "senate"
+date = "2015-04-14"
+full_action = "Third consideration and final passage, April 14, 2015 (49-0) [Senate]"
+pn = "0165"
+seq = 7
+tally = "49-0"
+
+[[actions]]
+action = "(Remarks see Senate Journal Page"
+chamber = "senate"
+date = "2015-04-14"
+full_action = "(Remarks see Senate Journal Page 324), April 14, 2015 [Senate]"
+pn = "0165"
+seq = 8
+
+[[actions]]
+action = "In the House"
+chamber = "house"
+full_action = "In the House [House]"
+pn = "0165"
+seq = 9
+
+[[actions]]
+action = "Referred to"
+body = "TRANSPORTATION"
+chamber = "house"
+date = "2015-04-15"
+full_action = "Referred to TRANSPORTATION, April 15, 2015 [House]"
+pn = "0165"
+seq = 10
+
+[[printers_numbers]]
+pn = "0165"
+seq = 1
+
+[[sponsors]]
+member_id = "rafferty"
+palegis_name = "RAFFERTY"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "vulakovich"
+palegis_name = "VULAKOVICH"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "eichelberger"
+palegis_name = "EICHELBERGER"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "scavello"
+palegis_name = "SCAVELLO"
+role = "co"
+seq = 3

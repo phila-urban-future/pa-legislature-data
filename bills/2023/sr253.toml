@@ -1,0 +1,59 @@
+bill_id = "sr253"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20230SR0253"
+prime_sponsor = "comitta"
+session_year = "2023"
+status = "Referred to RULES AND EXECUTIVE NOMINATIONS, April 5, 2024 [Senate]"
+title = 'A Resolution recognizing the week of April 2 through 8, 2024, as "International Dark Sky Week" in Pennsylvania.'
+type = "Senate Resolution"
+url = "https://www.palegis.us/legislation/bills/2023/sr253"
+
+[[actions]]
+action = "Referred to"
+body = "RULES AND EXECUTIVE NOMINATIONS"
+chamber = "senate"
+date = "2024-04-05"
+full_action = "Referred to RULES AND EXECUTIVE NOMINATIONS, April 5, 2024 [Senate]"
+pn = "1493"
+seq = 1
+
+[[printers_numbers]]
+pn = "1493"
+seq = 1
+
+[[sponsors]]
+member_id = "comitta"
+palegis_name = "COMITTA"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "fontana"
+palegis_name = "FONTANA"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "kane"
+palegis_name = "KANE"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "brewster"
+palegis_name = "BREWSTER"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "street"
+palegis_name = "STREET"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "cappelletti"
+palegis_name = "CAPPELLETTI"
+role = "co"
+seq = 5

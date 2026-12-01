@@ -1,0 +1,67 @@
+bill_id = "hr1002"
+chamber = "house"
+outcome = "passed"
+palegis_id = "20170HR1002"
+prime_sponsor = "charlton"
+session_year = "2017"
+status = "(Remarks see House Journal Page 993-994), June 22, 2018 [House]"
+title = "A Resolution endorsing and encouraging participation in the Valley Forge Military College Legislative Appointment Initiative Program."
+type = "House Resolution"
+url = "https://www.palegis.us/legislation/bills/2017/hr1002"
+
+[[actions]]
+action = "Referred to"
+body = "VETERANS AFFAIRS AND EMERGENCY PREPAREDNESS"
+chamber = "house"
+date = "2018-06-21"
+full_action = "Referred to VETERANS AFFAIRS AND EMERGENCY PREPAREDNESS, June 21, 2018 [House]"
+pn = "3787"
+seq = 1
+
+[[actions]]
+action = "Reported as committed"
+body = "VETERANS AFFAIRS AND EMERGENCY PREPAREDNESS"
+chamber = "house"
+date = "2018-06-21"
+full_action = "Reported as committed, June 21, 2018 [House]"
+pn = "3787"
+seq = 2
+
+[[actions]]
+action = "Adopted"
+chamber = "house"
+date = "2018-06-22"
+full_action = "Adopted, June 22, 2018 (195-0) [House]"
+pn = "3787"
+seq = 3
+tally = "195-0"
+
+[[actions]]
+action = "(Remarks see House Journal Page"
+chamber = "house"
+date = "2018-06-22"
+full_action = "(Remarks see House Journal Page 993-994), June 22, 2018 [House]"
+pn = "3787"
+seq = 4
+
+[[printers_numbers]]
+pn = "3787"
+seq = 1
+
+[[sponsors]]
+member_id = "charlton"
+palegis_name = "CHARLTON"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "barbin"
+palegis_name = "BARBIN"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "davis"
+palegis_name = "DAVIS"
+role = "co"
+seq = 2

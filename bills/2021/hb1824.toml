@@ -1,0 +1,35 @@
+bill_id = "hb1824"
+chamber = "house"
+outcome = "died"
+palegis_id = "20210HB1824"
+prime_sponsor = "deluca"
+session_year = "2021"
+status = "Referred to LOCAL GOVERNMENT, Aug. 31, 2021 [House]"
+title = "An Act amending the act of April 9, 1929 (P.L.343, No.176), known as The Fiscal Code, in emergency COVID-19 response, providing for accountability."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2021/hb1824"
+
+[[actions]]
+action = "Referred to"
+body = "LOCAL GOVERNMENT"
+chamber = "house"
+date = "2021-08-31"
+full_action = "Referred to LOCAL GOVERNMENT, Aug. 31, 2021 [House]"
+pn = "2068"
+seq = 1
+
+[[printers_numbers]]
+pn = "2068"
+seq = 1
+
+[[sponsors]]
+member_id = "deluca"
+palegis_name = "DeLUCA"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "welby"
+palegis_name = "WELBY"
+role = "co"
+seq = 1

@@ -1,0 +1,65 @@
+bill_id = "hb2324"
+chamber = "house"
+outcome = "died"
+palegis_id = "20210HB2324"
+prime_sponsor = "delrosso"
+session_year = "2021"
+status = "Referred to LABOR AND INDUSTRY, Feb. 4, 2022 [House]"
+title = "An Act providing for verification of construction contractors and for procedures for verification; establishing the Construction Contractor Verification Account; making an appropriation; and imposing penalties."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2021/hb2324"
+
+[[actions]]
+action = "Referred to"
+body = "LABOR AND INDUSTRY"
+chamber = "house"
+date = "2022-02-04"
+full_action = "Referred to LABOR AND INDUSTRY, Feb. 4, 2022 [House]"
+pn = "2709"
+seq = 1
+
+[[printers_numbers]]
+pn = "2709"
+seq = 1
+
+[[sponsors]]
+member_id = "delrosso"
+palegis_name = "LEWIS DELROSSO"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "davanzo"
+palegis_name = "DAVANZO"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "pennycuick_h147"
+palegis_name = "PENNYCUICK"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "armanini"
+palegis_name = "ARMANINI"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "cook_h49"
+palegis_name = "COOK"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "mizgorski"
+palegis_name = "MIZGORSKI"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "oberlander"
+palegis_name = "OBERLANDER"
+role = "co"
+seq = 6

@@ -1,0 +1,59 @@
+bill_id = "hb931"
+chamber = "house"
+outcome = "died"
+palegis_id = "20190HB0931"
+prime_sponsor = "neilson"
+session_year = "2019"
+status = "Referred to GAMING OVERSIGHT, March 25, 2019 [House]"
+title = "An Act amending Title 18 (Crimes and Offenses) of the Pennsylvania Consolidated Statutes, in riot, disorderly conduct and related offenses, further providing for gambling devices, gambling, etc."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2019/hb931"
+
+[[actions]]
+action = "Referred to"
+body = "GAMING OVERSIGHT"
+chamber = "house"
+date = "2019-03-25"
+full_action = "Referred to GAMING OVERSIGHT, March 25, 2019 [House]"
+pn = "1062"
+seq = 1
+
+[[printers_numbers]]
+pn = "1062"
+seq = 1
+
+[[sponsors]]
+member_id = "neilson"
+palegis_name = "NEILSON"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "mcneill"
+palegis_name = "McNEILL"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "harkins"
+palegis_name = "HARKINS"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "hill_evans"
+palegis_name = "HILL-EVANS"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "mccarter"
+palegis_name = "McCARTER"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "davis"
+palegis_name = "T. DAVIS"
+role = "co"
+seq = 5

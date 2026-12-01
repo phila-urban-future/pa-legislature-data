@@ -1,0 +1,149 @@
+bill_id = "hr139"
+chamber = "house"
+outcome = "passed"
+palegis_id = "20230HR0139"
+prime_sponsor = "davis"
+session_year = "2023"
+status = "Adopted, June 26, 2023 (166-37) [House]"
+title = 'A Resolution designating the month of June 2023 as "Homeownership Month" in Pennsylvania.'
+type = "House Resolution"
+url = "https://www.palegis.us/legislation/bills/2023/hr139"
+
+[[actions]]
+action = "Referred to"
+body = "HOUSING AND COMMUNITY DEVELOPMENT"
+chamber = "house"
+date = "2023-06-02"
+full_action = "Referred to HOUSING AND COMMUNITY DEVELOPMENT, June 2, 2023 [House]"
+pn = "1425"
+seq = 1
+
+[[actions]]
+action = "Reported as committed"
+body = "HOUSING AND COMMUNITY DEVELOPMENT"
+chamber = "house"
+date = "2023-06-13"
+full_action = "Reported as committed, June 13, 2023 [House]"
+pn = "1425"
+seq = 2
+
+[[actions]]
+action = "Adopted"
+chamber = "house"
+date = "2023-06-26"
+full_action = "Adopted, June 26, 2023 (166-37) [House]"
+pn = "1425"
+seq = 3
+tally = "166-37"
+
+[[printers_numbers]]
+pn = "1425"
+seq = 1
+
+[[sponsors]]
+member_id = "davis"
+palegis_name = "T. DAVIS"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "hohenstein"
+palegis_name = "HOHENSTEIN"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "madden"
+palegis_name = "MADDEN"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "mcneill"
+palegis_name = "McNEILL"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "brennan"
+palegis_name = "BRENNAN"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "hill_evans"
+palegis_name = "HILL-EVANS"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "sanchez"
+palegis_name = "SANCHEZ"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "zimmerman"
+palegis_name = "ZIMMERMAN"
+role = "co"
+seq = 7
+
+[[sponsors]]
+member_id = "neilson"
+palegis_name = "NEILSON"
+role = "co"
+seq = 8
+
+[[sponsors]]
+member_id = "scott"
+palegis_name = "SCOTT"
+role = "co"
+seq = 9
+
+[[sponsors]]
+member_id = "cepeda_freytiz"
+palegis_name = "CEPEDA-FREYTIZ"
+role = "co"
+seq = 10
+
+[[sponsors]]
+member_id = "haddock"
+palegis_name = "HADDOCK"
+role = "co"
+seq = 11
+
+[[sponsors]]
+member_id = "malagari"
+palegis_name = "MALAGARI"
+role = "co"
+seq = 12
+
+[[sponsors]]
+member_id = "kazeem"
+palegis_name = "KAZEEM"
+role = "co"
+seq = 13
+
+[[sponsors]]
+member_id = "warren"
+palegis_name = "WARREN"
+role = "co"
+seq = 14
+
+[[sponsors]]
+member_id = "green"
+palegis_name = "GREEN"
+role = "co"
+seq = 15
+
+[[sponsors]]
+member_id = "kenyatta"
+palegis_name = "KENYATTA"
+role = "co"
+seq = 16
+
+[[sponsors]]
+member_id = "gillen"
+palegis_name = "GILLEN"
+role = "co"
+seq = 17

@@ -1,0 +1,65 @@
+bill_id = "hb405"
+chamber = "house"
+outcome = "died"
+palegis_id = "20150HB0405"
+prime_sponsor = "cruz"
+session_year = "2015"
+status = "Referred to STATE GOVERNMENT, Feb. 9, 2015 [House]"
+title = "An Act amending Title 65 (Public Officers) of the Pennsylvania Consolidated Statutes, providing for use of government property."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2015/hb405"
+
+[[actions]]
+action = "Referred to"
+body = "STATE GOVERNMENT"
+chamber = "house"
+date = "2015-02-09"
+full_action = "Referred to STATE GOVERNMENT, Feb. 9, 2015 [House]"
+pn = "0441"
+seq = 1
+
+[[printers_numbers]]
+pn = "0441"
+seq = 1
+
+[[sponsors]]
+member_id = "cruz"
+palegis_name = "CRUZ"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "youngblood"
+palegis_name = "YOUNGBLOOD"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "readshaw"
+palegis_name = "READSHAW"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "thomas"
+palegis_name = "THOMAS"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "costa_h21"
+palegis_name = "D. COSTA"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "samuelson"
+palegis_name = "SAMUELSON"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "murt"
+palegis_name = "MURT"
+role = "co"
+seq = 6

@@ -1,0 +1,197 @@
+bill_id = "sb263"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20170SB0263"
+prime_sponsor = "baker"
+session_year = "2017"
+status = "Referred to STATE GOVERNMENT, April 2, 2018 [House]"
+title = "An Act amending the act of June 3, 1937 (P.L.1333, No.320), known as the Pennsylvania Election Code, in voting by qualified absentee electors, further providing for applications for official absentee ballots."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2017/sb263"
+
+[[actions]]
+action = "Referred to"
+body = "STATE GOVERNMENT"
+chamber = "senate"
+date = "2017-01-30"
+full_action = "Referred to STATE GOVERNMENT, Jan. 30, 2017 [Senate]"
+pn = "0245"
+seq = 1
+
+[[actions]]
+action = "Reported as committed"
+body = "STATE GOVERNMENT"
+chamber = "senate"
+date = "2017-11-13"
+full_action = "Reported as committed, Nov. 13, 2017 [Senate]"
+pn = "0245"
+seq = 2
+
+[[actions]]
+action = "First consideration"
+chamber = "senate"
+date = "2017-11-13"
+full_action = "First consideration, Nov. 13, 2017 [Senate]"
+pn = "0245"
+seq = 3
+
+[[actions]]
+action = "Laid on the table"
+chamber = "senate"
+date = "2018-01-30"
+full_action = "Laid on the table, Jan. 30, 2018 [Senate]"
+pn = "0245"
+seq = 4
+
+[[actions]]
+action = "Removed from table"
+chamber = "senate"
+date = "2018-01-30"
+full_action = "Removed from table, Jan. 30, 2018 [Senate]"
+pn = "0245"
+seq = 5
+
+[[actions]]
+action = "Second consideration"
+chamber = "senate"
+date = "2018-03-19"
+full_action = "Second consideration, March 19, 2018 [Senate]"
+pn = "0245"
+seq = 6
+
+[[actions]]
+action = "Re-referred to"
+body = "APPROPRIATIONS"
+chamber = "senate"
+date = "2018-03-19"
+full_action = "Re-referred to APPROPRIATIONS, March 19, 2018 [Senate]"
+pn = "0245"
+seq = 7
+
+[[actions]]
+action = "Re-reported as committed"
+body = "APPROPRIATIONS"
+chamber = "senate"
+date = "2018-03-26"
+full_action = "Re-reported as committed, March 26, 2018 [Senate]"
+pn = "0245"
+seq = 8
+
+[[actions]]
+action = "Third consideration and final passage"
+chamber = "senate"
+date = "2018-03-27"
+full_action = "Third consideration and final passage, March 27, 2018 (48-0) [Senate]"
+pn = "0245"
+seq = 9
+tally = "48-0"
+
+[[actions]]
+action = "In the House"
+chamber = "house"
+full_action = "In the House [House]"
+pn = "0245"
+seq = 10
+
+[[actions]]
+action = "Referred to"
+body = "STATE GOVERNMENT"
+chamber = "house"
+date = "2018-04-02"
+full_action = "Referred to STATE GOVERNMENT, April 2, 2018 [House]"
+pn = "0245"
+seq = 11
+
+[[printers_numbers]]
+pn = "0245"
+seq = 1
+
+[[sponsors]]
+member_id = "baker"
+palegis_name = "BAKER"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "brewster"
+palegis_name = "BREWSTER"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "greenleaf"
+palegis_name = "GREENLEAF"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "vogel"
+palegis_name = "VOGEL"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "fontana"
+palegis_name = "FONTANA"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "tartaglione"
+palegis_name = "TARTAGLIONE"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "costa"
+palegis_name = "COSTA"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "langerholc"
+palegis_name = "LANGERHOLC"
+role = "co"
+seq = 7
+
+[[sponsors]]
+member_id = "killion_s9"
+palegis_name = "KILLION"
+role = "co"
+seq = 8
+
+[[sponsors]]
+member_id = "haywood"
+palegis_name = "HAYWOOD"
+role = "co"
+seq = 9
+
+[[sponsors]]
+member_id = "boscola"
+palegis_name = "BOSCOLA"
+role = "co"
+seq = 10
+
+[[sponsors]]
+member_id = "williams_anthony"
+palegis_name = "WILLIAMS"
+role = "co"
+seq = 11
+
+[[sponsors]]
+member_id = "mensch"
+palegis_name = "MENSCH"
+role = "co"
+seq = 12
+
+[[sponsors]]
+member_id = "blake"
+palegis_name = "BLAKE"
+role = "co"
+seq = 13
+
+[[sponsors]]
+member_id = "mcgarrigle"
+palegis_name = "McGARRIGLE"
+role = "co"
+seq = 14

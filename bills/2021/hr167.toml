@@ -1,0 +1,45 @@
+bill_id = "hr167"
+chamber = "house"
+outcome = "passed"
+palegis_id = "20210HR0167"
+prime_sponsor = "benninghoff"
+session_year = "2021"
+status = "(Remarks see House Journal Page 67-69), Jan. 24, 2022 [House]"
+title = "A Resolution amending House Rule 6 T, further providing for expiration."
+type = "House Resolution"
+url = "https://www.palegis.us/legislation/bills/2021/hr167"
+
+[[actions]]
+action = "Undefined Action"
+chamber = "house"
+date = "2022-01-24"
+full_action = "Originated in Rules Committee, Jan. 24, 2022 [House]"
+pn = "2644"
+seq = 1
+
+[[actions]]
+action = "Adopted"
+chamber = "house"
+date = "2022-01-24"
+full_action = "Adopted, Jan. 24, 2022 (171-29) [House]"
+pn = "2644"
+seq = 2
+tally = "171-29"
+
+[[actions]]
+action = "(Remarks see House Journal Page"
+chamber = "house"
+date = "2022-01-24"
+full_action = "(Remarks see House Journal Page 67-69), Jan. 24, 2022 [House]"
+pn = "2644"
+seq = 3
+
+[[printers_numbers]]
+pn = "2644"
+seq = 1
+
+[[sponsors]]
+member_id = "benninghoff"
+palegis_name = "BENNINGHOFF"
+role = "prime"
+seq = 0

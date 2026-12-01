@@ -1,0 +1,47 @@
+bill_id = "hr952"
+chamber = "house"
+outcome = "died"
+palegis_id = "20170HR0952"
+prime_sponsor = "christiana"
+session_year = "2017"
+status = "Referred to ENVIRONMENTAL RESOURCES AND ENERGY, June 5, 2018 [House]"
+title = "A Resolution urging the Congress of the United States to support legislation advancing the development of an Appalachian storage hub for natural gas."
+type = "House Resolution"
+url = "https://www.palegis.us/legislation/bills/2017/hr952"
+
+[[actions]]
+action = "Referred to"
+body = "ENVIRONMENTAL RESOURCES AND ENERGY"
+chamber = "house"
+date = "2018-06-05"
+full_action = "Referred to ENVIRONMENTAL RESOURCES AND ENERGY, June 5, 2018 [House]"
+pn = "3597"
+seq = 1
+
+[[printers_numbers]]
+pn = "3597"
+seq = 1
+
+[[sponsors]]
+member_id = "christiana"
+palegis_name = "CHRISTIANA"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "bernstine_h10"
+palegis_name = "BERNSTINE"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "saylor"
+palegis_name = "SAYLOR"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "ward_h80"
+palegis_name = "WARD"
+role = "co"
+seq = 3

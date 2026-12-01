@@ -1,0 +1,80 @@
+bill_id = "hb1588"
+chamber = "house"
+outcome = "died"
+palegis_id = "20190HB1588"
+prime_sponsor = "boyle"
+session_year = "2019"
+status = "Laid on the table, Dec. 9, 2019 [House]"
+title = "An Act amending the act of June 3, 1937 (P.L.1333, No.320), known as the Pennsylvania Election Code, in election districts and polling places, further providing for restrictions on alteration."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2019/hb1588"
+
+[[actions]]
+action = "Referred to"
+body = "STATE GOVERNMENT"
+chamber = "house"
+date = "2019-06-07"
+full_action = "Referred to STATE GOVERNMENT, June 7, 2019 [House]"
+pn = "2047"
+seq = 1
+
+[[actions]]
+action = "Reported as amended"
+body = "STATE GOVERNMENT"
+chamber = "house"
+date = "2019-09-18"
+full_action = "Reported as amended, Sept. 18, 2019 [House]"
+pn = "2505"
+seq = 2
+
+[[actions]]
+action = "First consideration"
+chamber = "house"
+date = "2019-09-18"
+full_action = "First consideration, Sept. 18, 2019 [House]"
+pn = "2505"
+seq = 3
+
+[[actions]]
+action = "Laid on the table"
+chamber = "house"
+date = "2019-09-18"
+full_action = "Laid on the table, Sept. 18, 2019 [House]"
+pn = "2505"
+seq = 4
+
+[[actions]]
+action = "Removed from table"
+chamber = "house"
+date = "2019-12-09"
+full_action = "Removed from table, Dec. 9, 2019 [House]"
+pn = "2505"
+seq = 5
+
+[[actions]]
+action = "Laid on the table"
+chamber = "house"
+date = "2019-12-09"
+full_action = "Laid on the table, Dec. 9, 2019 [House]"
+pn = "2505"
+seq = 6
+
+[[printers_numbers]]
+pn = "2505"
+seq = 1
+
+[[printers_numbers]]
+pn = "2047"
+seq = 2
+
+[[sponsors]]
+member_id = "boyle"
+palegis_name = "BOYLE"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "everett"
+palegis_name = "EVERETT"
+role = "co"
+seq = 1

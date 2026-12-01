@@ -1,0 +1,53 @@
+bill_id = "hb1097"
+chamber = "house"
+outcome = "died"
+palegis_id = "20150HB1097"
+prime_sponsor = "daley_h49"
+session_year = "2015"
+status = "Referred to ENVIRONMENTAL RESOURCES AND ENERGY, May 4, 2015 [House]"
+title = "An Act establishing the Water Well Insurance Board and the Water Well Insurance Fund; providing for the powers and duties of the Department of Environmental Protection, for the insurance of compensation for damages to subscribers who own water wells; imposing penalties; and making an appropriation."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2015/hb1097"
+
+[[actions]]
+action = "Referred to"
+body = "ENVIRONMENTAL RESOURCES AND ENERGY"
+chamber = "house"
+date = "2015-05-04"
+full_action = "Referred to ENVIRONMENTAL RESOURCES AND ENERGY, May 4, 2015 [House]"
+pn = "1413"
+seq = 1
+
+[[printers_numbers]]
+pn = "1413"
+seq = 1
+
+[[sponsors]]
+member_id = "daley_h49"
+palegis_name = "P. DALEY"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "godshall"
+palegis_name = "GODSHALL"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "mcneill"
+palegis_name = "McNEILL"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "cohen"
+palegis_name = "COHEN"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "murt"
+palegis_name = "MURT"
+role = "co"
+seq = 4

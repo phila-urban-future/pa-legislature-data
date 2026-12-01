@@ -1,0 +1,47 @@
+bill_id = "sb990"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20210SB0990"
+prime_sponsor = "bartolotta"
+session_year = "2021"
+status = "Referred to CONSUMER PROTECTION AND PROFESSIONAL LICENSURE, Dec. 13, 2021 [Senate]"
+title = "An Act amending the act of May 3, 1933 (P.L.242, No.86), referred to as the Cosmetology Law, further providing for duration and renewal of licenses."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2021/sb990"
+
+[[actions]]
+action = "Referred to"
+body = "CONSUMER PROTECTION AND PROFESSIONAL LICENSURE"
+chamber = "senate"
+date = "2021-12-13"
+full_action = "Referred to CONSUMER PROTECTION AND PROFESSIONAL LICENSURE, Dec. 13, 2021 [Senate]"
+pn = "1270"
+seq = 1
+
+[[printers_numbers]]
+pn = "1270"
+seq = 1
+
+[[sponsors]]
+member_id = "bartolotta"
+palegis_name = "BARTOLOTTA"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "regan"
+palegis_name = "REGAN"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "schwank"
+palegis_name = "SCHWANK"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "robinson"
+palegis_name = "ROBINSON"
+role = "co"
+seq = 3

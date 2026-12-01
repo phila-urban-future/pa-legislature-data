@@ -1,0 +1,59 @@
+bill_id = "sb1165"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20150SB1165"
+prime_sponsor = "teplitz"
+session_year = "2015"
+status = "Referred to STATE GOVERNMENT, March 18, 2016 [Senate]"
+title = "An Act amending the act of June 3, 1937 (P.L.1333, No.320), known as the Pennsylvania Election Code, in primary and election expenses, further providing for definitions, for reporting by candidate and political committees and other persons and for late contributions and independent expenditures and providing for independent expenditures and electioneering communications."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2015/sb1165"
+
+[[actions]]
+action = "Referred to"
+body = "STATE GOVERNMENT"
+chamber = "senate"
+date = "2016-03-18"
+full_action = "Referred to STATE GOVERNMENT, March 18, 2016 [Senate]"
+pn = "1624"
+seq = 1
+
+[[printers_numbers]]
+pn = "1624"
+seq = 1
+
+[[sponsors]]
+member_id = "teplitz"
+palegis_name = "TEPLITZ"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "schwank"
+palegis_name = "SCHWANK"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "browne"
+palegis_name = "BROWNE"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "costa"
+palegis_name = "COSTA"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "vance"
+palegis_name = "VANCE"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "haywood"
+palegis_name = "HAYWOOD"
+role = "co"
+seq = 5

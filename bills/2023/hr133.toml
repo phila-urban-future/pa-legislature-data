@@ -1,0 +1,121 @@
+bill_id = "hr133"
+chamber = "house"
+outcome = "passed"
+palegis_id = "20230HR0133"
+prime_sponsor = "o_mara"
+session_year = "2023"
+status = "(Remarks see House Journal Page 632-634), June 12, 2023 [House]"
+title = 'A Resolution designating June 10, 2023, as "Delco Day" in Pennsylvania.'
+type = "House Resolution"
+url = "https://www.palegis.us/legislation/bills/2023/hr133"
+
+[[actions]]
+action = "Referred to"
+body = "STATE GOVERNMENT"
+chamber = "house"
+date = "2023-06-01"
+full_action = "Referred to STATE GOVERNMENT, June 1, 2023 [House]"
+pn = "1414"
+seq = 1
+
+[[actions]]
+action = "Reported as committed"
+body = "STATE GOVERNMENT"
+chamber = "house"
+date = "2023-06-05"
+full_action = "Reported as committed, June 5, 2023 [House]"
+pn = "1414"
+seq = 2
+
+[[actions]]
+action = "Adopted"
+chamber = "house"
+date = "2023-06-12"
+full_action = "Adopted, June 12, 2023 (159-44) [House]"
+pn = "1414"
+seq = 3
+tally = "159-44"
+
+[[actions]]
+action = "(Remarks see House Journal Page"
+chamber = "house"
+date = "2023-06-12"
+full_action = "(Remarks see House Journal Page 632-634), June 12, 2023 [House]"
+pn = "1414"
+seq = 4
+
+[[printers_numbers]]
+pn = "1414"
+seq = 1
+
+[[sponsors]]
+member_id = "o_mara"
+palegis_name = "O'MARA"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "curry"
+palegis_name = "CURRY"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "mcclinton"
+palegis_name = "McCLINTON"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "krueger"
+palegis_name = "KRUEGER"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "borowski"
+palegis_name = "BOROWSKI"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "delloso"
+palegis_name = "DELLOSO"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "kazeem"
+palegis_name = "KAZEEM"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "vitali"
+palegis_name = "VITALI"
+role = "co"
+seq = 7
+
+[[sponsors]]
+member_id = "young"
+palegis_name = "YOUNG"
+role = "co"
+seq = 8
+
+[[sponsors]]
+member_id = "guenst"
+palegis_name = "GUENST"
+role = "co"
+seq = 9
+
+[[sponsors]]
+member_id = "khan"
+palegis_name = "KHAN"
+role = "co"
+seq = 10
+
+[[sponsors]]
+member_id = "green"
+palegis_name = "GREEN"
+role = "co"
+seq = 11

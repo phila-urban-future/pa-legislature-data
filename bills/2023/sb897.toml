@@ -1,0 +1,135 @@
+bill_id = "sb897"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20230SB0897"
+prime_sponsor = "baker"
+session_year = "2023"
+status = "Referred to TRANSPORTATION, Oct. 19, 2023 [House]"
+title = "An Act amending Title 75 (Vehicles) of the Pennsylvania Consolidated Statutes, in licensing of drivers, further providing for schedule of convictions and points; in rules of the road in general, further providing for meeting or overtaking school bus; and imposing penalties."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2023/sb897"
+
+[[actions]]
+action = "Referred to"
+body = "TRANSPORTATION"
+chamber = "senate"
+date = "2023-09-14"
+full_action = "Referred to TRANSPORTATION, Sept. 14, 2023 [Senate]"
+pn = "1095"
+seq = 1
+
+[[actions]]
+action = "Reported as committed"
+body = "TRANSPORTATION"
+chamber = "senate"
+date = "2023-09-19"
+full_action = "Reported as committed, Sept. 19, 2023 [Senate]"
+pn = "1095"
+seq = 2
+
+[[actions]]
+action = "First consideration"
+chamber = "senate"
+date = "2023-09-19"
+full_action = "First consideration, Sept. 19, 2023 [Senate]"
+pn = "1095"
+seq = 3
+
+[[actions]]
+action = "Second consideration"
+chamber = "senate"
+date = "2023-09-20"
+full_action = "Second consideration, Sept. 20, 2023 [Senate]"
+pn = "1095"
+seq = 4
+
+[[actions]]
+action = "Re-referred to"
+body = "APPROPRIATIONS"
+chamber = "senate"
+date = "2023-09-20"
+full_action = "Re-referred to APPROPRIATIONS, Sept. 20, 2023 [Senate]"
+pn = "1095"
+seq = 5
+
+[[actions]]
+action = "Re-reported as committed"
+body = "APPROPRIATIONS"
+chamber = "senate"
+date = "2023-10-16"
+full_action = "Re-reported as committed, Oct. 16, 2023 [Senate]"
+pn = "1095"
+seq = 6
+
+[[actions]]
+action = "Third consideration and final passage"
+chamber = "senate"
+date = "2023-10-17"
+full_action = "Third consideration and final passage, Oct. 17, 2023 (49-0) [Senate]"
+pn = "1095"
+seq = 7
+tally = "49-0"
+
+[[actions]]
+action = "(Remarks see Senate Journal Page"
+chamber = "senate"
+date = "2023-10-17"
+full_action = "(Remarks see Senate Journal Page 921), Oct. 17, 2023 [Senate]"
+pn = "1095"
+seq = 8
+
+[[actions]]
+action = "In the House"
+chamber = "house"
+full_action = "In the House [House]"
+pn = "1095"
+seq = 9
+
+[[actions]]
+action = "Referred to"
+body = "TRANSPORTATION"
+chamber = "house"
+date = "2023-10-19"
+full_action = "Referred to TRANSPORTATION, Oct. 19, 2023 [House]"
+pn = "1095"
+seq = 10
+
+[[printers_numbers]]
+pn = "1095"
+seq = 1
+
+[[sponsors]]
+member_id = "baker"
+palegis_name = "BAKER"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "langerholc"
+palegis_name = "LANGERHOLC"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "brewster"
+palegis_name = "BREWSTER"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "brown_rosemary"
+palegis_name = "BROWN"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "costa"
+palegis_name = "COSTA"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "laughlin"
+palegis_name = "LAUGHLIN"
+role = "co"
+seq = 5

@@ -1,0 +1,97 @@
+bill_id = "sb490"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20210SB0490"
+prime_sponsor = "sabatina_s5"
+session_year = "2021"
+status = "(Remarks see Senate Journal Page 255), April 5, 2022 [Senate]"
+title = "An Act amending Title 18 (Crimes and Offenses) of the Pennsylvania Consolidated Statutes, in firearms and other dangerous articles, further providing for definitions, for persons not to possess, use, manufacture, control, sell or transfer firearms, for sale or transfer of firearms and for Pennsylvania State Police."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2021/sb490"
+
+[[actions]]
+action = "Referred to"
+body = "JUDICIARY"
+chamber = "senate"
+date = "2021-04-08"
+full_action = "Referred to JUDICIARY, April 8, 2021 [Senate]"
+pn = "0519"
+seq = 1
+
+[[actions]]
+action = "(Remarks see Senate Journal Page"
+chamber = "senate"
+date = "2022-04-05"
+full_action = "(Remarks see Senate Journal Page 255), April 5, 2022 [Senate]"
+pn = "0519"
+seq = 2
+
+[[printers_numbers]]
+pn = "0519"
+seq = 1
+
+[[sponsors]]
+member_id = "sabatina_s5"
+palegis_name = "SABATINA"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "fontana"
+palegis_name = "FONTANA"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "street"
+palegis_name = "STREET"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "collett"
+palegis_name = "COLLETT"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "kearney"
+palegis_name = "KEARNEY"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "santarsiero"
+palegis_name = "SANTARSIERO"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "tartaglione"
+palegis_name = "TARTAGLIONE"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "costa"
+palegis_name = "COSTA"
+role = "co"
+seq = 7
+
+[[sponsors]]
+member_id = "cappelletti"
+palegis_name = "CAPPELLETTI"
+role = "co"
+seq = 8
+
+[[sponsors]]
+member_id = "comitta"
+palegis_name = "COMITTA"
+role = "co"
+seq = 9
+
+[[sponsors]]
+member_id = "haywood"
+palegis_name = "HAYWOOD"
+role = "co"
+seq = 10

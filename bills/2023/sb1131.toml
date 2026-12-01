@@ -1,0 +1,133 @@
+bill_id = "sb1131"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20230SB1131"
+prime_sponsor = "comitta"
+session_year = "2023"
+status = "Referred to LOCAL GOVERNMENT, Oct. 8, 2024 [House]"
+title = "An Act amending Title 8 (Boroughs and Incorporated Towns) of the Pennsylvania Consolidated Statutes, in vacancies in office, further providing for filling vacancies in elective borough offices."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2023/sb1131"
+
+[[actions]]
+action = "Referred to"
+body = "LOCAL GOVERNMENT"
+chamber = "senate"
+date = "2024-04-05"
+full_action = "Referred to LOCAL GOVERNMENT, April 5, 2024 [Senate]"
+pn = "1494"
+seq = 1
+
+[[actions]]
+action = "Reported as amended"
+body = "LOCAL GOVERNMENT"
+chamber = "senate"
+date = "2024-09-17"
+full_action = "Reported as amended, Sept. 17, 2024 [Senate]"
+pn = "1887"
+seq = 2
+
+[[actions]]
+action = "First consideration"
+chamber = "senate"
+date = "2024-09-17"
+full_action = "First consideration, Sept. 17, 2024 [Senate]"
+pn = "1887"
+seq = 3
+
+[[actions]]
+action = "Second consideration"
+chamber = "senate"
+date = "2024-09-18"
+full_action = "Second consideration, Sept. 18, 2024 [Senate]"
+pn = "1887"
+seq = 4
+
+[[actions]]
+action = "Re-referred to"
+body = "APPROPRIATIONS"
+chamber = "senate"
+date = "2024-09-18"
+full_action = "Re-referred to APPROPRIATIONS, Sept. 18, 2024 [Senate]"
+pn = "1887"
+seq = 5
+
+[[actions]]
+action = "Re-reported as committed"
+body = "APPROPRIATIONS"
+chamber = "senate"
+date = "2024-09-30"
+full_action = "Re-reported as committed, Sept. 30, 2024 [Senate]"
+pn = "1887"
+seq = 6
+
+[[actions]]
+action = "Third consideration and final passage"
+chamber = "senate"
+date = "2024-10-07"
+full_action = "Third consideration and final passage, Oct. 7, 2024 (48-0) [Senate]"
+pn = "1887"
+seq = 7
+tally = "48-0"
+
+[[actions]]
+action = "(Remarks see Senate Journal Page"
+chamber = "senate"
+date = "2024-10-07"
+full_action = "(Remarks see Senate Journal Page ....), Oct. 7, 2024 [Senate]"
+pn = "1887"
+seq = 8
+
+[[actions]]
+action = "In the House"
+chamber = "house"
+full_action = "In the House [House]"
+pn = "1887"
+seq = 9
+
+[[actions]]
+action = "Referred to"
+body = "LOCAL GOVERNMENT"
+chamber = "house"
+date = "2024-10-08"
+full_action = "Referred to LOCAL GOVERNMENT, Oct. 8, 2024 [House]"
+pn = "1887"
+seq = 10
+
+[[printers_numbers]]
+pn = "1887"
+seq = 1
+
+[[printers_numbers]]
+pn = "1494"
+seq = 2
+
+[[sponsors]]
+member_id = "comitta"
+palegis_name = "COMITTA"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "hutchinson"
+palegis_name = "HUTCHINSON"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "dush"
+palegis_name = "DUSH"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "brown_rosemary"
+palegis_name = "BROWN"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "kearney"
+palegis_name = "KEARNEY"
+role = "co"
+seq = 4

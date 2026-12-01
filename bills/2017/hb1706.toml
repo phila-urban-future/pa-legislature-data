@@ -1,0 +1,47 @@
+bill_id = "hb1706"
+chamber = "house"
+outcome = "died"
+palegis_id = "20170HB1706"
+prime_sponsor = "rabb"
+session_year = "2017"
+status = "Referred to APPROPRIATIONS, Aug. 16, 2017 [House]"
+title = "An Act amending the act of April 9, 1929 (P.L.177, No.175), known as The Administrative Code of 1929, in Commonwealth budget procedures, providing for compulsory budget hearings."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2017/hb1706"
+
+[[actions]]
+action = "Referred to"
+body = "APPROPRIATIONS"
+chamber = "house"
+date = "2017-08-16"
+full_action = "Referred to APPROPRIATIONS, Aug. 16, 2017 [House]"
+pn = "2291"
+seq = 1
+
+[[printers_numbers]]
+pn = "2291"
+seq = 1
+
+[[sponsors]]
+member_id = "rabb"
+palegis_name = "RABB"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "thomas"
+palegis_name = "THOMAS"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "donatucci"
+palegis_name = "DONATUCCI"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "miller_dan"
+palegis_name = "D. MILLER"
+role = "co"
+seq = 3

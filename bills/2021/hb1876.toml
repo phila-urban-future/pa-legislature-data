@@ -1,0 +1,65 @@
+bill_id = "hb1876"
+chamber = "house"
+outcome = "died"
+palegis_id = "20210HB1876"
+prime_sponsor = "ciresi"
+session_year = "2021"
+status = "Referred to LIQUOR CONTROL, Sept. 20, 2021 [House]"
+title = "An Act amending the act of April 12, 1951 (P.L.90, No.21), known as the Liquor Code, in distilleries, wineries, bonded warehouses, bailees for hire and transporters for hire, further providing for limited wineries."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2021/hb1876"
+
+[[actions]]
+action = "Referred to"
+body = "LIQUOR CONTROL"
+chamber = "house"
+date = "2021-09-20"
+full_action = "Referred to LIQUOR CONTROL, Sept. 20, 2021 [House]"
+pn = "2127"
+seq = 1
+
+[[printers_numbers]]
+pn = "2127"
+seq = 1
+
+[[sponsors]]
+member_id = "ciresi"
+palegis_name = "CIRESI"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "hill_evans"
+palegis_name = "HILL-EVANS"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "mcneill"
+palegis_name = "McNEILL"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "sanchez"
+palegis_name = "SANCHEZ"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "webster"
+palegis_name = "WEBSTER"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "hennessey"
+palegis_name = "HENNESSEY"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "guenst"
+palegis_name = "GUENST"
+role = "co"
+seq = 6

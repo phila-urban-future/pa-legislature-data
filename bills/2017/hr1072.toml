@@ -1,0 +1,59 @@
+bill_id = "hr1072"
+chamber = "house"
+outcome = "died"
+palegis_id = "20170HR1072"
+prime_sponsor = "burns"
+session_year = "2017"
+status = "Referred to JUDICIARY, Sept. 21, 2018 [House]"
+title = "A Resolution requesting that the United States Attorney General conduct a comprehensive, nationwide investigation into child sexual abuse within the Catholic Church and related institutional cover-ups."
+type = "House Resolution"
+url = "https://www.palegis.us/legislation/bills/2017/hr1072"
+
+[[actions]]
+action = "Referred to"
+body = "JUDICIARY"
+chamber = "house"
+date = "2018-09-21"
+full_action = "Referred to JUDICIARY, Sept. 21, 2018 [House]"
+pn = "4019"
+seq = 1
+
+[[printers_numbers]]
+pn = "4019"
+seq = 1
+
+[[sponsors]]
+member_id = "burns"
+palegis_name = "BURNS"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "murt"
+palegis_name = "MURT"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "tai"
+palegis_name = "TAI"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "daley"
+palegis_name = "DALEY"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "conklin"
+palegis_name = "CONKLIN"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "schweyer_h22"
+palegis_name = "SCHWEYER"
+role = "co"
+seq = 5

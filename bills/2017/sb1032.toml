@@ -1,0 +1,121 @@
+bill_id = "sb1032"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20170SB1032"
+prime_sponsor = "dinniman"
+session_year = "2017"
+status = "Re-referred to APPROPRIATIONS, June 19, 2018 [Senate]"
+title = "An Act amending the act of March 10, 1949 (P.L.30, No.14), known as the Public School Code of 1949, in preliminary provisions, further providing for Keystone Exams and for powers and duties of the Secretary of Education; and, in State Board of Education, further providing for powers and duties of the board."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2017/sb1032"
+
+[[actions]]
+action = "Referred to"
+body = "EDUCATION"
+chamber = "senate"
+date = "2018-01-26"
+full_action = "Referred to EDUCATION, Jan. 26, 2018 [Senate]"
+pn = "1438"
+seq = 1
+
+[[actions]]
+action = "Reported as amended"
+body = "EDUCATION"
+chamber = "senate"
+date = "2018-05-22"
+full_action = "Reported as amended, May 22, 2018 [Senate]"
+pn = "1777"
+seq = 2
+
+[[actions]]
+action = "First consideration"
+chamber = "senate"
+date = "2018-05-22"
+full_action = "First consideration, May 22, 2018 [Senate]"
+pn = "1777"
+seq = 3
+
+[[actions]]
+action = "Second consideration"
+chamber = "senate"
+date = "2018-06-19"
+full_action = "Second consideration, June 19, 2018 [Senate]"
+pn = "1777"
+seq = 4
+
+[[actions]]
+action = "Re-referred to"
+body = "APPROPRIATIONS"
+chamber = "senate"
+date = "2018-06-19"
+full_action = "Re-referred to APPROPRIATIONS, June 19, 2018 [Senate]"
+pn = "1777"
+seq = 5
+
+[[printers_numbers]]
+pn = "1777"
+seq = 1
+
+[[printers_numbers]]
+pn = "1438"
+seq = 2
+
+[[sponsors]]
+member_id = "dinniman"
+palegis_name = "DINNIMAN"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "folmer"
+palegis_name = "FOLMER"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "aument"
+palegis_name = "AUMENT"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "rafferty"
+palegis_name = "RAFFERTY"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "baker"
+palegis_name = "BAKER"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "mensch"
+palegis_name = "MENSCH"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "wagner"
+palegis_name = "WAGNER"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "stefano"
+palegis_name = "STEFANO"
+role = "co"
+seq = 7
+
+[[sponsors]]
+member_id = "ward_kim"
+palegis_name = "WARD"
+role = "co"
+seq = 8
+
+[[sponsors]]
+member_id = "schwank"
+palegis_name = "SCHWANK"
+role = "co"
+seq = 9

@@ -1,0 +1,35 @@
+bill_id = "hb951"
+chamber = "house"
+outcome = "died"
+palegis_id = "20230HB0951"
+prime_sponsor = "burns"
+session_year = "2023"
+status = "Referred to HOUSING AND COMMUNITY DEVELOPMENT, April 17, 2023 [House]"
+title = "An Act amending the act of May 28, 1937 (P.L.955, No.265), referred to as the Housing Authorities Law, providing for public housing safety committees; further providing for requirements regarding tenants and landlords in cities of the first class; and providing for background checks for landlords."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2023/hb951"
+
+[[actions]]
+action = "Referred to"
+body = "HOUSING AND COMMUNITY DEVELOPMENT"
+chamber = "house"
+date = "2023-04-17"
+full_action = "Referred to HOUSING AND COMMUNITY DEVELOPMENT, April 17, 2023 [House]"
+pn = "0938"
+seq = 1
+
+[[printers_numbers]]
+pn = "0938"
+seq = 1
+
+[[sponsors]]
+member_id = "burns"
+palegis_name = "BURNS"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "delloso"
+palegis_name = "DELLOSO"
+role = "co"
+seq = 1

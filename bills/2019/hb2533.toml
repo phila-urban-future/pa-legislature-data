@@ -1,0 +1,59 @@
+bill_id = "hb2533"
+chamber = "house"
+outcome = "died"
+palegis_id = "20190HB2533"
+prime_sponsor = "brooks_h54"
+session_year = "2019"
+status = "Referred to STATE GOVERNMENT, May 19, 2020 [House]"
+title = "An Act amending the act of April 9, 1929 (P.L.177, No.175), known as The Administrative Code of 1929, providing for emergency COVID-19 provisions."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2019/hb2533"
+
+[[actions]]
+action = "Referred to"
+body = "STATE GOVERNMENT"
+chamber = "house"
+date = "2020-05-19"
+full_action = "Referred to STATE GOVERNMENT, May 19, 2020 [House]"
+pn = "3785"
+seq = 1
+
+[[printers_numbers]]
+pn = "3785"
+seq = 1
+
+[[sponsors]]
+member_id = "brooks_h54"
+palegis_name = "BROOKS"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "mihalek"
+palegis_name = "MIHALEK"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "bernstine_h10"
+palegis_name = "BERNSTINE"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "jozwiak"
+palegis_name = "JOZWIAK"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "gaydos"
+palegis_name = "GAYDOS"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "millard"
+palegis_name = "MILLARD"
+role = "co"
+seq = 5

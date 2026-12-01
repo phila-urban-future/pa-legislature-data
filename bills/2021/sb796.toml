@@ -1,0 +1,41 @@
+bill_id = "sb796"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20210SB0796"
+prime_sponsor = "laughlin"
+session_year = "2021"
+status = "Referred to LOCAL GOVERNMENT, June 24, 2021 [Senate]"
+title = "An Act amending Title 53 (Municipalities Generally) of the Pennsylvania Consolidated Statutes, in preemptions, prohibiting vehicle locking devices by municipalities."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2021/sb796"
+
+[[actions]]
+action = "Referred to"
+body = "LOCAL GOVERNMENT"
+chamber = "senate"
+date = "2021-06-24"
+full_action = "Referred to LOCAL GOVERNMENT, June 24, 2021 [Senate]"
+pn = "0969"
+seq = 1
+
+[[printers_numbers]]
+pn = "0969"
+seq = 1
+
+[[sponsors]]
+member_id = "laughlin"
+palegis_name = "LAUGHLIN"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "pittman"
+palegis_name = "PITTMAN"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "stefano"
+palegis_name = "STEFANO"
+role = "co"
+seq = 2

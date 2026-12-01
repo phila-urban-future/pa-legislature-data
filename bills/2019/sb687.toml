@@ -1,0 +1,53 @@
+bill_id = "sb687"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20190SB0687"
+prime_sponsor = "ward_judy"
+session_year = "2019"
+status = "Referred to LOCAL GOVERNMENT, May 31, 2019 [Senate]"
+title = "An Act amending Title 53 (Municipalities Generally) of the Pennsylvania Consolidated Statutes, in preemptions, further providing for local regulation of unmanned aircraft prohibited."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2019/sb687"
+
+[[actions]]
+action = "Referred to"
+body = "LOCAL GOVERNMENT"
+chamber = "senate"
+date = "2019-05-31"
+full_action = "Referred to LOCAL GOVERNMENT, May 31, 2019 [Senate]"
+pn = "0841"
+seq = 1
+
+[[printers_numbers]]
+pn = "0841"
+seq = 1
+
+[[sponsors]]
+member_id = "ward_judy"
+palegis_name = "J. WARD"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "hutchinson"
+palegis_name = "HUTCHINSON"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "martin"
+palegis_name = "MARTIN"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "schwank"
+palegis_name = "SCHWANK"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "kearney"
+palegis_name = "KEARNEY"
+role = "co"
+seq = 4

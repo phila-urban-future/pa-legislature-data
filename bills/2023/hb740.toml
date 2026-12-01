@@ -1,0 +1,59 @@
+bill_id = "hb740"
+chamber = "house"
+outcome = "died"
+palegis_id = "20230HB0740"
+prime_sponsor = "haddock"
+session_year = "2023"
+status = "Referred to ENVIRONMENTAL RESOURCES AND ENERGY, March 28, 2023 [House]"
+title = "An Act amending Title 58 (Oil and Gas) of the Pennsylvania Consolidated Statutes, providing for an impact fee for natural gas and oil pipelines; establishing the Pipeline Impact Fund; and imposing powers and duties on the Pennsylvania Public Utility Commission."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2023/hb740"
+
+[[actions]]
+action = "Referred to"
+body = "ENVIRONMENTAL RESOURCES AND ENERGY"
+chamber = "house"
+date = "2023-03-28"
+full_action = "Referred to ENVIRONMENTAL RESOURCES AND ENERGY, March 28, 2023 [House]"
+pn = "0689"
+seq = 1
+
+[[printers_numbers]]
+pn = "0689"
+seq = 1
+
+[[sponsors]]
+member_id = "haddock"
+palegis_name = "HADDOCK"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "madden"
+palegis_name = "MADDEN"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "venkat"
+palegis_name = "VENKAT"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "sanchez"
+palegis_name = "SANCHEZ"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "otten"
+palegis_name = "OTTEN"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "green"
+palegis_name = "GREEN"
+role = "co"
+seq = 5

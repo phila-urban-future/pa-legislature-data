@@ -1,0 +1,41 @@
+bill_id = "sb537"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20210SB0537"
+prime_sponsor = "boscola"
+session_year = "2021"
+status = "Referred to FINANCE, April 13, 2021 [Senate]"
+title = "A Joint Resolution proposing an amendment to the Constitution of the Commonwealth of Pennsylvania, providing for expiration of authority to levy or collect real property taxes on homesteads and farmsteads."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2021/sb537"
+
+[[actions]]
+action = "Referred to"
+body = "FINANCE"
+chamber = "senate"
+date = "2021-04-13"
+full_action = "Referred to FINANCE, April 13, 2021 [Senate]"
+pn = "0578"
+seq = 1
+
+[[printers_numbers]]
+pn = "0578"
+seq = 1
+
+[[sponsors]]
+member_id = "boscola"
+palegis_name = "BOSCOLA"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "costa"
+palegis_name = "COSTA"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "yudichak"
+palegis_name = "YUDICHAK"
+role = "co"
+seq = 2

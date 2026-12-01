@@ -1,0 +1,131 @@
+bill_id = "hr71"
+chamber = "house"
+outcome = "passed"
+palegis_id = "20230HR0071"
+prime_sponsor = "staats"
+session_year = "2023"
+status = "Adopted, May 3, 2023 (201-0) [House]"
+title = 'A Resolution recognizing the week of April 9 through 15, 2023, as "National Public Safety Telecommunicators Week" in Pennsylvania in honor of those whose diligence and professionalism keep our communities and residents safe.'
+type = "House Resolution"
+url = "https://www.palegis.us/legislation/bills/2023/hr71"
+
+[[actions]]
+action = "Referred to"
+body = "VETERANS AFFAIRS AND EMERGENCY PREPAREDNESS"
+chamber = "house"
+date = "2023-04-12"
+full_action = "Referred to VETERANS AFFAIRS AND EMERGENCY PREPAREDNESS, April 12, 2023 [House]"
+pn = "0890"
+seq = 1
+
+[[actions]]
+action = "Reported as committed"
+body = "VETERANS AFFAIRS AND EMERGENCY PREPAREDNESS"
+chamber = "house"
+date = "2023-04-26"
+full_action = "Reported as committed, April 26, 2023 [House]"
+pn = "0890"
+seq = 2
+
+[[actions]]
+action = "Adopted"
+chamber = "house"
+date = "2023-05-03"
+full_action = "Adopted, May 3, 2023 (201-0) [House]"
+pn = "0890"
+seq = 3
+tally = "201-0"
+
+[[printers_numbers]]
+pn = "0890"
+seq = 1
+
+[[sponsors]]
+member_id = "staats"
+palegis_name = "STAATS"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "labs"
+palegis_name = "LABS"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "tomlinson"
+palegis_name = "TOMLINSON"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "hogan"
+palegis_name = "HOGAN"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "marcell"
+palegis_name = "MARCELL"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "mackenzie"
+palegis_name = "M. MACKENZIE"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "pickett"
+palegis_name = "PICKETT"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "flick"
+palegis_name = "FLICK"
+role = "co"
+seq = 7
+
+[[sponsors]]
+member_id = "mackenzie_h187"
+palegis_name = "R. MACKENZIE"
+role = "co"
+seq = 8
+
+[[sponsors]]
+member_id = "kinsey"
+palegis_name = "KINSEY"
+role = "co"
+seq = 9
+
+[[sponsors]]
+member_id = "hill_evans"
+palegis_name = "HILL-EVANS"
+role = "co"
+seq = 10
+
+[[sponsors]]
+member_id = "marshall"
+palegis_name = "MARSHALL"
+role = "co"
+seq = 11
+
+[[sponsors]]
+member_id = "deasy"
+palegis_name = "DEASY"
+role = "co"
+seq = 12
+
+[[sponsors]]
+member_id = "neilson"
+palegis_name = "NEILSON"
+role = "co"
+seq = 13
+
+[[sponsors]]
+member_id = "causer"
+palegis_name = "CAUSER"
+role = "co"
+seq = 14

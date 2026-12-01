@@ -1,0 +1,28 @@
+bill_id = "sr212"
+chamber = "senate"
+outcome = "passed"
+palegis_id = "20170SR0212"
+prime_sponsor = "argall"
+session_year = "2017"
+status = "Introduced and adopted, Oct. 3, 2017 [Senate]"
+title = 'A Resolution recognizing the month of October 2017 as "Chiropractic Conservative Care First Health Month" in Pennsylvania.'
+type = "Senate Resolution"
+url = "https://www.palegis.us/legislation/bills/2017/sr212"
+
+[[actions]]
+action = "Introduced and adopted"
+chamber = "senate"
+date = "2017-10-03"
+full_action = "Introduced and adopted, Oct. 3, 2017 [Senate]"
+pn = "1224"
+seq = 1
+
+[[printers_numbers]]
+pn = "1224"
+seq = 1
+
+[[sponsors]]
+member_id = "argall"
+palegis_name = "ARGALL"
+role = "prime"
+seq = 0

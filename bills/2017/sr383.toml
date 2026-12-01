@@ -1,0 +1,35 @@
+bill_id = "sr383"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20170SR0383"
+prime_sponsor = "costa"
+session_year = "2017"
+status = "Referred to COMMUNITY, ECONOMIC AND RECREATIONAL DEVELOPMENT, June 11, 2018 [Senate]"
+title = "A Resolution directing the Joint State Government Commission to establish an advisory committee to conduct a study relating to cultural and creative districts and to report its findings and recommendations to the Senate."
+type = "Senate Resolution"
+url = "https://www.palegis.us/legislation/bills/2017/sr383"
+
+[[actions]]
+action = "Referred to"
+body = "COMMUNITY, ECONOMIC AND RECREATIONAL DEVELOPMENT"
+chamber = "senate"
+date = "2018-06-11"
+full_action = "Referred to COMMUNITY, ECONOMIC AND RECREATIONAL DEVELOPMENT, June 11, 2018 [Senate]"
+pn = "1838"
+seq = 1
+
+[[printers_numbers]]
+pn = "1838"
+seq = 1
+
+[[sponsors]]
+member_id = "costa"
+palegis_name = "COSTA"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "browne"
+palegis_name = "BROWNE"
+role = "co"
+seq = 1

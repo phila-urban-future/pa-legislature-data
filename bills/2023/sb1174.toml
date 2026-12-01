@@ -1,0 +1,81 @@
+bill_id = "sb1174"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20230SB1174"
+prime_sponsor = "stefano"
+session_year = "2023"
+status = "Re-referred to APPROPRIATIONS, May 1, 2024 [Senate]"
+title = "An Act amending Title 66 (Public Utilities) of the Pennsylvania Consolidated Statutes, in rates and distribution systems, providing for waiver of laws, regulations and policies under commission's jurisdiction."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2023/sb1174"
+
+[[actions]]
+action = "Referred to"
+body = "CONSUMER PROTECTION AND PROFESSIONAL LICENSURE"
+chamber = "senate"
+date = "2024-04-22"
+full_action = "Referred to CONSUMER PROTECTION AND PROFESSIONAL LICENSURE, April 22, 2024 [Senate]"
+pn = "1543"
+seq = 1
+
+[[actions]]
+action = "Reported as committed"
+body = "CONSUMER PROTECTION AND PROFESSIONAL LICENSURE"
+chamber = "senate"
+date = "2024-04-30"
+full_action = "Reported as committed, April 30, 2024 [Senate]"
+pn = "1543"
+seq = 2
+
+[[actions]]
+action = "First consideration"
+chamber = "senate"
+date = "2024-04-30"
+full_action = "First consideration, April 30, 2024 [Senate]"
+pn = "1543"
+seq = 3
+
+[[actions]]
+action = "Second consideration"
+chamber = "senate"
+date = "2024-05-01"
+full_action = "Second consideration, May 1, 2024 [Senate]"
+pn = "1543"
+seq = 4
+
+[[actions]]
+action = "Re-referred to"
+body = "APPROPRIATIONS"
+chamber = "senate"
+date = "2024-05-01"
+full_action = "Re-referred to APPROPRIATIONS, May 1, 2024 [Senate]"
+pn = "1543"
+seq = 5
+
+[[printers_numbers]]
+pn = "1543"
+seq = 1
+
+[[sponsors]]
+member_id = "stefano"
+palegis_name = "STEFANO"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "laughlin"
+palegis_name = "LAUGHLIN"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "rothman"
+palegis_name = "ROTHMAN"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "vogel"
+palegis_name = "VOGEL"
+role = "co"
+seq = 3

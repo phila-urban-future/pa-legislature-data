@@ -1,0 +1,65 @@
+bill_id = "hb1899"
+chamber = "house"
+outcome = "died"
+palegis_id = "20230HB1899"
+prime_sponsor = "flood"
+session_year = "2023"
+status = "Referred to CONSUMER PROTECTION, TECHNOLOGY AND UTILITIES, Dec. 8, 2023 [House]"
+title = "An Act amending Title 66 (Public Utilities) of the Pennsylvania Consolidated Statutes, in transportation network service, further providing for transportation network company drivers."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2023/hb1899"
+
+[[actions]]
+action = "Referred to"
+body = "CONSUMER PROTECTION, TECHNOLOGY AND UTILITIES"
+chamber = "house"
+date = "2023-12-08"
+full_action = "Referred to CONSUMER PROTECTION, TECHNOLOGY AND UTILITIES, Dec. 8, 2023 [House]"
+pn = "2390"
+seq = 1
+
+[[printers_numbers]]
+pn = "2390"
+seq = 1
+
+[[sponsors]]
+member_id = "flood"
+palegis_name = "FLOOD"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "guenst"
+palegis_name = "GUENST"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "pickett"
+palegis_name = "PICKETT"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "kauffman"
+palegis_name = "KAUFFMAN"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "moul"
+palegis_name = "MOUL"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "kazeem"
+palegis_name = "KAZEEM"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "gillen"
+palegis_name = "GILLEN"
+role = "co"
+seq = 6

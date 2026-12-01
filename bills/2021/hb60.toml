@@ -1,0 +1,53 @@
+bill_id = "hb60"
+chamber = "house"
+outcome = "died"
+palegis_id = "20210HB0060"
+prime_sponsor = "cox"
+session_year = "2021"
+status = "Referred to JUDICIARY, March 16, 2021 [House]"
+title = "An Act amending Titles 18 (Crimes and Offenses), 22 (Detectives and Private Police), 23 (Domestic Relations), 42 (Judiciary and Judicial Procedure), 44 (Law and Justice) and 61 (Prisons and Parole) of the Pennsylvania Consolidated Statutes, in general provisions, providing for short title of title; codifying provisions relating to the Pennsylvania Commission on Crime and Delinquency and to crimes victims; and making editorial changes and related repeals."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2021/hb60"
+
+[[actions]]
+action = "Referred to"
+body = "JUDICIARY"
+chamber = "house"
+date = "2021-03-16"
+full_action = "Referred to JUDICIARY, March 16, 2021 [House]"
+pn = "0918"
+seq = 1
+
+[[printers_numbers]]
+pn = "0918"
+seq = 1
+
+[[sponsors]]
+member_id = "cox"
+palegis_name = "COX"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "rowe"
+palegis_name = "ROWE"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "ryan"
+palegis_name = "RYAN"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "wheeland"
+palegis_name = "WHEELAND"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "zimmerman"
+palegis_name = "ZIMMERMAN"
+role = "co"
+seq = 4

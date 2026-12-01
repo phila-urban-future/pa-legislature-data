@@ -1,0 +1,45 @@
+bill_id = "hr108"
+chamber = "house"
+outcome = "passed"
+palegis_id = "20190HR0108"
+prime_sponsor = "fiedler"
+session_year = "2019"
+status = "(Remarks see House Journal Page 386), March 26, 2019 [House]"
+title = "A Resolution honoring the life and substantial accomplishments of artist Violet Oakley to the Commonwealth of Pennsylvania on the 100th anniversary of the Pennsylvania Senate murals."
+type = "House Resolution"
+url = "https://www.palegis.us/legislation/bills/2019/hr108"
+
+[[actions]]
+action = "INTRODUCED AS NONCONTROVERSIAL RESOLUTION UNDER RULE 35"
+chamber = "house"
+date = "2019-03-05"
+full_action = "INTRODUCED AS NONCONTROVERSIAL RESOLUTION UNDER RULE 35, March 5, 2019 [House]"
+pn = "0708"
+seq = 1
+
+[[actions]]
+action = "Adopted"
+chamber = "house"
+date = "2019-03-26"
+full_action = "Adopted, March 26, 2019 (197-0) [House]"
+pn = "0708"
+seq = 2
+tally = "197-0"
+
+[[actions]]
+action = "(Remarks see House Journal Page"
+chamber = "house"
+date = "2019-03-26"
+full_action = "(Remarks see House Journal Page 386), March 26, 2019 [House]"
+pn = "0708"
+seq = 3
+
+[[printers_numbers]]
+pn = "0708"
+seq = 1
+
+[[sponsors]]
+member_id = "fiedler"
+palegis_name = "FIEDLER"
+role = "prime"
+seq = 0

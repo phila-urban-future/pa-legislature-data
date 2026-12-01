@@ -1,0 +1,45 @@
+bill_id = "hr569"
+chamber = "house"
+outcome = "passed"
+palegis_id = "20230HR0569"
+prime_sponsor = "o_neal"
+session_year = "2023"
+status = "(Remarks see House Journal Page ), Nov. 12, 2024 [House]"
+title = "A Resolution expressing condolences upon the death of the Honorable Austin J. Murphy, Jr., a member of the House of Representatives from 1959 through 1971."
+type = "House Resolution"
+url = "https://www.palegis.us/legislation/bills/2023/hr569"
+
+[[actions]]
+action = "INTRODUCED AS NONCONTROVERSIAL RESOLUTION UNDER RULE 35"
+chamber = "house"
+date = "2024-11-06"
+full_action = "INTRODUCED AS NONCONTROVERSIAL RESOLUTION UNDER RULE 35, Nov. 6, 2024 [House]"
+pn = "3814"
+seq = 1
+
+[[actions]]
+action = "Adopted"
+chamber = "house"
+date = "2024-11-12"
+full_action = "Adopted, Nov. 12, 2024 (202-0) [House]"
+pn = "3814"
+seq = 2
+tally = "202-0"
+
+[[actions]]
+action = "(Remarks see House Journal Page"
+chamber = "house"
+date = "2024-11-12"
+full_action = "(Remarks see House Journal Page ), Nov. 12, 2024 [House]"
+pn = "3814"
+seq = 3
+
+[[printers_numbers]]
+pn = "3814"
+seq = 1
+
+[[sponsors]]
+member_id = "o_neal"
+palegis_name = "O'NEAL"
+role = "prime"
+seq = 0

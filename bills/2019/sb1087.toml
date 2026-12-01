@@ -1,0 +1,53 @@
+bill_id = "sb1087"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20190SB1087"
+prime_sponsor = "blake"
+session_year = "2019"
+status = "Referred to CONSUMER PROTECTION AND PROFESSIONAL LICENSURE, March 25, 2020 [Senate]"
+title = 'An Act amending the act of July 2, 1993 (P.L.345, No.48), entitled "An act empowering the General Counsel or his designee to issue subpoenas for certain licensing board activities; providing for hearing examiners in the Bureau of Professional and Occupational Affairs; providing additional powers to the Commissioner of Professional and Occupational Affairs; and further providing for civil penalties and license suspension," further providing for hearing examiners.'
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2019/sb1087"
+
+[[actions]]
+action = "Referred to"
+body = "CONSUMER PROTECTION AND PROFESSIONAL LICENSURE"
+chamber = "senate"
+date = "2020-03-25"
+full_action = "Referred to CONSUMER PROTECTION AND PROFESSIONAL LICENSURE, March 25, 2020 [Senate]"
+pn = "1603"
+seq = 1
+
+[[printers_numbers]]
+pn = "1603"
+seq = 1
+
+[[sponsors]]
+member_id = "blake"
+palegis_name = "BLAKE"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "farnese"
+palegis_name = "FARNESE"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "costa"
+palegis_name = "COSTA"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "tartaglione"
+palegis_name = "TARTAGLIONE"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "haywood"
+palegis_name = "HAYWOOD"
+role = "co"
+seq = 4

@@ -1,0 +1,47 @@
+bill_id = "sb362"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20150SB0362"
+prime_sponsor = "greenleaf"
+session_year = "2015"
+status = "Referred to JUDICIARY, Jan. 30, 2015 [Senate]"
+title = "An Act amending Titles 18 (Crimes and Offenses) and 23 (Domestic Relations) of the Pennsylvania Consolidated Statutes, in criminal history record information, further providing for general regulations; and, in child protective services, further providing for information relating to prospective child-care personnel."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2015/sb362"
+
+[[actions]]
+action = "Referred to"
+body = "JUDICIARY"
+chamber = "senate"
+date = "2015-01-30"
+full_action = "Referred to JUDICIARY, Jan. 30, 2015 [Senate]"
+pn = "0276"
+seq = 1
+
+[[printers_numbers]]
+pn = "0276"
+seq = 1
+
+[[sponsors]]
+member_id = "greenleaf"
+palegis_name = "GREENLEAF"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "brewster"
+palegis_name = "BREWSTER"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "tartaglione"
+palegis_name = "TARTAGLIONE"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "rafferty"
+palegis_name = "RAFFERTY"
+role = "co"
+seq = 3

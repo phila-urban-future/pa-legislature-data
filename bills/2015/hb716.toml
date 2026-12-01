@@ -1,0 +1,89 @@
+bill_id = "hb716"
+chamber = "house"
+outcome = "died"
+palegis_id = "20150HB0716"
+prime_sponsor = "carroll_h118"
+session_year = "2015"
+status = "Referred to ENVIRONMENTAL RESOURCES AND ENERGY, March 4, 2015 [House]"
+title = "An Act prohibiting imposition of a tax on natural gas extracted in this Commonwealth under certain circumstances."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2015/hb716"
+
+[[actions]]
+action = "Referred to"
+body = "ENVIRONMENTAL RESOURCES AND ENERGY"
+chamber = "house"
+date = "2015-03-04"
+full_action = "Referred to ENVIRONMENTAL RESOURCES AND ENERGY, March 4, 2015 [House]"
+pn = "0839"
+seq = 1
+
+[[printers_numbers]]
+pn = "0839"
+seq = 1
+
+[[sponsors]]
+member_id = "carroll_h118"
+palegis_name = "CARROLL"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "barbin"
+palegis_name = "BARBIN"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "barrar"
+palegis_name = "BARRAR"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "cohen"
+palegis_name = "COHEN"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "costa_h21"
+palegis_name = "D. COSTA"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "flynn_h113"
+palegis_name = "FLYNN"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "kavulich"
+palegis_name = "KAVULICH"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "keller"
+palegis_name = "W. KELLER"
+role = "co"
+seq = 7
+
+[[sponsors]]
+member_id = "mcneill"
+palegis_name = "McNEILL"
+role = "co"
+seq = 8
+
+[[sponsors]]
+member_id = "mullery"
+palegis_name = "MULLERY"
+role = "co"
+seq = 9
+
+[[sponsors]]
+member_id = "readshaw"
+palegis_name = "READSHAW"
+role = "co"
+seq = 10

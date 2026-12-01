@@ -1,0 +1,29 @@
+bill_id = "hb1372"
+chamber = "house"
+outcome = "died"
+palegis_id = "20170HB1372"
+prime_sponsor = "thomas"
+session_year = "2017"
+status = "Referred to LIQUOR CONTROL, May 11, 2017 [House]"
+title = "An Act providing for when sales may be made at Pennsylvania liquor stores."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2017/hb1372"
+
+[[actions]]
+action = "Referred to"
+body = "LIQUOR CONTROL"
+chamber = "house"
+date = "2017-05-11"
+full_action = "Referred to LIQUOR CONTROL, May 11, 2017 [House]"
+pn = "1725"
+seq = 1
+
+[[printers_numbers]]
+pn = "1725"
+seq = 1
+
+[[sponsors]]
+member_id = "thomas"
+palegis_name = "THOMAS"
+role = "prime"
+seq = 0

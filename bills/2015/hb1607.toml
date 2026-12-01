@@ -1,0 +1,71 @@
+bill_id = "hb1607"
+chamber = "house"
+outcome = "died"
+palegis_id = "20150HB1607"
+prime_sponsor = "gibbons"
+session_year = "2015"
+status = "Referred to STATE GOVERNMENT, Oct. 8, 2015 [House]"
+title = "A Joint Resolution proposing separate and distinct amendments to the Constitution of the Commonwealth of Pennsylvania, further providing for terms of members and for the Legislative Reapportionment Commission."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2015/hb1607"
+
+[[actions]]
+action = "Referred to"
+body = "STATE GOVERNMENT"
+chamber = "house"
+date = "2015-10-08"
+full_action = "Referred to STATE GOVERNMENT, Oct. 8, 2015 [House]"
+pn = "2325"
+seq = 1
+
+[[printers_numbers]]
+pn = "2325"
+seq = 1
+
+[[sponsors]]
+member_id = "gibbons"
+palegis_name = "GIBBONS"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "kim_h103"
+palegis_name = "KIM"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "truitt"
+palegis_name = "TRUITT"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "mcneill"
+palegis_name = "McNEILL"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "sankey"
+palegis_name = "SANKEY"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "gillen"
+palegis_name = "GILLEN"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "mahoney"
+palegis_name = "MAHONEY"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "murt"
+palegis_name = "MURT"
+role = "co"
+seq = 7

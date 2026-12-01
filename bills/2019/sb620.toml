@@ -1,0 +1,59 @@
+bill_id = "sb620"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20190SB0620"
+prime_sponsor = "dinniman"
+session_year = "2019"
+status = "Referred to EDUCATION, May 10, 2019 [Senate]"
+title = "An Act amending the act of March 10, 1949 (P.L.30, No.14), known as the Public School Code of 1949, in terms and courses of study, providing for consent instruction."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2019/sb620"
+
+[[actions]]
+action = "Referred to"
+body = "EDUCATION"
+chamber = "senate"
+date = "2019-05-10"
+full_action = "Referred to EDUCATION, May 10, 2019 [Senate]"
+pn = "0763"
+seq = 1
+
+[[printers_numbers]]
+pn = "0763"
+seq = 1
+
+[[sponsors]]
+member_id = "dinniman"
+palegis_name = "DINNIMAN"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "muth"
+palegis_name = "MUTH"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "hughes"
+palegis_name = "HUGHES"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "kearney"
+palegis_name = "KEARNEY"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "schwank"
+palegis_name = "SCHWANK"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "williams_anthony"
+palegis_name = "A. WILLIAMS"
+role = "co"
+seq = 5

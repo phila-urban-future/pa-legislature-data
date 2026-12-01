@@ -1,0 +1,112 @@
+bill_id = "hb966"
+chamber = "house"
+outcome = "died"
+palegis_id = "20170HB0966"
+prime_sponsor = "masser"
+session_year = "2017"
+status = "Laid on the table, June 28, 2017 [House]"
+title = "An Act amending the act of December 31, 1965 (P.L.1257, No.511), known as The Local Tax Enabling Act, in optional occupational tax elimination, further providing for income tax rate limits."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2017/hb966"
+
+[[actions]]
+action = "Referred to"
+body = "FINANCE"
+chamber = "house"
+date = "2017-03-27"
+full_action = "Referred to FINANCE, March 27, 2017 [House]"
+pn = "1124"
+seq = 1
+
+[[actions]]
+action = "Reported as committed"
+body = "FINANCE"
+chamber = "house"
+date = "2017-05-23"
+full_action = "Reported as committed, May 23, 2017 [House]"
+pn = "1124"
+seq = 2
+
+[[actions]]
+action = "First consideration"
+chamber = "house"
+date = "2017-05-23"
+full_action = "First consideration, May 23, 2017 [House]"
+pn = "1124"
+seq = 3
+
+[[actions]]
+action = "Laid on the table"
+chamber = "house"
+date = "2017-05-23"
+full_action = "Laid on the table, May 23, 2017 [House]"
+pn = "1124"
+seq = 4
+
+[[actions]]
+action = "Removed from table"
+chamber = "house"
+date = "2017-06-28"
+full_action = "Removed from table, June 28, 2017 [House]"
+pn = "1124"
+seq = 5
+
+[[actions]]
+action = "Laid on the table"
+chamber = "house"
+date = "2017-06-28"
+full_action = "Laid on the table, June 28, 2017 [House]"
+pn = "1124"
+seq = 6
+
+[[printers_numbers]]
+pn = "1124"
+seq = 1
+
+[[sponsors]]
+member_id = "masser"
+palegis_name = "MASSER"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "dunbar"
+palegis_name = "DUNBAR"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "schlossberg"
+palegis_name = "SCHLOSSBERG"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "pickett"
+palegis_name = "PICKETT"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "millard"
+palegis_name = "MILLARD"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "harris_h82"
+palegis_name = "A. HARRIS"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "gabler"
+palegis_name = "GABLER"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "cox"
+palegis_name = "COX"
+role = "co"
+seq = 7

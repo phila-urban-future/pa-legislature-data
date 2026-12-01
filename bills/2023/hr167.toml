@@ -1,0 +1,59 @@
+bill_id = "hr167"
+chamber = "house"
+outcome = "died"
+palegis_id = "20230HR0167"
+prime_sponsor = "rabb"
+session_year = "2023"
+status = "Referred to EDUCATION, June 27, 2023 [House]"
+title = "A Resolution directing the Joint State Government Commission to conduct a study on board member selection for the Board of Governors of the State System of Higher Education and the Board of Trustees of each State-related institution of higher education."
+type = "House Resolution"
+url = "https://www.palegis.us/legislation/bills/2023/hr167"
+
+[[actions]]
+action = "Referred to"
+body = "EDUCATION"
+chamber = "house"
+date = "2023-06-27"
+full_action = "Referred to EDUCATION, June 27, 2023 [House]"
+pn = "1762"
+seq = 1
+
+[[printers_numbers]]
+pn = "1762"
+seq = 1
+
+[[sponsors]]
+member_id = "rabb"
+palegis_name = "RABB"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "parker"
+palegis_name = "PARKER"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "madden"
+palegis_name = "MADDEN"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "pielli"
+palegis_name = "PIELLI"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "hill_evans"
+palegis_name = "HILL-EVANS"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "green"
+palegis_name = "GREEN"
+role = "co"
+seq = 5

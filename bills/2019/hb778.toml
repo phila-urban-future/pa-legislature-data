@@ -1,0 +1,47 @@
+bill_id = "hb778"
+chamber = "house"
+outcome = "died"
+palegis_id = "20190HB0778"
+prime_sponsor = "sankey"
+session_year = "2019"
+status = "Referred to EDUCATION, March 11, 2019 [House]"
+title = "An Act amending the act of April 9, 1929 (P.L.343, No.176), known as The Fiscal Code, in procedure for the disbursement of money from the State Treasury, providing for withholding payments to certain institutions of higher education."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2019/hb778"
+
+[[actions]]
+action = "Referred to"
+body = "EDUCATION"
+chamber = "house"
+date = "2019-03-11"
+full_action = "Referred to EDUCATION, March 11, 2019 [House]"
+pn = "0850"
+seq = 1
+
+[[printers_numbers]]
+pn = "0850"
+seq = 1
+
+[[sponsors]]
+member_id = "sankey"
+palegis_name = "SANKEY"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "dush_h66"
+palegis_name = "DUSH"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "keefer_h92"
+palegis_name = "KEEFER"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "ryan"
+palegis_name = "RYAN"
+role = "co"
+seq = 3

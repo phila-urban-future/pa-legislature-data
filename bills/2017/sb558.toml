@@ -1,0 +1,53 @@
+bill_id = "sb558"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20170SB0558"
+prime_sponsor = "rafferty"
+session_year = "2017"
+status = "Referred to TRANSPORTATION, March 27, 2017 [Senate]"
+title = "An Act amending Title 75 (Vehicles) of the Pennsylvania Consolidated Statutes, in registration of vehicles, further providing for department records for vehicle registration."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2017/sb558"
+
+[[actions]]
+action = "Referred to"
+body = "TRANSPORTATION"
+chamber = "senate"
+date = "2017-03-27"
+full_action = "Referred to TRANSPORTATION, March 27, 2017 [Senate]"
+pn = "0597"
+seq = 1
+
+[[printers_numbers]]
+pn = "0597"
+seq = 1
+
+[[sponsors]]
+member_id = "rafferty"
+palegis_name = "RAFFERTY"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "greenleaf"
+palegis_name = "GREENLEAF"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "yaw"
+palegis_name = "YAW"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "boscola"
+palegis_name = "BOSCOLA"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "browne"
+palegis_name = "BROWNE"
+role = "co"
+seq = 4

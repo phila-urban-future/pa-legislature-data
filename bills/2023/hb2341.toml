@@ -1,0 +1,53 @@
+bill_id = "hb2341"
+chamber = "house"
+outcome = "died"
+palegis_id = "20230HB2341"
+prime_sponsor = "flick"
+session_year = "2023"
+status = "Referred to TRANSPORTATION, May 28, 2024 [House]"
+title = "An Act amending Title 75 (Vehicles) of the Pennsylvania Consolidated Statutes, in rules of the road in general, further providing for speed timing devices."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2023/hb2341"
+
+[[actions]]
+action = "Referred to"
+body = "TRANSPORTATION"
+chamber = "house"
+date = "2024-05-28"
+full_action = "Referred to TRANSPORTATION, May 28, 2024 [House]"
+pn = "3174"
+seq = 1
+
+[[printers_numbers]]
+pn = "3174"
+seq = 1
+
+[[sponsors]]
+member_id = "flick"
+palegis_name = "FLICK"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "benninghoff"
+palegis_name = "BENNINGHOFF"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "pickett"
+palegis_name = "PICKETT"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "cabell"
+palegis_name = "CABELL"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "green"
+palegis_name = "GREEN"
+role = "co"
+seq = 4

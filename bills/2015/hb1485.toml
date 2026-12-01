@@ -1,0 +1,35 @@
+bill_id = "hb1485"
+chamber = "house"
+outcome = "died"
+palegis_id = "20150HB1485"
+prime_sponsor = "thomas"
+session_year = "2015"
+status = "Referred to EDUCATION, Aug. 10, 2015 [House]"
+title = "An Act amending the act of March 4, 1971 (P.L.6, No.2), known as the Tax Reform Code of 1971, in educational tax credits, providing for oversight."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2015/hb1485"
+
+[[actions]]
+action = "Referred to"
+body = "EDUCATION"
+chamber = "house"
+date = "2015-08-10"
+full_action = "Referred to EDUCATION, Aug. 10, 2015 [House]"
+pn = "2098"
+seq = 1
+
+[[printers_numbers]]
+pn = "2098"
+seq = 1
+
+[[sponsors]]
+member_id = "thomas"
+palegis_name = "THOMAS"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "brown_h190"
+palegis_name = "V. BROWN"
+role = "co"
+seq = 1

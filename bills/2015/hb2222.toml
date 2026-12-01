@@ -1,0 +1,179 @@
+bill_id = "hb2222"
+chamber = "house"
+outcome = "died"
+palegis_id = "20150HB2222"
+prime_sponsor = "zimmerman"
+session_year = "2015"
+status = "Referred to LOCAL GOVERNMENT, Oct. 24, 2016 [Senate]"
+title = "An Act amending Title 8 (Boroughs and Incorporated Towns) of the Pennsylvania Consolidated Statutes, in contracts, further providing for regulation of contracts."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2015/hb2222"
+
+[[actions]]
+action = "Referred to"
+body = "LOCAL GOVERNMENT"
+chamber = "house"
+date = "2016-06-27"
+full_action = "Referred to LOCAL GOVERNMENT, June 27, 2016 [House]"
+pn = "3641"
+seq = 1
+
+[[actions]]
+action = "Reported as committed"
+body = "LOCAL GOVERNMENT"
+chamber = "house"
+date = "2016-06-29"
+full_action = "Reported as committed, June 29, 2016 [House]"
+pn = "3641"
+seq = 2
+
+[[actions]]
+action = "First consideration"
+chamber = "house"
+date = "2016-06-29"
+full_action = "First consideration, June 29, 2016 [House]"
+pn = "3641"
+seq = 3
+
+[[actions]]
+action = "Re-committed to"
+body = "RULES"
+chamber = "house"
+date = "2016-06-29"
+full_action = "Re-committed to RULES, June 29, 2016 [House]"
+pn = "3641"
+seq = 4
+
+[[actions]]
+action = "Re-reported as committed"
+body = "RULES"
+chamber = "house"
+date = "2016-09-19"
+full_action = "Re-reported as committed, Sept. 19, 2016 [House]"
+pn = "3641"
+seq = 5
+
+[[actions]]
+action = "Laid on the table"
+chamber = "house"
+date = "2016-09-19"
+full_action = "Laid on the table, Sept. 19, 2016 [House]"
+pn = "3641"
+seq = 6
+
+[[actions]]
+action = "Removed from table"
+chamber = "house"
+date = "2016-10-17"
+full_action = "Removed from table, Oct. 17, 2016 [House]"
+pn = "3641"
+seq = 7
+
+[[actions]]
+action = "Second consideration"
+chamber = "house"
+date = "2016-10-18"
+full_action = "Second consideration, Oct. 18, 2016 [House]"
+pn = "3641"
+seq = 8
+
+[[actions]]
+action = "Re-committed to"
+body = "APPROPRIATIONS"
+chamber = "house"
+date = "2016-10-18"
+full_action = "Re-committed to APPROPRIATIONS, Oct. 18, 2016 [House]"
+pn = "3641"
+seq = 9
+
+[[actions]]
+action = "Re-reported as committed"
+body = "APPROPRIATIONS"
+chamber = "house"
+date = "2016-10-19"
+full_action = "Re-reported as committed, Oct. 19, 2016 [House]"
+pn = "3641"
+seq = 10
+
+[[actions]]
+action = "Third consideration and final passage"
+chamber = "house"
+date = "2016-10-19"
+full_action = "Third consideration and final passage, Oct. 19, 2016 (188-0) [House]"
+pn = "3641"
+seq = 11
+tally = "188-0"
+
+[[actions]]
+action = "In the Senate"
+chamber = "senate"
+full_action = "In the Senate [Senate]"
+pn = "3641"
+seq = 12
+
+[[actions]]
+action = "Referred to"
+body = "LOCAL GOVERNMENT"
+chamber = "senate"
+date = "2016-10-24"
+full_action = "Referred to LOCAL GOVERNMENT, Oct. 24, 2016 [Senate]"
+pn = "3641"
+seq = 13
+
+[[printers_numbers]]
+pn = "3641"
+seq = 1
+
+[[sponsors]]
+member_id = "zimmerman"
+palegis_name = "ZIMMERMAN"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "baker_h68"
+palegis_name = "BAKER"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "greiner"
+palegis_name = "GREINER"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "hickernell"
+palegis_name = "HICKERNELL"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "millard"
+palegis_name = "MILLARD"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "saylor"
+palegis_name = "SAYLOR"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "ward_h80"
+palegis_name = "WARD"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "moul"
+palegis_name = "MOUL"
+role = "co"
+seq = 7
+
+[[sponsors]]
+member_id = "miccarelli"
+palegis_name = "MICCARELLI"
+role = "co"
+seq = 8

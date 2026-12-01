@@ -1,0 +1,65 @@
+bill_id = "hr559"
+chamber = "house"
+outcome = "passed"
+palegis_id = "20230HR0559"
+prime_sponsor = "brown_amen"
+session_year = "2023"
+status = "Adopted, Oct. 23, 2024 (201-1) [House]"
+title = 'A Resolution designating the year of 2024 as the "Year of the Franklin Institute" in Pennsylvania.'
+type = "House Resolution"
+url = "https://www.palegis.us/legislation/bills/2023/hr559"
+
+[[actions]]
+action = "Referred to"
+body = "TOURISM AND ECONOMIC AND RECREATIONAL DEVELOPMENT"
+chamber = "house"
+date = "2024-10-08"
+full_action = "Referred to TOURISM AND ECONOMIC AND RECREATIONAL DEVELOPMENT, Oct. 8, 2024 [House]"
+pn = "3735"
+seq = 1
+
+[[actions]]
+action = "Reported as committed"
+body = "TOURISM AND ECONOMIC AND RECREATIONAL DEVELOPMENT"
+chamber = "house"
+date = "2024-10-23"
+full_action = "Reported as committed, Oct. 23, 2024 [House]"
+pn = "3735"
+seq = 2
+
+[[actions]]
+action = "Adopted"
+chamber = "house"
+date = "2024-10-23"
+full_action = "Adopted, Oct. 23, 2024 (201-1) [House]"
+pn = "3735"
+seq = 3
+tally = "201-1"
+
+[[printers_numbers]]
+pn = "3735"
+seq = 1
+
+[[sponsors]]
+member_id = "brown_amen"
+palegis_name = "A. BROWN"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "marcell"
+palegis_name = "MARCELL"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "davis"
+palegis_name = "T. DAVIS"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "sanchez"
+palegis_name = "SANCHEZ"
+role = "co"
+seq = 3

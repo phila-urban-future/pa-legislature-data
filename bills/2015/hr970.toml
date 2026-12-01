@@ -1,0 +1,69 @@
+bill_id = "hr970"
+chamber = "house"
+outcome = "passed"
+palegis_id = "20150HR0970"
+prime_sponsor = "kinsey"
+session_year = "2015"
+status = "(Remarks see House Journal Page 1778), Sept. 27, 2016 [House]"
+title = 'A Resolution designating the month of September 2016 as "Emergency Preparedness Month" in Pennsylvania.'
+type = "House Resolution"
+url = "https://www.palegis.us/legislation/bills/2015/hr970"
+
+[[actions]]
+action = "INTRODUCED AS NONCONTROVERSIAL RESOLUTION UNDER RULE 35"
+chamber = "house"
+date = "2016-08-18"
+full_action = "INTRODUCED AS NONCONTROVERSIAL RESOLUTION UNDER RULE 35, Aug. 18, 2016 [House]"
+pn = "3771"
+seq = 1
+
+[[actions]]
+action = "Adopted"
+chamber = "house"
+date = "2016-09-27"
+full_action = "Adopted, Sept. 27, 2016 (188-0) [House]"
+pn = "3771"
+seq = 2
+tally = "188-0"
+
+[[actions]]
+action = "(Remarks see House Journal Page"
+chamber = "house"
+date = "2016-09-27"
+full_action = "(Remarks see House Journal Page 1778), Sept. 27, 2016 [House]"
+pn = "3771"
+seq = 3
+
+[[printers_numbers]]
+pn = "3771"
+seq = 1
+
+[[sponsors]]
+member_id = "kinsey"
+palegis_name = "KINSEY"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "donatucci"
+palegis_name = "DONATUCCI"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "farry_h142"
+palegis_name = "FARRY"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "mccarter"
+palegis_name = "McCARTER"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "bradford"
+palegis_name = "BRADFORD"
+role = "co"
+seq = 4

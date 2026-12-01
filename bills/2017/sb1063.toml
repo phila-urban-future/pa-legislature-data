@@ -1,0 +1,62 @@
+bill_id = "sb1063"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20170SB1063"
+prime_sponsor = "white_s41"
+session_year = "2017"
+status = "Laid on the table, June 13, 2018 [Senate]"
+title = "An Act designating a bridge on that portion of Pennsylvania Route 286 over the Two Lick Creek, Borough of Clymer, Indiana County, as the Corporal Louis R. Tate Memorial Bridge."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2017/sb1063"
+
+[[actions]]
+action = "Referred to"
+body = "TRANSPORTATION"
+chamber = "senate"
+date = "2018-03-02"
+full_action = "Referred to TRANSPORTATION, March 2, 2018 [Senate]"
+pn = "1516"
+seq = 1
+
+[[actions]]
+action = "Reported as committed"
+body = "TRANSPORTATION"
+chamber = "senate"
+date = "2018-04-25"
+full_action = "Reported as committed, April 25, 2018 [Senate]"
+pn = "1516"
+seq = 2
+
+[[actions]]
+action = "First consideration"
+chamber = "senate"
+date = "2018-04-25"
+full_action = "First consideration, April 25, 2018 [Senate]"
+pn = "1516"
+seq = 3
+
+[[actions]]
+action = "Second consideration"
+chamber = "senate"
+date = "2018-05-23"
+full_action = "Second consideration, May 23, 2018 [Senate]"
+pn = "1516"
+seq = 4
+
+[[actions]]
+action = "Laid on the table"
+chamber = "senate"
+date = "2018-06-13"
+full_action = "Laid on the table, June 13, 2018 [Senate]"
+pn = "1516"
+seq = 5
+
+[[printers_numbers]]
+pn = "1516"
+seq = 1
+
+[[sponsors]]
+member_id = "white_s41"
+palegis_name = "WHITE"
+role = "prime"
+seq = 0

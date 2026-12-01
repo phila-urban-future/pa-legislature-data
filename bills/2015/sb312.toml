@@ -1,0 +1,59 @@
+bill_id = "sb312"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20150SB0312"
+prime_sponsor = "hughes"
+session_year = "2015"
+status = "Referred to JUDICIARY, Jan. 23, 2015 [Senate]"
+title = "An Act amending Title 18 (Crimes and Offenses) of the Pennsylvania Consolidated Statutes, in firearms and other dangerous articles, further providing for persons not to possess, use, manufacture, control, sell or transfer firearms."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2015/sb312"
+
+[[actions]]
+action = "Referred to"
+body = "JUDICIARY"
+chamber = "senate"
+date = "2015-01-23"
+full_action = "Referred to JUDICIARY, Jan. 23, 2015 [Senate]"
+pn = "0202"
+seq = 1
+
+[[printers_numbers]]
+pn = "0202"
+seq = 1
+
+[[sponsors]]
+member_id = "hughes"
+palegis_name = "HUGHES"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "haywood"
+palegis_name = "HAYWOOD"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "fontana"
+palegis_name = "FONTANA"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "farnese"
+palegis_name = "FARNESE"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "dinniman"
+palegis_name = "DINNIMAN"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "leach"
+palegis_name = "LEACH"
+role = "co"
+seq = 5

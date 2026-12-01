@@ -1,0 +1,71 @@
+bill_id = "hr25"
+chamber = "house"
+outcome = "died"
+palegis_id = "20230HR0025"
+prime_sponsor = "isaacson"
+session_year = "2023"
+status = "Referred to HUMAN SERVICES, March 8, 2023 [House]"
+title = "A Resolution establishing a task force to study social media platforms and websites on which suicide is encouraged."
+type = "House Resolution"
+url = "https://www.palegis.us/legislation/bills/2023/hr25"
+
+[[actions]]
+action = "Referred to"
+body = "HUMAN SERVICES"
+chamber = "house"
+date = "2023-03-08"
+full_action = "Referred to HUMAN SERVICES, March 8, 2023 [House]"
+pn = "0184"
+seq = 1
+
+[[printers_numbers]]
+pn = "0184"
+seq = 1
+
+[[sponsors]]
+member_id = "isaacson"
+palegis_name = "ISAACSON"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "ciresi"
+palegis_name = "CIRESI"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "gillen"
+palegis_name = "GILLEN"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "kazeem"
+palegis_name = "KAZEEM"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "madden"
+palegis_name = "MADDEN"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "parker"
+palegis_name = "PARKER"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "sanchez"
+palegis_name = "SANCHEZ"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "schlossberg"
+palegis_name = "SCHLOSSBERG"
+role = "co"
+seq = 7

@@ -1,0 +1,29 @@
+bill_id = "hb2505"
+chamber = "house"
+outcome = "died"
+palegis_id = "20170HB2505"
+prime_sponsor = "cutler"
+session_year = "2017"
+status = "Referred to STATE GOVERNMENT, June 19, 2018 [House]"
+title = "An Act amending the act of April 9, 1929 (P.L.177, No.175), known as The Administrative Code of 1929, in administrative organization, further providing for Pennsylvania State Police."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2017/hb2505"
+
+[[actions]]
+action = "Referred to"
+body = "STATE GOVERNMENT"
+chamber = "house"
+date = "2018-06-19"
+full_action = "Referred to STATE GOVERNMENT, June 19, 2018 [House]"
+pn = "3738"
+seq = 1
+
+[[printers_numbers]]
+pn = "3738"
+seq = 1
+
+[[sponsors]]
+member_id = "cutler"
+palegis_name = "CUTLER"
+role = "prime"
+seq = 0

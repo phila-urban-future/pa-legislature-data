@@ -1,0 +1,71 @@
+bill_id = "hr867"
+chamber = "house"
+outcome = "passed"
+palegis_id = "20190HR0867"
+prime_sponsor = "cutler"
+session_year = "2019"
+status = "(Remarks see House Journal Page 661-664), May 18, 2020 [House]"
+title = "A Resolution appointing a special committee to, in regard to the COVID-19 public health emergency, monitor and track the response of the Commonwealth, identify issues, develop a recovery plan and submit a report."
+type = "House Resolution"
+url = "https://www.palegis.us/legislation/bills/2019/hr867"
+
+[[actions]]
+action = "Referred to"
+body = "STATE GOVERNMENT"
+chamber = "house"
+date = "2020-05-12"
+full_action = "Referred to STATE GOVERNMENT, May 12, 2020 [House]"
+pn = "3740"
+seq = 1
+
+[[actions]]
+action = "Reported as amended"
+body = "STATE GOVERNMENT"
+chamber = "house"
+date = "2020-05-13"
+full_action = "Reported as amended, May 13, 2020 [House]"
+pn = "3760"
+seq = 2
+
+[[actions]]
+action = "Adopted"
+chamber = "house"
+date = "2020-05-18"
+full_action = "Adopted, May 18, 2020 (112-90) [House]"
+pn = "3760"
+seq = 3
+tally = "112-90"
+
+[[actions]]
+action = "(Remarks see House Journal Page"
+chamber = "house"
+date = "2020-05-18"
+full_action = "(Remarks see House Journal Page 661-664), May 18, 2020 [House]"
+pn = "3760"
+seq = 4
+
+[[printers_numbers]]
+pn = "3760"
+seq = 1
+
+[[printers_numbers]]
+pn = "3740"
+seq = 2
+
+[[sponsors]]
+member_id = "cutler"
+palegis_name = "CUTLER"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "heffley"
+palegis_name = "HEFFLEY"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "thomas_h178"
+palegis_name = "THOMAS"
+role = "co"
+seq = 2

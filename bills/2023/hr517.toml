@@ -1,0 +1,83 @@
+bill_id = "hr517"
+chamber = "house"
+outcome = "died"
+palegis_id = "20230HR0517"
+prime_sponsor = "daley"
+session_year = "2023"
+status = "Referred to HEALTH, Sept. 6, 2024 [House]"
+title = "A Resolution urging the Congress of the United States to pass the Food Labeling Modernization Act of 2023 and the Allergen Disclosure In Non-food Articles Act."
+type = "House Resolution"
+url = "https://www.palegis.us/legislation/bills/2023/hr517"
+
+[[actions]]
+action = "Referred to"
+body = "HEALTH"
+chamber = "house"
+date = "2024-09-06"
+full_action = "Referred to HEALTH, Sept. 6, 2024 [House]"
+pn = "3591"
+seq = 1
+
+[[printers_numbers]]
+pn = "3591"
+seq = 1
+
+[[sponsors]]
+member_id = "daley"
+palegis_name = "DALEY"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "schlossberg"
+palegis_name = "SCHLOSSBERG"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "hill_evans"
+palegis_name = "HILL-EVANS"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "guenst"
+palegis_name = "GUENST"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "cepeda_freytiz"
+palegis_name = "CEPEDA-FREYTIZ"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "gallagher"
+palegis_name = "GALLAGHER"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "howard"
+palegis_name = "HOWARD"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "sanchez"
+palegis_name = "SANCHEZ"
+role = "co"
+seq = 7
+
+[[sponsors]]
+member_id = "neilson"
+palegis_name = "NEILSON"
+role = "co"
+seq = 8
+
+[[sponsors]]
+member_id = "green"
+palegis_name = "GREEN"
+role = "co"
+seq = 9

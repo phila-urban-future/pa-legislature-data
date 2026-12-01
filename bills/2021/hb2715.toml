@@ -1,0 +1,65 @@
+bill_id = "hb2715"
+chamber = "house"
+outcome = "died"
+palegis_id = "20210HB2715"
+prime_sponsor = "burns"
+session_year = "2021"
+status = "Referred to CONSUMER AFFAIRS, June 30, 2022 [House]"
+title = "An Act establishing a Data Broker Registration System and the Data Broker Fund; and prescribing duties of the Office of Attorney General."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2021/hb2715"
+
+[[actions]]
+action = "Referred to"
+body = "CONSUMER AFFAIRS"
+chamber = "house"
+date = "2022-06-30"
+full_action = "Referred to CONSUMER AFFAIRS, June 30, 2022 [House]"
+pn = "3336"
+seq = 1
+
+[[printers_numbers]]
+pn = "3336"
+seq = 1
+
+[[sponsors]]
+member_id = "burns"
+palegis_name = "BURNS"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "delloso"
+palegis_name = "DELLOSO"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "hill_evans"
+palegis_name = "HILL-EVANS"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "keefer_h92"
+palegis_name = "KEEFER"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "williams_dan"
+palegis_name = "D. WILLIAMS"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "zimmerman"
+palegis_name = "ZIMMERMAN"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "neilson"
+palegis_name = "NEILSON"
+role = "co"
+seq = 6

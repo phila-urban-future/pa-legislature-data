@@ -1,0 +1,42 @@
+bill_id = "sr459"
+chamber = "senate"
+outcome = "passed"
+palegis_id = "20170SR0459"
+prime_sponsor = "mensch"
+session_year = "2017"
+status = "(Remarks see Senate Journal Page 934-935), Oct. 3, 2018 [Senate]"
+title = 'A Resolution recognizing October 8, 2018, as "National Hydrogen and Fuel Cell Day" in Pennsylvania.'
+type = "Senate Resolution"
+url = "https://www.palegis.us/legislation/bills/2017/sr459"
+
+[[actions]]
+action = "Introduced and adopted"
+chamber = "senate"
+date = "2018-10-03"
+full_action = "Introduced and adopted, Oct. 3, 2018 [Senate]"
+pn = "2079"
+seq = 1
+
+[[actions]]
+action = "(Remarks see Senate Journal Page"
+chamber = "senate"
+date = "2018-10-03"
+full_action = "(Remarks see Senate Journal Page 934-935), Oct. 3, 2018 [Senate]"
+pn = "2079"
+seq = 2
+
+[[printers_numbers]]
+pn = "2079"
+seq = 1
+
+[[sponsors]]
+member_id = "mensch"
+palegis_name = "MENSCH"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "tomlinson_s6"
+palegis_name = "TOMLINSON"
+role = "co"
+seq = 1

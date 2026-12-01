@@ -1,0 +1,98 @@
+bill_id = "sr143"
+chamber = "senate"
+outcome = "passed"
+palegis_id = "20150SR0143"
+prime_sponsor = "teplitz"
+session_year = "2015"
+status = "Transmitted as directed, June 5, 2015 [Senate]"
+title = "A Resolution commemorating the 230th anniversary of Dauphin County."
+type = "Senate Resolution"
+url = "https://www.palegis.us/legislation/bills/2015/sr143"
+
+[[actions]]
+action = "Introduced and adopted"
+chamber = "senate"
+date = "2015-06-03"
+full_action = "Introduced and adopted, June 3, 2015 [Senate]"
+pn = "1012"
+seq = 1
+
+[[actions]]
+action = "(Remarks see Senate Journal Page"
+chamber = "senate"
+date = "2015-06-03"
+full_action = "(Remarks see Senate Journal Page 574), June 3, 2015 [Senate]"
+pn = "1012"
+seq = 2
+
+[[actions]]
+action = "Transmitted as directed"
+chamber = "senate"
+date = "2015-06-05"
+full_action = "Transmitted as directed, June 5, 2015 [Senate]"
+pn = "1012"
+seq = 3
+
+[[printers_numbers]]
+pn = "1012"
+seq = 1
+
+[[sponsors]]
+member_id = "teplitz"
+palegis_name = "TEPLITZ"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "folmer"
+palegis_name = "FOLMER"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "eichelberger"
+palegis_name = "EICHELBERGER"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "wozniak"
+palegis_name = "WOZNIAK"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "rafferty"
+palegis_name = "RAFFERTY"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "costa"
+palegis_name = "COSTA"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "tartaglione"
+palegis_name = "TARTAGLIONE"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "farnese"
+palegis_name = "FARNESE"
+role = "co"
+seq = 7
+
+[[sponsors]]
+member_id = "aument"
+palegis_name = "AUMENT"
+role = "co"
+seq = 8
+
+[[sponsors]]
+member_id = "yudichak"
+palegis_name = "YUDICHAK"
+role = "co"
+seq = 9

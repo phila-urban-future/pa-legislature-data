@@ -1,0 +1,71 @@
+bill_id = "hb2622"
+chamber = "house"
+outcome = "died"
+palegis_id = "20170HB2622"
+prime_sponsor = "owlett"
+session_year = "2017"
+status = "Referred to LABOR AND INDUSTRY, Sept. 10, 2018 [House]"
+title = "An Act amending the act of November 10, 1999 (P.L.491, No.45), known as the Pennsylvania Construction Code Act, in adoption and enforcement by municipalities, further providing for administration and enforcement."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2017/hb2622"
+
+[[actions]]
+action = "Referred to"
+body = "LABOR AND INDUSTRY"
+chamber = "house"
+date = "2018-09-10"
+full_action = "Referred to LABOR AND INDUSTRY, Sept. 10, 2018 [House]"
+pn = "3961"
+seq = 1
+
+[[printers_numbers]]
+pn = "3961"
+seq = 1
+
+[[sponsors]]
+member_id = "owlett"
+palegis_name = "OWLETT"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "rapp"
+palegis_name = "RAPP"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "pickett"
+palegis_name = "PICKETT"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "cox"
+palegis_name = "COX"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "o_neill"
+palegis_name = "B. O'NEILL"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "rader"
+palegis_name = "RADER"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "rothman_h87"
+palegis_name = "ROTHMAN"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "zimmerman"
+palegis_name = "ZIMMERMAN"
+role = "co"
+seq = 7

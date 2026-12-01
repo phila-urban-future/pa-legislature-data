@@ -1,0 +1,47 @@
+bill_id = "hb233"
+chamber = "house"
+outcome = "died"
+palegis_id = "20210HB0233"
+prime_sponsor = "warren"
+session_year = "2021"
+status = "Referred to JUDICIARY, Jan. 25, 2021 [House]"
+title = "An Act amending Title 18 (Crimes and Offenses) of the Pennsylvania Consolidated Statutes, in criminal history record information, further providing for expungement."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2021/hb233"
+
+[[actions]]
+action = "Referred to"
+body = "JUDICIARY"
+chamber = "house"
+date = "2021-01-25"
+full_action = "Referred to JUDICIARY, Jan. 25, 2021 [House]"
+pn = "0197"
+seq = 1
+
+[[printers_numbers]]
+pn = "0197"
+seq = 1
+
+[[sponsors]]
+member_id = "warren"
+palegis_name = "WARREN"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "sanchez"
+palegis_name = "SANCHEZ"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "deluca"
+palegis_name = "DeLUCA"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "hohenstein"
+palegis_name = "HOHENSTEIN"
+role = "co"
+seq = 3

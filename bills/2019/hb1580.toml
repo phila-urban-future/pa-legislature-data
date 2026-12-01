@@ -1,0 +1,53 @@
+bill_id = "hb1580"
+chamber = "house"
+outcome = "died"
+palegis_id = "20190HB1580"
+prime_sponsor = "schemel"
+session_year = "2019"
+status = "Referred to HEALTH, June 7, 2019 [House]"
+title = "An Act amending the act of March 20, 2002 (P.L.154, No.13), known as the Medical Care Availability and Reduction of Error (Mcare) Act, in medical professional liability, further providing for informed consent."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2019/hb1580"
+
+[[actions]]
+action = "Referred to"
+body = "HEALTH"
+chamber = "house"
+date = "2019-06-07"
+full_action = "Referred to HEALTH, June 7, 2019 [House]"
+pn = "2045"
+seq = 1
+
+[[printers_numbers]]
+pn = "2045"
+seq = 1
+
+[[sponsors]]
+member_id = "schemel"
+palegis_name = "SCHEMEL"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "moul"
+palegis_name = "MOUL"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "lawrence"
+palegis_name = "LAWRENCE"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "turzai"
+palegis_name = "TURZAI"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "daley"
+palegis_name = "DALEY"
+role = "co"
+seq = 4
