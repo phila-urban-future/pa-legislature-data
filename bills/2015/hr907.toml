@@ -1,0 +1,43 @@
+bill_id = "hr907"
+chamber = "house"
+outcome = "passed"
+palegis_id = "20150HR0907"
+prime_sponsor = "payne"
+session_year = "2015"
+status = "Adopted, May 25, 2016 (192-0) [House]"
+title = 'A Resolution designating June 2, 2016, as "Motorsports Day" and the week of May 29 through June 5, 2016, as "NASCAR Fan Appreciation Week" in Pennsylvania.'
+type = "House Resolution"
+url = "https://www.palegis.us/legislation/bills/2015/hr907"
+
+[[actions]]
+action = "INTRODUCED AS NONCONTROVERSIAL RESOLUTION UNDER RULE 35"
+chamber = "house"
+date = "2016-05-24"
+full_action = "INTRODUCED AS NONCONTROVERSIAL RESOLUTION UNDER RULE 35, May 24, 2016 [House]"
+pn = "3416"
+seq = 1
+
+[[actions]]
+action = "Adopted"
+chamber = "house"
+date = "2016-05-25"
+full_action = "Adopted, May 25, 2016 (192-0) [House]"
+pn = "3416"
+seq = 2
+tally = "192-0"
+
+[[printers_numbers]]
+pn = "3416"
+seq = 1
+
+[[sponsors]]
+member_id = "payne"
+palegis_name = "PAYNE"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "harkins"
+palegis_name = "HARKINS"
+role = "co"
+seq = 1

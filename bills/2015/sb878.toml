@@ -1,0 +1,35 @@
+bill_id = "sb878"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20150SB0878"
+prime_sponsor = "scavello"
+session_year = "2015"
+status = "Referred to FINANCE, June 12, 2015 [Senate]"
+title = "An Act amending the act of March 4, 1971 (P.L.6, No.2), known as the Tax Reform Code of 1971, in personal income tax, further providing for classes of income."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2015/sb878"
+
+[[actions]]
+action = "Referred to"
+body = "FINANCE"
+chamber = "senate"
+date = "2015-06-12"
+full_action = "Referred to FINANCE, June 12, 2015 [Senate]"
+pn = "1037"
+seq = 1
+
+[[printers_numbers]]
+pn = "1037"
+seq = 1
+
+[[sponsors]]
+member_id = "scavello"
+palegis_name = "SCAVELLO"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "scarnati"
+palegis_name = "SCARNATI"
+role = "co"
+seq = 1

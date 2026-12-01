@@ -1,0 +1,71 @@
+bill_id = "sb92"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20150SB0092"
+prime_sponsor = "boscola"
+session_year = "2015"
+status = "Referred to STATE GOVERNMENT, Jan. 14, 2015 [Senate]"
+title = "A Joint Resolution proposing an amendment to the Constitution of the Commonwealth of Pennsylvania, authorizing the use of the indirect initiative and referendum as powers reserved to the people."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2015/sb92"
+
+[[actions]]
+action = "Referred to"
+body = "STATE GOVERNMENT"
+chamber = "senate"
+date = "2015-01-14"
+full_action = "Referred to STATE GOVERNMENT, Jan. 14, 2015 [Senate]"
+pn = "0068"
+seq = 1
+
+[[printers_numbers]]
+pn = "0068"
+seq = 1
+
+[[sponsors]]
+member_id = "boscola"
+palegis_name = "BOSCOLA"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "browne"
+palegis_name = "BROWNE"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "schwank"
+palegis_name = "SCHWANK"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "teplitz"
+palegis_name = "TEPLITZ"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "wozniak"
+palegis_name = "WOZNIAK"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "folmer"
+palegis_name = "FOLMER"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "rafferty"
+palegis_name = "RAFFERTY"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "wagner"
+palegis_name = "WAGNER"
+role = "co"
+seq = 7

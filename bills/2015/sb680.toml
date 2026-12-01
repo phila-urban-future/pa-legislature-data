@@ -1,0 +1,65 @@
+bill_id = "sb680"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20150SB0680"
+prime_sponsor = "dinniman"
+session_year = "2015"
+status = "Referred to FINANCE, March 31, 2015 [Senate]"
+title = "An Act imposing a tax on smokeless tobacco; and providing for definitions."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2015/sb680"
+
+[[actions]]
+action = "Referred to"
+body = "FINANCE"
+chamber = "senate"
+date = "2015-03-31"
+full_action = "Referred to FINANCE, March 31, 2015 [Senate]"
+pn = "0670"
+seq = 1
+
+[[printers_numbers]]
+pn = "0670"
+seq = 1
+
+[[sponsors]]
+member_id = "dinniman"
+palegis_name = "DINNIMAN"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "williams_anthony"
+palegis_name = "WILLIAMS"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "brewster"
+palegis_name = "BREWSTER"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "fontana"
+palegis_name = "FONTANA"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "vance"
+palegis_name = "VANCE"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "costa"
+palegis_name = "COSTA"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "hughes"
+palegis_name = "HUGHES"
+role = "co"
+seq = 6

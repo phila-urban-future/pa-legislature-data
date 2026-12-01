@@ -1,0 +1,41 @@
+bill_id = "hb1439"
+chamber = "house"
+outcome = "died"
+palegis_id = "20150HB1439"
+prime_sponsor = "caltagirone"
+session_year = "2015"
+status = "Referred to LIQUOR CONTROL, July 6, 2015 [House]"
+title = "An Act amending the act of April 12, 1951 (P.L.90, No.21), known as the Liquor Code, in Pennsylvania Liquor Control Board, providing for persons not to purchase liquor or alcohol database."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2015/hb1439"
+
+[[actions]]
+action = "Referred to"
+body = "LIQUOR CONTROL"
+chamber = "house"
+date = "2015-07-06"
+full_action = "Referred to LIQUOR CONTROL, July 6, 2015 [House]"
+pn = "2026"
+seq = 1
+
+[[printers_numbers]]
+pn = "2026"
+seq = 1
+
+[[sponsors]]
+member_id = "caltagirone"
+palegis_name = "CALTAGIRONE"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "mcneill"
+palegis_name = "McNEILL"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "cohen"
+palegis_name = "COHEN"
+role = "co"
+seq = 2

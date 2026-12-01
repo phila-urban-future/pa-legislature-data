@@ -1,0 +1,36 @@
+bill_id = "sr301"
+chamber = "senate"
+outcome = "passed"
+palegis_id = "20150SR0301"
+prime_sponsor = "tomlinson_s6"
+session_year = "2015"
+status = "(Remarks see Senate Journal Page 180), March 15, 2016 [Senate]"
+title = 'A Resolution recognizing the month of March 2016 as "National Athletic Training Month" in Pennsylvania.'
+type = "Senate Resolution"
+url = "https://www.palegis.us/legislation/bills/2015/sr301"
+
+[[actions]]
+action = "Introduced and adopted"
+chamber = "senate"
+date = "2016-03-15"
+full_action = "Introduced and adopted, March 15, 2016 [Senate]"
+pn = "1611"
+seq = 1
+
+[[actions]]
+action = "(Remarks see Senate Journal Page"
+chamber = "senate"
+date = "2016-03-15"
+full_action = "(Remarks see Senate Journal Page 180), March 15, 2016 [Senate]"
+pn = "1611"
+seq = 2
+
+[[printers_numbers]]
+pn = "1611"
+seq = 1
+
+[[sponsors]]
+member_id = "tomlinson_s6"
+palegis_name = "TOMLINSON"
+role = "prime"
+seq = 0

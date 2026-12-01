@@ -1,0 +1,53 @@
+bill_id = "sb982"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20150SB0982"
+prime_sponsor = "teplitz"
+session_year = "2015"
+status = "Referred to FINANCE, Aug. 25, 2015 [Senate]"
+title = "An Act amending Titles 24 (Education) and 71 (State Government) of the Pennsylvania Consolidated Statutes, in retirement for school employees, further providing for the Public School Employees' Retirement Board, for administrative duties of board and for management of fund and accounts; and, in retirement for State employees and officers, further providing for the State Employees' Retirement Board, for administrative duties of the board and for management of fund and accounts."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2015/sb982"
+
+[[actions]]
+action = "Referred to"
+body = "FINANCE"
+chamber = "senate"
+date = "2015-08-25"
+full_action = "Referred to FINANCE, Aug. 25, 2015 [Senate]"
+pn = "1215"
+seq = 1
+
+[[printers_numbers]]
+pn = "1215"
+seq = 1
+
+[[sponsors]]
+member_id = "teplitz"
+palegis_name = "TEPLITZ"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "schwank"
+palegis_name = "SCHWANK"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "costa"
+palegis_name = "COSTA"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "yudichak"
+palegis_name = "YUDICHAK"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "hughes"
+palegis_name = "HUGHES"
+role = "co"
+seq = 4

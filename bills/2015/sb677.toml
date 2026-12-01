@@ -1,0 +1,71 @@
+bill_id = "sb677"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20150SB0677"
+prime_sponsor = "schwank"
+session_year = "2015"
+status = "Referred to LAW AND JUSTICE, March 31, 2015 [Senate]"
+title = 'An Act amending the act of April 12, 1951 (P.L.90, No.21), known as the Liquor Code, in preliminary provisions, further providing for the definition of "eligible entity."'
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2015/sb677"
+
+[[actions]]
+action = "Referred to"
+body = "LAW AND JUSTICE"
+chamber = "senate"
+date = "2015-03-31"
+full_action = "Referred to LAW AND JUSTICE, March 31, 2015 [Senate]"
+pn = "0668"
+seq = 1
+
+[[printers_numbers]]
+pn = "0668"
+seq = 1
+
+[[sponsors]]
+member_id = "schwank"
+palegis_name = "SCHWANK"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "fontana"
+palegis_name = "FONTANA"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "blake"
+palegis_name = "BLAKE"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "smith_s37"
+palegis_name = "SMITH"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "costa"
+palegis_name = "COSTA"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "vulakovich"
+palegis_name = "VULAKOVICH"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "hughes"
+palegis_name = "HUGHES"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "browne"
+palegis_name = "BROWNE"
+role = "co"
+seq = 7

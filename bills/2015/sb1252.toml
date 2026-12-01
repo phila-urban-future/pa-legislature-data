@@ -1,0 +1,35 @@
+bill_id = "sb1252"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20150SB1252"
+prime_sponsor = "hughes"
+session_year = "2015"
+status = "Referred to APPROPRIATIONS, May 11, 2016 [Senate]"
+title = "A Supplement to the act of July 28, 1966 (3rd Sp.Sess., P.L.87, No.3), known as the University of Pittsburgh--Commonwealth Act, making appropriations for carrying the same into effect; and providing for a basis for payments of such appropriations, for a method of accounting for the funds appropriated and for certain fiscal information disclosure."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2015/sb1252"
+
+[[actions]]
+action = "Referred to"
+body = "APPROPRIATIONS"
+chamber = "senate"
+date = "2016-05-11"
+full_action = "Referred to APPROPRIATIONS, May 11, 2016 [Senate]"
+pn = "1796"
+seq = 1
+
+[[printers_numbers]]
+pn = "1796"
+seq = 1
+
+[[sponsors]]
+member_id = "hughes"
+palegis_name = "HUGHES"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "costa"
+palegis_name = "COSTA"
+role = "co"
+seq = 1

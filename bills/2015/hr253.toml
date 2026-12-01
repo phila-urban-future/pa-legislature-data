@@ -1,0 +1,69 @@
+bill_id = "hr253"
+chamber = "house"
+outcome = "passed"
+palegis_id = "20150HR0253"
+prime_sponsor = "tobash"
+session_year = "2015"
+status = "(Remarks see House Journal Page 488), April 15, 2015 [House]"
+title = "A Resolution honoring D.G. Yuengling &amp; Son, Inc., which was named the 2014 Craft Brewing Company in the Nation by the Brewers Association."
+type = "House Resolution"
+url = "https://www.palegis.us/legislation/bills/2015/hr253"
+
+[[actions]]
+action = "INTRODUCED AS NONCONTROVERSIAL RESOLUTION UNDER RULE 35"
+chamber = "house"
+date = "2015-04-15"
+full_action = "INTRODUCED AS NONCONTROVERSIAL RESOLUTION UNDER RULE 35, April 15, 2015 [House]"
+pn = "1214"
+seq = 1
+
+[[actions]]
+action = "Adopted"
+chamber = "house"
+date = "2015-04-15"
+full_action = "Adopted, April 15, 2015 (195-0) [House]"
+pn = "1214"
+seq = 2
+tally = "195-0"
+
+[[actions]]
+action = "(Remarks see House Journal Page"
+chamber = "house"
+date = "2015-04-15"
+full_action = "(Remarks see House Journal Page 488), April 15, 2015 [House]"
+pn = "1214"
+seq = 3
+
+[[printers_numbers]]
+pn = "1214"
+seq = 1
+
+[[sponsors]]
+member_id = "tobash"
+palegis_name = "TOBASH"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "knowles"
+palegis_name = "KNOWLES"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "vereb"
+palegis_name = "VEREB"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "goodman"
+palegis_name = "GOODMAN"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "harper"
+palegis_name = "HARPER"
+role = "co"
+seq = 4

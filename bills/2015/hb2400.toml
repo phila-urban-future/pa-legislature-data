@@ -1,0 +1,29 @@
+bill_id = "hb2400"
+chamber = "house"
+outcome = "died"
+palegis_id = "20150HB2400"
+prime_sponsor = "deluca"
+session_year = "2015"
+status = "Referred to INSURANCE, Oct. 12, 2016 [House]"
+title = "An Act amending the act of May 17, 1921 (P.L.682, No.284), known as The Insurance Company Law of 1921, in long-term care, further providing for disclosure and performance standards for long-term care insurance."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2015/hb2400"
+
+[[actions]]
+action = "Referred to"
+body = "INSURANCE"
+chamber = "house"
+date = "2016-10-12"
+full_action = "Referred to INSURANCE, Oct. 12, 2016 [House]"
+pn = "4009"
+seq = 1
+
+[[printers_numbers]]
+pn = "4009"
+seq = 1
+
+[[sponsors]]
+member_id = "deluca"
+palegis_name = "DeLUCA"
+role = "prime"
+seq = 0

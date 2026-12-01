@@ -1,0 +1,37 @@
+bill_id = "hr866"
+chamber = "house"
+outcome = "passed"
+palegis_id = "20150HR0866"
+prime_sponsor = "hennessey"
+session_year = "2015"
+status = "Adopted, May 3, 2016 (200-0) [House]"
+title = 'A Resolution designating the month of May 2016 as "Lyme Disease Awareness Month" in Pennsylvania.'
+type = "House Resolution"
+url = "https://www.palegis.us/legislation/bills/2015/hr866"
+
+[[actions]]
+action = "INTRODUCED AS NONCONTROVERSIAL RESOLUTION UNDER RULE 35"
+chamber = "house"
+date = "2016-05-03"
+full_action = "INTRODUCED AS NONCONTROVERSIAL RESOLUTION UNDER RULE 35, May 3, 2016 [House]"
+pn = "3277"
+seq = 1
+
+[[actions]]
+action = "Adopted"
+chamber = "house"
+date = "2016-05-03"
+full_action = "Adopted, May 3, 2016 (200-0) [House]"
+pn = "3277"
+seq = 2
+tally = "200-0"
+
+[[printers_numbers]]
+pn = "3277"
+seq = 1
+
+[[sponsors]]
+member_id = "hennessey"
+palegis_name = "HENNESSEY"
+role = "prime"
+seq = 0

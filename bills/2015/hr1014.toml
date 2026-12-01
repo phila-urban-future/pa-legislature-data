@@ -1,0 +1,43 @@
+bill_id = "hr1014"
+chamber = "house"
+outcome = "passed"
+palegis_id = "20150HR1014"
+prime_sponsor = "culver_schlegel"
+session_year = "2015"
+status = "Adopted, Sept. 21, 2016 (190-0) [House]"
+title = 'A Resolution designating the week of September 26 through October 2, 2016, as "Prehospital Services Week" in Pennsylvania.'
+type = "House Resolution"
+url = "https://www.palegis.us/legislation/bills/2015/hr1014"
+
+[[actions]]
+action = "INTRODUCED AS NONCONTROVERSIAL RESOLUTION UNDER RULE 35"
+chamber = "house"
+date = "2016-09-21"
+full_action = "INTRODUCED AS NONCONTROVERSIAL RESOLUTION UNDER RULE 35, Sept. 21, 2016 [House]"
+pn = "3879"
+seq = 1
+
+[[actions]]
+action = "Adopted"
+chamber = "house"
+date = "2016-09-21"
+full_action = "Adopted, Sept. 21, 2016 (190-0) [House]"
+pn = "3879"
+seq = 2
+tally = "190-0"
+
+[[printers_numbers]]
+pn = "3879"
+seq = 1
+
+[[sponsors]]
+member_id = "culver_schlegel"
+palegis_name = "SCHLEGEL CULVER"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "keller_h85"
+palegis_name = "F. KELLER"
+role = "co"
+seq = 1

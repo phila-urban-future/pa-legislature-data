@@ -1,0 +1,61 @@
+bill_id = "hr635"
+chamber = "house"
+outcome = "passed"
+palegis_id = "20150HR0635"
+prime_sponsor = "brown_h190"
+session_year = "2015"
+status = "Adopted, Feb. 10, 2016 (194-0) [House]"
+title = "A Resolution honoring the life and legacy of Dr. Martin Luther King, Jr."
+type = "House Resolution"
+url = "https://www.palegis.us/legislation/bills/2015/hr635"
+
+[[actions]]
+action = "INTRODUCED AS NONCONTROVERSIAL RESOLUTION UNDER RULE 35"
+chamber = "house"
+date = "2016-01-13"
+full_action = "INTRODUCED AS NONCONTROVERSIAL RESOLUTION UNDER RULE 35, Jan. 13, 2016 [House]"
+pn = "2716"
+seq = 1
+
+[[actions]]
+action = "Adopted"
+chamber = "house"
+date = "2016-02-10"
+full_action = "Adopted, Feb. 10, 2016 (194-0) [House]"
+pn = "2716"
+seq = 2
+tally = "194-0"
+
+[[printers_numbers]]
+pn = "2716"
+seq = 1
+
+[[sponsors]]
+member_id = "brown_h190"
+palegis_name = "V. BROWN"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "mcclinton"
+palegis_name = "MCCLINTON"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "kinsey"
+palegis_name = "KINSEY"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "cruz"
+palegis_name = "CRUZ"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "harris_jordan"
+palegis_name = "J. HARRIS"
+role = "co"
+seq = 4

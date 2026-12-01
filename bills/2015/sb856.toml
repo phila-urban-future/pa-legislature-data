@@ -1,0 +1,53 @@
+bill_id = "sb856"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20150SB0856"
+prime_sponsor = "pileggi"
+session_year = "2015"
+status = "Referred to EDUCATION, May 28, 2015 [Senate]"
+title = "An Act amending the act of March 10, 1949 (P.L.30, No.14), known as the Public School Code of 1949, in terms and courses of study, further providing for agreements with institutions of higher education; in opportunities for educational excellence, further providing for definitions and for concurrent enrollment agreements; and extensively revising charter school provisions."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2015/sb856"
+
+[[actions]]
+action = "Referred to"
+body = "EDUCATION"
+chamber = "senate"
+date = "2015-05-28"
+full_action = "Referred to EDUCATION, May 28, 2015 [Senate]"
+pn = "0968"
+seq = 1
+
+[[printers_numbers]]
+pn = "0968"
+seq = 1
+
+[[sponsors]]
+member_id = "pileggi"
+palegis_name = "PILEGGI"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "smucker"
+palegis_name = "SMUCKER"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "vance"
+palegis_name = "VANCE"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "aument"
+palegis_name = "AUMENT"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "mensch"
+palegis_name = "MENSCH"
+role = "co"
+seq = 4

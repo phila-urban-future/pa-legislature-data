@@ -1,0 +1,35 @@
+bill_id = "hb1314"
+chamber = "house"
+outcome = "died"
+palegis_id = "20150HB1314"
+prime_sponsor = "day"
+session_year = "2015"
+status = "Referred to TOURISM AND RECREATIONAL DEVELOPMENT, June 10, 2015 [House]"
+title = "An Act amending the act of August 9, 1955 (P.L.323, No.130), known as The County Code, in fiscal affairs, further providing for authorization of certain hotel room rental taxes; and, in grounds and buildings, further providing for certain hotel room rental taxes."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2015/hb1314"
+
+[[actions]]
+action = "Referred to"
+body = "TOURISM AND RECREATIONAL DEVELOPMENT"
+chamber = "house"
+date = "2015-06-10"
+full_action = "Referred to TOURISM AND RECREATIONAL DEVELOPMENT, June 10, 2015 [House]"
+pn = "1777"
+seq = 1
+
+[[printers_numbers]]
+pn = "1777"
+seq = 1
+
+[[sponsors]]
+member_id = "day"
+palegis_name = "DAY"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "murt"
+palegis_name = "MURT"
+role = "co"
+seq = 1

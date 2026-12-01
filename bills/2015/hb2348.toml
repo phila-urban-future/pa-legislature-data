@@ -1,0 +1,47 @@
+bill_id = "hb2348"
+chamber = "house"
+outcome = "died"
+palegis_id = "20150HB2348"
+prime_sponsor = "neilson"
+session_year = "2015"
+status = "Referred to FINANCE, Sept. 20, 2016 [House]"
+title = "An Act amending the act of April 9, 1929 (P.L.343, No.176), known as The Fiscal Code, providing for fraternal and agricultural organizations."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2015/hb2348"
+
+[[actions]]
+action = "Referred to"
+body = "FINANCE"
+chamber = "house"
+date = "2016-09-20"
+full_action = "Referred to FINANCE, Sept. 20, 2016 [House]"
+pn = "3873"
+seq = 1
+
+[[printers_numbers]]
+pn = "3873"
+seq = 1
+
+[[sponsors]]
+member_id = "neilson"
+palegis_name = "NEILSON"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "readshaw"
+palegis_name = "READSHAW"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "payne"
+palegis_name = "PAYNE"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "keller_h86"
+palegis_name = "M. K. KELLER"
+role = "co"
+seq = 3

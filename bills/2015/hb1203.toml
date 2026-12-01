@@ -1,0 +1,59 @@
+bill_id = "hb1203"
+chamber = "house"
+outcome = "died"
+palegis_id = "20150HB1203"
+prime_sponsor = "caltagirone"
+session_year = "2015"
+status = "Referred to EDUCATION, May 13, 2015 [House]"
+title = "An Act providing for notation on transcripts of students suspended or expelled from institutions of higher education."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2015/hb1203"
+
+[[actions]]
+action = "Referred to"
+body = "EDUCATION"
+chamber = "house"
+date = "2015-05-13"
+full_action = "Referred to EDUCATION, May 13, 2015 [House]"
+pn = "1578"
+seq = 1
+
+[[printers_numbers]]
+pn = "1578"
+seq = 1
+
+[[sponsors]]
+member_id = "caltagirone"
+palegis_name = "CALTAGIRONE"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "brown_h190"
+palegis_name = "V. BROWN"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "costa_h21"
+palegis_name = "D. COSTA"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "davis"
+palegis_name = "DAVIS"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "millard"
+palegis_name = "MILLARD"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "mcneill"
+palegis_name = "McNEILL"
+role = "co"
+seq = 5

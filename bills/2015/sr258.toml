@@ -1,0 +1,84 @@
+bill_id = "sr258"
+chamber = "senate"
+outcome = "passed"
+palegis_id = "20150SR0258"
+prime_sponsor = "teplitz"
+session_year = "2015"
+status = "(Remarks see Senate Journal Page 1385), Dec. 8, 2015 [Senate]"
+title = 'A Resolution designating the week of December 7 through 13, 2015, as "Government Reform Week" in Pennsylvania.'
+type = "Senate Resolution"
+url = "https://www.palegis.us/legislation/bills/2015/sr258"
+
+[[actions]]
+action = "Introduced and adopted"
+chamber = "senate"
+date = "2015-12-08"
+full_action = "Introduced and adopted, Dec. 8, 2015 [Senate]"
+pn = "1463"
+seq = 1
+
+[[actions]]
+action = "(Remarks see Senate Journal Page"
+chamber = "senate"
+date = "2015-12-08"
+full_action = "(Remarks see Senate Journal Page 1385), Dec. 8, 2015 [Senate]"
+pn = "1463"
+seq = 2
+
+[[printers_numbers]]
+pn = "1463"
+seq = 1
+
+[[sponsors]]
+member_id = "teplitz"
+palegis_name = "TEPLITZ"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "wozniak"
+palegis_name = "WOZNIAK"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "brewster"
+palegis_name = "BREWSTER"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "eichelberger"
+palegis_name = "EICHELBERGER"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "rafferty"
+palegis_name = "RAFFERTY"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "vulakovich"
+palegis_name = "VULAKOVICH"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "pileggi"
+palegis_name = "PILEGGI"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "ward_kim"
+palegis_name = "WARD"
+role = "co"
+seq = 7
+
+[[sponsors]]
+member_id = "aument"
+palegis_name = "AUMENT"
+role = "co"
+seq = 8

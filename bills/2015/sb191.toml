@@ -1,0 +1,59 @@
+bill_id = "sb191"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20150SB0191"
+prime_sponsor = "teplitz"
+session_year = "2015"
+status = "Referred to JUDICIARY, Feb. 12, 2015 [Senate]"
+title = "An Act amending Title 18 (Crimes and Offenses) of the Pennsylvania Consolidated Statutes, in bribery and corrupt influence, further providing for the offense of bribery in official and political matters and providing for the offense of acceding to corruption."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2015/sb191"
+
+[[actions]]
+action = "Referred to"
+body = "JUDICIARY"
+chamber = "senate"
+date = "2015-02-12"
+full_action = "Referred to JUDICIARY, Feb. 12, 2015 [Senate]"
+pn = "0362"
+seq = 1
+
+[[printers_numbers]]
+pn = "0362"
+seq = 1
+
+[[sponsors]]
+member_id = "teplitz"
+palegis_name = "TEPLITZ"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "costa"
+palegis_name = "COSTA"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "brewster"
+palegis_name = "BREWSTER"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "smith_s37"
+palegis_name = "SMITH"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "rafferty"
+palegis_name = "RAFFERTY"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "williams_anthony"
+palegis_name = "WILLIAMS"
+role = "co"
+seq = 5

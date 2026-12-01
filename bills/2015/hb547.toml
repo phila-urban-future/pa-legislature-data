@@ -1,0 +1,47 @@
+bill_id = "hb547"
+chamber = "house"
+outcome = "died"
+palegis_id = "20150HB0547"
+prime_sponsor = "kauffman"
+session_year = "2015"
+status = "Referred to STATE GOVERNMENT, Feb. 23, 2015 [House]"
+title = "An Act amending the act of June 3, 1937 (P.L.1333, No.320), known as the Pennsylvania Election Code, in nomination of candidates, further providing for casting of lots for position of names upon the primary ballots or ballot labels and notice to candidates."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2015/hb547"
+
+[[actions]]
+action = "Referred to"
+body = "STATE GOVERNMENT"
+chamber = "house"
+date = "2015-02-23"
+full_action = "Referred to STATE GOVERNMENT, Feb. 23, 2015 [House]"
+pn = "0620"
+seq = 1
+
+[[printers_numbers]]
+pn = "0620"
+seq = 1
+
+[[sponsors]]
+member_id = "kauffman"
+palegis_name = "KAUFFMAN"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "rapp"
+palegis_name = "RAPP"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "gabler"
+palegis_name = "GABLER"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "james"
+palegis_name = "JAMES"
+role = "co"
+seq = 3

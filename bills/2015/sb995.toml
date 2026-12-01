@@ -1,0 +1,71 @@
+bill_id = "sb995"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20150SB0995"
+prime_sponsor = "browne"
+session_year = "2015"
+status = "Referred to FINANCE, Sept. 10, 2015 [Senate]"
+title = "An Act amending Title 64 (Public Authorities and Quasi-Public Corporations) of the Pennsylvania Consolidated Statutes, establishing the Delinquent Debt Intercept Authority."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2015/sb995"
+
+[[actions]]
+action = "Referred to"
+body = "FINANCE"
+chamber = "senate"
+date = "2015-09-10"
+full_action = "Referred to FINANCE, Sept. 10, 2015 [Senate]"
+pn = "1226"
+seq = 1
+
+[[printers_numbers]]
+pn = "1226"
+seq = 1
+
+[[sponsors]]
+member_id = "browne"
+palegis_name = "BROWNE"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "rafferty"
+palegis_name = "RAFFERTY"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "vulakovich"
+palegis_name = "VULAKOVICH"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "teplitz"
+palegis_name = "TEPLITZ"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "costa"
+palegis_name = "COSTA"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "brewster"
+palegis_name = "BREWSTER"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "sabatina_s5"
+palegis_name = "SABATINA"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "dinniman"
+palegis_name = "DINNIMAN"
+role = "co"
+seq = 7

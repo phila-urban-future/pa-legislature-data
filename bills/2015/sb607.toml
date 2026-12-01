@@ -1,0 +1,59 @@
+bill_id = "sb607"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20150SB0607"
+prime_sponsor = "mcgarrigle"
+session_year = "2015"
+status = "Referred to TRANSPORTATION, March 20, 2015 [Senate]"
+title = "An Act amending Titles 42 (Judiciary and Judicial Procedure) and 75 (Vehicles) of the Pennsylvania Consolidated Statutes, making an editorial change; further providing for loss of property rights to Commonwealth; providing for vehicle forfeiture when driving under the influence; and further providing for procedure with respect to seized property subject to liens and rights of lienholders, for grading and for penalties."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2015/sb607"
+
+[[actions]]
+action = "Referred to"
+body = "TRANSPORTATION"
+chamber = "senate"
+date = "2015-03-20"
+full_action = "Referred to TRANSPORTATION, March 20, 2015 [Senate]"
+pn = "0636"
+seq = 1
+
+[[printers_numbers]]
+pn = "0636"
+seq = 1
+
+[[sponsors]]
+member_id = "mcgarrigle"
+palegis_name = "McGARRIGLE"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "fontana"
+palegis_name = "FONTANA"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "aument"
+palegis_name = "AUMENT"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "rafferty"
+palegis_name = "RAFFERTY"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "dinniman"
+palegis_name = "DINNIMAN"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "blake"
+palegis_name = "BLAKE"
+role = "co"
+seq = 5

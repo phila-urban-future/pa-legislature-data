@@ -1,0 +1,59 @@
+bill_id = "hb1419"
+chamber = "house"
+outcome = "died"
+palegis_id = "20150HB1419"
+prime_sponsor = "greiner"
+session_year = "2015"
+status = "Referred to LOCAL GOVERNMENT, June 28, 2015 [House]"
+title = "An Act amending the act of May 25, 1945 (P.L.1050, No.394), known as the Local Tax Collection Law, further providing for bonds of tax collectors, for joint tax collection district and for collection of municipal taxes by county treasurer; and providing for abolishment of the office of tax collector."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2015/hb1419"
+
+[[actions]]
+action = "Referred to"
+body = "LOCAL GOVERNMENT"
+chamber = "house"
+date = "2015-06-28"
+full_action = "Referred to LOCAL GOVERNMENT, June 28, 2015 [House]"
+pn = "1976"
+seq = 1
+
+[[printers_numbers]]
+pn = "1976"
+seq = 1
+
+[[sponsors]]
+member_id = "greiner"
+palegis_name = "GREINER"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "millard"
+palegis_name = "MILLARD"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "diamond"
+palegis_name = "DIAMOND"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "truitt"
+palegis_name = "TRUITT"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "fee"
+palegis_name = "FEE"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "cohen"
+palegis_name = "COHEN"
+role = "co"
+seq = 5

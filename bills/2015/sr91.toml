@@ -1,0 +1,28 @@
+bill_id = "sr91"
+chamber = "senate"
+outcome = "passed"
+palegis_id = "20150SR0091"
+prime_sponsor = "yaw"
+session_year = "2015"
+status = "Introduced and adopted, April 21, 2015 [Senate]"
+title = 'A Resolution designating the week of May 3 through 9, 2015, as "Drinking Water Week" in Pennsylvania.'
+type = "Senate Resolution"
+url = "https://www.palegis.us/legislation/bills/2015/sr91"
+
+[[actions]]
+action = "Introduced and adopted"
+chamber = "senate"
+date = "2015-04-21"
+full_action = "Introduced and adopted, April 21, 2015 [Senate]"
+pn = "0797"
+seq = 1
+
+[[printers_numbers]]
+pn = "0797"
+seq = 1
+
+[[sponsors]]
+member_id = "yaw"
+palegis_name = "YAW"
+role = "prime"
+seq = 0

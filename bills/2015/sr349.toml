@@ -1,0 +1,36 @@
+bill_id = "sr349"
+chamber = "senate"
+outcome = "passed"
+palegis_id = "20150SR0349"
+prime_sponsor = "hughes"
+session_year = "2015"
+status = "(Remarks see Senate Journal Page 353), April 13, 2016 [Senate]"
+title = 'A Resolution designating the month of April 2016 as "Jazz Appreciation Month" in Pennsylvania.'
+type = "Senate Resolution"
+url = "https://www.palegis.us/legislation/bills/2015/sr349"
+
+[[actions]]
+action = "Introduced and adopted"
+chamber = "senate"
+date = "2016-04-13"
+full_action = "Introduced and adopted, April 13, 2016 [Senate]"
+pn = "1708"
+seq = 1
+
+[[actions]]
+action = "(Remarks see Senate Journal Page"
+chamber = "senate"
+date = "2016-04-13"
+full_action = "(Remarks see Senate Journal Page 353), April 13, 2016 [Senate]"
+pn = "1708"
+seq = 2
+
+[[printers_numbers]]
+pn = "1708"
+seq = 1
+
+[[sponsors]]
+member_id = "hughes"
+palegis_name = "HUGHES"
+role = "prime"
+seq = 0

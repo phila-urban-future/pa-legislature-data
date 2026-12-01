@@ -1,0 +1,131 @@
+bill_id = "hr212"
+chamber = "house"
+outcome = "died"
+palegis_id = "20150HR0212"
+prime_sponsor = "ross"
+session_year = "2015"
+status = "Referred to FINANCE, June 29, 2015 [Senate]"
+title = "A Concurrent Resolution establishing a task force to examine issues related to the management and funding of municipal retirement programs."
+type = "House Resolution"
+url = "https://www.palegis.us/legislation/bills/2015/hr212"
+
+[[actions]]
+action = "Referred to"
+body = "LOCAL GOVERNMENT"
+chamber = "house"
+date = "2015-04-06"
+full_action = "Referred to LOCAL GOVERNMENT, April 6, 2015 [House]"
+pn = "1076"
+seq = 1
+
+[[actions]]
+action = "Reported as amended"
+body = "LOCAL GOVERNMENT"
+chamber = "house"
+date = "2015-05-06"
+full_action = "Reported as amended, May 6, 2015 [House]"
+pn = "1472"
+seq = 2
+
+[[actions]]
+action = "Laid on the table"
+chamber = "house"
+date = "2015-06-18"
+full_action = "Laid on the table, June 18, 2015 [House]"
+pn = "1472"
+seq = 3
+
+[[actions]]
+action = "Removed from table"
+chamber = "house"
+date = "2015-06-18"
+full_action = "Removed from table, June 18, 2015 [House]"
+pn = "1472"
+seq = 4
+
+[[actions]]
+action = "Amended and Adopted"
+chamber = "house"
+date = "2015-06-26"
+full_action = "Amended and Adopted, June 26, 2015 (141-49) [House]"
+pn = "1958"
+seq = 5
+tally = "141-49"
+
+[[actions]]
+action = "(Remarks see House Journal Page"
+chamber = "house"
+date = "2015-06-26"
+full_action = "(Remarks see House Journal Page 1256), June 26, 2015 [House]"
+pn = "1958"
+seq = 6
+
+[[actions]]
+action = "In the Senate"
+chamber = "senate"
+full_action = "In the Senate [Senate]"
+pn = "1958"
+seq = 7
+
+[[actions]]
+action = "Referred to"
+body = "FINANCE"
+chamber = "senate"
+date = "2015-06-29"
+full_action = "Referred to FINANCE, June 29, 2015 [Senate]"
+pn = "1958"
+seq = 8
+
+[[printers_numbers]]
+pn = "1958"
+seq = 1
+
+[[printers_numbers]]
+pn = "1472"
+seq = 2
+
+[[printers_numbers]]
+pn = "1076"
+seq = 3
+
+[[sponsors]]
+member_id = "ross"
+palegis_name = "ROSS"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "harper"
+palegis_name = "HARPER"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "gingrich"
+palegis_name = "GINGRICH"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "freeman"
+palegis_name = "FREEMAN"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "daley"
+palegis_name = "M. DALEY"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "caltagirone"
+palegis_name = "CALTAGIRONE"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "miccarelli"
+palegis_name = "MICCARELLI"
+role = "co"
+seq = 6

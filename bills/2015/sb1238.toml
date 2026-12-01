@@ -1,0 +1,35 @@
+bill_id = "sb1238"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20150SB1238"
+prime_sponsor = "teplitz"
+session_year = "2015"
+status = "Referred to RULES AND EXECUTIVE NOMINATIONS, June 14, 2016 [Senate]"
+title = "A Joint Resolution proposing an amendment to the Constitution of the Commonwealth of Pennsylvania, providing for failure to enact a general appropriation bill."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2015/sb1238"
+
+[[actions]]
+action = "Referred to"
+body = "RULES AND EXECUTIVE NOMINATIONS"
+chamber = "senate"
+date = "2016-06-14"
+full_action = "Referred to RULES AND EXECUTIVE NOMINATIONS, June 14, 2016 [Senate]"
+pn = "1919"
+seq = 1
+
+[[printers_numbers]]
+pn = "1919"
+seq = 1
+
+[[sponsors]]
+member_id = "teplitz"
+palegis_name = "TEPLITZ"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "brewster"
+palegis_name = "BREWSTER"
+role = "co"
+seq = 1

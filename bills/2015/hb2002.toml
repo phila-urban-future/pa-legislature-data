@@ -1,0 +1,95 @@
+bill_id = "hb2002"
+chamber = "house"
+outcome = "died"
+palegis_id = "20150HB2002"
+prime_sponsor = "mustio"
+session_year = "2015"
+status = "Corrective Reprint, Printer's No. 3292, May 6, 2016 [House]"
+title = "An Act amending the act of April 12, 1951 (P.L.90, No.21), known as the Liquor Code, in licenses and regulations, further providing for wine auction permits."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2015/hb2002"
+
+[[actions]]
+action = "Referred to"
+body = "LIQUOR CONTROL"
+chamber = "house"
+date = "2016-04-19"
+full_action = "Referred to LIQUOR CONTROL, April 19, 2016 [House]"
+pn = "3210"
+seq = 1
+
+[[actions]]
+action = "Corrective Reprint, Printer's No."
+chamber = "house"
+date = "2016-05-06"
+full_action = "Corrective Reprint, Printer's No. 3292, May 6, 2016 [House]"
+pn = "3292"
+seq = 2
+
+[[printers_numbers]]
+pn = "3292"
+seq = 1
+
+[[printers_numbers]]
+pn = "3210"
+seq = 2
+
+[[sponsors]]
+member_id = "mustio"
+palegis_name = "MUSTIO"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "killion"
+palegis_name = "KILLION"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "deluca"
+palegis_name = "DeLUCA"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "pickett"
+palegis_name = "PICKETT"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "moul"
+palegis_name = "MOUL"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "thomas"
+palegis_name = "THOMAS"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "kotik"
+palegis_name = "KOTIK"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "ortitay"
+palegis_name = "ORTITAY"
+role = "co"
+seq = 7
+
+[[sponsors]]
+member_id = "james"
+palegis_name = "JAMES"
+role = "co"
+seq = 8
+
+[[sponsors]]
+member_id = "cohen"
+palegis_name = "COHEN"
+role = "co"
+seq = 9

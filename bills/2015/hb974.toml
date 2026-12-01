@@ -1,0 +1,53 @@
+bill_id = "hb974"
+chamber = "house"
+outcome = "died"
+palegis_id = "20150HB0974"
+prime_sponsor = "petri"
+session_year = "2015"
+status = "Referred to URBAN AFFAIRS, April 15, 2015 [House]"
+title = "An Act amending the act of December 18, 1984 (P.L.1005, No.205), known as the Municipal Pension Plan Funding Standard and Recovery Act, in financially distressed municipal pension system recovery program, providing for municipal pension recovery plan program; in standards for municipal pension systems, further providing for definitions and for procurement for professional services contracts; and adding provisions relating to financially distressed municipal pension recovery plans and trusteeship of distressed pension programs."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2015/hb974"
+
+[[actions]]
+action = "Referred to"
+body = "URBAN AFFAIRS"
+chamber = "house"
+date = "2015-04-15"
+full_action = "Referred to URBAN AFFAIRS, April 15, 2015 [House]"
+pn = "1230"
+seq = 1
+
+[[printers_numbers]]
+pn = "1230"
+seq = 1
+
+[[sponsors]]
+member_id = "petri"
+palegis_name = "PETRI"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "cox"
+palegis_name = "COX"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "mcginnis"
+palegis_name = "McGINNIS"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "murt"
+palegis_name = "MURT"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "zimmerman"
+palegis_name = "ZIMMERMAN"
+role = "co"
+seq = 4

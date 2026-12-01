@@ -1,0 +1,77 @@
+bill_id = "sb182"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20150SB0182"
+prime_sponsor = "teplitz"
+session_year = "2015"
+status = "Referred to STATE GOVERNMENT, Feb. 11, 2015 [Senate]"
+title = "A Joint Resolution proposing an amendment to the Constitution of the Commonwealth of Pennsylvania, providing for audit of accounts of the General Assembly."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2015/sb182"
+
+[[actions]]
+action = "Referred to"
+body = "STATE GOVERNMENT"
+chamber = "senate"
+date = "2015-02-11"
+full_action = "Referred to STATE GOVERNMENT, Feb. 11, 2015 [Senate]"
+pn = "0342"
+seq = 1
+
+[[printers_numbers]]
+pn = "0342"
+seq = 1
+
+[[sponsors]]
+member_id = "teplitz"
+palegis_name = "TEPLITZ"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "blake"
+palegis_name = "BLAKE"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "vulakovich"
+palegis_name = "VULAKOVICH"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "schwank"
+palegis_name = "SCHWANK"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "smith_s37"
+palegis_name = "SMITH"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "folmer"
+palegis_name = "FOLMER"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "boscola"
+palegis_name = "BOSCOLA"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "rafferty"
+palegis_name = "RAFFERTY"
+role = "co"
+seq = 7
+
+[[sponsors]]
+member_id = "pileggi"
+palegis_name = "PILEGGI"
+role = "co"
+seq = 8

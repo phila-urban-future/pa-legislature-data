@@ -1,0 +1,29 @@
+bill_id = "hr957"
+chamber = "house"
+outcome = "died"
+palegis_id = "20150HR0957"
+prime_sponsor = "evankovich"
+session_year = "2015"
+status = "Referred to RULES, July 7, 2016 [House]"
+title = "A Resolution amending House Rule 21, further providing for consideration of bills."
+type = "House Resolution"
+url = "https://www.palegis.us/legislation/bills/2015/hr957"
+
+[[actions]]
+action = "Referred to"
+body = "RULES"
+chamber = "house"
+date = "2016-07-07"
+full_action = "Referred to RULES, July 7, 2016 [House]"
+pn = "3709"
+seq = 1
+
+[[printers_numbers]]
+pn = "3709"
+seq = 1
+
+[[sponsors]]
+member_id = "evankovich"
+palegis_name = "EVANKOVICH"
+role = "prime"
+seq = 0

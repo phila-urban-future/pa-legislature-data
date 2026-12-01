@@ -1,0 +1,103 @@
+bill_id = "sr261"
+chamber = "senate"
+outcome = "passed"
+palegis_id = "20150SR0261"
+prime_sponsor = "folmer"
+session_year = "2015"
+status = "Transmitted as directed, March 28, 2016 [Senate]"
+title = "A Resolution urging the Congress of the United States to support a Passenger Facility Charges (PFC) increase for commercial airports controlled by public agencies."
+type = "Senate Resolution"
+url = "https://www.palegis.us/legislation/bills/2015/sr261"
+
+[[actions]]
+action = "Referred to"
+body = "TRANSPORTATION"
+chamber = "senate"
+date = "2016-01-13"
+full_action = "Referred to TRANSPORTATION, Jan. 13, 2016 [Senate]"
+pn = "1501"
+seq = 1
+
+[[actions]]
+action = "Reported as committed"
+body = "TRANSPORTATION"
+chamber = "senate"
+date = "2016-03-16"
+full_action = "Reported as committed, March 16, 2016 [Senate]"
+pn = "1501"
+seq = 2
+
+[[actions]]
+action = "Adopted"
+chamber = "senate"
+date = "2016-03-22"
+full_action = "Adopted, March 22, 2016 (45-3) [Senate]"
+pn = "1501"
+seq = 3
+tally = "45-3"
+
+[[actions]]
+action = "Transmitted as directed"
+chamber = "senate"
+date = "2016-03-28"
+full_action = "Transmitted as directed, March 28, 2016 [Senate]"
+pn = "1501"
+seq = 4
+
+[[printers_numbers]]
+pn = "1501"
+seq = 1
+
+[[sponsors]]
+member_id = "folmer"
+palegis_name = "FOLMER"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "argall"
+palegis_name = "ARGALL"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "scavello"
+palegis_name = "SCAVELLO"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "yaw"
+palegis_name = "YAW"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "browne"
+palegis_name = "BROWNE"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "wagner"
+palegis_name = "WAGNER"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "ward_kim"
+palegis_name = "WARD"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "sabatina_s5"
+palegis_name = "SABATINA"
+role = "co"
+seq = 7
+
+[[sponsors]]
+member_id = "aument"
+palegis_name = "AUMENT"
+role = "co"
+seq = 8

@@ -1,0 +1,53 @@
+bill_id = "hb680"
+chamber = "house"
+outcome = "died"
+palegis_id = "20150HB0680"
+prime_sponsor = "hanna"
+session_year = "2015"
+status = "Referred to LOCAL GOVERNMENT, March 2, 2015 [House]"
+title = "An Act amending the act of December 31, 1965 (P.L.1257, No.511), known as The Local Tax Enabling Act, further providing for tax collection committees."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2015/hb680"
+
+[[actions]]
+action = "Referred to"
+body = "LOCAL GOVERNMENT"
+chamber = "house"
+date = "2015-03-02"
+full_action = "Referred to LOCAL GOVERNMENT, March 2, 2015 [House]"
+pn = "0785"
+seq = 1
+
+[[printers_numbers]]
+pn = "0785"
+seq = 1
+
+[[sponsors]]
+member_id = "hanna"
+palegis_name = "HANNA"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "mcneill"
+palegis_name = "McNEILL"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "costa_h21"
+palegis_name = "D. COSTA"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "cohen"
+palegis_name = "COHEN"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "bradford"
+palegis_name = "BRADFORD"
+role = "co"
+seq = 4

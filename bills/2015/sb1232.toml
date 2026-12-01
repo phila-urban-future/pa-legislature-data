@@ -1,0 +1,188 @@
+act_number = 58
+bill_id = "sb1232"
+chamber = "senate"
+outcome = "passed"
+palegis_id = "20150SB1232"
+prime_sponsor = "corman"
+session_year = "2015"
+status = "Act No. 58"
+title = "An Act authorizing the Department of General Services, with the approval of the Governor, to grant and convey to Moshannon Valley Economic Development Partnership, Inc., certain lands and improvements situate in Rush Township, Centre County."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2015/sb1232"
+
+[[actions]]
+action = "Referred to"
+body = "STATE GOVERNMENT"
+chamber = "senate"
+date = "2016-05-09"
+full_action = "Referred to STATE GOVERNMENT, May 9, 2016 [Senate]"
+pn = "1760"
+seq = 1
+
+[[actions]]
+action = "Reported as committed"
+body = "STATE GOVERNMENT"
+chamber = "senate"
+date = "2016-05-10"
+full_action = "Reported as committed, May 10, 2016 [Senate]"
+pn = "1760"
+seq = 2
+
+[[actions]]
+action = "First consideration"
+chamber = "senate"
+date = "2016-05-10"
+full_action = "First consideration, May 10, 2016 [Senate]"
+pn = "1760"
+seq = 3
+
+[[actions]]
+action = "Second consideration"
+chamber = "senate"
+date = "2016-05-11"
+full_action = "Second consideration, May 11, 2016 [Senate]"
+pn = "1760"
+seq = 4
+
+[[actions]]
+action = "Third consideration and final passage"
+chamber = "senate"
+date = "2016-05-17"
+full_action = "Third consideration and final passage, May 17, 2016 (48-0) [Senate]"
+pn = "1760"
+seq = 5
+tally = "48-0"
+
+[[actions]]
+action = "In the House"
+chamber = "house"
+full_action = "In the House [House]"
+pn = "1760"
+seq = 6
+
+[[actions]]
+action = "Referred to"
+body = "STATE GOVERNMENT"
+chamber = "house"
+date = "2016-05-19"
+full_action = "Referred to STATE GOVERNMENT, May 19, 2016 [House]"
+pn = "1760"
+seq = 7
+
+[[actions]]
+action = "Reported as committed"
+body = "STATE GOVERNMENT"
+chamber = "house"
+date = "2016-05-25"
+full_action = "Reported as committed, May 25, 2016 [House]"
+pn = "1760"
+seq = 8
+
+[[actions]]
+action = "First consideration"
+chamber = "house"
+date = "2016-05-25"
+full_action = "First consideration, May 25, 2016 [House]"
+pn = "1760"
+seq = 9
+
+[[actions]]
+action = "Laid on the table"
+chamber = "house"
+date = "2016-05-25"
+full_action = "Laid on the table, May 25, 2016 [House]"
+pn = "1760"
+seq = 10
+
+[[actions]]
+action = "Removed from table"
+chamber = "house"
+date = "2016-06-06"
+full_action = "Removed from table, June 6, 2016 [House]"
+pn = "1760"
+seq = 11
+
+[[actions]]
+action = "Second consideration"
+chamber = "house"
+date = "2016-06-07"
+full_action = "Second consideration, June 7, 2016 [House]"
+pn = "1760"
+seq = 12
+
+[[actions]]
+action = "Re-referred to"
+body = "APPROPRIATIONS"
+chamber = "house"
+date = "2016-06-07"
+full_action = "Re-referred to APPROPRIATIONS, June 7, 2016 [House]"
+pn = "1760"
+seq = 13
+
+[[actions]]
+action = "Re-reported as committed"
+body = "APPROPRIATIONS"
+chamber = "house"
+date = "2016-06-08"
+full_action = "Re-reported as committed, June 8, 2016 [House]"
+pn = "1760"
+seq = 14
+
+[[actions]]
+action = "Third consideration and final passage"
+chamber = "house"
+date = "2016-06-08"
+full_action = "Third consideration and final passage, June 8, 2016 (183-0) [House]"
+pn = "1760"
+seq = 15
+tally = "183-0"
+
+[[actions]]
+action = "Signed in Senate"
+chamber = "senate"
+date = "2016-06-13"
+full_action = "Signed in Senate, June 13, 2016 [Senate]"
+pn = "1760"
+seq = 16
+
+[[actions]]
+action = "Signed in House"
+chamber = "house"
+date = "2016-06-13"
+full_action = "Signed in House, June 13, 2016 [House]"
+pn = "1760"
+seq = 17
+
+[[actions]]
+action = "Presented to the Governor"
+chamber = "governor"
+date = "2016-06-14"
+full_action = "Presented to the Governor, June 14, 2016"
+pn = "1760"
+seq = 18
+
+[[actions]]
+action = "Approved by the Governor"
+chamber = "governor"
+date = "2016-06-23"
+full_action = "Approved by the Governor, June 23, 2016"
+pn = "1760"
+seq = 19
+
+[[actions]]
+action = "Act No."
+chamber = "governor"
+date = "2016-06-23"
+full_action = "Act No. 58"
+pn = "1760"
+seq = 20
+
+[[printers_numbers]]
+pn = "1760"
+seq = 1
+
+[[sponsors]]
+member_id = "corman"
+palegis_name = "CORMAN"
+role = "prime"
+seq = 0

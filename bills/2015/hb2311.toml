@@ -1,0 +1,71 @@
+bill_id = "hb2311"
+chamber = "house"
+outcome = "died"
+palegis_id = "20150HB2311"
+prime_sponsor = "farina"
+session_year = "2015"
+status = "Referred to GAME AND FISHERIES, Sept. 2, 2016 [House]"
+title = "An Act amending Title 34 (Game) of the Pennsylvania Consolidated Statutes, in hunting and furtaking, further providing for hunting on Sunday prohibited."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2015/hb2311"
+
+[[actions]]
+action = "Referred to"
+body = "GAME AND FISHERIES"
+chamber = "house"
+date = "2016-09-02"
+full_action = "Referred to GAME AND FISHERIES, Sept. 2, 2016 [House]"
+pn = "3808"
+seq = 1
+
+[[printers_numbers]]
+pn = "3808"
+seq = 1
+
+[[sponsors]]
+member_id = "farina"
+palegis_name = "FARINA"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "thomas"
+palegis_name = "THOMAS"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "rothman_h87"
+palegis_name = "ROTHMAN"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "youngblood"
+palegis_name = "YOUNGBLOOD"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "warner"
+palegis_name = "WARNER"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "goodman"
+palegis_name = "GOODMAN"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "costa_h21"
+palegis_name = "D. COSTA"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "moul"
+palegis_name = "MOUL"
+role = "co"
+seq = 7

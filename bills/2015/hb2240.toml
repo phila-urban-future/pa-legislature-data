@@ -1,0 +1,53 @@
+bill_id = "hb2240"
+chamber = "house"
+outcome = "died"
+palegis_id = "20150HB2240"
+prime_sponsor = "diamond"
+session_year = "2015"
+status = "Referred to TRANSPORTATION, July 1, 2016 [House]"
+title = "An Act amending Title 75 (Vehicles) of the Pennsylvania Consolidated Statutes, in registration of vehicles, further providing for registration and certificate of title required; in licensing of drivers, further providing for carrying and exhibiting driver's license on demand; and, in inspection of vehicles, further providing for operation of vehicle without official certificate of inspection."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2015/hb2240"
+
+[[actions]]
+action = "Referred to"
+body = "TRANSPORTATION"
+chamber = "house"
+date = "2016-07-01"
+full_action = "Referred to TRANSPORTATION, July 1, 2016 [House]"
+pn = "3703"
+seq = 1
+
+[[printers_numbers]]
+pn = "3703"
+seq = 1
+
+[[sponsors]]
+member_id = "diamond"
+palegis_name = "DIAMOND"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "helm"
+palegis_name = "HELM"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "hennessey"
+palegis_name = "HENNESSEY"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "kotik"
+palegis_name = "KOTIK"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "rothman_h87"
+palegis_name = "ROTHMAN"
+role = "co"
+seq = 4

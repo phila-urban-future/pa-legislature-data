@@ -1,0 +1,139 @@
+bill_id = "hb905"
+chamber = "house"
+outcome = "died"
+palegis_id = "20150HB0905"
+prime_sponsor = "daley"
+session_year = "2015"
+status = "Referred to LOCAL GOVERNMENT, July 10, 2015 [Senate]"
+title = "An Act amending Title 8 (Boroughs and Incorporated Towns) of the Pennsylvania Consolidated Statutes, in recreation places, shade trees and forests, further providing for care, custody and control, for notice of work and for shade tree commission."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2015/hb905"
+
+[[actions]]
+action = "Referred to"
+body = "LOCAL GOVERNMENT"
+chamber = "house"
+date = "2015-04-06"
+full_action = "Referred to LOCAL GOVERNMENT, April 6, 2015 [House]"
+pn = "1102"
+seq = 1
+
+[[actions]]
+action = "Reported as committed"
+body = "LOCAL GOVERNMENT"
+chamber = "house"
+date = "2015-06-17"
+full_action = "Reported as committed, June 17, 2015 [House]"
+pn = "1102"
+seq = 2
+
+[[actions]]
+action = "First consideration"
+chamber = "house"
+date = "2015-06-17"
+full_action = "First consideration, June 17, 2015 [House]"
+pn = "1102"
+seq = 3
+
+[[actions]]
+action = "Re-committed to"
+body = "RULES"
+chamber = "house"
+date = "2015-06-17"
+full_action = "Re-committed to RULES, June 17, 2015 [House]"
+pn = "1102"
+seq = 4
+
+[[actions]]
+action = "Re-reported as committed"
+body = "RULES"
+chamber = "house"
+date = "2015-06-29"
+full_action = "Re-reported as committed, June 29, 2015 [House]"
+pn = "1102"
+seq = 5
+
+[[actions]]
+action = "Second consideration"
+chamber = "house"
+date = "2015-06-29"
+full_action = "Second consideration, June 29, 2015 [House]"
+pn = "1102"
+seq = 6
+
+[[actions]]
+action = "Re-committed to"
+body = "APPROPRIATIONS"
+chamber = "house"
+date = "2015-06-29"
+full_action = "Re-committed to APPROPRIATIONS, June 29, 2015 [House]"
+pn = "1102"
+seq = 7
+
+[[actions]]
+action = "Re-reported as committed"
+body = "APPROPRIATIONS"
+chamber = "house"
+date = "2015-06-30"
+full_action = "Re-reported as committed, June 30, 2015 [House]"
+pn = "1102"
+seq = 8
+
+[[actions]]
+action = "Third consideration and final passage"
+chamber = "house"
+date = "2015-06-30"
+full_action = "Third consideration and final passage, June 30, 2015 (131-64) [House]"
+pn = "1102"
+seq = 9
+tally = "131-64"
+
+[[actions]]
+action = "In the Senate"
+chamber = "senate"
+full_action = "In the Senate [Senate]"
+pn = "1102"
+seq = 10
+
+[[actions]]
+action = "Referred to"
+body = "LOCAL GOVERNMENT"
+chamber = "senate"
+date = "2015-07-10"
+full_action = "Referred to LOCAL GOVERNMENT, July 10, 2015 [Senate]"
+pn = "1102"
+seq = 11
+
+[[printers_numbers]]
+pn = "1102"
+seq = 1
+
+[[sponsors]]
+member_id = "daley"
+palegis_name = "M. DALEY"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "ross"
+palegis_name = "ROSS"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "harper"
+palegis_name = "HARPER"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "gingrich"
+palegis_name = "GINGRICH"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "freeman"
+palegis_name = "FREEMAN"
+role = "co"
+seq = 4

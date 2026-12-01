@@ -1,0 +1,65 @@
+bill_id = "sb627"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20150SB0627"
+prime_sponsor = "wozniak"
+session_year = "2015"
+status = "Referred to FINANCE, March 13, 2015 [Senate]"
+title = "An Act establishing the Real Rainy Day Fund; and providing for the deposit of a portion of the liquor tax into the fund and for use of fund."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2015/sb627"
+
+[[actions]]
+action = "Referred to"
+body = "FINANCE"
+chamber = "senate"
+date = "2015-03-13"
+full_action = "Referred to FINANCE, March 13, 2015 [Senate]"
+pn = "0623"
+seq = 1
+
+[[printers_numbers]]
+pn = "0623"
+seq = 1
+
+[[sponsors]]
+member_id = "wozniak"
+palegis_name = "WOZNIAK"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "fontana"
+palegis_name = "FONTANA"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "brewster"
+palegis_name = "BREWSTER"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "mensch"
+palegis_name = "MENSCH"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "yudichak"
+palegis_name = "YUDICHAK"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "costa"
+palegis_name = "COSTA"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "boscola"
+palegis_name = "BOSCOLA"
+role = "co"
+seq = 6

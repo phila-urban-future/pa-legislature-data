@@ -1,0 +1,59 @@
+bill_id = "hb2081"
+chamber = "house"
+outcome = "died"
+palegis_id = "20150HB2081"
+prime_sponsor = "gergely"
+session_year = "2015"
+status = "Referred to GAME AND FISHERIES, May 19, 2016 [House]"
+title = "An Act amending Title 34 (Game) of the Pennsylvania Consolidated Statutes, in hunting and furtaking, further providing for unlawful devices and methods."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2015/hb2081"
+
+[[actions]]
+action = "Referred to"
+body = "GAME AND FISHERIES"
+chamber = "house"
+date = "2016-05-19"
+full_action = "Referred to GAME AND FISHERIES, May 19, 2016 [House]"
+pn = "3391"
+seq = 1
+
+[[printers_numbers]]
+pn = "3391"
+seq = 1
+
+[[sponsors]]
+member_id = "gergely"
+palegis_name = "GERGELY"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "murt"
+palegis_name = "MURT"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "kortz"
+palegis_name = "KORTZ"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "farina"
+palegis_name = "FARINA"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "gabler"
+palegis_name = "GABLER"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "hanna"
+palegis_name = "HANNA"
+role = "co"
+seq = 5

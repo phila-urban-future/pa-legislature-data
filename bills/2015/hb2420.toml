@@ -1,0 +1,47 @@
+bill_id = "hb2420"
+chamber = "house"
+outcome = "died"
+palegis_id = "20150HB2420"
+prime_sponsor = "sonney"
+session_year = "2015"
+status = "Referred to EDUCATION, Oct. 19, 2016 [House]"
+title = "An Act amending the act of March 10, 1949 (P.L.30, No.14), known as the Public School Code of 1949, in charter schools, providing for full-time cyber education program offered by school district."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2015/hb2420"
+
+[[actions]]
+action = "Referred to"
+body = "EDUCATION"
+chamber = "house"
+date = "2016-10-19"
+full_action = "Referred to EDUCATION, Oct. 19, 2016 [House]"
+pn = "4072"
+seq = 1
+
+[[printers_numbers]]
+pn = "4072"
+seq = 1
+
+[[sponsors]]
+member_id = "sonney"
+palegis_name = "SONNEY"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "costa_h21"
+palegis_name = "D. COSTA"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "millard"
+palegis_name = "MILLARD"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "watson"
+palegis_name = "WATSON"
+role = "co"
+seq = 3

@@ -1,0 +1,77 @@
+bill_id = "hb556"
+chamber = "house"
+outcome = "died"
+palegis_id = "20150HB0556"
+prime_sponsor = "cruz"
+session_year = "2015"
+status = "Referred to TRANSPORTATION, Feb. 23, 2015 [House]"
+title = "An Act amending Title 75 (Vehicles) of the Pennsylvania Consolidated Statutes, further providing for obstruction to driving view or mechanism."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2015/hb556"
+
+[[actions]]
+action = "Referred to"
+body = "TRANSPORTATION"
+chamber = "house"
+date = "2015-02-23"
+full_action = "Referred to TRANSPORTATION, Feb. 23, 2015 [House]"
+pn = "0629"
+seq = 1
+
+[[printers_numbers]]
+pn = "0629"
+seq = 1
+
+[[sponsors]]
+member_id = "cruz"
+palegis_name = "CRUZ"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "youngblood"
+palegis_name = "YOUNGBLOOD"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "brown_h190"
+palegis_name = "V. BROWN"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "costa_h21"
+palegis_name = "D. COSTA"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "murt"
+palegis_name = "MURT"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "schlossberg"
+palegis_name = "SCHLOSSBERG"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "mcneill"
+palegis_name = "McNEILL"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "carroll_h118"
+palegis_name = "CARROLL"
+role = "co"
+seq = 7
+
+[[sponsors]]
+member_id = "milne"
+palegis_name = "MILNE"
+role = "co"
+seq = 8

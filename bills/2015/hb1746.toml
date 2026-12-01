@@ -1,0 +1,59 @@
+bill_id = "hb1746"
+chamber = "house"
+outcome = "died"
+palegis_id = "20150HB1746"
+prime_sponsor = "harhai"
+session_year = "2015"
+status = "Referred to STATE GOVERNMENT, Dec. 9, 2015 [House]"
+title = "An Act authorizing the release of Project 70 restrictions on certain land owned by the Borough of West Newton, Westmoreland County, in return for the development of park and open space lands within the Borough of West Newton, Westmoreland County."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2015/hb1746"
+
+[[actions]]
+action = "Referred to"
+body = "STATE GOVERNMENT"
+chamber = "house"
+date = "2015-12-09"
+full_action = "Referred to STATE GOVERNMENT, Dec. 9, 2015 [House]"
+pn = "2641"
+seq = 1
+
+[[printers_numbers]]
+pn = "2641"
+seq = 1
+
+[[sponsors]]
+member_id = "harhai"
+palegis_name = "HARHAI"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "cohen"
+palegis_name = "COHEN"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "millard"
+palegis_name = "MILLARD"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "thomas"
+palegis_name = "THOMAS"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "mahoney"
+palegis_name = "MAHONEY"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "deluca"
+palegis_name = "DeLUCA"
+role = "co"
+seq = 5

@@ -1,0 +1,37 @@
+bill_id = "hr1012"
+chamber = "house"
+outcome = "passed"
+palegis_id = "20150HR1012"
+prime_sponsor = "donatucci"
+session_year = "2015"
+status = "Adopted, Oct. 18, 2016 (196-0) [House]"
+title = 'A Resolution recognizing October 11, 2016, as the "Day of the Girl" in Pennsylvania.'
+type = "House Resolution"
+url = "https://www.palegis.us/legislation/bills/2015/hr1012"
+
+[[actions]]
+action = "INTRODUCED AS NONCONTROVERSIAL RESOLUTION UNDER RULE 35"
+chamber = "house"
+date = "2016-09-21"
+full_action = "INTRODUCED AS NONCONTROVERSIAL RESOLUTION UNDER RULE 35, Sept. 21, 2016 [House]"
+pn = "3885"
+seq = 1
+
+[[actions]]
+action = "Adopted"
+chamber = "house"
+date = "2016-10-18"
+full_action = "Adopted, Oct. 18, 2016 (196-0) [House]"
+pn = "3885"
+seq = 2
+tally = "196-0"
+
+[[printers_numbers]]
+pn = "3885"
+seq = 1
+
+[[sponsors]]
+member_id = "donatucci"
+palegis_name = "DONATUCCI"
+role = "prime"
+seq = 0

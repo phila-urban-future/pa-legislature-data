@@ -1,0 +1,53 @@
+bill_id = "sb59"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20150SB0059"
+prime_sponsor = "greenleaf"
+session_year = "2015"
+status = "Referred to FINANCE, Jan. 14, 2015 [Senate]"
+title = "An Act amending the act of March 4, 1971 (P.L.6, No.2), known as the Tax Reform Code of 1971, in personal income tax, further providing for classes of income and for spousal income tax returns; and abrogating regulations."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2015/sb59"
+
+[[actions]]
+action = "Referred to"
+body = "FINANCE"
+chamber = "senate"
+date = "2015-01-14"
+full_action = "Referred to FINANCE, Jan. 14, 2015 [Senate]"
+pn = "0038"
+seq = 1
+
+[[printers_numbers]]
+pn = "0038"
+seq = 1
+
+[[sponsors]]
+member_id = "greenleaf"
+palegis_name = "GREENLEAF"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "stack"
+palegis_name = "STACK"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "schwank"
+palegis_name = "SCHWANK"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "tartaglione"
+palegis_name = "TARTAGLIONE"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "browne"
+palegis_name = "BROWNE"
+role = "co"
+seq = 4

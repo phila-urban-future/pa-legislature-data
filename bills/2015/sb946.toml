@@ -1,0 +1,35 @@
+bill_id = "sb946"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20150SB0946"
+prime_sponsor = "fontana"
+session_year = "2015"
+status = "Referred to FINANCE, July 10, 2015 [Senate]"
+title = "An Act amending the act of November 26, 1997 (P.L.508, No.55), known as the Institutions of Purely Public Charity Act, further providing for legislative findings, for definitions and for criteria for institutions of purely public charity; and providing for tax on real estate."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2015/sb946"
+
+[[actions]]
+action = "Referred to"
+body = "FINANCE"
+chamber = "senate"
+date = "2015-07-10"
+full_action = "Referred to FINANCE, July 10, 2015 [Senate]"
+pn = "1167"
+seq = 1
+
+[[printers_numbers]]
+pn = "1167"
+seq = 1
+
+[[sponsors]]
+member_id = "fontana"
+palegis_name = "FONTANA"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "schwank"
+palegis_name = "SCHWANK"
+role = "co"
+seq = 1

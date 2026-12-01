@@ -1,0 +1,35 @@
+bill_id = "sb212"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20150SB0212"
+prime_sponsor = "greenleaf"
+session_year = "2015"
+status = "Referred to JUDICIARY, Jan. 15, 2015 [Senate]"
+title = "An Act amending Title 18 (Crimes and Offenses) of the Pennsylvania Consolidated Statutes, in falsification and intimidation, prohibiting the simulation of legal process and related acts and the use of unofficial license plates; and imposing penalties."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2015/sb212"
+
+[[actions]]
+action = "Referred to"
+body = "JUDICIARY"
+chamber = "senate"
+date = "2015-01-15"
+full_action = "Referred to JUDICIARY, Jan. 15, 2015 [Senate]"
+pn = "0122"
+seq = 1
+
+[[printers_numbers]]
+pn = "0122"
+seq = 1
+
+[[sponsors]]
+member_id = "greenleaf"
+palegis_name = "GREENLEAF"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "costa"
+palegis_name = "COSTA"
+role = "co"
+seq = 1

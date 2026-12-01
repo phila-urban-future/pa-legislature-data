@@ -1,0 +1,41 @@
+bill_id = "sb1007"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20150SB1007"
+prime_sponsor = "teplitz"
+session_year = "2015"
+status = "Referred to TRANSPORTATION, Sept. 25, 2015 [Senate]"
+title = "An Act amending Title 75 (Vehicles) of the Pennsylvania Consolidated Statutes, in messenger service, further providing for authorization of messenger and agent services, for agent duties and responsibilities and for transaction of business with department; and providing for fees, for agent training and for audits."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2015/sb1007"
+
+[[actions]]
+action = "Referred to"
+body = "TRANSPORTATION"
+chamber = "senate"
+date = "2015-09-25"
+full_action = "Referred to TRANSPORTATION, Sept. 25, 2015 [Senate]"
+pn = "1267"
+seq = 1
+
+[[printers_numbers]]
+pn = "1267"
+seq = 1
+
+[[sponsors]]
+member_id = "teplitz"
+palegis_name = "TEPLITZ"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "costa"
+palegis_name = "COSTA"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "hughes"
+palegis_name = "HUGHES"
+role = "co"
+seq = 2

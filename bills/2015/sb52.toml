@@ -1,0 +1,77 @@
+bill_id = "sb52"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20150SB0052"
+prime_sponsor = "greenleaf"
+session_year = "2015"
+status = "Re-referred to APPROPRIATIONS, April 4, 2016 [Senate]"
+title = "An Act amending Title 75 (Vehicles) of the Pennsylvania Consolidated Statutes, in safety and anti-pollution equipment, further providing for windshield obstructions and wipers."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2015/sb52"
+
+[[actions]]
+action = "Referred to"
+body = "TRANSPORTATION"
+chamber = "senate"
+date = "2015-01-14"
+full_action = "Referred to TRANSPORTATION, Jan. 14, 2015 [Senate]"
+pn = "0031"
+seq = 1
+
+[[actions]]
+action = "Reported as amended"
+body = "TRANSPORTATION"
+chamber = "senate"
+date = "2016-03-16"
+full_action = "Reported as amended, March 16, 2016 [Senate]"
+pn = "1616"
+seq = 2
+
+[[actions]]
+action = "First consideration"
+chamber = "senate"
+date = "2016-03-16"
+full_action = "First consideration, March 16, 2016 [Senate]"
+pn = "1616"
+seq = 3
+
+[[actions]]
+action = "Re-referred to"
+body = "APPROPRIATIONS"
+chamber = "senate"
+date = "2016-04-04"
+full_action = "Re-referred to APPROPRIATIONS, April 4, 2016 [Senate]"
+pn = "1616"
+seq = 4
+
+[[printers_numbers]]
+pn = "1616"
+seq = 1
+
+[[printers_numbers]]
+pn = "0031"
+seq = 2
+
+[[sponsors]]
+member_id = "greenleaf"
+palegis_name = "GREENLEAF"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "vulakovich"
+palegis_name = "VULAKOVICH"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "tartaglione"
+palegis_name = "TARTAGLIONE"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "rafferty"
+palegis_name = "RAFFERTY"
+role = "co"
+seq = 3

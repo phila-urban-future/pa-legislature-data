@@ -1,0 +1,29 @@
+bill_id = "hb309"
+chamber = "house"
+outcome = "died"
+palegis_id = "20150HB0309"
+prime_sponsor = "thomas"
+session_year = "2015"
+status = "Referred to JUDICIARY, Feb. 2, 2015 [House]"
+title = "An Act providing for an independent prosecutor to investigate peace officers."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2015/hb309"
+
+[[actions]]
+action = "Referred to"
+body = "JUDICIARY"
+chamber = "house"
+date = "2015-02-02"
+full_action = "Referred to JUDICIARY, Feb. 2, 2015 [House]"
+pn = "0305"
+seq = 1
+
+[[printers_numbers]]
+pn = "0305"
+seq = 1
+
+[[sponsors]]
+member_id = "thomas"
+palegis_name = "THOMAS"
+role = "prime"
+seq = 0

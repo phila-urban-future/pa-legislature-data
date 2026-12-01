@@ -1,0 +1,59 @@
+bill_id = "sb1412"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20150SB1412"
+prime_sponsor = "vulakovich"
+session_year = "2015"
+status = "Referred to TRANSPORTATION, Nov. 16, 2016 [Senate]"
+title = "An Act amending Title 75 (Vehicles) of the Pennsylvania Consolidated Statutes, in operation of vehicles, providing for automated and connected vehicles."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2015/sb1412"
+
+[[actions]]
+action = "Referred to"
+body = "TRANSPORTATION"
+chamber = "senate"
+date = "2016-11-16"
+full_action = "Referred to TRANSPORTATION, Nov. 16, 2016 [Senate]"
+pn = "2233"
+seq = 1
+
+[[printers_numbers]]
+pn = "2233"
+seq = 1
+
+[[sponsors]]
+member_id = "vulakovich"
+palegis_name = "VULAKOVICH"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "fontana"
+palegis_name = "FONTANA"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "costa"
+palegis_name = "COSTA"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "rafferty"
+palegis_name = "RAFFERTY"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "wozniak"
+palegis_name = "WOZNIAK"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "brewster"
+palegis_name = "BREWSTER"
+role = "co"
+seq = 5

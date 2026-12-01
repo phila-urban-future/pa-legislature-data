@@ -1,0 +1,83 @@
+bill_id = "hb999"
+chamber = "house"
+outcome = "died"
+palegis_id = "20150HB0999"
+prime_sponsor = "murt"
+session_year = "2015"
+status = "Referred to PROFESSIONAL LICENSURE, April 20, 2015 [House]"
+title = "An Act providing for continuing education credit for training related to mental health issues."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2015/hb999"
+
+[[actions]]
+action = "Referred to"
+body = "PROFESSIONAL LICENSURE"
+chamber = "house"
+date = "2015-04-20"
+full_action = "Referred to PROFESSIONAL LICENSURE, April 20, 2015 [House]"
+pn = "1283"
+seq = 1
+
+[[printers_numbers]]
+pn = "1283"
+seq = 1
+
+[[sponsors]]
+member_id = "murt"
+palegis_name = "MURT"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "acosta"
+palegis_name = "ACOSTA"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "barrar"
+palegis_name = "BARRAR"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "brown_h189"
+palegis_name = "R. BROWN"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "caltagirone"
+palegis_name = "CALTAGIRONE"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "cohen"
+palegis_name = "COHEN"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "kinsey"
+palegis_name = "KINSEY"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "moul"
+palegis_name = "MOUL"
+role = "co"
+seq = 7
+
+[[sponsors]]
+member_id = "quinn"
+palegis_name = "M. QUINN"
+role = "co"
+seq = 8
+
+[[sponsors]]
+member_id = "schlossberg"
+palegis_name = "SCHLOSSBERG"
+role = "co"
+seq = 9

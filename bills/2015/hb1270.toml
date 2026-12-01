@@ -1,0 +1,59 @@
+bill_id = "hb1270"
+chamber = "house"
+outcome = "died"
+palegis_id = "20150HB1270"
+prime_sponsor = "dush_h66"
+session_year = "2015"
+status = "Referred to LABOR AND INDUSTRY, June 1, 2015 [House]"
+title = "An Act amending Title 16 (Counties) of the Pennsylvania Consolidated Statutes, providing for right to work in counties."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2015/hb1270"
+
+[[actions]]
+action = "Referred to"
+body = "LABOR AND INDUSTRY"
+chamber = "house"
+date = "2015-06-01"
+full_action = "Referred to LABOR AND INDUSTRY, June 1, 2015 [House]"
+pn = "1672"
+seq = 1
+
+[[printers_numbers]]
+pn = "1672"
+seq = 1
+
+[[sponsors]]
+member_id = "dush_h66"
+palegis_name = "DUSH"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "bloom"
+palegis_name = "BLOOM"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "grove"
+palegis_name = "GROVE"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "helm"
+palegis_name = "HELM"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "tallman"
+palegis_name = "TALLMAN"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "zimmerman"
+palegis_name = "ZIMMERMAN"
+role = "co"
+seq = 5

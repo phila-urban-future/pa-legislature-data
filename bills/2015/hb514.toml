@@ -1,0 +1,53 @@
+bill_id = "hb514"
+chamber = "house"
+outcome = "died"
+palegis_id = "20150HB0514"
+prime_sponsor = "petri"
+session_year = "2015"
+status = "Referred to JUDICIARY, Feb. 23, 2015 [House]"
+title = 'An Act amending Title 22 (Detectives and Private Police) of the Pennsylvania Consolidated Statutes, amending the title heading; codifying and making extensive revisions to The Private Detective Act of 1953; codifying the Lethal Weapons Training Act; further providing for the definition of "privately employed agents"; providing for the continuation of certain licenses; making an appropriation; repealing The Private Detective Act of 1953 and the Lethal Weapons Training Act; and making an editorial change.'
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2015/hb514"
+
+[[actions]]
+action = "Referred to"
+body = "JUDICIARY"
+chamber = "house"
+date = "2015-02-23"
+full_action = "Referred to JUDICIARY, Feb. 23, 2015 [House]"
+pn = "0591"
+seq = 1
+
+[[printers_numbers]]
+pn = "0591"
+seq = 1
+
+[[sponsors]]
+member_id = "petri"
+palegis_name = "PETRI"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "cohen"
+palegis_name = "COHEN"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "costa_h21"
+palegis_name = "D. COSTA"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "deluca"
+palegis_name = "DeLUCA"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "murt"
+palegis_name = "MURT"
+role = "co"
+seq = 4

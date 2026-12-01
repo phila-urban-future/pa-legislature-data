@@ -1,0 +1,57 @@
+bill_id = "hr876"
+chamber = "house"
+outcome = "passed"
+palegis_id = "20150HR0876"
+prime_sponsor = "thomas"
+session_year = "2015"
+status = "(Remarks see House Journal Page 2090-2091), Oct. 26, 2016 [House]"
+title = "A Resolution honoring the life and expressing condolences upon the passing of Willie L. Williams."
+type = "House Resolution"
+url = "https://www.palegis.us/legislation/bills/2015/hr876"
+
+[[actions]]
+action = "INTRODUCED AS NONCONTROVERSIAL RESOLUTION UNDER RULE 35"
+chamber = "house"
+date = "2016-05-10"
+full_action = "INTRODUCED AS NONCONTROVERSIAL RESOLUTION UNDER RULE 35, May 10, 2016 [House]"
+pn = "3315"
+seq = 1
+
+[[actions]]
+action = "Adopted"
+chamber = "house"
+date = "2016-10-26"
+full_action = "Adopted, Oct. 26, 2016 (192-0) [House]"
+pn = "3315"
+seq = 2
+tally = "192-0"
+
+[[actions]]
+action = "(Remarks see House Journal Page"
+chamber = "house"
+date = "2016-10-26"
+full_action = "(Remarks see House Journal Page 2090-2091), Oct. 26, 2016 [House]"
+pn = "3315"
+seq = 3
+
+[[printers_numbers]]
+pn = "3315"
+seq = 1
+
+[[sponsors]]
+member_id = "thomas"
+palegis_name = "THOMAS"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "donatucci"
+palegis_name = "DONATUCCI"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "miccarelli"
+palegis_name = "MICCARELLI"
+role = "co"
+seq = 2

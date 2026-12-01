@@ -1,0 +1,354 @@
+act_number = 113
+bill_id = "sb889"
+chamber = "senate"
+outcome = "passed"
+palegis_id = "20150SB0889"
+prime_sponsor = "baker"
+session_year = "2015"
+status = "Act No. 113"
+title = "An Act amending the act of June 28, 1935 (P.L.477, No.193), referred to as the Enforcement Officer Disability Benefits Law, extending benefits to certain employees of the Pennsylvania Game Commission and the Pennsylvania Fish and Boat Commission; and making editorial changes."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2015/sb889"
+
+[[actions]]
+action = "Referred to"
+body = "LABOR AND INDUSTRY"
+chamber = "senate"
+date = "2015-06-16"
+full_action = "Referred to LABOR AND INDUSTRY, June 16, 2015 [Senate]"
+pn = "1053"
+seq = 1
+
+[[actions]]
+action = "Reported as committed"
+body = "LABOR AND INDUSTRY"
+chamber = "senate"
+date = "2015-06-29"
+full_action = "Reported as committed, June 29, 2015 [Senate]"
+pn = "1053"
+seq = 2
+
+[[actions]]
+action = "First consideration"
+chamber = "senate"
+date = "2015-06-29"
+full_action = "First consideration, June 29, 2015 [Senate]"
+pn = "1053"
+seq = 3
+
+[[actions]]
+action = "Re-referred to"
+body = "APPROPRIATIONS"
+chamber = "senate"
+date = "2015-07-13"
+full_action = "Re-referred to APPROPRIATIONS, July 13, 2015 [Senate]"
+pn = "1053"
+seq = 4
+
+[[actions]]
+action = "Re-reported as amended"
+body = "APPROPRIATIONS"
+chamber = "senate"
+date = "2016-01-26"
+full_action = "Re-reported as amended, Jan. 26, 2016 [Senate]"
+pn = "1519"
+seq = 5
+
+[[actions]]
+action = "Second consideration"
+chamber = "senate"
+date = "2016-02-08"
+full_action = "Second consideration, Feb. 8, 2016 [Senate]"
+pn = "1519"
+seq = 6
+
+[[actions]]
+action = "Third consideration and final passage"
+chamber = "senate"
+date = "2016-02-10"
+full_action = "Third consideration and final passage, Feb. 10, 2016 (48-0) [Senate]"
+pn = "1519"
+seq = 7
+tally = "48-0"
+
+[[actions]]
+action = "In the House"
+chamber = "house"
+full_action = "In the House [House]"
+pn = "1519"
+seq = 8
+
+[[actions]]
+action = "Referred to"
+body = "GAME AND FISHERIES"
+chamber = "house"
+date = "2016-02-23"
+full_action = "Referred to GAME AND FISHERIES, Feb. 23, 2016 [House]"
+pn = "1519"
+seq = 9
+
+[[actions]]
+action = "Reported as committed"
+body = "GAME AND FISHERIES"
+chamber = "house"
+date = "2016-09-20"
+full_action = "Reported as committed, Sept. 20, 2016 [House]"
+pn = "1519"
+seq = 10
+
+[[actions]]
+action = "First consideration"
+chamber = "house"
+date = "2016-09-20"
+full_action = "First consideration, Sept. 20, 2016 [House]"
+pn = "1519"
+seq = 11
+
+[[actions]]
+action = "Laid on the table"
+chamber = "house"
+date = "2016-09-20"
+full_action = "Laid on the table, Sept. 20, 2016 [House]"
+pn = "1519"
+seq = 12
+
+[[actions]]
+action = "Removed from table"
+chamber = "house"
+date = "2016-09-28"
+full_action = "Removed from table, Sept. 28, 2016 [House]"
+pn = "1519"
+seq = 13
+
+[[actions]]
+action = "Second consideration"
+chamber = "house"
+date = "2016-10-17"
+full_action = "Second consideration, Oct. 17, 2016 [House]"
+pn = "1519"
+seq = 14
+
+[[actions]]
+action = "Re-referred to"
+body = "APPROPRIATIONS"
+chamber = "house"
+date = "2016-10-17"
+full_action = "Re-referred to APPROPRIATIONS, Oct. 17, 2016 [House]"
+pn = "1519"
+seq = 15
+
+[[actions]]
+action = "Re-reported as committed"
+body = "APPROPRIATIONS"
+chamber = "house"
+date = "2016-10-18"
+full_action = "Re-reported as committed, Oct. 18, 2016 [House]"
+pn = "1519"
+seq = 16
+
+[[actions]]
+action = "Third consideration and final passage"
+chamber = "house"
+date = "2016-10-18"
+full_action = "Third consideration and final passage, Oct. 18, 2016 (177-15) [House]"
+pn = "1519"
+seq = 17
+tally = "177-15"
+
+[[actions]]
+action = "Signed in Senate"
+chamber = "senate"
+date = "2016-10-19"
+full_action = "Signed in Senate, Oct. 19, 2016 [Senate]"
+pn = "1519"
+seq = 18
+
+[[actions]]
+action = "Signed in House"
+chamber = "house"
+date = "2016-10-19"
+full_action = "Signed in House, Oct. 19, 2016 [House]"
+pn = "1519"
+seq = 19
+
+[[actions]]
+action = "Presented to the Governor"
+chamber = "governor"
+date = "2016-10-20"
+full_action = "Presented to the Governor, Oct. 20, 2016"
+pn = "1519"
+seq = 20
+
+[[actions]]
+action = "Approved by the Governor"
+chamber = "governor"
+date = "2016-10-26"
+full_action = "Approved by the Governor, Oct. 26, 2016"
+pn = "1519"
+seq = 21
+
+[[actions]]
+action = "Act No."
+chamber = "governor"
+date = "2016-10-26"
+full_action = "Act No. 113"
+pn = "1519"
+seq = 22
+
+[[printers_numbers]]
+pn = "1519"
+seq = 1
+
+[[printers_numbers]]
+pn = "1053"
+seq = 2
+
+[[sponsors]]
+member_id = "baker"
+palegis_name = "BAKER"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "scavello"
+palegis_name = "SCAVELLO"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "blake"
+palegis_name = "BLAKE"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "teplitz"
+palegis_name = "TEPLITZ"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "wiley"
+palegis_name = "WILEY"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "brewster"
+palegis_name = "BREWSTER"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "fontana"
+palegis_name = "FONTANA"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "rafferty"
+palegis_name = "RAFFERTY"
+role = "co"
+seq = 7
+
+[[sponsors]]
+member_id = "stefano"
+palegis_name = "STEFANO"
+role = "co"
+seq = 8
+
+[[sponsors]]
+member_id = "yudichak"
+palegis_name = "YUDICHAK"
+role = "co"
+seq = 9
+
+[[sponsors]]
+member_id = "mensch"
+palegis_name = "MENSCH"
+role = "co"
+seq = 10
+
+[[sponsors]]
+member_id = "tartaglione"
+palegis_name = "TARTAGLIONE"
+role = "co"
+seq = 11
+
+[[sponsors]]
+member_id = "ward_kim"
+palegis_name = "WARD"
+role = "co"
+seq = 12
+
+[[sponsors]]
+member_id = "kitchen"
+palegis_name = "KITCHEN"
+role = "co"
+seq = 13
+
+[[sponsors]]
+member_id = "hutchinson"
+palegis_name = "HUTCHINSON"
+role = "co"
+seq = 14
+
+[[sponsors]]
+member_id = "alloway"
+palegis_name = "ALLOWAY"
+role = "co"
+seq = 15
+
+[[sponsors]]
+member_id = "bartolotta"
+palegis_name = "BARTOLOTTA"
+role = "co"
+seq = 16
+
+[[sponsors]]
+member_id = "yaw"
+palegis_name = "YAW"
+role = "co"
+seq = 17
+
+[[sponsors]]
+member_id = "vogel"
+palegis_name = "VOGEL"
+role = "co"
+seq = 18
+
+[[sponsors]]
+member_id = "costa"
+palegis_name = "COSTA"
+role = "co"
+seq = 19
+
+[[sponsors]]
+member_id = "argall"
+palegis_name = "ARGALL"
+role = "co"
+seq = 20
+
+[[sponsors]]
+member_id = "browne"
+palegis_name = "BROWNE"
+role = "co"
+seq = 21
+
+[[sponsors]]
+member_id = "wagner"
+palegis_name = "WAGNER"
+role = "co"
+seq = 22
+
+[[sponsors]]
+member_id = "reschenthaler"
+palegis_name = "RESCHENTHALER"
+role = "co"
+seq = 23
+
+[[sponsors]]
+member_id = "brooks"
+palegis_name = "BROOKS"
+role = "co"
+seq = 24

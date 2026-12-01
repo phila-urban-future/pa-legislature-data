@@ -1,0 +1,35 @@
+bill_id = "hb2430"
+chamber = "house"
+outcome = "died"
+palegis_id = "20150HB2430"
+prime_sponsor = "tallman"
+session_year = "2015"
+status = "Referred to ENVIRONMENTAL RESOURCES AND ENERGY, Oct. 26, 2016 [House]"
+title = "An Act providing for the use of competitive markets for the reduction of nutrient and sediment pollution in the waters of this Commonwealth, for the use of marketable credits for the reduction of nutrient and sediment water pollution, for a request for proposal process to identify cost-effective options for reducing nutrient and sediment pollution and for the powers and duties of the Pennsylvania Infrastructure Investment Authority."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2015/hb2430"
+
+[[actions]]
+action = "Referred to"
+body = "ENVIRONMENTAL RESOURCES AND ENERGY"
+chamber = "house"
+date = "2016-10-26"
+full_action = "Referred to ENVIRONMENTAL RESOURCES AND ENERGY, Oct. 26, 2016 [House]"
+pn = "4138"
+seq = 1
+
+[[printers_numbers]]
+pn = "4138"
+seq = 1
+
+[[sponsors]]
+member_id = "tallman"
+palegis_name = "TALLMAN"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "moul"
+palegis_name = "MOUL"
+role = "co"
+seq = 1

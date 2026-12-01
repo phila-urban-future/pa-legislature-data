@@ -1,0 +1,53 @@
+bill_id = "hb1088"
+chamber = "house"
+outcome = "died"
+palegis_id = "20150HB1088"
+prime_sponsor = "murt"
+session_year = "2015"
+status = "Referred to PROFESSIONAL LICENSURE, April 28, 2015 [House]"
+title = "An Act relating to the practice of opticianry and contact lens fitting; requiring licensing of individuals; and providing for unlawful acts."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2015/hb1088"
+
+[[actions]]
+action = "Referred to"
+body = "PROFESSIONAL LICENSURE"
+chamber = "house"
+date = "2015-04-28"
+full_action = "Referred to PROFESSIONAL LICENSURE, April 28, 2015 [House]"
+pn = "1396"
+seq = 1
+
+[[printers_numbers]]
+pn = "1396"
+seq = 1
+
+[[sponsors]]
+member_id = "murt"
+palegis_name = "MURT"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "cohen"
+palegis_name = "COHEN"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "farina"
+palegis_name = "FARINA"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "mcneill"
+palegis_name = "McNEILL"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "milne"
+palegis_name = "MILNE"
+role = "co"
+seq = 4

@@ -1,0 +1,71 @@
+bill_id = "hb1935"
+chamber = "house"
+outcome = "died"
+palegis_id = "20150HB1935"
+prime_sponsor = "moul"
+session_year = "2015"
+status = "Referred to LOCAL GOVERNMENT, April 1, 2016 [House]"
+title = 'An Act amending Title 53 (Municipalities Generally) of the Pennsylvania Consolidated Statutes, in taxation and assessments general provisions, further defining "owner."'
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2015/hb1935"
+
+[[actions]]
+action = "Referred to"
+body = "LOCAL GOVERNMENT"
+chamber = "house"
+date = "2016-04-01"
+full_action = "Referred to LOCAL GOVERNMENT, April 1, 2016 [House]"
+pn = "3048"
+seq = 1
+
+[[printers_numbers]]
+pn = "3048"
+seq = 1
+
+[[sponsors]]
+member_id = "moul"
+palegis_name = "MOUL"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "costa_h21"
+palegis_name = "D. COSTA"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "pickett"
+palegis_name = "PICKETT"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "helm"
+palegis_name = "HELM"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "readshaw"
+palegis_name = "READSHAW"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "cohen"
+palegis_name = "COHEN"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "murt"
+palegis_name = "MURT"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "gibbons"
+palegis_name = "GIBBONS"
+role = "co"
+seq = 7

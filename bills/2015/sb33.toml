@@ -1,0 +1,41 @@
+bill_id = "sb33"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20150SB0033"
+prime_sponsor = "williams_anthony"
+session_year = "2015"
+status = "Referred to EDUCATION, Jan. 14, 2015 [Senate]"
+title = "An Act requiring institutions of higher education to provide health insurance coverage, athletic scholarships and life skills workshops to student athletes; and providing for collective bargaining rights and publicity rights for student athletes."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2015/sb33"
+
+[[actions]]
+action = "Referred to"
+body = "EDUCATION"
+chamber = "senate"
+date = "2015-01-14"
+full_action = "Referred to EDUCATION, Jan. 14, 2015 [Senate]"
+pn = "0017"
+seq = 1
+
+[[printers_numbers]]
+pn = "0017"
+seq = 1
+
+[[sponsors]]
+member_id = "williams_anthony"
+palegis_name = "WILLIAMS"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "schwank"
+palegis_name = "SCHWANK"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "leach"
+palegis_name = "LEACH"
+role = "co"
+seq = 2

@@ -1,0 +1,36 @@
+bill_id = "sr80"
+chamber = "senate"
+outcome = "passed"
+palegis_id = "20150SR0080"
+prime_sponsor = "costa"
+session_year = "2015"
+status = "(Remarks see Senate Journal Page 355), April 15, 2015 [Senate]"
+title = 'A Resolution recognizing the month of April 2015 as "Autism Awareness Month" and April 2, 2015, as "World Autism Day" in Pennsylvania.'
+type = "Senate Resolution"
+url = "https://www.palegis.us/legislation/bills/2015/sr80"
+
+[[actions]]
+action = "Introduced and adopted"
+chamber = "senate"
+date = "2015-04-15"
+full_action = "Introduced and adopted, April 15, 2015 [Senate]"
+pn = "0756"
+seq = 1
+
+[[actions]]
+action = "(Remarks see Senate Journal Page"
+chamber = "senate"
+date = "2015-04-15"
+full_action = "(Remarks see Senate Journal Page 355), April 15, 2015 [Senate]"
+pn = "0756"
+seq = 2
+
+[[printers_numbers]]
+pn = "0756"
+seq = 1
+
+[[sponsors]]
+member_id = "costa"
+palegis_name = "COSTA"
+role = "prime"
+seq = 0

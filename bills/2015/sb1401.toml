@@ -1,0 +1,35 @@
+bill_id = "sb1401"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20150SB1401"
+prime_sponsor = "alloway"
+session_year = "2015"
+status = "Referred to ENVIRONMENTAL RESOURCES AND ENERGY, Oct. 26, 2016 [Senate]"
+title = "An Act providing for the creation of Water Quality Improvement Grants to local governments, county conservation districts, State agencies and individuals for point and nonpoint source prevention, reduction and control programs, for establishment of a verified total maximum daily limit parameter credit program and for the powers and duties of the State Conservation Commission."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2015/sb1401"
+
+[[actions]]
+action = "Referred to"
+body = "ENVIRONMENTAL RESOURCES AND ENERGY"
+chamber = "senate"
+date = "2016-10-26"
+full_action = "Referred to ENVIRONMENTAL RESOURCES AND ENERGY, Oct. 26, 2016 [Senate]"
+pn = "2220"
+seq = 1
+
+[[printers_numbers]]
+pn = "2220"
+seq = 1
+
+[[sponsors]]
+member_id = "alloway"
+palegis_name = "ALLOWAY"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "corman"
+palegis_name = "CORMAN"
+role = "co"
+seq = 1

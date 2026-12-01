@@ -1,0 +1,71 @@
+bill_id = "hb2431"
+chamber = "house"
+outcome = "died"
+palegis_id = "20150HB2431"
+prime_sponsor = "murt"
+session_year = "2015"
+status = "Referred to ENVIRONMENTAL RESOURCES AND ENERGY, Oct. 26, 2016 [House]"
+title = "An Act amending the act of May 1, 1984 (P.L.206, No.43), known as the Pennsylvania Safe Drinking Water Act, providing for maximum contaminant levels."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2015/hb2431"
+
+[[actions]]
+action = "Referred to"
+body = "ENVIRONMENTAL RESOURCES AND ENERGY"
+chamber = "house"
+date = "2016-10-26"
+full_action = "Referred to ENVIRONMENTAL RESOURCES AND ENERGY, Oct. 26, 2016 [House]"
+pn = "4139"
+seq = 1
+
+[[printers_numbers]]
+pn = "4139"
+seq = 1
+
+[[sponsors]]
+member_id = "murt"
+palegis_name = "MURT"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "boback"
+palegis_name = "BOBACK"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "brown_h190"
+palegis_name = "V. BROWN"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "driscoll"
+palegis_name = "DRISCOLL"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "mahoney"
+palegis_name = "MAHONEY"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "roebuck"
+palegis_name = "ROEBUCK"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "taylor"
+palegis_name = "TAYLOR"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "dean"
+palegis_name = "DEAN"
+role = "co"
+seq = 7

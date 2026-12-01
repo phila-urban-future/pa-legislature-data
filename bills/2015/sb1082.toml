@@ -1,0 +1,133 @@
+bill_id = "sb1082"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20150SB1082"
+prime_sponsor = "browne"
+session_year = "2015"
+status = "Referred to STATE GOVERNMENT, Dec. 10, 2015 [House]"
+title = "An Act amending Titles 24 (Education), 51 (Military Affairs) and 71 (State Government) of the Pennsylvania Consolidated Statutes, extensively revising pension provisions as follows: In Title 24: for retirement for school employees, in the areas of preliminary provisions, of membership, contributions and benefits, of school employees' defined contribution plan and of administration and miscellaneous provisions; and for health insurance for retired school employees, in the area of preliminary provisions. In Title 51: for employment preferences and pensions, in the area of military leave of absence. In Title 71: for boards and offices, in the area of Independent Fiscal Office; and for retirement for State employees and officers, in the areas of preliminary provisions, of membership, credited service, classes of service and eligibility for benefits, of contributions, of benefits, of State employees' defined contribution plan and of administration, funds, accounts, general provisions. Providing, as to the revisions: for construction and administration, for applicability, for liability, for member statements and for suspension of provisions of the Public Employee Retirement Study Commission Act."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2015/sb1082"
+
+[[actions]]
+action = "Referred to"
+body = "FINANCE"
+chamber = "senate"
+date = "2015-12-04"
+full_action = "Referred to FINANCE, Dec. 4, 2015 [Senate]"
+pn = "1450"
+seq = 1
+
+[[actions]]
+action = "Reported as committed"
+body = "FINANCE"
+chamber = "senate"
+date = "2015-12-04"
+full_action = "Reported as committed, Dec. 4, 2015 [Senate]"
+pn = "1450"
+seq = 2
+
+[[actions]]
+action = "First consideration"
+chamber = "senate"
+date = "2015-12-04"
+full_action = "First consideration, Dec. 4, 2015 [Senate]"
+pn = "1450"
+seq = 3
+
+[[actions]]
+action = "Second consideration"
+chamber = "senate"
+date = "2015-12-05"
+full_action = "Second consideration, Dec. 5, 2015 [Senate]"
+pn = "1450"
+seq = 4
+
+[[actions]]
+action = "Re-referred to"
+body = "APPROPRIATIONS"
+chamber = "senate"
+date = "2015-12-05"
+full_action = "Re-referred to APPROPRIATIONS, Dec. 5, 2015 [Senate]"
+pn = "1450"
+seq = 5
+
+[[actions]]
+action = "Re-reported as amended"
+body = "APPROPRIATIONS"
+chamber = "senate"
+date = "2015-12-06"
+full_action = "Re-reported as amended, Dec. 6, 2015 [Senate]"
+pn = "1460"
+seq = 6
+
+[[actions]]
+action = "Third consideration and final passage"
+chamber = "senate"
+date = "2015-12-07"
+full_action = "Third consideration and final passage, Dec. 7, 2015 (38-12) [Senate]"
+pn = "1460"
+seq = 7
+tally = "38-12"
+
+[[actions]]
+action = "(Remarks see Senate Journal Page"
+chamber = "senate"
+date = "2015-12-07"
+full_action = "(Remarks see Senate Journal Page 1359), Dec. 7, 2015 [Senate]"
+pn = "1460"
+seq = 8
+
+[[actions]]
+action = "In the House"
+chamber = "house"
+full_action = "In the House [House]"
+pn = "1460"
+seq = 9
+
+[[actions]]
+action = "Referred to"
+body = "STATE GOVERNMENT"
+chamber = "house"
+date = "2015-12-10"
+full_action = "Referred to STATE GOVERNMENT, Dec. 10, 2015 [House]"
+pn = "1460"
+seq = 10
+
+[[printers_numbers]]
+pn = "1460"
+seq = 1
+
+[[printers_numbers]]
+pn = "1450"
+seq = 2
+
+[[sponsors]]
+member_id = "browne"
+palegis_name = "BROWNE"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "corman"
+palegis_name = "CORMAN"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "scarnati"
+palegis_name = "SCARNATI"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "gordner"
+palegis_name = "GORDNER"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "eichelberger"
+palegis_name = "EICHELBERGER"
+role = "co"
+seq = 4

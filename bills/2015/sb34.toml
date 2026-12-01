@@ -1,0 +1,35 @@
+bill_id = "sb34"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20150SB0034"
+prime_sponsor = "williams_anthony"
+session_year = "2015"
+status = "Referred to STATE GOVERNMENT, Jan. 14, 2015 [Senate]"
+title = "An Act amending the act of June 3, 1937 (P.L.1333, No.320), known as the Pennsylvania Election Code, further providing for form of ballots, printing ballots, stubs and numbers, for form of ballot labels on voting machines and for forms."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2015/sb34"
+
+[[actions]]
+action = "Referred to"
+body = "STATE GOVERNMENT"
+chamber = "senate"
+date = "2015-01-14"
+full_action = "Referred to STATE GOVERNMENT, Jan. 14, 2015 [Senate]"
+pn = "0018"
+seq = 1
+
+[[printers_numbers]]
+pn = "0018"
+seq = 1
+
+[[sponsors]]
+member_id = "williams_anthony"
+palegis_name = "WILLIAMS"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "farnese"
+palegis_name = "FARNESE"
+role = "co"
+seq = 1

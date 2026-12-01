@@ -1,0 +1,41 @@
+bill_id = "sb990"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20150SB0990"
+prime_sponsor = "dinniman"
+session_year = "2015"
+status = "Referred to AGRICULTURE AND RURAL AFFAIRS, Oct. 7, 2015 [Senate]"
+title = "An Act amending the act of April 7, 1982 (P.L.228, No.74), known as the Noxious Weed Control Law, further providing for definitions and for noxious weed control list."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2015/sb990"
+
+[[actions]]
+action = "Referred to"
+body = "AGRICULTURE AND RURAL AFFAIRS"
+chamber = "senate"
+date = "2015-10-07"
+full_action = "Referred to AGRICULTURE AND RURAL AFFAIRS, Oct. 7, 2015 [Senate]"
+pn = "1305"
+seq = 1
+
+[[printers_numbers]]
+pn = "1305"
+seq = 1
+
+[[sponsors]]
+member_id = "dinniman"
+palegis_name = "DINNIMAN"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "rafferty"
+palegis_name = "RAFFERTY"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "vulakovich"
+palegis_name = "VULAKOVICH"
+role = "co"
+seq = 2

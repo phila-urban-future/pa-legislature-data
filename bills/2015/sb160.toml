@@ -1,0 +1,53 @@
+bill_id = "sb160"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20150SB0160"
+prime_sponsor = "teplitz"
+session_year = "2015"
+status = "Referred to LOCAL GOVERNMENT, Feb. 20, 2015 [Senate]"
+title = "An Act amending the act of June 23, 1931 (P.L.932, No.317), known as The Third Class City Code, in fire bureau, providing for emergency services reimbursement."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2015/sb160"
+
+[[actions]]
+action = "Referred to"
+body = "LOCAL GOVERNMENT"
+chamber = "senate"
+date = "2015-02-20"
+full_action = "Referred to LOCAL GOVERNMENT, Feb. 20, 2015 [Senate]"
+pn = "0473"
+seq = 1
+
+[[printers_numbers]]
+pn = "0473"
+seq = 1
+
+[[sponsors]]
+member_id = "teplitz"
+palegis_name = "TEPLITZ"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "schwank"
+palegis_name = "SCHWANK"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "costa"
+palegis_name = "COSTA"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "fontana"
+palegis_name = "FONTANA"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "brewster"
+palegis_name = "BREWSTER"
+role = "co"
+seq = 4
