@@ -1,7 +1,26 @@
 full_name = "David Rowe"
 member_id = "rowe"
 palegis_bio_id = "1871"
-palegis_names = ["David Rowe"]
+palegis_names = ["David Rowe", "ROWE"]
+
+[[terms]]
+chamber = "house"
+district = "85"
+party = "R"
+session_year = "2019"
+
+[[terms]]
+chamber = "house"
+district = "85"
+party = "R"
+session_year = "2021"
+
+[[terms]]
+chamber = "house"
+district = "85"
+map = "2022"
+party = "R"
+session_year = "2023"
 
 [[terms]]
 chamber = "house"

@@ -1,7 +1,26 @@
 full_name = "Dan Williams"
 member_id = "williams_dan"
 palegis_bio_id = "1837"
-palegis_names = ["Dan Williams", "D. WILLIAMS"]
+palegis_names = ["Dan Williams", "D. WILLIAMS", "WILLIAMS"]
+
+[[terms]]
+chamber = "house"
+district = "74"
+party = "D"
+session_year = "2019"
+
+[[terms]]
+chamber = "house"
+district = "74"
+party = "D"
+session_year = "2021"
+
+[[terms]]
+chamber = "house"
+district = "74"
+map = "2022"
+party = "D"
+session_year = "2023"
 
 [[terms]]
 chamber = "house"

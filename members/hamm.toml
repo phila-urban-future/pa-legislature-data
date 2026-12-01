@@ -1,7 +1,20 @@
 full_name = "Joe Hamm"
 member_id = "hamm"
 palegis_bio_id = "1904"
-palegis_names = ["Joe Hamm"]
+palegis_names = ["HAMM", "Joe Hamm"]
+
+[[terms]]
+chamber = "house"
+district = "84"
+party = "R"
+session_year = "2021"
+
+[[terms]]
+chamber = "house"
+district = "84"
+map = "2022"
+party = "R"
+session_year = "2023"
 
 [[terms]]
 chamber = "house"
