@@ -26,8 +26,8 @@ const active = (p: string) => (p === "/" ? path === "/" : path.startsWith(p));
     <header class="site-header">
       <div class="wrap site-header__inner">
         <a class="brand" href={`${base}/`}>
-          <span class="brand__title">Pennsylvania General Assembly record</span>
-          <span class="brand__by">Center for Philadelphia&rsquo;s Urban Future</span>
+          <img class="brand__logo" src={`${base}/cpuf-logo-horizontal-white.svg`} alt="Center for Philadelphia's Urban Future" width="134" height="48" />
+          <span class="brand__title">Pennsylvania General<br />Assembly record</span>
         </a>
         <nav class="site-nav">
           {nav.map(([p, label]) => <a href={`${base}${p}`} aria-current={active(p) ? "page" : undefined}>{label}</a>)}
@@ -50,7 +50,7 @@ const active = (p: string) => (p === "/" ? path === "/" : path.startsWith(p));
 <style is:global>
   :root {
     --ink: #111827; --muted: #6b7280; --line: #e5e7eb; --bg: #ffffff; --panel: #f9fafb;
-    --accent: #1e3a5f; --link: #1d4ed8;
+    --accent: #6a1a49; --link: #1d4ed8;
     --law: #047857; --active: #1b9e77; --warm: #b45309; --stalled: #6b7280; --dead: #9ca3af;
     --ayes: #1b9e77; --nays: #d95f02; --other: #9ca3af; --prime: #6d28d9; --co: #a78bfa;
     --dem: #1d4ed8; --rep: #b91c1c;
@@ -70,11 +70,11 @@ const active = (p: string) => (p === "/" ? path === "/" : path.startsWith(p));
   .small { font-size: 0.875rem; }
   .site-header { background: var(--accent); color: #fff; }
   .site-header__inner { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 24px; padding-top: 12px; padding-bottom: 12px; }
-  .brand { color: #fff; display: flex; flex-direction: column; }
+  .brand { color: #fff; display: flex; align-items: center; gap: 14px; }
   .brand:hover { text-decoration: none; }
-  .brand__title { font-weight: 700; }
-  .brand__by { font-size: 0.8rem; opacity: 0.8; }
-  .site-nav { display: flex; flex-wrap: wrap; gap: 4px 16px; }
+  .brand__logo { height: 48px; width: auto; display: block; }
+  .brand__title { font-weight: 700; line-height: 1.2; padding-left: 14px; border-left: 1px solid rgba(255,255,255,0.4); }
+    .site-nav { display: flex; flex-wrap: wrap; gap: 4px 16px; }
   .site-nav a { color: #fff; opacity: 0.85; font-size: 0.95rem; }
   .site-nav a[aria-current="page"] { opacity: 1; font-weight: 600; text-decoration: underline; text-underline-offset: 4px; }
   .site-footer { border-top: 1px solid var(--line); padding: 20px 0 40px; color: var(--muted); font-size: 0.85rem; }
