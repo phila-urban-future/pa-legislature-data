@@ -1,0 +1,60 @@
+chamber = "house"
+circulated_date = "2026-12-01"
+circulated_to = "All House Members"
+circulated_utc = "2026-12-01T14:12:00Z"
+memo_id = "49493"
+prime_sponsor = "pielli"
+session_year = "2027"
+text = """
+Since 2020, when data centers started to be constructed, Pennsylvania’s energy costs have risen by over 70%. With there being estimates up to 130 active data centers with an additional 55 data centers being proposed, planned, or under construction, this problem will only get worse without proper regulation. To remediate this issue, data centers bringing their own energy are evolving strategies and may seek certification to be a public convenience, which would make them a public utility. If data centers become a public utility, they could preempt local municipal zoning ordinances and reduce communities’ control over land-use decisions. With recent statements by AI companies insinuating that data centers are a public utility, we must get ahead of this narrative.
+
+For this reason, I will be introducing legislation that prohibits data centers from obtaining public utilities status. By obtaining public utilities status, data center developers would preempt local zoning ordinances and be able to evoke eminent domain, operate as a regulated monopoly, acquire development rights, rights-of-way and property for building, maintaining, or expanding infrastructure for data center projects that only benefit private, for-profit corporations. We need to place guardrails on this issue and ensure that Pennsylvanians have a voice in where these data centers are developed.
+
+This bill passed in the PA House of Representatives with overwhelming bi-partisan support last session (202-1). Please consider joining me in co-sponsoring this legislation that would protect ratepayers and close exploitable loopholes."""
+title = "Restricting Data Centers from Obtaining Public Utility Status"
+url = "https://www.palegis.us/house/co-sponsorship/memo?memoID=49493"
+
+[[sponsors]]
+district = "156"
+member_id = "pielli"
+palegis_bio_id = "1975"
+palegis_name = "Chris Pielli"
+party = "D"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+district = "26"
+member_id = "friel"
+palegis_bio_id = "1942"
+palegis_name = "Paul Friel"
+party = "D"
+role = "prime"
+seq = 1
+
+[[sponsors]]
+district = "112"
+member_id = "friel"
+palegis_bio_id = "1942"
+palegis_name = "Kyle Mullins"
+party = "D"
+role = "prime"
+seq = 2
+
+[[sponsors]]
+district = "155"
+member_id = "mullins"
+palegis_bio_id = "1844"
+palegis_name = "Danielle Friel Otten"
+party = "D"
+role = "prime"
+seq = 3
+
+[[sponsors]]
+district = "113"
+member_id = "otten"
+palegis_bio_id = "1850"
+palegis_name = "Kyle Donahue"
+party = "D"
+role = "prime"
+seq = 4

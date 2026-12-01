@@ -1,0 +1,46 @@
+chamber = "senate"
+circulated_date = "2026-12-01"
+circulated_to = "All Senate Members"
+circulated_utc = "2026-12-01T14:20:00Z"
+memo_id = "49510"
+prime_sponsor = "street"
+session_year = "2027"
+text = """
+In the near future, I will be reintroducing legislation to provide for legal representation in forfeiture proceedings.
+
+This bill allows for counsel to be appointed in civil asset forfeiture cases for those without financial means to hire an attorney. Counsel will be mandatory in forfeiture actions involving real property, and a judge will decide whether counsel shall be provided in forfeiture actions involving all other property. Counties will be required to develop procedures and programs to ensure that counsel is available for forfeiture cases.
+
+This measure will be funded by a $2.25 increase in civil filing fees, and each county will receive all proceeds from the filing fees generated in that respective county.
+
+Please join me in sponsoring this important legislation.
+
+--
+
+Previous Introductions:
+
+SB300
+
+(2025),
+
+SB329
+
+(2023),
+
+SB97
+
+(2021),
+
+SB72
+
+(2019)"""
+title = "Legal Representation in Forfeiture Proceedings"
+url = "https://www.palegis.us/senate/co-sponsorship/memo?memoID=49510"
+
+[[sponsors]]
+district = "3"
+member_id = "street"
+palegis_bio_id = "1767"
+palegis_name = "Sharif Street"
+party = "D"
+role = "prime"
+seq = 0

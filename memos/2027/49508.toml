@@ -1,0 +1,25 @@
+chamber = "senate"
+circulated_date = "2026-12-01"
+circulated_to = "All Senate Members"
+circulated_utc = "2026-12-01T14:19:00Z"
+last_updated_utc = "2026-12-01T14:20:00Z"
+memo_id = "49508"
+prime_sponsor = "boscola"
+session_year = "2027"
+text = """
+In the near future, I intend to reintroduce legislation that would allow Pennsylvania homeowners to deduct real estate taxes paid on their homestead properties from their state taxable income.
+
+While changes to federal tax law in recent years have limited the ability of homeowners to deduct state and local taxes, Pennsylvania has an opportunity to provide additional relief at the state level. As property taxes continue to rise across the Commonwealth, my legislation would help ease the financial burden on homeowners by allowing them to reduce their state personal income tax liability based on the property taxes they pay.
+
+Please join me in co-sponsoring this legislation to provide meaningful tax relief to Pennsylvania homeowners."""
+title = "Homestead Property Tax Deduction for State Income Taxes"
+url = "https://www.palegis.us/senate/co-sponsorship/memo?memoID=49508"
+
+[[sponsors]]
+district = "18"
+member_id = "boscola"
+palegis_bio_id = "179"
+palegis_name = "Lisa Boscola"
+party = "D"
+role = "prime"
+seq = 0

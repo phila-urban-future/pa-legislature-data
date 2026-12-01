@@ -1,0 +1,25 @@
+chamber = "house"
+circulated_date = "2026-12-01"
+circulated_to = "All House Members"
+circulated_utc = "2026-12-01T15:00:00Z"
+last_updated_utc = "2026-12-01T16:22:00Z"
+memo_id = "49588"
+prime_sponsor = "goughnour"
+session_year = "2027"
+text = """
+Current law allows for emergency vehicles to have light bars and other emergency lights, indicating their status as an emergency vehicle. However, while armed probation officers in Philadelphia can have lights on their vehicles, those outside Philadelphia cannot.
+
+Shortly, I will be introducing legislation to allow armed probation officers in the fifth judicial district, Allegheny County, to have lights on their vehicles. This is an important safety measure. By indicating their status as an emergency vehicle, armed probation officers alert their presence to not only the public, but other emergency vehicles and first responders. This ensures that if the armed probation officer needs assistance, they are easily recognizable.
+
+Please join me and co-sponsor this incredibly important safety measure. I hope you join me and support the armed probation officers of Allegheny County."""
+title = "Permitting Light Bars on Armed Probation Officer’s Vehicles in Allegheny County"
+url = "https://www.palegis.us/house/co-sponsorship/memo?memoID=49588"
+
+[[sponsors]]
+district = "35"
+member_id = "goughnour"
+palegis_bio_id = "2060"
+palegis_name = "Dan Goughnour"
+party = "D"
+role = "prime"
+seq = 0

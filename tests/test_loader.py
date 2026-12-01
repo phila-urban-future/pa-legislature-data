@@ -25,6 +25,13 @@ class Scope(unittest.TestCase):
     def test_no_partitions_means_everything(self):
         self.assertEqual(L.scope("bills", RECS, HAVE, set()), (RECS, HAVE))
 
+    def test_memos_and_leadership_are_scoped_like_bills(self):
+        recs = [{"session_year": "2025"}, {"session_year": "2027"}]
+        have = {"2025/a": "x", "2027/house/b": "y"}
+        for sheet in ("memos", "leadership"):
+            self.assertEqual(L.scope(sheet, recs, have, {"2027"}),
+                             ([{"session_year": "2027"}], {"2027/house/b": "y"}))
+
     def test_other_sheets_are_never_scoped(self):
         members = [{"member_id": "a"}]
         self.assertEqual(L.scope("members", members, {"a": "x"}, {"2025"}), (members, {"a": "x"}))
@@ -34,7 +41,7 @@ class Scope(unittest.TestCase):
         self.assertNotIn("bills", L.NEVER_DELETE)
 
     def test_only_this_repositorys_sheets_are_loaded(self):
-        self.assertEqual(L.SHEETS, ["members", "bills", "districts", "committees"])
+        self.assertEqual(L.SHEETS, ["members", "bills", "districts", "committees", "memos", "leadership"])
 
 
 if __name__ == "__main__":

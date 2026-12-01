@@ -1,0 +1,80 @@
+# One record per co-sponsorship memo, from palegis.us. A memo is how a
+# legislator announces a bill before introducing it and asks colleagues to
+# sign on, so it is the earliest public record of a bill. Most bills have one;
+# palegis links it from the bill once the bill is introduced, and the memo
+# then shows "Introduced as".
+#
+# Built by harvester/memos.py from each chamber's memo search and the memo
+# pages. Partitioned by the year the session began. memo_id is palegis's
+# memoID, one sequence shared by both chambers.
+[gitsheet]
+root = 'memos'
+path = '${{ session_year }}/${{ memo_id }}'
+
+[gitsheet.schema]
+type = 'object'
+required = ['memo_id', 'session_year', 'chamber', 'title', 'circulated_utc', 'circulated_date', 'sponsors', 'text', 'url']
+additionalProperties = false
+
+[gitsheet.schema.properties.memo_id]
+description = "palegis's memoID."
+type = 'string'
+pattern = '^[0-9]+$'
+
+[gitsheet.schema.properties.session_year]
+description = 'Year the session began. Used to partition the tree.'
+type = 'string'
+pattern = '^(19|20)[0-9]{2}$'
+
+[gitsheet.schema.properties.chamber]
+enum = ['house', 'senate']
+
+[gitsheet.schema.properties.title]
+description = 'The subject line, as palegis prints it.'
+type = 'string'
+minLength = 1
+
+[gitsheet.schema.properties.circulated_utc]
+description = 'When the memo went out. palegis prints Eastern time; stored as UTC.'
+type = 'string'
+pattern = '^[0-9]{4}-[0-9]{2}-[0-9]{2}T[0-9]{2}:[0-9]{2}:[0-9]{2}Z$'
+
+[gitsheet.schema.properties.circulated_date]
+description = 'The Eastern-time date palegis prints.'
+type = 'string'
+pattern = '^[0-9]{4}-[0-9]{2}-[0-9]{2}$'
+
+[gitsheet.schema.properties.circulated_to]
+description = 'Usually "All House Members" or "All Senate Members".'
+type = 'string'
+
+[gitsheet.schema.properties.prime_sponsor]
+description = 'member_id of the member who circulated the memo, when members/ has them.'
+type = 'string'
+
+[gitsheet.schema.properties.sponsors]
+description = 'Circulated By (seq 0), then Along With, in palegis order. palegis counts all of them as prime sponsors. party and district are as the memo page prints them; palegis_bio_id is the stable key when member_id is not yet assigned.'
+type = 'array'
+minItems = 1
+items = { type = 'object', required = ['palegis_bio_id', 'palegis_name', 'role', 'seq'], additionalProperties = false, properties = { member_id = { type = 'string' }, palegis_bio_id = { type = 'string', pattern = '^[0-9]+$' }, palegis_name = { type = 'string' }, party = { type = 'string' }, district = { type = 'string', pattern = '^[0-9]+$' }, role = { enum = ['prime'] }, seq = { type = 'integer', minimum = 0 } } }
+
+[gitsheet.schema.properties.text]
+description = 'The memo body, paragraphs separated by blank lines, whitespace normalized.'
+type = 'string'
+minLength = 1
+
+[gitsheet.schema.properties.introduced_as]
+description = 'bill_id the memo became, once palegis shows "Introduced as". Joins to bills/<session_year>/<bill_id>.'
+type = 'string'
+pattern = '^(hb|sb|hr|sr)[0-9]+$'
+
+[gitsheet.schema.properties.last_updated_utc]
+type = 'string'
+pattern = '^[0-9]{4}-[0-9]{2}-[0-9]{2}T[0-9]{2}:[0-9]{2}:[0-9]{2}Z$'
+
+[gitsheet.schema.properties.url]
+type = 'string'
+format = 'uri'
+
+[gitsheet.fields.sponsors]
+sort = ['seq']

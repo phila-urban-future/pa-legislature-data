@@ -1,0 +1,24 @@
+chamber = "senate"
+circulated_date = "2026-12-01"
+circulated_to = "All Senate Members"
+circulated_utc = "2026-12-01T11:26:00Z"
+memo_id = "49447"
+prime_sponsor = "brooks"
+session_year = "2027"
+text = """
+I plan to carry on the work and efforts of Senator Pennycuick last session by reintroducing legislation aimed at improving the residency verification process within Pennsylvania’s cyber charter school system.
+
+As the number of students enrolled in cyber charters continues to grow, we must ensure that the residency of these students is verified on a continuing basis. Act 20 of 2026 addressed enrollment and notification, including proof of residency requirement once a year. This legislation will require cyber charter schools to verify student residency twice each academic year and a list of documents that are acceptable to prove residency.
+
+In the 2025-2026 session, SB 934 was cosponsored by Senators Fontana, Costa, Baker, Vogel, Stefano and Miller and reported from the Senate Education Committee with bipartisan support. Please join me in co-sponsoring this important legislation to better protect taxpayer dollars. Thank you."""
+title = "Cyber Charter Residency Verification"
+url = "https://www.palegis.us/senate/co-sponsorship/memo?memoID=49447"
+
+[[sponsors]]
+district = "50"
+member_id = "brooks"
+palegis_bio_id = "1087"
+palegis_name = "Michele Brooks"
+party = "R"
+role = "prime"
+seq = 0

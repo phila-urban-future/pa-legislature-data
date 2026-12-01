@@ -1,0 +1,29 @@
+chamber = "senate"
+circulated_date = "2026-12-01"
+circulated_to = "All Senate Members"
+circulated_utc = "2026-12-01T16:00:00Z"
+last_updated_utc = "2026-12-01T16:01:00Z"
+memo_id = "49674"
+prime_sponsor = "mastriano"
+session_year = "2027"
+text = """
+In the near future, I plan to reintroduce SB 1471, which would permit Pennsylvania National Guard Members to use their state education benefits to be applied toward repayment of a family member’s existing student loans.
+
+Pennsylvania has long led the nation in our support for those who serve. Through programs like the Pennsylvania National Guard Education Assistance Program (EAP) and the Military Family Education Program (MFEP), our Commonwealth helps National Guard Members and their dependents pursue higher education. However, these programs currently stop short of addressing one of the most pressing financial challenges military families face -- student debt. Many spouses of our Guard Members entered marriage with existing education loans, yet current law doesn’t permit those loans from being paid off using their spouse’s (Guard Member’s) education benefits.
+
+My bill aims to close this gap by amending the Educational Assistance Program and the Military Family Education Program administered by the Department of Military and Veterans Affairs (DMVA). Unused PA National Guard education benefits would be eligible to pay down a family member’s student loans. Payments would go directly to the loan servicer – ensuring proper accountability and fiscal integrity. This legislation, which is a result of a hearing with the PA National Guard Association, would require no new entitlement and would operate within existing appropriations and benefit structures -- allowing DMVA to use already-authorized program funds. Ultimately, it would help strengthen recruitment, retention, and morale across the Pennsylvania National Guard and recognize that strong families build strong service members.
+
+Last Session, SB 1471 was cosponsored by Senators Robinson, Rothman, Vogel and Yaw – and was unanimously reported from the Senate Veterans Affairs & Emergency Preparedness Committee.
+
+Please join me in cosponsoring this family-focused legislation for our service members."""
+title = "National Guard Loan Repayment Option"
+url = "https://www.palegis.us/senate/co-sponsorship/memo?memoID=49674"
+
+[[sponsors]]
+district = "33"
+member_id = "mastriano"
+palegis_bio_id = "1869"
+palegis_name = "Doug Mastriano"
+party = "R"
+role = "prime"
+seq = 0

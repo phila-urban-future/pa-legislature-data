@@ -1,0 +1,35 @@
+chamber = "house"
+circulated_date = "2026-12-01"
+circulated_to = "All House Members"
+circulated_utc = "2026-12-01T13:46:00Z"
+memo_id = "49478"
+prime_sponsor = "venkat"
+session_year = "2027"
+text = """
+More than 33 million Americans have food allergies, and this number is only increasing. It is estimated that food allergies lead to 200 deaths per year. Over a 13-year period, nearly half of fatal food allergy reactions were caused by food from a restaurant or other food service establishment. No Pennsylvanian should have to worry for their health and safety as they attempt to enjoy a night out to eat with their family.
+
+Leading causes of allergic reactions in restaurants and other food establishments range from the customer not properly notifying the establishment of their allergy to cross-contamination. As it currently stands, restaurants and eating establishments are not required to present disclaimers on their menus, install educational posters regarding food allergies in cooking areas, or train their employees in food allergy safety.
+
+To address the issue of food allergy safety in restaurants, we will be introducing food allergy safety legislation which will mandate menu disclaimers, educational posters, and food allergy safety training. Similar legislation has been enacted in a variety of states including Texas, Rhode Island, and Massachusetts. In our previous legislative session, the State House passed this bill as House Bill 77 with wide bipartisan support.
+
+Please join us in co-sponsoring this vital bill to reduce the social stigma and anxiety faced by people with food allergies and make our Commonwealth’s restaurants safer, more welcoming places."""
+title = "Food Allergy Safety"
+url = "https://www.palegis.us/house/co-sponsorship/memo?memoID=49478"
+
+[[sponsors]]
+district = "30"
+member_id = "venkat"
+palegis_bio_id = "1944"
+palegis_name = "Arvind Venkat"
+party = "D"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+district = "40"
+member_id = "mihalek"
+palegis_bio_id = "1830"
+palegis_name = "Natalie Mihalek"
+party = "R"
+role = "prime"
+seq = 1

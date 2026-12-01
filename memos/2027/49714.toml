@@ -1,0 +1,32 @@
+chamber = "senate"
+circulated_date = "2026-12-01"
+circulated_to = "All Senate Members"
+circulated_utc = "2026-12-01T16:47:00Z"
+memo_id = "49714"
+prime_sponsor = "phillips_hill"
+session_year = "2027"
+text = """
+In the near future, I will reintroduce Senate Bill 415 from last session, which ensures that Commonwealth agencies have strong capabilities in place to discourage, combat, and recover from ransomware attacks. These capabilities include measures to make illegal the possession, use, or transfer of ransomware, as well as prohibiting agencies from the payment of ransom. Additional measures will help restore systems and captured information quickly and provide timely public notification of such attacks.
+
+Ransomware is a type of malicious software designed to block access to a computer system until a sum of money is paid. The software locks the user out of their files and/or device, then demands an anonymous online payment to restore access.
+
+Ransomware threats have continued to escalate in both scale and sophistication. According to the Verizon 2026 Data Breach Investigations Report, ransomware now accounts for 48% of all data breaches globally, the highest share on record, while publicly disclosed ransomware victims surged by nearly 25% over the past year alone. Newer strains of ransomware have become particularly malicious, with criminal actors routinely utilizing "double extortion" tactics, stealing sensitive data before encrypting systems and threatening to expose the information if a ransom is not paid.
+
+According to the IBM and Sophos 2026 cost metrics, while many ransomware attacks go unreported, researchers tracked more than 7,550 publicly disclosed ransomware victims globally over the past year, with the United States remaining the primary target, accounting for roughly 36% of all attacks worldwide. Across the U.S., government agencies, health care providers, educational institutions, and businesses face mounting financial and operational fallout. The average total cost of a ransomware breach has reached $5.08 million, while system recovery expenses alone average $1.7 million per incident, even without paying a ransom. Notably, while government agencies face one of the highest attack rates of any sector, roughly 69% - 72% of organizations nationwide now refuse to pay ransom demands (Verizon 2026 Data Breach Investigations Report), reinforcing the importance of strong defenses and reliable backups rather than rewarding criminal actors.
+
+A small sample of the real-world impacts from these ransomware attacks include medical records becoming inaccessible or permanently lost; surgical procedures being canceled, tests postponed, and hospital admissions halted; schools closing and students’ grades being lost; 911 emergency dispatch services being interrupted; and law enforcement officers being locked out of critical background check systems.
+
+Please join me in cosponsoring this important legislation to protect taxpayer dollars, safeguard sensitive citizen data, and ensure the continuity of vital Commonwealth services.
+
+Previous cosponsors include Senators Fontana, Laughlin, Stefano, Vogel, Dush, and Mastriano."""
+title = "Combatting Ransomware Attacks on Commonwealth Agencies"
+url = "https://www.palegis.us/senate/co-sponsorship/memo?memoID=49714"
+
+[[sponsors]]
+district = "28"
+member_id = "phillips_hill"
+palegis_bio_id = "1801"
+palegis_name = "Kristin Phillips-Hill"
+party = "R"
+role = "prime"
+seq = 0

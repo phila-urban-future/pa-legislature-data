@@ -1,0 +1,25 @@
+chamber = "house"
+circulated_date = "2026-12-01"
+circulated_to = "All House Members"
+circulated_utc = "2026-12-01T15:47:00Z"
+last_updated_utc = "2026-12-01T15:48:00Z"
+memo_id = "49654"
+prime_sponsor = "o_mara"
+session_year = "2027"
+text = """
+The Medical Loan Assistance Program, administered by the Pennsylvania Higher Education Assistance Agency (PHEAA), has not been utilized for approximately 25 years and has not received any additional funding during that time. Despite the program’s long-standing inactivity, the corresponding provisions remain in the Public School Code.
+
+To remove administrative burden on PHEAA, I am introducing legislation to repeal the section of the Public School Code pertaining to this inactive program. Removing outdated provisions will promote clarity and remove unnecessary reporting requirements.
+
+Please join me in sponsoring this legislation."""
+title = "Repeal of Medical Loan Assistance Program Provisions"
+url = "https://www.palegis.us/house/co-sponsorship/memo?memoID=49654"
+
+[[sponsors]]
+district = "165"
+member_id = "o_mara"
+palegis_bio_id = "1855"
+palegis_name = "Jennifer O'Mara"
+party = "D"
+role = "prime"
+seq = 0

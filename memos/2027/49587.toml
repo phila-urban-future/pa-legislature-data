@@ -1,0 +1,47 @@
+chamber = "house"
+circulated_date = "2026-12-01"
+circulated_to = "All House Members"
+circulated_utc = "2026-12-01T15:00:00Z"
+memo_id = "49587"
+prime_sponsor = "shusterman"
+session_year = "2027"
+text = """
+Exposure to paraquat has been linked to Parkinson’s, non-Hodgkin’s Lymphoma, thyroid cancer and other thyroid complications. Paraquat is a toxic herbicide (weedkiller) that can be fatal if even a tiny amount is swallowed. Serious harm can also occur to the eyes, skin and body with exposure to the spray or mist of paraquat. The EPA does not permit the use of paraquat on golf courses or residential areas yet allows it to be used for fields and orchards where both human and animal food is grown. To date, over 50 countries no longer permit the use of paraquat, including China, Brazil, the European Union, Chile, Taiwan, the United Kingdom and Turkey. Additionally, paraquat is no longer registered for use in Canada.
+
+A 2019 meta-analysis of 13 studies found a 64 percent increase in the likelihood of developing Parkinson’s disease from paraquat exposure.[1] A 2024 study from researchers at UCLA showed paraquat sprayed within 500 meters, or about 1,640 feet, of where people lived and worked could more than double a person’s odds of developing Parkinson’s.[2] Additionally, Parkinson’s Disease incidence rates are higher in certain geographic areas of the U.S., including Central Pennsylvania.[3]
+
+Dozens of other countries have found safer alternatives to paraquat, and we think it’s time Pennsylvania does the same. While federal pesticide law (FIFRA) sets a minimum floor, we believe it is time to set the ceiling for our Commonwealth. We must work to decrease the occupational and environmental risks for both agricultural workers and the citizens who live near the fields and orchards where paraquat is sprayed.
+
+We hope you will join us in support of this legislation.
+
+[1]
+
+Paraquat exposure and Parkinson's disease: A systematic review and meta-analysis - PubMed
+
+[2]
+
+Agricultural paraquat dichloride use and Parkinson's disease in California's Central Valley - PubMed
+
+[3]
+
+Statistics | Parkinson's Foundation"""
+title = "Reducing the Risks of Paraquat Exposure"
+url = "https://www.palegis.us/house/co-sponsorship/memo?memoID=49587"
+
+[[sponsors]]
+district = "157"
+member_id = "shusterman"
+palegis_bio_id = "1851"
+palegis_name = "Melissa Shusterman"
+party = "D"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+district = "105"
+member_id = "fleming"
+palegis_bio_id = "1960"
+palegis_name = "Justin Fleming"
+party = "D"
+role = "prime"
+seq = 1

@@ -1,0 +1,52 @@
+chamber = "senate"
+circulated_date = "2026-12-01"
+circulated_to = "All Senate Members"
+circulated_utc = "2026-12-01T15:50:00Z"
+memo_id = "49658"
+prime_sponsor = "miller_nick"
+session_year = "2027"
+text = """
+Speeding and dangerous driving remain a problem on highways and local roads across the Commonwealth, endangering pedestrians, cyclists, and other motorists alike. It is time Pennsylvania aligns with every other state in the nation to allow local police departments the use of radar technology.
+
+Existing technology, ENRADD and VASCAR, are both less reliable and costly. Repairs to the device take considerable time - and new devices will be harder to purchase as the company that makes ENRADD is reported to be slowing its operations.
+
+Annual road safety-related incidents across the Commonwealth have demonstrated the need for this improved technology in local police departments. In my District, Salisbury Township recently recorded drivers traveling at speeds between 60-70 mph, more than 20 miles per hour over the posted limit of 40 mph. These incidents are not isolated in Salisbury. In residential areas, near schools, and on local roads around Pennsylvania, speeding and dangerous driving has become an increased problem, leading to potentially deadly results.
+
+We will soon reintroduce our bipartisan legislation that builds upon proposals that have passed with majority support in past legislative sessions in both chambers, and apply it to full-time local police patrols as a starting point. Revenue-generating prevention language will remain in the proposal, as will mandatory training provisions and the inclusion of a municipal opt-in ordinance process.
+
+Previous local radar legislation,
+
+Senate Bill 1237
+
+, was cosponsored by: Rothman, Costa, Tartaglione, Collett, Schwank, Fontana, Kane, Kearney, Kim, Malone, Pisciottano, Dush, Stefano, Pennycuick.
+
+The legislature can create safer roadways for our constituents by giving law enforcement officers the tools they need to enforce laws efficiently and effectively. Please join in cosponsoring this ongoing legislative effort to protect our community members."""
+title = "Local Use of RADAR for Road Safety"
+url = "https://www.palegis.us/senate/co-sponsorship/memo?memoID=49658"
+
+[[sponsors]]
+district = "14"
+member_id = "miller_nick"
+palegis_bio_id = "2009"
+palegis_name = "Nick Miller"
+party = "D"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+district = "10"
+member_id = "santarsiero"
+palegis_bio_id = "1179"
+palegis_name = "Steven Santarsiero"
+party = "D"
+role = "prime"
+seq = 1
+
+[[sponsors]]
+district = "34"
+member_id = "santarsiero"
+palegis_bio_id = "1179"
+palegis_name = "Greg Rothman"
+party = "R"
+role = "prime"
+seq = 2

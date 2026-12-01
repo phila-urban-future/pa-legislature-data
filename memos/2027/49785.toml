@@ -1,0 +1,42 @@
+chamber = "house"
+circulated_date = "2026-12-01"
+circulated_to = "All House Members"
+circulated_utc = "2026-12-01T17:58:00Z"
+memo_id = "49785"
+prime_sponsor = "webster"
+session_year = "2027"
+text = """
+To commemorate the 80th anniversary of this historic milestone, we plan to introduce a resolution designating September 18, 2027, as “U.S. Air Force Birthday” in Pennsylvania.
+
+The U.S. Air Force has a proud history of defending our nation. Originally part of the U.S. Army, the Air Force was established as an independent branch of the military on September 18, 1947, following President Harry S. Truman's signing of the National Security Act on July 26, 1947.
+
+Please join us in co-sponsoring this resolution to honor the dedication and sacrifices of Air Force personnel, past and present, and recognize their contributions to our nation's security."""
+title = 'Designating September 18, 2027, as "U.S. Air Force Birthday" in Pennsylvania'
+url = "https://www.palegis.us/house/co-sponsorship/memo?memoID=49785"
+
+[[sponsors]]
+district = "150"
+member_id = "webster"
+palegis_bio_id = "1848"
+palegis_name = "Joe Webster"
+party = "D"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+district = "92"
+member_id = "anderson"
+palegis_bio_id = "2029"
+palegis_name = "Marc Anderson"
+party = "R"
+role = "prime"
+seq = 1
+
+[[sponsors]]
+district = "12"
+member_id = "anderson"
+palegis_bio_id = "2029"
+palegis_name = "Scott Timko"
+party = "R"
+role = "prime"
+seq = 2

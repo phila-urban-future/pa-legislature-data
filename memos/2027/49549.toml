@@ -1,0 +1,24 @@
+chamber = "senate"
+circulated_date = "2026-12-01"
+circulated_to = "All Senate Members"
+circulated_utc = "2026-12-01T14:42:00Z"
+memo_id = "49549"
+prime_sponsor = "boscola"
+session_year = "2027"
+text = """
+In the near future, I plan to reintroduce legislation making changes to the process in which liquor licensees can pay for and obtain alcohol from state stores for the purpose of retail sale. This bill would permit liquor licensees with the ability to purchase wines and spirits from state liquor stores on a credit basis – with no payment being required at the time of purchase.
+
+Current law does not allow the Liquor Control Board (LCB) to provide for payment flexibility to licensees in this manner. Under this concept, a liquor licensee would be able to purchase liquor from a state store on a line of credit, with a maximum of no more than 30 days accrual without any payment towards the balance.
+
+This is an easy way to help businesses, and I invite you to support me and them by co-sponsoring this legislation."""
+title = "Legislation to Permit the Purchase of Wine and Liquor on Credit for Licensees"
+url = "https://www.palegis.us/senate/co-sponsorship/memo?memoID=49549"
+
+[[sponsors]]
+district = "18"
+member_id = "boscola"
+palegis_bio_id = "179"
+palegis_name = "Lisa Boscola"
+party = "D"
+role = "prime"
+seq = 0

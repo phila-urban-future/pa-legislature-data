@@ -1,0 +1,38 @@
+chamber = "senate"
+circulated_date = "2026-12-01"
+circulated_to = "All Senate Members"
+circulated_utc = "2026-12-01T14:55:00Z"
+last_updated_utc = "2026-12-01T14:56:00Z"
+memo_id = "49576"
+prime_sponsor = "miller_nick"
+session_year = "2027"
+text = """
+In the near future we will introduce legislation that creates a path to more reliable and affordable electricity for Pennsylvanians by setting attainable targets on the procurement of long duration grid-stabilizing battery storage technology. At least 13 other states have established similar programs or legislative thresholds including Massachusetts, New York, New Jersey, Maryland, Virginia, and Texas.
+
+Our bill will set a goal for electric utility companies to procure three gigawatts of battery storage within a set timeframe, helping to manage electricity demand spikes while improving grid reliability.
+
+During heat waves or other weather emergencies, production onto the grid cannot meet demand resulting in the use of higher cost generation sources, higher prices for consumers, and more stress on grid infrastructure. Recent advancements in battery technology can help to better close the gap between supply and demand. Batteries can be charged during low demand periods, stored with cheaper energy sources and then discharged during peak periods.
+
+Therefore, we believe that grid-stabilizing battery storage needs to be a part of the commonwealth’s plan to address rising costs and price volatility. For this reason, we will soon reintroduce companion legislation to House Bill 2380 of 2025-26 to diversify and modernize our infrastructure for consumers.
+
+We hope you will consider joining us in co-sponsoring this legislation."""
+title = "Grid-Scale Battery Storage Technology to Lower Consumer Costs"
+url = "https://www.palegis.us/senate/co-sponsorship/memo?memoID=49576"
+
+[[sponsors]]
+district = "14"
+member_id = "miller_nick"
+palegis_bio_id = "2009"
+palegis_name = "Nick Miller"
+party = "D"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+district = "45"
+member_id = "pisciottano"
+palegis_bio_id = "1900"
+palegis_name = "Nick Pisciottano"
+party = "D"
+role = "prime"
+seq = 1

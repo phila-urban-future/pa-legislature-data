@@ -1,0 +1,25 @@
+chamber = "house"
+circulated_date = "2026-12-01"
+circulated_to = "All House Members"
+circulated_utc = "2026-12-01T18:08:00Z"
+last_updated_utc = "2026-12-01T18:09:00Z"
+memo_id = "49798"
+prime_sponsor = "burgos"
+session_year = "2027"
+text = """
+In recent years, tens of thousands of Pennsylvanians have purchased services and provided saliva samples to genetic data companies, such as Ancestry and 23andMe, to gain insight into their family history or health. However, there have been several instances where certain genetic testing companies have profited off consumer’s genetic data without their consent, most commonly by marketing and selling genetic data to third parties. In response to this issue and other privacy concerns, twelve states have passed legislation to codify privacy protections for consumer genetic data, and I believe we must also take similar steps to address these concerns and provide greater privacy protections for our consumers using these services.
+
+For these reasons, I will soon be introducing legislation that will create greater transparency between genetic testing companies and consumers, require express consent prior to using consumer data, and ultimately allow customers to have direct control of their genetic data through deletion requests and other privacy measures.
+
+We must recognize the need to safeguard this sensitive information and enable consumers to take control of how their genetic data can be used. Please join me in supporting these efforts to address these harmful business practices and improve privacy protections for Pennsylvania consumers."""
+title = "Privacy Protections for Genetic Data Testing (Former HB 1530)"
+url = "https://www.palegis.us/house/co-sponsorship/memo?memoID=49798"
+
+[[sponsors]]
+district = "197"
+member_id = "burgos"
+palegis_bio_id = "1863"
+palegis_name = "Danilo Burgos"
+party = "D"
+role = "prime"
+seq = 0

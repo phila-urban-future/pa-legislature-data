@@ -1,0 +1,29 @@
+chamber = "senate"
+circulated_date = "2026-12-01"
+circulated_to = "All Senate Members"
+circulated_utc = "2026-12-01T15:26:00Z"
+last_updated_utc = "2026-12-01T15:27:00Z"
+memo_id = "49628"
+prime_sponsor = "williams_lindsey"
+session_year = "2027"
+text = """
+In the near future, I plan to re-introduce legislation that will outlaw surveillance pricing in Pennsylvania.
+
+An investigative report found that Instacart is conducting artificial intelligence-enabled price experiments on its customers. These "algorithmic pricing” experiments involve giving different prices to different customers for the same goods at the same store at the same time. The prices differed by as much as 23% per item. And Instacart is not alone – there have been reported instances of these methods being used by Kroger, Target, Delta, and online travel booking companies. All while a May 2026 survey found that a majority of Americans support a ban on surveillance pricing and electronic shelf labels.
+
+Grocery store prices are already higher than ever, and now greedy corporations are using AI to manipulate customers into paying more than their neighbor. They are training AI with our personal data and rigging prices to charge us as much as possible. My legislation will ban companies from using our personal data to charge different prices to different customers for the same product at the same time and will regulate the use of consumer data in pricing strategies.
+
+This legislation will be modeled after last year’s SB1401. Co-sponsors of that legislation were Senators Collett, Saval, Kane, Tartaglione, Haywood, Comitta, Costa, Pisciottano, Cappelletti, Kearney, Schwank, and Muth.
+
+Please join me in co-sponsoring this important and timely piece of legislation."""
+title = "Prohibiting Surveillance Pricing"
+url = "https://www.palegis.us/senate/co-sponsorship/memo?memoID=49628"
+
+[[sponsors]]
+district = "38"
+member_id = "williams_lindsey"
+palegis_bio_id = "1803"
+palegis_name = "Lindsey Williams"
+party = "D"
+role = "prime"
+seq = 0

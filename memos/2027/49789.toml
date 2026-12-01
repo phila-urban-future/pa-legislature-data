@@ -1,0 +1,45 @@
+chamber = "senate"
+circulated_date = "2026-12-01"
+circulated_to = "All Senate Members"
+circulated_utc = "2026-12-01T17:58:00Z"
+last_updated_utc = "2026-12-01T17:59:00Z"
+memo_id = "49789"
+prime_sponsor = "muth"
+session_year = "2027"
+text = """
+In the near future, I will introduce legislation to repeal the shortsighted
+
+Computer Data Center Sales and Use Tax Exemption Program
+
+that will cost Pennsylvania taxpayers billions of dollars as the data center buildout sprawls across the Commonwealth.
+
+The Computer Data Center Sales and Use Tax Exemption Program was established by
+
+Act 25 of 2021
+
+. This law effectively exempted the purchase of all computer data center equipment from Pennsylvania sales and use tax – costing taxpayers hundreds of millions of dollars since January 2022.​ According to
+
+Spotlight PA
+
+, Pennsylvania could lose out on about $2 billion in revenue by 2031. Annual revenue losses are projected to grow from $188 million in the 2026-27 fiscal year to as much as $517 million in the 2030-31 fiscal year.
+
+Current law also does not require the buyer or the seller to report the cost of exempt transactions - meaning there is no transparency and no way to know the exact amount of taxes that would have otherwise been owed to the Commonwealth.
+
+For comparison
+
+Loudoun County
+
+, a single county in Virginia, estimates that tax revenue from computer equipment purchased by data centers will generate $879 million in revenue for the county in the 2027 fiscal year alone. We need to stop multi-billion dollar corporations from getting a free pass and ensure those companies pay their taxes that fund our emergency services, our roads and bridges, our public transportation systems and everything else that they will benefit from as a Pennsylvania business.
+
+Join me in making these large, multi-national corporations pay their fair share by ending a short-sighted tax break for data center developers infiltrating our communities."""
+title = "Repealing the Computer Data Center Sales and Use Tax Exemption Program"
+url = "https://www.palegis.us/senate/co-sponsorship/memo?memoID=49789"
+
+[[sponsors]]
+district = "44"
+member_id = "muth"
+palegis_bio_id = "1802"
+palegis_name = "Katie Muth"
+party = "D"
+role = "prime"
+seq = 0

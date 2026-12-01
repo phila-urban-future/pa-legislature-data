@@ -1,0 +1,58 @@
+chamber = "senate"
+circulated_date = "2026-12-01"
+circulated_to = "All Senate Members"
+circulated_utc = "2026-12-01T15:12:00Z"
+last_updated_utc = "2026-12-01T15:13:00Z"
+memo_id = "49611"
+prime_sponsor = "saval"
+session_year = "2027"
+text = """
+In the near future, we will be reintroducing SB 549, companion to HB 1095, from the previous session. Over the past decade, the consequences of eviction have been well documented. Evictions cause housing instability, economic hardship, and further the cycle of poverty. For example, Yale researchers found that people facing eviction were three times more likely to use emergency shelter, and annual incomes of evicted people dropped by $1,300 in the first year after an eviction and $2,400 during the second year.
+
+What many people don’t know is that cases of eviction are always recorded, regardless of the result in court. Therefore, even when renters are not ultimately evicted from their home, the records of their previous court cases have similar long-term effects as actual evictions. As detailed in a report by Community Legal Services, eviction records negatively affect a person’s credit score and lessen future housing opportunities. Limited in this way, people many times are forced to live in unsafe housing or experience homelessness.
+
+Evictions and eviction records are not evenly distributed. Princeton University’s Eviction Lab tracks nationwide eviction data and has found that eviction disproportionately affects specific individuals. According to Eviction Lab data, 59% of people facing eviction are women, the majority of whom are Black and Latino. A recent study by the American Civil Liberties Union found that in at least 17 states, Black female renters had evictions filed against them at double or more than double the rate of white renters.
+
+Pennsylvanians deserve eviction laws that recognize this inequality, as well as state policies that protect them against the harmful effects of eviction records. Our legislation provides fairness for Pennsylvania’s renters by establishing procedures for limited access to eviction records. This bill will require courts to seal eviction case files unless a renter loses the case in court. In instances in which a tenant has lost their case, records will be sealed after seven years, similar to bankruptcy. The bill would require no additional costs or requirements for landlords or renters, as the courts would be responsible for sealing and unsealing eviction records.
+
+In addition to this session’s prime sponsors, this bill was also cosponsored last session by Senators Kearney, Fontana, Comitta, Street, Hughes, Haywood, Muth, L. Williams, Kane, Cappelletti, and Collett.
+
+It is time to provide adequate protections for renters in our state. We can help ensure that housing in Pennsylvania is not about looking backward over our shoulders but building forward for our families. Please join us in protecting Pennsylvania’s renters by supporting this legislation to limit access to eviction records."""
+title = "Fair Records for Renters"
+url = "https://www.palegis.us/senate/co-sponsorship/memo?memoID=49611"
+
+[[sponsors]]
+district = "1"
+member_id = "saval"
+palegis_bio_id = "1921"
+palegis_name = "Nikil Saval"
+party = "D"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+district = "46"
+member_id = "bartolotta"
+palegis_bio_id = "1698"
+palegis_name = "Camera Bartolotta"
+party = "R"
+role = "prime"
+seq = 1
+
+[[sponsors]]
+district = "43"
+member_id = "bartolotta"
+palegis_bio_id = "1698"
+palegis_name = "Jay Costa"
+party = "D"
+role = "prime"
+seq = 2
+
+[[sponsors]]
+district = "11"
+member_id = "costa"
+palegis_bio_id = "254"
+palegis_name = "Judith Schwank"
+party = "D"
+role = "prime"
+seq = 3

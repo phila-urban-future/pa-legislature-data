@@ -1,0 +1,40 @@
+chamber = "senate"
+circulated_date = "2026-12-01"
+circulated_to = "All Senate Members"
+circulated_utc = "2026-12-01T17:04:00Z"
+last_updated_utc = "2026-12-01T17:16:00Z"
+memo_id = "49748"
+prime_sponsor = "saval"
+session_year = "2027"
+text = """
+In the near future, we will introduce legislation to clear the path for increased housing production, establish uniform rules for zoning, and satisfy the missing middle needs for starter homes that affect a huge number of Pennsylvania’s working families. This legislation is part of a package of bills to alleviate municipal zoning regulations that impede housing affordability so that quality housing options are available to all Pennsylvanians.
+
+Rising housing costs continue to drive inflation in the economy, and in Pennsylvania there is not enough housing supply to meet the demand for housing. According to the Governor’s Housing Action Plan, Pennsylvania has a housing shortage of approximately 450,000 homes by 2035, and yet the state ranked 44th out of 50 states for the rate of housing built between 2019 and 2023. Meanwhile, from 2014-2023 the number of homes available on the market plummeted, while the median home price leaped from $165,000 to $240,500 and rents climbed by 40%. This housing shortage crisis is a ball and chain holding back the Commonwealth from attracting new companies, residents, and economic growth.
+
+Plainly put, we are not building enough housing, and no individual municipality is equipped to fix our housing shortage on its own. State policies are needed to tackle the housing shortage affecting every region of the commonwealth. This is simply a recognition that state issues require state solutions.
+
+Among the issues plaguing our housing production is the overzealous patchwork of zoning regulations throughout the commonwealth. Builders are discouraged from taking their business to Pennsylvania, despite our overwhelming need, because they are forced to treat with thousands of unique regulatory environments rather than being able to engage with a uniform set of rules. Pennsylvania’s working families have a significant need for starter homes that are critical for sustaining our workforce, bolstering our economy, and allowing entry into the generational wealth building that comes with home ownership. In order for that to happen, we must allow for an environment that not only permits but encourages that kind of real estate development.
+
+This legislation will increase our housing stock and satisfy the growing hunger for middle-class starter homes by permitting duplex, triplex, and fourplex developments by right dependent on local population density. It will establish a standard zoning environment for our builders and truly unlock PA’s potential as a haven for working families. As we move more families into home ownership, this will provide for sustained growth while alleviating the pressures facing the overall housing market for homeowners and renters alike.
+
+Please join us in growing our state and economy by providing for the construction of direly needed housing options."""
+title = "Starter Home Zoning"
+url = "https://www.palegis.us/senate/co-sponsorship/memo?memoID=49748"
+
+[[sponsors]]
+district = "1"
+member_id = "saval"
+palegis_bio_id = "1921"
+palegis_name = "Nikil Saval"
+party = "D"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+district = "26"
+member_id = "kearney"
+palegis_bio_id = "1800"
+palegis_name = "Timothy Kearney"
+party = "D"
+role = "prime"
+seq = 1

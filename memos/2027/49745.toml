@@ -1,0 +1,48 @@
+chamber = "house"
+circulated_date = "2026-12-01"
+circulated_to = "All House Members"
+circulated_utc = "2026-12-01T17:15:00Z"
+memo_id = "49745"
+prime_sponsor = "powell"
+session_year = "2027"
+text = """
+In 2022, the Commonwealth used one-time federal American Rescue Plan dollars to fund a home repair program that counties could tailor to the needs in each county. As a result, over 2,600 homes have been repaired across the Commonwealth, keeping thousands more Pennsylvanians in their homes while preventing decaying, blighted buildings in our communities.
+
+However, because the program is outpacing available funding, over 18,000 Pennsylvania homeowners ended up on waitlists for home repairs, and administrators state the need is much larger, as many stopped keeping lists.
+
+To address this, we will introduce a new state program, the PA Home Preservation Program, which will focus on the most successful aspect of the previous program: the delivery of critical health and safety repairs for homeowners.
+
+If passed, the PA Home Preservation Program will drive out $50 million in state funds proposed in Governor Shapiro’s 2025-26 budget through a competitive process to local entities to fund home repairs for homeowners. This program will not only assist in responding to the housing crisis in our Commonwealth but keep people in their homes.
+
+Whether in the middle of our biggest city or a rural county, Pennsylvania homeowners are struggling to keep up with needed repairs on their aging homes resulting in unhealthy living conditions, crushing utility bills, or eventually losing their home entirely. Statistically, almost 60 percent of the homes in Pennsylvania were built before 1970 and maintenance costs have soared out of reach.
+
+Please join us in co-sponsoring this effort."""
+title = "PA Home Preservation Program"
+url = "https://www.palegis.us/house/co-sponsorship/memo?memoID=49745"
+
+[[sponsors]]
+district = "21"
+member_id = "powell"
+palegis_bio_id = "2016"
+palegis_name = "Lindsay Powell"
+party = "D"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+district = "25"
+member_id = "markosek"
+palegis_bio_id = "1825"
+palegis_name = "Brandon Markosek"
+party = "D"
+role = "prime"
+seq = 1
+
+[[sponsors]]
+district = "123"
+member_id = "markosek"
+palegis_bio_id = "1825"
+palegis_name = "Tim Twardzik"
+party = "R"
+role = "prime"
+seq = 2

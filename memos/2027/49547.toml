@@ -1,0 +1,38 @@
+chamber = "house"
+circulated_date = "2026-12-01"
+circulated_to = "All House Members"
+circulated_utc = "2026-12-01T14:39:00Z"
+last_updated_utc = "2026-12-01T14:41:00Z"
+memo_id = "49547"
+prime_sponsor = "cerrato"
+session_year = "2027"
+text = """
+With demand for electricity increasing and costs for residents and businesses soaring, it is important that Pennsylvania reduce inefficiencies that inhibit new energy development.
+
+To this end, we will soon introduce legislation to require electric utilities to publish and regularly update publicly accessible maps showing distribution-system hosting capacity, including circuit limits, substation constraints, and interconnection queue status. Similar mapping requirements in Ohio, New York, and New Jersey have improved transparency for developers and system planners, speeding the construction and connection of new energy resources to the grid.
+
+Accessible capacity maps reduce inefficiencies by allowing solar, storage, and other distributed energy developers to identify locations with sufficient capacity before initiating project design. Early visibility into system constraints helps developers avoid proposing projects that would require major upgrades, thereby lowering development costs and improving the predictability of interconnection timelines.
+
+Utilities also benefit. By making system constraints visible upfront, the volume of speculative or infeasible interconnection requests decreases, allowing engineering staff to focus on viable proposals.
+
+Please join us by co-sponsoring a simple change that will help businesses build more electricity generation and reduce costs for consumers."""
+title = "Electric Distribution System Capacity Maps"
+url = "https://www.palegis.us/house/co-sponsorship/memo?memoID=49547"
+
+[[sponsors]]
+district = "151"
+member_id = "cerrato"
+palegis_bio_id = "1974"
+palegis_name = "Melissa Cerrato"
+party = "D"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+district = "184"
+member_id = "fiedler"
+palegis_bio_id = "1861"
+palegis_name = "Elizabeth Fiedler"
+party = "D"
+role = "prime"
+seq = 1

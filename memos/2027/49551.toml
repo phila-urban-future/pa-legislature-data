@@ -1,0 +1,26 @@
+chamber = "senate"
+circulated_date = "2026-12-01"
+circulated_to = "All Senate Members"
+circulated_utc = "2026-12-01T14:43:00Z"
+memo_id = "49551"
+prime_sponsor = "boscola"
+session_year = "2027"
+text = """
+Soon, I will reintroduce legislation to modernize Pennsylvania's electoral process by transitioning from the election of poll workers to an appointment-based system. This change aims to address the growing challenges in staffing polling places effectively while ensuring the integrity of our elections.
+
+Pennsylvania is the only state in the nation that elects its poll workers—a practice dating back to 1799. Each of the over 9,000 voting precincts requires the election of three officials: a judge of elections, a majority inspector, and a minority inspector, totaling more than 27,000 positions every four years. Many of these positions lack candidates on the ballot, leading to a reliance on write-in votes to fill otherwise vacant slots. Individuals elected through write-ins are often unaware of their election and unprepared to fulfill the responsibilities of the roll, leading to last-minute appointments and insufficient training. This is a broken model that only adds to the already complicated job our counties have in carrying out elections.
+
+My legislation would eliminate the requirement to elect judges of elections and inspectors. Instead, county boards of elections would appoint qualified individuals to serve as poll workers. This will allow counties to proactively recruit and train these individuals, reducing the number of unfilled positions and last-minute appointments.
+
+I invite you to join me in co-sponsoring this important legislation to modernize our election infrastructure and bring Pennsylvania’s elections system in line with the 49 other states that utilize an appointment model."""
+title = "Modernizing the Poll Worker Selection Process"
+url = "https://www.palegis.us/senate/co-sponsorship/memo?memoID=49551"
+
+[[sponsors]]
+district = "18"
+member_id = "boscola"
+palegis_bio_id = "179"
+palegis_name = "Lisa Boscola"
+party = "D"
+role = "prime"
+seq = 0

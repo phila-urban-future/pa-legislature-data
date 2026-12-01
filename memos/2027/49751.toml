@@ -1,0 +1,42 @@
+chamber = "house"
+circulated_date = "2026-12-01"
+circulated_to = "All House Members"
+circulated_utc = "2026-12-01T17:16:00Z"
+last_updated_utc = "2026-12-01T17:17:00Z"
+memo_id = "49751"
+prime_sponsor = "frankel"
+session_year = "2027"
+text = """
+One hospital visit shouldn’t wreck a family’s finances for years, and it certainly shouldn’t harm the next generation’s ability to buy a car or a home. Today, an estimated one million Pennsylvanians have medical debt. Even with insurance, an unexpected hospital bill can set off a chain that leads to damaged credit and, in some cases, home foreclosure.
+
+Shortly, we plan to introduce legislation to protect Pennsylvanians from the lasting financial consequences of medical debt. Specifically, the Medical Debt Consumer Protection Act would:
+
+Prohibit debt collectors from charging interest and fees on medical debt;
+
+Prohibit debt collectors from reporting medical debt to credit bureaus; and
+
+Prohibit foreclosures due to medical debt.
+
+This is a common-sense, patient-first reform. A medical emergency can happen to anyone, regardless of their financial circumstances or ability to plan ahead. Medical debt is not a measure of someone's financial responsibility, and no one should be penalized financially for circumstances beyond their control or for seeking necessary medical care.
+
+Please join us in cosponsoring this legislation to protect Pennsylvanians from the long-term financial burden of medical debt."""
+title = "Medical Debt Consumer Protection Act"
+url = "https://www.palegis.us/house/co-sponsorship/memo?memoID=49751"
+
+[[sponsors]]
+district = "23"
+member_id = "frankel"
+palegis_bio_id = "84"
+palegis_name = "Dan Frankel"
+party = "D"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+district = "30"
+member_id = "venkat"
+palegis_bio_id = "1944"
+palegis_name = "Arvind Venkat"
+party = "D"
+role = "prime"
+seq = 1

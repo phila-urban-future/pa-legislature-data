@@ -1,0 +1,33 @@
+chamber = "house"
+circulated_date = "2026-12-01"
+circulated_to = "All House Members"
+circulated_utc = "2026-12-01T05:07:00Z"
+memo_id = "49426"
+prime_sponsor = "conklin"
+session_year = "2027"
+text = """
+In the past 10 years, Pennsylvania has closed SCI Pittsburgh, SCI Graterford, and SCI Retreat. In addition, two more are scheduled for closure in 2025: SCI Rockview and Quehanna Boot Camp. These correctional facilities often encompass many acres of land that can be sold after the facility closes. However, the current procedure for selling the land does not ensure adequate transparency and fairness in the bidding process.
+
+Our legislation will address this issue by establishing a process with the Office of Attorney General providing oversight. Notice of the sale would be published in the Pennsylvania Bulleting and bid information would be available to the public. The Office of the Attorney General would review the bids and approve the sale.
+
+Join us in providing transparency in selling this state-owned land."""
+title = "Establishing Procedure for Sale of Prison Land"
+url = "https://www.palegis.us/house/co-sponsorship/memo?memoID=49426"
+
+[[sponsors]]
+district = "77"
+member_id = "conklin"
+palegis_bio_id = "1096"
+palegis_name = "Scott Conklin"
+party = "D"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+district = "73"
+member_id = "kephart"
+palegis_bio_id = "1952"
+palegis_name = "Dallas Kephart"
+party = "R"
+role = "prime"
+seq = 1

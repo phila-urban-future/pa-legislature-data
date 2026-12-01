@@ -1,0 +1,38 @@
+chamber = "house"
+circulated_date = "2026-12-01"
+circulated_to = "All House Members"
+circulated_utc = "2026-12-01T14:39:00Z"
+last_updated_utc = "2026-12-01T14:40:00Z"
+memo_id = "49545"
+prime_sponsor = "pielli"
+session_year = "2027"
+text = """
+Traditionally, the benefits of solar energy have remained largely exclusive to households with access to rooftop solar systems or ground-based arrays. Plug-in solar is changing that. These systems can be installed on balconies, patios, and terraces, making it possible for apartment residents and others without suitable rooftops to generate their own energy and lower electricity bills.
+
+We plan to introduce legislation that removes costly and burdensome obstacles to plug-in solar adoption. The bill eliminates the requirement to obtain an interconnection agreement and prohibits electric distribution companies from imposing fees on plug-in solar systems that have obtained nationally recognized safety certifications. By reducing red tape and unnecessary costs, this legislation will make it easier for Pennsylvanians to access a technology that can help reduce energy expenses. These systems would remain ineligible for Pennsylvania's net metering program.
+
+Across the country, momentum for plug-in solar is growing. Nine states have already adopted policies allowing residents to safely connect certified plug-in solar systems, reflecting strong interest from households seeking greater control over rising energy costs. Pennsylvania should not be left behind as other states embrace this innovative energy solution.
+
+As national safety organizations continue developing standards and guidance, this legislation takes a proactive approach to expanding access to plug-in solar. By removing unnecessary barriers, we can help more residents benefit from a practical, emissions-free energy resource that lowers energy bills.
+
+Too often, legislation fails to keep pace with technological advancement. Please join us in co-sponsoring this commonsense legislation to expand energy choice, remove barriers to innovation, and help Pennsylvanians take greater control of their energy costs."""
+title = "Reducing Barriers to Plug-in Solar"
+url = "https://www.palegis.us/house/co-sponsorship/memo?memoID=49545"
+
+[[sponsors]]
+district = "156"
+member_id = "pielli"
+palegis_bio_id = "1975"
+palegis_name = "Chris Pielli"
+party = "D"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+district = "184"
+member_id = "fiedler"
+palegis_bio_id = "1861"
+palegis_name = "Elizabeth Fiedler"
+party = "D"
+role = "prime"
+seq = 1

@@ -1,0 +1,24 @@
+chamber = "house"
+circulated_date = "2026-12-01"
+circulated_to = "All House Members"
+circulated_utc = "2026-12-01T16:17:00Z"
+memo_id = "49689"
+prime_sponsor = "cerrato"
+session_year = "2027"
+text = """
+Rental car companies currently have 30 days to appeal E-ZPass toll violations that occur with their rental cars. Typically, the owner of the vehicle is the one who is liable for a toll violation. However, if the owner or employee of a rental car company is not driving, as is often the case with rental cars, the company can appeal this violation so that the driver of the vehicle is held responsible instead. Because this must be done within 30 days, this can cause issues when the original invoice is delayed or not delivered.
+
+I plan to reintroduce legislation to increase the timeframe for appeals from 30 days to 60 days. This will give rental car companies more time to appeal violations, ensuring that the driver of the vehicle is held responsible for the toll. It will also allow for greater flexibility if the original invoice is lost or delayed.
+
+Please join me in supporting this change to give rental car companies added time to ensure that E-ZPass tolls are addressed and paid in a more reasonable timeframe for rental car companies."""
+title = "Increasing the Time to Appeal an EZPass Toll Violation for Rental"
+url = "https://www.palegis.us/house/co-sponsorship/memo?memoID=49689"
+
+[[sponsors]]
+district = "151"
+member_id = "cerrato"
+palegis_bio_id = "1974"
+palegis_name = "Melissa Cerrato"
+party = "D"
+role = "prime"
+seq = 0

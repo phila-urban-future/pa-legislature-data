@@ -35,7 +35,9 @@ import tomllib
 
 import gitsheets
 
-SHEETS = ["members", "bills", "districts", "committees"]
+SHEETS = ["members", "bills", "districts", "committees", "memos", "leadership"]
+# Sheets partitioned by session_year; --partitions scopes these and leaves the rest whole.
+SESSIONED = {"bills", "memos", "leadership"}
 # A member_id is permanent, so a load never deletes a member record, whatever --max-deletes says.
 NEVER_DELETE = {"members"}
 MAX_ISSUES = 20
@@ -69,9 +71,9 @@ def read(src: str, sheet: str) -> list[dict]:
 
 
 def scope(sheet: str, records: list[dict], have: dict, partitions: set[str]):
-    """Restrict one sheet to the given bill partitions (session years). Records of other sessions are neither
+    """Restrict a sessioned sheet to the given partitions (session years). Records of other sessions are neither
     loaded nor candidates for deletion, so sessions can be loaded one at a time. Other sheets pass through."""
-    if not partitions or sheet != "bills":
+    if not partitions or sheet not in SESSIONED:
         return records, have
     return ([r for r in records if r["session_year"] in partitions],
             {path: h for path, h in have.items() if path.split("/")[0] in partitions})

@@ -1,0 +1,32 @@
+chamber = "house"
+circulated_date = "2026-12-01"
+circulated_to = "All House Members"
+circulated_utc = "2026-12-01T16:43:00Z"
+last_updated_utc = "2026-12-01T16:44:00Z"
+memo_id = "49711"
+prime_sponsor = "rivera"
+session_year = "2027"
+text = """
+Local fire and emergency medical services (EMS) providers continue to struggle with a lack of sustainable funding, often resulting in staffing shortages and longer response times. To help rectify this situation, the General Assembly raised how much certain townships may levy in dedicated fire and emergency medical services taxes via Act 54 of 2024. However, this only applied to municipal corporations located within counties which are contiguous to a city of the first class (Philadelphia).
+
+Because the financial challenges facing our fire and emergency medical services are widespread across the Commonwealth, we are introducing legislation that will increase the statutory maximum amount for special purpose fire and emergency medical services taxes for all first class townships, thereby aligning them with the changes authorized by Act 54 of 2024. Please join us in supporting these critical measures which will enable our communities to better support their fire and emergency services."""
+title = "Allowing all First Class Townships to Increase Funding for Fire and Emergency Medical Services"
+url = "https://www.palegis.us/house/co-sponsorship/memo?memoID=49711"
+
+[[sponsors]]
+district = "96"
+member_id = "rivera"
+palegis_bio_id = "2030"
+palegis_name = "Nikki Rivera"
+party = "D"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+district = "156"
+member_id = "pielli"
+palegis_bio_id = "1975"
+palegis_name = "Chris Pielli"
+party = "D"
+role = "prime"
+seq = 1

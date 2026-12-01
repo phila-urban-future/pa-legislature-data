@@ -1,0 +1,38 @@
+chamber = "house"
+circulated_date = "2026-12-01"
+circulated_to = "All House Members"
+circulated_utc = "2026-12-01T14:48:00Z"
+last_updated_utc = "2026-12-01T14:49:00Z"
+memo_id = "49558"
+prime_sponsor = "shusterman"
+session_year = "2027"
+text = """
+As costs of living continue to rise, our Commonwealth must ensure we are giving working parents some relief when it comes to the cost of childcare.
+
+In 2025, $139 million in tax relief was received by almost 222,000 Pennsylvanians via our state Child and Dependent Care Enhancement Tax Credit. This is a refundable credit, meaning qualified taxpayers will receive a refund of the credit in the event the credit exceeds their tax liability. The state credit is designed to mirror the federal Child and Dependent Care Tax Credit.
+
+Our legislation will re-align the state Child and Dependent Care Enhancement Tax Credit to the federal program. For several years, the state credit has been a 100% match to the amount working parents receive from the federal credit. Beginning with the 2026 tax year, due to changes made to the federal tax credit, the amount of credit received by eligible working parents via their federal taxes will increase. Without action by our state legislature, the state credit will not increase. It is imperative that we re-align Pennsylvania’s companion tax credit to the increased federal tax credit.
+
+Additionally, our legislation will amend the state tax code so that, for this program, our tax code will continue to mirror the federal changes in successive years, without having to pass legislation to make a “fix” each time there is a federal change. We believe this is a rational and more sustainable way to ensure the General Assembly continues to support working parents.
+
+We hope you will join us in supporting this important legislation."""
+title = "Re-Aligning the Child and Dependent Care Enhancement Tax Credit with Federal Changes"
+url = "https://www.palegis.us/house/co-sponsorship/memo?memoID=49558"
+
+[[sponsors]]
+district = "157"
+member_id = "shusterman"
+palegis_bio_id = "1851"
+palegis_name = "Melissa Shusterman"
+party = "D"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+district = "141"
+member_id = "davis"
+palegis_bio_id = "1204"
+palegis_name = "Tina Davis"
+party = "D"
+role = "prime"
+seq = 1

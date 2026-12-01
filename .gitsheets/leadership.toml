@@ -1,0 +1,91 @@
+# One record per caucus leadership post in a session: floor leaders, whips,
+# appropriations, caucus and policy chairs, the Speaker and President Pro
+# Tempore, and delegation officers. A post exists whether or not it has a
+# holder yet, so an undecided race is a record with status "Contested" or
+# "Not announced" and no member_id.
+#
+# palegis's officer pages (/house/members/house-officers,
+# /senate/members/senate-officers) ignore the sessYr parameter: on
+# 2026-12-01 the 2027-28 pages were identical to the 2025-26 ones, still
+# showing a Republican Senate majority and Rep. Delozier, who is not seated
+# in 2027. So a new session's posts come from caucus announcements as
+# reported in the press, not from those pages. Every record names its original source and date, and the
+# dataset it was compiled from. Records move to palegis as the source once
+# its pages show the new session.
+#
+# Partitioned by session_year, then chamber.
+[gitsheet]
+root = 'leadership'
+path = '${{ session_year }}/${{ chamber }}/${{ post_id }}'
+
+[gitsheet.schema]
+type = 'object'
+required = ['session_year', 'chamber', 'post_id', 'caucus', 'role', 'status', 'source', 'source_date', 'as_of']
+additionalProperties = false
+
+[gitsheet.schema.properties.session_year]
+description = 'Year the session began.'
+type = 'string'
+pattern = '^(19|20)[0-9]{2}$'
+
+[gitsheet.schema.properties.chamber]
+enum = ['house', 'senate']
+
+[gitsheet.schema.properties.post_id]
+description = 'Chamber, caucus and role, e.g. "senate-dem-majority-leader", "house-dem-phila-delegation-chair".'
+type = 'string'
+pattern = '^(house|senate)-[a-z0-9-]+$'
+
+[gitsheet.schema.properties.caucus]
+description = "As the source names it, with the party's majority or minority status for the session."
+type = 'string'
+minLength = 1
+
+[gitsheet.schema.properties.role]
+type = 'string'
+minLength = 1
+
+[gitsheet.schema.properties.member_id]
+description = 'The holder, when there is one and members/ has them.'
+type = 'string'
+pattern = '^[a-z][a-z0-9_]*$'
+
+[gitsheet.schema.properties.palegis_bio_id]
+description = "The holder's palegis bio ID, from the session's palegis roster."
+type = 'string'
+pattern = '^[0-9]+$'
+
+[gitsheet.schema.properties.holder_name]
+description = 'The holder as the source names them.'
+type = 'string'
+minLength = 1
+
+[gitsheet.schema.properties.district]
+type = 'string'
+pattern = '^[0-9]{1,3}$'
+
+[gitsheet.schema.properties.status]
+description = 'Announced: the caucus decided. Expected: reported but awaiting a vote or a second source. Contested: more than one candidate, undecided. Not announced: no holder reported. Elected: confirmed by a floor or caucus vote on the record.'
+enum = ['Announced', 'Expected', 'Contested', 'Not announced', 'Elected']
+
+[gitsheet.schema.properties.source]
+description = 'The original source: an outlet, a reporter, or palegis.'
+type = 'string'
+minLength = 1
+
+[gitsheet.schema.properties.source_date]
+type = 'string'
+pattern = '^[0-9]{4}-[0-9]{2}-[0-9]{2}$'
+
+[gitsheet.schema.properties.compiled_from]
+description = 'The dataset the record was taken from, when not read straight from the source.'
+type = 'string'
+format = 'uri'
+
+[gitsheet.schema.properties.as_of]
+description = 'Date the compilation was current.'
+type = 'string'
+pattern = '^[0-9]{4}-[0-9]{2}-[0-9]{2}$'
+
+[gitsheet.schema.properties.note]
+type = 'string'

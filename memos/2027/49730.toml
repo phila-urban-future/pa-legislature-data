@@ -1,0 +1,80 @@
+chamber = "house"
+circulated_date = "2026-12-01"
+circulated_to = "All House Members"
+circulated_utc = "2026-12-01T17:03:00Z"
+last_updated_utc = "2026-12-01T17:04:00Z"
+memo_id = "49730"
+prime_sponsor = "khan"
+session_year = "2027"
+text = """
+Corporations have been increasingly hiring employees with the promise of on-the-job training. Job applicants eagerly seize a chance to receive both employment and education. However, only after signing the employment contract, some employees have found that they have entered into restrictive training repayment agreement provisions (TRAPs). The TRAP mandates that employees stay with their current employer for a specific period (sometimes multi-year contracts) in exchange for what is often little more than in-house training. TRAPs are increasingly being mandated by employers for low-pay, high-turnover positions. If employees try to break their TRAP, employers often seek out thousands of dollars from the worker. The Consumer Protection Bureau is now investigating this abusive practice, and several states are looking to significantly reign in TRAPs, which are sometimes described as “modern-day indentured servitude.”
+
+Our legislation would ban the use of TRAPs in the contracts of all employees in Pennsylvania and penalize employers who continue using TRAPs as a hurtful job retention tactic.
+
+More than ever, TRAPs are appearing in the contracts of lower-wage individuals in healthcare, retail, and trucking industries. Nearly 10% of all U.S. workers are laboring under TRAPs. It is time to ensure that all Pennsylvania workers are provided a fair employment deal and have the potential to broaden their careers. We must develop a policy that benefits our workers and not big business.
+
+Please join us in guaranteeing Pennsylvania workers a fair shot at seeking the best employment opportunities and growing their careers."""
+title = "Protect Workers from Training Repayment Agreement Provisions (TRAPs)"
+url = "https://www.palegis.us/house/co-sponsorship/memo?memoID=49730"
+
+[[sponsors]]
+district = "194"
+member_id = "khan"
+palegis_bio_id = "1983"
+palegis_name = "Tarik Khan"
+party = "D"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+district = "190"
+member_id = "green"
+palegis_bio_id = "1874"
+palegis_name = "G. Roni Green"
+party = "D"
+role = "prime"
+seq = 1
+
+[[sponsors]]
+district = "118"
+member_id = "green"
+palegis_bio_id = "1874"
+palegis_name = "Jim Haddock"
+party = "D"
+role = "prime"
+seq = 2
+
+[[sponsors]]
+district = "144"
+member_id = "haddock"
+palegis_bio_id = "1966"
+palegis_name = "Brian Munroe"
+party = "D"
+role = "prime"
+seq = 3
+
+[[sponsors]]
+district = "21"
+member_id = "munroe"
+palegis_bio_id = "1972"
+palegis_name = "Lindsay Powell"
+party = "D"
+role = "prime"
+seq = 4
+
+[[sponsors]]
+district = "22"
+member_id = "powell"
+palegis_bio_id = "2016"
+palegis_name = "Ce-Ce Gerlach"
+party = "D"
+role = "prime"
+seq = 5
+
+[[sponsors]]
+district = "41"
+palegis_bio_id = "2075"
+palegis_name = "Brad Chambers"
+party = "D"
+role = "prime"
+seq = 6

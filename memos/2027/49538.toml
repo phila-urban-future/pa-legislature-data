@@ -1,0 +1,38 @@
+chamber = "senate"
+circulated_date = "2026-12-01"
+circulated_to = "All Senate Members"
+circulated_utc = "2026-12-01T14:33:00Z"
+last_updated_utc = "2026-12-01T14:34:00Z"
+memo_id = "49538"
+prime_sponsor = "boscola"
+session_year = "2027"
+text = """
+We are re-introducing legislation to establish the Supplemental Public Transportation Operating Assistance Allocation for Growing Counties Grant Program, aimed at helping transit systems in growing counties expand their services to meet increasing demands now and in the future.
+
+This program creates a mechanism to provide supplemental operating assistance, beyond base funding, to public transit systems in counties experiencing growth in population or employment. By addressing regional needs through enhanced funding, this initiative ensures that transit systems can scale up services to match growth.
+
+Administered by PennDOT, the program would benefit communities across the Commonwealth, with an estimated 60 of Pennsylvania’s 67 counties qualifying for some level of supplemental funding. This broad impact underscores the program’s importance to ensuring equitable access to public transportation.
+
+Public transit is essential for Pennsylvania’s economic growth and quality of life. It connects workers to jobs, students to schools, seniors to medical care, and residents to vital services such as shopping and social opportunities. Even for those who do not regularly use public transit, its role in reducing traffic congestion, improving air quality, and fostering economic development benefits all residents.
+
+I invite you to join us in co-sponsoring this vital legislation (previously SB 390 of 2025) to support growing counties and ensure that Pennsylvania’s public transit systems can meet the needs of today and tomorrow."""
+title = "Public Transit Funding for Growing Counties"
+url = "https://www.palegis.us/senate/co-sponsorship/memo?memoID=49538"
+
+[[sponsors]]
+district = "18"
+member_id = "boscola"
+palegis_bio_id = "179"
+palegis_name = "Lisa Boscola"
+party = "D"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+district = "14"
+member_id = "miller_nick"
+palegis_bio_id = "2009"
+palegis_name = "Nick Miller"
+party = "D"
+role = "prime"
+seq = 1

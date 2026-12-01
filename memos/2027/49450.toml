@@ -1,0 +1,37 @@
+chamber = "house"
+circulated_date = "2026-12-01"
+circulated_to = "All House Members"
+circulated_utc = "2026-12-01T12:28:00Z"
+last_updated_utc = "2026-12-01T12:29:00Z"
+memo_id = "49450"
+prime_sponsor = "warren"
+session_year = "2027"
+text = """
+Each year,
+
+approximately 1,600 Pennsylvanians
+
+die from gun violence and approximately 3,000 Pennsylvanians endure injuries stemming from gun violence. Long guns account for
+
+4% of gun violence
+
+, such as the mass shooting in Uvalde, Texas in 2022.
+
+While Pennsylvania State Police processed more than
+
+1.2 million background checks
+
+, the law does not require background checks for long guns. As such, we must take action to remove these loopholes. My legislation would require background checks for all guns, regardless of the length of the barrel, so that we may prevent gun violence.
+
+Please join me in co-sponsoring this legislation so that we can help keep our communities safe and protect all Pennsylvanians from gun violence."""
+title = "Background Checks for Firearms"
+url = "https://www.palegis.us/house/co-sponsorship/memo?memoID=49450"
+
+[[sponsors]]
+district = "31"
+member_id = "warren"
+palegis_bio_id = "1743"
+palegis_name = "Perry Warren"
+party = "D"
+role = "prime"
+seq = 0

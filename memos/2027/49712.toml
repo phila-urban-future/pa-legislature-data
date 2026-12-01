@@ -1,0 +1,53 @@
+chamber = "house"
+circulated_date = "2026-12-01"
+circulated_to = "All House Members"
+circulated_utc = "2026-12-01T16:44:00Z"
+memo_id = "49712"
+prime_sponsor = "smith_wade_el"
+session_year = "2027"
+text = """
+Records stemming from eviction filings, whether or not someone is actually evicted, can follow a person for years, making these things impossible. A single eviction record can cause irreparable harm to the lives of mothers and their children, disrupt workforce development for large swaths of communities, and strain existing social support systems throughout the state.
+
+A statewide eviction record sealing policy is a common-sense, immediately impactful way to prevent eviction records from haunting tenants for years and protect them against long-term housing insecurity. This legislation will not only protect renters in the short term but will also pave the way for more equitable housing and health outcomes for residents of all backgrounds.
+
+Pennsylvania was the first state to automatically seal criminal records, allowing more than a million Pennsylvanians a fresh start and access to family-sustaining jobs – we can do the same for housing. Pennsylvanian’s families deserve access to safe and affordable housing where they can raise their children. Our workers deserve the opportunity to secure career-advancing jobs.
+
+Please join me, Representative Fiedler, Representative Krajewski, and Representative Harris – architect of Pennsylvania’s Clean Slate legislation, in co-sponsoring this legislation to ensure that housing in Pennsylvania is not about looking backward over our shoulders but building forward for our families."""
+title = "Fair Housing Access: Sealing Eviction Records to Protect Tenants & Communities"
+url = "https://www.palegis.us/house/co-sponsorship/memo?memoID=49712"
+
+[[sponsors]]
+district = "49"
+member_id = "smith_wade_el"
+palegis_bio_id = "1948"
+palegis_name = "Ismail Smith-Wade-El"
+party = "D"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+district = "184"
+member_id = "fiedler"
+palegis_bio_id = "1861"
+palegis_name = "Elizabeth Fiedler"
+party = "D"
+role = "prime"
+seq = 1
+
+[[sponsors]]
+district = "188"
+member_id = "fiedler"
+palegis_bio_id = "1861"
+palegis_name = "Rick Krajewski"
+party = "D"
+role = "prime"
+seq = 2
+
+[[sponsors]]
+district = "186"
+member_id = "krajewski"
+palegis_bio_id = "1918"
+palegis_name = "Jordan Harris"
+party = "D"
+role = "prime"
+seq = 3

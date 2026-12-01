@@ -1,0 +1,36 @@
+chamber = "house"
+circulated_date = "2026-12-01"
+circulated_to = "All House Members"
+circulated_utc = "2026-12-01T13:51:00Z"
+last_updated_utc = "2026-12-01T13:52:00Z"
+memo_id = "49480"
+prime_sponsor = "venkat"
+session_year = "2027"
+text = """
+Improving and preserving access to quality healthcare is one of the most vital challenges Pennsylvania faces today. This is especially crucial in our hospitals and emergency departments, the places that accept and treat individuals most in need of care. When we can reduce or remove administrative burdens that impede the provision of care, we must consider those changes.
+
+Currently, physician assistants (PAs) are licensed by the State Board of Medicine or the State Board of Osteopathic Medicine. As such, the PA’s supervising physician must be licensed by the same board. In hospitals, PAs often work with both allopathic physicians (MDs) and osteopathic physicians (DOs), forcing them to obtain a license from both medical boards if they want to have supervising physicians of both types.
+
+This increased administrative burden can easily be remedied. That’s why we plan to introduce two bills that will change the definition of a primary supervising physician, allowing a PA to work with either type of doctor regardless of licensing board. Making this small change allows our PAs and doctors to work seamlessly together without burdensome extra licenses.
+
+This package received unanimous support in the House during the two previous legislative sessions. Please join us in sponsoring this legislative package, which will enable our clinicians to focus on quality patient care with reduced cost and administrative burdens."""
+title = "Dual Recognition for Physician Assistants"
+url = "https://www.palegis.us/house/co-sponsorship/memo?memoID=49480"
+
+[[sponsors]]
+district = "30"
+member_id = "venkat"
+palegis_bio_id = "1944"
+palegis_name = "Arvind Venkat"
+party = "D"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+district = "178"
+member_id = "marcell"
+palegis_bio_id = "1979"
+palegis_name = "Kristin Marcell"
+party = "R"
+role = "prime"
+seq = 1

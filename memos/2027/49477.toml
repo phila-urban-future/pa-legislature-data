@@ -1,0 +1,78 @@
+chamber = "house"
+circulated_date = "2026-12-01"
+circulated_to = "All House Members"
+circulated_utc = "2026-12-01T13:41:00Z"
+last_updated_utc = "2026-12-01T13:44:00Z"
+memo_id = "49477"
+prime_sponsor = "venkat"
+session_year = "2027"
+text = """
+Artificial Intelligence (AI) represents the next frontier in technological advancement, with the potential to have a profound impact on our Commonwealth. One area where AI already is in widespread use is healthcare. AI is being used by hospitals and clinicians in patient care, billing and coding, and research and by insurers in claims processing, utilization management, and evaluation of cost-effectiveness of clinical interventions.
+
+As AI is rapidly implemented across the healthcare industry, it is important for all Pennsylvanians, and especially patients, to have confidence that this technology is being used in a beneficial manner while minimizing adverse consequences. There is already evidence that AI can reinforce bias and discrimination in healthcare and that insurers, hospitals, and clinicians can overly rely upon AI in their activities without an individualized clinical assessment ultimately made by a human decisionmaker. For these reasons, we will shortly be introducing legislation that would provide the following legislative and regulatory framework for the use of AI in healthcare in Pennsylvania:
+
+1. Require transparency to patients and the public as to what circumstances AI is being used by hospitals, insurers, or clinicians in either clinical decision making or utilization review.
+
+2. Require an ultimate individualized assessment and decision by a licensed human decisionmaker in the use of AI by hospitals, insurers, or clinicians in either clinical decision making or utilization review and provide for statutory protection of independent judgment by licensed health professionals when using AI in clinical decision making or utilization review.
+
+3. Mandate an annual attestation by hospitals or insurers to the Department of Health, Insurance, or Human Services, respectively, that governance of the use of AI by these entities in clinical decision making or utilization review is complying with existing laws on privacy, safety, and anti-discrimination and that these entities be prepared to provide evidence of such to their regulators.
+
+In the last session, this legislation passed with broad bipartisan support in our State House (prior HB 1925).
+
+Please join us in this effort to protect patients and provide the guardrails needed to ensure AI is used responsibly and effectively in healthcare in our Commonwealth."""
+title = "Regulation of the Use of Artificial Intelligence in Healthcare"
+url = "https://www.palegis.us/house/co-sponsorship/memo?memoID=49477"
+
+[[sponsors]]
+district = "30"
+member_id = "venkat"
+palegis_bio_id = "1944"
+palegis_name = "Arvind Venkat"
+party = "D"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+district = "146"
+member_id = "ciresi"
+palegis_bio_id = "1847"
+palegis_name = "Joe Ciresi"
+party = "D"
+role = "prime"
+seq = 1
+
+[[sponsors]]
+district = "194"
+member_id = "ciresi"
+palegis_bio_id = "1847"
+palegis_name = "Tarik Khan"
+party = "D"
+role = "prime"
+seq = 2
+
+[[sponsors]]
+district = "114"
+member_id = "khan"
+palegis_bio_id = "1983"
+palegis_name = "Bridget Kosierowski"
+party = "D"
+role = "prime"
+seq = 3
+
+[[sponsors]]
+district = "46"
+member_id = "kosierowski"
+palegis_bio_id = "1866"
+palegis_name = "Jason Ortitay"
+party = "R"
+role = "prime"
+seq = 4
+
+[[sponsors]]
+district = "54"
+member_id = "ortitay"
+palegis_bio_id = "1701"
+palegis_name = "Greg Scott"
+party = "D"
+role = "prime"
+seq = 5

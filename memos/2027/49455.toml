@@ -1,0 +1,26 @@
+chamber = "house"
+circulated_date = "2026-12-01"
+circulated_to = "All House Members"
+circulated_utc = "2026-12-01T13:05:00Z"
+memo_id = "49455"
+prime_sponsor = "cooper"
+session_year = "2027"
+text = """
+As you may know, the Pennsylvania inheritance tax is essentially a tax on a beneficiary’s right to receive a deceased individual’s property. The tax is calculated based on the value of the property they receive and their relationship to the deceased and is assessed regardless of the value of the transfer. While this may make sense for larger estates, this tax can create a financial burden for families that inherit smaller amounts.
+
+Therefore, I am introducing legislation that would change this, by amending the Tax Reform Code of 1971 to provide that only inheritance transfers in excess of $100,000 would be subject to the Inheritance Tax. Essentially, the first $100,000 inherited by an individual would be exempt from the Pennsylvania Inheritance Tax.
+
+This legislation would provide tax relief to the individuals and families who need it most, while still retaining the important revenue the Inheritance Tax provides to the Commonwealth.
+
+Please join me in cosponsoring this legislation to allow for modest, tax-free transfers of inheritance."""
+title = "Creating a Floor for the Pennsylvania Inheritance Tax"
+url = "https://www.palegis.us/house/co-sponsorship/memo?memoID=49455"
+
+[[sponsors]]
+district = "55"
+member_id = "cooper"
+palegis_bio_id = "1951"
+palegis_name = "Jill Cooper"
+party = "R"
+role = "prime"
+seq = 0

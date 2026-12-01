@@ -1,0 +1,24 @@
+chamber = "house"
+circulated_date = "2026-12-01"
+circulated_to = "All House Members"
+circulated_utc = "2026-12-01T05:05:00Z"
+memo_id = "49420"
+prime_sponsor = "conklin"
+session_year = "2027"
+text = """
+Pennsylvania currently authorizes tavern games at for-profit hotels, restaurants, privately owned golf courses, brewpubs, and microbreweries who obtain a license to do so. However, wineries are excluded from offering tavern games which are pull-tabs, tavern daily drawings and tavern raffles. It is illogical to allow these games to occur for the brewpubs and microbreweries and not the wineries.
+
+My legislation would allow wineries to participate in tavern games to help bolster their business, increase their clientele, and increase revenue. My proposal will put wineries on a more level playing field.
+
+Join me in supporting our state’s wineries by giving them to offer tavern games."""
+title = "Allowing Wineries to Offer Small Games of Chance"
+url = "https://www.palegis.us/house/co-sponsorship/memo?memoID=49420"
+
+[[sponsors]]
+district = "77"
+member_id = "conklin"
+palegis_bio_id = "1096"
+palegis_name = "Scott Conklin"
+party = "D"
+role = "prime"
+seq = 0

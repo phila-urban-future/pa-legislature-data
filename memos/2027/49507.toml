@@ -1,0 +1,66 @@
+chamber = "senate"
+circulated_date = "2026-12-01"
+circulated_to = "All Senate Members"
+circulated_utc = "2026-12-01T14:20:00Z"
+memo_id = "49507"
+prime_sponsor = "street"
+session_year = "2027"
+text = """
+In the near future, we will reintroduce
+
+SB68
+
+from the previous session amending Section 3307 of Title 18 (Institutional Vandalism) to enhance the existing statute and make several technical changes meant to give a district attorney expanded options for combating vandalism of sacred spaces such as faith institutions, cemeteries, or memorials.
+
+Over the past few years, we’ve seen churches, synagogues, mosques, and other places of worship targeted deliberately by those who wish to express hate. In 2024, Congregation Mikveh Israel in Old City endured multiple acts of vandalism, including arson, hateful graffiti, and a break-in attempt. Similarly, the Masjidullah Mosque, previously a target, was defaced once again last year, as was Union Trinity AME Church. An arsonist targeted the Northeast Philadelphia Islamic Center as well. These incidents are part of a troubling pattern, with faith communities continuing to face intimidation and harm.
+
+This rhetoric has consequences. These acts or threats are meant to intimidate entire religious groups, and an inadequate response from government allows them to develop into further violent acts of hate. This is unacceptable in our nation, where we pride ourselves on our foundation of free exercise of religion.
+
+It is our responsibility to appropriately respond to those individuals who think it is acceptable to attack or threaten individuals or institutions because of what they believe. We can do that now. Please join us in sponsoring this legislation."""
+title = "Protecting Our Sacred Spaces"
+url = "https://www.palegis.us/senate/co-sponsorship/memo?memoID=49507"
+
+[[sponsors]]
+district = "3"
+member_id = "street"
+palegis_bio_id = "1767"
+palegis_name = "Sharif Street"
+party = "D"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+district = "11"
+member_id = "schwank"
+palegis_bio_id = "1234"
+palegis_name = "Judith Schwank"
+party = "D"
+role = "prime"
+seq = 1
+
+[[sponsors]]
+district = "2"
+member_id = "schwank"
+palegis_bio_id = "1234"
+palegis_name = "Christine Tartaglione"
+party = "D"
+role = "prime"
+seq = 2
+
+[[sponsors]]
+district = "7"
+member_id = "tartaglione"
+palegis_bio_id = "277"
+palegis_name = "Vincent Hughes"
+party = "D"
+role = "prime"
+seq = 3
+
+[[sponsors]]
+district = "5"
+member_id = "hughes"
+palegis_bio_id = "152"
+palegis_name = "Joe Picozzi"
+party = "R"
+role = "prime"
+seq = 4

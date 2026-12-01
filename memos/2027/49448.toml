@@ -1,0 +1,43 @@
+chamber = "senate"
+circulated_date = "2026-12-01"
+circulated_to = "All Senate Members"
+circulated_utc = "2026-12-01T11:38:00Z"
+memo_id = "49448"
+prime_sponsor = "baker"
+session_year = "2027"
+text = """
+In March of 2026, the Pennsylvania Supreme Court ruled in Commonwealth v. Lee that the sentence for second degree murder in our Commonwealth, mandatory life without parole, is unconstitutional. Since taking effect on July 24, 2026, the Lee decision has introduced great uncertainty in our criminal justice system, leaving defendants, victims, prosecutors, defense attorneys, and judges without any guidance on the sentence a defendant will or should receive. Post-Lee, no constitutionally valid sentence exists for adults convicted of second degree murder, while juveniles who commit the same offense are sentenced according to a statutorily-defined range (30 to life or 20 to life), which remains unaffected by the Lee decision.
+
+In the wake of Lee, we have heard from numerous victims and constituents. One in particular, Melody Kocis Bartusek, reached out expressing grave concerns. In 2007, her brother, Bryan Kocis, was brutally murdered by two men who broke into his home, slit his throat and nearly decapitated him with a knife, stabbed him 28 times in the torso, and then set a fire to cover up the horrific murder. Prior to trial, and in exchange for his testimony against his co-conspirator, Melody and her family gave the prosecutor their blessing to allow one of the defendants, Joseph Kerekes, to plead guilty to second degree murder and be sentenced to life without the possibility of parole.
+
+For the Kocis’, the Supreme Court’s decision has obviously introduced great and concern. The trauma they endured from losing Bryan was lessened when his killers were convicted. Knowing they would remain incarcerated until their natural death helped Melody and her family move on and begin to heal. But nearly two decades after finally achieving justice, that same pain has unexpectedly resurfaced for reasons wholly unrelated to Bryan’s case. The notion that one of the two men who violently murdered their loved one could be released—despite all parties agreeing decades ago that he be incarcerated for the rest of his life—is understandably unsettling.
+
+In discussing second degree murder, many advocates, and in fact, the Court itself, have placed heavy emphasis on the “look out” or “get away driver.” While it is true that the universe of inmates serving life sentences for second degree murder includes these less-culpable accomplices, it also includes individuals who actively participated in the murder. To only focus on the former, while ignoring the latter, does great disservice to family members of the deceased who, like Melody, put their faith in our criminal justice system.
+
+Our legislation will seek to ensure an opportunity to be released for those who deserve it, while simultaneously preserving the interests of both community safety and the family members of murder victims.
+
+Moving forward, the bill will establish a new system of sentencing for second degree murder convictions, providing discretion for courts to sentence based the degree of the defendant’s culpability and the circumstances of the case. Generally, it will authorize a sentencing range of 35 years to up to life (with the possibility of parole). There will be two additional fail safes, accommodating for outlier cases. First, the bill will establish a release valve for defendants with minimal culpability, authorizing a court to sentence below the 35 year minimum, but no less than 10 years when specific criteria are met. Second, the bill will establish a LWOP option, should the prosecutor choose to pursue that sentence and the jury specifically determine that the defendant killed, intended to kill, or attempted to kill the victim.
+
+In an effort to ensure a uniform and consistent process, our legislation will allow offenders currently serving sentences for second degree murder to become eligible for parole. After a complete review of the case, the parole board will ultimately decide whether to grant or deny parole based on specific criteria established in the bill. And to ensure that victims are not repeatedly dragged through the parole process, the bill will impose a limit on the frequency with which an offender may re-petition the board after being denied parole.
+
+We invite you join us in working to ensure an appropriate balance is achieved in addressing this court decision."""
+title = "Felony Murder"
+url = "https://www.palegis.us/senate/co-sponsorship/memo?memoID=49448"
+
+[[sponsors]]
+district = "20"
+member_id = "baker"
+palegis_bio_id = "1077"
+palegis_name = "Lisa Baker"
+party = "R"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+district = "35"
+member_id = "langerholc"
+palegis_bio_id = "1764"
+palegis_name = "Wayne Langerholc"
+party = "R"
+role = "prime"
+seq = 1

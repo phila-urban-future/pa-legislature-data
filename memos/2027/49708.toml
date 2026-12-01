@@ -1,0 +1,38 @@
+chamber = "house"
+circulated_date = "2026-12-01"
+circulated_to = "All House Members"
+circulated_utc = "2026-12-01T16:37:00Z"
+last_updated_utc = "2026-12-01T16:38:00Z"
+memo_id = "49708"
+prime_sponsor = "warren"
+session_year = "2027"
+text = """
+Our laws should be easily accessible and understandable. Sometimes, that means the General Assembly must consolidate multiple laws into one location.
+
+In 2022, the General Assembly passed legislation, now known as Act 146, that overhauled Pennsylvania law on utilization management. Health insurers use a variety of utilization management tools, such as prior authorization, to control how much they pay for health care. Mechanically, Act 146 amended the Insurance Company Law of 1921.
+
+Before Act 146 was adopted, the General Assembly passed freestanding legislation addressing utilization management of stage four cancer drugs. This legislation was championed by Representative Benninghoff. That legislation, now known as Act 6 of 2020, was not included in Act 146.
+
+When multiple freestanding laws addressing the same issue are enacted at different times, consumers struggle to know what legal protections they are entitled to. To bring clarity to the law, we will introduce legislation that consolidates Act 6 into the Act 146 amendments to the Insurance Company Law.
+
+Please join us in supporting this effort to bring clarity to our law."""
+title = "Consolidating PA’s Utilization Management Laws"
+url = "https://www.palegis.us/house/co-sponsorship/memo?memoID=49708"
+
+[[sponsors]]
+district = "31"
+member_id = "warren"
+palegis_bio_id = "1743"
+palegis_name = "Perry Warren"
+party = "D"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+district = "171"
+member_id = "benninghoff"
+palegis_bio_id = "215"
+palegis_name = "Kerry Benninghoff"
+party = "R"
+role = "prime"
+seq = 1

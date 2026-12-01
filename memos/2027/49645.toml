@@ -1,0 +1,33 @@
+chamber = "house"
+circulated_date = "2026-12-01"
+circulated_to = "All House Members"
+circulated_utc = "2026-12-01T15:40:00Z"
+memo_id = "49645"
+prime_sponsor = "o_mara"
+session_year = "2027"
+text = """
+Current and former college students in the U.S. have taken out approximately $1.86 trillion in student loans. Pennsylvania is a state where borrowers struggle with student loans more than most. Our borrowers carry an average of $37,542 in student loan debt, ranking the Commonwealth among the top 10 states with the highest average student loan debt. The cost of both public and private four-year colleges has tripled since 1980, even when accounting for inflation, contributing to the need for students to take out more loans.
+
+Due to these increasing costs, students are constantly evaluating their career and financial paths to include ways to make college more affordable. One option includes working for employers who offer tuition reimbursement as part of their compensation agreement. However, tuition reimbursement is considered taxable income in Pennsylvania, which cuts into this benefit. Another affordability avenue impacting borrowers is student loan forgiveness. Yet, for those who qualify under various federal programs, Pennsylvania law does not specifically exempt student loan forgiveness from the personal income tax. Currently, only administrative efforts have prevented student loan forgiveness from being subject to the personal income tax.
+
+As such, we plan to introduce legislation that would help students reduce their financial burden by exempting tuition reimbursement from the personal income tax, as well as codifying that student loan forgiveness is not taxable income. Please join us in making sure that Pennsylvania student borrowers who receive much-needed financial relief are not later handed a tax bill from the Commonwealth."""
+title = "Student Debt Tax Relief"
+url = "https://www.palegis.us/house/co-sponsorship/memo?memoID=49645"
+
+[[sponsors]]
+district = "165"
+member_id = "o_mara"
+palegis_bio_id = "1855"
+palegis_name = "Jennifer O'Mara"
+party = "D"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+district = "192"
+member_id = "cephas"
+palegis_bio_id = "1759"
+palegis_name = "Morgan Cephas"
+party = "D"
+role = "prime"
+seq = 1

@@ -1,0 +1,23 @@
+chamber = "house"
+circulated_date = "2026-12-01"
+circulated_to = "All House Members"
+circulated_utc = "2026-12-01T05:06:00Z"
+last_updated_utc = "2026-12-01T05:07:00Z"
+memo_id = "49424"
+prime_sponsor = "conklin"
+session_year = "2027"
+text = """
+Over 2.5 million residents of Pennsylvania are age 65 or older. An increasing number of those seniors will remain at home during their golden years. However, as property taxes increase, the number of seniors who can no longer afford to live in their home is also increasing which adds to our current housing crisis. Our seniors deserve protection and should not be forced out of the comforts of their home because of property taxes.
+
+To better understand how we, as a legislative body, can prevent seniors from losing their home, I will be proposing a resolution to direct the Legislative Budget and Finance Committee to conduct research on the feasibility of providing a property tax exemption for seniors. Let’s work together to address this growing housing problem among seniors."""
+title = "Study on Exempting Seniors from Property Taxes"
+url = "https://www.palegis.us/house/co-sponsorship/memo?memoID=49424"
+
+[[sponsors]]
+district = "77"
+member_id = "conklin"
+palegis_bio_id = "1096"
+palegis_name = "Scott Conklin"
+party = "D"
+role = "prime"
+seq = 0

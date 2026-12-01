@@ -1,0 +1,33 @@
+chamber = "house"
+circulated_date = "2026-12-01"
+circulated_to = "All House Members"
+circulated_utc = "2026-12-01T15:12:00Z"
+memo_id = "49608"
+prime_sponsor = "venkat"
+session_year = "2027"
+text = """
+Between 1999 and 2023, over 800,000 people died from an opioid overdose in the United States. Fortunately, medications such as naloxone can quickly reverse opioid overdoses. Being knowledgeable about the signs of an opioid overdose and where to find naloxone can help save lives. That is why states such as Florida have developed and displayed posters containing such information in public places, ensuring that this life-saving information is made readily available.
+
+For these reasons, we plan on introducing legislation that would require the Department of Health, in consultation with the Department of Drug and Alcohol Programs, to develop a poster and pamphlet for display in public buildings that would explain the signs of an opioid-related overdose, what to do in the event of an opioid-related overdose, where to find an opioid antagonist such as naloxone, and where to find additional information. Last session, this legislation passed the House with wide bipartisan support (prior HB 269).
+
+Opioid addiction remains a devastating public health crisis. As legislators, we recognize the role of educating the public on saving lives. Please join us in co-sponsoring this legislation to help create safer communities and equip our neighbors with the tools needed to help address this crisis."""
+title = "Creating Opioid Overdose Awareness Materials"
+url = "https://www.palegis.us/house/co-sponsorship/memo?memoID=49608"
+
+[[sponsors]]
+district = "30"
+member_id = "venkat"
+palegis_bio_id = "1944"
+palegis_name = "Arvind Venkat"
+party = "D"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+district = "83"
+member_id = "flick"
+palegis_bio_id = "1954"
+palegis_name = "Jamie Flick"
+party = "R"
+role = "prime"
+seq = 1

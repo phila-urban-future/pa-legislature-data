@@ -1,0 +1,41 @@
+chamber = "house"
+circulated_date = "2026-12-01"
+circulated_to = "All House Members"
+circulated_utc = "2026-12-01T13:50:00Z"
+last_updated_utc = "2026-12-01T13:51:00Z"
+memo_id = "49479"
+session_year = "2027"
+text = """
+Since 1988, Pennsylvania has provided a small educational gratuity to the children of military servicemembers who were killed or disabled while serving our nation in combat. However, the cost of higher education continues to rise, and, after nearly 40 years without an increase, this assistance is no longer enough.
+
+We propose tripling the amount an eligible student can receive to $1,500 per semester and expanding eligibility to cover those who have historically been excluded from federal or state tuition assistance. Under our bill, beneficiaries will include children of military servicemembers who were killed in action or died subsequently from their injuries in the line of duty, were declared missing in action, were taken as prisoner of war, or were certified as 100% disabled due to a combat injury. Additionally, eligibility would be extended to children of all Medal of Honor awardees and those Purple Heart recipients with a 50% or higher disability rating. In short, this legislation would ease the financial burden on military families, expand access to education, and help more students build their futures in the Commonwealth.
+
+Please join us in co-sponsoring this legislation to further recognize the extraordinary service of military personnel from Pennsylvania and their families and expand educational opportunities for the children of those who have sacrificed so much on behalf of our nation."""
+title = "Expanding Tuition Assistance for Children of Military Servicemembers"
+url = "https://www.palegis.us/house/co-sponsorship/memo?memoID=49479"
+
+[[sponsors]]
+district = "143"
+palegis_bio_id = "2074"
+palegis_name = "Tim Hayes"
+party = "D"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+district = "30"
+member_id = "venkat"
+palegis_bio_id = "1944"
+palegis_name = "Arvind Venkat"
+party = "D"
+role = "prime"
+seq = 1
+
+[[sponsors]]
+district = "51"
+member_id = "venkat"
+palegis_bio_id = "1944"
+palegis_name = "Charity Krupa"
+party = "R"
+role = "prime"
+seq = 2

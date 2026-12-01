@@ -1,0 +1,36 @@
+chamber = "senate"
+circulated_date = "2026-12-01"
+circulated_to = "All Senate Members"
+circulated_utc = "2026-12-01T15:18:00Z"
+last_updated_utc = "2026-12-01T15:19:00Z"
+memo_id = "49619"
+prime_sponsor = "boscola"
+session_year = "2027"
+text = """
+In 1682, Pennsylvania’s first code of laws banned cockfighting as “rude and riotous.” In the years that followed, our Commonwealth continued to take a clear stand against animal cruelty. Dogfighting was outlawed in 1869, greyhound racing was prohibited in 2004 and even simulcast wagering on those races was ended in 2010. In 2017, we strengthened our laws further by making it illegal to possess the equipment used to raise or train animals for bloodsport.
+
+Despite this long history of bipartisan progress, live pigeon shoots, where live birds are released at close range and shot for sport, remain expressly exempted from Pennsylvania’s animal cruelty statutes. These events are both cruelly antiquated and out of touch with values we have repeatedly reaffirmed in law.
+
+Soon, we will reintroduce legislation to close this outdated loophole and finally bring an end to live pigeon shoots in Pennsylvania. This reform is a simple extension of the protections we already provide for other animals subjected to cruelty in the name of entertainment or gambling.
+
+We invite you to join us in co-sponsoring this important legislation to ensure that Pennsylvania’s laws reflect our shared commitment to humane treatment and responsible stewardship of all animals."""
+title = "Ending Live Pigeon Shoots"
+url = "https://www.palegis.us/senate/co-sponsorship/memo?memoID=49619"
+
+[[sponsors]]
+district = "18"
+member_id = "boscola"
+palegis_bio_id = "179"
+palegis_name = "Lisa Boscola"
+party = "D"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+district = "43"
+member_id = "costa"
+palegis_bio_id = "254"
+palegis_name = "Jay Costa"
+party = "D"
+role = "prime"
+seq = 1

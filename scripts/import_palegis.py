@@ -2,10 +2,10 @@
 
     python scripts/import_palegis.py \
         --history PA-Bill-History-2023-RegularSession.xml PA-Bill-History-2025-RegularSession.xml \
-        --roster ~/projects/tfp-data/datasets/pennsylvania/legislators-2025-2026/records \
-        --rollcalls ~/projects/pa-housing-votes/pipeline/data/rollcalls \
-        --tfp-votes ~/projects/tfp-data/datasets/pennsylvania/transportation-votes-2025-26 \
-        --boundaries ~/projects/tfp-data/datasets/pennsylvania/boundaries
+        --roster <tfp-data checkout>/datasets/pennsylvania/legislators-2025-2026/records \
+        --rollcalls <pa-housing-votes checkout>/pipeline/data/rollcalls \
+        --tfp-votes <tfp-data checkout>/datasets/pennsylvania/transportation-votes-2025-26 \
+        --boundaries <tfp-data checkout>/datasets/pennsylvania/boundaries
     python scripts/load.py build/ndjson --message "palegis import 2026-11-12"
 
 Add --all to take every bill in the history files instead of the bill list, and --no-districts to leave the
@@ -22,6 +22,9 @@ list. Records hold palegis data only, with no CPUF tags or commentary.
 Inputs:
   --history     per-session Bill History exports from https://www.palegis.us/data, unzipped
   --roster      the 2025-26 legislator snapshot in Transit Forward Philly's tfp-data
+  --seated      session rosters from harvester/roster.py (build/rosters/<session>.ndjson):
+                every seated member gets a term for that session, with palegis's bio ID,
+                including new members with no sponsorships or votes yet
   --rollcalls   member-by-member roll calls parsed by PA Housing Votes
   --tfp-votes   Transit Forward Philly's transportation roll calls
   --boundaries  House and Senate district GeoJSON built by PA Housing Votes
@@ -481,6 +484,8 @@ def main():
     ap = argparse.ArgumentParser()
     for a in ("roster", "rollcalls", "tfp-votes"):
         ap.add_argument(f"--{a}", required=True)
+    ap.add_argument("--seated", nargs="*", default=[],
+                    help="harvester/roster.py output, one file per session")
     ap.add_argument("--boundaries", help="needed unless --no-districts")
     ap.add_argument("--no-districts", action="store_true",
                     help="write bills and members only; districts are left as committed (loaders skip the sheet)")
@@ -493,6 +498,16 @@ def main():
 
     want = None if args.all else wanted(args.bill_list)
     members = Members(args.roster)
+    # Seated rosters go first: they carry palegis's bio ID and full name, so a new member's id is made from
+    # their full name rather than from a sponsor list's "D. MILLER".
+    for path in args.seated:
+        for line in Path(path).read_text().splitlines():
+            r = json.loads(line)
+            mid = members.resolve(r["chamber"], r["district"], r["full_name"], r["party"],
+                                  r["session_year"], bio_id=r["palegis_bio_id"])
+            p = members.people[mid]["person"]
+            if p.get("note", "").startswith("Not in the 2025-26 roster snapshot"):
+                p["note"] = f"Not in the 2025-26 roster snapshot; seated in {r['session_year']} per palegis."
     # Roll calls print full names and bio ids, sponsor lists print "D. MILLER". A member's id is made from the first
     # name seen and is permanent, so roll calls go first: Dan Miller must be miller_dan, not miller_h42.
     rc_sources = (rollcalls_phv(args.rollcalls, members), rollcalls_tfp(args.tfp_votes, members))

@@ -1,0 +1,49 @@
+chamber = "house"
+circulated_date = "2026-12-01"
+circulated_to = "All House Members"
+circulated_utc = "2026-12-01T14:41:00Z"
+last_updated_utc = "2026-12-01T14:42:00Z"
+memo_id = "49548"
+prime_sponsor = "pielli"
+session_year = "2027"
+text = """
+Development of the Marcellus Shale has enabled Pennsylvania to become the second-largest producer of natural gas in the United States. Yet while natural gas companies utilize our state's land and natural resources for drilling operations, Pennsylvania does not levy a tax on the production of natural gas. As a result, Pennsylvania remains the only major natural gas-producing state in the nation without a severance tax.
+
+Soon, we will introduce legislation to establish a per-volume severance tax on unconventional natural gas production, similar to those imposed in Louisiana, Ohio, and Texas. A fair and competitive severance tax would allow Pennsylvania to join these states, as well as many others, in generating revenue from the development of natural resources for the benefit of their residents.
+
+Although Texas and Pennsylvania rank first and second in natural gas production, respectively, there is a stark difference in the revenue each state receives from that production. Texas collected more than $2.1 billion in severance tax revenue in 2024 alone, while Pennsylvania generates only about $200 million annually through its per-well Impact Fee.
+
+Under this legislation, the existing Impact Fee would remain in place, ensuring that counties and municipalities directly affected by natural gas development continue to receive dedicated funding. The bill would also provide natural gas producers that pay the Impact Fee in a timely manner with credits against their severance tax liability, helping to address concerns about potential double taxation.
+
+The Marcellus Shale is a valuable natural resource belonging to the people of Pennsylvania. While our communities bear the impacts of its development, they should also share its benefits. By enacting a severance tax, we can invest in our schools, support our seniors, improve our infrastructure, and strengthen the services that Pennsylvanians rely upon every day.
+
+Please join us in supporting this important legislation to ensure that all Pennsylvania residents benefit from the development of the natural resources found within our Commonwealth."""
+title = "Severance Tax on Natural Gas Production"
+url = "https://www.palegis.us/house/co-sponsorship/memo?memoID=49548"
+
+[[sponsors]]
+district = "156"
+member_id = "pielli"
+palegis_bio_id = "1975"
+palegis_name = "Chris Pielli"
+party = "D"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+district = "194"
+member_id = "khan"
+palegis_bio_id = "1983"
+palegis_name = "Tarik Khan"
+party = "D"
+role = "prime"
+seq = 1
+
+[[sponsors]]
+district = "26"
+member_id = "khan"
+palegis_bio_id = "1983"
+palegis_name = "Paul Friel"
+party = "D"
+role = "prime"
+seq = 2

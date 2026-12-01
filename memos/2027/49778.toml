@@ -1,0 +1,48 @@
+chamber = "house"
+circulated_date = "2026-12-01"
+circulated_to = "All House Members"
+circulated_utc = "2026-12-01T17:45:00Z"
+memo_id = "49778"
+prime_sponsor = "fiedler"
+session_year = "2027"
+text = """
+Manufacturing remains one of Pennsylvania's most important industries, supporting more than 566,000 jobs and generating approximately $116 billion in economic activity across the Commonwealth.
+
+At the same time, global markets are evolving. Manufacturers are increasingly producing products and materials that are more durable, energy efficient, and environmentally responsible. Demand for advanced manufacturing technologies, clean materials, and next-generation industrial products is expected to grow substantially in the coming decades.
+
+Pennsylvania's workers, businesses, and industrial communities are well positioned to benefit from this opportunity. By making targeted investments today, we can help existing manufacturers modernize, encourage private-sector investment, attract new facilities, and build the foundation for industries that will create family-sustaining jobs for years to come.
+
+To help achieve these goals, we will introduce legislation establishing an Advanced Clean Manufacturing Tax Credit. This proposal would support the growth of emerging manufacturing sectors, strengthen Pennsylvania's industrial base, and help ensure that future investment is made here in the Commonwealth. By fostering innovation and encouraging capital investment now, Pennsylvania can generate economic dividends for decades through expanded employment, new business activity, and a stronger manufacturing economy.
+
+In addition to creating jobs and supporting economic growth, investments in advanced manufacturing can help reduce local air pollution through cleaner industrial processes and more efficient production methods. These improvements can benefit nearby communities while helping Pennsylvania manufacturers remain competitive and productive.
+
+This legislation represents an investment in Pennsylvania workers, Pennsylvania industry, and Pennsylvania's economic future. Please join us in co-sponsoring this important legislation."""
+title = "Advanced Clean Manufacturing Tax Credit"
+url = "https://www.palegis.us/house/co-sponsorship/memo?memoID=49778"
+
+[[sponsors]]
+district = "184"
+member_id = "fiedler"
+palegis_bio_id = "1861"
+palegis_name = "Elizabeth Fiedler"
+party = "D"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+district = "188"
+member_id = "krajewski"
+palegis_bio_id = "1918"
+palegis_name = "Rick Krajewski"
+party = "D"
+role = "prime"
+seq = 1
+
+[[sponsors]]
+district = "38"
+member_id = "krajewski"
+palegis_bio_id = "1918"
+palegis_name = "John Inglis III"
+party = "D"
+role = "prime"
+seq = 2

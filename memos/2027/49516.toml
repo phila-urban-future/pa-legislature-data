@@ -1,0 +1,33 @@
+chamber = "senate"
+circulated_date = "2026-12-01"
+circulated_to = "All Senate Members"
+circulated_utc = "2026-12-01T14:22:00Z"
+last_updated_utc = "2026-12-01T14:23:00Z"
+memo_id = "49516"
+prime_sponsor = "boscola"
+session_year = "2027"
+text = """
+Soon, I intend to reintroduce legislation to protect Pennsylvania’s senior citizens from rising property taxes by establishing a property tax freeze for eligible homeowners.
+
+Specifically, my legislation would prohibit political subdivisions, including school districts, from increasing property taxes on homeowners who:
+
+Are 65 years of age or older;
+
+Have resided in their homes for at least five years; and
+
+Have an annual income of less than $65,000.
+
+Many older Pennsylvanians living on fixed incomes struggle to keep pace with rising property taxes. These increases can place a significant financial burden on seniors, particularly those who have spent decades living and investing in their communities. My legislation would provide greater financial stability and meaningful property tax relief, helping seniors afford to remain in their homes throughout retirement.
+
+Please join me in co-sponsoring this legislation."""
+title = "Senior Citizens Property Tax Freeze"
+url = "https://www.palegis.us/senate/co-sponsorship/memo?memoID=49516"
+
+[[sponsors]]
+district = "18"
+member_id = "boscola"
+palegis_bio_id = "179"
+palegis_name = "Lisa Boscola"
+party = "D"
+role = "prime"
+seq = 0

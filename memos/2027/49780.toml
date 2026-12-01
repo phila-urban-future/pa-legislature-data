@@ -1,0 +1,27 @@
+chamber = "senate"
+circulated_date = "2026-12-01"
+circulated_to = "All Senate Members"
+circulated_utc = "2026-12-01T17:41:00Z"
+last_updated_utc = "2026-12-01T17:50:00Z"
+memo_id = "49780"
+prime_sponsor = "picozzi"
+session_year = "2027"
+text = """
+Last year, the Pennsylvania General Assembly passed cost-of-living adjustments (COLAs) for municipal police and firefighters across the Commonwealth.
+
+This year, I plan to introduce legislation to expand those COLAs to paramedics and sheriffs. Paramedics engage daily in critical work responding to many of the same incidents that our municipal police and firefighters respond to. Their efforts to provide lifesaving care, often at danger to themselves, cannot be more heroic.
+
+Likewise, sheriffs play a vital role in protecting public safety. Through their work serving court orders, transporting prisoners, providing courthouse security, and assisting law enforcement agencies, sheriffs regularly face significant risks while serving their communities.
+
+Given the hard work and essential public safety services performed by paramedics and sheriffs, they should be included in the COLA adjustment we gave to other first responders. Please join me in co-sponsoring this legislation."""
+title = "Paramedic-EMT Cost-Of-Living Adjustments"
+url = "https://www.palegis.us/senate/co-sponsorship/memo?memoID=49780"
+
+[[sponsors]]
+district = "5"
+member_id = "picozzi"
+palegis_bio_id = "2036"
+palegis_name = "Joe Picozzi"
+party = "R"
+role = "prime"
+seq = 0

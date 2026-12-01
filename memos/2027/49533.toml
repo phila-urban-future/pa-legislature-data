@@ -1,0 +1,28 @@
+chamber = "senate"
+circulated_date = "2026-12-01"
+circulated_to = "All Senate Members"
+circulated_utc = "2026-12-01T14:31:00Z"
+memo_id = "49533"
+prime_sponsor = "boscola"
+session_year = "2027"
+text = """
+In the near future, I plan to reintroduce legislation which would effectively allow Pennsylvania to adopt daylight savings time, year-round.
+
+Uniquely, the proposal would first have Pennsylvania permanently adopt standard time, thus opting the state out of the federal Uniform Time Act of 1966. Subsequently, if more than one contiguous state enacts similar legislation, the act would require our Governor to petition the U.S. Secretary of Transportation to move Pennsylvania into the Atlantic Standard Time Zone. In other words, putting us an hour ahead of Eastern Standard Time permanently.
+
+For too long, most of our country has participated in the biannual tradition of changing time, an hour back in the fall and an hour forward the following spring. While the practice may have had its merits at the time the concept was established and gained traction in developed countries over 100 years ago, the practice has also since been abandoned by many countries due to the constraints and confusion the changes can impact on the both the human psyche and society.
+
+My hope would be that the federal government takes up this issue to ensure uniformity across the country, however, in the meantime I feel that the Keystone state should advance the idea and start the trend for eastern coast states and our region. I hope you will join me in co-sponsoring this legislation.
+
+I hope you join me in supporting this legislation."""
+title = "Pennsylvania Daylight Protection Act - Adopting Atlantic Standard Time"
+url = "https://www.palegis.us/senate/co-sponsorship/memo?memoID=49533"
+
+[[sponsors]]
+district = "18"
+member_id = "boscola"
+palegis_bio_id = "179"
+palegis_name = "Lisa Boscola"
+party = "D"
+role = "prime"
+seq = 0

@@ -1,0 +1,32 @@
+chamber = "senate"
+circulated_date = "2026-12-01"
+circulated_to = "All Senate Members"
+circulated_utc = "2026-12-01T14:25:00Z"
+memo_id = "49520"
+prime_sponsor = "mastriano"
+session_year = "2027"
+text = """
+In the near future, we will be introducing legislation (SB 128 Last Session) that will allow parents to play a much more active role in the oversight of what their children are taught.
+
+Our bill will require a school entity to post on a publicly accessible website an internet link or title from every textbook used, a course syllabus, and the state academic standards for each instructional course offered.
+
+Additionally, the information must be updated by the school entity no later than 30 days after it is revised.
+
+School entities will not be required to violate any copyright, trademark or other intellectual property rights.
+
+By having easy access to an online link that is periodically updated, time-strapped parents will be better informed of what their children are learning.
+
+Openness and transparency should be promoted in all facets of our taxpayer funded government entities and that especially includes local schools.
+
+Please consider joining us as a co-sponsor."""
+title = "Improving Curriculum Transparency in K-12 Schools"
+url = "https://www.palegis.us/senate/co-sponsorship/memo?memoID=49520"
+
+[[sponsors]]
+district = "33"
+member_id = "mastriano"
+palegis_bio_id = "1869"
+palegis_name = "Doug Mastriano"
+party = "R"
+role = "prime"
+seq = 0
