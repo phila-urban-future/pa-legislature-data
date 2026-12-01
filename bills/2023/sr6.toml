@@ -1,0 +1,54 @@
+bill_id = "sr6"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20230SR0006"
+prime_sponsor = "williams_lindsey"
+session_year = "2023"
+status = "(Remarks see Senate Journal Page 882), Oct. 3, 2023 [Senate]"
+title = "A Resolution adopting Financial Operating Rules of the Senate."
+type = "Senate Resolution"
+url = "https://www.palegis.us/legislation/bills/2023/sr6"
+
+[[actions]]
+action = "Introduced"
+chamber = "senate"
+date = "2023-01-03"
+full_action = "Introduced, Jan. 3, 2023 [Senate]"
+pn = "0006"
+seq = 1
+
+[[actions]]
+action = "Referred to"
+body = "RULES AND EXECUTIVE NOMINATIONS"
+chamber = "senate"
+date = "2023-01-03"
+full_action = "Referred to RULES AND EXECUTIVE NOMINATIONS, Jan. 3, 2023 (27-21) [Senate]"
+pn = "0006"
+seq = 2
+tally = "27-21"
+
+[[actions]]
+action = "(Remarks see Senate Journal Page"
+chamber = "senate"
+date = "2023-01-03"
+full_action = "(Remarks see Senate Journal Page 30-31), Jan. 3, 2023 [Senate]"
+pn = "0006"
+seq = 3
+
+[[actions]]
+action = "(Remarks see Senate Journal Page"
+chamber = "senate"
+date = "2023-10-03"
+full_action = "(Remarks see Senate Journal Page 882), Oct. 3, 2023 [Senate]"
+pn = "0006"
+seq = 4
+
+[[printers_numbers]]
+pn = "0006"
+seq = 1
+
+[[sponsors]]
+member_id = "williams_lindsey"
+palegis_name = "L. WILLIAMS"
+role = "prime"
+seq = 0

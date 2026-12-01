@@ -1,0 +1,41 @@
+bill_id = "sb419"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20230SB0419"
+prime_sponsor = "santarsiero"
+session_year = "2023"
+status = "Referred to FINANCE, March 14, 2023 [Senate]"
+title = "An Act amending the act of March 4, 1971 (P.L.6, No.2), known as the Tax Reform Code of 1971, providing for commuter and commerce toll tax credit."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2023/sb419"
+
+[[actions]]
+action = "Referred to"
+body = "FINANCE"
+chamber = "senate"
+date = "2023-03-14"
+full_action = "Referred to FINANCE, March 14, 2023 [Senate]"
+pn = "0405"
+seq = 1
+
+[[printers_numbers]]
+pn = "0405"
+seq = 1
+
+[[sponsors]]
+member_id = "santarsiero"
+palegis_name = "SANTARSIERO"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "collett"
+palegis_name = "COLLETT"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "muth"
+palegis_name = "MUTH"
+role = "co"
+seq = 2

@@ -1,0 +1,133 @@
+bill_id = "hr119"
+chamber = "house"
+outcome = "passed"
+palegis_id = "20230HR0119"
+prime_sponsor = "krueger"
+session_year = "2023"
+status = "(Remarks see House Journal Page 642), June 13, 2023 [House]"
+title = 'A Resolution designating June 1, 2023, as "Skip the Straw Day" in Pennsylvania.'
+type = "House Resolution"
+url = "https://www.palegis.us/legislation/bills/2023/hr119"
+
+[[actions]]
+action = "Referred to"
+body = "ENVIRONMENTAL RESOURCES AND ENERGY"
+chamber = "house"
+date = "2023-05-24"
+full_action = "Referred to ENVIRONMENTAL RESOURCES AND ENERGY, May 24, 2023 [House]"
+pn = "1337"
+seq = 1
+
+[[actions]]
+action = "Reported as committed"
+body = "ENVIRONMENTAL RESOURCES AND ENERGY"
+chamber = "house"
+date = "2023-06-06"
+full_action = "Reported as committed, June 6, 2023 [House]"
+pn = "1337"
+seq = 2
+
+[[actions]]
+action = "Adopted"
+chamber = "house"
+date = "2023-06-13"
+full_action = "Adopted, June 13, 2023 (102-101) [House]"
+pn = "1337"
+seq = 3
+tally = "102-101"
+
+[[actions]]
+action = "(Remarks see House Journal Page"
+chamber = "house"
+date = "2023-06-13"
+full_action = "(Remarks see House Journal Page 642), June 13, 2023 [House]"
+pn = "1337"
+seq = 4
+
+[[printers_numbers]]
+pn = "1337"
+seq = 1
+
+[[sponsors]]
+member_id = "krueger"
+palegis_name = "KRUEGER"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "madden"
+palegis_name = "MADDEN"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "sanchez"
+palegis_name = "SANCHEZ"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "hill_evans"
+palegis_name = "HILL-EVANS"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "sappey"
+palegis_name = "SAPPEY"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "merski"
+palegis_name = "MERSKI"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "brennan"
+palegis_name = "BRENNAN"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "borowski"
+palegis_name = "BOROWSKI"
+role = "co"
+seq = 7
+
+[[sponsors]]
+member_id = "howard"
+palegis_name = "HOWARD"
+role = "co"
+seq = 8
+
+[[sponsors]]
+member_id = "khan"
+palegis_name = "KHAN"
+role = "co"
+seq = 9
+
+[[sponsors]]
+member_id = "o_mara"
+palegis_name = "O'MARA"
+role = "co"
+seq = 10
+
+[[sponsors]]
+member_id = "davis"
+palegis_name = "T. DAVIS"
+role = "co"
+seq = 11
+
+[[sponsors]]
+member_id = "innamorato"
+palegis_name = "INNAMORATO"
+role = "co"
+seq = 12
+
+[[sponsors]]
+member_id = "green"
+palegis_name = "GREEN"
+role = "co"
+seq = 13

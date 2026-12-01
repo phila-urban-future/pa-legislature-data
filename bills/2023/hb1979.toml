@@ -1,0 +1,71 @@
+bill_id = "hb1979"
+chamber = "house"
+outcome = "died"
+palegis_id = "20230HB1979"
+prime_sponsor = "brown_amen"
+session_year = "2023"
+status = "Referred to JUDICIARY, Jan. 31, 2024 [House]"
+title = "An Act amending Title 61 (Prisons and Parole) of the Pennsylvania Consolidated Statutes, in medical services, repealing provisions relating to the Medical Services Program and providing for copays and fees prohibited; and abrogating regulations."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2023/hb1979"
+
+[[actions]]
+action = "Referred to"
+body = "JUDICIARY"
+chamber = "house"
+date = "2024-01-31"
+full_action = "Referred to JUDICIARY, Jan. 31, 2024 [House]"
+pn = "2514"
+seq = 1
+
+[[printers_numbers]]
+pn = "2514"
+seq = 1
+
+[[sponsors]]
+member_id = "brown_amen"
+palegis_name = "A. BROWN"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "kinsey"
+palegis_name = "KINSEY"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "guenst"
+palegis_name = "GUENST"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "krajewski"
+palegis_name = "KRAJEWSKI"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "sanchez"
+palegis_name = "SANCHEZ"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "otten"
+palegis_name = "OTTEN"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "bullock"
+palegis_name = "BULLOCK"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "green"
+palegis_name = "GREEN"
+role = "co"
+seq = 7

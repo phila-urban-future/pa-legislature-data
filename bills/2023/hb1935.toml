@@ -1,0 +1,47 @@
+bill_id = "hb1935"
+chamber = "house"
+outcome = "died"
+palegis_id = "20230HB1935"
+prime_sponsor = "cooper"
+session_year = "2023"
+status = "Referred to APPROPRIATIONS, Dec. 28, 2023 [House]"
+title = "An Act amending the act of April 9, 1929 (P.L.177, No.175), known as The Administrative Code of 1929, in Commonwealth budget procedures, providing for general appropriation bill compensation suspension."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2023/hb1935"
+
+[[actions]]
+action = "Referred to"
+body = "APPROPRIATIONS"
+chamber = "house"
+date = "2023-12-28"
+full_action = "Referred to APPROPRIATIONS, Dec. 28, 2023 [House]"
+pn = "2467"
+seq = 1
+
+[[printers_numbers]]
+pn = "2467"
+seq = 1
+
+[[sponsors]]
+member_id = "cooper"
+palegis_name = "COOPER"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "haddock"
+palegis_name = "HADDOCK"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "gillen"
+palegis_name = "GILLEN"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "flick"
+palegis_name = "FLICK"
+role = "co"
+seq = 3

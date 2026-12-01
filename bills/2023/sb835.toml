@@ -1,0 +1,69 @@
+bill_id = "sb835"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20230SB0835"
+prime_sponsor = "regan"
+session_year = "2023"
+status = "Re-referred to APPROPRIATIONS, June 26, 2023 [Senate]"
+title = "An Act amending the act of April 17, 2016 (P.L.84, No.16), known as the Medical Marijuana Act, in preliminary provisions, further providing for definitions; in program, further providing for program established, for confidentiality and public disclosure, for lawful use of medical marijuana and for unlawful use of medical marijuana; in practitioners, further providing for practitioner registration, for practitioner restrictions, for issuance of certification and for duration; in patients, further providing for identification cards, for verification and for contents of identification card; in medical marijuana organizations, further providing for granting of permit, for relocation and for limitations on permits; in medical marijuana controls, further providing for electronic tracking, for grower/processors, for storage and transportation, for laboratory and for prices and providing for recalls; in dispensaries, further providing for dispensing to patients and caregivers and for facility requirements; in tax on medical marijuana, further providing for Medical Marijuana Program Fund; in Medical Marijuana Advisory Board, further providing for advisory board; in research program, further providing for establishment of medical marijuana research program, for medical marijuana research program administration and for approval; in academic clinical research centers and clinical registrants, further providing for legislative findings and declaration of policy, for definitions and for clinical registrants and providing for termination of contract; and, in miscellaneous provisions, further providing for applicability."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2023/sb835"
+
+[[actions]]
+action = "Referred to"
+body = "LAW AND JUSTICE"
+chamber = "senate"
+date = "2023-06-20"
+full_action = "Referred to LAW AND JUSTICE, June 20, 2023 [Senate]"
+pn = "0924"
+seq = 1
+
+[[actions]]
+action = "Reported as committed"
+body = "LAW AND JUSTICE"
+chamber = "senate"
+date = "2023-06-21"
+full_action = "Reported as committed, June 21, 2023 [Senate]"
+pn = "0924"
+seq = 2
+
+[[actions]]
+action = "First consideration"
+chamber = "senate"
+date = "2023-06-21"
+full_action = "First consideration, June 21, 2023 [Senate]"
+pn = "0924"
+seq = 3
+
+[[actions]]
+action = "Second consideration"
+chamber = "senate"
+date = "2023-06-22"
+full_action = "Second consideration, June 22, 2023 [Senate]"
+pn = "0924"
+seq = 4
+
+[[actions]]
+action = "Re-referred to"
+body = "APPROPRIATIONS"
+chamber = "senate"
+date = "2023-06-26"
+full_action = "Re-referred to APPROPRIATIONS, June 26, 2023 [Senate]"
+pn = "0924"
+seq = 5
+
+[[printers_numbers]]
+pn = "0924"
+seq = 1
+
+[[sponsors]]
+member_id = "regan"
+palegis_name = "REGAN"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "brewster"
+palegis_name = "BREWSTER"
+role = "co"
+seq = 1

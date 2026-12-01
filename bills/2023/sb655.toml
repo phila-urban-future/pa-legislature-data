@@ -1,0 +1,63 @@
+bill_id = "sb655"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20230SB0655"
+prime_sponsor = "langerholc"
+session_year = "2023"
+status = "Laid on the table (Pursuant to Senate Rule 9), June 28, 2023 [Senate]"
+title = "An Act designating a bridge, identified as Bridge Key 8555, carrying State Route 1007 over Chest Creek on the border of Allegheny Township and East Carroll Township, Cambria County, as the Sergeant Regis H. Driskel Memorial Bridge."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2023/sb655"
+
+[[actions]]
+action = "Referred to"
+body = "TRANSPORTATION"
+chamber = "senate"
+date = "2023-04-25"
+full_action = "Referred to TRANSPORTATION, April 25, 2023 [Senate]"
+pn = "0638"
+seq = 1
+
+[[actions]]
+action = "Reported as committed"
+body = "TRANSPORTATION"
+chamber = "senate"
+date = "2023-05-10"
+full_action = "Reported as committed, May 10, 2023 [Senate]"
+pn = "0638"
+seq = 2
+
+[[actions]]
+action = "First consideration"
+chamber = "senate"
+date = "2023-05-10"
+full_action = "First consideration, May 10, 2023 [Senate]"
+pn = "0638"
+seq = 3
+
+[[actions]]
+action = "Second consideration"
+chamber = "senate"
+date = "2023-06-22"
+full_action = "Second consideration, *opening vote* June 22, 2023 (48-0) [Senate]"
+pn = "0638"
+seq = 4
+tally = "48-0"
+
+[[actions]]
+action = "Laid on the table (Pursuant to Senate Rule 9)"
+chamber = "senate"
+date = "2023-06-28"
+full_action = "Laid on the table (Pursuant to Senate Rule 9), June 28, 2023 [Senate]"
+pn = "0638"
+seq = 5
+
+[[printers_numbers]]
+pn = "0638"
+seq = 1
+
+[[sponsors]]
+member_id = "langerholc"
+palegis_name = "LANGERHOLC"
+role = "prime"
+seq = 0

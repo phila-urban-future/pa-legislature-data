@@ -1,0 +1,95 @@
+bill_id = "sr133"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20230SR0133"
+prime_sponsor = "disanto"
+session_year = "2023"
+status = "Referred to RULES AND EXECUTIVE NOMINATIONS, June 15, 2023 [Senate]"
+title = """A Resolution recognizing the 50th anniversary of Hershey's Chocolate World and designating June 30, 2023, as "Hershey's Chocolate World Day" in Pennsylvania."""
+type = "Senate Resolution"
+url = "https://www.palegis.us/legislation/bills/2023/sr133"
+
+[[actions]]
+action = "Referred to"
+body = "RULES AND EXECUTIVE NOMINATIONS"
+chamber = "senate"
+date = "2023-06-15"
+full_action = "Referred to RULES AND EXECUTIVE NOMINATIONS, June 15, 2023 [Senate]"
+pn = "0900"
+seq = 1
+
+[[printers_numbers]]
+pn = "0900"
+seq = 1
+
+[[sponsors]]
+member_id = "disanto"
+palegis_name = "DiSANTO"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "langerholc"
+palegis_name = "LANGERHOLC"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "argall"
+palegis_name = "ARGALL"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "schwank"
+palegis_name = "SCHWANK"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "aument"
+palegis_name = "AUMENT"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "collett"
+palegis_name = "COLLETT"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "costa"
+palegis_name = "COSTA"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "brown_rosemary"
+palegis_name = "BROWN"
+role = "co"
+seq = 7
+
+[[sponsors]]
+member_id = "phillips_hill"
+palegis_name = "PHILLIPS-HILL"
+role = "co"
+seq = 8
+
+[[sponsors]]
+member_id = "culver"
+palegis_name = "CULVER"
+role = "co"
+seq = 9
+
+[[sponsors]]
+member_id = "vogel"
+palegis_name = "VOGEL"
+role = "co"
+seq = 10
+
+[[sponsors]]
+member_id = "dush"
+palegis_name = "DUSH"
+role = "co"
+seq = 11

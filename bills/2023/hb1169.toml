@@ -1,0 +1,195 @@
+bill_id = "hb1169"
+chamber = "house"
+outcome = "died"
+palegis_id = "20230HB1169"
+prime_sponsor = "warren"
+session_year = "2023"
+status = "Referred to STATE GOVERNMENT, May 17, 2024 [Senate]"
+title = "An Act amending the act of April 9, 1929 (P.L.177, No.175), known as The Administrative Code of 1929, in powers and duties of the Department of General Services and its departmental administrative and advisory boards and commissions, providing for water bottle filling stations."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2023/hb1169"
+
+[[actions]]
+action = "Referred to"
+body = "STATE GOVERNMENT"
+chamber = "house"
+date = "2023-05-18"
+full_action = "Referred to STATE GOVERNMENT, May 18, 2023 [House]"
+pn = "1234"
+seq = 1
+
+[[actions]]
+action = "Reported as amended"
+body = "STATE GOVERNMENT"
+chamber = "house"
+date = "2024-04-09"
+full_action = "Reported as amended, April 9, 2024 [House]"
+pn = "2875"
+seq = 2
+
+[[actions]]
+action = "First consideration"
+chamber = "house"
+date = "2024-04-09"
+full_action = "First consideration, April 9, 2024 [House]"
+pn = "2875"
+seq = 3
+
+[[actions]]
+action = "Laid on the table"
+chamber = "house"
+date = "2024-04-09"
+full_action = "Laid on the table, April 9, 2024 [House]"
+pn = "2875"
+seq = 4
+
+[[actions]]
+action = "Removed from table"
+chamber = "house"
+date = "2024-05-06"
+full_action = "Removed from table, May 6, 2024 [House]"
+pn = "2875"
+seq = 5
+
+[[actions]]
+action = "Second consideration"
+chamber = "house"
+date = "2024-05-07"
+full_action = "Second consideration, May 7, 2024 [House]"
+pn = "2875"
+seq = 6
+
+[[actions]]
+action = "Re-committed to"
+body = "APPROPRIATIONS"
+chamber = "house"
+date = "2024-05-07"
+full_action = "Re-committed to APPROPRIATIONS, May 7, 2024 [House]"
+pn = "2875"
+seq = 7
+
+[[actions]]
+action = "Re-reported as committed"
+body = "APPROPRIATIONS"
+chamber = "house"
+date = "2024-05-08"
+full_action = "Re-reported as committed, May 8, 2024 [House]"
+pn = "2875"
+seq = 8
+
+[[actions]]
+action = "Third consideration and final passage"
+chamber = "house"
+date = "2024-05-08"
+full_action = "Third consideration and final passage, May 8, 2024 (102-98) [House]"
+pn = "2875"
+seq = 9
+tally = "102-98"
+
+[[actions]]
+action = "In the Senate"
+chamber = "senate"
+full_action = "In the Senate [Senate]"
+pn = "2875"
+seq = 10
+
+[[actions]]
+action = "Referred to"
+body = "STATE GOVERNMENT"
+chamber = "senate"
+date = "2024-05-17"
+full_action = "Referred to STATE GOVERNMENT, May 17, 2024 [Senate]"
+pn = "2875"
+seq = 11
+
+[[printers_numbers]]
+pn = "2875"
+seq = 1
+
+[[printers_numbers]]
+pn = "1234"
+seq = 2
+
+[[sponsors]]
+member_id = "warren"
+palegis_name = "WARREN"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "burgos"
+palegis_name = "BURGOS"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "rabb"
+palegis_name = "RABB"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "hill_evans"
+palegis_name = "HILL-EVANS"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "steele"
+palegis_name = "STEELE"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "madden"
+palegis_name = "MADDEN"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "sanchez"
+palegis_name = "SANCHEZ"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "hohenstein"
+palegis_name = "HOHENSTEIN"
+role = "co"
+seq = 7
+
+[[sponsors]]
+member_id = "krajewski"
+palegis_name = "KRAJEWSKI"
+role = "co"
+seq = 8
+
+[[sponsors]]
+member_id = "scott"
+palegis_name = "SCOTT"
+role = "co"
+seq = 9
+
+[[sponsors]]
+member_id = "webster"
+palegis_name = "WEBSTER"
+role = "co"
+seq = 10
+
+[[sponsors]]
+member_id = "davis"
+palegis_name = "T. DAVIS"
+role = "co"
+seq = 11
+
+[[sponsors]]
+member_id = "krueger"
+palegis_name = "KRUEGER"
+role = "co"
+seq = 12
+
+[[sponsors]]
+member_id = "khan"
+palegis_name = "KHAN"
+role = "co"
+seq = 13

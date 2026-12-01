@@ -1,0 +1,77 @@
+bill_id = "hb58"
+chamber = "house"
+outcome = "died"
+palegis_id = "20230HB0058"
+prime_sponsor = "emrick"
+session_year = "2023"
+status = "Referred to TRANSPORTATION, March 7, 2023 [House]"
+title = "An Act amending the act of June 25, 1931 (P.L.1352, No.332), referred to as the Delaware River Joint Toll Bridge Compact, providing for veto power by the Governor over certain actions; further providing for audits; and providing the Governor of each state with power to ratify or veto certain actions taken by commissioners."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2023/hb58"
+
+[[actions]]
+action = "Referred to"
+body = "TRANSPORTATION"
+chamber = "house"
+date = "2023-03-07"
+full_action = "Referred to TRANSPORTATION, March 7, 2023 [House]"
+pn = "0047"
+seq = 1
+
+[[printers_numbers]]
+pn = "0047"
+seq = 1
+
+[[sponsors]]
+member_id = "emrick"
+palegis_name = "EMRICK"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "ciresi"
+palegis_name = "CIRESI"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "freeman"
+palegis_name = "FREEMAN"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "gillen"
+palegis_name = "GILLEN"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "heffley"
+palegis_name = "HEFFLEY"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "james"
+palegis_name = "JAMES"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "mackenzie_h187"
+palegis_name = "R. MACKENZIE"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "miller_brett"
+palegis_name = "B. MILLER"
+role = "co"
+seq = 7
+
+[[sponsors]]
+member_id = "zimmerman"
+palegis_name = "ZIMMERMAN"
+role = "co"
+seq = 8

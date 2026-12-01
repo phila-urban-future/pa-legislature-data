@@ -1,0 +1,89 @@
+bill_id = "hb75"
+chamber = "house"
+outcome = "died"
+palegis_id = "20230HB0075"
+prime_sponsor = "kerwin"
+session_year = "2023"
+status = "Referred to TRANSPORTATION, March 7, 2023 [House]"
+title = "An Act amending Title 75 (Vehicles) of the Pennsylvania Consolidated Statutes, in other required equipment, providing for vehicle doors and further providing for restraint systems."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2023/hb75"
+
+[[actions]]
+action = "Referred to"
+body = "TRANSPORTATION"
+chamber = "house"
+date = "2023-03-07"
+full_action = "Referred to TRANSPORTATION, March 7, 2023 [House]"
+pn = "0064"
+seq = 1
+
+[[printers_numbers]]
+pn = "0064"
+seq = 1
+
+[[sponsors]]
+member_id = "kerwin"
+palegis_name = "KERWIN"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "ciresi"
+palegis_name = "CIRESI"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "marshall"
+palegis_name = "MARSHALL"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "owlett"
+palegis_name = "OWLETT"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "rowe"
+palegis_name = "ROWE"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "smith"
+palegis_name = "SMITH"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "zimmerman"
+palegis_name = "ZIMMERMAN"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "keefer_h92"
+palegis_name = "KEEFER"
+role = "co"
+seq = 7
+
+[[sponsors]]
+member_id = "oberlander"
+palegis_name = "OBERLANDER"
+role = "co"
+seq = 8
+
+[[sponsors]]
+member_id = "marcell"
+palegis_name = "MARCELL"
+role = "co"
+seq = 9
+
+[[sponsors]]
+member_id = "lawrence"
+palegis_name = "LAWRENCE"
+role = "co"
+seq = 10

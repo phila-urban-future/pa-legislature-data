@@ -1,0 +1,47 @@
+bill_id = "hb2008"
+chamber = "house"
+outcome = "died"
+palegis_id = "20230HB2008"
+prime_sponsor = "kutz"
+session_year = "2023"
+status = "Referred to FINANCE, Feb. 5, 2024 [House]"
+title = "An Act amending the act of March 4, 1971 (P.L.6, No.2), known as the Tax Reform Code of 1971, in personal income tax, further providing for classes of income."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2023/hb2008"
+
+[[actions]]
+action = "Referred to"
+body = "FINANCE"
+chamber = "house"
+date = "2024-02-05"
+full_action = "Referred to FINANCE, Feb. 5, 2024 [House]"
+pn = "2563"
+seq = 1
+
+[[printers_numbers]]
+pn = "2563"
+seq = 1
+
+[[sponsors]]
+member_id = "kutz"
+palegis_name = "KUTZ"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "pickett"
+palegis_name = "PICKETT"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "cepeda_freytiz"
+palegis_name = "CEPEDA-FREYTIZ"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "rowe"
+palegis_name = "ROWE"
+role = "co"
+seq = 3

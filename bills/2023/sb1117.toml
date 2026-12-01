@@ -1,0 +1,41 @@
+bill_id = "sb1117"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20230SB1117"
+prime_sponsor = "ward_judy"
+session_year = "2023"
+status = "Referred to HEALTH AND HUMAN SERVICES, April 2, 2024 [Senate]"
+title = "An Act amending the act of July 19, 1979 (P.L.130, No.48), known as the Health Care Facilities Act, in temporary health care services agencies, further providing for definitions, for registration generally and for conditions of registration."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2023/sb1117"
+
+[[actions]]
+action = "Referred to"
+body = "HEALTH AND HUMAN SERVICES"
+chamber = "senate"
+date = "2024-04-02"
+full_action = "Referred to HEALTH AND HUMAN SERVICES, April 2, 2024 [Senate]"
+pn = "1475"
+seq = 1
+
+[[printers_numbers]]
+pn = "1475"
+seq = 1
+
+[[sponsors]]
+member_id = "ward_judy"
+palegis_name = "J. WARD"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "laughlin"
+palegis_name = "LAUGHLIN"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "baker"
+palegis_name = "BAKER"
+role = "co"
+seq = 2

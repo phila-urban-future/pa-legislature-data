@@ -1,0 +1,41 @@
+bill_id = "sb606"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20230SB0606"
+prime_sponsor = "farry"
+session_year = "2023"
+status = "Referred to STATE GOVERNMENT, April 17, 2023 [Senate]"
+title = "An Act establishing the Medicaid Care Transition Program; and imposing duties on the Department of Human Services."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2023/sb606"
+
+[[actions]]
+action = "Referred to"
+body = "STATE GOVERNMENT"
+chamber = "senate"
+date = "2023-04-17"
+full_action = "Referred to STATE GOVERNMENT, April 17, 2023 [Senate]"
+pn = "0602"
+seq = 1
+
+[[printers_numbers]]
+pn = "0602"
+seq = 1
+
+[[sponsors]]
+member_id = "farry"
+palegis_name = "FARRY"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "bartolotta"
+palegis_name = "BARTOLOTTA"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "santarsiero"
+palegis_name = "SANTARSIERO"
+role = "co"
+seq = 2

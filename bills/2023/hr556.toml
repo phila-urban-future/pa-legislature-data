@@ -1,0 +1,71 @@
+bill_id = "hr556"
+chamber = "house"
+outcome = "died"
+palegis_id = "20230HR0556"
+prime_sponsor = "mackenzie_h187"
+session_year = "2023"
+status = "Referred to LABOR AND INDUSTRY, Oct. 7, 2024 [House]"
+title = 'A Resolution designating the month of October 2024 as "Careers in Construction Month" in Pennsylvania.'
+type = "House Resolution"
+url = "https://www.palegis.us/legislation/bills/2023/hr556"
+
+[[actions]]
+action = "Referred to"
+body = "LABOR AND INDUSTRY"
+chamber = "house"
+date = "2024-10-07"
+full_action = "Referred to LABOR AND INDUSTRY, Oct. 7, 2024 [House]"
+pn = "3724"
+seq = 1
+
+[[printers_numbers]]
+pn = "3724"
+seq = 1
+
+[[sponsors]]
+member_id = "mackenzie_h187"
+palegis_name = "R. MACKENZIE"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "conklin"
+palegis_name = "CONKLIN"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "gallagher"
+palegis_name = "GALLAGHER"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "greiner"
+palegis_name = "GREINER"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "guenst"
+palegis_name = "GUENST"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "mackenzie"
+palegis_name = "M. MACKENZIE"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "schmitt"
+palegis_name = "SCHMITT"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "staats"
+palegis_name = "STAATS"
+role = "co"
+seq = 7

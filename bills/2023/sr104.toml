@@ -1,0 +1,29 @@
+bill_id = "sr104"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20230SR0104"
+prime_sponsor = "hughes"
+session_year = "2023"
+status = "Referred to RULES AND EXECUTIVE NOMINATIONS, April 25, 2023 [Senate]"
+title = 'A Resolution recognizing the month of April 2023 as "Jazz Appreciation Month" in Pennsylvania and recognizing Miles Davis for his contributions to the world of jazz.'
+type = "Senate Resolution"
+url = "https://www.palegis.us/legislation/bills/2023/sr104"
+
+[[actions]]
+action = "Referred to"
+body = "RULES AND EXECUTIVE NOMINATIONS"
+chamber = "senate"
+date = "2023-04-25"
+full_action = "Referred to RULES AND EXECUTIVE NOMINATIONS, April 25, 2023 [Senate]"
+pn = "0644"
+seq = 1
+
+[[printers_numbers]]
+pn = "0644"
+seq = 1
+
+[[sponsors]]
+member_id = "hughes"
+palegis_name = "HUGHES"
+role = "prime"
+seq = 0

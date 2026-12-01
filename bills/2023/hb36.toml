@@ -1,0 +1,83 @@
+bill_id = "hb36"
+chamber = "house"
+outcome = "died"
+palegis_id = "20230HB0036"
+prime_sponsor = "mustello"
+session_year = "2023"
+status = "Referred to STATE GOVERNMENT, March 7, 2023 [House]"
+title = 'An Act amending the act of June 3, 1937 (P.L.1333, No.320), known as the Pennsylvania Election Code, in district election officers, further providing for election officers to be sworn; in dates of elections and primaries and special elections, further providing for affidavits of candidates; in nomination of candidates, further providing for petition may consist of several sheets and statement of circulator, for affidavits of candidates, for examination of nomination petitions, certificates and papers and return of rejected nomination petitions, certificates and papers, for vacancy in party nomination by failure to pay filing fee or for failure to file loyalty oath, for affidavits of candidates, for filling of certain vacancies in public office by means of nomination certificates and nomination papers and for substituted nominations to fill certain vacancies for a November election; in ballots, further providing for form of ballots and printing ballots; in returns of primaries and elections, further providing for manner of computing irregular ballots; and replacing references to "justice of the peace" with "magisterial district judge."'
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2023/hb36"
+
+[[actions]]
+action = "Referred to"
+body = "STATE GOVERNMENT"
+chamber = "house"
+date = "2023-03-07"
+full_action = "Referred to STATE GOVERNMENT, March 7, 2023 [House]"
+pn = "0025"
+seq = 1
+
+[[printers_numbers]]
+pn = "0025"
+seq = 1
+
+[[sponsors]]
+member_id = "mustello"
+palegis_name = "MUSTELLO"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "fink"
+palegis_name = "FINK"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "gillen"
+palegis_name = "GILLEN"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "hamm"
+palegis_name = "HAMM"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "james"
+palegis_name = "JAMES"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "keefer_h92"
+palegis_name = "KEEFER"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "mackenzie"
+palegis_name = "M. MACKENZIE"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "mackenzie_h187"
+palegis_name = "R. MACKENZIE"
+role = "co"
+seq = 7
+
+[[sponsors]]
+member_id = "rowe"
+palegis_name = "ROWE"
+role = "co"
+seq = 8
+
+[[sponsors]]
+member_id = "staats"
+palegis_name = "STAATS"
+role = "co"
+seq = 9

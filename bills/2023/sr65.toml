@@ -1,0 +1,76 @@
+bill_id = "sr65"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20230SR0065"
+prime_sponsor = "martin"
+session_year = "2023"
+status = "Laid on the table (Pursuant to Senate Rule 9), June 6, 2023 [Senate]"
+title = "A Resolution petitioning the Congress of the United States to extend daylight saving time throughout the year across the country."
+type = "Senate Resolution"
+url = "https://www.palegis.us/legislation/bills/2023/sr65"
+
+[[actions]]
+action = "Referred to"
+body = "STATE GOVERNMENT"
+chamber = "senate"
+date = "2023-03-10"
+full_action = "Referred to STATE GOVERNMENT, March 10, 2023 [Senate]"
+pn = "0402"
+seq = 1
+
+[[actions]]
+action = "Reported as committed"
+body = "STATE GOVERNMENT"
+chamber = "senate"
+date = "2023-04-24"
+full_action = "Reported as committed, April 24, 2023 [Senate]"
+pn = "0402"
+seq = 2
+
+[[actions]]
+action = "Laid on the table (Pursuant to Senate Rule 9)"
+chamber = "senate"
+date = "2023-06-06"
+full_action = "Laid on the table (Pursuant to Senate Rule 9), June 6, 2023 [Senate]"
+pn = "0402"
+seq = 3
+
+[[printers_numbers]]
+pn = "0402"
+seq = 1
+
+[[sponsors]]
+member_id = "martin"
+palegis_name = "MARTIN"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "dush"
+palegis_name = "DUSH"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "boscola"
+palegis_name = "BOSCOLA"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "brewster"
+palegis_name = "BREWSTER"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "phillips_hill"
+palegis_name = "PHILLIPS-HILL"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "street"
+palegis_name = "STREET"
+role = "co"
+seq = 5

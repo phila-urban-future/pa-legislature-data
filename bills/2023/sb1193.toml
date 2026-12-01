@@ -1,0 +1,85 @@
+bill_id = "sb1193"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20230SB1193"
+prime_sponsor = "mastriano"
+session_year = "2023"
+status = "Re-referred to APPROPRIATIONS, June 12, 2024 [Senate]"
+title = "An Act amending Title 35 (Health and Safety) of the Pennsylvania Consolidated Statutes, in Commonwealth services, further providing for assistance to fire companies and EMS companies; and, in incentives for municipal volunteers of fire companies and nonprofit emergency medical services agencies, further providing for definitions, for volunteer service credit program, for service record, for certification and for duties of State Fire Commissioner."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2023/sb1193"
+
+[[actions]]
+action = "Referred to"
+body = "VETERANS AFFAIRS AND EMERGENCY PREPAREDNESS"
+chamber = "senate"
+date = "2024-05-03"
+full_action = "Referred to VETERANS AFFAIRS AND EMERGENCY PREPAREDNESS, May 3, 2024 [Senate]"
+pn = "1578"
+seq = 1
+
+[[actions]]
+action = "Reported as amended"
+body = "VETERANS AFFAIRS AND EMERGENCY PREPAREDNESS"
+chamber = "senate"
+date = "2024-06-11"
+full_action = "Reported as amended, June 11, 2024 [Senate]"
+pn = "1717"
+seq = 2
+
+[[actions]]
+action = "First consideration"
+chamber = "senate"
+date = "2024-06-11"
+full_action = "First consideration, June 11, 2024 [Senate]"
+pn = "1717"
+seq = 3
+
+[[actions]]
+action = "Second consideration"
+chamber = "senate"
+date = "2024-06-12"
+full_action = "Second consideration, June 12, 2024 [Senate]"
+pn = "1717"
+seq = 4
+
+[[actions]]
+action = "Re-referred to"
+body = "APPROPRIATIONS"
+chamber = "senate"
+date = "2024-06-12"
+full_action = "Re-referred to APPROPRIATIONS, June 12, 2024 [Senate]"
+pn = "1717"
+seq = 5
+
+[[printers_numbers]]
+pn = "1717"
+seq = 1
+
+[[printers_numbers]]
+pn = "1578"
+seq = 2
+
+[[sponsors]]
+member_id = "mastriano"
+palegis_name = "MASTRIANO"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "pennycuick"
+palegis_name = "PENNYCUICK"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "vogel"
+palegis_name = "VOGEL"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "miller_nick"
+palegis_name = "MILLER"
+role = "co"
+seq = 3

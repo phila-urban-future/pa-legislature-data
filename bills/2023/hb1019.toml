@@ -1,0 +1,77 @@
+bill_id = "hb1019"
+chamber = "house"
+outcome = "died"
+palegis_id = "20230HB1019"
+prime_sponsor = "rigby"
+session_year = "2023"
+status = "Referred to EDUCATION, April 24, 2023 [House]"
+title = "An Act amending the act of March 10, 1949 (P.L.30, No.14), known as the Public School Code of 1949, providing for paraprofessional-to-teacher certification program; and establishing the Paraprofessional-To-Teacher Grant Program."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2023/hb1019"
+
+[[actions]]
+action = "Referred to"
+body = "EDUCATION"
+chamber = "house"
+date = "2023-04-24"
+full_action = "Referred to EDUCATION, April 24, 2023 [House]"
+pn = "1009"
+seq = 1
+
+[[printers_numbers]]
+pn = "1009"
+seq = 1
+
+[[sponsors]]
+member_id = "rigby"
+palegis_name = "RIGBY"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "schmitt"
+palegis_name = "SCHMITT"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "ciresi"
+palegis_name = "CIRESI"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "schlossberg"
+palegis_name = "SCHLOSSBERG"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "freeman"
+palegis_name = "FREEMAN"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "gregory"
+palegis_name = "GREGORY"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "nelson_eric"
+palegis_name = "E. NELSON"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "ortitay"
+palegis_name = "ORTITAY"
+role = "co"
+seq = 7
+
+[[sponsors]]
+member_id = "otten"
+palegis_name = "OTTEN"
+role = "co"
+seq = 8

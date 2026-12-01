@@ -1,0 +1,29 @@
+bill_id = "hr22-ss1"
+chamber = "house"
+outcome = "died"
+palegis_id = "20231HR0022"
+prime_sponsor = "cutler"
+session_year = "2023"
+special_session = 1
+status = "Introduced, Feb. 21, 2023 [House]"
+title = "A Resolution providing for the Operating Rules for Special Session No. 1 (2023) on Providing Justice to Otherwise Barred Victims of Childhood Sexual Abuse."
+type = "House Resolution"
+url = "https://www.palegis.us/legislation/bills/2023/hr22-ss1"
+
+[[actions]]
+action = "Introduced"
+chamber = "house"
+date = "2023-02-21"
+full_action = "Introduced, Feb. 21, 2023 [House]"
+pn = "0005"
+seq = 1
+
+[[printers_numbers]]
+pn = "0005"
+seq = 1
+
+[[sponsors]]
+member_id = "cutler"
+palegis_name = "CUTLER"
+role = "prime"
+seq = 0

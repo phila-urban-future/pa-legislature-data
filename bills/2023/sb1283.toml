@@ -1,0 +1,47 @@
+bill_id = "sb1283"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20230SB1283"
+prime_sponsor = "brewster"
+session_year = "2023"
+status = "Referred to TRANSPORTATION, July 12, 2024 [Senate]"
+title = "An Act amending Title 75 (Vehicles) of the Pennsylvania Consolidated Statutes, in registration of vehicles, providing for special plates for recipients of Vice Presidential Service Badge."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2023/sb1283"
+
+[[actions]]
+action = "Referred to"
+body = "TRANSPORTATION"
+chamber = "senate"
+date = "2024-07-12"
+full_action = "Referred to TRANSPORTATION, July 12, 2024 [Senate]"
+pn = "1823"
+seq = 1
+
+[[printers_numbers]]
+pn = "1823"
+seq = 1
+
+[[sponsors]]
+member_id = "brewster"
+palegis_name = "BREWSTER"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "kane"
+palegis_name = "KANE"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "vogel"
+palegis_name = "VOGEL"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "mastriano"
+palegis_name = "MASTRIANO"
+role = "co"
+seq = 3

@@ -1,0 +1,47 @@
+bill_id = "hb1440"
+chamber = "house"
+outcome = "died"
+palegis_id = "20230HB1440"
+prime_sponsor = "mehaffie"
+session_year = "2023"
+status = "Referred to GAME AND FISHERIES, June 21, 2023 [House]"
+title = "An Act amending Title 34 (Game) of the Pennsylvania Consolidated Statutes, in Pennsylvania Game Commission, further providing for powers and duties of commission; in hunting and furtaking licenses, further providing for classes of licenses and for license costs and fees; and making an editorial change."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2023/hb1440"
+
+[[actions]]
+action = "Referred to"
+body = "GAME AND FISHERIES"
+chamber = "house"
+date = "2023-06-21"
+full_action = "Referred to GAME AND FISHERIES, June 21, 2023 [House]"
+pn = "1640"
+seq = 1
+
+[[printers_numbers]]
+pn = "1640"
+seq = 1
+
+[[sponsors]]
+member_id = "mehaffie"
+palegis_name = "MEHAFFIE"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "adams"
+palegis_name = "ADAMS"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "neilson"
+palegis_name = "NEILSON"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "green"
+palegis_name = "GREEN"
+role = "co"
+seq = 3

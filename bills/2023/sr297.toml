@@ -1,0 +1,67 @@
+bill_id = "sr297"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20230SR0297"
+prime_sponsor = "martin"
+session_year = "2023"
+status = "(Remarks see Senate Journal Page 415-416), June 5, 2024 [Senate]"
+title = 'A Resolution designating May 29, 2024, as "College and Career Savings Day" in Pennsylvania.'
+type = "Senate Resolution"
+url = "https://www.palegis.us/legislation/bills/2023/sr297"
+
+[[actions]]
+action = "Referred to"
+body = "RULES AND EXECUTIVE NOMINATIONS"
+chamber = "senate"
+date = "2024-05-28"
+full_action = "Referred to RULES AND EXECUTIVE NOMINATIONS, May 28, 2024 [Senate]"
+pn = "1642"
+seq = 1
+
+[[actions]]
+action = "(Remarks see Senate Journal Page"
+chamber = "senate"
+date = "2024-06-05"
+full_action = "(Remarks see Senate Journal Page 415-416), June 5, 2024 [Senate]"
+pn = "1642"
+seq = 2
+
+[[printers_numbers]]
+pn = "1642"
+seq = 1
+
+[[sponsors]]
+member_id = "martin"
+palegis_name = "MARTIN"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "laughlin"
+palegis_name = "LAUGHLIN"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "vogel"
+palegis_name = "VOGEL"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "haywood"
+palegis_name = "HAYWOOD"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "brewster"
+palegis_name = "BREWSTER"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "costa"
+palegis_name = "COSTA"
+role = "co"
+seq = 5

@@ -1,0 +1,77 @@
+bill_id = "hr449"
+chamber = "house"
+outcome = "passed"
+palegis_id = "20230HR0449"
+prime_sponsor = "stender"
+session_year = "2023"
+status = "Adopted, June 12, 2024 (200-1) [House]"
+title = 'A Resolution designating the month of June 2024 as "Pennsylvania Municipal Retirement System Month" in Pennsylvania.'
+type = "House Resolution"
+url = "https://www.palegis.us/legislation/bills/2023/hr449"
+
+[[actions]]
+action = "Referred to"
+body = "LOCAL GOVERNMENT"
+chamber = "house"
+date = "2024-05-22"
+full_action = "Referred to LOCAL GOVERNMENT, May 22, 2024 [House]"
+pn = "3158"
+seq = 1
+
+[[actions]]
+action = "Reported as committed"
+body = "LOCAL GOVERNMENT"
+chamber = "house"
+date = "2024-06-05"
+full_action = "Reported as committed, June 5, 2024 [House]"
+pn = "3158"
+seq = 2
+
+[[actions]]
+action = "Adopted"
+chamber = "house"
+date = "2024-06-12"
+full_action = "Adopted, June 12, 2024 (200-1) [House]"
+pn = "3158"
+seq = 3
+tally = "200-1"
+
+[[printers_numbers]]
+pn = "3158"
+seq = 1
+
+[[sponsors]]
+member_id = "stender"
+palegis_name = "STENDER"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "fleming"
+palegis_name = "FLEMING"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "kinsey"
+palegis_name = "KINSEY"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "stehr"
+palegis_name = "STEHR"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "schlossberg"
+palegis_name = "SCHLOSSBERG"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "daley"
+palegis_name = "DALEY"
+role = "co"
+seq = 5

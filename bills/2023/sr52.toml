@@ -1,0 +1,35 @@
+bill_id = "sr52"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20230SR0052"
+prime_sponsor = "dush"
+session_year = "2023"
+status = "Referred to STATE GOVERNMENT, March 14, 2023 [Senate]"
+title = "A Concurrent Resolution establishing a delegation to represent the Commonwealth at the Amendment Convention pursuant to Article V of the Constitution of the United States entitled the Article V Amendment Convention and limited to proposing an amendment to the Constitution of the United States to grant State Legislatures authority to countermand and rescind any mandate issued by any Branch of the Federal Government or their agencies that encroach on states' rights and the personal liberties of their citizens."
+type = "Senate Resolution"
+url = "https://www.palegis.us/legislation/bills/2023/sr52"
+
+[[actions]]
+action = "Referred to"
+body = "STATE GOVERNMENT"
+chamber = "senate"
+date = "2023-03-14"
+full_action = "Referred to STATE GOVERNMENT, March 14, 2023 [Senate]"
+pn = "0444"
+seq = 1
+
+[[printers_numbers]]
+pn = "0444"
+seq = 1
+
+[[sponsors]]
+member_id = "dush"
+palegis_name = "DUSH"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "ward_judy"
+palegis_name = "J. WARD"
+role = "co"
+seq = 1

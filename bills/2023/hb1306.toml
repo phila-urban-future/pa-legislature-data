@@ -1,0 +1,35 @@
+bill_id = "hb1306"
+chamber = "house"
+outcome = "died"
+palegis_id = "20230HB1306"
+prime_sponsor = "scheuren"
+session_year = "2023"
+status = "Referred to FINANCE, June 5, 2023 [House]"
+title = "An Act amending Title 75 (Vehicles) of the Pennsylvania Consolidated Statutes, providing for school vehicle driver tax credit; and making editorial changes."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2023/hb1306"
+
+[[actions]]
+action = "Referred to"
+body = "FINANCE"
+chamber = "house"
+date = "2023-06-05"
+full_action = "Referred to FINANCE, June 5, 2023 [House]"
+pn = "1430"
+seq = 1
+
+[[printers_numbers]]
+pn = "1430"
+seq = 1
+
+[[sponsors]]
+member_id = "scheuren"
+palegis_name = "SCHEUREN"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "conklin"
+palegis_name = "CONKLIN"
+role = "co"
+seq = 1

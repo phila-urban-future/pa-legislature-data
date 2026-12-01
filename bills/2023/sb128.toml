@@ -1,0 +1,47 @@
+bill_id = "sb128"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20230SB0128"
+prime_sponsor = "stefano"
+session_year = "2023"
+status = "Referred to EDUCATION, Jan. 19, 2023 [Senate]"
+title = "An Act amending the act of March 10, 1949 (P.L.30, No.14), known as the Public School Code of 1949, in duties and powers of boards of school directors, providing for posting of offers of employment for certain administrators; and, in intermediate units, providing for posting of offers of employment for certain staff."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2023/sb128"
+
+[[actions]]
+action = "Referred to"
+body = "EDUCATION"
+chamber = "senate"
+date = "2023-01-19"
+full_action = "Referred to EDUCATION, Jan. 19, 2023 [Senate]"
+pn = "0111"
+seq = 1
+
+[[printers_numbers]]
+pn = "0111"
+seq = 1
+
+[[sponsors]]
+member_id = "stefano"
+palegis_name = "STEFANO"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "coleman"
+palegis_name = "COLEMAN"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "mastriano"
+palegis_name = "MASTRIANO"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "aument"
+palegis_name = "AUMENT"
+role = "co"
+seq = 3

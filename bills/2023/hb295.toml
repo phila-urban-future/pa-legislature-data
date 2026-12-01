@@ -1,0 +1,224 @@
+act_number = 30
+bill_id = "hb295"
+chamber = "house"
+outcome = "passed"
+palegis_id = "20230HB0295"
+prime_sponsor = "rabb"
+session_year = "2023"
+status = "Act No. 30 of 2023"
+title = "An Act amending Title 3 (Agriculture) of the Pennsylvania Consolidated Statutes, in soil and plant amendment, further providing for registration, for inspection fees, for tonnage reports and for disposition of funds."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2023/hb295"
+
+[[actions]]
+action = "Referred to"
+body = "AGRICULTURE AND RURAL AFFAIRS"
+chamber = "house"
+date = "2023-03-10"
+full_action = "Referred to AGRICULTURE AND RURAL AFFAIRS, March 10, 2023 [House]"
+pn = "0251"
+seq = 1
+
+[[actions]]
+action = "Reported as committed"
+body = "AGRICULTURE AND RURAL AFFAIRS"
+chamber = "house"
+date = "2023-04-25"
+full_action = "Reported as committed, April 25, 2023 [House]"
+pn = "0251"
+seq = 2
+
+[[actions]]
+action = "First consideration"
+chamber = "house"
+date = "2023-04-25"
+full_action = "First consideration, April 25, 2023 [House]"
+pn = "0251"
+seq = 3
+
+[[actions]]
+action = "Laid on the table"
+chamber = "house"
+date = "2023-04-25"
+full_action = "Laid on the table, April 25, 2023 [House]"
+pn = "0251"
+seq = 4
+
+[[actions]]
+action = "Removed from table"
+chamber = "house"
+date = "2023-05-03"
+full_action = "Removed from table, May 3, 2023 [House]"
+pn = "0251"
+seq = 5
+
+[[actions]]
+action = "Second consideration"
+chamber = "house"
+date = "2023-05-22"
+full_action = "Second consideration, May 22, 2023 [House]"
+pn = "0251"
+seq = 6
+
+[[actions]]
+action = "Re-committed to"
+body = "APPROPRIATIONS"
+chamber = "house"
+date = "2023-05-22"
+full_action = "Re-committed to APPROPRIATIONS, May 22, 2023 [House]"
+pn = "0251"
+seq = 7
+
+[[actions]]
+action = "Re-reported as committed"
+body = "APPROPRIATIONS"
+chamber = "house"
+date = "2023-05-23"
+full_action = "Re-reported as committed, May 23, 2023 [House]"
+pn = "0251"
+seq = 8
+
+[[actions]]
+action = "Third consideration and final passage"
+chamber = "house"
+date = "2023-05-23"
+full_action = "Third consideration and final passage, May 23, 2023 (201-0) [House]"
+pn = "0251"
+seq = 9
+tally = "201-0"
+
+[[actions]]
+action = "In the Senate"
+chamber = "senate"
+full_action = "In the Senate [Senate]"
+pn = "0251"
+seq = 10
+
+[[actions]]
+action = "Referred to"
+body = "AGRICULTURE AND RURAL AFFAIRS"
+chamber = "senate"
+date = "2023-06-02"
+full_action = "Referred to AGRICULTURE AND RURAL AFFAIRS, June 2, 2023 [Senate]"
+pn = "0251"
+seq = 11
+
+[[actions]]
+action = "Reported as committed"
+body = "AGRICULTURE AND RURAL AFFAIRS"
+chamber = "senate"
+date = "2023-10-23"
+full_action = "Reported as committed, Oct. 23, 2023 [Senate]"
+pn = "0251"
+seq = 12
+
+[[actions]]
+action = "First consideration"
+chamber = "senate"
+date = "2023-10-23"
+full_action = "First consideration, Oct. 23, 2023 [Senate]"
+pn = "0251"
+seq = 13
+
+[[actions]]
+action = "Second consideration"
+chamber = "senate"
+date = "2023-10-24"
+full_action = "Second consideration, Oct. 24, 2023 [Senate]"
+pn = "0251"
+seq = 14
+
+[[actions]]
+action = "Re-referred to"
+body = "APPROPRIATIONS"
+chamber = "senate"
+date = "2023-10-24"
+full_action = "Re-referred to APPROPRIATIONS, Oct. 24, 2023 [Senate]"
+pn = "0251"
+seq = 15
+
+[[actions]]
+action = "Re-reported as committed"
+body = "APPROPRIATIONS"
+chamber = "senate"
+date = "2023-10-24"
+full_action = "Re-reported as committed, Oct. 24, 2023 [Senate]"
+pn = "0251"
+seq = 16
+
+[[actions]]
+action = "Third consideration and final passage"
+chamber = "senate"
+date = "2023-11-13"
+full_action = "Third consideration and final passage, Nov. 13, 2023 (50-0) [Senate]"
+pn = "0251"
+seq = 17
+tally = "50-0"
+
+[[actions]]
+action = "Signed in House"
+chamber = "house"
+date = "2023-11-14"
+full_action = "Signed in House, Nov. 14, 2023 [House]"
+pn = "0251"
+seq = 18
+
+[[actions]]
+action = "Signed in Senate"
+chamber = "senate"
+date = "2023-11-14"
+full_action = "Signed in Senate, Nov. 14, 2023 [Senate]"
+pn = "0251"
+seq = 19
+
+[[actions]]
+action = "Presented to the Governor"
+chamber = "governor"
+date = "2023-11-15"
+full_action = "Presented to the Governor, Nov. 15, 2023"
+pn = "0251"
+seq = 20
+
+[[actions]]
+action = "Approved by the Governor"
+chamber = "governor"
+date = "2023-11-21"
+full_action = "Approved by the Governor, Nov. 21, 2023"
+pn = "0251"
+seq = 21
+
+[[actions]]
+action = "Act No."
+chamber = "governor"
+date = "2023-11-21"
+full_action = "Act No. 30 of 2023, Nov. 21, 2023"
+pn = "0251"
+seq = 22
+
+[[printers_numbers]]
+pn = "0251"
+seq = 1
+
+[[sponsors]]
+member_id = "rabb"
+palegis_name = "RABB"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "madden"
+palegis_name = "MADDEN"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "pashinski"
+palegis_name = "PASHINSKI"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "davis"
+palegis_name = "T. DAVIS"
+role = "co"
+seq = 3

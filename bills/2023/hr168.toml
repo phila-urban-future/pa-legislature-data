@@ -1,0 +1,61 @@
+bill_id = "hr168"
+chamber = "house"
+outcome = "passed"
+palegis_id = "20230HR0168"
+prime_sponsor = "cutler"
+session_year = "2023"
+status = "(Remarks see House Journal Page 1088-1089), July 7, 2023 [House]"
+title = "A Resolution amending House Rules 43 and 45, further providing for standing committees and subcommittees and for powers and duties of standing committees and subcommittees."
+type = "House Resolution"
+url = "https://www.palegis.us/legislation/bills/2023/hr168"
+
+[[actions]]
+action = "Referred to"
+body = "RULES"
+chamber = "house"
+date = "2023-06-27"
+full_action = "Referred to RULES, June 27, 2023 [House]"
+pn = "1755"
+seq = 1
+
+[[actions]]
+action = "Reported as committed"
+body = "RULES"
+chamber = "house"
+date = "2023-07-07"
+full_action = "Reported as committed, July 7, 2023 [House]"
+pn = "1755"
+seq = 2
+
+[[actions]]
+action = "Adopted"
+chamber = "house"
+date = "2023-07-07"
+full_action = "Adopted, July 7, 2023 (202-1) [House]"
+pn = "1755"
+seq = 3
+tally = "202-1"
+
+[[actions]]
+action = "(Remarks see House Journal Page"
+chamber = "house"
+date = "2023-07-07"
+full_action = "(Remarks see House Journal Page 1088-1089), July 7, 2023 [House]"
+pn = "1755"
+seq = 4
+
+[[printers_numbers]]
+pn = "1755"
+seq = 1
+
+[[sponsors]]
+member_id = "cutler"
+palegis_name = "CUTLER"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "bradford"
+palegis_name = "BRADFORD"
+role = "co"
+seq = 1

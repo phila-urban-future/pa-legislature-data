@@ -1,0 +1,55 @@
+bill_id = "hr555"
+chamber = "house"
+outcome = "passed"
+palegis_id = "20230HR0555"
+prime_sponsor = "mehaffie"
+session_year = "2023"
+status = "(Remarks see House Journal Page ), Oct. 22, 2024 [House]"
+title = 'A Resolution recognizing October 19, 2024, as "National Move Over Awareness Day" in Pennsylvania.'
+type = "House Resolution"
+url = "https://www.palegis.us/legislation/bills/2023/hr555"
+
+[[actions]]
+action = "Referred to"
+body = "TRANSPORTATION"
+chamber = "house"
+date = "2024-10-04"
+full_action = "Referred to TRANSPORTATION, Oct. 4, 2024 [House]"
+pn = "3713"
+seq = 1
+
+[[actions]]
+action = "Reported as committed"
+body = "TRANSPORTATION"
+chamber = "house"
+date = "2024-10-07"
+full_action = "Reported as committed, Oct. 7, 2024 [House]"
+pn = "3713"
+seq = 2
+
+[[actions]]
+action = "Adopted"
+chamber = "house"
+date = "2024-10-22"
+full_action = "Adopted, Oct. 22, 2024 (201-1) [House]"
+pn = "3713"
+seq = 3
+tally = "201-1"
+
+[[actions]]
+action = "(Remarks see House Journal Page"
+chamber = "house"
+date = "2024-10-22"
+full_action = "(Remarks see House Journal Page ), Oct. 22, 2024 [House]"
+pn = "3713"
+seq = 4
+
+[[printers_numbers]]
+pn = "3713"
+seq = 1
+
+[[sponsors]]
+member_id = "mehaffie"
+palegis_name = "MEHAFFIE"
+role = "prime"
+seq = 0

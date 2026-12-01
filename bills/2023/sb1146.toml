@@ -1,0 +1,35 @@
+bill_id = "sb1146"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20230SB1146"
+prime_sponsor = "laughlin"
+session_year = "2023"
+status = "Referred to JUDICIARY, April 17, 2024 [Senate]"
+title = "An Act amending Title 18 (Crimes and Offenses) of the Pennsylvania Consolidated Statutes, in firearms and other dangerous articles, further providing for licenses."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2023/sb1146"
+
+[[actions]]
+action = "Referred to"
+body = "JUDICIARY"
+chamber = "senate"
+date = "2024-04-17"
+full_action = "Referred to JUDICIARY, April 17, 2024 [Senate]"
+pn = "1526"
+seq = 1
+
+[[printers_numbers]]
+pn = "1526"
+seq = 1
+
+[[sponsors]]
+member_id = "laughlin"
+palegis_name = "LAUGHLIN"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "schwank"
+palegis_name = "SCHWANK"
+role = "co"
+seq = 1

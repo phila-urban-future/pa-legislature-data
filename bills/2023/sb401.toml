@@ -1,0 +1,59 @@
+bill_id = "sb401"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20230SB0401"
+prime_sponsor = "fontana"
+session_year = "2023"
+status = "Referred to STATE GOVERNMENT, March 15, 2023 [Senate]"
+title = "An Act amending the act of June 3, 1937 (P.L.1333, No.320), known as the Pennsylvania Election Code, providing for voting by all-mail; and, in penalties, further providing for violations of provisions relating to absentee and mail-in ballots."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2023/sb401"
+
+[[actions]]
+action = "Referred to"
+body = "STATE GOVERNMENT"
+chamber = "senate"
+date = "2023-03-15"
+full_action = "Referred to STATE GOVERNMENT, March 15, 2023 [Senate]"
+pn = "0491"
+seq = 1
+
+[[printers_numbers]]
+pn = "0491"
+seq = 1
+
+[[sponsors]]
+member_id = "fontana"
+palegis_name = "FONTANA"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "kane"
+palegis_name = "KANE"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "costa"
+palegis_name = "COSTA"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "muth"
+palegis_name = "MUTH"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "collett"
+palegis_name = "COLLETT"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "santarsiero"
+palegis_name = "SANTARSIERO"
+role = "co"
+seq = 5

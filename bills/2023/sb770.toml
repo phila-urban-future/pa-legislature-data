@@ -1,0 +1,130 @@
+bill_id = "sb770"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20230SB0770"
+prime_sponsor = "coleman"
+session_year = "2023"
+status = "Referred to TRANSPORTATION, June 21, 2023 [House]"
+title = "An Act designating a portion of Pennsylvania Route 143 in Lynn Township, Lehigh County, from the intersection of Pennsylvania Route 309 to the border of Berks County, as Heroes Highway, in honor of fallen firefighter Marvin Gruber and Assistant Fire Chief Zachary Paris."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2023/sb770"
+
+[[actions]]
+action = "Referred to"
+body = "TRANSPORTATION"
+chamber = "senate"
+date = "2023-06-05"
+full_action = "Referred to TRANSPORTATION, June 5, 2023 [Senate]"
+pn = "0828"
+seq = 1
+
+[[actions]]
+action = "Reported as committed"
+body = "TRANSPORTATION"
+chamber = "senate"
+date = "2023-06-07"
+full_action = "Reported as committed, June 7, 2023 [Senate]"
+pn = "0828"
+seq = 2
+
+[[actions]]
+action = "First consideration"
+chamber = "senate"
+date = "2023-06-07"
+full_action = "First consideration, June 7, 2023 [Senate]"
+pn = "0828"
+seq = 3
+
+[[actions]]
+action = "Second consideration"
+chamber = "senate"
+date = "2023-06-19"
+full_action = "Second consideration, *opening vote* June 19, 2023 (50-0) [Senate]"
+pn = "0828"
+seq = 4
+tally = "50-0"
+
+[[actions]]
+action = "Third consideration and final passage"
+chamber = "senate"
+date = "2023-06-20"
+full_action = "Third consideration and final passage, June 20, 2023 (50-0) [Senate]"
+pn = "0828"
+seq = 5
+tally = "50-0"
+
+[[actions]]
+action = "(Remarks see Senate Journal Page"
+chamber = "senate"
+date = "2023-06-20"
+full_action = "(Remarks see Senate Journal Page 577), June 20, 2023 [Senate]"
+pn = "0828"
+seq = 6
+
+[[actions]]
+action = "In the House"
+chamber = "house"
+full_action = "In the House [House]"
+pn = "0828"
+seq = 7
+
+[[actions]]
+action = "Referred to"
+body = "TRANSPORTATION"
+chamber = "house"
+date = "2023-06-21"
+full_action = "Referred to TRANSPORTATION, June 21, 2023 [House]"
+pn = "0828"
+seq = 8
+
+[[printers_numbers]]
+pn = "0828"
+seq = 1
+
+[[sponsors]]
+member_id = "coleman"
+palegis_name = "COLEMAN"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "rothman"
+palegis_name = "ROTHMAN"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "phillips_hill"
+palegis_name = "PHILLIPS-HILL"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "langerholc"
+palegis_name = "LANGERHOLC"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "argall"
+palegis_name = "ARGALL"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "martin"
+palegis_name = "MARTIN"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "dush"
+palegis_name = "DUSH"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "costa"
+palegis_name = "COSTA"
+role = "co"
+seq = 7

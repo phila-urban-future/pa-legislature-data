@@ -1,0 +1,53 @@
+bill_id = "hb2164"
+chamber = "house"
+outcome = "died"
+palegis_id = "20230HB2164"
+prime_sponsor = "conklin"
+session_year = "2023"
+status = "Referred to GAMING OVERSIGHT, March 27, 2024 [House]"
+title = "An Act amending the act of December 19, 1988 (P.L.1262, No.156), known as the Local Option Small Games of Chance Act, in tavern gaming, further providing for definitions."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2023/hb2164"
+
+[[actions]]
+action = "Referred to"
+body = "GAMING OVERSIGHT"
+chamber = "house"
+date = "2024-03-27"
+full_action = "Referred to GAMING OVERSIGHT, March 27, 2024 [House]"
+pn = "2815"
+seq = 1
+
+[[printers_numbers]]
+pn = "2815"
+seq = 1
+
+[[sponsors]]
+member_id = "conklin"
+palegis_name = "CONKLIN"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "sanchez"
+palegis_name = "SANCHEZ"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "burgos"
+palegis_name = "BURGOS"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "merski"
+palegis_name = "MERSKI"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "cerrato"
+palegis_name = "CERRATO"
+role = "co"
+seq = 4

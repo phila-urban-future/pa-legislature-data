@@ -1,0 +1,71 @@
+bill_id = "hb2462"
+chamber = "house"
+outcome = "died"
+palegis_id = "20230HB2462"
+prime_sponsor = "delozier"
+session_year = "2023"
+status = "Referred to JUDICIARY, June 28, 2024 [House]"
+title = "An Act amending Title 18 (Crimes and Offenses) of the Pennsylvania Consolidated Statutes, in obstructing governmental operations, further providing for the offense of resisting arrest or other law enforcement."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2023/hb2462"
+
+[[actions]]
+action = "Referred to"
+body = "JUDICIARY"
+chamber = "house"
+date = "2024-06-28"
+full_action = "Referred to JUDICIARY, June 28, 2024 [House]"
+pn = "3447"
+seq = 1
+
+[[printers_numbers]]
+pn = "3447"
+seq = 1
+
+[[sponsors]]
+member_id = "delozier"
+palegis_name = "DELOZIER"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "jozwiak"
+palegis_name = "JOZWIAK"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "gillen"
+palegis_name = "GILLEN"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "gallagher"
+palegis_name = "GALLAGHER"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "mentzer"
+palegis_name = "MENTZER"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "schmitt"
+palegis_name = "SCHMITT"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "smith"
+palegis_name = "SMITH"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "stender"
+palegis_name = "STENDER"
+role = "co"
+seq = 7

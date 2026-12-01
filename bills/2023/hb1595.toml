@@ -1,0 +1,65 @@
+bill_id = "hb1595"
+chamber = "house"
+outcome = "died"
+palegis_id = "20230HB1595"
+prime_sponsor = "boyle"
+session_year = "2023"
+status = "Referred to INSURANCE, July 25, 2023 [House]"
+title = "An Act amending the act of May 17, 1921 (P.L.682, No.284), known as The Insurance Company Law of 1921, in surplus lines, providing for surplus lines fees and further providing for monthly reports."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2023/hb1595"
+
+[[actions]]
+action = "Referred to"
+body = "INSURANCE"
+chamber = "house"
+date = "2023-07-25"
+full_action = "Referred to INSURANCE, July 25, 2023 [House]"
+pn = "1873"
+seq = 1
+
+[[printers_numbers]]
+pn = "1873"
+seq = 1
+
+[[sponsors]]
+member_id = "boyle"
+palegis_name = "BOYLE"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "pickett"
+palegis_name = "PICKETT"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "hill_evans"
+palegis_name = "HILL-EVANS"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "venkat"
+palegis_name = "VENKAT"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "sanchez"
+palegis_name = "SANCHEZ"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "neilson"
+palegis_name = "NEILSON"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "warren"
+palegis_name = "WARREN"
+role = "co"
+seq = 6

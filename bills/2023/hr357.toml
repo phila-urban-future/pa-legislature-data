@@ -1,0 +1,45 @@
+bill_id = "hr357"
+chamber = "house"
+outcome = "passed"
+palegis_id = "20230HR0357"
+prime_sponsor = "stambaugh"
+session_year = "2023"
+status = "(Remarks see House Journal Page ), March 27, 2024 [House]"
+title = "A Resolution honoring the life and achievements of former State Representative Fred Noye."
+type = "House Resolution"
+url = "https://www.palegis.us/legislation/bills/2023/hr357"
+
+[[actions]]
+action = "INTRODUCED AS NONCONTROVERSIAL RESOLUTION UNDER RULE 35"
+chamber = "house"
+date = "2024-03-26"
+full_action = "INTRODUCED AS NONCONTROVERSIAL RESOLUTION UNDER RULE 35, March 26, 2024 [House]"
+pn = "2802"
+seq = 1
+
+[[actions]]
+action = "Adopted"
+chamber = "house"
+date = "2024-03-27"
+full_action = "Adopted, March 27, 2024 (201-0) [House]"
+pn = "2802"
+seq = 2
+tally = "201-0"
+
+[[actions]]
+action = "(Remarks see House Journal Page"
+chamber = "house"
+date = "2024-03-27"
+full_action = "(Remarks see House Journal Page ), March 27, 2024 [House]"
+pn = "2802"
+seq = 3
+
+[[printers_numbers]]
+pn = "2802"
+seq = 1
+
+[[sponsors]]
+member_id = "stambaugh"
+palegis_name = "STAMBAUGH"
+role = "prime"
+seq = 0

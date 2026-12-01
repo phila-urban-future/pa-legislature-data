@@ -1,0 +1,79 @@
+bill_id = "sb122"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20230SB0122"
+prime_sponsor = "langerholc"
+session_year = "2023"
+status = "Referred to TRANSPORTATION, March 7, 2023 [House]"
+title = "An Act designating a bridge, identified as Bridge Key 45701, carrying Pennsylvania Route 403 over the Conemaugh River between Johnstown City and West Taylor Township, Cambria County, as the Captain Raymond W. Callahan, Jr., Memorial Bridge; designating a bridge, identified as Bridge Key 8574, carrying State Route 1021 over Clearfield Creek between Reade Township and White Township, Cambria County, as the CPL Reid Rex Ross 3 BT 26 Marine Reg. Memorial Bridge; designating a bridge, identified as Bridge Key 56008, carrying Pennsylvania Route 403 over Stonycreek River in Johnstown City, Cambria County, as the Sgt. John C. Alaimo Memorial Bridge; designating a bridge, identified as Bridge Key 8444, carrying US Route 219 over Pennsylvania Route 56, also known as Scalp Avenue, in Richland Township, Cambria County, as the PFC Stanley Albert Stys Memorial Bridge; designating a bridge, identified as Bridge Key 8547, located on State Route 1002, Cambria Township, Cambria County, as the PFC Cyril T. Yeckley Memorial Bridge; and making repeals."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2023/sb122"
+
+[[actions]]
+action = "Referred to"
+body = "TRANSPORTATION"
+chamber = "senate"
+date = "2023-01-06"
+full_action = "Referred to TRANSPORTATION, Jan. 6, 2023 [Senate]"
+pn = "0012"
+seq = 1
+
+[[actions]]
+action = "Reported as committed"
+body = "TRANSPORTATION"
+chamber = "senate"
+date = "2023-01-09"
+full_action = "Reported as committed, Jan. 9, 2023 [Senate]"
+pn = "0012"
+seq = 2
+
+[[actions]]
+action = "First consideration"
+chamber = "senate"
+date = "2023-01-09"
+full_action = "First consideration, Jan. 9, 2023 [Senate]"
+pn = "0012"
+seq = 3
+
+[[actions]]
+action = "Second consideration"
+chamber = "senate"
+date = "2023-01-10"
+full_action = "Second consideration, Jan. 10, 2023 [Senate]"
+pn = "0012"
+seq = 4
+
+[[actions]]
+action = "Third consideration and final passage"
+chamber = "senate"
+date = "2023-01-11"
+full_action = "Third consideration and final passage, Jan. 11, 2023 (48-0) [Senate]"
+pn = "0012"
+seq = 5
+tally = "48-0"
+
+[[actions]]
+action = "In the House"
+chamber = "house"
+full_action = "In the House [House]"
+pn = "0012"
+seq = 6
+
+[[actions]]
+action = "Referred to"
+body = "TRANSPORTATION"
+chamber = "house"
+date = "2023-03-07"
+full_action = "Referred to TRANSPORTATION, March 7, 2023 [House]"
+pn = "0012"
+seq = 7
+
+[[printers_numbers]]
+pn = "0012"
+seq = 1
+
+[[sponsors]]
+member_id = "langerholc"
+palegis_name = "LANGERHOLC"
+role = "prime"
+seq = 0

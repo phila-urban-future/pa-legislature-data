@@ -1,0 +1,29 @@
+bill_id = "sb1223"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20230SB1223"
+prime_sponsor = "costa"
+session_year = "2023"
+status = "Referred to STATE GOVERNMENT, May 31, 2024 [Senate]"
+title = "An Act authorizing the Department of General Services, with the approval of the Department of Human Services and the Governor, to grant and convey to the University of Pittsburgh a certain permanent easement through and across lands of the Commonwealth of Pennsylvania in the City of Pittsburgh, Allegheny County, and to accept from the University of Pittsburgh a certain permanent easement through and across lands of the University of Pittsburgh in the City of Pittsburgh, Allegheny County."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2023/sb1223"
+
+[[actions]]
+action = "Referred to"
+body = "STATE GOVERNMENT"
+chamber = "senate"
+date = "2024-05-31"
+full_action = "Referred to STATE GOVERNMENT, May 31, 2024 [Senate]"
+pn = "1662"
+seq = 1
+
+[[printers_numbers]]
+pn = "1662"
+seq = 1
+
+[[sponsors]]
+member_id = "costa"
+palegis_name = "COSTA"
+role = "prime"
+seq = 0

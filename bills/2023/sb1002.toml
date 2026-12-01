@@ -1,0 +1,210 @@
+act_number = 2
+bill_id = "sb1002"
+chamber = "senate"
+outcome = "passed"
+palegis_id = "20230SB1002"
+prime_sponsor = "martin"
+session_year = "2023"
+status = "Act No. 2A of 2024"
+title = "An Act making appropriations from the Professional Licensure Augmentation Account and from restricted revenue accounts within the General Fund to the Department of State for use by the Bureau of Professional and Occupational Affairs in support of the professional licensure boards assigned thereto."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2023/sb1002"
+
+[[actions]]
+action = "Referred to"
+body = "APPROPRIATIONS"
+chamber = "senate"
+date = "2024-03-25"
+full_action = "Referred to APPROPRIATIONS, March 25, 2024 [Senate]"
+pn = "1447"
+seq = 1
+
+[[actions]]
+action = "Reported as committed"
+body = "APPROPRIATIONS"
+chamber = "senate"
+date = "2024-05-07"
+full_action = "Reported as committed, May 7, 2024 [Senate]"
+pn = "1447"
+seq = 2
+
+[[actions]]
+action = "First consideration"
+chamber = "senate"
+date = "2024-05-07"
+full_action = "First consideration, May 7, 2024 [Senate]"
+pn = "1447"
+seq = 3
+
+[[actions]]
+action = "Second consideration"
+chamber = "senate"
+date = "2024-05-08"
+full_action = "Second consideration, May 8, 2024 [Senate]"
+pn = "1447"
+seq = 4
+
+[[actions]]
+action = "Re-committed to"
+body = "APPROPRIATIONS"
+chamber = "senate"
+date = "2024-05-08"
+full_action = "Re-committed to APPROPRIATIONS, May 8, 2024 [Senate]"
+pn = "1447"
+seq = 5
+
+[[actions]]
+action = "Re-reported as amended"
+body = "APPROPRIATIONS"
+chamber = "senate"
+date = "2024-06-24"
+full_action = "Re-reported as amended, June 24, 2024 [Senate]"
+pn = "1759"
+seq = 6
+
+[[actions]]
+action = "Third consideration and final passage"
+chamber = "senate"
+date = "2024-06-25"
+full_action = "Third consideration and final passage, June 25, 2024 (49-1) [Senate]"
+pn = "1759"
+seq = 7
+tally = "49-1"
+
+[[actions]]
+action = "In the House"
+chamber = "house"
+full_action = "In the House [House]"
+pn = "1759"
+seq = 8
+
+[[actions]]
+action = "Referred to"
+body = "APPROPRIATIONS"
+chamber = "house"
+date = "2024-06-26"
+full_action = "Referred to APPROPRIATIONS, June 26, 2024 [House]"
+pn = "1759"
+seq = 9
+
+[[actions]]
+action = "Reported as committed"
+body = "APPROPRIATIONS"
+chamber = "house"
+date = "2024-06-26"
+full_action = "Reported as committed, June 26, 2024 [House]"
+pn = "1759"
+seq = 10
+
+[[actions]]
+action = "First consideration"
+chamber = "house"
+date = "2024-06-26"
+full_action = "First consideration, June 26, 2024 [House]"
+pn = "1759"
+seq = 11
+
+[[actions]]
+action = "Laid on the table"
+chamber = "house"
+date = "2024-06-26"
+full_action = "Laid on the table, June 26, 2024 [House]"
+pn = "1759"
+seq = 12
+
+[[actions]]
+action = "Removed from table"
+chamber = "house"
+date = "2024-06-26"
+full_action = "Removed from table, June 26, 2024 [House]"
+pn = "1759"
+seq = 13
+
+[[actions]]
+action = "Second consideration"
+chamber = "house"
+date = "2024-06-27"
+full_action = "Second consideration, June 27, 2024 [House]"
+pn = "1759"
+seq = 14
+
+[[actions]]
+action = "Re-committed to"
+body = "APPROPRIATIONS"
+chamber = "house"
+date = "2024-06-27"
+full_action = "Re-committed to APPROPRIATIONS, June 27, 2024 [House]"
+pn = "1759"
+seq = 15
+
+[[actions]]
+action = "Re-reported as committed"
+body = "APPROPRIATIONS"
+chamber = "house"
+date = "2024-07-09"
+full_action = "Re-reported as committed, July 9, 2024 [House]"
+pn = "1759"
+seq = 16
+
+[[actions]]
+action = "Third consideration and final passage"
+chamber = "house"
+date = "2024-07-09"
+full_action = "Third consideration and final passage, July 9, 2024 (184-18) [House]"
+pn = "1759"
+seq = 17
+tally = "184-18"
+
+[[actions]]
+action = "Signed in Senate"
+chamber = "senate"
+date = "2024-07-09"
+full_action = "Signed in Senate, July 9, 2024 [Senate]"
+pn = "1759"
+seq = 18
+
+[[actions]]
+action = "Signed in House"
+chamber = "house"
+date = "2024-07-10"
+full_action = "Signed in House, July 10, 2024 [House]"
+pn = "1759"
+seq = 19
+
+[[actions]]
+action = "Presented to the Governor"
+chamber = "governor"
+date = "2024-07-10"
+full_action = "Presented to the Governor, July 10, 2024"
+pn = "1759"
+seq = 20
+
+[[actions]]
+action = "Approved by the Governor"
+chamber = "governor"
+date = "2024-07-10"
+full_action = "Approved by the Governor, July 10, 2024"
+pn = "1759"
+seq = 21
+
+[[actions]]
+action = "Act No."
+chamber = "governor"
+date = "2024-07-10"
+full_action = "Act No. 2A of 2024, July 10, 2024"
+pn = "1759"
+seq = 22
+
+[[printers_numbers]]
+pn = "1759"
+seq = 1
+
+[[printers_numbers]]
+pn = "1447"
+seq = 2
+
+[[sponsors]]
+member_id = "martin"
+palegis_name = "MARTIN"
+role = "prime"
+seq = 0

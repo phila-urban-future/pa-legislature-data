@@ -1,0 +1,163 @@
+bill_id = "sb750"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20230SB0750"
+prime_sponsor = "martin"
+session_year = "2023"
+status = "Referred to EDUCATION, June 28, 2023 [House]"
+title = "An Act amending the act of March 10, 1949 (P.L.30, No.14), known as the Public School Code of 1949, in high schools, providing for Free Application for Federal Student Aid."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2023/sb750"
+
+[[actions]]
+action = "Referred to"
+body = "EDUCATION"
+chamber = "senate"
+date = "2023-06-05"
+full_action = "Referred to EDUCATION, June 5, 2023 [Senate]"
+pn = "0827"
+seq = 1
+
+[[actions]]
+action = "Reported as committed"
+body = "EDUCATION"
+chamber = "senate"
+date = "2023-06-19"
+full_action = "Reported as committed, June 19, 2023 [Senate]"
+pn = "0827"
+seq = 2
+
+[[actions]]
+action = "First consideration"
+chamber = "senate"
+date = "2023-06-19"
+full_action = "First consideration, June 19, 2023 [Senate]"
+pn = "0827"
+seq = 3
+
+[[actions]]
+action = "Second consideration, with amendments"
+chamber = "senate"
+date = "2023-06-26"
+full_action = "Second consideration, with amendments, June 26, 2023 [Senate]"
+pn = "0972"
+seq = 4
+
+[[actions]]
+action = "Re-referred to"
+body = "APPROPRIATIONS"
+chamber = "senate"
+date = "2023-06-26"
+full_action = "Re-referred to APPROPRIATIONS, June 26, 2023 [Senate]"
+pn = "0972"
+seq = 5
+
+[[actions]]
+action = "Re-reported as committed"
+body = "APPROPRIATIONS"
+chamber = "senate"
+date = "2023-06-27"
+full_action = "Re-reported as committed, June 27, 2023 [Senate]"
+pn = "0972"
+seq = 6
+
+[[actions]]
+action = "Third consideration and final passage"
+chamber = "senate"
+date = "2023-06-28"
+full_action = "Third consideration and final passage, June 28, 2023 (46-4) [Senate]"
+pn = "0972"
+seq = 7
+tally = "46-4"
+
+[[actions]]
+action = "(Remarks see Senate Journal Page"
+chamber = "senate"
+date = "2023-06-28"
+full_action = "(Remarks see Senate Journal Page 676), June 28, 2023 [Senate]"
+pn = "0972"
+seq = 8
+
+[[actions]]
+action = "In the House"
+chamber = "house"
+full_action = "In the House [House]"
+pn = "0972"
+seq = 9
+
+[[actions]]
+action = "Referred to"
+body = "EDUCATION"
+chamber = "house"
+date = "2023-06-28"
+full_action = "Referred to EDUCATION, June 28, 2023 [House]"
+pn = "0972"
+seq = 10
+
+[[printers_numbers]]
+pn = "0972"
+seq = 1
+
+[[printers_numbers]]
+pn = "0827"
+seq = 2
+
+[[sponsors]]
+member_id = "martin"
+palegis_name = "MARTIN"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "argall"
+palegis_name = "ARGALL"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "aument"
+palegis_name = "AUMENT"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "bartolotta"
+palegis_name = "BARTOLOTTA"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "boscola"
+palegis_name = "BOSCOLA"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "brewster"
+palegis_name = "BREWSTER"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "culver"
+palegis_name = "CULVER"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "fontana"
+palegis_name = "FONTANA"
+role = "co"
+seq = 7
+
+[[sponsors]]
+member_id = "miller_nick"
+palegis_name = "MILLER"
+role = "co"
+seq = 8
+
+[[sponsors]]
+member_id = "santarsiero"
+palegis_name = "SANTARSIERO"
+role = "co"
+seq = 9

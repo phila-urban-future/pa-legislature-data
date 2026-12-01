@@ -1,0 +1,38 @@
+bill_id = "hr492"
+chamber = "house"
+outcome = "died"
+palegis_id = "20230HR0492"
+prime_sponsor = "burns"
+session_year = "2023"
+status = "Reported as committed, July 5, 2024 [House]"
+title = "House Concurrent Regulatory Review Resolution disapproving the Department of State, Bureau of Professional and Occupational Affairs regulations on Consideration of Criminal Convictions. (Editorial Note: Final action by the House on this resolution must occur within 30 calendar days or 10 legislative days following its date of report from committee, whichever is later.)"
+type = "House Resolution"
+url = "https://www.palegis.us/legislation/bills/2023/hr492"
+
+[[actions]]
+action = "Referred to"
+body = "PROFESSIONAL LICENSURE"
+chamber = "house"
+date = "2024-07-01"
+full_action = "Referred to PROFESSIONAL LICENSURE, July 1, 2024 [House]"
+pn = "3465"
+seq = 1
+
+[[actions]]
+action = "Reported as committed"
+body = "PROFESSIONAL LICENSURE"
+chamber = "house"
+date = "2024-07-05"
+full_action = "Reported as committed, July 5, 2024 [House]"
+pn = "3465"
+seq = 2
+
+[[printers_numbers]]
+pn = "3465"
+seq = 1
+
+[[sponsors]]
+member_id = "burns"
+palegis_name = "BURNS"
+role = "prime"
+seq = 0

@@ -1,0 +1,41 @@
+bill_id = "sb1032"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20230SB1032"
+prime_sponsor = "flynn"
+session_year = "2023"
+status = "Referred to TRANSPORTATION, Jan. 8, 2024 [Senate]"
+title = "An Act amending Title 75 (Vehicles) of the Pennsylvania Consolidated Statutes, in general provisions, further providing for definitions; in licensing of drivers, further providing for issuance and content of driver's license and for carrying and exhibiting driver's license on demand; and, in fees, further providing for driver's license and learner's permit."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2023/sb1032"
+
+[[actions]]
+action = "Referred to"
+body = "TRANSPORTATION"
+chamber = "senate"
+date = "2024-01-08"
+full_action = "Referred to TRANSPORTATION, Jan. 8, 2024 [Senate]"
+pn = "1318"
+seq = 1
+
+[[printers_numbers]]
+pn = "1318"
+seq = 1
+
+[[sponsors]]
+member_id = "flynn"
+palegis_name = "FLYNN"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "fontana"
+palegis_name = "FONTANA"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "costa"
+palegis_name = "COSTA"
+role = "co"
+seq = 2

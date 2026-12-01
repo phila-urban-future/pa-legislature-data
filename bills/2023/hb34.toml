@@ -1,0 +1,47 @@
+bill_id = "hb34"
+chamber = "house"
+outcome = "died"
+palegis_id = "20230HB0034"
+prime_sponsor = "maloney"
+session_year = "2023"
+status = "Referred to LOCAL GOVERNMENT, March 7, 2023 [House]"
+title = "An Act amending the act of July 31, 1968 (P.L.805, No.247), known as the Pennsylvania Municipalities Planning Code, in subdivision and land development, providing for nonbuilding lots."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2023/hb34"
+
+[[actions]]
+action = "Referred to"
+body = "LOCAL GOVERNMENT"
+chamber = "house"
+date = "2023-03-07"
+full_action = "Referred to LOCAL GOVERNMENT, March 7, 2023 [House]"
+pn = "0120"
+seq = 1
+
+[[printers_numbers]]
+pn = "0120"
+seq = 1
+
+[[sponsors]]
+member_id = "maloney"
+palegis_name = "MALONEY"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "moul"
+palegis_name = "MOUL"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "rowe"
+palegis_name = "ROWE"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "zimmerman"
+palegis_name = "ZIMMERMAN"
+role = "co"
+seq = 3

@@ -1,0 +1,41 @@
+bill_id = "hb991"
+chamber = "house"
+outcome = "died"
+palegis_id = "20230HB0991"
+prime_sponsor = "bonner"
+session_year = "2023"
+status = "Referred to ENVIRONMENTAL RESOURCES AND ENERGY, April 24, 2023 [House]"
+title = "An Act amending the act of July 7, 1980 (P.L.380, No.97), known as the Solid Waste Management Act, in general provisions, providing for areas where landfills are prohibited."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2023/hb991"
+
+[[actions]]
+action = "Referred to"
+body = "ENVIRONMENTAL RESOURCES AND ENERGY"
+chamber = "house"
+date = "2023-04-24"
+full_action = "Referred to ENVIRONMENTAL RESOURCES AND ENERGY, April 24, 2023 [House]"
+pn = "1004"
+seq = 1
+
+[[printers_numbers]]
+pn = "1004"
+seq = 1
+
+[[sponsors]]
+member_id = "bonner"
+palegis_name = "BONNER"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "jozwiak"
+palegis_name = "JOZWIAK"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "zimmerman"
+palegis_name = "ZIMMERMAN"
+role = "co"
+seq = 2

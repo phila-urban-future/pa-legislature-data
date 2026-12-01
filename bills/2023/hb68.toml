@@ -1,0 +1,53 @@
+bill_id = "hb68"
+chamber = "house"
+outcome = "died"
+palegis_id = "20230HB0068"
+prime_sponsor = "roae"
+session_year = "2023"
+status = "Referred to VETERANS AFFAIRS AND EMERGENCY PREPAREDNESS, March 7, 2023 [House]"
+title = "An Act amending Title 75 (Vehicles) of the Pennsylvania Consolidated Statutes, in fees, further providing for fee for local use."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2023/hb68"
+
+[[actions]]
+action = "Referred to"
+body = "VETERANS AFFAIRS AND EMERGENCY PREPAREDNESS"
+chamber = "house"
+date = "2023-03-07"
+full_action = "Referred to VETERANS AFFAIRS AND EMERGENCY PREPAREDNESS, March 7, 2023 [House]"
+pn = "0057"
+seq = 1
+
+[[printers_numbers]]
+pn = "0057"
+seq = 1
+
+[[sponsors]]
+member_id = "roae"
+palegis_name = "ROAE"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "james"
+palegis_name = "JAMES"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "smith"
+palegis_name = "SMITH"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "armanini"
+palegis_name = "ARMANINI"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "krupa"
+palegis_name = "KRUPA"
+role = "co"
+seq = 4

@@ -1,0 +1,129 @@
+bill_id = "hr41"
+chamber = "house"
+outcome = "died"
+palegis_id = "20230HR0041"
+prime_sponsor = "ciresi"
+session_year = "2023"
+status = "Referred to STATE GOVERNMENT, July 6, 2023 [Senate]"
+title = "A Concurrent Resolution establishing the Pennsylvania State Song Commission to study the history of the State song of the Commonwealth, solicit submissions for a new State song and recommend changes to the State song."
+type = "House Resolution"
+url = "https://www.palegis.us/legislation/bills/2023/hr41"
+
+[[actions]]
+action = "Referred to"
+body = "STATE GOVERNMENT"
+chamber = "house"
+date = "2023-03-21"
+full_action = "Referred to STATE GOVERNMENT, March 21, 2023 [House]"
+pn = "0602"
+seq = 1
+
+[[actions]]
+action = "Reported as committed"
+body = "STATE GOVERNMENT"
+chamber = "house"
+date = "2023-06-05"
+full_action = "Reported as committed, June 5, 2023 [House]"
+pn = "0602"
+seq = 2
+
+[[actions]]
+action = "Amended and Adopted"
+chamber = "house"
+date = "2023-06-29"
+full_action = "Amended and Adopted, June 29, 2023 (138-64) [House]"
+pn = "1790"
+seq = 3
+tally = "138-64"
+
+[[actions]]
+action = "(Remarks see House Journal Page"
+chamber = "house"
+date = "2023-06-29"
+full_action = "(Remarks see House Journal Page 961-966), June 29, 2023 [House]"
+pn = "1790"
+seq = 4
+
+[[actions]]
+action = "In the Senate"
+chamber = "senate"
+full_action = "In the Senate [Senate]"
+pn = "1790"
+seq = 5
+
+[[actions]]
+action = "Referred to"
+body = "STATE GOVERNMENT"
+chamber = "senate"
+date = "2023-07-06"
+full_action = "Referred to STATE GOVERNMENT, July 6, 2023 [Senate]"
+pn = "1790"
+seq = 6
+
+[[printers_numbers]]
+pn = "1790"
+seq = 1
+
+[[printers_numbers]]
+pn = "0602"
+seq = 2
+
+[[sponsors]]
+member_id = "ciresi"
+palegis_name = "CIRESI"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "sanchez"
+palegis_name = "SANCHEZ"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "guenst"
+palegis_name = "GUENST"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "solomon"
+palegis_name = "SOLOMON"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "delloso"
+palegis_name = "DELLOSO"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "neilson"
+palegis_name = "NEILSON"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "conklin"
+palegis_name = "CONKLIN"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "green"
+palegis_name = "GREEN"
+role = "co"
+seq = 7
+
+[[sponsors]]
+member_id = "webster"
+palegis_name = "WEBSTER"
+role = "co"
+seq = 8
+
+[[sponsors]]
+member_id = "cerrato"
+palegis_name = "CERRATO"
+role = "co"
+seq = 9

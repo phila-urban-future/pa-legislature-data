@@ -1,0 +1,145 @@
+bill_id = "sb373"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20230SB0373"
+prime_sponsor = "baker"
+session_year = "2023"
+status = "Referred to FINANCE, Sept. 19, 2023 [House]"
+title = "An Act amending the act of August 26, 1971 (P.L.351, No.91), known as the State Lottery Law, in State lottery, further providing for definitions and providing for disclosure of certain prizewinner identities."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2023/sb373"
+
+[[actions]]
+action = "Referred to"
+body = "COMMUNITY, ECONOMIC AND RECREATIONAL DEVELOPMENT"
+chamber = "senate"
+date = "2023-02-21"
+full_action = "Referred to COMMUNITY, ECONOMIC AND RECREATIONAL DEVELOPMENT, Feb. 21, 2023 [Senate]"
+pn = "0316"
+seq = 1
+
+[[actions]]
+action = "Reported as committed"
+body = "COMMUNITY, ECONOMIC AND RECREATIONAL DEVELOPMENT"
+chamber = "senate"
+date = "2023-06-22"
+full_action = "Reported as committed, June 22, 2023 [Senate]"
+pn = "0316"
+seq = 2
+
+[[actions]]
+action = "First consideration"
+chamber = "senate"
+date = "2023-06-22"
+full_action = "First consideration, June 22, 2023 [Senate]"
+pn = "0316"
+seq = 3
+
+[[actions]]
+action = "Second consideration"
+chamber = "senate"
+date = "2023-08-30"
+full_action = "Second consideration, Aug. 30, 2023 [Senate]"
+pn = "0316"
+seq = 4
+
+[[actions]]
+action = "Re-referred to"
+body = "APPROPRIATIONS"
+chamber = "senate"
+date = "2023-08-30"
+full_action = "Re-referred to APPROPRIATIONS, Aug. 30, 2023 [Senate]"
+pn = "0316"
+seq = 5
+
+[[actions]]
+action = "Re-reported as committed"
+body = "APPROPRIATIONS"
+chamber = "senate"
+date = "2023-09-18"
+full_action = "Re-reported as committed, Sept. 18, 2023 [Senate]"
+pn = "0316"
+seq = 6
+
+[[actions]]
+action = "Third consideration and final passage"
+chamber = "senate"
+date = "2023-09-18"
+full_action = "Third consideration and final passage, Sept. 18, 2023 (45-0) [Senate]"
+pn = "0316"
+seq = 7
+tally = "45-0"
+
+[[actions]]
+action = "In the House"
+chamber = "house"
+full_action = "In the House [House]"
+pn = "0316"
+seq = 8
+
+[[actions]]
+action = "Referred to"
+body = "FINANCE"
+chamber = "house"
+date = "2023-09-19"
+full_action = "Referred to FINANCE, Sept. 19, 2023 [House]"
+pn = "0316"
+seq = 9
+
+[[printers_numbers]]
+pn = "0316"
+seq = 1
+
+[[sponsors]]
+member_id = "baker"
+palegis_name = "BAKER"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "stefano"
+palegis_name = "STEFANO"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "dillon"
+palegis_name = "DILLON"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "bartolotta"
+palegis_name = "BARTOLOTTA"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "kane"
+palegis_name = "KANE"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "brown_rosemary"
+palegis_name = "BROWN"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "brewster"
+palegis_name = "BREWSTER"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "laughlin"
+palegis_name = "LAUGHLIN"
+role = "co"
+seq = 7
+
+[[sponsors]]
+member_id = "robinson"
+palegis_name = "ROBINSON"
+role = "co"
+seq = 8

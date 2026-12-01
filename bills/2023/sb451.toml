@@ -1,0 +1,83 @@
+bill_id = "sb451"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20230SB0451"
+prime_sponsor = "tartaglione"
+session_year = "2023"
+status = "Referred to STATE GOVERNMENT, March 14, 2023 [Senate]"
+title = "An Act amending Title 71 (State Government) of the Pennsylvania Consolidated Statutes, in selection of employees for entrance to or promotion in classified service, providing for additional points in grading civil service examinations of applicants with disabilities."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2023/sb451"
+
+[[actions]]
+action = "Referred to"
+body = "STATE GOVERNMENT"
+chamber = "senate"
+date = "2023-03-14"
+full_action = "Referred to STATE GOVERNMENT, March 14, 2023 [Senate]"
+pn = "0433"
+seq = 1
+
+[[printers_numbers]]
+pn = "0433"
+seq = 1
+
+[[sponsors]]
+member_id = "tartaglione"
+palegis_name = "TARTAGLIONE"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "bartolotta"
+palegis_name = "BARTOLOTTA"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "brewster"
+palegis_name = "BREWSTER"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "kane"
+palegis_name = "KANE"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "fontana"
+palegis_name = "FONTANA"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "dillon"
+palegis_name = "DILLON"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "pennycuick"
+palegis_name = "PENNYCUICK"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "costa"
+palegis_name = "COSTA"
+role = "co"
+seq = 7
+
+[[sponsors]]
+member_id = "cappelletti"
+palegis_name = "CAPPELLETTI"
+role = "co"
+seq = 8
+
+[[sponsors]]
+member_id = "street"
+palegis_name = "STREET"
+role = "co"
+seq = 9

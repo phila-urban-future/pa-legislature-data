@@ -1,0 +1,29 @@
+bill_id = "sb311"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20230SB0311"
+prime_sponsor = "hughes"
+session_year = "2023"
+status = "Referred to APPROPRIATIONS, March 28, 2023 [Senate]"
+title = "An Act providing for funding for State-related universities for the fiscal year beginning July 1, 2023, and ending June 30, 2024, for costs basis, for frequency of payments and for recordkeeping requirements; imposing a duty on the Auditor General; providing for financial statements and for the Agricultural College Land Scrip Fund; and making appropriations."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2023/sb311"
+
+[[actions]]
+action = "Referred to"
+body = "APPROPRIATIONS"
+chamber = "senate"
+date = "2023-03-28"
+full_action = "Referred to APPROPRIATIONS, March 28, 2023 [Senate]"
+pn = "0547"
+seq = 1
+
+[[printers_numbers]]
+pn = "0547"
+seq = 1
+
+[[sponsors]]
+member_id = "hughes"
+palegis_name = "HUGHES"
+role = "prime"
+seq = 0

@@ -1,0 +1,80 @@
+bill_id = "hr523"
+chamber = "house"
+outcome = "died"
+palegis_id = "20230HR0523"
+prime_sponsor = "rapp"
+session_year = "2023"
+status = "Reported as committed, Oct. 2, 2024 [House]"
+title = 'A Resolution designating the week of September 15 through 21, 2024, as "Surgical Technologist Week" in Pennsylvania.'
+type = "House Resolution"
+url = "https://www.palegis.us/legislation/bills/2023/hr523"
+
+[[actions]]
+action = "Referred to"
+body = "HEALTH"
+chamber = "house"
+date = "2024-09-17"
+full_action = "Referred to HEALTH, Sept. 17, 2024 [House]"
+pn = "3612"
+seq = 1
+
+[[actions]]
+action = "Reported as committed"
+body = "HEALTH"
+chamber = "house"
+date = "2024-10-02"
+full_action = "Reported as committed, Oct. 2, 2024 [House]"
+pn = "3612"
+seq = 2
+
+[[printers_numbers]]
+pn = "3612"
+seq = 1
+
+[[sponsors]]
+member_id = "rapp"
+palegis_name = "RAPP"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "rossi"
+palegis_name = "ROSSI"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "venkat"
+palegis_name = "VENKAT"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "stehr"
+palegis_name = "STEHR"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "zimmerman"
+palegis_name = "ZIMMERMAN"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "vitali"
+palegis_name = "VITALI"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "pickett"
+palegis_name = "PICKETT"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "causer"
+palegis_name = "CAUSER"
+role = "co"
+seq = 7

@@ -1,0 +1,47 @@
+bill_id = "sb1309"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20230SB1309"
+prime_sponsor = "phillips_hill"
+session_year = "2023"
+status = "Referred to STATE GOVERNMENT, Sept. 10, 2024 [Senate]"
+title = "An Act amending Title 45 (Legal Notices) of the Pennsylvania Consolidated Statutes, in legal advertising, providing for disclosure of taxpayer-funded advertising and public notices."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2023/sb1309"
+
+[[actions]]
+action = "Referred to"
+body = "STATE GOVERNMENT"
+chamber = "senate"
+date = "2024-09-10"
+full_action = "Referred to STATE GOVERNMENT, Sept. 10, 2024 [Senate]"
+pn = "1865"
+seq = 1
+
+[[printers_numbers]]
+pn = "1865"
+seq = 1
+
+[[sponsors]]
+member_id = "phillips_hill"
+palegis_name = "PHILLIPS-HILL"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "aument"
+palegis_name = "AUMENT"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "vogel"
+palegis_name = "VOGEL"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "brown_rosemary"
+palegis_name = "BROWN"
+role = "co"
+seq = 3

@@ -1,0 +1,35 @@
+bill_id = "hb1060"
+chamber = "house"
+outcome = "died"
+palegis_id = "20230HB1060"
+prime_sponsor = "delozier"
+session_year = "2023"
+status = "Referred to LABOR AND INDUSTRY, April 28, 2023 [House]"
+title = "An Act amending Title 35 (Health and Safety) of the Pennsylvania Consolidated Statutes, in COVID-19 enforcement officer disability benefits, further providing for enforcement officer disability benefits."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2023/hb1060"
+
+[[actions]]
+action = "Referred to"
+body = "LABOR AND INDUSTRY"
+chamber = "house"
+date = "2023-04-28"
+full_action = "Referred to LABOR AND INDUSTRY, April 28, 2023 [House]"
+pn = "1074"
+seq = 1
+
+[[printers_numbers]]
+pn = "1074"
+seq = 1
+
+[[sponsors]]
+member_id = "delozier"
+palegis_name = "DELOZIER"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "james"
+palegis_name = "JAMES"
+role = "co"
+seq = 1

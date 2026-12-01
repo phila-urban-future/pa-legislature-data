@@ -1,0 +1,59 @@
+bill_id = "hb1796"
+chamber = "house"
+outcome = "died"
+palegis_id = "20230HB1796"
+prime_sponsor = "stambaugh"
+session_year = "2023"
+status = "Referred to TRANSPORTATION, Oct. 27, 2023 [House]"
+title = "An Act amending the act of June 1, 1945 (P.L.1242, No.428), known as the State Highway Law, in construction, improvement, maintenance and repair of State highways, further providing for duty on Department of Highways."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2023/hb1796"
+
+[[actions]]
+action = "Referred to"
+body = "TRANSPORTATION"
+chamber = "house"
+date = "2023-10-27"
+full_action = "Referred to TRANSPORTATION, Oct. 27, 2023 [House]"
+pn = "2213"
+seq = 1
+
+[[printers_numbers]]
+pn = "2213"
+seq = 1
+
+[[sponsors]]
+member_id = "stambaugh"
+palegis_name = "STAMBAUGH"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "hamm"
+palegis_name = "HAMM"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "jones_mike"
+palegis_name = "M. JONES"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "lawrence"
+palegis_name = "LAWRENCE"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "gillen"
+palegis_name = "GILLEN"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "zimmerman"
+palegis_name = "ZIMMERMAN"
+role = "co"
+seq = 5

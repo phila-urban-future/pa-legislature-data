@@ -1,0 +1,83 @@
+bill_id = "hb2046"
+chamber = "house"
+outcome = "died"
+palegis_id = "20230HB2046"
+prime_sponsor = "ciresi"
+session_year = "2023"
+status = "Referred to STATE GOVERNMENT, Feb. 20, 2024 [House]"
+title = "An Act amending the act of June 3, 1937 (P.L.1333, No.320), known as the Pennsylvania Election Code, in nomination of candidates, further providing for petition may consist of several sheets and statement of circulator."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2023/hb2046"
+
+[[actions]]
+action = "Referred to"
+body = "STATE GOVERNMENT"
+chamber = "house"
+date = "2024-02-20"
+full_action = "Referred to STATE GOVERNMENT, Feb. 20, 2024 [House]"
+pn = "2613"
+seq = 1
+
+[[printers_numbers]]
+pn = "2613"
+seq = 1
+
+[[sponsors]]
+member_id = "ciresi"
+palegis_name = "CIRESI"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "webster"
+palegis_name = "WEBSTER"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "guenst"
+palegis_name = "GUENST"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "hill_evans"
+palegis_name = "HILL-EVANS"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "boyd"
+palegis_name = "BOYD"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "donahue"
+palegis_name = "DONAHUE"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "daley"
+palegis_name = "DALEY"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "shusterman"
+palegis_name = "SHUSTERMAN"
+role = "co"
+seq = 7
+
+[[sponsors]]
+member_id = "green"
+palegis_name = "GREEN"
+role = "co"
+seq = 8
+
+[[sponsors]]
+member_id = "cerrato"
+palegis_name = "CERRATO"
+role = "co"
+seq = 9

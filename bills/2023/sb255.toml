@@ -1,0 +1,105 @@
+bill_id = "sb255"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20230SB0255"
+prime_sponsor = "farry"
+session_year = "2023"
+status = "Re-referred to APPROPRIATIONS, April 26, 2023 [Senate]"
+title = "An Act amending Title 65 (Public Officers) of the Pennsylvania Consolidated Statutes, in ethics standards and financial disclosure, further providing for statement of financial interests required to be filed."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2023/sb255"
+
+[[actions]]
+action = "Referred to"
+body = "STATE GOVERNMENT"
+chamber = "senate"
+date = "2023-01-31"
+full_action = "Referred to STATE GOVERNMENT, Jan. 31, 2023 [Senate]"
+pn = "0218"
+seq = 1
+
+[[actions]]
+action = "Reported as committed"
+body = "STATE GOVERNMENT"
+chamber = "senate"
+date = "2023-04-25"
+full_action = "Reported as committed, April 25, 2023 [Senate]"
+pn = "0218"
+seq = 2
+
+[[actions]]
+action = "First consideration"
+chamber = "senate"
+date = "2023-04-25"
+full_action = "First consideration, April 25, 2023 [Senate]"
+pn = "0218"
+seq = 3
+
+[[actions]]
+action = "Second consideration"
+chamber = "senate"
+date = "2023-04-26"
+full_action = "Second consideration, April 26, 2023 [Senate]"
+pn = "0218"
+seq = 4
+
+[[actions]]
+action = "Re-referred to"
+body = "APPROPRIATIONS"
+chamber = "senate"
+date = "2023-04-26"
+full_action = "Re-referred to APPROPRIATIONS, April 26, 2023 [Senate]"
+pn = "0218"
+seq = 5
+
+[[printers_numbers]]
+pn = "0218"
+seq = 1
+
+[[sponsors]]
+member_id = "farry"
+palegis_name = "FARRY"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "pennycuick"
+palegis_name = "PENNYCUICK"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "fontana"
+palegis_name = "FONTANA"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "dillon"
+palegis_name = "DILLON"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "baker"
+palegis_name = "BAKER"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "costa"
+palegis_name = "COSTA"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "aument"
+palegis_name = "AUMENT"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "robinson"
+palegis_name = "ROBINSON"
+role = "co"
+seq = 7

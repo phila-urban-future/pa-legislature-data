@@ -1,0 +1,47 @@
+bill_id = "hb1002"
+chamber = "house"
+outcome = "died"
+palegis_id = "20230HB1002"
+prime_sponsor = "rabb"
+session_year = "2023"
+status = "Referred to HUMAN SERVICES, May 5, 2023 [House]"
+title = "An Act amending the act of June 13, 1967 (P.L.31, No.21), known as the Human Services Code, in departmental powers and duties as to licensing, further providing for definitions and providing for inspection for continuing conformity to license."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2023/hb1002"
+
+[[actions]]
+action = "Referred to"
+body = "HUMAN SERVICES"
+chamber = "house"
+date = "2023-05-05"
+full_action = "Referred to HUMAN SERVICES, May 5, 2023 [House]"
+pn = "1155"
+seq = 1
+
+[[printers_numbers]]
+pn = "1155"
+seq = 1
+
+[[sponsors]]
+member_id = "rabb"
+palegis_name = "RABB"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "sanchez"
+palegis_name = "SANCHEZ"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "madden"
+palegis_name = "MADDEN"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "hill_evans"
+palegis_name = "HILL-EVANS"
+role = "co"
+seq = 3

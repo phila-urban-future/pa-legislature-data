@@ -1,0 +1,82 @@
+bill_id = "hr271"
+chamber = "house"
+outcome = "died"
+palegis_id = "20230HR0271"
+prime_sponsor = "hogan"
+session_year = "2023"
+status = "Laid on the table (Pursuant to House Rule 71), April 17, 2024 [House]"
+title = "A Resolution urging the Congress of the United States to adequately and immediately replenish the Federal Emergency Management Agency's Disaster Relief Fund."
+type = "House Resolution"
+url = "https://www.palegis.us/legislation/bills/2023/hr271"
+
+[[actions]]
+action = "Referred to"
+body = "VETERANS AFFAIRS AND EMERGENCY PREPAREDNESS"
+chamber = "house"
+date = "2023-11-30"
+full_action = "Referred to VETERANS AFFAIRS AND EMERGENCY PREPAREDNESS, Nov. 30, 2023 [House]"
+pn = "2352"
+seq = 1
+
+[[actions]]
+action = "Reported as committed"
+body = "VETERANS AFFAIRS AND EMERGENCY PREPAREDNESS"
+chamber = "house"
+date = "2023-12-12"
+full_action = "Reported as committed, Dec. 12, 2023 [House]"
+pn = "2352"
+seq = 2
+
+[[actions]]
+action = "Laid on the table (Pursuant to House Rule 71)"
+chamber = "house"
+date = "2024-04-17"
+full_action = "Laid on the table (Pursuant to House Rule 71), April 17, 2024 [House]"
+pn = "2352"
+seq = 3
+
+[[printers_numbers]]
+pn = "2352"
+seq = 1
+
+[[sponsors]]
+member_id = "hogan"
+palegis_name = "HOGAN"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "pickett"
+palegis_name = "PICKETT"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "kazeem"
+palegis_name = "KAZEEM"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "donahue"
+palegis_name = "DONAHUE"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "ciresi"
+palegis_name = "CIRESI"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "gillen"
+palegis_name = "GILLEN"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "rowe"
+palegis_name = "ROWE"
+role = "co"
+seq = 6

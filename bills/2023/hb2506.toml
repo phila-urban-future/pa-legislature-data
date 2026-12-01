@@ -1,0 +1,65 @@
+bill_id = "hb2506"
+chamber = "house"
+outcome = "died"
+palegis_id = "20230HB2506"
+prime_sponsor = "schlegel"
+session_year = "2023"
+status = "Referred to CHILDREN AND YOUTH, July 23, 2024 [House]"
+title = "An Act amending Title 23 (Domestic Relations) of the Pennsylvania Consolidated Statutes, in support matters generally, further providing for support guideline; and, in child custody, further providing for definitions, for award of custody and for presumption in cases concerning primary physical custody."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2023/hb2506"
+
+[[actions]]
+action = "Referred to"
+body = "CHILDREN AND YOUTH"
+chamber = "house"
+date = "2024-07-23"
+full_action = "Referred to CHILDREN AND YOUTH, July 23, 2024 [House]"
+pn = "3524"
+seq = 1
+
+[[printers_numbers]]
+pn = "3524"
+seq = 1
+
+[[sponsors]]
+member_id = "schlegel"
+palegis_name = "SCHLEGEL"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "krupa"
+palegis_name = "KRUPA"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "roae"
+palegis_name = "ROAE"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "diamond"
+palegis_name = "DIAMOND"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "kauffman"
+palegis_name = "KAUFFMAN"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "jozwiak"
+palegis_name = "JOZWIAK"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "rowe"
+palegis_name = "ROWE"
+role = "co"
+seq = 6

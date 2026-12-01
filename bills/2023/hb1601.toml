@@ -1,0 +1,277 @@
+bill_id = "hb1601"
+chamber = "house"
+outcome = "died"
+palegis_id = "20230HB1601"
+prime_sponsor = "kinkead"
+session_year = "2023"
+status = "Referred to JUDICIARY, April 5, 2024 [Senate]"
+title = "An Act amending Title 61 (Prisons and Parole) of the Pennsylvania Consolidated Statutes, establishing the Identification Upon Reentry Program."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2023/hb1601"
+
+[[actions]]
+action = "Referred to"
+body = "JUDICIARY"
+chamber = "house"
+date = "2023-08-07"
+full_action = "Referred to JUDICIARY, Aug. 7, 2023 [House]"
+pn = "1882"
+seq = 1
+
+[[actions]]
+action = "Reported as committed"
+body = "JUDICIARY"
+chamber = "house"
+date = "2023-10-18"
+full_action = "Reported as committed, Oct. 18, 2023 [House]"
+pn = "1882"
+seq = 2
+
+[[actions]]
+action = "First consideration"
+chamber = "house"
+date = "2023-10-18"
+full_action = "First consideration, Oct. 18, 2023 [House]"
+pn = "1882"
+seq = 3
+
+[[actions]]
+action = "Laid on the table"
+chamber = "house"
+date = "2023-10-18"
+full_action = "Laid on the table, Oct. 18, 2023 [House]"
+pn = "1882"
+seq = 4
+
+[[actions]]
+action = "Removed from table"
+chamber = "house"
+date = "2024-03-18"
+full_action = "Removed from table, March 18, 2024 [House]"
+pn = "1882"
+seq = 5
+
+[[actions]]
+action = "Second consideration, with amendments"
+chamber = "house"
+date = "2024-03-26"
+full_action = "Second consideration, with amendments, March 26, 2024 [House]"
+pn = "2811"
+seq = 6
+
+[[actions]]
+action = "Re-committed to"
+body = "APPROPRIATIONS"
+chamber = "house"
+date = "2024-03-26"
+full_action = "Re-committed to APPROPRIATIONS, March 26, 2024 [House]"
+pn = "2811"
+seq = 7
+
+[[actions]]
+action = "(Remarks see House Journal Page"
+chamber = "house"
+date = "2024-03-26"
+full_action = "(Remarks see House Journal Page 176-178), March 26, 2024 [House]"
+pn = "2811"
+seq = 8
+
+[[actions]]
+action = "Re-reported as committed"
+body = "APPROPRIATIONS"
+chamber = "house"
+date = "2024-03-27"
+full_action = "Re-reported as committed, March 27, 2024 [House]"
+pn = "2811"
+seq = 9
+
+[[actions]]
+action = "Third consideration and final passage"
+chamber = "house"
+date = "2024-03-27"
+full_action = "Third consideration and final passage, March 27, 2024 (102-99) [House]"
+pn = "2811"
+seq = 10
+tally = "102-99"
+
+[[actions]]
+action = "(Remarks see House Journal Page"
+chamber = "house"
+date = "2024-03-27"
+full_action = "(Remarks see House Journal Page 216-218), March 27, 2024 [House]"
+pn = "2811"
+seq = 11
+
+[[actions]]
+action = "In the Senate"
+chamber = "senate"
+full_action = "In the Senate [Senate]"
+pn = "2811"
+seq = 12
+
+[[actions]]
+action = "Referred to"
+body = "JUDICIARY"
+chamber = "senate"
+date = "2024-04-05"
+full_action = "Referred to JUDICIARY, April 5, 2024 [Senate]"
+pn = "2811"
+seq = 13
+
+[[printers_numbers]]
+pn = "2811"
+seq = 1
+
+[[printers_numbers]]
+pn = "1882"
+seq = 2
+
+[[sponsors]]
+member_id = "kinkead"
+palegis_name = "KINKEAD"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "kinsey"
+palegis_name = "KINSEY"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "hill_evans"
+palegis_name = "HILL-EVANS"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "hohenstein"
+palegis_name = "HOHENSTEIN"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "madden"
+palegis_name = "MADDEN"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "mcneill"
+palegis_name = "McNEILL"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "rabb"
+palegis_name = "RABB"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "sanchez"
+palegis_name = "SANCHEZ"
+role = "co"
+seq = 7
+
+[[sponsors]]
+member_id = "guenst"
+palegis_name = "GUENST"
+role = "co"
+seq = 8
+
+[[sponsors]]
+member_id = "kazeem"
+palegis_name = "KAZEEM"
+role = "co"
+seq = 9
+
+[[sponsors]]
+member_id = "mayes"
+palegis_name = "MAYES"
+role = "co"
+seq = 10
+
+[[sponsors]]
+member_id = "hanbidge"
+palegis_name = "HANBIDGE"
+role = "co"
+seq = 11
+
+[[sponsors]]
+member_id = "waxman"
+palegis_name = "WAXMAN"
+role = "co"
+seq = 12
+
+[[sponsors]]
+member_id = "giral"
+palegis_name = "GIRAL"
+role = "co"
+seq = 13
+
+[[sponsors]]
+member_id = "jones_mike"
+palegis_name = "M. JONES"
+role = "co"
+seq = 14
+
+[[sponsors]]
+member_id = "khan"
+palegis_name = "KHAN"
+role = "co"
+seq = 15
+
+[[sponsors]]
+member_id = "howard"
+palegis_name = "HOWARD"
+role = "co"
+seq = 16
+
+[[sponsors]]
+member_id = "cepeda_freytiz"
+palegis_name = "CEPEDA-FREYTIZ"
+role = "co"
+seq = 17
+
+[[sponsors]]
+member_id = "otten"
+palegis_name = "OTTEN"
+role = "co"
+seq = 18
+
+[[sponsors]]
+member_id = "krajewski"
+palegis_name = "KRAJEWSKI"
+role = "co"
+seq = 19
+
+[[sponsors]]
+member_id = "green"
+palegis_name = "GREEN"
+role = "co"
+seq = 20
+
+[[sponsors]]
+member_id = "webster"
+palegis_name = "WEBSTER"
+role = "co"
+seq = 21
+
+[[sponsors]]
+member_id = "takac"
+palegis_name = "TAKAC"
+role = "co"
+seq = 22
+
+[[sponsors]]
+member_id = "guzman"
+palegis_name = "GUZMAN"
+role = "co"
+seq = 23
+
+[[sponsors]]
+member_id = "briggs"
+palegis_name = "BRIGGS"
+role = "co"
+seq = 24

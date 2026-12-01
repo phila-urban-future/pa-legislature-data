@@ -1,0 +1,41 @@
+bill_id = "sr212"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20230SR0212"
+prime_sponsor = "mastriano"
+session_year = "2023"
+status = "Referred to STATE GOVERNMENT, Nov. 28, 2023 [Senate]"
+title = "A Resolution supporting an amendment to the Constitution of the United States to establish that election spending may be regulated to ensure that every resident may exercise the rights to free speech, political participation and meaningful representation, and to protect republican self-government and federalism."
+type = "Senate Resolution"
+url = "https://www.palegis.us/legislation/bills/2023/sr212"
+
+[[actions]]
+action = "Referred to"
+body = "STATE GOVERNMENT"
+chamber = "senate"
+date = "2023-11-28"
+full_action = "Referred to STATE GOVERNMENT, Nov. 28, 2023 [Senate]"
+pn = "1252"
+seq = 1
+
+[[printers_numbers]]
+pn = "1252"
+seq = 1
+
+[[sponsors]]
+member_id = "mastriano"
+palegis_name = "MASTRIANO"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "hutchinson"
+palegis_name = "HUTCHINSON"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "argall"
+palegis_name = "ARGALL"
+role = "co"
+seq = 2

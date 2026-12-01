@@ -1,0 +1,106 @@
+bill_id = "hb1347"
+chamber = "house"
+outcome = "died"
+palegis_id = "20230HB1347"
+prime_sponsor = "hogan"
+session_year = "2023"
+status = "Laid on the table, Oct. 31, 2023 [House]"
+title = "An Act amending the act of April 9, 1929 (P.L.343, No.176), known as The Fiscal Code, establishing the Redevelopment Authority Startup Loan Program and the Redevelopment Authority Startup Fund."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2023/hb1347"
+
+[[actions]]
+action = "Referred to"
+body = "HOUSING AND COMMUNITY DEVELOPMENT"
+chamber = "house"
+date = "2023-06-07"
+full_action = "Referred to HOUSING AND COMMUNITY DEVELOPMENT, June 7, 2023 [House]"
+pn = "1494"
+seq = 1
+
+[[actions]]
+action = "Reported as amended"
+body = "HOUSING AND COMMUNITY DEVELOPMENT"
+chamber = "house"
+date = "2023-10-31"
+full_action = "Reported as amended, Oct. 31, 2023 [House]"
+pn = "2228"
+seq = 2
+
+[[actions]]
+action = "First consideration"
+chamber = "house"
+date = "2023-10-31"
+full_action = "First consideration, Oct. 31, 2023 [House]"
+pn = "2228"
+seq = 3
+
+[[actions]]
+action = "Laid on the table"
+chamber = "house"
+date = "2023-10-31"
+full_action = "Laid on the table, Oct. 31, 2023 [House]"
+pn = "2228"
+seq = 4
+
+[[printers_numbers]]
+pn = "2228"
+seq = 1
+
+[[printers_numbers]]
+pn = "1494"
+seq = 2
+
+[[sponsors]]
+member_id = "hogan"
+palegis_name = "HOGAN"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "davis"
+palegis_name = "T. DAVIS"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "cepeda_freytiz"
+palegis_name = "CEPEDA-FREYTIZ"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "ciresi"
+palegis_name = "CIRESI"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "haddock"
+palegis_name = "HADDOCK"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "khan"
+palegis_name = "KHAN"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "neilson"
+palegis_name = "NEILSON"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "sanchez"
+palegis_name = "SANCHEZ"
+role = "co"
+seq = 7
+
+[[sponsors]]
+member_id = "twardzik"
+palegis_name = "TWARDZIK"
+role = "co"
+seq = 8

@@ -1,0 +1,59 @@
+bill_id = "sb145"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20230SB0145"
+prime_sponsor = "brewster"
+session_year = "2023"
+status = "Referred to LAW AND JUSTICE, Jan. 30, 2023 [Senate]"
+title = "An Act amending Titles 53 (Municipalities Generally) and 75 (Vehicles) of the Pennsylvania Consolidated Statutes, in employees, providing for the Municipal Police Recruitment and Retention Program and establishing the Municipal Police Recruitment and Retention Program Fund; and, in penalties and disposition of fines, providing for law enforcement enhancement surcharge."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2023/sb145"
+
+[[actions]]
+action = "Referred to"
+body = "LAW AND JUSTICE"
+chamber = "senate"
+date = "2023-01-30"
+full_action = "Referred to LAW AND JUSTICE, Jan. 30, 2023 [Senate]"
+pn = "0155"
+seq = 1
+
+[[printers_numbers]]
+pn = "0155"
+seq = 1
+
+[[sponsors]]
+member_id = "brewster"
+palegis_name = "BREWSTER"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "fontana"
+palegis_name = "FONTANA"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "collett"
+palegis_name = "COLLETT"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "costa"
+palegis_name = "COSTA"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "muth"
+palegis_name = "MUTH"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "street"
+palegis_name = "STREET"
+role = "co"
+seq = 5

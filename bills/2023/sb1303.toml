@@ -1,0 +1,70 @@
+bill_id = "sb1303"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20230SB1303"
+prime_sponsor = "brown_rosemary"
+session_year = "2023"
+status = "First consideration, Oct. 1, 2024 [Senate]"
+title = "An Act amending the act of July 15, 2004 (P.L.731, No.85), known as the Elderly Immunization Act, further providing for definitions; and making editorial changes."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2023/sb1303"
+
+[[actions]]
+action = "Referred to"
+body = "AGING AND YOUTH"
+chamber = "senate"
+date = "2024-08-27"
+full_action = "Referred to AGING AND YOUTH, Aug. 27, 2024 [Senate]"
+pn = "1850"
+seq = 1
+
+[[actions]]
+action = "Reported as committed"
+body = "AGING AND YOUTH"
+chamber = "senate"
+date = "2024-10-01"
+full_action = "Reported as committed, Oct. 1, 2024 [Senate]"
+pn = "1850"
+seq = 2
+
+[[actions]]
+action = "First consideration"
+chamber = "senate"
+date = "2024-10-01"
+full_action = "First consideration, Oct. 1, 2024 [Senate]"
+pn = "1850"
+seq = 3
+
+[[printers_numbers]]
+pn = "1850"
+seq = 1
+
+[[sponsors]]
+member_id = "brown_rosemary"
+palegis_name = "BROWN"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "tartaglione"
+palegis_name = "TARTAGLIONE"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "haywood"
+palegis_name = "HAYWOOD"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "vogel"
+palegis_name = "VOGEL"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "miller_nick"
+palegis_name = "MILLER"
+role = "co"
+seq = 4

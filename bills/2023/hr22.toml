@@ -1,0 +1,36 @@
+bill_id = "hr22"
+chamber = "house"
+outcome = "passed"
+palegis_id = "20230HR0022"
+prime_sponsor = "cephas"
+session_year = "2023"
+status = "Adopted, March 7, 2023 [House]"
+title = "A Resolution providing for the appointment of members to the Standing Committees of the House of Representatives."
+type = "House Resolution"
+url = "https://www.palegis.us/legislation/bills/2023/hr22"
+
+[[actions]]
+action = "Introduced"
+chamber = "house"
+date = "2023-03-07"
+full_action = "Introduced, March 7, 2023 [House]"
+pn = "0006"
+seq = 1
+
+[[actions]]
+action = "Adopted"
+chamber = "house"
+date = "2023-03-07"
+full_action = "Adopted, March 7, 2023 [House]"
+pn = "0006"
+seq = 2
+
+[[printers_numbers]]
+pn = "0006"
+seq = 1
+
+[[sponsors]]
+member_id = "cephas"
+palegis_name = "CEPHAS"
+role = "prime"
+seq = 0

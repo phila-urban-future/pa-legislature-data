@@ -1,0 +1,41 @@
+bill_id = "hb1652"
+chamber = "house"
+outcome = "died"
+palegis_id = "20230HB1652"
+prime_sponsor = "wentling"
+session_year = "2023"
+status = "Referred to LABOR AND INDUSTRY, Aug. 30, 2023 [House]"
+title = "An Act amending the act of December 18, 2001 (P.L.949, No.114), known as the Workforce Development Act, in preliminary provisions, further providing for definitions; in board, further providing for establishment, for membership, for plan, functions and responsibilities, for Commonwealth fiscal management accountability information system and for performance accountability system; and, in local workforce development areas and regions and local workforce development boards, further providing for establishment, for membership, for plan, functions and responsibilities and for local performance measures."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2023/hb1652"
+
+[[actions]]
+action = "Referred to"
+body = "LABOR AND INDUSTRY"
+chamber = "house"
+date = "2023-08-30"
+full_action = "Referred to LABOR AND INDUSTRY, Aug. 30, 2023 [House]"
+pn = "1950"
+seq = 1
+
+[[printers_numbers]]
+pn = "1950"
+seq = 1
+
+[[sponsors]]
+member_id = "wentling"
+palegis_name = "WENTLING"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "pickett"
+palegis_name = "PICKETT"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "jones_mike"
+palegis_name = "M. JONES"
+role = "co"
+seq = 2

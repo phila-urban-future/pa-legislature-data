@@ -1,0 +1,89 @@
+bill_id = "hb1534"
+chamber = "house"
+outcome = "died"
+palegis_id = "20230HB1534"
+prime_sponsor = "burns"
+session_year = "2023"
+status = "Referred to TRANSPORTATION, June 28, 2023 [House]"
+title = "An Act amending Title 75 (Vehicles) of the Pennsylvania Consolidated Statutes, in financial responsibility, further providing for required financial responsibility."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2023/hb1534"
+
+[[actions]]
+action = "Referred to"
+body = "TRANSPORTATION"
+chamber = "house"
+date = "2023-06-28"
+full_action = "Referred to TRANSPORTATION, June 28, 2023 [House]"
+pn = "1778"
+seq = 1
+
+[[printers_numbers]]
+pn = "1778"
+seq = 1
+
+[[sponsors]]
+member_id = "burns"
+palegis_name = "BURNS"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "brennan"
+palegis_name = "BRENNAN"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "madden"
+palegis_name = "MADDEN"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "khan"
+palegis_name = "KHAN"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "sanchez"
+palegis_name = "SANCHEZ"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "rabb"
+palegis_name = "RABB"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "benham"
+palegis_name = "BENHAM"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "hill_evans"
+palegis_name = "HILL-EVANS"
+role = "co"
+seq = 7
+
+[[sponsors]]
+member_id = "gallagher"
+palegis_name = "GALLAGHER"
+role = "co"
+seq = 8
+
+[[sponsors]]
+member_id = "ciresi"
+palegis_name = "CIRESI"
+role = "co"
+seq = 9
+
+[[sponsors]]
+member_id = "mcandrew"
+palegis_name = "McANDREW"
+role = "co"
+seq = 10

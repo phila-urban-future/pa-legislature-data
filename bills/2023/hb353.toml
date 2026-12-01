@@ -1,0 +1,65 @@
+bill_id = "hb353"
+chamber = "house"
+outcome = "died"
+palegis_id = "20230HB0353"
+prime_sponsor = "isaacson"
+session_year = "2023"
+status = "Referred to COMMERCE, March 13, 2023 [House]"
+title = "A Joint Resolution proposing separate and distinct amendments to the Constitution of the Commonwealth of Pennsylvania, providing for an economic bill of rights."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2023/hb353"
+
+[[actions]]
+action = "Referred to"
+body = "COMMERCE"
+chamber = "house"
+date = "2023-03-13"
+full_action = "Referred to COMMERCE, March 13, 2023 [House]"
+pn = "0316"
+seq = 1
+
+[[printers_numbers]]
+pn = "0316"
+seq = 1
+
+[[sponsors]]
+member_id = "isaacson"
+palegis_name = "ISAACSON"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "schlossberg"
+palegis_name = "SCHLOSSBERG"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "giral"
+palegis_name = "GIRAL"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "hill_evans"
+palegis_name = "HILL-EVANS"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "sanchez"
+palegis_name = "SANCHEZ"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "daley"
+palegis_name = "DALEY"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "boyd"
+palegis_name = "BOYD"
+role = "co"
+seq = 6

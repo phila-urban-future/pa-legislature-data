@@ -1,0 +1,89 @@
+bill_id = "hb2318"
+chamber = "house"
+outcome = "died"
+palegis_id = "20230HB2318"
+prime_sponsor = "krupa"
+session_year = "2023"
+status = "Referred to TRANSPORTATION, May 22, 2024 [House]"
+title = "An Act amending Title 74 (Transportation) of the Pennsylvania Consolidated Statutes, in authority of Department of Transportation, further providing for aircraft for official use."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2023/hb2318"
+
+[[actions]]
+action = "Referred to"
+body = "TRANSPORTATION"
+chamber = "house"
+date = "2024-05-22"
+full_action = "Referred to TRANSPORTATION, May 22, 2024 [House]"
+pn = "3157"
+seq = 1
+
+[[printers_numbers]]
+pn = "3157"
+seq = 1
+
+[[sponsors]]
+member_id = "krupa"
+palegis_name = "KRUPA"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "banta"
+palegis_name = "BANTA"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "hamm"
+palegis_name = "HAMM"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "jones_tom"
+palegis_name = "T. JONES"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "kauffman"
+palegis_name = "KAUFFMAN"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "leadbeter"
+palegis_name = "LEADBETER"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "mackenzie"
+palegis_name = "M. MACKENZIE"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "marcell"
+palegis_name = "MARCELL"
+role = "co"
+seq = 7
+
+[[sponsors]]
+member_id = "o_neal"
+palegis_name = "O'NEAL"
+role = "co"
+seq = 8
+
+[[sponsors]]
+member_id = "warner"
+palegis_name = "WARNER"
+role = "co"
+seq = 9
+
+[[sponsors]]
+member_id = "zimmerman"
+palegis_name = "ZIMMERMAN"
+role = "co"
+seq = 10

@@ -1,0 +1,59 @@
+bill_id = "sb1329"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20230SB1329"
+prime_sponsor = "kane"
+session_year = "2023"
+status = "Referred to JUDICIARY, Sept. 27, 2024 [Senate]"
+title = "An Act amending Title 23 (Domestic Relations) of the Pennsylvania Consolidated Statutes, in alimony and support, further providing for alimony pendente lite, counsel fees and expenses."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2023/sb1329"
+
+[[actions]]
+action = "Referred to"
+body = "JUDICIARY"
+chamber = "senate"
+date = "2024-09-27"
+full_action = "Referred to JUDICIARY, Sept. 27, 2024 [Senate]"
+pn = "1903"
+seq = 1
+
+[[printers_numbers]]
+pn = "1903"
+seq = 1
+
+[[sponsors]]
+member_id = "kane"
+palegis_name = "KANE"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "fontana"
+palegis_name = "FONTANA"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "pennycuick"
+palegis_name = "PENNYCUICK"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "collett"
+palegis_name = "COLLETT"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "brewster"
+palegis_name = "BREWSTER"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "cappelletti"
+palegis_name = "CAPPELLETTI"
+role = "co"
+seq = 5

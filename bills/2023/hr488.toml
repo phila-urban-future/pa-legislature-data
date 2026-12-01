@@ -1,0 +1,95 @@
+bill_id = "hr488"
+chamber = "house"
+outcome = "passed"
+palegis_id = "20230HR0488"
+prime_sponsor = "brennan"
+session_year = "2023"
+status = "(Remarks see House Journal Page ), Oct. 22, 2024 [House]"
+title = """A Resolution designating June 30, 2024, as "Mayor Elizabeth 'Libby' White Day" in Pennsylvania."""
+type = "House Resolution"
+url = "https://www.palegis.us/legislation/bills/2023/hr488"
+
+[[actions]]
+action = "Referred to"
+body = "LOCAL GOVERNMENT"
+chamber = "house"
+date = "2024-06-24"
+full_action = "Referred to LOCAL GOVERNMENT, June 24, 2024 [House]"
+pn = "3368"
+seq = 1
+
+[[actions]]
+action = "Reported as committed"
+body = "LOCAL GOVERNMENT"
+chamber = "house"
+date = "2024-06-26"
+full_action = "Reported as committed, June 26, 2024 [House]"
+pn = "3368"
+seq = 2
+
+[[actions]]
+action = "Laid on the table (Pursuant to House Rule 71)"
+chamber = "house"
+date = "2024-10-01"
+full_action = "Laid on the table (Pursuant to House Rule 71), Oct. 1, 2024 [House]"
+pn = "3368"
+seq = 3
+
+[[actions]]
+action = "Removed from table"
+chamber = "house"
+date = "2024-10-22"
+full_action = "Removed from table, Oct. 22, 2024 [House]"
+pn = "3368"
+seq = 4
+
+[[actions]]
+action = "Adopted"
+chamber = "house"
+date = "2024-10-22"
+full_action = "Adopted, Oct. 22, 2024 (201-1) [House]"
+pn = "3368"
+seq = 5
+tally = "201-1"
+
+[[actions]]
+action = "(Remarks see House Journal Page"
+chamber = "house"
+date = "2024-10-22"
+full_action = "(Remarks see House Journal Page ), Oct. 22, 2024 [House]"
+pn = "3368"
+seq = 6
+
+[[printers_numbers]]
+pn = "3368"
+seq = 1
+
+[[sponsors]]
+member_id = "brennan"
+palegis_name = "BRENNAN"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "kinsey"
+palegis_name = "KINSEY"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "hill_evans"
+palegis_name = "HILL-EVANS"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "khan"
+palegis_name = "KHAN"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "giral"
+palegis_name = "GIRAL"
+role = "co"
+seq = 4

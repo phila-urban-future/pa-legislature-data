@@ -1,0 +1,59 @@
+bill_id = "hb47"
+chamber = "house"
+outcome = "died"
+palegis_id = "20230HB0047"
+prime_sponsor = "mercuri"
+session_year = "2023"
+status = "Referred to JUDICIARY, March 7, 2023 [House]"
+title = "An Act amending Titles 18 (Crimes and Offenses) and 42 (Judiciary and Judicial Procedure) of the Pennsylvania Consolidated Statutes, in falsification and intimidation, further providing for failure to comply with 42 Pa.C.S. Ch. 97 Subch. I registration requirements; and, in sentencing, further providing for registration."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2023/hb47"
+
+[[actions]]
+action = "Referred to"
+body = "JUDICIARY"
+chamber = "house"
+date = "2023-03-07"
+full_action = "Referred to JUDICIARY, March 7, 2023 [House]"
+pn = "0036"
+seq = 1
+
+[[printers_numbers]]
+pn = "0036"
+seq = 1
+
+[[sponsors]]
+member_id = "mercuri"
+palegis_name = "MERCURI"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "venkat"
+palegis_name = "VENKAT"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "cook"
+palegis_name = "COOK"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "mihalek"
+palegis_name = "MIHALEK"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "ortitay"
+palegis_name = "ORTITAY"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "struzzi"
+palegis_name = "STRUZZI"
+role = "co"
+seq = 5

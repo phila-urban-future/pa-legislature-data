@@ -1,0 +1,65 @@
+bill_id = "sb992"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20230SB0992"
+prime_sponsor = "schwank"
+session_year = "2023"
+status = "Referred to AGRICULTURE AND RURAL AFFAIRS, Nov. 28, 2023 [Senate]"
+title = "An Act amending Title 3 (Agriculture) of the Pennsylvania Consolidated Statutes, in food protection, providing for food allergy awareness program."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2023/sb992"
+
+[[actions]]
+action = "Referred to"
+body = "AGRICULTURE AND RURAL AFFAIRS"
+chamber = "senate"
+date = "2023-11-28"
+full_action = "Referred to AGRICULTURE AND RURAL AFFAIRS, Nov. 28, 2023 [Senate]"
+pn = "1253"
+seq = 1
+
+[[printers_numbers]]
+pn = "1253"
+seq = 1
+
+[[sponsors]]
+member_id = "schwank"
+palegis_name = "SCHWANK"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "costa"
+palegis_name = "COSTA"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "haywood"
+palegis_name = "HAYWOOD"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "fontana"
+palegis_name = "FONTANA"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "cappelletti"
+palegis_name = "CAPPELLETTI"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "robinson"
+palegis_name = "ROBINSON"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "muth"
+palegis_name = "MUTH"
+role = "co"
+seq = 6

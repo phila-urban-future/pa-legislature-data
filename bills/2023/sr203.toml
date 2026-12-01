@@ -1,0 +1,71 @@
+bill_id = "sr203"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20230SR0203"
+prime_sponsor = "boscola"
+session_year = "2023"
+status = "Referred to RULES AND EXECUTIVE NOMINATIONS, Nov. 6, 2023 [Senate]"
+title = 'A Resolution recognizing the month of September 2023 as "Vertebral Subluxation Awareness Month" in Pennsylvania.'
+type = "Senate Resolution"
+url = "https://www.palegis.us/legislation/bills/2023/sr203"
+
+[[actions]]
+action = "Referred to"
+body = "RULES AND EXECUTIVE NOMINATIONS"
+chamber = "senate"
+date = "2023-11-06"
+full_action = "Referred to RULES AND EXECUTIVE NOMINATIONS, Nov. 6, 2023 [Senate]"
+pn = "1208"
+seq = 1
+
+[[printers_numbers]]
+pn = "1208"
+seq = 1
+
+[[sponsors]]
+member_id = "boscola"
+palegis_name = "BOSCOLA"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "costa"
+palegis_name = "COSTA"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "fontana"
+palegis_name = "FONTANA"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "brewster"
+palegis_name = "BREWSTER"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "kane"
+palegis_name = "KANE"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "martin"
+palegis_name = "MARTIN"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "hutchinson"
+palegis_name = "HUTCHINSON"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "brown_rosemary"
+palegis_name = "BROWN"
+role = "co"
+seq = 7

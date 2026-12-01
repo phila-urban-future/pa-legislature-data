@@ -1,0 +1,41 @@
+bill_id = "hb1596"
+chamber = "house"
+outcome = "died"
+palegis_id = "20230HB1596"
+prime_sponsor = "struzzi"
+session_year = "2023"
+status = "Referred to HUMAN SERVICES, Aug. 7, 2023 [House]"
+title = "An Act amending the act of April 9, 1929 (P.L.177, No.175), known as The Administrative Code of 1929, in Independent Fiscal Office, providing for medical assistance managed care payment analysis."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2023/hb1596"
+
+[[actions]]
+action = "Referred to"
+body = "HUMAN SERVICES"
+chamber = "house"
+date = "2023-08-07"
+full_action = "Referred to HUMAN SERVICES, Aug. 7, 2023 [House]"
+pn = "1877"
+seq = 1
+
+[[printers_numbers]]
+pn = "1877"
+seq = 1
+
+[[sponsors]]
+member_id = "struzzi"
+palegis_name = "STRUZZI"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "ecker"
+palegis_name = "ECKER"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "grove"
+palegis_name = "GROVE"
+role = "co"
+seq = 2

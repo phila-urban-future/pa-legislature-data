@@ -1,0 +1,139 @@
+bill_id = "hb2314"
+chamber = "house"
+outcome = "died"
+palegis_id = "20230HB2314"
+prime_sponsor = "ciresi"
+session_year = "2023"
+status = "Laid on the table (Pursuant to House Rule 71), Sept. 25, 2024 [House]"
+title = "An Act amending Title 34 (Game) of the Pennsylvania Consolidated Statutes, in fiscal affairs, further providing for establishment and use of Game Fund and for appropriation and audit of moneys."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2023/hb2314"
+
+[[actions]]
+action = "Referred to"
+body = "GAME AND FISHERIES"
+chamber = "house"
+date = "2024-05-21"
+full_action = "Referred to GAME AND FISHERIES, May 21, 2024 [House]"
+pn = "3151"
+seq = 1
+
+[[actions]]
+action = "Reported as committed"
+body = "GAME AND FISHERIES"
+chamber = "house"
+date = "2024-05-22"
+full_action = "Reported as committed, May 22, 2024 [House]"
+pn = "3151"
+seq = 2
+
+[[actions]]
+action = "Undefined Action"
+chamber = "house"
+date = "2024-05-22"
+full_action = "Motion to Object to Committee Report, May 22, 2024 [House]"
+pn = "3151"
+seq = 3
+
+[[actions]]
+action = "Undefined Action"
+chamber = "house"
+date = "2024-05-22"
+full_action = "Validity of Committee Report Sustained, May 22, 2024 (102-100) [House]"
+pn = "3151"
+seq = 4
+tally = "102-100"
+
+[[actions]]
+action = "First consideration"
+chamber = "house"
+date = "2024-05-22"
+full_action = "First consideration, May 22, 2024 [House]"
+pn = "3151"
+seq = 5
+
+[[actions]]
+action = "Laid on the table"
+chamber = "house"
+date = "2024-05-22"
+full_action = "Laid on the table, May 22, 2024 [House]"
+pn = "3151"
+seq = 6
+
+[[actions]]
+action = "(Remarks see House Journal Page"
+chamber = "house"
+date = "2024-05-22"
+full_action = "(Remarks see House Journal Page ), May 22, 2024 [House]"
+pn = "3151"
+seq = 7
+
+[[actions]]
+action = "Removed from table"
+chamber = "house"
+date = "2024-06-10"
+full_action = "Removed from table, June 10, 2024 [House]"
+pn = "3151"
+seq = 8
+
+[[actions]]
+action = "Second consideration, with amendments"
+chamber = "house"
+date = "2024-06-24"
+full_action = "Second consideration, with amendments, June 24, 2024 [House]"
+pn = "3378"
+seq = 9
+
+[[actions]]
+action = "Re-committed to"
+body = "APPROPRIATIONS"
+chamber = "house"
+date = "2024-06-24"
+full_action = "Re-committed to APPROPRIATIONS, June 24, 2024 [House]"
+pn = "3378"
+seq = 10
+
+[[actions]]
+action = "(Remarks see House Journal Page"
+chamber = "house"
+date = "2024-06-24"
+full_action = "(Remarks see House Journal Page ), June 24, 2024 [House]"
+pn = "3378"
+seq = 11
+
+[[actions]]
+action = "Re-reported as committed"
+body = "APPROPRIATIONS"
+chamber = "house"
+date = "2024-06-25"
+full_action = "Re-reported as committed, June 25, 2024 [House]"
+pn = "3378"
+seq = 12
+
+[[actions]]
+action = "Laid on the table (Pursuant to House Rule 71)"
+chamber = "house"
+date = "2024-09-25"
+full_action = "Laid on the table (Pursuant to House Rule 71), Sept. 25, 2024 [House]"
+pn = "3378"
+seq = 13
+
+[[printers_numbers]]
+pn = "3378"
+seq = 1
+
+[[printers_numbers]]
+pn = "3151"
+seq = 2
+
+[[sponsors]]
+member_id = "ciresi"
+palegis_name = "CIRESI"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "khan"
+palegis_name = "KHAN"
+role = "co"
+seq = 1

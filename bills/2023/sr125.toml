@@ -1,0 +1,79 @@
+bill_id = "sr125"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20230SR0125"
+prime_sponsor = "kane"
+session_year = "2023"
+status = "(Remarks see Senate Journal Page 529), June 7, 2023 [Senate]"
+title = 'A Resolution designating June 10, 2023, as "Delco Day" in Pennsylvania.'
+type = "Senate Resolution"
+url = "https://www.palegis.us/legislation/bills/2023/sr125"
+
+[[actions]]
+action = "Referred to"
+body = "RULES AND EXECUTIVE NOMINATIONS"
+chamber = "senate"
+date = "2023-06-01"
+full_action = "Referred to RULES AND EXECUTIVE NOMINATIONS, June 1, 2023 [Senate]"
+pn = "0801"
+seq = 1
+
+[[actions]]
+action = "(Remarks see Senate Journal Page"
+chamber = "senate"
+date = "2023-06-07"
+full_action = "(Remarks see Senate Journal Page 529), June 7, 2023 [Senate]"
+pn = "0801"
+seq = 2
+
+[[printers_numbers]]
+pn = "0801"
+seq = 1
+
+[[sponsors]]
+member_id = "kane"
+palegis_name = "KANE"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "kearney"
+palegis_name = "KEARNEY"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "williams_anthony"
+palegis_name = "A. WILLIAMS"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "cappelletti"
+palegis_name = "CAPPELLETTI"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "fontana"
+palegis_name = "FONTANA"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "martin"
+palegis_name = "MARTIN"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "collett"
+palegis_name = "COLLETT"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "costa"
+palegis_name = "COSTA"
+role = "co"
+seq = 7

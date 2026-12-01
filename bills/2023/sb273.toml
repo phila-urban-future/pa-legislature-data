@@ -1,0 +1,41 @@
+bill_id = "sb273"
+chamber = "senate"
+outcome = "died"
+palegis_id = "20230SB0273"
+prime_sponsor = "yaw"
+session_year = "2023"
+status = "Referred to STATE GOVERNMENT, Jan. 31, 2023 [Senate]"
+title = "A Joint Resolution proposing an amendment to the Constitution of the Commonwealth of Pennsylvania, further providing for judicial administration."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2023/sb273"
+
+[[actions]]
+action = "Referred to"
+body = "STATE GOVERNMENT"
+chamber = "senate"
+date = "2023-01-31"
+full_action = "Referred to STATE GOVERNMENT, Jan. 31, 2023 [Senate]"
+pn = "0236"
+seq = 1
+
+[[printers_numbers]]
+pn = "0236"
+seq = 1
+
+[[sponsors]]
+member_id = "yaw"
+palegis_name = "YAW"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "stefano"
+palegis_name = "STEFANO"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "ward_judy"
+palegis_name = "J. WARD"
+role = "co"
+seq = 2

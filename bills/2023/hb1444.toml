@@ -1,0 +1,47 @@
+bill_id = "hb1444"
+chamber = "house"
+outcome = "died"
+palegis_id = "20230HB1444"
+prime_sponsor = "kutz"
+session_year = "2023"
+status = "Referred to JUDICIARY, June 20, 2023 [House]"
+title = "An Act amending Titles 18 (Crimes and Offenses) and 61 (Prisons and Parole) of the Pennsylvania Consolidated Statutes, in wiretapping and electronic surveillance, further providing for definitions; and, in Pennsylvania Board of Probation and Parole, providing for exception to prohibition of interception and disclosure of communications."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2023/hb1444"
+
+[[actions]]
+action = "Referred to"
+body = "JUDICIARY"
+chamber = "house"
+date = "2023-06-20"
+full_action = "Referred to JUDICIARY, June 20, 2023 [House]"
+pn = "1628"
+seq = 1
+
+[[printers_numbers]]
+pn = "1628"
+seq = 1
+
+[[sponsors]]
+member_id = "kutz"
+palegis_name = "KUTZ"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "kauffman"
+palegis_name = "KAUFFMAN"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "marcell"
+palegis_name = "MARCELL"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "williams_craig"
+palegis_name = "C. WILLIAMS"
+role = "co"
+seq = 3

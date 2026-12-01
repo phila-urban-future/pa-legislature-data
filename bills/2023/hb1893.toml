@@ -1,0 +1,41 @@
+bill_id = "hb1893"
+chamber = "house"
+outcome = "died"
+palegis_id = "20230HB1893"
+prime_sponsor = "hogan"
+session_year = "2023"
+status = "Referred to JUDICIARY, Dec. 8, 2023 [House]"
+title = "An Act amending Title 42 (Judiciary and Judicial Procedure) of the Pennsylvania Consolidated Statutes, in sentencing, providing for sentencing for looting."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2023/hb1893"
+
+[[actions]]
+action = "Referred to"
+body = "JUDICIARY"
+chamber = "house"
+date = "2023-12-08"
+full_action = "Referred to JUDICIARY, Dec. 8, 2023 [House]"
+pn = "2389"
+seq = 1
+
+[[printers_numbers]]
+pn = "2389"
+seq = 1
+
+[[sponsors]]
+member_id = "hogan"
+palegis_name = "HOGAN"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "white"
+palegis_name = "WHITE"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "tomlinson"
+palegis_name = "TOMLINSON"
+role = "co"
+seq = 2
