@@ -29,7 +29,13 @@ SHEETS = {
                   lambda r: (r["map"], f'{r["map"]}/{r["district_id"]}')),
     "committees": ("committees", "toml",
                    lambda r: (r["chamber"], f'{r["chamber"]}/{r["code"]}')),
+    "memos": ("memos", "toml",
+              lambda r: (r["session_year"], f'{r["session_year"]}/{r["memo_id"]}')),
+    "leadership": ("leadership", "toml",
+                   lambda r: (r["session_year"], f'{r["session_year"]}/{r["chamber"]}/{r["post_id"]}')),
 }
+# Sheets partitioned by session_year, which a `partitions` scope applies to.
+SESSIONED = {"bills", "memos", "leadership"}
 
 
 def committed_paths(root: str, ext: str) -> set[str]:
@@ -40,7 +46,7 @@ def committed_paths(root: str, ext: str) -> set[str]:
 
 def main(src: str, out: str, partitions: str = ""):
     """`partitions` (comma-separated, e.g. "2025") scopes the plan to those bill partitions: other sessions'
-    records are neither loaded nor treated as deletions. It does not apply to sheets with one partition."""
+    records are neither loaded nor treated as deletions. It applies to the sheets in SESSIONED."""
     only = {x for x in partitions.split(",") if x}
     done = []
     for sheet, (root, ext, key) in SHEETS.items():
@@ -52,7 +58,7 @@ def main(src: str, out: str, partitions: str = ""):
             for line in fh:
                 rec = json.loads(line)
                 part, path = key(rec)
-                if only and sheet == "bills" and part not in only:
+                if only and sheet in SESSIONED and part not in only:
                     continue
                 if path in seen:
                     sys.exit(f"{sheet}: two input records render to {path}")
@@ -66,7 +72,7 @@ def main(src: str, out: str, partitions: str = ""):
             with open(os.path.join(d, f"{part}.ndjson"), "w", encoding="utf-8") as fh:
                 fh.writelines(lines)
         committed = committed_paths(root, ext)
-        if only and sheet == "bills":
+        if only and sheet in SESSIONED:
             committed = {c for c in committed if c.split("/")[0] in only}
         stale = sorted(committed - seen)
         with open(os.path.join(out, f"{sheet}.delete"), "w", encoding="utf-8") as fh:

@@ -19,7 +19,7 @@ msg=${2:-"palegis import $(date -u +%Y-%m-%d)"}
 max=${MAX_DELETES:-25}
 axi="npx -y gitsheets-axi@2.11.0"
 plan=build/plan
-sheets="members bills districts committees"
+sheets="members bills districts committees memos leadership"
 
 # PARTITIONS="2025" loads only that session's bills (and leaves the others, and their deletes, alone).
 python3 "$(dirname "$0")/plan_load.py" "$src" "$plan" "${PARTITIONS:-}"
