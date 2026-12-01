@@ -1,0 +1,201 @@
+bill_id = "hb1093"
+chamber = "house"
+cosponsorship_memo_title = "Correctly Enforcing Pennsylvania's Seat Belt Law for Minors"
+cosponsorship_memo_url = "https://www.palegis.us/house/co-sponsorship/memo?memoID=46034&document=HB1093"
+outcome = "pending"
+palegis_id = "20250HB1093"
+prime_sponsor = "madsen"
+session_year = "2025"
+status = "Referred to TRANSPORTATION"
+title = "An Act amending Title 75 (Vehicles) of the Pennsylvania Consolidated Statutes, in other required equipment, further providing for restraint systems."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2025/hb1093"
+
+[[actions]]
+action = "Referred to"
+body = "TRANSPORTATION"
+chamber = "house"
+date = "2025-04-01"
+full_action = "Referred to TRANSPORTATION, April 1, 2025"
+pn = "1210"
+seq = 1
+
+[[actions]]
+action = "Reported as committed"
+body = "TRANSPORTATION"
+chamber = "house"
+date = "2025-06-24"
+full_action = "Reported as committed, June 24, 2025"
+pn = "1210"
+seq = 2
+
+[[actions]]
+action = "First consideration"
+chamber = "house"
+date = "2025-06-24"
+full_action = "First consideration, June 24, 2025"
+pn = "1210"
+seq = 3
+
+[[actions]]
+action = "Re-committed to"
+body = "RULES"
+chamber = "house"
+date = "2025-06-24"
+full_action = "Re-committed to RULES, June 24, 2025"
+pn = "1210"
+seq = 4
+
+[[actions]]
+action = "Re-reported as committed"
+body = "RULES"
+chamber = "house"
+date = "2025-07-07"
+full_action = "Re-reported as committed, July 7, 2025"
+pn = "1210"
+seq = 5
+
+[[actions]]
+action = "Second consideration, with amendments"
+chamber = "house"
+date = "2025-07-07"
+full_action = "Second consideration, with amendments, July 7, 2025"
+pn = "2090"
+seq = 6
+
+[[actions]]
+action = "Re-committed to"
+body = "APPROPRIATIONS"
+chamber = "house"
+date = "2025-07-07"
+full_action = "Re-committed to APPROPRIATIONS, July 7, 2025"
+pn = "2090"
+seq = 7
+
+[[actions]]
+action = "(Remarks see House Journal Page"
+chamber = "house"
+date = "2026-05-13"
+full_action = "(Remarks see House Journal Page 1207-1208), July 7, 2025"
+pn = "2090"
+seq = 8
+
+[[actions]]
+action = "Re-reported as committed"
+body = "APPROPRIATIONS"
+chamber = "house"
+date = "2025-07-08"
+full_action = "Re-reported as committed, July 8, 2025"
+pn = "2090"
+seq = 9
+
+[[actions]]
+action = "Third consideration and final passage"
+chamber = "house"
+date = "2025-07-08"
+full_action = "Third consideration and final passage, July 8, 2025 (151-52)"
+pn = "2090"
+seq = 10
+tally = "151-52"
+
+[[actions]]
+action = "(Remarks see House Journal Page"
+chamber = "house"
+date = "2026-05-13"
+full_action = "(Remarks see House Journal Page 1241-1242), July 8, 2025"
+pn = "2090"
+seq = 11
+
+[[actions]]
+action = "In the Senate"
+chamber = "senate"
+date = "2025-07-22"
+full_action = "In the Senate"
+pn = "2090"
+seq = 12
+
+[[actions]]
+action = "Referred to"
+body = "TRANSPORTATION"
+chamber = "senate"
+date = "2025-07-22"
+full_action = "Referred to TRANSPORTATION, July 22, 2025"
+pn = "2090"
+seq = 13
+
+[[amendments]]
+amends_pn = "1210"
+chamber = "house"
+date = "2025-07-07"
+number = "A01345"
+url = "https://www.palegis.us/legislation/amendments/text/2025/0/A01345"
+
+[[printers_numbers]]
+pdf_url = "https://www.palegis.us/legislation/bills/text/PDF/2025/0/HB1093/PN2090"
+pn = "2090"
+seq = 1
+
+[[printers_numbers]]
+pdf_url = "https://www.palegis.us/legislation/bills/text/PDF/2025/0/HB1093/PN1210"
+pn = "1210"
+seq = 2
+
+[[sponsors]]
+member_id = "madsen"
+palegis_name = "MADSEN"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "giral"
+palegis_name = "GIRAL"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "hill_evans"
+palegis_name = "HILL-EVANS"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "madden"
+palegis_name = "MADDEN"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "hanbidge"
+palegis_name = "HANBIDGE"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "sanchez"
+palegis_name = "SANCHEZ"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "cepeda_freytiz"
+palegis_name = "CEPEDA-FREYTIZ"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "steele"
+palegis_name = "STEELE"
+role = "co"
+seq = 7
+
+[[sponsors]]
+member_id = "harris_keith"
+palegis_name = "K. HARRIS"
+role = "co"
+seq = 8
+
+[[sponsors]]
+member_id = "webster"
+palegis_name = "WEBSTER"
+role = "co"
+seq = 9

@@ -1,0 +1,56 @@
+bill_id = "sr112"
+chamber = "senate"
+cosponsorship_memo_title = 'Concurrent Resolution Calling for a "Convention for Proposing Amendments" under Article V of the United States Constitution'
+cosponsorship_memo_url = "https://www.palegis.us/senate/co-sponsorship/memo?memoID=45009&document=SR112"
+outcome = "pending"
+palegis_id = "20250SR0112"
+prime_sponsor = "dush"
+session_year = "2025"
+status = "Referred to STATE GOVERNMENT"
+title = "A Concurrent Resolution petitioning the Congress of the United States to call a Convention for proposing amendments pursuant to Article V of the Constitution of the United States limited to proposing amendments that impose fiscal restraints on the Federal Government, limit the power and jurisdiction of the Federal Government and limit the terms of office for its officials and for members of Congress."
+type = "Senate Resolution"
+url = "https://www.palegis.us/legislation/bills/2025/sr112"
+
+[[actions]]
+action = "Referred to"
+body = "STATE GOVERNMENT"
+chamber = "senate"
+date = "2025-05-22"
+full_action = "Referred to STATE GOVERNMENT, May 22, 2025"
+pn = "0835"
+seq = 1
+
+[[printers_numbers]]
+pdf_url = "https://www.palegis.us/legislation/bills/text/PDF/2025/0/SR0112/PN0835"
+pn = "0835"
+seq = 1
+
+[[sponsors]]
+member_id = "dush"
+palegis_name = "DUSH"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "phillips_hill"
+palegis_name = "PHILLIPS-HILL"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "argall"
+palegis_name = "ARGALL"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "pennycuick"
+palegis_name = "PENNYCUICK"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "bartolotta"
+palegis_name = "BARTOLOTTA"
+role = "co"
+seq = 4

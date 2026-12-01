@@ -1,0 +1,38 @@
+bill_id = "sb1501"
+chamber = "senate"
+cosponsorship_memo_title = "Establishing the Pennsylvania Office of Freedmen Affairs"
+cosponsorship_memo_url = "https://www.palegis.us/senate/co-sponsorship/memo?memoID=47835&document=SB1501"
+outcome = "pending"
+palegis_id = "20250SB1501"
+prime_sponsor = "street"
+session_year = "2025"
+status = "Referred to STATE GOVERNMENT"
+title = "An Act establishing the Pennsylvania Office of Freedmen Affairs to provide certain individuals with unfulfilled statutory obligations from the Reconstruction era and craft systemic policy solutions for the socioeconomic impacts of slavery."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2025/sb1501"
+
+[[actions]]
+action = "Referred to"
+body = "STATE GOVERNMENT"
+chamber = "senate"
+date = "2026-10-26"
+full_action = "Referred to STATE GOVERNMENT, Oct. 26, 2026"
+pn = "2067"
+seq = 1
+
+[[printers_numbers]]
+pdf_url = "https://www.palegis.us/legislation/bills/text/PDF/2025/0/SB1501/PN2067"
+pn = "2067"
+seq = 1
+
+[[sponsors]]
+member_id = "street"
+palegis_name = "STREET"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "cappelletti"
+palegis_name = "CAPPELLETTI"
+role = "co"
+seq = 1

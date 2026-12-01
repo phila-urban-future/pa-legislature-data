@@ -1,0 +1,50 @@
+bill_id = "sb228"
+chamber = "senate"
+cosponsorship_memo_title = "Local Control for Non-Agricultural Pesticide Spraying"
+cosponsorship_memo_url = "https://www.palegis.us/senate/co-sponsorship/memo?memoID=43808&document=SB228"
+outcome = "pending"
+palegis_id = "20250SB0228"
+prime_sponsor = "kearney"
+session_year = "2025"
+status = "Referred to LOCAL GOVERNMENT"
+title = "An Act amending the act of March 1, 1974 (P.L.90, No.24), known as the Pennsylvania Pesticide Control Act of 1973, further providing for delegation of duties and exclusion of local laws and regulations."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2025/sb228"
+
+[[actions]]
+action = "Referred to"
+body = "LOCAL GOVERNMENT"
+chamber = "senate"
+date = "2025-02-03"
+full_action = "Referred to LOCAL GOVERNMENT, Feb. 3, 2025"
+pn = "0174"
+seq = 1
+
+[[printers_numbers]]
+pdf_url = "https://www.palegis.us/legislation/bills/text/PDF/2025/0/SB0228/PN0174"
+pn = "0174"
+seq = 1
+
+[[sponsors]]
+member_id = "kearney"
+palegis_name = "KEARNEY"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "fontana"
+palegis_name = "FONTANA"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "comitta"
+palegis_name = "COMITTA"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "williams_lindsey"
+palegis_name = "L. WILLIAMS"
+role = "co"
+seq = 3

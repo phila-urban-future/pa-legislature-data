@@ -1,0 +1,237 @@
+bill_id = "hb583"
+chamber = "house"
+outcome = "pending"
+palegis_id = "20250HB0583"
+prime_sponsor = "curry"
+session_year = "2025"
+status = "Referred to HEALTH AND HUMAN SERVICES"
+title = "An Act amending the act of June 13, 1967 (P.L.31, No.21), known as the Human Services Code, in public assistance, further providing for reimbursement for certain medical assistance items and services; and abrogating regulations."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2025/hb583"
+
+[[actions]]
+action = "Referred to"
+body = "HEALTH"
+chamber = "house"
+date = "2025-02-12"
+full_action = "Referred to HEALTH, Feb. 12, 2025"
+pn = "0593"
+seq = 1
+
+[[actions]]
+action = "Reported as committed"
+body = "HEALTH"
+chamber = "house"
+date = "2025-06-03"
+full_action = "Reported as committed, June 3, 2025"
+pn = "0593"
+seq = 2
+
+[[actions]]
+action = "First consideration"
+chamber = "house"
+date = "2025-06-03"
+full_action = "First consideration, June 3, 2025"
+pn = "0593"
+seq = 3
+
+[[actions]]
+action = "Re-committed to"
+body = "RULES"
+chamber = "house"
+date = "2025-06-03"
+full_action = "Re-committed to RULES, June 3, 2025"
+pn = "0593"
+seq = 4
+
+[[actions]]
+action = "Re-reported as committed"
+body = "RULES"
+chamber = "house"
+date = "2025-06-23"
+full_action = "Re-reported as committed, June 23, 2025"
+pn = "0593"
+seq = 5
+
+[[actions]]
+action = "Second consideration, with amendments"
+chamber = "house"
+date = "2025-06-23"
+full_action = "Second consideration, with amendments, June 23, 2025"
+pn = "1978"
+seq = 6
+
+[[actions]]
+action = "Re-committed to"
+body = "APPROPRIATIONS"
+chamber = "house"
+date = "2025-06-23"
+full_action = "Re-committed to APPROPRIATIONS, June 23, 2025"
+pn = "1978"
+seq = 7
+
+[[actions]]
+action = "(Remarks see House Journal Page"
+chamber = "house"
+date = "2026-05-07"
+full_action = "(Remarks see House Journal Page 984-987), June 23, 2025"
+pn = "1978"
+seq = 8
+
+[[actions]]
+action = "Re-reported as committed"
+body = "APPROPRIATIONS"
+chamber = "house"
+date = "2025-06-24"
+full_action = "Re-reported as committed, June 24, 2025"
+pn = "1978"
+seq = 9
+
+[[actions]]
+action = "Third consideration and final passage"
+chamber = "house"
+date = "2025-06-24"
+full_action = "Third consideration and final passage, June 24, 2025 (154-49)"
+pn = "1978"
+seq = 10
+tally = "154-49"
+
+[[actions]]
+action = "(Remarks see House Journal Page"
+chamber = "house"
+date = "2026-05-07"
+full_action = "(Remarks see House Journal Page 1026-1027), June 24, 2025"
+pn = "1978"
+seq = 11
+
+[[actions]]
+action = "In the Senate"
+chamber = "senate"
+date = "2025-06-25"
+full_action = "In the Senate"
+pn = "1978"
+seq = 12
+
+[[actions]]
+action = "Referred to"
+body = "HEALTH AND HUMAN SERVICES"
+chamber = "senate"
+date = "2025-06-25"
+full_action = "Referred to HEALTH AND HUMAN SERVICES, June 25, 2025"
+pn = "1978"
+seq = 13
+
+[[amendments]]
+amends_pn = "0593"
+chamber = "house"
+date = "2025-06-23"
+number = "A00826"
+url = "https://www.palegis.us/legislation/amendments/text/2025/0/A00826"
+
+[[amendments]]
+amends_pn = "0593"
+chamber = "house"
+date = "2025-06-23"
+number = "A01169"
+url = "https://www.palegis.us/legislation/amendments/text/2025/0/A01169"
+
+[[amendments]]
+amends_pn = "0593"
+chamber = "house"
+date = "2025-06-23"
+number = "A01201"
+url = "https://www.palegis.us/legislation/amendments/text/2025/0/A01201"
+
+[[printers_numbers]]
+pdf_url = "https://www.palegis.us/legislation/bills/text/PDF/2025/0/HB0583/PN1978"
+pn = "1978"
+seq = 1
+
+[[printers_numbers]]
+pdf_url = "https://www.palegis.us/legislation/bills/text/PDF/2025/0/HB0583/PN0593"
+pn = "0593"
+seq = 2
+
+[[sponsors]]
+member_id = "curry"
+palegis_name = "CURRY"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "gaydos"
+palegis_name = "GAYDOS"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "waxman"
+palegis_name = "WAXMAN"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "hanbidge"
+palegis_name = "HANBIDGE"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "kinkead"
+palegis_name = "KINKEAD"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "madsen"
+palegis_name = "MADSEN"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "rusnock"
+palegis_name = "RUSNOCK"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "webster"
+palegis_name = "WEBSTER"
+role = "co"
+seq = 7
+
+[[sponsors]]
+member_id = "khan"
+palegis_name = "KHAN"
+role = "co"
+seq = 8
+
+[[sponsors]]
+member_id = "rabb"
+palegis_name = "RABB"
+role = "co"
+seq = 9
+
+[[sponsors]]
+member_id = "kazeem"
+palegis_name = "KAZEEM"
+role = "co"
+seq = 10
+
+[[sponsors]]
+member_id = "davis"
+palegis_name = "T. DAVIS"
+role = "co"
+seq = 11
+
+[[sponsors]]
+member_id = "giral"
+palegis_name = "GIRAL"
+role = "co"
+seq = 12
+
+[[sponsors]]
+member_id = "samuelson"
+palegis_name = "SAMUELSON"
+role = "co"
+seq = 13

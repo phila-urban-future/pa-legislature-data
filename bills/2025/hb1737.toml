@@ -1,0 +1,50 @@
+bill_id = "hb1737"
+chamber = "house"
+cosponsorship_memo_title = "Public Officials Barred from Lobbying if Convicted of a Crime"
+cosponsorship_memo_url = "https://www.palegis.us/house/co-sponsorship/memo?memoID=47092&document=HB1737"
+outcome = "pending"
+palegis_id = "20250HB1737"
+prime_sponsor = "cook"
+session_year = "2025"
+status = "Referred to STATE GOVERNMENT"
+title = "An Act amending Title 65 (Public Officers) of the Pennsylvania Consolidated Statutes, in lobbying disclosure, further providing for definitions and for registration."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2025/hb1737"
+
+[[actions]]
+action = "Referred to"
+body = "STATE GOVERNMENT"
+chamber = "house"
+date = "2025-07-16"
+full_action = "Referred to STATE GOVERNMENT, July 16, 2025"
+pn = "2139"
+seq = 1
+
+[[printers_numbers]]
+pdf_url = "https://www.palegis.us/legislation/bills/text/PDF/2025/0/HB1737/PN2139"
+pn = "2139"
+seq = 1
+
+[[sponsors]]
+member_id = "cook"
+palegis_name = "COOK"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "maloney"
+palegis_name = "MALONEY"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "anderson"
+palegis_name = "ANDERSON"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "krupa"
+palegis_name = "KRUPA"
+role = "co"
+seq = 3

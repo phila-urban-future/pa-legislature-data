@@ -1,0 +1,56 @@
+bill_id = "hr147"
+chamber = "house"
+cosponsorship_memo_title = "Emergency Medical Services for Children (EMSC) Day - May 21, 2025"
+cosponsorship_memo_url = "https://www.palegis.us/house/co-sponsorship/memo?memoID=43815&document=HR147"
+outcome = "pending"
+palegis_id = "20250HR0147"
+prime_sponsor = "gillen"
+session_year = "2025"
+status = "Referred to VETERANS AFFAIRS AND EMERGENCY PREPAREDNESS"
+title = 'A Resolution designating May 21, 2025, as "Emergency Medical Services for Children Day" in Pennsylvania.'
+type = "House Resolution"
+url = "https://www.palegis.us/legislation/bills/2025/hr147"
+
+[[actions]]
+action = "Referred to"
+body = "VETERANS AFFAIRS AND EMERGENCY PREPAREDNESS"
+chamber = "house"
+date = "2025-03-26"
+full_action = "Referred to VETERANS AFFAIRS AND EMERGENCY PREPAREDNESS, March 26, 2025"
+pn = "1158"
+seq = 1
+
+[[printers_numbers]]
+pdf_url = "https://www.palegis.us/legislation/bills/text/PDF/2025/0/HR0147/PN1158"
+pn = "1158"
+seq = 1
+
+[[sponsors]]
+member_id = "gillen"
+palegis_name = "GILLEN"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "venkat"
+palegis_name = "VENKAT"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "mcneill"
+palegis_name = "McNEILL"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "reichard"
+palegis_name = "REICHARD"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "zimmerman"
+palegis_name = "ZIMMERMAN"
+role = "co"
+seq = 4

@@ -1,0 +1,50 @@
+bill_id = "hb2537"
+chamber = "house"
+cosponsorship_memo_title = "Malodor Violations"
+cosponsorship_memo_url = "https://www.palegis.us/house/co-sponsorship/memo?memoID=48733&document=HB2537"
+outcome = "pending"
+palegis_id = "20250HB2537"
+prime_sponsor = "mcneill"
+session_year = "2025"
+status = "Referred to ENVIRONMENTAL AND NATURAL RESOURCE PROTECTION"
+title = "An Act amending the act of January 8, 1960 (1959 P.L.2119, No.787), known as the Air Pollution Control Act, further providing for penalties."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2025/hb2537"
+
+[[actions]]
+action = "Referred to"
+body = "ENVIRONMENTAL AND NATURAL RESOURCE PROTECTION"
+chamber = "house"
+date = "2026-05-27"
+full_action = "Referred to ENVIRONMENTAL AND NATURAL RESOURCE PROTECTION, May 27, 2026"
+pn = "3437"
+seq = 1
+
+[[printers_numbers]]
+pdf_url = "https://www.palegis.us/legislation/bills/text/PDF/2025/0/HB2537/PN3437"
+pn = "3437"
+seq = 1
+
+[[sponsors]]
+member_id = "mcneill"
+palegis_name = "McNEILL"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "donahue"
+palegis_name = "DONAHUE"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "probst"
+palegis_name = "PROBST"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "curry"
+palegis_name = "CURRY"
+role = "co"
+seq = 3

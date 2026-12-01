@@ -1,0 +1,81 @@
+bill_id = "hb1551"
+chamber = "house"
+cosponsorship_memo_title = "Streamlining BOA Tax Appeals"
+cosponsorship_memo_url = "https://www.palegis.us/house/co-sponsorship/memo?memoID=46878&document=HB1551"
+outcome = "pending"
+palegis_id = "20250HB1551"
+prime_sponsor = "siegel"
+session_year = "2025"
+status = "Laid on the table"
+title = "An Act amending the act of March 4, 1971 (P.L.6, No.2), known as the Tax Reform Code of 1971, in sales and use tax, further providing for refund petition."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2025/hb1551"
+
+[[actions]]
+action = "Referred to"
+body = "FINANCE"
+chamber = "house"
+date = "2025-06-09"
+full_action = "Referred to FINANCE, June 9, 2025"
+pn = "1855"
+seq = 1
+
+[[actions]]
+action = "Reported as committed"
+body = "FINANCE"
+chamber = "house"
+date = "2025-06-11"
+full_action = "Reported as committed, June 11, 2025"
+pn = "1855"
+seq = 2
+
+[[actions]]
+action = "First consideration"
+chamber = "house"
+date = "2025-06-11"
+full_action = "First consideration, June 11, 2025"
+pn = "1855"
+seq = 3
+
+[[actions]]
+action = "Re-committed to"
+body = "RULES"
+chamber = "house"
+date = "2025-06-11"
+full_action = "Re-committed to RULES, June 11, 2025"
+pn = "1855"
+seq = 4
+
+[[actions]]
+action = "Re-reported as committed"
+body = "RULES"
+chamber = "house"
+date = "2025-09-10"
+full_action = "Re-reported as committed, Sept. 10, 2025"
+pn = "1855"
+seq = 5
+
+[[actions]]
+action = "Laid on the table"
+chamber = "house"
+date = "2025-09-10"
+full_action = "Laid on the table, Sept. 10, 2025"
+pn = "1855"
+seq = 6
+
+[[printers_numbers]]
+pdf_url = "https://www.palegis.us/legislation/bills/text/PDF/2025/0/HB1551/PN1855"
+pn = "1855"
+seq = 1
+
+[[sponsors]]
+member_id = "siegel"
+palegis_name = "SIEGEL"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "green"
+palegis_name = "GREEN"
+role = "co"
+seq = 1

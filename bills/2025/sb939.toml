@@ -1,0 +1,65 @@
+bill_id = "sb939"
+chamber = "senate"
+cosponsorship_memo_title = "Creating the Commonwealth Opportunity Zone"
+cosponsorship_memo_url = "https://www.palegis.us/senate/co-sponsorship/memo?memoID=47094&document=SB939"
+outcome = "pending"
+palegis_id = "20250SB0939"
+prime_sponsor = "rothman"
+session_year = "2025"
+status = "Amended in Senate Committee on COMMUNICATIONS AND TECHNOLOGY"
+title = "Establishing the Office of Transformation and Opportunity and the Artificial Intelligence, Data Center and Emerging Technology Regulatory Sandbox Program; and providing for powers and duties of office and for permits for high impact data centers that have their own power."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2025/sb939"
+
+[[actions]]
+action = "Referred to"
+body = "COMMUNICATIONS AND TECHNOLOGY"
+chamber = "senate"
+date = "2025-07-14"
+full_action = "Referred to COMMUNICATIONS AND TECHNOLOGY, July 14, 2025"
+pn = "1048"
+seq = 1
+
+[[actions]]
+action = "Amended in Senate Committee on"
+body = "COMMUNICATIONS AND TECHNOLOGY"
+chamber = "senate"
+date = "2026-02-04"
+full_action = "Amended in Senate Committee on COMMUNICATIONS AND TECHNOLOGY, Feb. 4, 2026"
+pn = "1424"
+seq = 2
+
+[[amendments]]
+amends_pn = "1048"
+chamber = "senate"
+date = "2026-02-04"
+number = "A02384"
+url = "https://www.palegis.us/legislation/amendments/text/2025/0/A02384"
+
+[[printers_numbers]]
+pdf_url = "https://www.palegis.us/legislation/bills/text/PDF/2025/0/SB0939/PN1424"
+pn = "1424"
+seq = 1
+
+[[printers_numbers]]
+pdf_url = "https://www.palegis.us/legislation/bills/text/PDF/2025/0/SB0939/PN1048"
+pn = "1048"
+seq = 2
+
+[[sponsors]]
+member_id = "rothman"
+palegis_name = "ROTHMAN"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "pennycuick"
+palegis_name = "PENNYCUICK"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "vogel"
+palegis_name = "VOGEL"
+role = "co"
+seq = 2

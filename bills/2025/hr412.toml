@@ -1,0 +1,30 @@
+bill_id = "hr412"
+chamber = "house"
+outcome = "pending"
+palegis_id = "20250HR0412"
+prime_sponsor = "dougherty"
+session_year = "2025"
+status = "Referred to LOCAL GOVERNMENT"
+title = 'A Resolution designating January 31, 2026, as "Heroes of the Northeast Philadelphia Plane Crash Day" in Pennsylvania.'
+type = "House Resolution"
+url = "https://www.palegis.us/legislation/bills/2025/hr412"
+
+[[actions]]
+action = "Referred to"
+body = "LOCAL GOVERNMENT"
+chamber = "house"
+date = "2026-01-30"
+full_action = "Referred to LOCAL GOVERNMENT, Jan. 30, 2026"
+pn = "2838"
+seq = 1
+
+[[printers_numbers]]
+pdf_url = "https://www.palegis.us/legislation/bills/text/PDF/2025/0/HR0412/PN2838"
+pn = "2838"
+seq = 1
+
+[[sponsors]]
+member_id = "dougherty"
+palegis_name = "DOUGHERTY"
+role = "prime"
+seq = 0

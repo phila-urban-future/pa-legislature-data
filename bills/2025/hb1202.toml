@@ -1,0 +1,87 @@
+bill_id = "hb1202"
+chamber = "house"
+cosponsorship_memo_title = "Procurement of a Commonwealth Medical Stockpile (Prior HB 2554, 2023-2024)"
+cosponsorship_memo_url = "https://www.palegis.us/house/co-sponsorship/memo?memoID=45124&document=HB1202"
+outcome = "pending"
+palegis_id = "20250HB1202"
+prime_sponsor = "zimmerman"
+session_year = "2025"
+status = "Laid on the table"
+title = "An Act amending Title 35 (Health and Safety) of the Pennsylvania Consolidated Statutes, establishing and providing for duties of the Infectious Disease Advisory Commission."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2025/hb1202"
+
+[[actions]]
+action = "Referred to"
+body = "HEALTH"
+chamber = "house"
+date = "2025-04-15"
+full_action = "Referred to HEALTH, April 15, 2025"
+pn = "1350"
+seq = 1
+
+[[actions]]
+action = "Reported as amended"
+body = "HEALTH"
+chamber = "house"
+date = "2025-12-17"
+full_action = "Reported as amended, Dec. 17, 2025"
+pn = "2715"
+seq = 2
+
+[[actions]]
+action = "First consideration"
+chamber = "house"
+date = "2025-12-17"
+full_action = "First consideration, Dec. 17, 2025"
+pn = "2715"
+seq = 3
+
+[[actions]]
+action = "Laid on the table"
+chamber = "house"
+date = "2025-12-17"
+full_action = "Laid on the table, Dec. 17, 2025"
+pn = "2715"
+seq = 4
+
+[[amendments]]
+amends_pn = "1350"
+chamber = "house"
+date = "2025-12-17"
+number = "A02202"
+url = "https://www.palegis.us/legislation/amendments/text/2025/0/A02202"
+
+[[printers_numbers]]
+pdf_url = "https://www.palegis.us/legislation/bills/text/PDF/2025/0/HB1202/PN2715"
+pn = "2715"
+seq = 1
+
+[[printers_numbers]]
+pdf_url = "https://www.palegis.us/legislation/bills/text/PDF/2025/0/HB1202/PN1350"
+pn = "1350"
+seq = 2
+
+[[sponsors]]
+member_id = "zimmerman"
+palegis_name = "ZIMMERMAN"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "stambaugh"
+palegis_name = "STAMBAUGH"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "krupa"
+palegis_name = "KRUPA"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "kuzma"
+palegis_name = "KUZMA"
+role = "co"
+seq = 3

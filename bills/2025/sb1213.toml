@@ -1,0 +1,72 @@
+bill_id = "sb1213"
+chamber = "senate"
+cosponsorship_memo_title = "Strengthening Enforcement Provisions Related to Fishing Regulations"
+cosponsorship_memo_url = "https://www.palegis.us/senate/co-sponsorship/memo?memoID=48164&document=SB1213"
+outcome = "pending"
+palegis_id = "20250SB1213"
+prime_sponsor = "laughlin"
+session_year = "2025"
+status = "Re-referred to APPROPRIATIONS"
+title = "An Act amending Title 30 (Fish) of the Pennsylvania Consolidated Statutes, in general provisions relating to fish and fishing, further providing for rules and regulations."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2025/sb1213"
+
+[[actions]]
+action = "Referred to"
+body = "GAME AND FISHERIES"
+chamber = "senate"
+date = "2026-03-12"
+full_action = "Referred to GAME AND FISHERIES, March 12, 2026"
+pn = "1494"
+seq = 1
+
+[[actions]]
+action = "Reported as committed"
+body = "GAME AND FISHERIES"
+chamber = "senate"
+date = "2026-09-29"
+full_action = "Reported as committed, Sept. 29, 2026"
+pn = "1494"
+seq = 2
+
+[[actions]]
+action = "First consideration"
+chamber = "senate"
+date = "2026-09-29"
+full_action = "First consideration, Sept. 29, 2026"
+pn = "1494"
+seq = 3
+
+[[actions]]
+action = "Second consideration"
+chamber = "senate"
+date = "2026-09-30"
+full_action = "Second consideration, Sept. 30, 2026"
+pn = "1494"
+seq = 4
+
+[[actions]]
+action = "Re-referred to"
+body = "APPROPRIATIONS"
+chamber = "senate"
+date = "2026-09-30"
+full_action = "Re-referred to APPROPRIATIONS, Sept. 30, 2026"
+pn = "1494"
+seq = 5
+
+[[printers_numbers]]
+pdf_url = "https://www.palegis.us/legislation/bills/text/PDF/2025/0/SB1213/PN1494"
+pn = "1494"
+seq = 1
+
+[[sponsors]]
+member_id = "laughlin"
+palegis_name = "LAUGHLIN"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "vogel"
+palegis_name = "VOGEL"
+role = "co"
+seq = 1

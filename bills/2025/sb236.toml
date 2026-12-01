@@ -1,0 +1,38 @@
+bill_id = "sb236"
+chamber = "senate"
+cosponsorship_memo_title = "Schuylkill County Land Conveyance"
+cosponsorship_memo_url = "https://www.palegis.us/senate/co-sponsorship/memo?memoID=44008&document=SB236"
+outcome = "pending"
+palegis_id = "20250SB0236"
+prime_sponsor = "argall"
+session_year = "2025"
+status = "Referred to STATE GOVERNMENT"
+title = "An Act authorizing the Department of General Services, with the approval of the Department of Conservation and Natural Resources and the Governor, to grant and convey to the White Birch Golf Course and Restaurant, certain lands situate in Rush Township, Schuylkill County."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2025/sb236"
+
+[[actions]]
+action = "Referred to"
+body = "STATE GOVERNMENT"
+chamber = "senate"
+date = "2025-02-04"
+full_action = "Referred to STATE GOVERNMENT, Feb. 4, 2025"
+pn = "0189"
+seq = 1
+
+[[printers_numbers]]
+pdf_url = "https://www.palegis.us/legislation/bills/text/PDF/2025/0/SB0236/PN0189"
+pn = "0189"
+seq = 1
+
+[[sponsors]]
+member_id = "argall"
+palegis_name = "ARGALL"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "hutchinson"
+palegis_name = "HUTCHINSON"
+role = "co"
+seq = 1

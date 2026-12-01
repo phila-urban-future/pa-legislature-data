@@ -1,0 +1,62 @@
+bill_id = "hr17"
+chamber = "house"
+cosponsorship_memo_title = 'Designating March 15, 2026, as "Legislative Branch Day" in Pennsylvania'
+cosponsorship_memo_url = "https://www.palegis.us/house/co-sponsorship/memo?memoID=45135&document=HR17"
+outcome = "pending"
+palegis_id = "20250HR0017"
+prime_sponsor = "grove"
+session_year = "2025"
+status = "Referred to STATE GOVERNMENT"
+title = 'A Resolution designating March 15, 2026, as "Legislative Branch Day" in Pennsylvania.'
+type = "House Resolution"
+url = "https://www.palegis.us/legislation/bills/2025/hr17"
+
+[[actions]]
+action = "Referred to"
+body = "STATE GOVERNMENT"
+chamber = "house"
+date = "2025-01-23"
+full_action = "Referred to STATE GOVERNMENT, Jan. 23, 2025"
+pn = "0249"
+seq = 1
+
+[[printers_numbers]]
+pdf_url = "https://www.palegis.us/legislation/bills/text/PDF/2025/0/HR0017/PN0249"
+pn = "0249"
+seq = 1
+
+[[sponsors]]
+member_id = "grove"
+palegis_name = "GROVE"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "greiner"
+palegis_name = "GREINER"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "freeman"
+palegis_name = "FREEMAN"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "reichard"
+palegis_name = "REICHARD"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "james"
+palegis_name = "JAMES"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "mentzer"
+palegis_name = "MENTZER"
+role = "co"
+seq = 5

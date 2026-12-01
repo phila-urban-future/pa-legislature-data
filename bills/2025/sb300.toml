@@ -1,0 +1,62 @@
+bill_id = "sb300"
+chamber = "senate"
+cosponsorship_memo_title = "Legal Representation in Forfeiture Proceedings"
+cosponsorship_memo_url = "https://www.palegis.us/senate/co-sponsorship/memo?memoID=43321&document=SB300"
+outcome = "pending"
+palegis_id = "20250SB0300"
+prime_sponsor = "street"
+session_year = "2025"
+status = "Referred to JUDICIARY"
+title = "An Act amending Title 42 (Judiciary and Judicial Procedure) of the Pennsylvania Consolidated Statutes, in facilities and supplies, further providing for surcharge; and, in forfeiture of assets, providing for legal representation in forfeiture proceedings."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2025/sb300"
+
+[[actions]]
+action = "Referred to"
+body = "JUDICIARY"
+chamber = "senate"
+date = "2025-02-25"
+full_action = "Referred to JUDICIARY, Feb. 25, 2025"
+pn = "0234"
+seq = 1
+
+[[printers_numbers]]
+pdf_url = "https://www.palegis.us/legislation/bills/text/PDF/2025/0/SB0300/PN0234"
+pn = "0234"
+seq = 1
+
+[[sponsors]]
+member_id = "street"
+palegis_name = "STREET"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "tartaglione"
+palegis_name = "TARTAGLIONE"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "haywood"
+palegis_name = "HAYWOOD"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "kane"
+palegis_name = "KANE"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "schwank"
+palegis_name = "SCHWANK"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "cappelletti"
+palegis_name = "CAPPELLETTI"
+role = "co"
+seq = 5

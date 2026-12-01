@@ -1,0 +1,50 @@
+bill_id = "hb981"
+chamber = "house"
+cosponsorship_memo_title = 'Interconnecting State Agency Data and Information Collection and Services &#8211; "Voter Motor"'
+cosponsorship_memo_url = "https://www.palegis.us/house/co-sponsorship/memo?memoID=45542&document=HB981"
+outcome = "pending"
+palegis_id = "20250HB0981"
+prime_sponsor = "gaydos"
+session_year = "2025"
+status = "Referred to COMMUNICATIONS AND TECHNOLOGY"
+title = "An Act amending Title 25 (Elections) of the Pennsylvania Consolidated Statutes, in preliminary provisions relating to voter registration, further providing for standardized forms and for applications; and, in voter registration, further providing for preparation and distribution of applications and providing for government service facilitation."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2025/hb981"
+
+[[actions]]
+action = "Referred to"
+body = "COMMUNICATIONS AND TECHNOLOGY"
+chamber = "house"
+date = "2025-03-20"
+full_action = "Referred to COMMUNICATIONS AND TECHNOLOGY, March 20, 2025"
+pn = "1071"
+seq = 1
+
+[[printers_numbers]]
+pdf_url = "https://www.palegis.us/legislation/bills/text/PDF/2025/0/HB0981/PN1071"
+pn = "1071"
+seq = 1
+
+[[sponsors]]
+member_id = "gaydos"
+palegis_name = "GAYDOS"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "kuzma"
+palegis_name = "KUZMA"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "zimmerman"
+palegis_name = "ZIMMERMAN"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "bernstine"
+palegis_name = "BERNSTINE"
+role = "co"
+seq = 3

@@ -1,0 +1,106 @@
+bill_id = "hr557"
+chamber = "house"
+cosponsorship_memo_title = 'Designating June 10, 2026 as "Just Be You Day" in PA'
+cosponsorship_memo_url = "https://www.palegis.us/house/co-sponsorship/memo?memoID=48811&document=HR557"
+outcome = "passed"
+palegis_id = "20250HR0557"
+prime_sponsor = "labs"
+session_year = "2025"
+status = "(Remarks see House Journal Page )"
+title = 'A Resolution designating June 10, 2026, as "Just Be You Day" in Pennsylvania.'
+type = "House Resolution"
+url = "https://www.palegis.us/legislation/bills/2025/hr557"
+
+[[actions]]
+action = "Referred to"
+body = "TOURISM, RECREATION AND ECONOMIC DEVELOPMENT"
+chamber = "house"
+date = "2026-06-08"
+full_action = "Referred to TOURISM, RECREATION AND ECONOMIC DEVELOPMENT, June 8, 2026"
+pn = "3540"
+seq = 1
+
+[[actions]]
+action = "Reported as amended"
+body = "TOURISM, RECREATION AND ECONOMIC DEVELOPMENT"
+chamber = "house"
+date = "2026-06-09"
+full_action = "Reported as amended, June 9, 2026"
+pn = "3554"
+seq = 2
+
+[[actions]]
+action = "Adopted"
+chamber = "house"
+date = "2026-06-15"
+full_action = "Adopted, June 15, 2026 (186-16)"
+pn = "3554"
+seq = 3
+tally = "186-16"
+
+[[actions]]
+action = "(Remarks see House Journal Page"
+chamber = "house"
+date = "2026-06-15"
+full_action = "(Remarks see House Journal Page ), June 15, 2026"
+pn = "3554"
+seq = 4
+
+[[amendments]]
+amends_pn = "3540"
+chamber = "house"
+date = "2026-06-09"
+number = "A03542"
+url = "https://www.palegis.us/legislation/amendments/text/2025/0/A03542"
+
+[[printers_numbers]]
+pdf_url = "https://www.palegis.us/legislation/bills/text/PDF/2025/0/HR0557/PN3554"
+pn = "3554"
+seq = 1
+
+[[printers_numbers]]
+pdf_url = "https://www.palegis.us/legislation/bills/text/PDF/2025/0/HR0557/PN3540"
+pn = "3540"
+seq = 2
+
+[[sponsors]]
+member_id = "labs"
+palegis_name = "LABS"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "tomlinson"
+palegis_name = "TOMLINSON"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "marcell"
+palegis_name = "MARCELL"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "neilson"
+palegis_name = "NEILSON"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "shaffer"
+palegis_name = "SHAFFER"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "khan"
+palegis_name = "KHAN"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "carroll"
+palegis_name = "CARROLL"
+role = "co"
+seq = 6

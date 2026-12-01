@@ -1,0 +1,44 @@
+bill_id = "sr85"
+chamber = "senate"
+cosponsorship_memo_title = "Studying the impact of COVID relief dollars"
+cosponsorship_memo_url = "https://www.palegis.us/senate/co-sponsorship/memo?memoID=44117&document=SR85"
+outcome = "pending"
+palegis_id = "20250SR0085"
+prime_sponsor = "coleman"
+session_year = "2025"
+status = "Referred to APPROPRIATIONS"
+title = "A Resolution directing the Legislative Budget and Finance Committee to conduct a performance audit on COVID-19 State and local fiscal recovery funds administered by Commonwealth agencies and municipalities."
+type = "Senate Resolution"
+url = "https://www.palegis.us/legislation/bills/2025/sr85"
+
+[[actions]]
+action = "Referred to"
+body = "APPROPRIATIONS"
+chamber = "senate"
+date = "2025-05-13"
+full_action = "Referred to APPROPRIATIONS, May 13, 2025"
+pn = "0803"
+seq = 1
+
+[[printers_numbers]]
+pdf_url = "https://www.palegis.us/legislation/bills/text/PDF/2025/0/SR0085/PN0803"
+pn = "0803"
+seq = 1
+
+[[sponsors]]
+member_id = "coleman"
+palegis_name = "COLEMAN"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "rothman"
+palegis_name = "ROTHMAN"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "dush"
+palegis_name = "DUSH"
+role = "co"
+seq = 2

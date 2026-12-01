@@ -1,0 +1,38 @@
+bill_id = "hb519"
+chamber = "house"
+cosponsorship_memo_title = 'Legislation to Create a Building Code Official "Trainee" Program (former House Bill 1047)'
+cosponsorship_memo_url = "https://www.palegis.us/house/co-sponsorship/memo?memoID=44431&document=HB519"
+outcome = "pending"
+palegis_id = "20250HB0519"
+prime_sponsor = "delozier"
+session_year = "2025"
+status = "Referred to LABOR AND INDUSTRY"
+title = "An Act amending the act of November 10, 1999 (P.L.491, No.45), known as the Pennsylvania Construction Code Act, in training and certification of inspectors, further providing for training of inspectors."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2025/hb519"
+
+[[actions]]
+action = "Referred to"
+body = "LABOR AND INDUSTRY"
+chamber = "house"
+date = "2025-02-05"
+full_action = "Referred to LABOR AND INDUSTRY, Feb. 5, 2025"
+pn = "0512"
+seq = 1
+
+[[printers_numbers]]
+pdf_url = "https://www.palegis.us/legislation/bills/text/PDF/2025/0/HB0519/PN0512"
+pn = "0512"
+seq = 1
+
+[[sponsors]]
+member_id = "delozier"
+palegis_name = "DELOZIER"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "smith"
+palegis_name = "SMITH"
+role = "co"
+seq = 1

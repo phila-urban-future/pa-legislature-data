@@ -1,0 +1,172 @@
+bill_id = "hb1189"
+chamber = "house"
+outcome = "pending"
+palegis_id = "20250HB1189"
+prime_sponsor = "bizzarro"
+session_year = "2025"
+status = "Re-referred to APPROPRIATIONS"
+title = "An Act amending the act of April 9, 1929 (P.L.343, No.176), known as The Fiscal Code, in disposition of abandoned and unclaimed property, further providing for claim for property paid or delivered."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2025/hb1189"
+
+[[actions]]
+action = "Referred to"
+body = "FINANCE"
+chamber = "house"
+date = "2025-04-09"
+full_action = "Referred to FINANCE, April 9, 2025"
+pn = "1337"
+seq = 1
+
+[[actions]]
+action = "Reported as committed"
+body = "FINANCE"
+chamber = "house"
+date = "2025-05-07"
+full_action = "Reported as committed, May 7, 2025"
+pn = "1337"
+seq = 2
+
+[[actions]]
+action = "First consideration"
+chamber = "house"
+date = "2025-05-07"
+full_action = "First consideration, May 7, 2025"
+pn = "1337"
+seq = 3
+
+[[actions]]
+action = "Laid on the table"
+chamber = "house"
+date = "2025-05-07"
+full_action = "Laid on the table, May 7, 2025"
+pn = "1337"
+seq = 4
+
+[[actions]]
+action = "Removed from table"
+chamber = "house"
+date = "2025-06-03"
+full_action = "Removed from table, June 3, 2025"
+pn = "1337"
+seq = 5
+
+[[actions]]
+action = "Second consideration"
+chamber = "house"
+date = "2025-06-04"
+full_action = "Second consideration, June 4, 2025"
+pn = "1337"
+seq = 6
+
+[[actions]]
+action = "Re-committed to"
+body = "APPROPRIATIONS"
+chamber = "house"
+date = "2025-06-04"
+full_action = "Re-committed to APPROPRIATIONS, June 4, 2025"
+pn = "1337"
+seq = 7
+
+[[actions]]
+action = "Re-reported as amended"
+body = "APPROPRIATIONS"
+chamber = "house"
+date = "2025-06-09"
+full_action = "Re-reported as amended, June 9, 2025"
+pn = "1870"
+seq = 8
+
+[[actions]]
+action = "Third consideration and final passage"
+chamber = "house"
+date = "2025-06-10"
+full_action = "Third consideration and final passage, June 10, 2025 (102-101)"
+pn = "1870"
+seq = 9
+tally = "102-101"
+
+[[actions]]
+action = "In the Senate"
+chamber = "senate"
+date = "2025-06-18"
+full_action = "In the Senate"
+pn = "1870"
+seq = 10
+
+[[actions]]
+action = "Referred to"
+body = "FINANCE"
+chamber = "senate"
+date = "2025-06-18"
+full_action = "Referred to FINANCE, June 18, 2025"
+pn = "1870"
+seq = 11
+
+[[actions]]
+action = "Reported as amended with Prior Printer's No."
+body = "FINANCE"
+chamber = "senate"
+date = "2025-06-24"
+full_action = "Reported as amended with Prior Printer's No. 1337, June 24, 2025"
+pn = "1337"
+seq = 12
+
+[[actions]]
+action = "First consideration"
+chamber = "senate"
+date = "2025-06-24"
+full_action = "First consideration, June 24, 2025"
+pn = "1337"
+seq = 13
+
+[[actions]]
+action = "Second consideration"
+chamber = "senate"
+date = "2025-06-25"
+full_action = "Second consideration, June 25, 2025"
+pn = "1337"
+seq = 14
+
+[[actions]]
+action = "Re-referred to"
+body = "APPROPRIATIONS"
+chamber = "senate"
+date = "2025-06-25"
+full_action = "Re-referred to APPROPRIATIONS, June 25, 2025"
+pn = "1337"
+seq = 15
+
+[[amendments]]
+amends_pn = "1337"
+chamber = "house"
+date = "2025-06-09"
+number = "A00982"
+url = "https://www.palegis.us/legislation/amendments/text/2025/0/A00982"
+
+[[printers_numbers]]
+pdf_url = "https://www.palegis.us/legislation/bills/text/PDF/2025/0/HB1189/PN1337"
+pn = "1337"
+seq = 1
+
+[[printers_numbers]]
+pdf_url = "https://www.palegis.us/legislation/bills/text/PDF/2025/0/HB1189/PN1870"
+pn = "1870"
+seq = 2
+
+[[printers_numbers]]
+pdf_url = "https://www.palegis.us/legislation/bills/text/PDF/2025/0/HB1189/PN1337"
+pn = "1337"
+seq = 3
+
+[[sponsors]]
+member_id = "bizzarro"
+palegis_name = "BIZZARRO"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "hogan"
+palegis_name = "HOGAN"
+role = "co"
+seq = 1

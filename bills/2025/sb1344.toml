@@ -1,0 +1,44 @@
+bill_id = "sb1344"
+chamber = "senate"
+cosponsorship_memo_title = "Repealing the Data Center Tax Break and Reducing the Gas Tax"
+cosponsorship_memo_url = "https://www.palegis.us/senate/co-sponsorship/memo?memoID=48539&document=SB1344"
+outcome = "pending"
+palegis_id = "20250SB1344"
+prime_sponsor = "coleman"
+session_year = "2025"
+status = "Referred to FINANCE"
+title = "An Act amending the act of March 4, 1971 (P.L.6, No.2), known as the Tax Reform Code of 1971, repealing provisions relating to computer data center equipment incentive program; in general provisions, providing for transfer of tax from certain sale of computer data equipment; and establishing a restricted account in the Motor License Fund."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2025/sb1344"
+
+[[actions]]
+action = "Referred to"
+body = "FINANCE"
+chamber = "senate"
+date = "2026-06-04"
+full_action = "Referred to FINANCE, June 4, 2026"
+pn = "1765"
+seq = 1
+
+[[printers_numbers]]
+pdf_url = "https://www.palegis.us/legislation/bills/text/PDF/2025/0/SB1344/PN1765"
+pn = "1765"
+seq = 1
+
+[[sponsors]]
+member_id = "coleman"
+palegis_name = "COLEMAN"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "gebhard"
+palegis_name = "GEBHARD"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "brooks"
+palegis_name = "BROOKS"
+role = "co"
+seq = 2

@@ -1,0 +1,56 @@
+bill_id = "sb1200"
+chamber = "senate"
+cosponsorship_memo_title = "Designating the Apple as the Official State Fruit"
+cosponsorship_memo_url = "https://www.palegis.us/senate/co-sponsorship/memo?memoID=46152&document=SB1200"
+outcome = "pending"
+palegis_id = "20250SB1200"
+prime_sponsor = "comitta"
+session_year = "2025"
+status = "Referred to STATE GOVERNMENT"
+title = "An Act designating the apple as the official fruit of the Commonwealth of Pennsylvania."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2025/sb1200"
+
+[[actions]]
+action = "Referred to"
+body = "STATE GOVERNMENT"
+chamber = "senate"
+date = "2026-02-27"
+full_action = "Referred to STATE GOVERNMENT, Feb. 27, 2026"
+pn = "1473"
+seq = 1
+
+[[printers_numbers]]
+pdf_url = "https://www.palegis.us/legislation/bills/text/PDF/2025/0/SB1200/PN1473"
+pn = "1473"
+seq = 1
+
+[[sponsors]]
+member_id = "comitta"
+palegis_name = "COMITTA"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "fontana"
+palegis_name = "FONTANA"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "vogel"
+palegis_name = "VOGEL"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "dush"
+palegis_name = "DUSH"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "culver"
+palegis_name = "CULVER"
+role = "co"
+seq = 4

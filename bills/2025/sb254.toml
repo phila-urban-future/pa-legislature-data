@@ -1,0 +1,68 @@
+bill_id = "sb254"
+chamber = "senate"
+cosponsorship_memo_title = "Pennsylvania STEM Partnership Program"
+cosponsorship_memo_url = "https://www.palegis.us/senate/co-sponsorship/memo?memoID=44918&document=SB254"
+outcome = "pending"
+palegis_id = "20250SB0254"
+prime_sponsor = "mastriano"
+session_year = "2025"
+status = "Referred to EDUCATION"
+title = "An Act amending the act of March 10, 1949 (P.L.30, No.14), known as the Public School Code of 1949, providing for the STEM Grant Program; and making an appropriation."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2025/sb254"
+
+[[actions]]
+action = "Referred to"
+body = "EDUCATION"
+chamber = "senate"
+date = "2025-02-13"
+full_action = "Referred to EDUCATION, Feb. 13, 2025"
+pn = "0205"
+seq = 1
+
+[[printers_numbers]]
+pdf_url = "https://www.palegis.us/legislation/bills/text/PDF/2025/0/SB0254/PN0205"
+pn = "0205"
+seq = 1
+
+[[sponsors]]
+member_id = "mastriano"
+palegis_name = "MASTRIANO"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "bartolotta"
+palegis_name = "BARTOLOTTA"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "fontana"
+palegis_name = "FONTANA"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "laughlin"
+palegis_name = "LAUGHLIN"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "pennycuick"
+palegis_name = "PENNYCUICK"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "boscola"
+palegis_name = "BOSCOLA"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "miller_nick"
+palegis_name = "MILLER"
+role = "co"
+seq = 6

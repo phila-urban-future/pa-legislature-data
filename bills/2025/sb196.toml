@@ -1,0 +1,44 @@
+bill_id = "sb196"
+chamber = "senate"
+cosponsorship_memo_title = "Update Flu Vaccine Offering to Patients 50 and Older"
+cosponsorship_memo_url = "https://www.palegis.us/senate/co-sponsorship/memo?memoID=43313&document=SB196"
+outcome = "pending"
+palegis_id = "20250SB0196"
+prime_sponsor = "brown_rosemary"
+session_year = "2025"
+status = "Referred to AGING AND YOUTH"
+title = "An Act amending the act of July 15, 2004 (P.L.731, No.85), known as the Elderly Immunization Act, further providing for definitions; and making editorial changes."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2025/sb196"
+
+[[actions]]
+action = "Referred to"
+body = "AGING AND YOUTH"
+chamber = "senate"
+date = "2025-01-29"
+full_action = "Referred to AGING AND YOUTH, Jan. 29, 2025"
+pn = "0146"
+seq = 1
+
+[[printers_numbers]]
+pdf_url = "https://www.palegis.us/legislation/bills/text/PDF/2025/0/SB0196/PN0146"
+pn = "0146"
+seq = 1
+
+[[sponsors]]
+member_id = "brown_rosemary"
+palegis_name = "BROWN"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "tartaglione"
+palegis_name = "TARTAGLIONE"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "haywood"
+palegis_name = "HAYWOOD"
+role = "co"
+seq = 2

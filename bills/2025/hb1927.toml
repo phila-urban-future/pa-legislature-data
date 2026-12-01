@@ -1,0 +1,56 @@
+bill_id = "hb1927"
+chamber = "house"
+cosponsorship_memo_title = "Transparency of Restaurant Menu Prices"
+cosponsorship_memo_url = "https://www.palegis.us/house/co-sponsorship/memo?memoID=47473&document=HB1927"
+outcome = "pending"
+palegis_id = "20250HB1927"
+prime_sponsor = "mcneill"
+session_year = "2025"
+status = "Referred to COMMERCE"
+title = "An Act amending the act of December 17, 1968 (P.L.1224, No.387), known as the Unfair Trade Practices and Consumer Protection Law, further providing for definitions and for unlawful acts or practices and exclusions."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2025/hb1927"
+
+[[actions]]
+action = "Referred to"
+body = "COMMERCE"
+chamber = "house"
+date = "2025-10-07"
+full_action = "Referred to COMMERCE, Oct. 7, 2025"
+pn = "2411"
+seq = 1
+
+[[printers_numbers]]
+pdf_url = "https://www.palegis.us/legislation/bills/text/PDF/2025/0/HB1927/PN2411"
+pn = "2411"
+seq = 1
+
+[[sponsors]]
+member_id = "mcneill"
+palegis_name = "McNEILL"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "hill_evans"
+palegis_name = "HILL-EVANS"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "waxman"
+palegis_name = "WAXMAN"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "williams_dan"
+palegis_name = "D. WILLIAMS"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "curry"
+palegis_name = "CURRY"
+role = "co"
+seq = 4

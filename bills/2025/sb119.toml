@@ -1,0 +1,74 @@
+bill_id = "sb119"
+chamber = "senate"
+cosponsorship_memo_title = "Establishing a Pennsylvania Community Reinvestment Act"
+cosponsorship_memo_url = "https://www.palegis.us/senate/co-sponsorship/memo?memoID=44657&document=SB119"
+outcome = "pending"
+palegis_id = "20250SB0119"
+prime_sponsor = "hughes"
+session_year = "2025"
+status = "Referred to BANKING AND INSURANCE"
+title = "An Act amending Title 7 (Banks and Banking) of the Pennsylvania Consolidated Statutes, providing for community reinvestment, for community reinvestment by banks and for community reinvestment by nonbank entities."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2025/sb119"
+
+[[actions]]
+action = "Referred to"
+body = "BANKING AND INSURANCE"
+chamber = "senate"
+date = "2025-01-22"
+full_action = "Referred to BANKING AND INSURANCE, Jan. 22, 2025"
+pn = "0070"
+seq = 1
+
+[[printers_numbers]]
+pdf_url = "https://www.palegis.us/legislation/bills/text/PDF/2025/0/SB0119/PN0070"
+pn = "0070"
+seq = 1
+
+[[sponsors]]
+member_id = "hughes"
+palegis_name = "HUGHES"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "street"
+palegis_name = "STREET"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "kearney"
+palegis_name = "KEARNEY"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "costa"
+palegis_name = "COSTA"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "tartaglione"
+palegis_name = "TARTAGLIONE"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "kane"
+palegis_name = "KANE"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "santarsiero"
+palegis_name = "SANTARSIERO"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "haywood"
+palegis_name = "HAYWOOD"
+role = "co"
+seq = 7

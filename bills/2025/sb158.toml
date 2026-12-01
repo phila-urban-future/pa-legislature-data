@@ -1,0 +1,38 @@
+bill_id = "sb158"
+chamber = "senate"
+cosponsorship_memo_title = "DEP Permitting Appeals"
+cosponsorship_memo_url = "https://www.palegis.us/senate/co-sponsorship/memo?memoID=43442&document=SB158"
+outcome = "pending"
+palegis_id = "20250SB0158"
+prime_sponsor = "bartolotta"
+session_year = "2025"
+status = "Referred to ENVIRONMENTAL RESOURCES AND ENERGY"
+title = "An Act amending the act of July 13, 1988 (P.L.530, No.94), known as the Environmental Hearing Board Act, further providing for jurisdiction."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2025/sb158"
+
+[[actions]]
+action = "Referred to"
+body = "ENVIRONMENTAL RESOURCES AND ENERGY"
+chamber = "senate"
+date = "2025-01-23"
+full_action = "Referred to ENVIRONMENTAL RESOURCES AND ENERGY, Jan. 23, 2025"
+pn = "0108"
+seq = 1
+
+[[printers_numbers]]
+pdf_url = "https://www.palegis.us/legislation/bills/text/PDF/2025/0/SB0158/PN0108"
+pn = "0108"
+seq = 1
+
+[[sponsors]]
+member_id = "bartolotta"
+palegis_name = "BARTOLOTTA"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "stefano"
+palegis_name = "STEFANO"
+role = "co"
+seq = 1

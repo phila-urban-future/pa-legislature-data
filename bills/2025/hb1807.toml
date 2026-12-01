@@ -1,0 +1,38 @@
+bill_id = "hb1807"
+chamber = "house"
+cosponsorship_memo_title = "Establishing Work Requirements for Welfare"
+cosponsorship_memo_url = "https://www.palegis.us/house/co-sponsorship/memo?memoID=47010&document=HB1807"
+outcome = "pending"
+palegis_id = "20250HB1807"
+prime_sponsor = "burns"
+session_year = "2025"
+status = "Referred to HUMAN SERVICES"
+title = "An Act amending the act of June 13, 1967 (P.L.31, No.21), known as the Human Services Code, in public assistance, providing for work requirements for Medicaid enrollees."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2025/hb1807"
+
+[[actions]]
+action = "Referred to"
+body = "HUMAN SERVICES"
+chamber = "house"
+date = "2025-08-19"
+full_action = "Referred to HUMAN SERVICES, Aug. 19, 2025"
+pn = "2222"
+seq = 1
+
+[[printers_numbers]]
+pdf_url = "https://www.palegis.us/legislation/bills/text/PDF/2025/0/HB1807/PN2222"
+pn = "2222"
+seq = 1
+
+[[sponsors]]
+member_id = "burns"
+palegis_name = "BURNS"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "gillen"
+palegis_name = "GILLEN"
+role = "co"
+seq = 1

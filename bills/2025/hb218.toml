@@ -1,0 +1,44 @@
+bill_id = "hb218"
+chamber = "house"
+cosponsorship_memo_title = "Private Mortgage Insurance Tax Deduction"
+cosponsorship_memo_url = "https://www.palegis.us/house/co-sponsorship/memo?memoID=43621&document=HB218"
+outcome = "pending"
+palegis_id = "20250HB0218"
+prime_sponsor = "kutz"
+session_year = "2025"
+status = "Referred to FINANCE"
+title = "An Act amending the act of March 4, 1971 (P.L.6, No.2), known as the Tax Reform Code of 1971, in personal income tax, further providing for classes of income."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2025/hb218"
+
+[[actions]]
+action = "Referred to"
+body = "FINANCE"
+chamber = "house"
+date = "2025-01-22"
+full_action = "Referred to FINANCE, Jan. 22, 2025"
+pn = "0175"
+seq = 1
+
+[[printers_numbers]]
+pdf_url = "https://www.palegis.us/legislation/bills/text/PDF/2025/0/HB0218/PN0175"
+pn = "0175"
+seq = 1
+
+[[sponsors]]
+member_id = "kutz"
+palegis_name = "KUTZ"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "stender"
+palegis_name = "STENDER"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "rowe"
+palegis_name = "ROWE"
+role = "co"
+seq = 2

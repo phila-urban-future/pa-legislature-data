@@ -1,0 +1,56 @@
+bill_id = "sb36"
+chamber = "senate"
+cosponsorship_memo_title = "Leo Rosenblum Way"
+cosponsorship_memo_url = "https://www.palegis.us/senate/co-sponsorship/memo?memoID=43337&document=SB36"
+outcome = "pending"
+palegis_id = "20250SB0036"
+prime_sponsor = "street"
+session_year = "2025"
+status = "Referred to TRANSPORTATION"
+title = "An Act designating a portion of State Route 4005, also known as Germantown Avenue, from West Lehigh Avenue to West Somerset Street in the City of Philadelphia, Philadelphia County, as the Leo Rosenblum Memorial Highway."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2025/sb36"
+
+[[actions]]
+action = "Referred to"
+body = "TRANSPORTATION"
+chamber = "senate"
+date = "2025-01-22"
+full_action = "Referred to TRANSPORTATION, Jan. 22, 2025"
+pn = "0014"
+seq = 1
+
+[[printers_numbers]]
+pdf_url = "https://www.palegis.us/legislation/bills/text/PDF/2025/0/SB0036/PN0014"
+pn = "0014"
+seq = 1
+
+[[sponsors]]
+member_id = "street"
+palegis_name = "STREET"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "tartaglione"
+palegis_name = "TARTAGLIONE"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "hutchinson"
+palegis_name = "HUTCHINSON"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "haywood"
+palegis_name = "HAYWOOD"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "mastriano"
+palegis_name = "MASTRIANO"
+role = "co"
+seq = 4

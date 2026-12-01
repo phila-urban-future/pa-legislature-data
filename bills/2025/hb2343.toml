@@ -1,0 +1,50 @@
+bill_id = "hb2343"
+chamber = "house"
+cosponsorship_memo_title = "DV Protections Bill Package"
+cosponsorship_memo_url = "https://www.palegis.us/house/co-sponsorship/memo?memoID=48381&document=HB2343"
+outcome = "pending"
+palegis_id = "20250HB2343"
+prime_sponsor = "ortitay"
+session_year = "2025"
+status = "Referred to JUDICIARY"
+title = "An Act amending Titles 23 (Domestic Relations) and 42 (Judiciary and Judicial Procedure) of the Pennsylvania Consolidated Statutes, in protection from abuse, further providing for definitions and for relief; and, in sentencing, providing for electronic monitoring with victim notification."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2025/hb2343"
+
+[[actions]]
+action = "Referred to"
+body = "JUDICIARY"
+chamber = "house"
+date = "2026-03-31"
+full_action = "Referred to JUDICIARY, March 31, 2026"
+pn = "3116"
+seq = 1
+
+[[printers_numbers]]
+pdf_url = "https://www.palegis.us/legislation/bills/text/PDF/2025/0/HB2343/PN3116"
+pn = "3116"
+seq = 1
+
+[[sponsors]]
+member_id = "ortitay"
+palegis_name = "ORTITAY"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "powell"
+palegis_name = "POWELL"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "madden"
+palegis_name = "MADDEN"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "conklin"
+palegis_name = "CONKLIN"
+role = "co"
+seq = 3

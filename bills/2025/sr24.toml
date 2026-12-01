@@ -1,0 +1,56 @@
+bill_id = "sr24"
+chamber = "senate"
+cosponsorship_memo_title = "Urging Congress to Pass Clear Food and Medication Labeling Guidelines"
+cosponsorship_memo_url = "https://www.palegis.us/senate/co-sponsorship/memo?memoID=44963&document=SR24"
+outcome = "pending"
+palegis_id = "20250SR0024"
+prime_sponsor = "cappelletti"
+session_year = "2025"
+status = "Referred to AGRICULTURE AND RURAL AFFAIRS"
+title = "A Resolution urging the Congress of the United States to pass a food labeling modernization act and an allergen disclosure in non-food articles act."
+type = "Senate Resolution"
+url = "https://www.palegis.us/legislation/bills/2025/sr24"
+
+[[actions]]
+action = "Referred to"
+body = "AGRICULTURE AND RURAL AFFAIRS"
+chamber = "senate"
+date = "2025-02-25"
+full_action = "Referred to AGRICULTURE AND RURAL AFFAIRS, Feb. 25, 2025"
+pn = "0232"
+seq = 1
+
+[[printers_numbers]]
+pdf_url = "https://www.palegis.us/legislation/bills/text/PDF/2025/0/SR0024/PN0232"
+pn = "0232"
+seq = 1
+
+[[sponsors]]
+member_id = "cappelletti"
+palegis_name = "CAPPELLETTI"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "haywood"
+palegis_name = "HAYWOOD"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "comitta"
+palegis_name = "COMITTA"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "costa"
+palegis_name = "COSTA"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "miller_nick"
+palegis_name = "MILLER"
+role = "co"
+seq = 4

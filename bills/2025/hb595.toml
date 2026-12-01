@@ -1,0 +1,56 @@
+bill_id = "hb595"
+chamber = "house"
+cosponsorship_memo_title = "Program Integrity and Innovation"
+cosponsorship_memo_url = "https://www.palegis.us/house/co-sponsorship/memo?memoID=44310&document=HB595"
+outcome = "pending"
+palegis_id = "20250HB0595"
+prime_sponsor = "grove"
+session_year = "2025"
+status = "Referred to HEALTH"
+title = "An Act amending the act of June 13, 1967 (P.L.31, No.21), known as the Human Services Code, in public assistance, providing for behavioral health and physical health services integration."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2025/hb595"
+
+[[actions]]
+action = "Referred to"
+body = "HEALTH"
+chamber = "house"
+date = "2025-02-12"
+full_action = "Referred to HEALTH, Feb. 12, 2025"
+pn = "0603"
+seq = 1
+
+[[printers_numbers]]
+pdf_url = "https://www.palegis.us/legislation/bills/text/PDF/2025/0/HB0595/PN0603"
+pn = "0603"
+seq = 1
+
+[[sponsors]]
+member_id = "grove"
+palegis_name = "GROVE"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "james"
+palegis_name = "JAMES"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "jones_mike"
+palegis_name = "M. JONES"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "gillen"
+palegis_name = "GILLEN"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "klunk"
+palegis_name = "KLUNK"
+role = "co"
+seq = 4

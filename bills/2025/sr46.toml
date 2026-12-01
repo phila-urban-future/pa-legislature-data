@@ -1,0 +1,84 @@
+bill_id = "sr46"
+chamber = "senate"
+cosponsorship_memo_title = "Establishing a Consistent Year-Round Time System"
+cosponsorship_memo_url = "https://www.palegis.us/senate/co-sponsorship/memo?memoID=45973&document=SR46"
+outcome = "passed"
+palegis_id = "20250SR0046"
+prime_sponsor = "martin"
+session_year = "2025"
+status = "Transmitted as directed"
+title = "A Resolution petitioning the Congress of the United States to end the biannual time change and establish a uniform, year-round time system."
+type = "Senate Resolution"
+url = "https://www.palegis.us/legislation/bills/2025/sr46"
+
+[[actions]]
+action = "Referred to"
+body = "STATE GOVERNMENT"
+chamber = "senate"
+date = "2025-03-17"
+full_action = "Referred to STATE GOVERNMENT, March 17, 2025"
+pn = "0378"
+seq = 1
+
+[[actions]]
+action = "Reported as committed"
+body = "STATE GOVERNMENT"
+chamber = "senate"
+date = "2025-03-25"
+full_action = "Reported as committed, March 25, 2025"
+pn = "0378"
+seq = 2
+
+[[actions]]
+action = "Adopted"
+chamber = "senate"
+date = "2025-03-26"
+full_action = "Adopted, March 26, 2025 (47-2)"
+pn = "0378"
+seq = 3
+tally = "47-2"
+
+[[actions]]
+action = "(Remarks see Senate Journal Page"
+chamber = "senate"
+date = "2025-07-02"
+full_action = "(Remarks see Senate Journal Page 232), March 26, 2025"
+pn = "0378"
+seq = 4
+
+[[actions]]
+action = "Transmitted as directed"
+chamber = "senate"
+date = "2025-04-08"
+full_action = "Transmitted as directed, April 8, 2025"
+pn = "0378"
+seq = 5
+
+[[printers_numbers]]
+pdf_url = "https://www.palegis.us/legislation/bills/text/PDF/2025/0/SR0046/PN0378"
+pn = "0378"
+seq = 1
+
+[[sponsors]]
+member_id = "martin"
+palegis_name = "MARTIN"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "boscola"
+palegis_name = "BOSCOLA"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "pennycuick"
+palegis_name = "PENNYCUICK"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "vogel"
+palegis_name = "VOGEL"
+role = "co"
+seq = 3

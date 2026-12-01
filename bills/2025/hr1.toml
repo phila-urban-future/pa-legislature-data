@@ -1,0 +1,46 @@
+bill_id = "hr1"
+chamber = "house"
+outcome = "passed"
+palegis_id = "20250HR0001"
+prime_sponsor = "mcclinton"
+session_year = "2025"
+status = "(Remarks see House Journal Page 11)"
+title = "A Resolution adopting permanent rules for the House of Representatives, further providing for definitions, for order of business, for fiscal notes, for consideration of bills, for third consideration and final passage bills, for House and concurrent resolutions, for standing committees and subcommittees, for powers and duties of standing committees and subcommittees, for public hearings, for discharge of committees, for lay on the table and for previous question."
+type = "House Resolution"
+url = "https://www.palegis.us/legislation/bills/2025/hr1"
+
+[[actions]]
+action = "Introduced"
+chamber = "house"
+date = "2025-01-07"
+full_action = "Introduced, Jan. 7, 2025"
+pn = "0001"
+seq = 1
+
+[[actions]]
+action = "Adopted"
+chamber = "house"
+date = "2025-01-07"
+full_action = "Adopted, Jan. 7, 2025 (196-6)"
+pn = "0001"
+seq = 2
+tally = "196-6"
+
+[[actions]]
+action = "(Remarks see House Journal Page"
+chamber = "house"
+date = "2025-11-14"
+full_action = "(Remarks see House Journal Page 11), Jan. 7, 2025"
+pn = "0001"
+seq = 3
+
+[[printers_numbers]]
+pdf_url = "https://www.palegis.us/legislation/bills/text/PDF/2025/0/HR0001/PN0001"
+pn = "0001"
+seq = 1
+
+[[sponsors]]
+member_id = "mcclinton"
+palegis_name = "McCLINTON"
+role = "prime"
+seq = 0

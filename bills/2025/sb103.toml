@@ -1,0 +1,56 @@
+bill_id = "sb103"
+chamber = "senate"
+cosponsorship_memo_title = "Amendment to the PFA Act"
+cosponsorship_memo_url = "https://www.palegis.us/senate/co-sponsorship/memo?memoID=43395&document=SB103"
+outcome = "pending"
+palegis_id = "20250SB0103"
+prime_sponsor = "bartolotta"
+session_year = "2025"
+status = "Referred to JUDICIARY"
+title = "An Act amending Title 23 (Domestic Relations) of the Pennsylvania Consolidated Statutes, in protection from abuse, further providing for definitions, for responsibilities of law enforcement agencies, for hearings, for relief, for order to seal record from public view, for service of orders, for arrest for violation of order and for contempt for violation of order or agreement."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2025/sb103"
+
+[[actions]]
+action = "Referred to"
+body = "JUDICIARY"
+chamber = "senate"
+date = "2025-01-22"
+full_action = "Referred to JUDICIARY, Jan. 22, 2025"
+pn = "0056"
+seq = 1
+
+[[printers_numbers]]
+pdf_url = "https://www.palegis.us/legislation/bills/text/PDF/2025/0/SB0103/PN0056"
+pn = "0056"
+seq = 1
+
+[[sponsors]]
+member_id = "bartolotta"
+palegis_name = "BARTOLOTTA"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "fontana"
+palegis_name = "FONTANA"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "costa"
+palegis_name = "COSTA"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "stefano"
+palegis_name = "STEFANO"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "dush"
+palegis_name = "DUSH"
+role = "co"
+seq = 4

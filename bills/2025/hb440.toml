@@ -1,0 +1,44 @@
+bill_id = "hb440"
+chamber = "house"
+cosponsorship_memo_title = "Reimbursement Reform for Provider Preventable Conditions"
+cosponsorship_memo_url = "https://www.palegis.us/house/co-sponsorship/memo?memoID=44046&document=HB440"
+outcome = "pending"
+palegis_id = "20250HB0440"
+prime_sponsor = "scialabba"
+session_year = "2025"
+status = "Referred to HUMAN SERVICES"
+title = "An Act amending the act of June 13, 1967 (P.L.31, No.21), known as the Human Services Code, in public assistance, providing for prohibition on medical assistance managed care payment for provider-preventable conditions."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2025/hb440"
+
+[[actions]]
+action = "Referred to"
+body = "HUMAN SERVICES"
+chamber = "house"
+date = "2025-01-31"
+full_action = "Referred to HUMAN SERVICES, Jan. 31, 2025"
+pn = "0409"
+seq = 1
+
+[[printers_numbers]]
+pdf_url = "https://www.palegis.us/legislation/bills/text/PDF/2025/0/HB0440/PN0409"
+pn = "0409"
+seq = 1
+
+[[sponsors]]
+member_id = "scialabba"
+palegis_name = "SCIALABBA"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "grove"
+palegis_name = "GROVE"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "rowe"
+palegis_name = "ROWE"
+role = "co"
+seq = 2

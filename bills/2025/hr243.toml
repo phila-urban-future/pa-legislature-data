@@ -1,0 +1,124 @@
+bill_id = "hr243"
+chamber = "house"
+cosponsorship_memo_title = 'Designating June 9 as "Dave Parker Day"'
+cosponsorship_memo_url = "https://www.palegis.us/house/co-sponsorship/memo?memoID=45475&document=HR243"
+outcome = "passed"
+palegis_id = "20250HR0243"
+prime_sponsor = "abney"
+session_year = "2025"
+status = "(Remarks see House Journal Page 825-826)"
+title = 'A Resolution designating June 9, 2025, as "Dave Parker Day" in Pennsylvania.'
+type = "House Resolution"
+url = "https://www.palegis.us/legislation/bills/2025/hr243"
+
+[[actions]]
+action = "Referred to"
+body = "TOURISM, RECREATION AND ECONOMIC DEVELOPMENT"
+chamber = "house"
+date = "2025-05-30"
+full_action = "Referred to TOURISM, RECREATION AND ECONOMIC DEVELOPMENT, May 30, 2025"
+pn = "1778"
+seq = 1
+
+[[actions]]
+action = "Reported as committed"
+body = "TOURISM, RECREATION AND ECONOMIC DEVELOPMENT"
+chamber = "house"
+date = "2025-06-03"
+full_action = "Reported as committed, June 3, 2025"
+pn = "1778"
+seq = 2
+
+[[actions]]
+action = "Adopted"
+chamber = "house"
+date = "2025-06-09"
+full_action = "Adopted, June 9, 2025 (193-9)"
+pn = "1778"
+seq = 3
+tally = "193-9"
+
+[[actions]]
+action = "(Remarks see House Journal Page"
+chamber = "house"
+date = "2026-05-07"
+full_action = "(Remarks see House Journal Page 825-826), June 9, 2025"
+pn = "1778"
+seq = 4
+
+[[printers_numbers]]
+pdf_url = "https://www.palegis.us/legislation/bills/text/PDF/2025/0/HR0243/PN1778"
+pn = "1778"
+seq = 1
+
+[[sponsors]]
+member_id = "abney"
+palegis_name = "ABNEY"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "brennan"
+palegis_name = "BRENNAN"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "hill_evans"
+palegis_name = "HILL-EVANS"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "giral"
+palegis_name = "GIRAL"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "venkat"
+palegis_name = "VENKAT"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "kenyatta"
+palegis_name = "KENYATTA"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "sanchez"
+palegis_name = "SANCHEZ"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "burgos"
+palegis_name = "BURGOS"
+role = "co"
+seq = 7
+
+[[sponsors]]
+member_id = "deasy"
+palegis_name = "DEASY"
+role = "co"
+seq = 8
+
+[[sponsors]]
+member_id = "schlossberg"
+palegis_name = "SCHLOSSBERG"
+role = "co"
+seq = 9
+
+[[sponsors]]
+member_id = "shaffer"
+palegis_name = "SHAFFER"
+role = "co"
+seq = 10
+
+[[sponsors]]
+member_id = "benham"
+palegis_name = "BENHAM"
+role = "co"
+seq = 11

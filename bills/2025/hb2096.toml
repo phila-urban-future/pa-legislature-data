@@ -1,0 +1,44 @@
+bill_id = "hb2096"
+chamber = "house"
+cosponsorship_memo_title = "Direct Primary Care"
+cosponsorship_memo_url = "https://www.palegis.us/house/co-sponsorship/memo?memoID=44258&document=HB2096"
+outcome = "pending"
+palegis_id = "20250HB2096"
+prime_sponsor = "grove"
+session_year = "2025"
+status = "Referred to INSURANCE"
+title = "An Act providing for direct primary care, medical service agreements and insurance, for medical service agreement requirements, for use of health savings accounts or flexible spending accounts and for use of other health care practitioners."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2025/hb2096"
+
+[[actions]]
+action = "Referred to"
+body = "INSURANCE"
+chamber = "house"
+date = "2025-12-09"
+full_action = "Referred to INSURANCE, Dec. 9, 2025"
+pn = "2692"
+seq = 1
+
+[[printers_numbers]]
+pdf_url = "https://www.palegis.us/legislation/bills/text/PDF/2025/0/HB2096/PN2692"
+pn = "2692"
+seq = 1
+
+[[sponsors]]
+member_id = "grove"
+palegis_name = "GROVE"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "pickett"
+palegis_name = "PICKETT"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "kauffman"
+palegis_name = "KAUFFMAN"
+role = "co"
+seq = 2

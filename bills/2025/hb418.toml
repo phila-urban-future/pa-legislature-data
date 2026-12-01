@@ -1,0 +1,56 @@
+bill_id = "hb418"
+chamber = "house"
+cosponsorship_memo_title = "Amending the Pennsylvania County Pension Law"
+cosponsorship_memo_url = "https://www.palegis.us/house/co-sponsorship/memo?memoID=44002&document=HB418"
+outcome = "pending"
+palegis_id = "20250HB0418"
+prime_sponsor = "schlegel"
+session_year = "2025"
+status = "Referred to LOCAL GOVERNMENT"
+title = "An Act amending the act of August 31, 1971 (P.L.398, No.96), known as the County Pension Law, providing for County Employees' Defined Contribution Plan."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2025/hb418"
+
+[[actions]]
+action = "Referred to"
+body = "LOCAL GOVERNMENT"
+chamber = "house"
+date = "2025-01-30"
+full_action = "Referred to LOCAL GOVERNMENT, Jan. 30, 2025"
+pn = "0393"
+seq = 1
+
+[[printers_numbers]]
+pdf_url = "https://www.palegis.us/legislation/bills/text/PDF/2025/0/HB0418/PN0393"
+pn = "0393"
+seq = 1
+
+[[sponsors]]
+member_id = "schlegel"
+palegis_name = "SCHLEGEL"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "roae"
+palegis_name = "ROAE"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "cooper"
+palegis_name = "COOPER"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "kephart"
+palegis_name = "KEPHART"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "zimmerman"
+palegis_name = "ZIMMERMAN"
+role = "co"
+seq = 4

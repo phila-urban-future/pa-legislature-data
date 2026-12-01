@@ -1,0 +1,67 @@
+bill_id = "hr8"
+chamber = "house"
+cosponsorship_memo_title = "Alopecia Areata Awareness Month - September 2025"
+cosponsorship_memo_url = "https://www.palegis.us/house/co-sponsorship/memo?memoID=44145&document=HR8"
+outcome = "pending"
+palegis_id = "20250HR0008"
+prime_sponsor = "marcell"
+session_year = "2025"
+status = "Laid on the table (Pursuant to House Rule 71)"
+title = 'A Resolution recognizing the month of September 2025 as "Alopecia Areata Awareness Month" in Pennsylvania.'
+type = "House Resolution"
+url = "https://www.palegis.us/legislation/bills/2025/hr8"
+
+[[actions]]
+action = "Referred to"
+body = "HEALTH"
+chamber = "house"
+date = "2025-01-14"
+full_action = "Referred to HEALTH, Jan. 14, 2025"
+pn = "0097"
+seq = 1
+
+[[actions]]
+action = "Reported as committed"
+body = "HEALTH"
+chamber = "house"
+date = "2025-01-29"
+full_action = "Reported as committed, Jan. 29, 2025"
+pn = "0097"
+seq = 2
+
+[[actions]]
+action = "Laid on the table (Pursuant to House Rule 71)"
+chamber = "house"
+date = "2025-04-24"
+full_action = "Laid on the table (Pursuant to House Rule 71), April 24, 2025"
+pn = "0097"
+seq = 3
+
+[[printers_numbers]]
+pdf_url = "https://www.palegis.us/legislation/bills/text/PDF/2025/0/HR0008/PN0097"
+pn = "0097"
+seq = 1
+
+[[sponsors]]
+member_id = "marcell"
+palegis_name = "MARCELL"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "mcneill"
+palegis_name = "McNEILL"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "venkat"
+palegis_name = "VENKAT"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "khan"
+palegis_name = "KHAN"
+role = "co"
+seq = 3

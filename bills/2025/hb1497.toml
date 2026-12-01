@@ -1,0 +1,38 @@
+bill_id = "hb1497"
+chamber = "house"
+cosponsorship_memo_title = "Senior Auto Insurance Discount"
+cosponsorship_memo_url = "https://www.palegis.us/house/co-sponsorship/memo?memoID=45579&document=HB1497"
+outcome = "pending"
+palegis_id = "20250HB1497"
+prime_sponsor = "tomlinson"
+session_year = "2025"
+status = "Referred to INSURANCE"
+title = "An Act amending Title 75 (Vehicles) of the Pennsylvania Consolidated Statutes, in financial responsibility, further providing for driver improvement course discounts."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2025/hb1497"
+
+[[actions]]
+action = "Referred to"
+body = "INSURANCE"
+chamber = "house"
+date = "2025-05-28"
+full_action = "Referred to INSURANCE, May 28, 2025"
+pn = "1754"
+seq = 1
+
+[[printers_numbers]]
+pdf_url = "https://www.palegis.us/legislation/bills/text/PDF/2025/0/HB1497/PN1754"
+pn = "1754"
+seq = 1
+
+[[sponsors]]
+member_id = "tomlinson"
+palegis_name = "TOMLINSON"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "gillen"
+palegis_name = "GILLEN"
+role = "co"
+seq = 1

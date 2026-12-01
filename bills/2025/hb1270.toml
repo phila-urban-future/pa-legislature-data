@@ -1,0 +1,62 @@
+bill_id = "hb1270"
+chamber = "house"
+cosponsorship_memo_title = "Child Lead Testing"
+cosponsorship_memo_url = "https://www.palegis.us/house/co-sponsorship/memo?memoID=45840&document=HB1270"
+outcome = "pending"
+palegis_id = "20250HB1270"
+prime_sponsor = "labs"
+session_year = "2025"
+status = "Referred to HEALTH"
+title = "An Act amending the act of November 3, 2022 (P.L.2135, No.150), known as the Childhood Blood Lead Test Act, further providing for title of act, for legislative purpose, for definitions, for lead poisoning prevention, assessment and testing and for duties of department."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2025/hb1270"
+
+[[actions]]
+action = "Referred to"
+body = "HEALTH"
+chamber = "house"
+date = "2025-04-21"
+full_action = "Referred to HEALTH, April 21, 2025"
+pn = "1423"
+seq = 1
+
+[[printers_numbers]]
+pdf_url = "https://www.palegis.us/legislation/bills/text/PDF/2025/0/HB1270/PN1423"
+pn = "1423"
+seq = 1
+
+[[sponsors]]
+member_id = "labs"
+palegis_name = "LABS"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "hanbidge"
+palegis_name = "HANBIDGE"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "staats"
+palegis_name = "STAATS"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "freeman"
+palegis_name = "FREEMAN"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "kazeem"
+palegis_name = "KAZEEM"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "warren"
+palegis_name = "WARREN"
+role = "co"
+seq = 5

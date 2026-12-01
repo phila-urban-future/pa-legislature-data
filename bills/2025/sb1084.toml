@@ -1,0 +1,56 @@
+bill_id = "sb1084"
+chamber = "senate"
+cosponsorship_memo_title = "Encouraging Adoption Across the Commonwealth"
+cosponsorship_memo_url = "https://www.palegis.us/senate/co-sponsorship/memo?memoID=47513&document=SB1084"
+outcome = "pending"
+palegis_id = "20250SB1084"
+prime_sponsor = "pennycuick"
+session_year = "2025"
+status = "Referred to FINANCE"
+title = "An Act amending the act of March 4, 1971 (P.L.6, No.2), known as the Tax Reform Code of 1971, in tax credit and tax benefit administration, further providing for definitions; and establishing the child adoption tax credit."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2025/sb1084"
+
+[[actions]]
+action = "Referred to"
+body = "FINANCE"
+chamber = "senate"
+date = "2025-11-05"
+full_action = "Referred to FINANCE, Nov. 5, 2025"
+pn = "1294"
+seq = 1
+
+[[printers_numbers]]
+pdf_url = "https://www.palegis.us/legislation/bills/text/PDF/2025/0/SB1084/PN1294"
+pn = "1294"
+seq = 1
+
+[[sponsors]]
+member_id = "pennycuick"
+palegis_name = "PENNYCUICK"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "stefano"
+palegis_name = "STEFANO"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "baker"
+palegis_name = "BAKER"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "boscola"
+palegis_name = "BOSCOLA"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "robinson"
+palegis_name = "ROBINSON"
+role = "co"
+seq = 4

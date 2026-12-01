@@ -1,0 +1,50 @@
+bill_id = "sb1192"
+chamber = "senate"
+cosponsorship_memo_title = "Requiring Referendums for All Property Tax Increases"
+cosponsorship_memo_url = "https://www.palegis.us/senate/co-sponsorship/memo?memoID=47470&document=SB1192"
+outcome = "pending"
+palegis_id = "20250SB1192"
+prime_sponsor = "coleman"
+session_year = "2025"
+status = "Referred to FINANCE"
+title = "An Act amending the act of June 27, 2006 (1st Sp.Sess., P.L.1873, No.1), known as the Taxpayer Relief Act, in taxation by school districts, further providing for public referendum requirements for increasing certain taxes."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2025/sb1192"
+
+[[actions]]
+action = "Referred to"
+body = "FINANCE"
+chamber = "senate"
+date = "2026-02-27"
+full_action = "Referred to FINANCE, Feb. 27, 2026"
+pn = "1464"
+seq = 1
+
+[[printers_numbers]]
+pdf_url = "https://www.palegis.us/legislation/bills/text/PDF/2025/0/SB1192/PN1464"
+pn = "1464"
+seq = 1
+
+[[sponsors]]
+member_id = "coleman"
+palegis_name = "COLEMAN"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "phillips_hill"
+palegis_name = "PHILLIPS-HILL"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "vogel"
+palegis_name = "VOGEL"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "stefano"
+palegis_name = "STEFANO"
+role = "co"
+seq = 3

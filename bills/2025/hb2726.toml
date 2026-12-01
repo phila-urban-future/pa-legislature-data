@@ -1,0 +1,44 @@
+bill_id = "hb2726"
+chamber = "house"
+cosponsorship_memo_title = "Prohibiting Indemnification Clauses in Contracts"
+cosponsorship_memo_url = "https://www.palegis.us/house/co-sponsorship/memo?memoID=49034&document=HB2726"
+outcome = "pending"
+palegis_id = "20250HB2726"
+prime_sponsor = "bonner"
+session_year = "2025"
+status = "Referred to JUDICIARY"
+title = "An Act amending Title 42 (Judiciary and Judicial Procedure) of the Pennsylvania Consolidated Statutes, in general provisions relating to civil actions and proceedings, providing for indemnification."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2025/hb2726"
+
+[[actions]]
+action = "Referred to"
+body = "JUDICIARY"
+chamber = "house"
+date = "2026-08-04"
+full_action = "Referred to JUDICIARY, Aug. 4, 2026"
+pn = "3808"
+seq = 1
+
+[[printers_numbers]]
+pdf_url = "https://www.palegis.us/legislation/bills/text/PDF/2025/0/HB2726/PN3808"
+pn = "3808"
+seq = 1
+
+[[sponsors]]
+member_id = "bonner"
+palegis_name = "BONNER"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "gaydos"
+palegis_name = "GAYDOS"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "zimmerman"
+palegis_name = "ZIMMERMAN"
+role = "co"
+seq = 2

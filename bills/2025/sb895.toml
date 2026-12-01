@@ -1,0 +1,132 @@
+bill_id = "sb895"
+chamber = "senate"
+cosponsorship_memo_title = "Modernizing Proof of Vehicle Registration"
+cosponsorship_memo_url = "https://www.palegis.us/senate/co-sponsorship/memo?memoID=46786&document=SB895"
+outcome = "pending"
+palegis_id = "20250SB0895"
+prime_sponsor = "miller_nick"
+session_year = "2025"
+status = "Re-referred to APPROPRIATIONS"
+title = "An Act amending Title 75 (Vehicles) of the Pennsylvania Consolidated Statutes, in registration of vehicles, further providing for registration card to be signed and exhibited on demand."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2025/sb895"
+
+[[actions]]
+action = "Referred to"
+body = "TRANSPORTATION"
+chamber = "senate"
+date = "2025-06-25"
+full_action = "Referred to TRANSPORTATION, June 25, 2025"
+pn = "1016"
+seq = 1
+
+[[actions]]
+action = "Reported as amended"
+body = "TRANSPORTATION"
+chamber = "senate"
+date = "2026-10-06"
+full_action = "Reported as amended, Oct. 6, 2026"
+pn = "2013"
+seq = 2
+
+[[actions]]
+action = "First consideration"
+chamber = "senate"
+date = "2026-10-06"
+full_action = "First consideration, Oct. 6, 2026"
+pn = "2013"
+seq = 3
+
+[[actions]]
+action = "Second consideration"
+chamber = "senate"
+date = "2026-10-07"
+full_action = "Second consideration, Oct. 7, 2026"
+pn = "2013"
+seq = 4
+
+[[actions]]
+action = "Re-referred to"
+body = "APPROPRIATIONS"
+chamber = "senate"
+date = "2026-10-07"
+full_action = "Re-referred to APPROPRIATIONS, Oct. 7, 2026"
+pn = "2013"
+seq = 5
+
+[[amendments]]
+amends_pn = "1016"
+chamber = "senate"
+date = "2026-10-06"
+number = "A04536"
+url = "https://www.palegis.us/legislation/amendments/text/2025/0/A04536"
+
+[[printers_numbers]]
+pdf_url = "https://www.palegis.us/legislation/bills/text/PDF/2025/0/SB0895/PN2013"
+pn = "2013"
+seq = 1
+
+[[printers_numbers]]
+pdf_url = "https://www.palegis.us/legislation/bills/text/PDF/2025/0/SB0895/PN1016"
+pn = "1016"
+seq = 2
+
+[[sponsors]]
+member_id = "miller_nick"
+palegis_name = "MILLER"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "flynn"
+palegis_name = "FLYNN"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "costa"
+palegis_name = "COSTA"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "hughes"
+palegis_name = "HUGHES"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "laughlin"
+palegis_name = "LAUGHLIN"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "mastriano"
+palegis_name = "MASTRIANO"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "cappelletti"
+palegis_name = "CAPPELLETTI"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "fontana"
+palegis_name = "FONTANA"
+role = "co"
+seq = 7
+
+[[sponsors]]
+member_id = "haywood"
+palegis_name = "HAYWOOD"
+role = "co"
+seq = 8
+
+[[sponsors]]
+member_id = "dush"
+palegis_name = "DUSH"
+role = "co"
+seq = 9

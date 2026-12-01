@@ -1,0 +1,137 @@
+bill_id = "sb713"
+chamber = "senate"
+cosponsorship_memo_title = "Modernizing Public Transportation Advertising and Safety"
+cosponsorship_memo_url = "https://www.palegis.us/senate/co-sponsorship/memo?memoID=46245&document=SB713"
+outcome = "pending"
+palegis_id = "20250SB0713"
+prime_sponsor = "farry"
+session_year = "2025"
+status = "Referred to TRANSPORTATION"
+title = "An Act amending Title 75 (Vehicles) of the Pennsylvania Consolidated Statutes, in lighting equipment, further providing for use and display of illuminated signs."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2025/sb713"
+
+[[actions]]
+action = "Referred to"
+body = "TRANSPORTATION"
+chamber = "senate"
+date = "2025-05-12"
+full_action = "Referred to TRANSPORTATION, May 12, 2025"
+pn = "0777"
+seq = 1
+
+[[actions]]
+action = "Reported as amended"
+body = "TRANSPORTATION"
+chamber = "senate"
+date = "2025-09-08"
+full_action = "Reported as amended, Sept. 8, 2025"
+pn = "1152"
+seq = 2
+
+[[actions]]
+action = "First consideration"
+chamber = "senate"
+date = "2025-09-08"
+full_action = "First consideration, Sept. 8, 2025"
+pn = "1152"
+seq = 3
+
+[[actions]]
+action = "Second consideration"
+chamber = "senate"
+date = "2025-09-09"
+full_action = "Second consideration, Sept. 9, 2025"
+pn = "1152"
+seq = 4
+
+[[actions]]
+action = "Re-referred to"
+body = "APPROPRIATIONS"
+chamber = "senate"
+date = "2025-09-09"
+full_action = "Re-referred to APPROPRIATIONS, Sept. 9, 2025"
+pn = "1152"
+seq = 5
+
+[[actions]]
+action = "Re-reported as committed"
+body = "APPROPRIATIONS"
+chamber = "senate"
+date = "2025-09-09"
+full_action = "Re-reported as committed, Sept. 9, 2025"
+pn = "1152"
+seq = 6
+
+[[actions]]
+action = "Third consideration and final passage"
+chamber = "senate"
+date = "2025-09-10"
+full_action = "Third consideration and final passage, Sept. 10, 2025 (28-22)"
+pn = "1152"
+seq = 7
+tally = "28-22"
+
+[[actions]]
+action = "In the House"
+chamber = "house"
+date = "2025-09-16"
+full_action = "In the House"
+pn = "1152"
+seq = 8
+
+[[actions]]
+action = "Referred to"
+body = "TRANSPORTATION"
+chamber = "house"
+date = "2025-09-16"
+full_action = "Referred to TRANSPORTATION, Sept. 11, 2025"
+pn = "1152"
+seq = 9
+
+[[amendments]]
+amends_pn = "0777"
+chamber = "senate"
+date = "2025-09-08"
+number = "A01679"
+url = "https://www.palegis.us/legislation/amendments/text/2025/0/A01679"
+
+[[printers_numbers]]
+pdf_url = "https://www.palegis.us/legislation/bills/text/PDF/2025/0/SB0713/PN1152"
+pn = "1152"
+seq = 1
+
+[[printers_numbers]]
+pdf_url = "https://www.palegis.us/legislation/bills/text/PDF/2025/0/SB0713/PN0777"
+pn = "0777"
+seq = 2
+
+[[sponsors]]
+member_id = "farry"
+palegis_name = "FARRY"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "picozzi"
+palegis_name = "PICOZZI"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "pennycuick"
+palegis_name = "PENNYCUICK"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "stefano"
+palegis_name = "STEFANO"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "miller_nick"
+palegis_name = "MILLER"
+role = "co"
+seq = 4

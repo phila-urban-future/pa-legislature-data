@@ -1,0 +1,44 @@
+bill_id = "sb464"
+chamber = "senate"
+cosponsorship_memo_title = "Amending Pennsylvania's Sentencing Procedure for Murder in the First Degree"
+cosponsorship_memo_url = "https://www.palegis.us/senate/co-sponsorship/memo?memoID=45757&document=SB464"
+outcome = "pending"
+palegis_id = "20250SB0464"
+prime_sponsor = "rothman"
+session_year = "2025"
+status = "Referred to JUDICIARY"
+title = "An Act amending Title 42 (Judiciary and Judicial Procedure) of the Pennsylvania Consolidated Statutes, in sentencing, further providing for definitions and for sentencing procedure for murder of the first degree."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2025/sb464"
+
+[[actions]]
+action = "Referred to"
+body = "JUDICIARY"
+chamber = "senate"
+date = "2025-03-18"
+full_action = "Referred to JUDICIARY, March 18, 2025"
+pn = "0416"
+seq = 1
+
+[[printers_numbers]]
+pdf_url = "https://www.palegis.us/legislation/bills/text/PDF/2025/0/SB0464/PN0416"
+pn = "0416"
+seq = 1
+
+[[sponsors]]
+member_id = "rothman"
+palegis_name = "ROTHMAN"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "pennycuick"
+palegis_name = "PENNYCUICK"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "stefano"
+palegis_name = "STEFANO"
+role = "co"
+seq = 2

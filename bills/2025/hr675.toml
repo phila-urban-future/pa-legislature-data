@@ -1,0 +1,38 @@
+bill_id = "hr675"
+chamber = "house"
+outcome = "passed"
+palegis_id = "20250HR0675"
+prime_sponsor = "mcclinton"
+session_year = "2025"
+status = "Adopted, Nov. 10, 2026 (202-0)"
+title = "A Resolution honoring the memory of the late Honorable Ronald D. Castille, former Chief Justice of the Pennsylvania Supreme Court."
+type = "House Resolution"
+url = "https://www.palegis.us/legislation/bills/2025/hr675"
+
+[[actions]]
+action = "INTRODUCED AS NONCONTROVERSIAL RESOLUTION UNDER RULE 35"
+chamber = "house"
+date = "2026-11-09"
+full_action = "INTRODUCED AS NONCONTROVERSIAL RESOLUTION UNDER RULE 35, Nov. 9, 2026"
+pn = "4120"
+seq = 1
+
+[[actions]]
+action = "Adopted"
+chamber = "house"
+date = "2026-11-10"
+full_action = "Adopted, Nov. 10, 2026 (202-0)"
+pn = "4120"
+seq = 2
+tally = "202-0"
+
+[[printers_numbers]]
+pdf_url = "https://www.palegis.us/legislation/bills/text/PDF/2025/0/HR0675/PN4120"
+pn = "4120"
+seq = 1
+
+[[sponsors]]
+member_id = "mcclinton"
+palegis_name = "McCLINTON"
+role = "prime"
+seq = 0

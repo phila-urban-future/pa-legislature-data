@@ -1,0 +1,128 @@
+bill_id = "hr121"
+chamber = "house"
+outcome = "passed"
+palegis_id = "20250HR0121"
+prime_sponsor = "neilson"
+session_year = "2025"
+status = "(Remarks see House Journal Page 233)"
+title = 'A Resolution recognizing March 18, 2025, as "National Transit Worker Appreciation Day" in Pennsylvania.'
+type = "House Resolution"
+url = "https://www.palegis.us/legislation/bills/2025/hr121"
+
+[[actions]]
+action = "Referred to"
+body = "TRANSPORTATION"
+chamber = "house"
+date = "2025-03-13"
+full_action = "Referred to TRANSPORTATION, March 13, 2025"
+pn = "0957"
+seq = 1
+
+[[actions]]
+action = "Reported as committed"
+body = "TRANSPORTATION"
+chamber = "house"
+date = "2025-03-18"
+full_action = "Reported as committed, March 18, 2025"
+pn = "0957"
+seq = 2
+
+[[actions]]
+action = "Adopted"
+chamber = "house"
+date = "2025-03-19"
+full_action = "Adopted, March 19, 2025 (199-3)"
+pn = "0957"
+seq = 3
+tally = "199-3"
+
+[[actions]]
+action = "(Remarks see House Journal Page"
+chamber = "house"
+date = "2025-11-14"
+full_action = "(Remarks see House Journal Page 233), March 19, 2025"
+pn = "0957"
+seq = 4
+
+[[printers_numbers]]
+pdf_url = "https://www.palegis.us/legislation/bills/text/PDF/2025/0/HR0121/PN0957"
+pn = "0957"
+seq = 1
+
+[[sponsors]]
+member_id = "neilson"
+palegis_name = "NEILSON"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "waxman"
+palegis_name = "WAXMAN"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "giral"
+palegis_name = "GIRAL"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "cepeda_freytiz"
+palegis_name = "CEPEDA-FREYTIZ"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "hill_evans"
+palegis_name = "HILL-EVANS"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "williams_dan"
+palegis_name = "D. WILLIAMS"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "rivera"
+palegis_name = "RIVERA"
+role = "co"
+seq = 6
+
+[[sponsors]]
+member_id = "o_mara"
+palegis_name = "O'MARA"
+role = "co"
+seq = 7
+
+[[sponsors]]
+member_id = "merski"
+palegis_name = "MERSKI"
+role = "co"
+seq = 8
+
+[[sponsors]]
+member_id = "harris_keith"
+palegis_name = "K. HARRIS"
+role = "co"
+seq = 9
+
+[[sponsors]]
+member_id = "webster"
+palegis_name = "WEBSTER"
+role = "co"
+seq = 10
+
+[[sponsors]]
+member_id = "madsen"
+palegis_name = "MADSEN"
+role = "co"
+seq = 11
+
+[[sponsors]]
+member_id = "warren"
+palegis_name = "WARREN"
+role = "co"
+seq = 12

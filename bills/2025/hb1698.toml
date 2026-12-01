@@ -1,0 +1,38 @@
+bill_id = "hb1698"
+chamber = "house"
+cosponsorship_memo_title = "Zero Tolerance for Political Violence Act"
+cosponsorship_memo_url = "https://www.palegis.us/house/co-sponsorship/memo?memoID=46538&document=HB1698"
+outcome = "pending"
+palegis_id = "20250HB1698"
+prime_sponsor = "siegel"
+session_year = "2025"
+status = "Referred to JUDICIARY"
+title = "An Act amending Title 18 (Crimes and Offenses) of the Pennsylvania Consolidated Statutes, in assault, further providing for the offense of terrorism."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2025/hb1698"
+
+[[actions]]
+action = "Referred to"
+body = "JUDICIARY"
+chamber = "house"
+date = "2025-07-03"
+full_action = "Referred to JUDICIARY, July 3, 2025"
+pn = "2082"
+seq = 1
+
+[[printers_numbers]]
+pdf_url = "https://www.palegis.us/legislation/bills/text/PDF/2025/0/HB1698/PN2082"
+pn = "2082"
+seq = 1
+
+[[sponsors]]
+member_id = "siegel"
+palegis_name = "SIEGEL"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "pielli"
+palegis_name = "PIELLI"
+role = "co"
+seq = 1

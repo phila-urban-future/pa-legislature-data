@@ -1,0 +1,56 @@
+bill_id = "hr20"
+chamber = "house"
+cosponsorship_memo_title = "Joint State Government Commission Truck Parking Study"
+cosponsorship_memo_url = "https://www.palegis.us/house/co-sponsorship/memo?memoID=44514&document=HR20"
+outcome = "pending"
+palegis_id = "20250HR0020"
+prime_sponsor = "heffley"
+session_year = "2025"
+status = "Referred to TRANSPORTATION"
+title = "A Resolution directing the Joint State Government Commission to conduct a thorough and comprehensive study on truck parking in Pennsylvania and provide recommendations to effectively address this issue."
+type = "House Resolution"
+url = "https://www.palegis.us/legislation/bills/2025/hr20"
+
+[[actions]]
+action = "Referred to"
+body = "TRANSPORTATION"
+chamber = "house"
+date = "2025-01-23"
+full_action = "Referred to TRANSPORTATION, Jan. 23, 2025"
+pn = "0252"
+seq = 1
+
+[[printers_numbers]]
+pdf_url = "https://www.palegis.us/legislation/bills/text/PDF/2025/0/HR0020/PN0252"
+pn = "0252"
+seq = 1
+
+[[sponsors]]
+member_id = "heffley"
+palegis_name = "HEFFLEY"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "diamond"
+palegis_name = "DIAMOND"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "gallagher"
+palegis_name = "GALLAGHER"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "smith"
+palegis_name = "SMITH"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "zimmerman"
+palegis_name = "ZIMMERMAN"
+role = "co"
+seq = 4

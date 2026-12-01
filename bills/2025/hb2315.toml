@@ -1,0 +1,68 @@
+bill_id = "hb2315"
+chamber = "house"
+cosponsorship_memo_title = "Direct Primary Care Provider Referrals"
+cosponsorship_memo_url = "https://www.palegis.us/house/co-sponsorship/memo?memoID=48310&document=HB2315"
+outcome = "pending"
+palegis_id = "20250HB2315"
+prime_sponsor = "friel"
+session_year = "2025"
+status = "Referred to INSURANCE"
+title = "An Act amending the act of December 29, 1972 (P.L.1701, No.364), known as the Health Maintenance Organization Act, further providing for rules and regulations."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2025/hb2315"
+
+[[actions]]
+action = "Referred to"
+body = "INSURANCE"
+chamber = "house"
+date = "2026-03-24"
+full_action = "Referred to INSURANCE, March 24, 2026"
+pn = "3072"
+seq = 1
+
+[[printers_numbers]]
+pdf_url = "https://www.palegis.us/legislation/bills/text/PDF/2025/0/HB2315/PN3072"
+pn = "3072"
+seq = 1
+
+[[sponsors]]
+member_id = "friel"
+palegis_name = "FRIEL"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "hill_evans"
+palegis_name = "HILL-EVANS"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "cepeda_freytiz"
+palegis_name = "CEPEDA-FREYTIZ"
+role = "co"
+seq = 2
+
+[[sponsors]]
+member_id = "sanchez"
+palegis_name = "SANCHEZ"
+role = "co"
+seq = 3
+
+[[sponsors]]
+member_id = "williams_dan"
+palegis_name = "D. WILLIAMS"
+role = "co"
+seq = 4
+
+[[sponsors]]
+member_id = "khan"
+palegis_name = "KHAN"
+role = "co"
+seq = 5
+
+[[sponsors]]
+member_id = "curry"
+palegis_name = "CURRY"
+role = "co"
+seq = 6

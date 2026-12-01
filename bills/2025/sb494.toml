@@ -1,0 +1,44 @@
+bill_id = "sb494"
+chamber = "senate"
+cosponsorship_memo_title = "Increasing legal protections to prevent the sexual exploitation of minors"
+cosponsorship_memo_url = "https://www.palegis.us/senate/co-sponsorship/memo?memoID=44535&document=SB494"
+outcome = "pending"
+palegis_id = "20250SB0494"
+prime_sponsor = "coleman"
+session_year = "2025"
+status = "Referred to JUDICIARY"
+title = "An Act amending Title 18 (Crimes and Offenses) of the Pennsylvania Consolidated Statutes, in sexual offenses, further providing for the offense of statutory sexual assault."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2025/sb494"
+
+[[actions]]
+action = "Referred to"
+body = "JUDICIARY"
+chamber = "senate"
+date = "2025-03-21"
+full_action = "Referred to JUDICIARY, March 21, 2025"
+pn = "0449"
+seq = 1
+
+[[printers_numbers]]
+pdf_url = "https://www.palegis.us/legislation/bills/text/PDF/2025/0/SB0494/PN0449"
+pn = "0449"
+seq = 1
+
+[[sponsors]]
+member_id = "coleman"
+palegis_name = "COLEMAN"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "dush"
+palegis_name = "DUSH"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "vogel"
+palegis_name = "VOGEL"
+role = "co"
+seq = 2

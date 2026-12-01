@@ -1,0 +1,44 @@
+bill_id = "sb1238"
+chamber = "senate"
+cosponsorship_memo_title = "Allowing Semi-Automatic Firearms for Hunting"
+cosponsorship_memo_url = "https://www.palegis.us/senate/co-sponsorship/memo?memoID=47180&document=SB1238"
+outcome = "pending"
+palegis_id = "20250SB1238"
+prime_sponsor = "laughlin"
+session_year = "2025"
+status = "Referred to GAME AND FISHERIES"
+title = "An Act amending Title 34 (Game) of the Pennsylvania Consolidated Statutes, in hunting and furtaking, further providing for unlawful devices and methods and for prohibited devices and methods."
+type = "Senate Bill"
+url = "https://www.palegis.us/legislation/bills/2025/sb1238"
+
+[[actions]]
+action = "Referred to"
+body = "GAME AND FISHERIES"
+chamber = "senate"
+date = "2026-03-18"
+full_action = "Referred to GAME AND FISHERIES, March 18, 2026"
+pn = "1515"
+seq = 1
+
+[[printers_numbers]]
+pdf_url = "https://www.palegis.us/legislation/bills/text/PDF/2025/0/SB1238/PN1515"
+pn = "1515"
+seq = 1
+
+[[sponsors]]
+member_id = "laughlin"
+palegis_name = "LAUGHLIN"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "stefano"
+palegis_name = "STEFANO"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "vogel"
+palegis_name = "VOGEL"
+role = "co"
+seq = 2

@@ -1,0 +1,44 @@
+bill_id = "hb523"
+chamber = "house"
+cosponsorship_memo_title = "Protecting police officers when effectuating arrests (former House Bill 2462)"
+cosponsorship_memo_url = "https://www.palegis.us/house/co-sponsorship/memo?memoID=44541&document=HB523"
+outcome = "pending"
+palegis_id = "20250HB0523"
+prime_sponsor = "delozier"
+session_year = "2025"
+status = "Referred to JUDICIARY"
+title = "An Act amending Title 18 (Crimes and Offenses) of the Pennsylvania Consolidated Statutes, in obstructing governmental operations, further providing for the offense of resisting arrest or other law enforcement."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2025/hb523"
+
+[[actions]]
+action = "Referred to"
+body = "JUDICIARY"
+chamber = "house"
+date = "2025-02-10"
+full_action = "Referred to JUDICIARY, Feb. 10, 2025"
+pn = "0517"
+seq = 1
+
+[[printers_numbers]]
+pdf_url = "https://www.palegis.us/legislation/bills/text/PDF/2025/0/HB0523/PN0517"
+pn = "0517"
+seq = 1
+
+[[sponsors]]
+member_id = "delozier"
+palegis_name = "DELOZIER"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "jones_mike"
+palegis_name = "M. JONES"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "stender"
+palegis_name = "STENDER"
+role = "co"
+seq = 2

@@ -1,0 +1,44 @@
+bill_id = "hb241"
+chamber = "house"
+cosponsorship_memo_title = "Improving our Business Climate - DOGE Style"
+cosponsorship_memo_url = "https://www.palegis.us/house/co-sponsorship/memo?memoID=44265&document=HB241"
+outcome = "pending"
+palegis_id = "20250HB0241"
+prime_sponsor = "grove"
+session_year = "2025"
+status = "Referred to LOCAL GOVERNMENT"
+title = "An Act amending Title 53 (Municipalities Generally) of the Pennsylvania Consolidated Statutes, in preemptions, providing for employer mandates by municipalities."
+type = "House Bill"
+url = "https://www.palegis.us/legislation/bills/2025/hb241"
+
+[[actions]]
+action = "Referred to"
+body = "LOCAL GOVERNMENT"
+chamber = "house"
+date = "2025-01-22"
+full_action = "Referred to LOCAL GOVERNMENT, Jan. 22, 2025"
+pn = "0193"
+seq = 1
+
+[[printers_numbers]]
+pdf_url = "https://www.palegis.us/legislation/bills/text/PDF/2025/0/HB0241/PN0193"
+pn = "0193"
+seq = 1
+
+[[sponsors]]
+member_id = "grove"
+palegis_name = "GROVE"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+member_id = "kauffman"
+palegis_name = "KAUFFMAN"
+role = "co"
+seq = 1
+
+[[sponsors]]
+member_id = "hamm"
+palegis_name = "HAMM"
+role = "co"
+seq = 2
