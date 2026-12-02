@@ -116,7 +116,10 @@ COMMITTEE_RULES = [
 ]
 
 # ---- 5. honors: a resolution that only recognizes people, days or groups has no policy content (shared_areas.csv:
-# ceremonial). Three votes, so it outweighs the subject words that appear in the day's name.
+# ceremonial). HONOR_VOTES is more than title words (two areas, two votes each) and committees can add together,
+# so it decides. At three votes a policy word plus a committee tied it and the tie went to the area listed first:
+# an audit found 290 of 5,730 honors landed in a policy area.
+HONOR_VOTES = 9
 HONOR = re.compile(
     r"^(?:a |an )?(?:concurrent |joint )?resolution (?:recognizing|honoring|congratulating|commending|designating|"
     r"observing|memorializing|paying tribute|expressing (?:sincere )?(?:gratitude|condolences|thanks))"
