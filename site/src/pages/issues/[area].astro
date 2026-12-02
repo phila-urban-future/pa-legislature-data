@@ -1,0 +1,42 @@
+---
+import Layout from "../../layouts/Layout.astro";
+import BillCard from "../../components/BillCard.astro";
+import { type Area, areas, getStore, lastAction, sessionLabel } from "../../lib/data";
+import { areasForSession } from "../../lib/issues";
+import { stageOf } from "../../lib/stage";
+
+export function getStaticPaths() {
+  return areas().areas.filter((a) => a.id !== "city_property").map((area) => ({ params: { area: area.id }, props: { area } }));
+}
+interface Props { area: Area }
+const { area } = Astro.props;
+const base = import.meta.env.BASE_URL.replace(/\/$/, "");
+const { sessions } = getStore();
+const session = sessions[0];
+const row = areasForSession(session).find((r) => r.area.id === area.id)!;
+const recent = (b: (typeof row.bills)[number]) => lastAction(b)?.date ?? "";
+const furthest = row.bills.map((b) => ({ b, s: stageOf(b) })).filter((x) => x.s.step >= 3)
+  .sort((x, y) => y.s.step - x.s.step || recent(y.b).localeCompare(recent(x.b))).slice(0, 12).map((x) => x.b);
+const latest = [...row.bills].sort((a, b) => recent(b).localeCompare(recent(a))).slice(0, 12);
+const earlier = sessions.slice(1).map((s) => ({ s, n: areasForSession(s).find((r) => r.area.id === area.id)!.count }));
+---
+<Layout title={area.name}>
+  <p class="small muted"><a href={`${base}/issues/`}>Issues</a></p>
+  <h1>{area.name}</h1>
+  <p>{row.count.toLocaleString()} bills and resolutions in the {sessionLabel(session)} session: {row.passedChamber.toLocaleString()} passed a chamber and {row.law.toLocaleString()} became law or were adopted.
+    <a href={`${base}/bills/?session=${session}&area=${area.id}`}>See and filter all of them →</a></p>
+
+  {furthest.length > 0 && <>
+    <h2>Furthest along</h2>
+    <div class="grid">{furthest.map((b) => <BillCard bill={b} />)}</div>
+  </>}
+
+  <h2>Most recent action</h2>
+  <div class="grid">{latest.map((b) => <BillCard bill={b} />)}</div>
+
+  <h2>Earlier sessions</h2>
+  <p class="small">
+    {earlier.map(({ s, n }, i) => <>{i > 0 && " · "}<a href={`${base}/bills/?session=${s}&area=${area.id}`}>{sessionLabel(s)}</a>: {n.toLocaleString()}</>)}
+  </p>
+  <p class="small muted">Areas are computed, not hand-tagged; each bill page says how its area was decided. <a href={`${base}/issues/`}>How this works</a></p>
+</Layout>

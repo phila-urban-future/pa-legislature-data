@@ -1,0 +1,38 @@
+---
+import Layout from "../../layouts/Layout.astro";
+import { getStore, sessionLabel } from "../../lib/data";
+import { areasForSession } from "../../lib/issues";
+const base = import.meta.env.BASE_URL.replace(/\/$/, "");
+const session = getStore().sessions[0];
+const rows = areasForSession(session);
+const policy = rows.filter((r) => r.area.id !== "ceremonial" && r.area.id !== "other");
+const rest = rows.filter((r) => r.area.id === "ceremonial" || r.area.id === "other");
+---
+<Layout title="Issues" description="Pennsylvania bills by subject: housing, transportation, taxes, schools and more.">
+  <h1>Issues</h1>
+  <p class="lede">Every {sessionLabel(session)} bill and resolution, sorted into one subject area. The areas are the same ones CPUF uses for Philadelphia City Council, so a subject can be followed in both places.</p>
+  <p class="small muted">Areas are computed from the statute or act a bill amends, words in its title and its committee, by the open rules in the repository&rsquo;s <a href="https://github.com/phila-urban-future/pa-legislature-data/tree/main/taxonomy">taxonomy</a> folder. Nobody tagged them by hand, so some are wrong.</p>
+
+  <div class="grid areas">
+    {policy.map((r) => (
+      <a class="area" href={`${base}/issues/${r.area.id}/`}>
+        <h2>{r.area.name}</h2>
+        <p class="area__n">{r.count.toLocaleString()} <span>bills and resolutions</span></p>
+        <p class="small muted">{r.passedChamber.toLocaleString()} passed a chamber · {r.law.toLocaleString()} became law or were adopted</p>
+      </a>
+    ))}
+  </div>
+  <p class="small muted" style="margin-top:20px">
+    {rest.map((r, i) => <>{i > 0 && " · "}<a href={`${base}/issues/${r.area.id}/`}>{r.area.name}</a> ({r.count.toLocaleString()})</>)}
+  </p>
+</Layout>
+<style>
+  .lede { font-size: 1.05rem; max-width: 760px; }
+  .areas { grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); margin-top: 20px; }
+  .area { display: block; border: 1px solid var(--line); border-radius: 10px; padding: 14px 16px; background: var(--card); color: var(--ink); text-decoration: none; }
+  .area:hover { border-color: var(--accent); text-decoration: none; }
+  .area h2 { font-size: 1rem; margin: 0 0 8px; color: var(--accent); }
+  .area__n { font-size: 1.4rem; font-weight: 700; margin: 0; }
+  .area__n span { font-size: 0.85rem; font-weight: 400; color: var(--muted); }
+  .area p { margin: 2px 0 0; }
+</style>
