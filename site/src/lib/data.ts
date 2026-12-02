@@ -240,3 +240,30 @@ export function sortName(full: string): string {
   while (i > 0 && suffix.test(parts[i])) i--;
   return `${parts[i]}, ${parts.slice(0, i).join(" ")}`.toLowerCase();
 }
+
+// ---------------------------------------------------------------- memos and leadership
+export interface MemoSponsor { member_id?: string; palegis_name?: string; palegis_bio_id?: string; party?: string; district?: string; role?: string; seq: number }
+export interface Memo {
+  memo_id: string; session_year: string; chamber: Chamber; title: string; circulated_utc: string; circulated_date: string;
+  circulated_to?: string; prime_sponsor?: string; sponsors: MemoSponsor[]; text: string; introduced_as?: string; url: string;
+}
+export interface Post {
+  session_year: string; chamber: Chamber; post_id: string; caucus: string; role: string;
+  status: "Announced" | "Expected" | "Contested" | "Not announced" | "Elected";
+  member_id?: string; holder_name?: string; district?: string; source: string; source_date: string; as_of: string; note?: string;
+}
+let memoCache: Memo[] | null = null;
+export function memos(): Memo[] {
+  memoCache ??= readSheet<Memo>("memos").sort((a, b) => b.circulated_utc.localeCompare(a.circulated_utc));
+  return memoCache;
+}
+let postCache: Post[] | null = null;
+export function leadership(): Post[] {
+  postCache ??= readSheet<Post>("leadership");
+  return postCache;
+}
+/** The memo a bill was circulated as: by introduced_as, else by the memoID in the bill's memo link. */
+export function memoForBill(b: Bill): Memo | undefined {
+  const id = b.cosponsorship_memo_url?.match(/memoID=(\d+)/)?.[1];
+  return memos().find((m) => (m.session_year === b.session_year && m.introduced_as === b.bill_id) || (id && m.memo_id === id));
+}

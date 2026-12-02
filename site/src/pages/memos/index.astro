@@ -1,0 +1,60 @@
+---
+import Layout from "../../layouts/Layout.astro";
+import { cap, fmtDate, getStore, memos, sessionLabel } from "../../lib/data";
+const base = import.meta.env.BASE_URL.replace(/\/$/, "");
+const all = memos();
+const session = all[0]?.session_year;
+const list = all.filter((m) => m.session_year === session);
+const { members } = getStore();
+const name = (s: { member_id?: string; palegis_name?: string }) => (s.member_id && members.get(s.member_id)?.full_name) || s.palegis_name || s.member_id || "";
+const counts = { house: list.filter((m) => m.chamber === "house").length, senate: list.filter((m) => m.chamber === "senate").length };
+const introduced = list.filter((m) => m.introduced_as).length;
+---
+<Layout title="Co-sponsorship memos" description="Pennsylvania legislators' co-sponsorship memos: the bills they plan to introduce.">
+  <h1>Co-sponsorship memos</h1>
+  <p class="lede">Before introducing a bill, a Pennsylvania legislator usually circulates a memo describing it and asking colleagues to sign on. Memos are the earliest public sign of a bill.</p>
+  {session ? <>
+    <p>{list.length.toLocaleString()} memos for the {sessionLabel(session)} session so far: {counts.house} in the House, {counts.senate} in the Senate. {introduced} have been introduced as bills.</p>
+    <form class="filters" id="mf" onsubmit="return false">
+      <input type="search" name="q" placeholder="Search title, text or sponsor" aria-label="Search memos" />
+      <select name="chamber" aria-label="Chamber"><option value="">Both chambers</option><option value="house">House</option><option value="senate">Senate</option></select>
+      <select name="party" aria-label="Party of the circulating member"><option value="">Any party</option><option value="D">Democrat</option><option value="R">Republican</option></select>
+    </form>
+    <p class="small muted" id="mcount"></p>
+    <div class="table-scroll">
+      <table class="list" id="memos">
+        <thead><tr><th>Circulated</th><th>Memo</th><th>By</th><th>Chamber</th></tr></thead>
+        <tbody>
+          {list.map((m) => { const lead = m.sponsors[0]; const more = m.sponsors.length - 1; return (
+            <tr data-chamber={m.chamber} data-party={lead?.party ?? ""} data-text={`${m.title} ${m.sponsors.map(name).join(" ")} ${m.text.slice(0, 600)}`.toLowerCase()}>
+              <td style="white-space:nowrap">{fmtDate(m.circulated_date)}</td>
+              <td><a href={`${base}/memos/${m.session_year}/${m.memo_id}/`}><b>{m.title}</b></a>{m.introduced_as && <span class="chip tone-active" style="margin-left:6px">Introduced</span>}</td>
+              <td>{lead && <>{name(lead)} <span class={`party-${lead.party}`}>{lead.party}</span></>}{more > 0 && <span class="muted small"> +{more}</span>}</td>
+              <td>{cap(m.chamber)}</td>
+            </tr>); })}
+        </tbody>
+      </table>
+    </div>
+  </> : <p class="muted">No memos in the record yet.</p>}
+  <script is:inline>
+    const f = document.getElementById("mf");
+    const rows = [...document.querySelectorAll("#memos tbody tr")];
+    function go() {
+      if (!f) return;
+      const q = f.q.value.toLowerCase().trim(), c = f.chamber.value, p = f.party.value;
+      let n = 0;
+      for (const r of rows) {
+        const ok = (!c || r.dataset.chamber === c) && (!p || r.dataset.party === p) && (!q || q.split(/\s+/).every((w) => r.dataset.text.includes(w)));
+        r.hidden = !ok; if (ok) n++;
+      }
+      document.getElementById("mcount").textContent = `${n.toLocaleString()} shown, newest first`;
+    }
+    f?.addEventListener("input", go); go();
+  </script>
+</Layout>
+<style>
+  .lede { font-size: 1.05rem; max-width: 760px; }
+  .filters { display: flex; flex-wrap: wrap; gap: 8px; margin: 16px 0 8px; }
+  .filters input { flex: 1 1 260px; padding: 6px 10px; font: inherit; border: 1px solid var(--line); border-radius: 6px; background: var(--card); }
+  .filters select { padding: 6px; font: inherit; border: 1px solid var(--line); border-radius: 6px; background: var(--card); }
+</style>
