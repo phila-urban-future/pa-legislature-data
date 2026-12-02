@@ -1,0 +1,58 @@
+---
+import Layout from "../../../layouts/Layout.astro";
+import DistrictMap from "../../../components/DistrictMap.astro";
+import { type Memo, billLabel, cap, fmtDate, getStore, mapForSession, memos, sessionLabel } from "../../../lib/data";
+import { COSPONSOR_FILL, PARTY_STROKE, PRIME_FILL, type MapSpec } from "../../../lib/maps";
+
+export function getStaticPaths() {
+  return memos().map((m) => ({ params: { session: m.session_year, memo: m.memo_id }, props: { m } }));
+}
+interface Props { m: Memo }
+const { m } = Astro.props;
+const base = import.meta.env.BASE_URL.replace(/\/$/, "");
+const { members, billsByKey } = getStore();
+const sponsors = [...m.sponsors].sort((a, b) => a.seq - b.seq).map((s) => ({
+  ...s, name: (s.member_id && members.get(s.member_id)?.full_name) || s.palegis_name || s.member_id || "",
+}));
+const party = sponsors.reduce<Record<string, number>>((acc, s) => ((acc[s.party ?? "?"] = (acc[s.party ?? "?"] ?? 0) + 1), acc), {});
+const spec: MapSpec = { chamber: m.chamber, map: mapForSession(m.session_year), unplaced: [], entries: {} };
+for (const s of sponsors) {
+  if (!s.district) { spec.unplaced.push(s.name); continue; }
+  spec.entries[s.district] = {
+    fill: s.seq === 0 ? PRIME_FILL : COSPONSOR_FILL, stroke: PARTY_STROKE[s.party ?? ""],
+    label: s.seq === 0 ? "Circulated the memo" : "Along with", name: s.name, party: s.party,
+    href: s.member_id && members.has(s.member_id) ? `/members/${s.member_id}/` : undefined,
+  };
+}
+const bill = m.introduced_as ? billsByKey.get(`${m.session_year}/${m.introduced_as}`) : undefined;
+const paragraphs = m.text.split(/\n\s*\n/).map((p) => p.trim()).filter(Boolean);
+---
+<Layout title={m.title} description={`Co-sponsorship memo, ${cap(m.chamber)}, ${fmtDate(m.circulated_date)}`}>
+  <p class="small muted"><a href={`${base}/memos/`}>Memos</a> › {sessionLabel(m.session_year)} session</p>
+  <h1>{m.title}</h1>
+  <p class="small">Co-sponsorship memo · {cap(m.chamber)} · circulated {fmtDate(m.circulated_date)}{m.circulated_to && <> to {m.circulated_to}</>}</p>
+  {m.introduced_as
+    ? <p class="note small">Introduced as {bill ? <a href={`${base}/bills/${m.session_year}/${m.introduced_as}/`}>{billLabel(m.introduced_as)}</a> : billLabel(m.introduced_as)}.</p>
+    : <p class="small muted">Not introduced as a bill yet.</p>}
+
+  <h2>Sponsors</h2>
+  <p class="small muted">{sponsors.length} sponsor{sponsors.length === 1 ? "" : "s"}: {Object.entries(party).map(([p, n]) => <span> <b class={`party-${p}`}>{n} {p}</b></span>)}. palegis lists everyone on a memo as a prime sponsor; the first one circulated it.</p>
+  <DistrictMap spec={spec} height={m.chamber === "senate" ? 300 : 340}
+    legend={[{ color: PRIME_FILL, label: "Circulated the memo" }, { color: COSPONSOR_FILL, label: "Along with" }]} />
+  <ul class="small msp">
+    {sponsors.map((s) => (
+      <li>{s.member_id && members.has(s.member_id) ? <a href={`${base}/members/${s.member_id}/`}>{s.name}</a> : s.name}
+        <span class={`party-${s.party}`}>{s.party}{s.district ? `-${s.district}` : ""}</span></li>
+    ))}
+  </ul>
+
+  <h2>The memo</h2>
+  <div class="memo">{paragraphs.map((p) => <p>{p}</p>)}</div>
+  <p class="small muted">Text as palegis.us publishes it. <a href={m.url}>Memo on palegis.us</a> · <a href={`https://github.com/phila-urban-future/pa-legislature-data/blob/main/memos/${m.session_year}/${m.memo_id}.toml`}>record</a></p>
+</Layout>
+<style>
+  .memo { max-width: 720px; font-size: 1.02rem; }
+  .memo p { margin: 0 0 12px; }
+  .msp { columns: 3 220px; padding-left: 18px; }
+  .msp li { break-inside: avoid; }
+</style>

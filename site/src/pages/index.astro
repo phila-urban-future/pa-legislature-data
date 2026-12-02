@@ -2,7 +2,7 @@
 import Layout from "../layouts/Layout.astro";
 import BillCard from "../components/BillCard.astro";
 import RollCall from "../components/RollCall.astro";
-import { billLabel, getStore, lastAction, rollCallId, rollCallLabel, sessionLabel } from "../lib/data";
+import { billLabel, cap, fmtDate, getStore, lastAction, leadership, memos, rollCallId, rollCallLabel, seatSession, sessionLabel } from "../lib/data";
 import { stageOf } from "../lib/stage";
 import { allRollCalls, partySplit } from "../lib/votes";
 
@@ -19,8 +19,40 @@ const recentlyMoved = [...cur].sort((a, b) => (lastAction(b)?.date ?? "").locale
 const furthest = stages.filter((x) => x.s.step >= 3 && x.b.outcome === "pending")
   .sort((a, b) => b.s.step - a.s.step || (lastAction(b.b)?.date ?? "").localeCompare(lastAction(a.b)?.date ?? "")).slice(0, 9);
 const billsWithRc = new Set(rcs.map((x) => `${x.bill.session_year}/${x.bill.bill_id}`)).size;
+// The next session, once members are seated or memos circulate for it.
+const next = seatSession() > current ? seatSession() : undefined;
+const nextMemos = next ? memos().filter((x) => x.session_year === next) : [];
+const floorRoles = ["Speaker", "President Pro Tempore", "Majority Leader", "Minority Leader"];
+const nextLeaders = next ? leadership().filter((p) => p.session_year === next && floorRoles.some((r) => p.role.includes(r)) && p.holder_name)
+  .sort((a, b) => a.chamber.localeCompare(b.chamber) || floorRoles.findIndex((r) => a.role.includes(r)) - floorRoles.findIndex((r) => b.role.includes(r))) : [];
+const seatedNext = next ? [...members.values()].filter((m) => m.terms.some((t) => t.session_year === next)) : [];
+const nextParty = (c: string, p: string) => seatedNext.filter((m) => m.terms.some((t) => t.session_year === next && t.chamber === c && t.party === p)).length;
 ---
 <Layout title="Overview" description="Bills, sponsors, roll calls and districts of the Pennsylvania General Assembly, as plain-text open data.">
+  {next && (
+    <section class="next">
+      <h2>The {sessionLabel(next)} session</h2>
+      <p>It opens in January. Seated: House {nextParty("house", "D")} D–{nextParty("house", "R")} R, Senate {nextParty("senate", "D")} D–{nextParty("senate", "R")} R.
+        {nextMemos.length > 0 && <> {nextMemos.length.toLocaleString()} co-sponsorship memos have gone out so far.</>}</p>
+      <div class="next__cols">
+        {nextLeaders.length > 0 && (
+          <div>
+            <h3>Floor leaders</h3>
+            <ul class="small">{nextLeaders.map((p) => <li>{cap(p.chamber)} {p.role}: {p.member_id ? <a href={`${base}/members/${p.member_id}/`}>{p.holder_name}</a> : p.holder_name}{p.status !== "Announced" && p.status !== "Elected" && <span class="muted"> ({p.status.toLowerCase()})</span>}</li>)}</ul>
+            <p class="small"><a href={`${base}/leadership/`}>All caucus leaders →</a></p>
+          </div>
+        )}
+        {nextMemos.length > 0 && (
+          <div>
+            <h3>Newest memos</h3>
+            <ul class="small">{nextMemos.slice(0, 6).map((x) => <li><a href={`${base}/memos/${x.session_year}/${x.memo_id}/`}>{x.title}</a> <span class="muted">· {cap(x.chamber)}, {fmtDate(x.circulated_date)}</span></li>)}</ul>
+            <p class="small"><a href={`${base}/memos/`}>All memos →</a></p>
+          </div>
+        )}
+      </div>
+    </section>
+  )}
+
   <h1>Pennsylvania General Assembly, {sessionLabel(current)}</h1>
   <p class="lede">Every bill and resolution in the record, who sponsored it, where it stands, and how each member voted, mapped by district.</p>
 
@@ -75,5 +107,11 @@ const billsWithRc = new Set(rcs.map((x) => `${x.bill.session_year}/${x.bill.bill
   </p>
 </Layout>
 <style>
-  .lede { font-size: 1.05rem; max-width: 760px; color: #374151; }
+  .lede { font-size: 1.05rem; max-width: 760px; }
+  .next { border: 1px solid var(--line); border-left: 4px solid var(--accent); border-radius: 10px; padding: 12px 18px; margin: 0 0 28px; background: var(--card); }
+  .next h2 { margin: 4px 0 6px; }
+  .next p { margin: 0 0 8px; }
+  .next__cols { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 8px 28px; }
+  .next h3 { margin: 6px 0 4px; }
+  .next ul { padding-left: 18px; margin: 0 0 4px; }
 </style>

@@ -1,6 +1,6 @@
 ---
 import Layout from "../../layouts/Layout.astro";
-import { districtPath, type Member, areaName, areaOf, billLabel, cap, getStore, rollCallId, rollCallLabel, sessionLabel } from "../../lib/data";
+import { districtPath, type Member, areaName, areaOf, billLabel, cap, fmtDate, getStore, leadership, memos, rollCallId, rollCallLabel, sessionLabel } from "../../lib/data";
 import { stageOf } from "../../lib/stage";
 import { againstParty } from "../../lib/votes";
 import { VOTE_COLORS } from "../../lib/maps";
@@ -23,6 +23,8 @@ const t = m.terms[m.terms.length - 1];
 const partyName = (p?: string) => (p === "D" ? "Democrat" : p === "R" ? "Republican" : p ?? "");
 const plural = (p?: string) => (p === "D" ? "Democrats" : p === "R" ? "Republicans" : "members");
 
+const roles = leadership().filter((p) => p.member_id === m.member_id).sort((a, b) => b.session_year.localeCompare(a.session_year));
+const myMemos = memos().filter((x) => x.sponsors.some((s) => s.member_id === m.member_id));
 const sessions = memberSessions(m);
 const featured = sessions.find((s) => s.score !== null);
 const areas = byArea(m);
@@ -37,7 +39,17 @@ for (const c of co) { if (!coBySession.has(c.bill.session_year)) coBySession.set
   <h1>{m.full_name}</h1>
   <p><span class={`party-${t.party}`}>{partyName(t.party)}</span>, {cap(t.chamber)} District {t.district} · {sessionLabel(t.session_year)}
     {m.palegis_bio_id && <> · <a href={`https://www.palegis.us/${t.chamber}/members/bio/${m.palegis_bio_id}`}>palegis member page</a></>}</p>
+  {roles.length > 0 && <p class="roles">{roles.map((r) => <span class="chip">{r.role}, {r.caucus.replace(/ \((majority|minority)\)/, "")} · {sessionLabel(r.session_year)}{r.status !== "Elected" && r.status !== "Announced" ? ` (${r.status.toLowerCase()})` : ""}</span>)} <a class="small" href={`${base}/leadership/`}>Leadership</a></p>}
   {m.note && <p class="note small">{m.note}</p>}
+
+  {myMemos.length > 0 && <>
+    <h2>Co-sponsorship memos ({myMemos.length})</h2>
+    <p class="small muted">Bills they&rsquo;ve announced and asked colleagues to join, newest first.</p>
+    <ul class="small memolist">
+      {myMemos.slice(0, 12).map((x) => <li><a href={`${base}/memos/${x.session_year}/${x.memo_id}/`}>{x.title}</a> <span class="muted">· {fmtDate(x.circulated_date)}{x.sponsors[0]?.member_id !== m.member_id ? " · signed on" : ""}{x.introduced_as ? ` · introduced as ${billLabel(x.introduced_as)}` : ""}</span></li>)}
+    </ul>
+    {myMemos.length > 12 && <p class="small"><a href={`${base}/memos/?q=${encodeURIComponent(m.full_name.split(" ").at(-1) ?? "")}`}>All {myMemos.length} memos →</a></p>}
+  </>}
 
   <h2>Lawmaking</h2>
   {!featured ? <p class="muted">No bills in the record yet{t.session_year > (getStore().sessions[0] ?? "") ? `: first seated in ${sessionLabel(t.session_year)}, which hasn't started` : ""}.</p> : <>
@@ -187,6 +199,8 @@ for (const c of co) { if (!coBySession.has(c.bill.session_year)) coBySession.set
   .key i { width: 10px; height: 10px; display: inline-block; border-radius: 2px; }
   @media (max-width: 560px) { .ar { grid-template-columns: 9em minmax(0, 1fr) 4em; } .fn { grid-template-columns: 8em minmax(0, 1fr) 6.5em; } }
   .method p { max-width: 760px; }
+  .roles .chip { margin-right: 6px; }
+  .memolist { padding-left: 18px; max-width: 820px; }
   .colist { display: flex; flex-wrap: wrap; gap: 2px 10px; }
   .colist a { white-space: nowrap; }
   .colist a.far { font-weight: 700; }

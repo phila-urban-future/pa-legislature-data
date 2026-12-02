@@ -1,0 +1,57 @@
+---
+import Layout from "../../layouts/Layout.astro";
+import { cap, fmtDate, getStore, leadership, sessionLabel } from "../../lib/data";
+const base = import.meta.env.BASE_URL.replace(/\/$/, "");
+const posts = leadership();
+const session = [...new Set(posts.map((p) => p.session_year))].sort().at(-1);
+const now = posts.filter((p) => p.session_year === session);
+const { members } = getStore();
+const tone: Record<string, string> = { Elected: "law", Announced: "active", Expected: "warm", Contested: "warm", "Not announced": "stalled" };
+// Floor leaders first, then the rest in a fixed order.
+const order = ["Speaker", "President Pro Tempore", "Majority Leader", "Minority Leader", "Majority Whip", "Minority Whip",
+  "Appropriations Chair", "Caucus Chair", "Policy Chair", "Caucus Secretary", "Secretary", "Caucus Administrator", "Administrator"];
+const rank = (r: string) => { const i = order.findIndex((o) => r.includes(o)); return i < 0 ? 99 : i; };
+const groups = ["house", "senate"].map((chamber) => {
+  const inC = now.filter((p) => p.chamber === chamber);
+  const caucuses = [...new Set(inC.map((p) => p.caucus))].sort((a, b) => (a.includes("delegation") ? 1 : 0) - (b.includes("delegation") ? 1 : 0) || a.localeCompare(b));
+  return { chamber, caucuses: caucuses.map((c) => ({ c, posts: inC.filter((p) => p.caucus === c).sort((a, b) => rank(a.role) - rank(b.role) || a.role.localeCompare(b.role)) })) };
+});
+const asOf = now.map((p) => p.as_of).sort().at(-1);
+---
+<Layout title="Leadership" description="Pennsylvania House and Senate caucus leaders.">
+  <h1>Leadership{session && <>, {sessionLabel(session)}</>}</h1>
+  {!session ? <p class="muted">No leadership posts in the record yet.</p> : <>
+    <p class="lede">Each caucus&rsquo;s leaders, as the caucuses announced them. The full chamber elects the Speaker and the President Pro Tempore when the session opens; until then the caucus&rsquo;s pick is &ldquo;Expected&rdquo;.</p>
+    <p class="small muted">As of {fmtDate(asOf)}. Every post names its source. palegis.us&rsquo;s officer pages don&rsquo;t show a new session until it opens.</p>
+    {groups.map((g) => <>
+      <h2>{cap(g.chamber)}</h2>
+      <div class="grid caucuses">
+        {g.caucuses.map(({ c, posts }) => (
+          <section class="caucus">
+            <h3>{c}</h3>
+            <table class="list small">
+              <tbody>
+                {posts.map((p) => { const m = p.member_id ? members.get(p.member_id) : undefined; const party = m?.terms.find((t) => t.session_year === p.session_year)?.party; return (
+                  <tr>
+                    <td>{p.role}</td>
+                    <td>{p.holder_name
+                      ? <>{m ? <a href={`${base}/members/${m.member_id}/`}>{p.holder_name}</a> : p.holder_name}{party && <span class={`party-${party}`}> {party}</span>}{p.district && <span class="muted"> · {p.district}</span>}</>
+                      : <span class="muted">—</span>}</td>
+                    <td><span class={`chip tone-${tone[p.status] ?? "stalled"}`} title={`${p.source}, ${p.source_date}${p.note ? `. ${p.note}` : ""}`}>{p.status}</span></td>
+                  </tr>); })}
+              </tbody>
+            </table>
+          </section>
+        ))}
+      </div>
+    </>)}
+    <p class="small muted">Sources: caucus announcements as published by PoliticsPA and Spotlight PA; hover a status for its source and date. <a href="https://github.com/phila-urban-future/pa-legislature-data/tree/main/leadership">Records</a></p>
+  </>}
+</Layout>
+<style>
+  .lede { font-size: 1.05rem; max-width: 760px; }
+  .caucuses { grid-template-columns: repeat(auto-fill, minmax(340px, 1fr)); }
+  .caucus { border: 1px solid var(--line); border-radius: 10px; padding: 10px 14px; background: var(--card); }
+  .caucus h3 { margin: 4px 0 6px; font-size: 0.95rem; }
+  .caucus td:last-child { text-align: right; white-space: nowrap; }
+</style>
