@@ -2,7 +2,6 @@ bill_id = "sb183"
 chamber = "senate"
 outcome = "died"
 palegis_id = "20190SB0183"
-prime_sponsor = "withdrew"
 session_year = "2019"
 status = "Referred to EDUCATION, Feb. 1, 2019 [Senate]"
 title = "An Act amending the act of August 7, 1963 (P.L.549, No.290), referred to as the Pennsylvania Higher Education Assistance Agency Act, establishing the Pay It Forward Pay It Back Pennsylvania Program; imposing a natural gas severance tax; and establishing the Pay It Forward Pay It Back Pennsylvania Program Fund."
@@ -21,12 +20,6 @@ seq = 1
 [[printers_numbers]]
 pn = "0139"
 seq = 1
-
-[[sponsors]]
-member_id = "withdrew"
-palegis_name = "PRIME SPONSOR WITHDREW"
-role = "prime"
-seq = 0
 
 [[sponsors]]
 member_id = "brewster"

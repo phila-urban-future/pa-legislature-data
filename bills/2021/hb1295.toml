@@ -2,7 +2,6 @@ bill_id = "hb1295"
 chamber = "house"
 outcome = "died"
 palegis_id = "20210HB1295"
-prime_sponsor = "withdrawn"
 session_year = "2021"
 status = "Corrective Reprint, Printer's No. 1564, May 20, 2021 [House]"
 title = "An Act amending Titles 12 (Commerce and Trade) and 18 (Crimes and Offenses) of the Pennsylvania Consolidated Statutes, in commercial protection, providing for indecent deceptive trade practices and imposing duties on the Secretary of Revenue and the Attorney General; and, in prevention of human trafficking, establishing the Indecent Deceptive Trade Practices Fund."
@@ -33,12 +32,6 @@ seq = 1
 [[printers_numbers]]
 pn = "1386"
 seq = 2
-
-[[sponsors]]
-member_id = "withdrawn"
-palegis_name = "SPONSORS WITHDRAWN"
-role = "prime"
-seq = 0
 
 [[sponsors]]
 member_id = "nelson_napoleon"
