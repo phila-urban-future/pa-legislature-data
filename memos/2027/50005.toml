@@ -1,0 +1,38 @@
+chamber = "house"
+circulated_date = "2026-12-02"
+circulated_to = "All House Members"
+circulated_utc = "2026-12-02T15:25:00Z"
+last_updated_utc = "2026-12-02T16:01:00Z"
+memo_id = "50005"
+prime_sponsor = "fleming"
+session_year = "2027"
+text = """
+To meet state and federal clean water requirements, the Pennsylvania General Assembly expressly granted permission to both municipalities and authorities to properly assess stormwater fees and defined the charges as “reasonable and uniform rates” comparable to the myriad of other fees for service such as sewer and water rates.
+
+While the Commonwealth acknowledges the validity of other water and sewer fees and pays them accordingly, it counter-intuitively refuses to do so for stormwater fees, arguing that stormwater assessments are a local tax, of which Commonwealth agencies are immune.
+
+The stormwater fee is based on the impervious area a property has, which directly contributes to the amount of stormwater runoff that must be managed and the overall demand on the system. It is reasonably proportional to the cost of services rendered. The stormwater fee is not a property tax that can be used for general purposes of a local government body, therefore tax-exempt properties, including Commonwealth properties, should be held responsible for paying the user fee.
+
+The Commonwealth’s failure to pay its fair share for the user fee that has been permitted by state and federal governments will adversely impact other ratepayers.
+
+Other property owners, including those that are tax-exempt such as the federal government, are fulfilling their legal financial obligations. My legislation will ensure that the Commonwealth of Pennsylvania will pay their fair share."""
+title = "Stormwater Fees (Former HB1308)"
+url = "https://www.palegis.us/house/co-sponsorship/memo?memoID=50005"
+
+[[sponsors]]
+district = "105"
+member_id = "fleming"
+palegis_bio_id = "1960"
+palegis_name = "Justin Fleming"
+party = "D"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+district = "104"
+member_id = "madsen"
+palegis_bio_id = "1959"
+palegis_name = "Dave Madsen"
+party = "D"
+role = "prime"
+seq = 1

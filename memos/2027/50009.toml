@@ -1,0 +1,27 @@
+chamber = "house"
+circulated_date = "2026-12-02"
+circulated_to = "All House Members"
+circulated_utc = "2026-12-02T15:49:00Z"
+last_updated_utc = "2026-12-02T15:50:00Z"
+memo_id = "50009"
+prime_sponsor = "neilson"
+session_year = "2027"
+text = """
+In 2011, only 35% of Americans owned a smartphone. Today, that number has skyrocketed to approximately 91% and smartphones have become a fundamental part of everyday life. As technology keeps changing, more Pennsylvanians want the convenient and secure option of going paperless by using electronic driver’s licenses and ID cards.
+
+To accomplish this, I will be reintroducing legislation to give Pennsylvanians the option of obtaining an electronic driver’s license and ID card (mobile product) in addition to their physical product. This is not simply a photo of a driver’s license or ID card displayed on a smartphone. These mobile products will be subject to strict security, privacy, and authentication requirements to prevent fraud and theft of a user’s data while being compatible with third-party apps such as Apple Wallet, Google Wallet, and others.
+
+As of this writing, 22 states have enacted similar programs allowing for mobile products, including our neighbor states of Ohio, New York, Maryland, and West Virginia. It is time for Pennsylvania to follow suit and take the next step in adopting modern technology.
+
+Please join me in cosponsoring this important legislation."""
+title = "Electronic Driver’s Licenses and ID Cards"
+url = "https://www.palegis.us/house/co-sponsorship/memo?memoID=50009"
+
+[[sponsors]]
+district = "174"
+member_id = "neilson"
+palegis_bio_id = "1615"
+palegis_name = "Ed Neilson"
+party = "D"
+role = "prime"
+seq = 0

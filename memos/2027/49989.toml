@@ -1,0 +1,36 @@
+chamber = "house"
+circulated_date = "2026-12-02"
+circulated_to = "All House Members"
+circulated_utc = "2026-12-02T14:36:00Z"
+last_updated_utc = "2026-12-02T14:37:00Z"
+memo_id = "49989"
+prime_sponsor = "o_mara"
+session_year = "2027"
+text = """
+With costs continuing to rise for Pennsylvania families and small businesses, reducing energy waste is one of the most practical ways to lower bills and strengthen our energy future. After all, the cheapest energy is the energy we never have to produce.
+
+That is why we are reintroducing legislation to establish energy efficiency and water conservation standards for residential and commercial appliances sold in the Commonwealth. An analysis of last session's legislation found that these standards could save Pennsylvanians $478 million annually on energy bills by 2040, conserve more than 13 billion gallons of water each year, and reduce climate emissions. Importantly, standards would only be established for products where multiple affordable, compliant options are already widely available on the market, ensuring residents and small businesses continue to have access to cost-effective choices.
+
+Helping families and small businesses use energy more efficiently is one of the most practical ways to reduce energy expenses and ease pressure on our electric, gas and water systems.
+
+Please join us in sponsoring this legislation to promote energy savings, reduce energy costs, strengthen energy system reliability, and support a more efficient energy future for Pennsylvania."""
+title = "Appliance Energy Efficiency Standards"
+url = "https://www.palegis.us/house/co-sponsorship/memo?memoID=49989"
+
+[[sponsors]]
+district = "165"
+member_id = "o_mara"
+palegis_bio_id = "1855"
+palegis_name = "Jennifer O'Mara"
+party = "D"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+district = "106"
+member_id = "mehaffie"
+palegis_bio_id = "1751"
+palegis_name = "Thomas Mehaffie"
+party = "R"
+role = "prime"
+seq = 1

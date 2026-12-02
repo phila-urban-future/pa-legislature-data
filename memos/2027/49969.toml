@@ -1,0 +1,30 @@
+chamber = "senate"
+circulated_date = "2026-12-02"
+circulated_to = "All Senate Members"
+circulated_utc = "2026-12-02T13:34:00Z"
+memo_id = "49969"
+prime_sponsor = "mastriano"
+session_year = "2027"
+text = """
+In the near future, I will re-introduce a joint resolution (SB 277) to amend Article V (the Judiciary) of the Pennsylvania Constitution.
+
+Under the existing provisions of the Pennsylvania Constitution, judges and justices are not subject to term limits and may hold office until the end of the year in which such judge or justice turns 75 years of age.
+
+The amendment would limit a justice of the Pennsylvania Supreme Court, Superior Court or Commonwealth Court to serve only two 10-year terms. The amendment would also limit a justice of municipal court in Philadelphia and justices of the peace to serve three 6-year terms.
+
+This language also takes into consideration justices who may have already served two terms in office by allowing them to complete their current term.
+
+Co-Sponsors of this bill from last session include: Senator Dush.
+
+Please join me in co-sponsoring this legislation to bring much needed change and accountability to the Pennsylvania Judicial System."""
+title = "erm Limits for Members of the Pa. Supreme Court, Superior Court or Commonwealth Court"
+url = "https://www.palegis.us/senate/co-sponsorship/memo?memoID=49969"
+
+[[sponsors]]
+district = "33"
+member_id = "mastriano"
+palegis_bio_id = "1869"
+palegis_name = "Doug Mastriano"
+party = "R"
+role = "prime"
+seq = 0

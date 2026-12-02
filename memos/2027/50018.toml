@@ -1,0 +1,25 @@
+chamber = "house"
+circulated_date = "2026-12-02"
+circulated_to = "All House Members"
+circulated_utc = "2026-12-02T16:24:00Z"
+last_updated_utc = "2026-12-02T16:25:00Z"
+memo_id = "50018"
+prime_sponsor = "scott"
+session_year = "2027"
+text = """
+Responsible firearms sales depend on the timely reporting of records to the Pennsylvania State Police for inclusion in the background check prior to purchasing a gun. Unfortunately, laws governing notifications for individuals with a mental health record that prohibits firearm possession have not been updated since the mid- '90s. Currently, judges of the courts of common pleas, mental health review officer, or county mental health/intellectual disabilities administrator must notify state police of an individual's adjudication, involuntary treatment, or commitment within seven days. That is seven potentially critical days wherein information disqualifying an individual from purchasing a firearm would not appear during the background check process. A review of gun violence data found that “nearly all persons who engage in mass shootings were in a state of crisis in the days or weeks preceding the shooting.”
+
+The timely reporting of individuals prohibited by federal law from possessing a firearm is critical to the accuracy and effectiveness of the background check system. For these reasons, I will be introducing a legislative package to reduce the timeframe for notification from seven days to within four days. This would align standards more closely with similar reporting measures already in place nationwide.
+
+Cutting notification timeframes in half will improve the quality and completeness of firearm background checks and reduce the risk of serious incidents. Please join me in strengthening our background check system to better protect our communities from firearm violence."""
+title = "Mental Health Reporting Requirements"
+url = "https://www.palegis.us/house/co-sponsorship/memo?memoID=50018"
+
+[[sponsors]]
+district = "54"
+member_id = "scott"
+palegis_bio_id = "1950"
+palegis_name = "Greg Scott"
+party = "D"
+role = "prime"
+seq = 0

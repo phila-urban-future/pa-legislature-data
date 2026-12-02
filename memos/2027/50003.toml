@@ -1,0 +1,36 @@
+chamber = "house"
+circulated_date = "2026-12-02"
+circulated_to = "All House Members"
+circulated_utc = "2026-12-02T15:20:00Z"
+last_updated_utc = "2026-12-02T16:14:00Z"
+memo_id = "50003"
+prime_sponsor = "fleming"
+session_year = "2027"
+text = """
+In the near future, I plan to introduce legislation known as "The Personal Privacy Protection Act."
+
+Individuals who associate with 501(c) nonprofit organizations through membership, donations, or other means often do so out of personal conviction.
+
+For many reasons, including personal safety, anonymity, modesty, or religious reasons, among others, many individuals who support nonprofit causes value their right to privacy. This bill aims to shield supporters of various causes from retaliation as it relates to employment, personal safety, or otherwise due to their affiliation with a 501 (c) non-profit organization.
+
+This idea is supported by both the American Civil Liberties Union and Americans for Prosperity among others. I hope you will join me in supporting this legislation."""
+title = "Personal Privacy Protection Act"
+url = "https://www.palegis.us/house/co-sponsorship/memo?memoID=50003"
+
+[[sponsors]]
+district = "105"
+member_id = "fleming"
+palegis_bio_id = "1960"
+palegis_name = "Justin Fleming"
+party = "D"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+district = "87"
+member_id = "kutz"
+palegis_bio_id = "1955"
+palegis_name = "Thomas Kutz"
+party = "R"
+role = "prime"
+seq = 1

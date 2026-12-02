@@ -1,0 +1,45 @@
+chamber = "house"
+circulated_date = "2026-12-02"
+circulated_to = "All House Members"
+circulated_utc = "2026-12-02T16:21:00Z"
+last_updated_utc = "2026-12-02T16:23:00Z"
+memo_id = "50017"
+prime_sponsor = "fiedler"
+session_year = "2027"
+text = """
+We will soon be introducing legislation to prohibit video streaming services from transmitting commercial advertisements at a volume louder than the video content they accompany.
+
+While the federal Commercial Advertisement Loudness Mitigation (CALM) Act already requires television broadcasters and cable operators to maintain consistent volume levels between programming and commercials, it does not apply to internet-based streaming platforms. Our legislation would close this loophole by requiring streaming services operating in Pennsylvania to comply with the same volume standards established by the Federal Communications Commission.
+
+This measure will help ensure a more comfortable and consistent viewing experience for consumers and protect them from the jarring and disruptive nature of excessively loud advertisements.
+
+Previous cosponsors: Fiedler, Shaffer, Giral, Kenyatta, Rivera, Haddock, McAndrew, Cooper, Sanchez, Malagari, Cepeda-Freytiz, Waxman, Williams, Pashinski, Mayes, Green, Webster, Fleming, Madsen, Rusnock"""
+title = "Prohibiting Excessively Loud Commercials on Video Streaming Services"
+url = "https://www.palegis.us/house/co-sponsorship/memo?memoID=50017"
+
+[[sponsors]]
+district = "184"
+member_id = "fiedler"
+palegis_bio_id = "1861"
+palegis_name = "Elizabeth Fiedler"
+party = "D"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+district = "28"
+member_id = "shaffer"
+palegis_bio_id = "2023"
+palegis_name = "Jeremy Shaffer"
+party = "R"
+role = "prime"
+seq = 1
+
+[[sponsors]]
+district = "142"
+member_id = "shaffer"
+palegis_bio_id = "2023"
+palegis_name = "Kristin Egan"
+party = "D"
+role = "prime"
+seq = 2

@@ -1,0 +1,37 @@
+chamber = "house"
+circulated_date = "2026-12-02"
+circulated_to = "All House Members"
+circulated_utc = "2026-12-02T15:04:00Z"
+memo_id = "50000"
+prime_sponsor = "boyd"
+session_year = "2027"
+text = """
+In the coming weeks, we plan to introduce legislation that would authorize the Commonwealth of Pennsylvania to join the National Popular Vote Interstate Compact, ensuring that every vote counts equally in presidential elections by guaranteeing the presidency to the candidate who receives the most votes nationwide.
+
+Commonly known as the "National Popular Vote" bill, the compact would ensure that the candidate who receives the most votes nationwide across all 50 states and the District of Columbia becomes President. By guaranteeing that every vote is counted equally, regardless of geography, the agreement reinforces a fundamental principle of one person, one vote.
+
+The agreement would not take effect until it is adopted by states collectively possessing at least 270 electoral votes, the number necessary to elect a President. To date, 18 states and the District of Columbia, representing 222 electoral votes, have enacted the National Popular Vote Interstate Compact into law. Pennsylvania has long played a pivotal role in presidential elections. Under the current Electoral College system, campaigns focus their attention on only a handful of competitive states while millions of voters in other states are effectively ignored. The National Popular Vote would ensure that every vote matters equally and that presidential candidates and their campaigns engage voters in every community across the country.
+
+Pennsylvania's unique position in national politics and its renewed ability to advance significant policy initiatives presents an important opportunity to champion a more representative democracy. At the same time, momentum for the National Popular Vote Interstate Compact continues to grow, with states representing 222 electoral votes already joining the agreement. By acting now, Pennsylvania can help bring the nation closer to a simple and enduring democratic ideal: every vote should count equally, and the candidate who receives the most votes should win the election, just as in nearly every other elected office in America.
+
+Please join us in co-sponsoring this legislation to ensure that every vote counts and that future presidential elections are awarded to the candidate who receives the most votes from the American people."""
+title = "Authorizing Pennsylvania to Join the National Popular Vote Interstate Compact"
+url = "https://www.palegis.us/house/co-sponsorship/memo?memoID=50000"
+
+[[sponsors]]
+district = "163"
+member_id = "boyd"
+palegis_bio_id = "2015"
+palegis_name = "Heather Boyd"
+party = "D"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+district = "181"
+member_id = "kenyatta"
+palegis_bio_id = "1860"
+palegis_name = "Malcolm Kenyatta"
+party = "D"
+role = "prime"
+seq = 1

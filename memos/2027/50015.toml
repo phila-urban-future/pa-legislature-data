@@ -1,0 +1,33 @@
+chamber = "house"
+circulated_date = "2026-12-02"
+circulated_to = "All House Members"
+circulated_utc = "2026-12-02T16:21:00Z"
+memo_id = "50015"
+prime_sponsor = "scott"
+session_year = "2027"
+text = """
+Firefighters and EMS personnel put their lives at risk every day in this Commonwealth to ensure the safety of our friends, families and neighbors. It is only right that we make sure that their families are taken care of in the event that these brave men and women make the ultimate sacrifice and die in the line of duty.
+
+As such, we will be introducing a bill to ensure that surviving family members of municipal firefighters and EMS personnel are provided comprehensive health insurance after they have ended their watch. These benefits will be available to the surviving spouse of the firefighter or EMS worker and any dependent children under the age of 26, regardless of whether the death occurred before the passage of this bill.
+
+We are calling for our colleagues to stand with us and care for the loved ones of the heroes that gave their lives to protect their communities. Please join us in supporting this measure to grant peace of mind to our first responders and their families and honor their sacrifices."""
+title = "Health Benefits for Surviving Families of Municipal Firefighters and EMS Workers Who Die in the Line of Duty"
+url = "https://www.palegis.us/house/co-sponsorship/memo?memoID=50015"
+
+[[sponsors]]
+district = "54"
+member_id = "scott"
+palegis_bio_id = "1950"
+palegis_name = "Greg Scott"
+party = "D"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+district = "194"
+member_id = "khan"
+palegis_bio_id = "1983"
+palegis_name = "Tarik Khan"
+party = "D"
+role = "prime"
+seq = 1

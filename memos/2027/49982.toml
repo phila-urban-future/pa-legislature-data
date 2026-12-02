@@ -1,0 +1,38 @@
+chamber = "house"
+circulated_date = "2026-12-02"
+circulated_to = "All House Members"
+circulated_utc = "2026-12-02T14:23:00Z"
+last_updated_utc = "2026-12-02T14:24:00Z"
+memo_id = "49982"
+prime_sponsor = "ciresi"
+session_year = "2027"
+text = """
+The rapid growth of virtual currency kiosks—commonly known as cryptocurrency ATMs—has expanded access to digital asset transactions, but also exposed consumers to significant risks. These machines are increasingly used in scams, particularly targeting seniors and vulnerable individuals, who are often directed to deposit cash with little understanding of the transaction or any ability to recover their money. Even for regular users, these kiosks often involve excessive fees and limited consumer protections. As financial services evolve, so must the safeguards that protect consumers.
+
+This legislation establishes a licensing and regulatory framework for cryptocurrency kiosk operators in Pennsylvania to strengthen transparency, accountability, and consumer protection. Operators would be licensed by the Department of Banking and Securities and required to comply with common sense safeguards, including daily transaction limits, transaction fee caps, identity verification, scam warnings, live customer support, and detailed receipts for every transaction.
+
+The bill also creates meaningful recourse for defrauded consumers by requiring refunds for victims who report incidents to law enforcement within 60 days and providing new users a 72-hour window to cancel transactions. Similar efforts in other states demonstrate that thoughtful oversight can reduce fraud and hold bad actors accountable.
+
+By establishing clear rules for this rapidly growing sector, this legislation will protect consumers while supporting responsible financial innovation. Please join us in co-sponsoring this legislation.
+
+Prior Co-Sponsors (HB 2643): CIRESI, HANBIDGE, KHAN, WAXMAN, MADDEN, GUZMAN, SANCHEZ, POWELL, NEILSON, D. WILLIAMS and MERSKI."""
+title = "Strengthening Safeguards for Virtual Currency Kiosks"
+url = "https://www.palegis.us/house/co-sponsorship/memo?memoID=49982"
+
+[[sponsors]]
+district = "146"
+member_id = "ciresi"
+palegis_bio_id = "1847"
+palegis_name = "Joe Ciresi"
+party = "D"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+district = "61"
+member_id = "hanbidge"
+palegis_bio_id = "1834"
+palegis_name = "Liz Hanbidge"
+party = "D"
+role = "prime"
+seq = 1

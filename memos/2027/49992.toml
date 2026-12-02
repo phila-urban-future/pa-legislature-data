@@ -1,0 +1,40 @@
+chamber = "house"
+circulated_date = "2026-12-02"
+circulated_to = "All House Members"
+circulated_utc = "2026-12-02T14:39:00Z"
+last_updated_utc = "2026-12-02T15:17:00Z"
+memo_id = "49992"
+prime_sponsor = "watro"
+session_year = "2027"
+text = """
+In the near future, I intend to introduce a resolution urging the Congress of the United States to officially designate February 1st of each year as “Blue Star Mothers of America Day.”
+
+Blue Star Mothers of America, Inc. was founded in 1942 by mothers of service members during World War II and has since become a nationally recognized organization dedicated to supporting active-duty military personnel, veterans and their families.
+
+Blue Star Mothers chapters throughout Pennsylvania and the nation provide invaluable volunteer services, including care package drives, hospital visits, military family support, veterans outreach and memorial activities honoring those who have served our country. Their dedication and sacrifice reflect the strength and patriotism of military families across this Commonwealth.
+
+This resolution will respectfully urge Congress to formally designate February 1st as “Blue Star Mothers of America Day” in honor of the enduring contributions made by Blue Star Mothers nationwide.
+
+Please join me in co-sponsoring this important resolution recognizing the service, sacrifice and commitment of Blue Star Mothers and military families.
+
+If you have any questions, please contact my office."""
+title = "Urging Congress to designate February 1st as “Blue Star Mothers of America Day”"
+url = "https://www.palegis.us/house/co-sponsorship/memo?memoID=49992"
+
+[[sponsors]]
+district = "116"
+member_id = "watro"
+palegis_bio_id = "1964"
+palegis_name = "Dane Watro"
+party = "R"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+district = "194"
+member_id = "khan"
+palegis_bio_id = "1983"
+palegis_name = "Tarik Khan"
+party = "D"
+role = "prime"
+seq = 1

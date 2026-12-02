@@ -1,0 +1,33 @@
+chamber = "house"
+circulated_date = "2026-12-02"
+circulated_to = "All House Members"
+circulated_utc = "2026-12-02T14:36:00Z"
+memo_id = "49988"
+prime_sponsor = "borowski"
+session_year = "2027"
+text = """
+In Pennsylvania, consumers can choose their electric and natural gas supplier, allowing them to shop for the best prices. However, consumers are sometimes manipulated, having their utility supplier changed without their knowledge or consent. This deceptive practice, commonly known as "slamming” often results in higher rates and unexpected charges. While the practice is already illegal, there is more we can do to protect consumers.
+
+To further prevent this practice from occurring, we intend to introduce legislation that would require utility companies to confirm the initiation of a change in natural gas or electricity supplier with the customer before the change is made. Additionally, there would be a seven-day period following the notification of a switch, allowing time for a customer to catch and correct the switch if they are a victim of “slamming". This legislation would also increase penalties for companies engaging in deceptive "slamming" practices.
+
+I urge you to join us in co-sponsoring this important legislation. As public officials, we must protect all Pennsylvanians from these harmful practices and ensure a fair electricity and natural gas market."""
+title = "Protecting Pennsylvanians from “Slamming” – An Unauthorized Switch in Utility Suppliers"
+url = "https://www.palegis.us/house/co-sponsorship/memo?memoID=49988"
+
+[[sponsors]]
+district = "168"
+member_id = "borowski"
+palegis_bio_id = "1977"
+palegis_name = "Lisa Borowski"
+party = "D"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+district = "101"
+member_id = "schlegel"
+palegis_bio_id = "1958"
+palegis_name = "John Schlegel"
+party = "R"
+role = "prime"
+seq = 1
