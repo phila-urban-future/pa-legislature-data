@@ -1,9 +1,10 @@
 ---
 import Layout from "../../layouts/Layout.astro";
-import { districtPath, type Member, billLabel, cap, getStore, rollCallId, rollCallLabel, sessionLabel } from "../../lib/data";
+import { districtPath, type Member, areaName, areaOf, billLabel, cap, getStore, rollCallId, rollCallLabel, sessionLabel } from "../../lib/data";
 import { stageOf } from "../../lib/stage";
 import { againstParty } from "../../lib/votes";
 import { VOTE_COLORS } from "../../lib/maps";
+import { STAGES, aisle, byArea, memberSessions } from "../../lib/lawmaking";
 
 export function getStaticPaths() {
   return [...getStore().members.values()].map((m) => ({ params: { id: m.member_id }, props: { m } }));
@@ -12,68 +13,182 @@ interface Props { m: Member }
 const { m } = Astro.props;
 const base = import.meta.env.BASE_URL.replace(/\/$/, "");
 const { sponsoredBy, votesBy } = getStore();
-const sponsored = (sponsoredBy.get(m.member_id) ?? []).sort((a, b) =>
-  b.bill.session_year.localeCompare(a.bill.session_year) || (a.role === b.role ? 0 : a.role === "prime" ? -1 : 1));
+const sponsored = (sponsoredBy.get(m.member_id) ?? []).sort((a, b) => b.bill.session_year.localeCompare(a.bill.session_year));
 const prime = sponsored.filter((s) => s.role === "prime");
 const co = sponsored.filter((s) => s.role === "co");
 const votes = (votesBy.get(m.member_id) ?? []).sort((a, b) => (b.rc.date ?? "").localeCompare(a.rc.date ?? ""));
 const breaks = votes.filter((v) => againstParty(v.bill, v.rc, m.member_id, v.vote)).length;
+const yesNo = votes.filter((v) => v.vote === "Ayes" || v.vote === "Nays").length;
 const t = m.terms[m.terms.length - 1];
+const partyName = (p?: string) => (p === "D" ? "Democrat" : p === "R" ? "Republican" : p ?? "");
+const plural = (p?: string) => (p === "D" ? "Democrats" : p === "R" ? "Republicans" : "members");
+
+const sessions = memberSessions(m);
+const featured = sessions.find((s) => s.score !== null);
+const areas = byArea(m);
+const maxArea = Math.max(1, ...areas.map((a) => a.total));
+const ac = aisle(m);
+const pct = (n: number, d: number) => (d ? `${Math.round((100 * n) / d)}%` : "—");
+const coBySession = new Map<string, typeof co>();
+for (const c of co) { if (!coBySession.has(c.bill.session_year)) coBySession.set(c.bill.session_year, []); coBySession.get(c.bill.session_year)!.push(c); }
 ---
 <Layout title={m.full_name}>
   <p class="small muted"><a href={`${base}/members/`}>Members</a></p>
   <h1>{m.full_name}</h1>
-  <p><span class={`party-${t.party}`}>{t.party === "D" ? "Democrat" : t.party === "R" ? "Republican" : t.party}</span>, {cap(t.chamber)} District {t.district}</p>
+  <p><span class={`party-${t.party}`}>{partyName(t.party)}</span>, {cap(t.chamber)} District {t.district} · {sessionLabel(t.session_year)}
+    {m.palegis_bio_id && <> · <a href={`https://www.palegis.us/${t.chamber}/members/bio/${m.palegis_bio_id}`}>palegis member page</a></>}</p>
   {m.note && <p class="note small">{m.note}</p>}
-  <dl class="facts small">
-    <dt>Seats</dt>
-    <dd>{m.terms.map((x) => <div>{sessionLabel(x.session_year)}: {cap(x.chamber)} {districtPath(x) ? <a href={base + districtPath(x)}>District {x.district}</a> : `District ${x.district}`} ({x.party})</div>)}</dd>
-    {m.palegis_bio_id && <><dt>palegis</dt><dd><a href={`https://www.palegis.us/${t.chamber}/members/bio/${m.palegis_bio_id}`}>Member page</a></dd></>}
-  </dl>
 
-  <div class="stats">
-    <div class="stat"><div class="stat__n">{prime.length}</div><div class="stat__l">bills as prime sponsor</div></div>
-    <div class="stat"><div class="stat__n">{sponsored.length - prime.length}</div><div class="stat__l">as co-sponsor</div></div>
-    <div class="stat"><div class="stat__n">{votes.length}</div><div class="stat__l">roll-call votes in the record</div></div>
-    <div class="stat"><div class="stat__n">{breaks}</div><div class="stat__l">against most of own party</div></div>
-  </div>
+  <h2>Lawmaking</h2>
+  {!featured ? <p class="muted">No bills in the record yet{t.session_year > (getStore().sessions[0] ?? "") ? `: first seated in ${sessionLabel(t.session_year)}, which hasn't started` : ""}.</p> : <>
+    <div class="lm">
+      <div class="lm__score">
+        <div class="lm__n">{featured.score!.toFixed(2)}</div>
+        <div class="small">lawmaking score, {sessionLabel(featured.session)} {cap(featured.chamber)}<br /><span class="muted">chamber average = 1.00</span></div>
+        <p class="small"><b>#{featured.rank}</b> of {featured.of} in the {cap(featured.chamber)} · <b>#{featured.partyRank}</b> of {featured.partyOf} {plural(featured.party)}</p>
+      </div>
+      <div class="lm__funnel">
+        <p class="small muted">Bills they introduced as prime sponsor, and how far they got, against the chamber&rsquo;s typical (median) member.</p>
+        {STAGES.map((label, i) => {
+          const top = Math.max(1, featured.reached[0], featured.median[0]);
+          return (
+            <div class="fn">
+              <span class="fn__l small">{label}</span>
+              <span class="fn__bars">
+                <span class="fn__bar me" style={`width:${(100 * featured.reached[i]) / top}%`}></span>
+                <span class="fn__bar med" style={`width:${(100 * featured.median[i]) / top}%`}></span>
+              </span>
+              <span class="fn__n small"><b>{featured.reached[i]}</b> <span class="muted">· median {featured.median[i]}</span></span>
+            </div>
+          );
+        })}
+        {featured.resolutions > 0 && <p class="small muted">Plus {featured.resolutions} resolution{featured.resolutions === 1 ? "" : "s"}, not counted in the score.</p>}
+      </div>
+    </div>
 
-  <h2>Prime sponsor</h2>
-  {prime.length === 0 ? <p class="muted">None in the record.</p> : (
-    <div class="table-scroll"><table class="list">
-      <thead><tr><th>Bill</th><th>Title</th><th>Stage</th></tr></thead>
-      <tbody>{prime.map(({ bill }) => { const s = stageOf(bill); return (
-        <tr>
-          <td style="white-space:nowrap"><a href={`${base}/bills/${bill.session_year}/${bill.bill_id}/`}><b>{billLabel(bill.bill_id)}</b></a><br /><span class="muted small">{sessionLabel(bill.session_year)}</span></td>
-          <td class="small"><div class="clamp" title={bill.title}>{bill.title}</div></td>
-          <td><span class={`chip tone-${s.tone}`}>{s.label}</span></td>
-        </tr>); })}</tbody>
-    </table></div>
-  )}
+    {sessions.filter((s) => s.score !== null).length > 1 && (
+      <div class="table-scroll">
+        <table class="list sortable small" style="max-width:860px">
+          <thead><tr>
+            <th aria-sort="descending"><button type="button">Session</button></th><th><button type="button">Chamber</button></th>
+            {STAGES.map((s) => <th><button type="button">{s}</button></th>)}
+            <th><button type="button">Score</button></th><th><button type="button">Rank</button></th>
+          </tr></thead>
+          <tbody>
+            {sessions.filter((s) => s.score !== null).map((s) => (
+              <tr>
+                <td data-v={s.session}>{sessionLabel(s.session)}</td><td>{cap(s.chamber)}</td>
+                {s.reached.map((n) => <td>{n}</td>)}
+                <td><b>{s.score!.toFixed(2)}</b></td><td data-v={s.rank ?? 999}>{s.rank} of {s.of}</td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+    )}
+    <details class="small method">
+      <summary>How the score works</summary>
+      <p>It follows the Center for Effective Lawmaking&rsquo;s <a href="https://thelawmakers.org/">State Legislative Effectiveness Scores</a>, simplified to what this record holds. Each bill a member introduces as prime sponsor counts at every stage it reaches: introduced, reported from committee, passed its chamber, became law. Ceremonial bills count 1 and all others 5. At each stage a member&rsquo;s count is divided by the whole chamber&rsquo;s, the shares are averaged, and the result is scaled so the chamber average is 1.00.</p>
+      <p>Differences from CEL&rsquo;s method: it has no separate tier for especially significant bills, it doesn&rsquo;t count action in committee short of a report, and subject areas (which mark ceremonial bills) are computed by rules. Leaders often score low because their work happens through other members&rsquo; bills. CEL publishes its own <a href="https://thelawmakers.org/uncategorized/announcing-the-release-of-the-207th-pennsylvania-general-assembly-state-legislative-effectiveness-scores-sles">scores for Pennsylvania&rsquo;s 2023&ndash;24 session</a>.</p>
+    </details>
+  </>}
 
-  {co.length > 0 && <>
-    <h2>Co-sponsor ({co.length})</h2>
-    <p class="small muted">Bills that passed a chamber are in bold.</p>
-    <p class="colist small">
-      {co.map(({ bill }) => <a href={`${base}/bills/${bill.session_year}/${bill.bill_id}/`} class={stageOf(bill).step >= 3 ? "far" : ""}>{billLabel(bill.bill_id)}</a>)}
-    </p>
+  {areas.length > 0 && <>
+    <h2>What they work on</h2>
+    <p class="small muted">Every bill and resolution they sponsored in the record ({sponsored.length.toLocaleString()}), by subject area. <span class="key"><i class="prime"></i>prime sponsor</span> <span class="key"><i class="co"></i>co-sponsor</span></p>
+    <div class="areas">
+      {areas.map((a) => (
+        <a class="ar" href={`${base}/issues/${a.id}/`}>
+          <span class="ar__l small">{areaName(a.id)}</span>
+          <span class="ar__bars"><span class="ar__bar prime" style={`width:${(100 * a.prime) / maxArea}%`}></span><span class="ar__bar co" style={`width:${(100 * a.co) / maxArea}%`}></span></span>
+          <span class="ar__n small">{a.prime} · {a.co}</span>
+        </a>
+      ))}
+    </div>
+  </>}
+
+  {(ac.co + ac.own) > 0 && <>
+    <h2>Across the aisle</h2>
+    <div class="stats">
+      <div class="stat"><div class="stat__n">{pct(ac.coOther, ac.co)}</div><div class="stat__l">of their {ac.co.toLocaleString()} co-sponsorships are on bills from the other party</div></div>
+      <div class="stat"><div class="stat__n">{pct(ac.ownWithOther, ac.own)}</div><div class="stat__l">of their {ac.own.toLocaleString()} own bills and resolutions have a co-sponsor from the other party</div></div>
+    </div>
+    {ac.top.length > 0 && <p class="small">Sponsors on the most bills with them:
+      {ac.top.map((p, i) => <>{i > 0 && ", "}<a href={`${base}/members/${p.id}/`}>{p.name}</a> <span class={`party-${p.party}`}>{p.party}</span> ({p.n})</>)}</p>}
   </>}
 
   <h2>Votes</h2>
-  {votes.length === 0 ? <p class="muted">No roll-call votes in the record.</p> : (
-    <div class="table-scroll"><table class="list">
-      <thead><tr><th>Bill</th><th>Roll call</th><th>Tally</th><th>Vote</th></tr></thead>
-      <tbody>{votes.map(({ bill, rc, vote }) => (
-        <tr>
-          <td><a href={`${base}/bills/${bill.session_year}/${bill.bill_id}/#${rollCallId(rc)}`}><b>{billLabel(bill.bill_id)}</b></a></td>
-          <td class="small">{rollCallLabel(bill, rc)}</td><td>{rc.tally.split(",")[0]}</td>
-          <td><b style={`color:${VOTE_COLORS[vote]}`}>{vote}</b>{againstParty(bill, rc, m.member_id, vote) && <span class="chip tone-warm" style="margin-left:6px">against party</span>}</td>
-        </tr>))}</tbody>
-    </table></div>
-  )}
+  {votes.length === 0 ? <p class="muted">No roll-call votes in the record.</p> : <>
+    <p class="small">{yesNo >= 20
+      ? <>Voted with most of their party on <b>{pct(yesNo - breaks, yesNo)}</b> of {yesNo} yes-or-no roll calls in the record.</>
+      : <>{votes.length} roll-call vote{votes.length === 1 ? "" : "s"} in the record{breaks > 0 && <>, {breaks} against most of their party</>}. The record has per-member votes for only a few bills so far, too few for a rate.</>}</p>
+    <details>
+      <summary class="small">Every vote ({votes.length})</summary>
+      <div class="table-scroll"><table class="list sortable small">
+        <thead><tr><th><button type="button">Bill</button></th><th><button type="button">Roll call</button></th><th><button type="button">Tally</button></th><th><button type="button">Vote</button></th></tr></thead>
+        <tbody>{votes.map(({ bill, rc, vote }) => (
+          <tr>
+            <td data-v={`${bill.session_year}/${bill.bill_id}`}><a href={`${base}/bills/${bill.session_year}/${bill.bill_id}/#${rollCallId(rc)}`}><b>{billLabel(bill.bill_id)}</b></a></td>
+            <td>{rollCallLabel(bill, rc)}</td><td>{rc.tally.split(",")[0]}</td>
+            <td><b style={`color:${VOTE_COLORS[vote]}`}>{vote}</b>{againstParty(bill, rc, m.member_id, vote) && <span class="chip tone-warm" style="margin-left:6px">against party</span>}</td>
+          </tr>))}</tbody>
+      </table></div>
+    </details>
+  </>}
+
+  {prime.length > 0 && <>
+    <h2>Bills they introduced ({prime.length})</h2>
+    <details>
+      <summary class="small">Show all, sortable by session, subject or stage</summary>
+      <div class="table-scroll"><table class="list sortable small">
+        <thead><tr><th><button type="button">Bill</button></th><th aria-sort="descending"><button type="button">Session</button></th><th><button type="button">Subject</button></th><th data-name><button type="button">Title</button></th><th><button type="button">Stage</button></th></tr></thead>
+        <tbody>{prime.map(({ bill }) => { const s = stageOf(bill); return (
+          <tr>
+            <td data-v={bill.bill_id.replace(/\D+/g, "").padStart(5, "0")} style="white-space:nowrap"><a href={`${base}/bills/${bill.session_year}/${bill.bill_id}/`}><b>{billLabel(bill.bill_id)}</b></a></td>
+            <td>{sessionLabel(bill.session_year)}</td>
+            <td>{areaName(areaOf(bill)?.area_id)}</td>
+            <td><div class="clamp">{bill.title}</div></td>
+            <td data-v={s.step}><span class={`chip tone-${s.tone}`}>{s.label}</span></td>
+          </tr>); })}</tbody>
+      </table></div>
+    </details>
+  </>}
+
+  {co.length > 0 && <>
+    <h2>Bills they co-sponsored ({co.length.toLocaleString()})</h2>
+    <details>
+      <summary class="small">Show all, by session; bills that passed a chamber are in bold</summary>
+      {[...coBySession.entries()].map(([s, list]) => <>
+        <h3 class="small">{sessionLabel(s)} ({list.length})</h3>
+        <p class="colist small">{list.map(({ bill }) => <a href={`${base}/bills/${bill.session_year}/${bill.bill_id}/`} class={stageOf(bill).step >= 3 ? "far" : ""}>{billLabel(bill.bill_id)}</a>)}</p>
+      </>)}
+    </details>
+  </>}
 </Layout>
 <style>
+  .lm { display: grid; grid-template-columns: minmax(180px, 240px) minmax(0, 1fr); gap: 16px 28px; align-items: start; margin: 8px 0 16px; }
+  @media (max-width: 640px) { .lm { grid-template-columns: 1fr; } }
+  .lm__score { border: 1px solid var(--line); border-radius: 10px; padding: 14px 16px; background: var(--card); }
+  .lm__n { font-family: var(--heading); font-size: 2.4rem; line-height: 1.1; color: var(--accent); }
+  .lm__score p { margin: 8px 0 0; }
+  .lm__funnel p { margin: 0 0 8px; }
+  .fn { display: grid; grid-template-columns: 11em minmax(0, 1fr) 8em; gap: 10px; align-items: center; margin: 6px 0; }
+  .fn__bars { display: grid; gap: 3px; }
+  .fn__bar { display: block; height: 9px; border-radius: 2px; min-width: 2px; }
+  .fn__bar.me { background: var(--accent); }
+  .fn__bar.med { background: var(--line); }
+  .areas { display: grid; gap: 4px; max-width: 760px; }
+  .ar { display: grid; grid-template-columns: 15em minmax(0, 1fr) 5em; gap: 10px; align-items: center; color: var(--ink); text-decoration: none; }
+  .ar:hover .ar__l { text-decoration: underline; }
+  .ar__bars { display: flex; height: 12px; }
+  .ar__bar.prime, .key i.prime { background: var(--accent); }
+  .ar__bar.co, .key i.co { background: #c9a3b8; }
+  .key { display: inline-flex; align-items: center; gap: 4px; margin-left: 8px; }
+  .key i { width: 10px; height: 10px; display: inline-block; border-radius: 2px; }
+  @media (max-width: 560px) { .ar { grid-template-columns: 9em minmax(0, 1fr) 4em; } .fn { grid-template-columns: 8em minmax(0, 1fr) 6.5em; } }
+  .method p { max-width: 760px; }
   .colist { display: flex; flex-wrap: wrap; gap: 2px 10px; }
   .colist a { white-space: nowrap; }
   .colist a.far { font-weight: 700; }
+  details summary { cursor: pointer; color: var(--link); }
 </style>
