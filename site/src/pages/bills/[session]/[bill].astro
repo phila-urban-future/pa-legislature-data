@@ -5,6 +5,8 @@ import RollCall from "../../../components/RollCall.astro";
 import DistrictMap from "../../../components/DistrictMap.astro";
 import { type Bill, billLabel, cap, fmtDate, getStore, rollCallId, rollCallLabel, sessionLabel, termFor } from "../../../lib/data";
 import { stageOf } from "../../../lib/stage";
+import { areaName, areaOf } from "../../../lib/data";
+import { basisText } from "../../../lib/issues";
 import { COSPONSOR_FILL, PRIME_FILL, sponsorMap } from "../../../lib/maps";
 
 export function getStaticPaths() {
@@ -30,6 +32,7 @@ const rollCalls = [...(bill.roll_calls ?? [])].sort((a, b) =>
 const actions = [...(bill.actions ?? [])].sort((a, b) => a.seq - b.seq);
 const pns = [...(bill.printers_numbers ?? [])].sort((a, b) => a.seq - b.seq);
 // seq is palegis order, which lists the newest printing first; the highest number is the latest.
+const area = areaOf(bill);
 const latestPn = [...pns].sort((a, b) => Number(a.pn) - Number(b.pn)).at(-1);
 ---
 <Layout title={`${label}, ${sessionLabel(bill.session_year)}`} description={bill.title}>
@@ -43,6 +46,10 @@ const latestPn = [...pns].sort((a, b) => Number(a.pn) - Number(b.pn)).at(-1);
   <dl class="facts small">
     <dt>Type</dt><dd>{bill.type}, {sessionLabel(bill.session_year)} session{bill.special_session ? `, Special Session ${bill.special_session}` : ""}</dd>
     <dt>Last action</dt><dd>{bill.status ?? "—"}</dd>
+    {area && <><dt>Subject</dt><dd>
+      <a href={`${base}/issues/${area.area_id}/`}>{areaName(area.area_id)}</a>{area.area2_id && <> · also <a href={`${base}/issues/${area.area2_id}/`}>{areaName(area.area2_id)}</a></>}
+      <span class="muted"> · computed from {basisText(area.basis) || "no usable signal"}{area.score < 3 && area.area_id !== "other" ? "; a low-confidence guess" : ""}</span>
+    </dd></>}
     {bill.act_number && <><dt>Act</dt><dd>Act {bill.act_number}</dd></>}
     {latestPn && <><dt>Text</dt><dd>{latestPn.pdf_url ? <a href={latestPn.pdf_url}>Printer&rsquo;s No. {latestPn.pn} (PDF)</a> : `Printer's No. ${latestPn.pn}`}{pns.length > 1 && <span class="muted"> · {pns.length} printings</span>}</dd></>}
     {bill.cosponsorship_memo_url && <><dt>Co-sponsorship memo</dt><dd><a href={bill.cosponsorship_memo_url}>{bill.cosponsorship_memo_title ?? "Memo"}</a></dd></>}

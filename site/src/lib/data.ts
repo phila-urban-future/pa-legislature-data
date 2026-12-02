@@ -169,3 +169,58 @@ export function districtPath(t: Term): string | null {
   const map = t.map ?? mapForSession(t.session_year);
   return getStore().districts.has(`${map}/${t.chamber}-${t.district}`) ? `/districts/${map}/${t.chamber}-${t.district}/` : null;
 }
+
+/** The newest session any member holds a seat in: 2027 once the new session is seated,
+ *  even before it has bills. Seat holders and the nesting use it. */
+export function seatSession(): string {
+  let s = "";
+  for (const m of getStore().members.values()) for (const t of m.terms) if (t.session_year > s) s = t.session_year;
+  return s;
+}
+
+let holders: Map<string, { member: Member; term: Term }> | null = null;
+/** Who held a seat in a session: key chamber/district/session. */
+export function holderOf(chamber: Chamber, district: string, session_year: string) {
+  if (!holders) {
+    holders = new Map();
+    for (const m of getStore().members.values())
+      for (const t of m.terms) if (t.district) holders.set(`${t.chamber}/${t.district}/${t.session_year}`, { member: m, term: t });
+  }
+  return holders.get(`${chamber}/${district}/${session_year}`);
+}
+
+// ---------------------------------------------------------------- subject areas
+// taxonomy/bill_areas.csv: one computed subject area per bill (rules in taxonomy/rules.py).
+// Not editorial: the area comes from the statute amended, the act named, title words and the committee.
+export interface Area { id: string; name: string }
+export interface BillArea { area_id: string; area2_id?: string; score: number; basis: string }
+
+function readCsv(file: string): Record<string, string>[] {
+  if (!fs.existsSync(file)) return [];
+  const rows: string[][] = [];
+  for (const line of fs.readFileSync(file, "utf8").split(/\r?\n/)) {
+    if (!line) continue;
+    const out: string[] = []; let cur = ""; let q = false;
+    for (let i = 0; i < line.length; i++) {
+      const c = line[i];
+      if (q) { if (c === '"' && line[i + 1] === '"') { cur += '"'; i++; } else if (c === '"') q = false; else cur += c; }
+      else if (c === '"') q = true; else if (c === ",") { out.push(cur); cur = ""; } else cur += c;
+    }
+    out.push(cur); rows.push(out);
+  }
+  const [head, ...body] = rows;
+  return body.map((r) => Object.fromEntries(head.map((h, i) => [h, r[i] ?? ""])));
+}
+
+let areaCache: { areas: Area[]; byBill: Map<string, BillArea> } | null = null;
+export function areas() {
+  if (areaCache) return areaCache;
+  const tax = path.join(DATA_DIR, "taxonomy");
+  const list = readCsv(path.join(tax, "shared_areas.csv")).map((r) => ({ id: r.area_id, name: r.area }));
+  const byBill = new Map(readCsv(path.join(tax, "bill_areas.csv")).map((r) => [`${r.session_year}/${r.bill_id}`,
+    { area_id: r.area_id, area2_id: r.area2_id || undefined, score: Number(r.score), basis: r.basis }]));
+  areaCache = { areas: list, byBill };
+  return areaCache;
+}
+export const areaOf = (b: Bill) => areas().byBill.get(billKey(b));
+export const areaName = (id?: string) => areas().areas.find((a) => a.id === id)?.name ?? id ?? "";

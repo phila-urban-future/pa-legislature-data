@@ -1,7 +1,7 @@
 ---
 import Layout from "../../../layouts/Layout.astro";
 import DistrictMap from "../../../components/DistrictMap.astro";
-import { type District, cap, getStore, mapForSession, sessionLabel } from "../../../lib/data";
+import { type District, cap, getStore, holderOf, mapForSession, seatSession, sessionLabel } from "../../../lib/data";
 
 export function getStaticPaths() {
   return [...getStore().districts.values()].map((d) => ({ params: { map: d.map, id: d.district_id }, props: { d } }));
@@ -17,6 +17,18 @@ const pct = (x?: number) => (x == null ? "—" : `${Math.round(x * 100)}%`);
 const money = (x?: number) => (x == null ? "—" : `$${x.toLocaleString()}`);
 const f = d.facts ?? {};
 const other = d.chamber === "house" ? "Senate" : "House";
+// The nest: the other chamber's districts that overlap this one, with who holds each seat.
+const seat = seatSession();
+const prev = String(Number(seat) - 2);
+const share = (o: { share_of_house_district?: number; share_of_senate_district?: number }) =>
+  d.chamber === "senate" ? o.share_of_senate_district ?? 0 : o.share_of_house_district ?? 0;
+const nest = [...(d.overlapping_districts ?? [])].sort((a, b) => share(b) - share(a)).map((o) => {
+  const now = holderOf(o.chamber, o.district, seat);
+  const before = holderOf(o.chamber, o.district, prev);
+  return { o, now, before: before && before.member.member_id !== now?.member.member_id ? before : undefined };
+});
+const whole = (d.overlapping_districts ?? []).filter((o) =>
+  ((d.chamber === "senate" ? o.share_of_house_district : o.share_of_senate_district) ?? 0) >= 0.95).length;
 ---
 <Layout title={`${cap(d.chamber)} District ${d.district}`}>
   <p class="small muted"><a href={`${base}/districts/`}>Districts</a> › {d.map} map</p>
@@ -35,15 +47,42 @@ const other = d.chamber === "house" ? "Senate" : "House";
       <dt>Homes permitted per 1,000 residents a year</dt><dd>{f.permits_per_1k_per_year ?? "—"}</dd>
       <dt>Population change 2020–24</dt><dd>{f.pop_change_2020_to_2024_pct ?? "—"}%</dd>
     </dl>
-    <div>
-      <h3>Overlapping {other} districts</h3>
-      <ul class="small">
-        {(d.overlapping_districts ?? []).map((o) => (
-          <li><a href={`${base}/districts/${d.map}/${o.chamber}-${o.district}/`}>{cap(o.chamber)} {o.district}</a>:
-            {pct(o.share_of_house_district)} of the House district, {pct(o.share_of_senate_district)} of the Senate district</li>))}
-      </ul>
-    </div>
+  </div>
+
+  <h2>{d.chamber === "senate" ? `House districts in Senate District ${d.district}` : `The Senate district${nest.length > 1 ? "s" : ""} around House District ${d.district}`}</h2>
+  <p class="small muted">
+    {d.chamber === "senate"
+      ? <>{nest.length} House districts overlap this Senate district; {whole} of them sit almost entirely (95% or more of their land) inside it. Shares are by land area, which overstates rural districts; population shares are a planned fix.</>
+      : <>This House district overlaps {nest.length} Senate district{nest.length === 1 ? "" : "s"}. Shares are by land area.</>}
+    {" "}Members shown hold the seat in the {sessionLabel(seat)} session.
+  </p>
+  <div class="table-scroll">
+    <table class="list nest">
+      <thead><tr>
+        <th>{other} district</th>
+        <th>{d.chamber === "senate" ? "Share of this Senate district" : "Share of this House district"}</th>
+        <th>{d.chamber === "senate" ? "Share of the House district inside" : "Share of the Senate district"}</th>
+        <th>{other === "House" ? "Representative" : "Senator"}</th>
+      </tr></thead>
+      <tbody>
+        {nest.map(({ o, now, before }) => (
+          <tr>
+            <td><a href={`${base}/districts/${d.map}/${o.chamber}-${o.district}/`}>{cap(o.chamber)} {o.district}</a></td>
+            <td><span class="bar"><i style={`width:${Math.round(share(o) * 100)}%`}></i></span> {pct(share(o))}</td>
+            <td>{pct(d.chamber === "senate" ? o.share_of_house_district : o.share_of_senate_district)}</td>
+            <td>
+              {now ? <><a href={`${base}/members/${now.member.member_id}/`}>{now.member.full_name}</a> <span class={`party-${now.term.party}`}>{now.term.party}</span></> : <span class="muted">—</span>}
+              {before && <span class="muted small"><br />{sessionLabel(prev)}: {before.member.full_name} <span class={`party-${before.term.party}`}>{before.term.party}</span></span>}
+            </td>
+          </tr>
+        ))}
+      </tbody>
+    </table>
   </div>
   {d.facts_source && <p class="small muted">Sources: {d.facts_source}</p>}
 </Layout>
-<style>.cols { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 24px; }</style>
+<style>
+  .cols { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 24px; }
+  .nest .bar { display: inline-block; width: 80px; height: 8px; background: var(--panel); border-radius: 2px; vertical-align: middle; margin-right: 6px; overflow: hidden; }
+  .nest .bar i { display: block; height: 100%; background: var(--accent); }
+</style>

@@ -1,6 +1,6 @@
 ---
 import Layout from "../../layouts/Layout.astro";
-import { getStore, sessionLabel } from "../../lib/data";
+import { areas, getStore, sessionLabel } from "../../lib/data";
 const base = import.meta.env.BASE_URL.replace(/\/$/, "");
 const { bills, sessions } = getStore();
 const current = sessions[0];
@@ -22,6 +22,10 @@ const current = sessions[0];
       <option value="2">Out of committee</option>
       <option value="3">Passed a chamber</option>
       <option value="5">Became law / adopted</option>
+    </select>
+    <select name="area" aria-label="Subject">
+      <option value="">Any subject</option>
+      {areas().areas.filter((a) => a.id !== "city_property").map((a) => <option value={a.id}>{a.name}</option>)}
     </select>
     <label class="small"><input type="checkbox" name="rc" /> Has roll calls</label>
   </form>
@@ -53,6 +57,7 @@ const current = sessions[0];
         (!fd.get("kind") || x.type.endsWith(fd.get("kind"))) &&
         (!fd.get("step") || x.step >= Number(fd.get("step"))) &&
         (!fd.get("rc") || x.rollCalls > 0) &&
+        (!fd.get("area") || x.area === fd.get("area")) &&
         (!q || x.id.includes(q) || qWords.every((w) => (x.title + " " + x.prime).toLowerCase().includes(w))));
       r.sort((a, b) => b.lastDate.localeCompare(a.lastDate));
       document.getElementById("count").textContent = `${r.length.toLocaleString()} match${r.length === 1 ? "" : "es"}, most recent action first`;
