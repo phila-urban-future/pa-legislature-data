@@ -1,9 +1,14 @@
 # Keep the current session's co-sponsorship memos fresh.
 #
-# Hourly on weekdays, during the hours memos circulate: fetch each chamber's memo
+# Hourly on weekdays, during the hours memos circulate (the first technical week of the session: members can
+# circulate memos but not yet introduce bills): fetch each chamber's memo
 # search from palegis, fetch only new memos and that day's refreshes, load them,
 # and push to main only when something changed. The memo pages are cached between
 # runs with actions/cache, so a run is a few requests, not hundreds.
+#
+# From Monday 2026-12-07 it is one run a day, the 8am Eastern run: the hourly schedule stays, and every other
+# hour's run stops at the first step (see "Daily mode"). Once that has started, the cleaner form is to change the
+# cron to "17 13 * * 1-5" and delete the gate.
 #
 # This is the only scheduler for memos. Don't run a hand refresh beside it
 # (docs/FULL_SESSION_LOAD_PLAN.md).
@@ -36,13 +41,27 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 30
     steps:
+      - name: Daily mode from 2026-12-07 (only the 8am Eastern run does anything)
+        id: gate
+        if: github.event_name == 'schedule'
+        run: |
+          today=$(TZ=America/New_York date +%F)
+          hour=$(TZ=America/New_York date +%H)
+          if [[ "$today" > "2026-12-06" && "$hour" != "08" ]]; then
+            echo "Daily mode: skipping the ${hour}:xx run"
+            echo "skip=true" >> "$GITHUB_OUTPUT"
+          fi
+
       - uses: actions/checkout@v4
+        if: steps.gate.outputs.skip != 'true'
 
       - uses: actions/setup-python@v5
+        if: steps.gate.outputs.skip != 'true'
         with:
           python-version: "3.12"
 
       - name: Restore the memo page cache
+        if: steps.gate.outputs.skip != 'true'
         uses: actions/cache@v4
         with:
           path: build/cache/memos
@@ -50,6 +69,7 @@ jobs:
           restore-keys: memos-${{ env.SESSION }}-
 
       - name: Harvest
+        if: steps.gate.outputs.skip != 'true'
         run: |
           limit=""
           if [ "${{ github.event_name }}" = "pull_request" ]; then limit="--limit 3"; fi
@@ -57,7 +77,7 @@ jobs:
           python harvester/memos.py parse --session "$SESSION"
 
       - name: Load and push
-        if: github.event_name != 'pull_request'
+        if: github.event_name != 'pull_request' && steps.gate.outputs.skip != 'true'
         run: |
           pip install --quiet gitsheets==0.8.0
           git config user.name "cpuf-data-bot"
