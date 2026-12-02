@@ -1,0 +1,33 @@
+chamber = "house"
+circulated_date = "2026-12-02"
+circulated_to = "All House Members"
+circulated_utc = "2026-12-02T19:00:00Z"
+memo_id = "50080"
+prime_sponsor = "fleming"
+session_year = "2027"
+text = """
+Our volunteer firefighters donate their time and risk their lives every day to protect our health, safety, and property. More than 90 percent of Pennsylvania’s 2,400 fire companies are volunteer based. Pennsylvania is also experiencing a statewide volunteer firefighter shortage. Some fire companies choose to offer “length of service award programs” to volunteers who remain with the fire company for a dedicated amount of time. These award programs not only honor the sacrifices of the brave men and women who keep Pennsylvania safe, but also provide a retention incentive.
+
+Under Pennsylvania law, contributions made by a fire company to a volunteer firefighter through a length of service award program can be considered compensation and taxed as income. Therefore, the volunteer may owe personal income tax on these contributions, even if they are not yet eligible for the payment benefit. That is why I plan to introduce legislation to exclude contributions to length of service award programs from the definition of income under the Pennsylvania Personal Income Tax.
+
+Those who volunteer their time to fight fires and provide other vital emergency services in our Commonwealth should not have to pay income tax on length of service awards - especially before they are eligible to receive any payout. Please join me in taking this simple step to allow volunteer firefighters to receive 100% of the benefit from these awards."""
+title = "Exempting Length of Service Awards for Volunteer Firefighters from Income (Former HB1306)"
+url = "https://www.palegis.us/house/co-sponsorship/memo?memoID=50080"
+
+[[sponsors]]
+district = "105"
+member_id = "fleming"
+palegis_bio_id = "1960"
+palegis_name = "Justin Fleming"
+party = "D"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+district = "125"
+member_id = "kerwin"
+palegis_bio_id = "1907"
+palegis_name = "Joe Kerwin"
+party = "R"
+role = "prime"
+seq = 1

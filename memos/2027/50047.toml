@@ -1,0 +1,61 @@
+chamber = "house"
+circulated_date = "2026-12-02"
+circulated_to = "All House Members"
+circulated_utc = "2026-12-02T17:33:00Z"
+last_updated_utc = "2026-12-02T17:35:00Z"
+memo_id = "50047"
+prime_sponsor = "khan"
+session_year = "2027"
+text = """
+In the near future, we will introduce legislation to provide state-level oversight based on current federal requirements from the Centers for Medicare & Medicaid Services (CMS) regarding prices charged to patients by hospitals. Since 2021, hospitals have been required to publicly post standard charges and negotiated rates for the common health services and procedures. Price transparency requirements are intended to enable patients to compare prices and promote competition in the health care markets, and to help researchers study prices and competition in the health industry. While well intended, studies have shown these CMS requirements fall short. Too often, there are inconsistencies in data quality, a lack of clarity on what services prices refer to, and insufficient information to interpret prices.
+
+Our bill will require hospitals to maintain a publicly available list of all standard charges for all hospital items or services. Hospitals will be required to display their lists free of charge in a prominent location (or link) on the home page of their publicly accessible website. Our bill will also prohibit collection actions of debt for non-compliant hospitals and from reporting the individual’s case to a consumer reporting agency. These provisions are not meant to allow patients to avoid paying for hospitals services. However, patients should not be subject to collection and reporting actions and if a hospital fails to abide by price transparency rules.
+
+Please join us in co-sponsoring this important piece of legislation."""
+title = "Hospital Price Transparency and Prohibition on Certain Collection Actions (Former HB1469)"
+url = "https://www.palegis.us/house/co-sponsorship/memo?memoID=50047"
+
+[[sponsors]]
+district = "194"
+member_id = "khan"
+palegis_bio_id = "1983"
+palegis_name = "Tarik Khan"
+party = "D"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+district = "85"
+member_id = "rowe"
+palegis_bio_id = "1871"
+palegis_name = "David Rowe"
+party = "R"
+role = "prime"
+seq = 1
+
+[[sponsors]]
+district = "153"
+member_id = "rowe"
+palegis_bio_id = "1871"
+palegis_name = "Benjamin Sanchez"
+party = "D"
+role = "prime"
+seq = 2
+
+[[sponsors]]
+district = "140"
+member_id = "sanchez"
+palegis_bio_id = "1849"
+palegis_name = "Jim Prokopiak"
+party = "D"
+role = "prime"
+seq = 3
+
+[[sponsors]]
+district = "109"
+member_id = "prokopiak"
+palegis_bio_id = "2017"
+palegis_name = "Robert Leadbeter"
+party = "R"
+role = "prime"
+seq = 4

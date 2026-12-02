@@ -1,0 +1,28 @@
+chamber = "senate"
+circulated_date = "2026-12-02"
+circulated_to = "All Senate Members"
+circulated_utc = "2026-12-02T21:19:00Z"
+memo_id = "50146"
+prime_sponsor = "street"
+session_year = "2027"
+text = """
+In the near future, I will introduce a resolution to study Pennsylvania’s parole system with an aim towards identifying shortcomings and recommendations for reform of the system. It is a companion bill to
+
+HR594
+
+, introduced in the previous session by Representative Joe Webster.
+
+Parole is the essence of compassion within our criminal justice system, and thus must be made as available as possible to those willing to redeem themselves and become productive members of society. However, parole is a sparingly used tool for redemption in Pennsylvania, which has one of the highest incarceration rates in the developed world. Additionally, the lack of discretion in the recommitment process for parolees with technical violations of their parole means too many are denied the full opportunity to reintegrate themselves into society. Incarceration is costly to our Commonwealth, and a significant number of those incarcerated are deemed by our own Department of Corrections are posing little to no risk of reoffence. There must be further examination of this system to truly ensure it is adequately meting out justice for those behind bars.
+
+Join me in cosponsoring this critical legislation."""
+title = "Parole Reform Study"
+url = "https://www.palegis.us/senate/co-sponsorship/memo?memoID=50146"
+
+[[sponsors]]
+district = "3"
+member_id = "street"
+palegis_bio_id = "1767"
+palegis_name = "Sharif Street"
+party = "D"
+role = "prime"
+seq = 0

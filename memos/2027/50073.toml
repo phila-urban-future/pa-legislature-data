@@ -1,0 +1,45 @@
+chamber = "house"
+circulated_date = "2026-12-02"
+circulated_to = "All House Members"
+circulated_utc = "2026-12-02T18:35:00Z"
+last_updated_utc = "2026-12-02T18:36:00Z"
+memo_id = "50073"
+prime_sponsor = "khan"
+session_year = "2027"
+text = """
+Pennsylvania leads the nation in hardwood production and exports, making our Commonwealth uniquely positioned to find new uses for wood waste and forest residuals from the lumber-making process.
+
+By turning these excess materials into renewable gasoline, we can create a new market for Pennsylvania’s forest products industry while helping lower costs, strengthen energy independence, and develop sustainable energy here at home.
+
+Our legislation would classify qualifying renewable gasoline produced from these materials as a renewable fuel, allowing it to receive the lower tax rate available to renewable fuels under Pennsylvania law. This would help make the technology more competitive and encourage production and use here in the Commonwealth, supporting Pennsylvania jobs while putting forest residuals to productive use.
+
+Please join us in co-sponsoring this legislation to strengthen one of Pennsylvania’s leading agricultural industries and build a more secure, sustainable, and affordable energy future."""
+title = "Renewable Gasoline from Pennsylvania Hardwoods (Former HB2849)"
+url = "https://www.palegis.us/house/co-sponsorship/memo?memoID=50073"
+
+[[sponsors]]
+district = "194"
+member_id = "khan"
+palegis_bio_id = "1983"
+palegis_name = "Tarik Khan"
+party = "D"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+district = "75"
+member_id = "armanini"
+palegis_bio_id = "1903"
+palegis_name = "Mike Armanini"
+party = "R"
+role = "prime"
+seq = 1
+
+[[sponsors]]
+district = "77"
+member_id = "armanini"
+palegis_bio_id = "1903"
+palegis_name = "Scott Conklin"
+party = "D"
+role = "prime"
+seq = 2

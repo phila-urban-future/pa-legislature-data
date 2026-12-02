@@ -1,0 +1,36 @@
+chamber = "house"
+circulated_date = "2026-12-02"
+circulated_to = "All House Members"
+circulated_utc = "2026-12-02T17:02:00Z"
+last_updated_utc = "2026-12-02T17:03:00Z"
+memo_id = "50033"
+prime_sponsor = "cerrato"
+session_year = "2027"
+text = """
+Bisphenol A or BPA is the building block for a hard, strong plastic used to make a variety of products, including compact disks, cash register receipts, and water bottles. In the past several years, the potential health risks associated with the chemical have been well-documented by a growing body of research.
+
+Even at minimal levels, daily exposure to BPA has been associated with adverse health effects, from behavioral issues in children to malformations during organ development. In 2010, the United States Food and Drug Administration issued a report identifying potential hazards to fetuses, infants, and young children, and it later prohibited the use of BPA in all baby bottles and infant formula packaging. Yet, BPA is still used in a wide range of food packaging.
+
+To fully protect children from exposure to this chemical, we must also protect pregnant women and the foods that mothers and young children consume. That is why we will be introducing legislation to ban the use of BPA in all food and beverage containers manufactured, sold, or distributed in Pennsylvania. Any manufacturer of these containers will be required to use the least toxic alternative when replacing BPA during production.
+
+Please join us in co-sponsoring this legislation to protect Pennsylvanians from BPA exposure and encourage innovation in safer, alternative packaging."""
+title = "BPA Free Food and Beverage Containers"
+url = "https://www.palegis.us/house/co-sponsorship/memo?memoID=50033"
+
+[[sponsors]]
+district = "151"
+member_id = "cerrato"
+palegis_bio_id = "1974"
+palegis_name = "Melissa Cerrato"
+party = "D"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+district = "61"
+member_id = "hanbidge"
+palegis_bio_id = "1834"
+palegis_name = "Liz Hanbidge"
+party = "D"
+role = "prime"
+seq = 1

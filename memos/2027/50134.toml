@@ -1,0 +1,63 @@
+chamber = "house"
+circulated_date = "2026-12-02"
+circulated_to = "All House Members"
+circulated_utc = "2026-12-02T21:09:00Z"
+memo_id = "50134"
+prime_sponsor = "khan"
+session_year = "2027"
+text = """
+Since online gambling was legalized nearly a decade ago, gambling companies have gained unprecedented access to Pennsylvanians through the phones in our pockets.
+
+While many people gamble responsibly, increasingly aggressive marketing and a lack of commonsense guardrails have raised serious concerns about addiction, debt and mental health, particularly among young adults.
+
+We will be introducing bipartisan legislation to establish stronger consumer protections for online gambling in Pennsylvania. Our legislation will:
+
+• Establish reasonable limits on how frequently individuals can deposit money into gambling accounts within a 24-hour period.
+
+• Restrict predatory marketing practices, including push notifications and text message solicitations.
+
+• Strengthen protections against advertising targeted at young people.
+
+• Expand investments in problem gambling prevention, education, treatment and responsible gaming programs.
+
+Gambling addiction is a public health issue, and we need to start treating it like one. We can allow responsible gambling without giving a multibillion-dollar industry free rein to exploit vulnerable Pennsylvanians.
+
+Please join us in co-sponsoring this bipartisan legislation to put the health and financial security of Pennsylvania families first."""
+title = "Protecting the Health of Pennsylvania Consumers in Online Gambling"
+url = "https://www.palegis.us/house/co-sponsorship/memo?memoID=50134"
+
+[[sponsors]]
+district = "194"
+member_id = "khan"
+palegis_bio_id = "1983"
+palegis_name = "Tarik Khan"
+party = "D"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+district = "83"
+member_id = "flick"
+palegis_bio_id = "1954"
+palegis_name = "Jamie Flick"
+party = "R"
+role = "prime"
+seq = 1
+
+[[sponsors]]
+district = "32"
+member_id = "flick"
+palegis_bio_id = "1954"
+palegis_name = "Joe McAndrew"
+party = "D"
+role = "prime"
+seq = 2
+
+[[sponsors]]
+district = "182"
+member_id = "mcandrew"
+palegis_bio_id = "2011"
+palegis_name = "Ben Waxman"
+party = "D"
+role = "prime"
+seq = 3

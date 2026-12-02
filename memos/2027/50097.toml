@@ -1,0 +1,44 @@
+chamber = "house"
+circulated_date = "2026-12-02"
+circulated_to = "All House Members"
+circulated_utc = "2026-12-02T19:59:00Z"
+memo_id = "50097"
+prime_sponsor = "mazzocco"
+session_year = "2027"
+text = """
+At the end of 2025, enhanced premium tax credits under the Affordable Care Act expired. As a result, hundreds of thousands of Americans are now uninsured. Nearly 90,000 enrollees on our state health insurance exchange, PENNIE, have dropped their health plan as of November 2026, and many more might have to make this difficult choice in the future.
+
+With no federal solution in sight, it’s time that we act on the state level to address this crisis. Many of those who are uninsured are employees of small businesses that cannot afford to provide group health insurance policies.
+
+That is why we will soon introduce legislation to establish a tax credit for small businesses (those with 50 or fewer employees) who contribute toward their employees’ health insurance premiums through a health reimbursement arrangement for insurance purchased through PENNIE. The legislation includes important safeguards related to the quality of health insurance purchased. This proposal mirrors laws already enacted or under consideration in Indiana, Mississippi, Ohio, Connecticut, and Arizona, among others.
+
+The issue of health care affordability is a complex one, and it requires a multi-pronged approach. This is one step we can take to help more Pennsylvania families obtain high-quality health coverage that fits into their budget. Please join us in co-sponsoring this important legislation."""
+title = "Small Business Healthcare Premiums Contribution Tax Credit"
+url = "https://www.palegis.us/house/co-sponsorship/memo?memoID=50097"
+
+[[sponsors]]
+district = "42"
+member_id = "mazzocco"
+palegis_bio_id = "2063"
+palegis_name = "Jen Mazzocco"
+party = "D"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+district = "30"
+member_id = "venkat"
+palegis_bio_id = "1944"
+palegis_name = "Arvind Venkat"
+party = "D"
+role = "prime"
+seq = 1
+
+[[sponsors]]
+district = "135"
+member_id = "venkat"
+palegis_bio_id = "1944"
+palegis_name = "Steve Samuelson"
+party = "D"
+role = "prime"
+seq = 2

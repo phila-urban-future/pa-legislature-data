@@ -1,0 +1,54 @@
+chamber = "house"
+circulated_date = "2026-12-02"
+circulated_to = "All House Members"
+circulated_utc = "2026-12-02T18:45:00Z"
+memo_id = "50077"
+prime_sponsor = "o_mara"
+session_year = "2027"
+text = """
+Pennsylvania needs a statewide paid family and medical leave program to support working families and small businesses. Nearly 4 million Pennsylvanians, or 66% of our workforce, lack access to paid family and medical leave. That is why we will soon be reintroducing the Family Care Act, previously introduced as HB 200, and invite you to join us as a co-sponsor.
+
+This bipartisan legislation would establish a statewide insurance program, funded through modest payroll contributions, allowing workers to receive partial wage replacement and job protection when they need time to:
+
+Bond with a newborn or newly adopted child.
+
+Care for a seriously ill family member.
+
+Recover from a personal illness or injury.
+
+Address domestic violence or military family needs.
+
+This legislation would help close that gap while giving small businesses access to a benefit they may otherwise be unable to afford, helping them compete with larger employers.
+
+By supporting families, improving employee retention, and strengthening small businesses, the Family Care Act offers a practical, bipartisan solution that benefits Pennsylvania's workforce and economy.
+
+Please join us in co-sponsoring this important legislation and ensuring Pennsylvanians never have to choose between their paycheck and caring for themselves or their loved ones."""
+title = "The Family Care Act"
+url = "https://www.palegis.us/house/co-sponsorship/memo?memoID=50077"
+
+[[sponsors]]
+district = "165"
+member_id = "o_mara"
+palegis_bio_id = "1855"
+palegis_name = "Jennifer O'Mara"
+party = "D"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+district = "186"
+member_id = "harris_jordan"
+palegis_bio_id = "1633"
+palegis_name = "Jordan Harris"
+party = "D"
+role = "prime"
+seq = 1
+
+[[sponsors]]
+district = "21"
+member_id = "harris_jordan"
+palegis_bio_id = "1633"
+palegis_name = "Lindsay Powell"
+party = "D"
+role = "prime"
+seq = 2

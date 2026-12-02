@@ -1,0 +1,41 @@
+chamber = "house"
+circulated_date = "2026-12-02"
+circulated_to = "All House Members"
+circulated_utc = "2026-12-02T17:40:00Z"
+memo_id = "50049"
+prime_sponsor = "khan"
+session_year = "2027"
+text = """
+Pennsylvanians deserve to know what healthcare will cost before they are charged. One way to ensure costs are clearer to patients before they are billed is to follow the model of 24 other states by creating an All-Payer Claims Database (APCD).
+
+Our bill will create the Pennsylvania All-Payer Claims Database that will:
+
+Show clear prices and easy-to-understand information about healthcare, helping patients choose the best care based on cost, quality, and an estimate of how much they need to pay from their own pockets.
+
+Promote efficiency by helping the Pennsylvania Insurance Department ensure health insurance rates are fair, ensure enough providers in health networks, and support fair negotiations between insurance companies and healthcare providers.
+
+Provide deep and longitudinal insights about population health, cost trends, and health system performance.
+
+Advance transparency and data-driven competition in healthcare. This database will collect data from health insurance plans on medical, dental, pharmacy, behavioral health, and emergency care claims. And our bill will create a special advisory board led by the Insurance Department, and include various community representatives, to protect consumer privacy and ensure the database is responsibly managed.
+
+It’s time for Pennsylvania to join other states like Indiana, Georgia, Texas, Nevada, Maryland, Delaware, and Arkansas, bringing more transparency and fairness for consumers in our healthcare system. Please join us in supporting this critical bill to make healthcare more transparent, fairer, and affordable for all Pennsylvanians."""
+title = "The Pennsylvania All-Payer Claims Database (Former HB1739)"
+url = "https://www.palegis.us/house/co-sponsorship/memo?memoID=50049"
+
+[[sponsors]]
+district = "194"
+member_id = "khan"
+palegis_bio_id = "1983"
+palegis_name = "Tarik Khan"
+party = "D"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+district = "19"
+member_id = "abney"
+palegis_bio_id = "1933"
+palegis_name = "Aerion Abney"
+party = "D"
+role = "prime"
+seq = 1

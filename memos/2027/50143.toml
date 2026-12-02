@@ -1,0 +1,63 @@
+chamber = "senate"
+circulated_date = "2026-12-02"
+circulated_to = "All Senate Members"
+circulated_utc = "2026-12-02T21:19:00Z"
+memo_id = "50143"
+prime_sponsor = "street"
+session_year = "2027"
+text = """
+In the near future, we will be reintroducing legislation that would repeal the death penalty in Pennsylvania. It is not only an ineffective deterrent; it is an incredibly costly and flawed system of punishment.
+
+One innocent life taken at the hands of the state is one too many.
+
+Although Pennsylvania has one of the country’s highest death row populations, currently at 94 inmates, only three executions have occurred in recent decades, and the state has not executed anyone who did not voluntarily give up their appeals in more than 50 years. According to an analysis from Pennsylvanians Against the Death Penalty, those three executions have cost taxpayers $1.05 billion. Additionally, the Urban Institute’s study on the cost of the death penalty in Maryland estimates a death penalty case costs $2 million more than a non-death penalty case. We believe this to be an irresponsible use of our state’s limited resources.
+
+Additionally, since 2010, the homicide rate in states with the death penalty has been 18% or higher than in states without it. Thus, it is clearly not an effective deterrent to criminals. Furthermore, we know that when a person is convicted of the death penalty they will start an appeals process lasting decades, making it more likely that they die of old age rather than lethal injection.
+
+One innocent life taken at the hands of the state is one too many.
+
+There are also incredible risks and irreparable injustices of having the death penalty. Of the 408 Pennsylvania prisoners sentenced to death between 1978 and 2015, 169 were resentenced to life, 16 were resentenced to a term of years, and 11 were exonerated. Since 2015, that exoneration number has only grown to 13. Therefore, the state has not only freed nearly four times the number of people it has executed in recent decades, there is a risk of executing an innocent person every time we have an execution as long as the death penalty remains on the books.
+
+Lastly, according to a recent study, at least 4.1% of all defendants sentenced to death in the United States in the modern era are innocent. For this reason, the risks of continuing the death penalty far outweigh the benefits, to which, there are few, if any.
+
+One innocent life taken at the hands of the state is one too many.
+
+--
+
+Previous Introductions:
+
+SB1450
+
+(2026),
+
+SB600
+
+(2023),
+
+SB499
+
+(2021),
+
+SB990
+
+(2020)"""
+title = "Death Penalty Repeal"
+url = "https://www.palegis.us/senate/co-sponsorship/memo?memoID=50143"
+
+[[sponsors]]
+district = "3"
+member_id = "street"
+palegis_bio_id = "1767"
+palegis_name = "Sharif Street"
+party = "D"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+district = "44"
+member_id = "muth"
+palegis_bio_id = "1802"
+palegis_name = "Katie Muth"
+party = "D"
+role = "prime"
+seq = 1

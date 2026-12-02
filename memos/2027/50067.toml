@@ -1,0 +1,72 @@
+chamber = "house"
+circulated_date = "2026-12-02"
+circulated_to = "All House Members"
+circulated_utc = "2026-12-02T18:24:00Z"
+last_updated_utc = "2026-12-02T18:38:00Z"
+memo_id = "50067"
+prime_sponsor = "khan"
+session_year = "2027"
+text = """
+The United Nations Environment Program reports that approximately 9% of all microplastic pollution infecting our oceans can be attributed to clothing. Today, many articles of clothing are synthetic, fashioned from plastic-based materials, such as polyester, rayon, nylon, and acrylic. When these pieces of clothing are washed, they release microfibers, or tiny plastic pieces less than five millimeters in size.
+
+These microplastics can present many dangers to both wildlife and humans. The National Oceanic and Atmospheric Administration links the consumption of microplastics to developmental delays, reproductive problems, and weakened immune systems in animals. Microplastics have also been linked to heart disease, cancer, and diabetes.
+
+Research suggests that washing machines installed with microfiber filters can capture as much as 87% of shed microfibers. Following a similar proposal introduced by the Illinois General Assembly, we will introduce legislation requiring all new washing machines sold in Pennsylvania to be equipped with a microfiber filtration system, beginning in 2030. The addition of these microfiber filters will have an immediate impact on reducing the quantity of microplastics littering our waterways.
+
+Please join us in co-sponsoring this important legislation to protect human health and our environment from the harmful effects of microplastic pollution."""
+title = "Protecting our Waterways from Microplastics Pollution"
+url = "https://www.palegis.us/house/co-sponsorship/memo?memoID=50067"
+
+[[sponsors]]
+district = "194"
+member_id = "khan"
+palegis_bio_id = "1983"
+palegis_name = "Tarik Khan"
+party = "D"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+district = "187"
+member_id = "cuevas"
+palegis_bio_id = "2079"
+palegis_name = "Rachel Cuevas"
+party = "D"
+role = "prime"
+seq = 1
+
+[[sponsors]]
+district = "33"
+member_id = "cuevas"
+palegis_bio_id = "2079"
+palegis_name = "Mandy Steele"
+party = "D"
+role = "prime"
+seq = 2
+
+[[sponsors]]
+district = "168"
+member_id = "steele"
+palegis_bio_id = "1945"
+palegis_name = "Lisa Borowski"
+party = "D"
+role = "prime"
+seq = 3
+
+[[sponsors]]
+district = "54"
+member_id = "borowski"
+palegis_bio_id = "1977"
+palegis_name = "Greg Scott"
+party = "D"
+role = "prime"
+seq = 4
+
+[[sponsors]]
+district = "182"
+member_id = "scott"
+palegis_bio_id = "1950"
+palegis_name = "Ben Waxman"
+party = "D"
+role = "prime"
+seq = 5

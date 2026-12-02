@@ -1,0 +1,46 @@
+chamber = "house"
+circulated_date = "2026-12-02"
+circulated_to = "All House Members"
+circulated_utc = "2026-12-02T20:48:00Z"
+memo_id = "50122"
+prime_sponsor = "rivera"
+session_year = "2027"
+text = """
+Electricity costs for households and small businesses are increasingly driven by peak demand during a limited number of high-use hours each year. During these periods, utilities must rely on their most expensive power resources, driving up rates for all customers. Battery storage systems are increasingly recognized as a cost-effective tool to balance energy supply and demand, improve grid flexibility, and reduce costs.
+
+To address this challenge, we will soon introduce legislation requiring electric utilities to establish targets and procure grid-stabilizing battery storage through their resource planning processes. This policy is designed to reduce peak demand, lower system costs, and maintain electric reliability.
+
+Nearby states such as Maryland, New Jersey, and New York have already begun integrating battery storage into their energy portfolios. Pennsylvania cannot afford to fall behind, particularly as rising electricity demand from cloud computing, artificial intelligence, and other emerging industries places additional strain on the grid.
+
+Battery storage captures electricity when demand and prices are low and discharges it during peak periods, reducing reliance on costly peaker plants. Storage can respond instantly to grid conditions, improve reliability during extreme weather, and defer expensive transmission and distribution upgrades. By lowering overall system costs, battery storage can help stabilize electricity prices and deliver meaningful savings for households and small businesses.
+
+Please join us in co-sponsoring this legislation to help make electricity more affordable and reliable for Pennsylvanians."""
+title = "Reducing utility bills by utilizing grid-scale battery storage"
+url = "https://www.palegis.us/house/co-sponsorship/memo?memoID=50122"
+
+[[sponsors]]
+district = "96"
+member_id = "rivera"
+palegis_bio_id = "2030"
+palegis_name = "Nikki Rivera"
+party = "D"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+district = "184"
+member_id = "fiedler"
+palegis_bio_id = "1861"
+palegis_name = "Elizabeth Fiedler"
+party = "D"
+role = "prime"
+seq = 1
+
+[[sponsors]]
+district = "150"
+member_id = "fiedler"
+palegis_bio_id = "1861"
+palegis_name = "Joe Webster"
+party = "D"
+role = "prime"
+seq = 2

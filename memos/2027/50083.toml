@@ -1,0 +1,44 @@
+chamber = "house"
+circulated_date = "2026-12-02"
+circulated_to = "All House Members"
+circulated_utc = "2026-12-02T19:10:00Z"
+memo_id = "50083"
+prime_sponsor = "prokopiak"
+session_year = "2027"
+text = """
+Across the nation, a growing number of individuals have become rent burdened in recent years, meaning that they spend over 30% of their monthly income on rent. In our state, this is true of over 41.9% of renters. Living in a rent burdened household can have significant negative consequences, including a higher risk of eviction, less money to be spent on key resources like health care, and negative developmental effects on children raised in such homes.
+
+Pennsylvania’s lack of rent stabilization laws does nothing to ease these burdens faced by our constituents. That is why we plan to introduce legislation that would institute limits to how much rent can be raised by landlords in Pennsylvania to prevent these increases from significantly outpacing inflation and tenants’ salary raises. As elected officials, it is our responsibility to ensure our constituents can afford to provide a home for themselves and their loved ones.
+
+States like California and Oregon have already enacted statewide rent stabilization laws, enacting similar laws in this Commonwealth will help to make our state a more affordable place to live.
+
+I hope you will join us in supporting this important legislation to provide much-needed protections for the residents of our state."""
+title = "Stabilizing Rent Prices in Pennsylvania (Former HB914)"
+url = "https://www.palegis.us/house/co-sponsorship/memo?memoID=50083"
+
+[[sponsors]]
+district = "140"
+member_id = "prokopiak"
+palegis_bio_id = "2017"
+palegis_name = "Jim Prokopiak"
+party = "D"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+district = "152"
+member_id = "guenst"
+palegis_bio_id = "1913"
+palegis_name = "Nancy Guenst"
+party = "D"
+role = "prime"
+seq = 1
+
+[[sponsors]]
+district = "22"
+member_id = "guenst"
+palegis_bio_id = "1913"
+palegis_name = "Ce-Ce Gerlach"
+party = "D"
+role = "prime"
+seq = 2

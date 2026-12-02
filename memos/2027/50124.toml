@@ -1,0 +1,38 @@
+chamber = "house"
+circulated_date = "2026-12-02"
+circulated_to = "All House Members"
+circulated_utc = "2026-12-02T20:50:00Z"
+last_updated_utc = "2026-12-02T20:51:00Z"
+memo_id = "50124"
+prime_sponsor = "olsommer"
+session_year = "2027"
+text = """
+I plan to introduce legislation that modernizes the minimum level of property damage insurance coverage Pennsylvania drivers are required to purchase from $5,000 to $25,000.
+
+Pennsylvania’s current minimum limit was established over 50 years ago. It is the lowest in the nation and not sufficient to cover damage in a typical auto accident. Even damage in minor accidents tend to exceed $5,000. According to PennDOT’s
+
+2023 Crash Facts and Statistics
+
+, the average cost of “property damage only” accidents (those with no reported injuries) exceeds $14,000, nearly three times the current statutory minimum.
+
+Please join me in co-sponsoring legislation to ensure Pennsylvania’s auto insurance standards reflect today’s costs and better protect all Pennsylvanians on the road."""
+title = "Increasing Automobile Property Damage Minimums"
+url = "https://www.palegis.us/house/co-sponsorship/memo?memoID=50124"
+
+[[sponsors]]
+district = "139"
+member_id = "olsommer"
+palegis_bio_id = "2018"
+palegis_name = "Jeff Olsommer"
+party = "R"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+district = "189"
+member_id = "probst"
+palegis_bio_id = "1982"
+palegis_name = "Tarah Probst"
+party = "D"
+role = "prime"
+seq = 1

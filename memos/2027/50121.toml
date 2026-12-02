@@ -1,0 +1,84 @@
+chamber = "house"
+circulated_date = "2026-12-02"
+circulated_to = "All House Members"
+circulated_utc = "2026-12-02T20:47:00Z"
+last_updated_utc = "2026-12-02T20:48:00Z"
+memo_id = "50121"
+prime_sponsor = "khan"
+session_year = "2027"
+text = """
+Colorectal cancer is rising at an alarming rate among younger Americans, increasing by approximately 3% annually among adults ages 20 to 49. It is now the leading cause of cancer death among Americans under 50.
+
+We recently passed legislation expanding colorectal cancer screening coverage beginning at age 45. But as rates continue to rise among younger adults, we need to catch this cancer even earlier.
+
+We will introduce legislation requiring health insurers to cover:
+
+Annual fecal immunochemical testing (FIT) beginning at age 40, without copays or deductibles.
+
+Follow-up colonoscopies after positive screening tests, without out-of-pocket costs.
+
+Postage costs for mailed colorectal cancer screening programs, which help increase screening rates.
+
+Medically necessary diagnostic testing for patients with signs or symptoms of colorectal cancer, including rectal bleeding and iron deficiency anemia, regardless of age.
+
+Costing as little as $20–$30, FIT is a simple, noninvasive, at-home test that can help detect colorectal cancer early. Japan already offers annual colorectal cancer screening beginning at age 40.
+
+No Pennsylvanian should have to delay potentially life-saving testing because of their age or ability to pay.
+
+Please join us in co-sponsoring this legislation to catch cancer earlier and save lives."""
+title = "Early Detection Saves Lives Act: Colorectal Cancer Screening at 40"
+url = "https://www.palegis.us/house/co-sponsorship/memo?memoID=50121"
+
+[[sponsors]]
+district = "194"
+member_id = "khan"
+palegis_bio_id = "1983"
+palegis_name = "Tarik Khan"
+party = "D"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+district = "186"
+member_id = "harris_jordan"
+palegis_bio_id = "1633"
+palegis_name = "Jordan Harris"
+party = "D"
+role = "prime"
+seq = 1
+
+[[sponsors]]
+district = "173"
+member_id = "harris_jordan"
+palegis_bio_id = "1633"
+palegis_name = "Pat Gallagher"
+party = "D"
+role = "prime"
+seq = 2
+
+[[sponsors]]
+district = "172"
+member_id = "gallagher"
+palegis_bio_id = "1978"
+palegis_name = "Sean Dougherty"
+party = "D"
+role = "prime"
+seq = 3
+
+[[sponsors]]
+district = "41"
+member_id = "dougherty"
+palegis_bio_id = "2035"
+palegis_name = "Brad Chambers"
+party = "D"
+role = "prime"
+seq = 4
+
+[[sponsors]]
+district = "187"
+member_id = "chambers"
+palegis_bio_id = "2084"
+palegis_name = "Rachel Cuevas"
+party = "D"
+role = "prime"
+seq = 5

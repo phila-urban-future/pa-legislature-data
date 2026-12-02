@@ -1,0 +1,36 @@
+chamber = "house"
+circulated_date = "2026-12-02"
+circulated_to = "All House Members"
+circulated_utc = "2026-12-02T18:27:00Z"
+last_updated_utc = "2026-12-02T18:28:00Z"
+memo_id = "50068"
+prime_sponsor = "khan"
+session_year = "2027"
+text = """
+Imagine you are selecting your family's coverage for next year's health plan. You do your research and find a plan that will cover the medication, or a medical device (like a blood sugar monitor) used by you or your loved one. You sign up with the insurance company, and you can get the needed medications while you are covered under the insurance plan. One day, unfortunately, you get a letter from the insurance company saying that the needed medication or device will no longer be covered or that you will have to pay a higher share of the medication's cost — even though that was not the deal when you signed your contract. These situations, called "non-medical switching," are not uncommon for families living with conditions like diabetes and other chronic health conditions like heart disease, asthma, and depression. Patients report these non-medical switches lead to complications like unwanted side effects, interactions with other medications they are on, a worsening of their health symptoms, inability to get treatment for their medical condition, and hospitalization.1
+
+Our bill would amend Pennsylvania's Unfair Insurance Practices Act to prohibit health insurers from changing the coverage or a premium during a policy term. It will also prevent these companies from sneaking language in the fine print, allowing them to pull out the rug for patients' medical coverage during the contract year. This legislation will not apply to a medical or device benefit removed from coverage because it has been deemed unsafe by the FDA or when a prescription drug is no longer being produced.
+
+Please join us in cosponsoring this bill to protect patients.
+
+1. https://admin.allianceforpatientaccess.org/wp-content/uploads/2020/02/AfPA_Qualitative-Impact-of-Non-Medical-Switching_Report_Feb-2019.pdf"""
+title = "Protecting Consumers from Having their Health Insurance Coverage Changed During Their Contract (Former HB2648)"
+url = "https://www.palegis.us/house/co-sponsorship/memo?memoID=50068"
+
+[[sponsors]]
+district = "194"
+member_id = "khan"
+palegis_bio_id = "1983"
+palegis_name = "Tarik Khan"
+party = "D"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+district = "138"
+member_id = "flood"
+palegis_bio_id = "1910"
+palegis_name = "Ann Flood"
+party = "R"
+role = "prime"
+seq = 1

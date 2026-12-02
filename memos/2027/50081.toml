@@ -1,0 +1,25 @@
+chamber = "house"
+circulated_date = "2026-12-02"
+circulated_to = "All House Members"
+circulated_utc = "2026-12-02T19:05:00Z"
+last_updated_utc = "2026-12-02T19:07:00Z"
+memo_id = "50081"
+prime_sponsor = "borowicz"
+session_year = "2027"
+text = """
+According to the Tax Foundation, the average state and local tax burden in Pennsylvania is 10.6 percent with each person paying an average of $6,723 in taxes each year. I feel that this number is way too high, and it keeps potential newcomers from relocating to our state. Therefore, I am planning on introducing legislation that would eliminate the state Personal Income Tax and allow hard-working Pennsylvanians to keep a larger portion of their paychecks each year.
+
+Please join me in co-sponsoring this important legislation.
+
+Previous co-sponsors: Hamm, Kutz, Bernstine, Zimmerman, Rowe, Banta and Krupa"""
+title = "Elimination of the Personal Income Tax (Former HB 1742)"
+url = "https://www.palegis.us/house/co-sponsorship/memo?memoID=50081"
+
+[[sponsors]]
+district = "76"
+member_id = "borowicz"
+palegis_bio_id = "1838"
+palegis_name = "Stephanie Borowicz"
+party = "R"
+role = "prime"
+seq = 0

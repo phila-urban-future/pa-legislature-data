@@ -1,0 +1,35 @@
+chamber = "house"
+circulated_date = "2026-12-02"
+circulated_to = "All House Members"
+circulated_utc = "2026-12-02T20:09:00Z"
+memo_id = "50106"
+prime_sponsor = "webster"
+session_year = "2027"
+text = """
+The Pennsylvania Department of Transportation (PennDOT) reports having used an average of over 776,000 tons of salt on its roadways over each of the last five years. This staggering number does not include the amount that municipal governments, businesses, and individuals used. It takes only one teaspoon of salt to permanently contaminate five gallons of water, and salt is permanently changing the chemistry of our freshwater streams. Even salt concentrations generally recognized as safe can negatively affect our freshwater ecosystems, and high concentrations are toxic to fish and other wildlife that absorb or drink it.
+
+For these reasons and more, we will be introducing legislation that directs PennDOT and the Department of Environmental Protection to collaborate and develop best management practices for the use and reduction of salt to treat roadways in Pennsylvania.
+
+Salt corrodes and destroys our infrastructure and vehicles, costing about $5 billion worth of damage in the U.S. each year. Some cities have implemented alternative practices, such as applying anti-icing brine solutions made with biodegradable substances to reduce the amount of salt needed. For example, PennDOT used 15 million gallons of salt brine in the winter of 2025-2026. Others have opted to mix their rock salt with sand or chips that can help create more traction on roads and be reused in future winters.
+
+Other road applications or plowing practices can keep our roads safe for winter driving without putting the environment and wildlife at such a risk. Please join us in cosponsoring this legislation to move toward more sustainable road salt management practices in Pennsylvania."""
+title = "Road Salt Management"
+url = "https://www.palegis.us/house/co-sponsorship/memo?memoID=50106"
+
+[[sponsors]]
+district = "150"
+member_id = "webster"
+palegis_bio_id = "1848"
+palegis_name = "Joe Webster"
+party = "D"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+district = "153"
+member_id = "sanchez"
+palegis_bio_id = "1849"
+palegis_name = "Benjamin Sanchez"
+party = "D"
+role = "prime"
+seq = 1

@@ -1,0 +1,55 @@
+chamber = "house"
+circulated_date = "2026-12-02"
+circulated_to = "All House Members"
+circulated_utc = "2026-12-02T21:05:00Z"
+memo_id = "50131"
+prime_sponsor = "khan"
+session_year = "2027"
+text = """
+Never before has it been so easy for someone to gamble away their paycheck and then go into debt trying to win it back.
+
+With online casinos and sportsbooks accessible around the clock, Pennsylvanians can rack up thousands of dollars in gambling-related debt without ever leaving their homes.
+
+We will be introducing bipartisan legislation to prohibit the use of credit cards to fund online gambling accounts in Pennsylvania.
+
+Working families are already struggling with the rising cost of groceries, housing and everyday necessities. Gambling companies should not be able to profit off people borrowing money they cannot afford to lose.
+
+Please join us in co-sponsoring this commonsense legislation to protect the financial security of Pennsylvania families."""
+title = "Keeping Gambling Companies from Driving Pennsylvanians Deeper into Debt"
+url = "https://www.palegis.us/house/co-sponsorship/memo?memoID=50131"
+
+[[sponsors]]
+district = "194"
+member_id = "khan"
+palegis_bio_id = "1983"
+palegis_name = "Tarik Khan"
+party = "D"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+district = "83"
+member_id = "flick"
+palegis_bio_id = "1954"
+palegis_name = "Jamie Flick"
+party = "R"
+role = "prime"
+seq = 1
+
+[[sponsors]]
+district = "32"
+member_id = "flick"
+palegis_bio_id = "1954"
+palegis_name = "Joe McAndrew"
+party = "D"
+role = "prime"
+seq = 2
+
+[[sponsors]]
+district = "182"
+member_id = "mcandrew"
+palegis_bio_id = "2011"
+palegis_name = "Ben Waxman"
+party = "D"
+role = "prime"
+seq = 3

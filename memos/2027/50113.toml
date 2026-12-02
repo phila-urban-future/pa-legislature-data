@@ -1,0 +1,65 @@
+chamber = "house"
+circulated_date = "2026-12-02"
+circulated_to = "All House Members"
+circulated_utc = "2026-12-02T20:28:00Z"
+last_updated_utc = "2026-12-02T20:33:00Z"
+memo_id = "50113"
+prime_sponsor = "khan"
+session_year = "2027"
+text = """
+Our parents and grandparents worked hard their entire lives to build their savings. The last thing they should have to worry about is someone they trust taking advantage of them and stealing their hard-earned money.
+
+Unfortunately, that’s exactly what happens to too many older Pennsylvanians on fixed-incomes. And too often, the people taking advantage of them are the very people they depend on, including family members, caregivers, and people they do business with.
+
+We plan to introduce legislation to strengthen Pennsylvania’s laws protecting older adults and people who depend on others for care.
+
+Our bill would close loopholes that allow people to misuse joint bank accounts, take advantage of someone who cannot knowingly consent, or disguise financial exploitation as a gift. It would also strengthen protections against identity theft and hold dishonest contractors and business associates accountable.
+
+Please join us in protecting older Pennsylvanians and the savings they’ve worked a lifetime to earn."""
+title = "Protecting Older Pennsylvanians from Financial Exploitation"
+url = "https://www.palegis.us/house/co-sponsorship/memo?memoID=50113"
+
+[[sponsors]]
+district = "194"
+member_id = "khan"
+palegis_bio_id = "1983"
+palegis_name = "Tarik Khan"
+party = "D"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+district = "187"
+member_id = "cuevas"
+palegis_bio_id = "2079"
+palegis_name = "Rachel Cuevas"
+party = "D"
+role = "prime"
+seq = 1
+
+[[sponsors]]
+district = "200"
+member_id = "cuevas"
+palegis_bio_id = "2079"
+palegis_name = "Christopher Johnson"
+party = "D"
+role = "prime"
+seq = 2
+
+[[sponsors]]
+district = "148"
+member_id = "johnson"
+palegis_bio_id = "2088"
+palegis_name = "Megan Griffin-Shelley"
+party = "D"
+role = "prime"
+seq = 3
+
+[[sponsors]]
+district = "30"
+member_id = "griffin_shelley"
+palegis_bio_id = "2072"
+palegis_name = "Arvind Venkat"
+party = "D"
+role = "prime"
+seq = 4

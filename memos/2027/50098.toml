@@ -1,0 +1,28 @@
+chamber = "senate"
+circulated_date = "2026-12-02"
+circulated_to = "All Senate Members"
+circulated_utc = "2026-12-02T20:00:00Z"
+memo_id = "50098"
+prime_sponsor = "picozzi"
+session_year = "2027"
+text = """
+In the near future, I plan to introduce legislation aimed at making multi-story residential buildings more accessible for residents.
+
+Too often, residential buildings that are multi-story offer either no elevators, or only one elevator to residents. In these cases, when the single elevator breaks down, or when there isn’t one offered at all, the accessibility of the building becomes incredibly difficult for many residents, particularly seniors or those with disabilities.
+
+While we are already facing a housing shortage, barriers like accessibility make it exceedingly difficult for individuals to find suitable housing.
+
+For those reasons, I plan to introduce legislation requiring all new multi-story residential buildings over 3 stories to install two elevators to allow for full accessibility and expansion of housing options.
+
+Please join me in co-sponsoring this critical legislation."""
+title = "Expansion of Elevator Access in Multi-Story Residential Buildings"
+url = "https://www.palegis.us/senate/co-sponsorship/memo?memoID=50098"
+
+[[sponsors]]
+district = "5"
+member_id = "picozzi"
+palegis_bio_id = "2036"
+palegis_name = "Joe Picozzi"
+party = "R"
+role = "prime"
+seq = 0

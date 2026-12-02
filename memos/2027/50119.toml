@@ -1,0 +1,69 @@
+chamber = "house"
+circulated_date = "2026-12-02"
+circulated_to = "All House Members"
+circulated_utc = "2026-12-02T20:42:00Z"
+memo_id = "50119"
+prime_sponsor = "mentzer"
+session_year = "2027"
+text = """
+We will soon introduce legislation to ensure that the annual cost of living increase extended to public officials in Pennsylvania is not greater than the annual increase extended to Social Security retirees each year.
+
+Our constituents, particularly our senior citizens, continue to struggle with increased expenses and inflation, it is only appropriate that Pennsylvania’s public officials, including ourselves, use a calculation ensuring that our annual increase not exceed that provided by Social Security.
+
+Please join me in cosponsoring this legislation."""
+title = "COLA Formula Change (Former HB2687)"
+url = "https://www.palegis.us/house/co-sponsorship/memo?memoID=50119"
+
+[[sponsors]]
+district = "97"
+member_id = "mentzer"
+palegis_bio_id = "1642"
+palegis_name = "Steven Mentzer"
+party = "R"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+district = "43"
+member_id = "greiner"
+palegis_bio_id = "1632"
+palegis_name = "Keith Greiner"
+party = "R"
+role = "prime"
+seq = 1
+
+[[sponsors]]
+district = "37"
+member_id = "greiner"
+palegis_bio_id = "1632"
+palegis_name = "Mindy Fee"
+party = "R"
+role = "prime"
+seq = 2
+
+[[sponsors]]
+district = "99"
+member_id = "fee"
+palegis_bio_id = "1625"
+palegis_name = "David Zimmerman"
+party = "R"
+role = "prime"
+seq = 3
+
+[[sponsors]]
+district = "100"
+member_id = "zimmerman"
+palegis_bio_id = "1711"
+palegis_name = "Dave Nissley"
+party = "R"
+role = "prime"
+seq = 4
+
+[[sponsors]]
+district = "98"
+member_id = "nissley"
+palegis_bio_id = "2070"
+palegis_name = "Nicky Woods"
+party = "R"
+role = "prime"
+seq = 5

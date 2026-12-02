@@ -1,0 +1,56 @@
+chamber = "house"
+circulated_date = "2026-12-02"
+circulated_to = "All House Members"
+circulated_utc = "2026-12-02T18:01:00Z"
+last_updated_utc = "2026-12-02T18:02:00Z"
+memo_id = "50054"
+prime_sponsor = "solomon"
+session_year = "2027"
+text = """
+The public interest can only be advanced if the people trust those who make up their government. Unfortunately, just 18% of Americans trust the federal government to do what is right all or most of the time—and we believe that, as their elected representatives, we must act to restore that confidence. That is why we are proposing a reasonable restriction on gifts to public employees and those who hold or seek public office.
+
+Subject to certain exceptions, our proposal will prohibit public officials, public employees, and nominees or candidates for public office from:
+
+Accepting a gift of cash in any amount;
+
+Accepting noncash gifts with an aggregate fair market value or aggregate actual cost of more than $50 from any one person in a calendar year.
+
+As advocates for the public good, we have a duty to serve those we represent and hold ourselves to a higher standard. Please join us in co-sponsoring this important initiative to strengthen accountability in government."""
+title = "Restoring Public Trust by Banning Gifts to Governmental Figures"
+url = "https://www.palegis.us/house/co-sponsorship/memo?memoID=50054"
+
+[[sponsors]]
+district = "202"
+member_id = "solomon"
+palegis_bio_id = "1761"
+palegis_name = "Jared Solomon"
+party = "D"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+district = "71"
+member_id = "rigby"
+palegis_bio_id = "1836"
+palegis_name = "Jim Rigby"
+party = "R"
+role = "prime"
+seq = 1
+
+[[sponsors]]
+district = "150"
+member_id = "rigby"
+palegis_bio_id = "1836"
+palegis_name = "Joe Webster"
+party = "D"
+role = "prime"
+seq = 2
+
+[[sponsors]]
+district = "92"
+member_id = "webster"
+palegis_bio_id = "1848"
+palegis_name = "Marc Anderson"
+party = "R"
+role = "prime"
+seq = 3

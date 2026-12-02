@@ -1,0 +1,24 @@
+chamber = "house"
+circulated_date = "2026-12-02"
+circulated_to = "All House Members"
+circulated_utc = "2026-12-02T16:35:00Z"
+memo_id = "50020"
+prime_sponsor = "greiner"
+session_year = "2027"
+text = """
+In the near future, I plan to re-introduce legislation which allows for the optional abolishment of the office of elected auditor in Second Class Townships. First Class Townships and Boroughs already have this option.
+
+Currently, the vast majority of Second Class Townships contract with a certified public accountant to perform their annual audit, and the elected auditors are not involved in performing the audit. My legislation will also establish a procedure for the board of supervisors to set salaries of roadmasters and other positions that may be held by a supervisor for six years to avoid a supervisor setting their own salaries.
+
+Please join me in co-sponsoring this important piece of legislation."""
+title = "Optional Abolishment of the Office of Elected Auditor in Second Class Townships"
+url = "https://www.palegis.us/house/co-sponsorship/memo?memoID=50020"
+
+[[sponsors]]
+district = "43"
+member_id = "greiner"
+palegis_bio_id = "1632"
+palegis_name = "Keith Greiner"
+party = "R"
+role = "prime"
+seq = 0

@@ -1,0 +1,44 @@
+chamber = "house"
+circulated_date = "2026-12-02"
+circulated_to = "All House Members"
+circulated_utc = "2026-12-02T19:28:00Z"
+memo_id = "50089"
+prime_sponsor = "takac"
+session_year = "2027"
+text = """
+Pennsylvania is home to over 200 privately-owned campgrounds, an affordable choice for family vacations. These campgrounds allow families to enjoy the beautiful natural resources that our great state has to offer and benefit local businesses.
+
+Unfortunately, ambiguity in existing state law is forcing campgrounds to face local amusement and admissions taxes that various other entities, such as bowling alleys and gyms, are exempt from. Ultimately, this is leading to increased costs for both campgrounds and those who frequent them, and it is decreasing campground usage.
+
+For this reason, I am introducing legislation to explicitly exempt privately-owned campgrounds from local amusement and admission taxes. Many campgrounds do not use the local services that these taxes fund, and the increased burden is making camping a more costly endeavor. An exemption will be included for temporary, special event campgrounds operating for less than 15 calendar days per year.
+
+Please join me in co-sponsoring this legislation to preserve the affordability of our campgrounds."""
+title = "Keeping Privately-Owned Campgrounds Affordable"
+url = "https://www.palegis.us/house/co-sponsorship/memo?memoID=50089"
+
+[[sponsors]]
+district = "82"
+member_id = "takac"
+palegis_bio_id = "1953"
+palegis_name = "Paul Takac"
+party = "D"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+district = "99"
+member_id = "zimmerman"
+palegis_bio_id = "1711"
+palegis_name = "David Zimmerman"
+party = "R"
+role = "prime"
+seq = 1
+
+[[sponsors]]
+district = "29"
+member_id = "zimmerman"
+palegis_bio_id = "1711"
+palegis_name = "Tim Brennan"
+party = "D"
+role = "prime"
+seq = 2

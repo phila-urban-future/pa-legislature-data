@@ -1,0 +1,56 @@
+chamber = "house"
+circulated_date = "2026-12-02"
+circulated_to = "All House Members"
+circulated_utc = "2026-12-02T20:51:00Z"
+last_updated_utc = "2026-12-02T20:52:00Z"
+memo_id = "50125"
+prime_sponsor = "khan"
+session_year = "2027"
+text = """
+When someone struggling with a gambling addiction takes the courageous step of asking for help, the last thing they need is a gambling company trying to lure them back in.
+
+Pennsylvania’s voluntary self-exclusion program helps individuals step away from gambling and regain control of their lives. Gambling companies should respect that decision, not undermine it with advertisements, free bets and special promotions.
+
+We will be introducing bipartisan legislation to prohibit gambling operators from sending advertisements, promotions, bonuses or other marketing materials to individuals enrolled in Pennsylvania’s self-exclusion program.
+
+When someone is trying to overcome an addiction, corporate profits should never come before their recovery.
+
+Please join us in co-sponsoring this commonsense legislation to protect Pennsylvanians and their families."""
+title = "Protecting Pennsylvanians Who Are Trying To Quit Gambling"
+url = "https://www.palegis.us/house/co-sponsorship/memo?memoID=50125"
+
+[[sponsors]]
+district = "194"
+member_id = "khan"
+palegis_bio_id = "1983"
+palegis_name = "Tarik Khan"
+party = "D"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+district = "83"
+member_id = "flick"
+palegis_bio_id = "1954"
+palegis_name = "Jamie Flick"
+party = "R"
+role = "prime"
+seq = 1
+
+[[sponsors]]
+district = "32"
+member_id = "flick"
+palegis_bio_id = "1954"
+palegis_name = "Joe McAndrew"
+party = "D"
+role = "prime"
+seq = 2
+
+[[sponsors]]
+district = "182"
+member_id = "mcandrew"
+palegis_bio_id = "2011"
+palegis_name = "Ben Waxman"
+party = "D"
+role = "prime"
+seq = 3

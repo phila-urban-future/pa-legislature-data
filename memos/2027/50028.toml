@@ -1,0 +1,27 @@
+chamber = "house"
+circulated_date = "2026-12-02"
+circulated_to = "All House Members"
+circulated_utc = "2026-12-02T16:59:00Z"
+last_updated_utc = "2026-12-02T17:00:00Z"
+memo_id = "50028"
+prime_sponsor = "greiner"
+session_year = "2027"
+text = """
+In the near future, I plan to re-introduce legislation that I have been working on for several sessions that will change the date of Pennsylvania’s presidential primary from the fourth Tuesday of April to the third Tuesday of March.
+
+The lateness of Pennsylvania’s presidential primary diminishes its significance for voters of both the Democratic and Republican parties. Pennsylvania’s presidential primary should have a significant impact on the process of selecting presidential candidates, to reflect our standing as “The Keystone State.”
+
+Achieving this goal is accomplished simply by changing the date of Pennsylvania’s presidential primary.
+
+I hope you will join me in supporting this important legislation."""
+title = "Legislation for an Earlier Presidential Primary Date in Pennsylvania"
+url = "https://www.palegis.us/house/co-sponsorship/memo?memoID=50028"
+
+[[sponsors]]
+district = "43"
+member_id = "greiner"
+palegis_bio_id = "1632"
+palegis_name = "Keith Greiner"
+party = "R"
+role = "prime"
+seq = 0

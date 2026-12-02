@@ -1,0 +1,35 @@
+chamber = "house"
+circulated_date = "2026-12-02"
+circulated_to = "All House Members"
+circulated_utc = "2026-12-02T20:35:00Z"
+memo_id = "50115"
+prime_sponsor = "parker"
+session_year = "2027"
+text = """
+Grandparents and other relatives play a vital role in the upbringing of children across Pennsylvania. As of 2021, an estimated 259,000 children in Pennsylvania live in a household where grandparents or other relatives are the main caretakers. However, current law requires any individual who applies for the Temporary Assistance for Needy Families (TANF) program—whether they are a parent or nonparent—to pursue support against the non-custodial parent. This creates an unnecessary barrier for nonparent relatives to care for their family members’ children.
+
+To ensure that all types of families can access the support resources they need to thrive, we plan to introduce legislation that would create an exception to the requirement to seek support payments for nonparents of relative children. When necessary, nonparent applicants would be able to choose whether to seek support payments in certain cases, such as if the parent is in recovery from substance use disorder, or the parent’s whereabouts are unknown to the relative.
+
+TANF is a lifeline for families to afford necessary living expenses, supporting families amidst rising housing, food, child care, and health care costs. Yet, TANF benefits fail to reach many families experiencing poverty. It is important to ensure that this program is accessible to families who need it by removing unnecessary hurdles in extenuating circumstances.
+
+Please join us in co-sponsoring this legislation that streamlines requirements to ensure that children and their families can get the support they need."""
+title = "TANF Eligibility for Nonparent Families (Former HB 2695)"
+url = "https://www.palegis.us/house/co-sponsorship/memo?memoID=50115"
+
+[[sponsors]]
+district = "198"
+member_id = "parker"
+palegis_bio_id = "1920"
+palegis_name = "Darisha K. Parker"
+party = "D"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+district = "202"
+member_id = "solomon"
+palegis_bio_id = "1761"
+palegis_name = "Jared Solomon"
+party = "D"
+role = "prime"
+seq = 1
