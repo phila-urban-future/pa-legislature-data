@@ -1,0 +1,72 @@
+# Keep the current session's co-sponsorship memos fresh.
+#
+# Hourly on weekdays, during the hours memos circulate: fetch each chamber's memo
+# search from palegis, fetch only new memos and that day's refreshes, load them,
+# and push to main only when something changed. The memo pages are cached between
+# runs with actions/cache, so a run is a few requests, not hundreds.
+#
+# This is the only scheduler for memos. Don't run a hand refresh beside it
+# (docs/FULL_SESSION_LOAD_PLAN.md).
+#
+# On a pull request that touches the harvester, it fetches three pages and parses,
+# without loading or pushing: a check that palegis answers GitHub's runners.
+name: memos
+
+on:
+  schedule:
+    - cron: "17 12-23 * * 1-5"   # :17 past each hour, 7am to 6pm Eastern (EST), Monday to Friday
+  workflow_dispatch:
+  pull_request:
+    paths:
+      - harvester/memos.py
+      - .github/workflows/memos.yml
+
+permissions:
+  contents: write
+
+concurrency:
+  group: memos
+  cancel-in-progress: false
+
+env:
+  SESSION: "2027"
+
+jobs:
+  memos:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Restore the memo page cache
+        uses: actions/cache@v4
+        with:
+          path: build/cache/memos
+          key: memos-${{ env.SESSION }}-${{ github.run_id }}
+          restore-keys: memos-${{ env.SESSION }}-
+
+      - name: Harvest
+        run: |
+          limit=""
+          if [ "${{ github.event_name }}" = "pull_request" ]; then limit="--limit 3"; fi
+          python harvester/memos.py fetch --session "$SESSION" --min-age-minutes 1440 $limit
+          python harvester/memos.py parse --session "$SESSION"
+
+      - name: Load and push
+        if: github.event_name != 'pull_request'
+        run: |
+          pip install --quiet gitsheets==0.8.0
+          git config user.name "cpuf-data-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          before=$(git rev-parse HEAD)
+          python scripts/load.py build/ndjson --partitions "$SESSION" \
+            --message "palegis memos $(date -u +%Y-%m-%dT%H:%MZ)"
+          if [ "$(git rev-parse HEAD)" != "$before" ]; then
+            git push origin HEAD:main
+          else
+            echo "no memo changes"
+          fi
