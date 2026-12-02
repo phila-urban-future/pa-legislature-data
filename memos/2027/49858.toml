@@ -4,6 +4,7 @@ circulated_to = "All House Members"
 circulated_utc = "2026-12-01T18:55:00Z"
 last_updated_utc = "2026-12-01T18:58:00Z"
 memo_id = "49858"
+prime_sponsor = "bloam"
 session_year = "2027"
 text = """
 Shared Appreciation Agreements, also sometimes called Home Equity Sharing Agreements, allow homeowners to receive a lump sum of money by selling a percentage of their home equity.
@@ -18,6 +19,7 @@ url = "https://www.palegis.us/house/co-sponsorship/memo?memoID=49858"
 
 [[sponsors]]
 district = "45"
+member_id = "bloam"
 palegis_bio_id = "2081"
 palegis_name = "Brittany Bloam"
 party = "D"

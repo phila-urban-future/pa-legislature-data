@@ -4,6 +4,7 @@ circulated_to = "All House Members"
 circulated_utc = "2026-12-01T13:32:00Z"
 last_updated_utc = "2026-12-01T13:34:00Z"
 memo_id = "49475"
+prime_sponsor = "haas"
 session_year = "2027"
 text = """
 Pennsylvania is a national energy leader. As the nation’s second-largest natural gas producer, our Commonwealth has the workforce, expertise, and regulatory experience to lead the next generation of clean energy innovation.
@@ -30,6 +31,7 @@ url = "https://www.palegis.us/house/co-sponsorship/memo?memoID=49475"
 
 [[sponsors]]
 district = "44"
+member_id = "haas"
 palegis_bio_id = "2089"
 palegis_name = "Hadley Haas"
 party = "D"
