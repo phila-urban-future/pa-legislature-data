@@ -169,3 +169,22 @@ export function districtPath(t: Term): string | null {
   const map = t.map ?? mapForSession(t.session_year);
   return getStore().districts.has(`${map}/${t.chamber}-${t.district}`) ? `/districts/${map}/${t.chamber}-${t.district}/` : null;
 }
+
+/** The newest session any member holds a seat in: 2027 once the new session is seated,
+ *  even before it has bills. Seat holders and the nesting use it. */
+export function seatSession(): string {
+  let s = "";
+  for (const m of getStore().members.values()) for (const t of m.terms) if (t.session_year > s) s = t.session_year;
+  return s;
+}
+
+let holders: Map<string, { member: Member; term: Term }> | null = null;
+/** Who held a seat in a session: key chamber/district/session. */
+export function holderOf(chamber: Chamber, district: string, session_year: string) {
+  if (!holders) {
+    holders = new Map();
+    for (const m of getStore().members.values())
+      for (const t of m.terms) if (t.district) holders.set(`${t.chamber}/${t.district}/${t.session_year}`, { member: m, term: t });
+  }
+  return holders.get(`${chamber}/${district}/${session_year}`);
+}

@@ -12,9 +12,17 @@ const nav = [
   ["/data/", "Data"],
 ];
 const active = (p: string) => (p === "/" ? path === "/" : path.startsWith(p));
+// Two looks for the board to compare, picked at build time: SITE_THEME=mulberry (default) or newsprint.
+const theme = process.env.SITE_THEME === "newsprint" ? "newsprint" : "mulberry";
+const logo = theme === "newsprint"
+  ? { header: "cpuf-logo-horizontal-black.svg", footer: "cpuf-logo-horizontal-blackline.svg" }
+  : { header: "cpuf-logo-horizontal-white.svg", footer: "cpuf-logo-horizontal-whiteline.svg" };
+const fonts = theme === "newsprint"
+  ? "https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,600&family=Source+Sans+3:wght@400;600;700&display=swap"
+  : "https://fonts.googleapis.com/css2?family=Unbounded:wght@600&display=swap";
 ---
 <!doctype html>
-<html lang="en">
+<html lang="en" data-theme={theme}>
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
@@ -23,13 +31,13 @@ const active = (p: string) => (p === "/" ? path === "/" : path.startsWith(p));
     <link rel="icon" href={`${base}/favicon.svg`} type="image/svg+xml" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Unbounded:wght@600&display=swap" />
+    <link rel="stylesheet" href={fonts} />
   </head>
   <body>
     <header class="site-header">
       <div class="wrap site-header__inner">
         <a class="brand" href={`${base}/`}>
-          <img class="brand__logo" src={`${base}/cpuf-logo-horizontal-white.svg`} alt="Center for Philadelphia's Urban Future" width="134" height="48" />
+          <img class="brand__logo" src={`${base}/${logo.header}`} alt="Center for Philadelphia's Urban Future" width="134" height="48" />
           <span class="brand__title">Pennsylvania General<br />Assembly record</span>
         </a>
         <nav class="site-nav">
@@ -41,7 +49,7 @@ const active = (p: string) => (p === "/" ? path === "/" : path.startsWith(p));
     <footer class="site-footer">
       <div class="wrap site-footer__inner">
         <a class="site-footer__logo" href="https://cpuf.org/">
-          <img src={`${base}/cpuf-logo-horizontal-whiteline.svg`} alt="Center for Philadelphia's Urban Future" width="125" height="45" />
+          <img src={`${base}/${logo.footer}`} alt="Center for Philadelphia's Urban Future" width="125" height="45" />
         </a>
         <p class="site-footer__text">
         A product of the Center for Philadelphia&rsquo;s Urban Future. <a href="https://cpuf.org/">cpuf.org</a><br />
@@ -67,6 +75,19 @@ const active = (p: string) => (p === "/" ? path === "/" : path.startsWith(p));
     font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
     color: var(--ink); background: var(--bg); line-height: 1.5;
   }
+  /* Newsprint: white page, black rules, serif headings, the black-and-white logo. */
+  :root[data-theme="newsprint"] {
+    --ink: #231f20; --muted: #5c5557; --line: #dedad2; --bg: #ffffff; --panel: #f6f5f1; --card: #ffffff;
+    --heading: "Source Serif 4", Georgia, serif;
+    font-family: "Source Sans 3", system-ui, -apple-system, "Segoe UI", sans-serif;
+  }
+  [data-theme="newsprint"] .site-header { background: #fff; color: var(--ink); border-bottom: 2px solid var(--ink); }
+  [data-theme="newsprint"] .brand { color: var(--ink); }
+  [data-theme="newsprint"] .brand__title { border-left-color: var(--line); }
+  [data-theme="newsprint"] .site-nav a { color: var(--ink); }
+  [data-theme="newsprint"] .site-footer { background: #fff; color: var(--muted); border-top: 2px solid var(--ink); }
+  [data-theme="newsprint"] .site-footer a { color: var(--ink); }
+  [data-theme="newsprint"] h1 { font-size: 2rem; }
   * { box-sizing: border-box; }
   body { margin: 0; background: var(--bg); }
   a { color: var(--link); text-decoration: none; }
