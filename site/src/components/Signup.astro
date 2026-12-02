@@ -1,0 +1,55 @@
+---
+// Email signup, posting straight to Buttondown's embed-subscribe endpoint (a plain
+// form, as Buttondown's docs require, so its CAPTCHA and confirmation steps work).
+// Off until BUTTONDOWN_USERNAME is set at build time; SIGNUP_PREVIEW=1 shows it
+// without a working action, for review.
+//
+// Checked issues become Buttondown tags (Buttondown creates a tag the first time it
+// sees one). Every signup also gets the tag "PA legislature site", to tell where it
+// came from. What CPUF sends to which tags is a separate decision.
+import { areas } from "../lib/data";
+interface Props { variant?: "full" | "compact" }
+const { variant = "compact" } = Astro.props;
+const user = process.env.BUTTONDOWN_USERNAME;
+const preview = process.env.SIGNUP_PREVIEW === "1";
+const action = user ? `https://buttondown.com/api/emails/embed-subscribe/${encodeURIComponent(user)}` : "#";
+const issues = areas().areas.filter((a) => !["city_property", "ceremonial", "other"].includes(a.id));
+---
+{(user || preview) && (
+  <section class={`signup signup--${variant}`} aria-labelledby={`signup-${variant}`}>
+    <h2 id={`signup-${variant}`}>Get updates by email</h2>
+    <p class="small">News about the Pennsylvania legislature and this record, from the Center for Philadelphia&rsquo;s Urban Future. You&rsquo;ll get an email to confirm, and every email has an unsubscribe link.</p>
+    <form action={action} method="post" target="popupwindow" class="signup__form"
+      onsubmit={user ? `window.open('https://buttondown.com/${user}', 'popupwindow')` : "return false"}>
+      <div class="signup__row">
+        <label for={`bd-email-${variant}`} class="sr">Email address</label>
+        <input type="email" name="email" id={`bd-email-${variant}`} required autocomplete="email" placeholder="you@example.org" />
+        <button type="submit">Sign up</button>
+      </div>
+      <input type="hidden" name="tag" value="PA legislature site" />
+      <input type="hidden" name="embed" value="1" />
+      {variant === "full" && (
+        <fieldset class="signup__issues">
+          <legend class="small">Issues you care about (optional)</legend>
+          {issues.map((a) => (
+            <label class="small"><input type="checkbox" name="tag" value={a.name} /> {a.name}</label>
+          ))}
+        </fieldset>
+      )}
+    </form>
+    {!user && <p class="small muted">Preview: this form isn&rsquo;t connected to a list yet.</p>}
+    <p class="small muted">Your address goes to <a href="https://buttondown.com/legal/privacy">Buttondown</a>, which sends CPUF&rsquo;s email. CPUF doesn&rsquo;t sell or share it.</p>
+  </section>
+)}
+<style>
+  .signup { border: 1px solid var(--line); border-radius: 10px; padding: 14px 18px; background: var(--card); margin: 28px 0; max-width: 760px; }
+  .signup h2 { margin: 2px 0 6px; font-size: 1.1rem; }
+  .signup p { margin: 0 0 8px; }
+  .signup__row { display: flex; flex-wrap: wrap; gap: 8px; }
+  .signup__row input { flex: 1 1 260px; padding: 9px 12px; font: inherit; border: 1px solid var(--line); border-radius: 6px; background: #fff; }
+  .signup__row button { padding: 9px 18px; font: inherit; font-weight: 600; border-radius: 6px; border: 1px solid var(--accent); background: var(--accent); color: #fff; cursor: pointer; }
+  .signup__issues { border: 0; padding: 0; margin: 12px 0 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 4px 16px; }
+  .signup__issues legend { margin-bottom: 6px; color: var(--muted); }
+  .signup__issues label { display: flex; gap: 8px; align-items: center; }
+  .sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
+</style>
