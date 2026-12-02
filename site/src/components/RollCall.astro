@@ -1,6 +1,6 @@
 ---
-// One roll call: label, tally, map, and the per-member list grouped by vote.
-import { type Bill, type RollCall, cap, countVotes, getStore, rollCallId, rollCallLabel, termFor } from "../lib/data";
+// One roll call: label, tally, map, and every member's vote in a sortable table.
+import { type Bill, type RollCall, VOTE_ORDER, countVotes, countyOf, getStore, rollCallId, rollCallLabel, sortName, termFor } from "../lib/data";
 import { VOTE_COLORS, voteMap } from "../lib/maps";
 import DistrictMap from "./DistrictMap.astro";
 interface Props { bill: Bill; rc: RollCall }
@@ -9,19 +9,17 @@ const base = import.meta.env.BASE_URL.replace(/\/$/, "");
 const { members } = getStore();
 const counts = countVotes(rc);
 const spec = voteMap(bill, rc);
-const groups = (["Ayes", "Nays", "Excused", "Not voting"] as const).map((v) => ({
-  v,
-  rows: Object.entries(rc.votes).filter(([, x]) => x === v).map(([id]) => {
-    const m = members.get(id);
-    const t = termFor(m, bill.session_year, rc.chamber);
-    return { id, name: m?.full_name ?? id, party: t?.party, district: t?.district };
-  }).sort((a, b) => a.name.localeCompare(b.name)),
-})).filter((g) => g.rows.length);
+// Every member's vote, first by vote, then by name; the table re-sorts in the browser.
+const rows = Object.entries(rc.votes).map(([id, vote]) => {
+  const m = members.get(id);
+  const t = termFor(m, bill.session_year, rc.chamber);
+  return { id, vote, name: m?.full_name ?? id, party: t?.party, district: t?.district, county: countyOf(rc.chamber, t?.district, bill.session_year) };
+}).sort((a, b) => VOTE_ORDER[a.vote] - VOTE_ORDER[b.vote] || sortName(a.name).localeCompare(sortName(b.name)));
 // Party split, the first thing a reader asks about a contested vote.
 const split: Record<string, Record<string, number>> = {};
-for (const g of groups) for (const r of g.rows) {
+for (const r of rows) {
   const p = r.party ?? "?";
-  split[p] ??= {}; split[p][g.v] = (split[p][g.v] ?? 0) + 1;
+  split[p] ??= {}; split[p][r.vote] = (split[p][r.vote] ?? 0) + 1;
 }
 ---
 <section class="rc" id={rollCallId(rc)}>
@@ -39,16 +37,28 @@ for (const g of groups) for (const r of g.rows) {
   <DistrictMap spec={spec} height={rc.chamber === "senate" ? 320 : 380}
     legend={[{ color: VOTE_COLORS.Ayes, label: "Aye" }, { color: VOTE_COLORS.Nays, label: "Nay" }, { color: VOTE_COLORS.Excused, label: "Excused / not voting" }, { color: "#ddd3c8", label: rc.kind === "committee" ? "Not on committee" : "No vote recorded" }]} />
   <details>
-    <summary class="small">Every member&rsquo;s vote</summary>
-    <div class="rc__cols">
-      {groups.map((g) => (
-        <div>
-          <h4 style={`color:${VOTE_COLORS[g.v]}`}>{g.v} ({g.rows.length})</h4>
-          <ul class="small">
-            {g.rows.map((r) => <li><a href={`${base}/members/${r.id}/`}>{r.name}</a> <span class={`party-${r.party}`}>{r.party}{r.district ? `-${r.district}` : ""}</span></li>)}
-          </ul>
-        </div>
-      ))}
+    <summary class="small">Every member&rsquo;s vote ({rows.length}): sort by name, party, district, county or vote</summary>
+    <div class="table-scroll">
+      <table class="list sortable small">
+        <thead><tr>
+          <th data-name><button type="button">Member</button></th>
+          <th><button type="button">Party</button></th>
+          <th><button type="button">District</button></th>
+          <th><button type="button">County</button></th>
+          <th aria-sort="ascending"><button type="button">Vote</button></th>
+        </tr></thead>
+        <tbody>
+          {rows.map((r) => (
+            <tr>
+              <td data-v={sortName(r.name)}><a href={`${base}/members/${r.id}/`}>{r.name}</a></td>
+              <td class={`party-${r.party}`}><b>{r.party ?? "—"}</b></td>
+              <td data-v={r.district ?? ""}>{r.district ?? "—"}</td>
+              <td>{r.county ?? ""}</td>
+              <td data-v={VOTE_ORDER[r.vote]}><b style={`color:${VOTE_COLORS[r.vote]}`}>{r.vote}</b></td>
+            </tr>
+          ))}
+        </tbody>
+      </table>
     </div>
   </details>
 </section>
@@ -59,8 +69,6 @@ for (const g of groups) for (const r of g.rows) {
   .rc__tally { font-size: 1.15rem; }
   .rc__motion { margin: 4px 0; }
   .rc__split { margin-right: 10px; }
-  .rc__cols { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 8px 16px; }
-  .rc__cols h4 { margin: 8px 0 4px; font-size: 0.85rem; }
-  .rc__cols ul { list-style: none; padding: 0; margin: 0; columns: 1; }
+  .rc table { margin-top: 8px; max-width: 760px; }
   summary { cursor: pointer; color: var(--link); }
 </style>

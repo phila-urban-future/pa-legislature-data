@@ -224,3 +224,19 @@ export function areas() {
 }
 export const areaOf = (b: Bill) => areas().byBill.get(billKey(b));
 export const areaName = (id?: string) => areas().areas.find((a) => a.id === id)?.name ?? id ?? "";
+
+/** The main county of a seat's district, for sessions on a map in the record. */
+export function countyOf(chamber: Chamber, district: string | undefined, session_year: string): string | undefined {
+  if (!district) return undefined;
+  return getStore().districts.get(`${mapForSession(session_year)}/${chamber}-${district}`)?.top_counties?.[0]?.name;
+}
+export const VOTE_ORDER: Record<string, number> = { Ayes: 0, Nays: 1, Excused: 2, "Not voting": 3 };
+
+/** "Zimmerman, David" for sorting people by last name; suffixes (Jr., III) are skipped. */
+export function sortName(full: string): string {
+  const parts = full.replace(/,/g, "").split(/\s+/).filter(Boolean);
+  const suffix = /^(jr\.?|sr\.?|ii|iii|iv)$/i;
+  let i = parts.length - 1;
+  while (i > 0 && suffix.test(parts[i])) i--;
+  return `${parts[i]}, ${parts.slice(0, i).join(" ")}`.toLowerCase();
+}
