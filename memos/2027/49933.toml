@@ -1,0 +1,42 @@
+chamber = "house"
+circulated_date = "2026-12-01"
+circulated_to = "All House Members"
+circulated_utc = "2026-12-01T21:08:00Z"
+memo_id = "49933"
+prime_sponsor = "kazeem"
+session_year = "2027"
+text = """
+In Pennsylvania, almost two million people rely on the Supplemental Nutrition Assistance Program (SNAP) to purchase groceries. Unfortunately, instances of benefit theft and fraud through a variety of methods are becoming increasingly common, although the federal government previously reimbursed stolen benefits. This is no longer the case, leaving our constituents and their families without money to buy food, even when they have taken precautions and locked their benefit cards.
+
+In light of increased benefit theft, and due to the EBT card interoperability between states, it is imperative that each state across the country implements uniform standards on securing SNAP benefits. For that reason, we plan to introduce a resolution urging Congress to pass, the Enhanced Cybersecurity for SNAP Act, or create and enact other legislation to require the implementation of stronger security measures to protect SNAP benefits. These measures would require that the U.S. Department of Agriculture update regulations at least every five years to ensure that security guidelines and technology are up-to-date and require uniform chip-enabled EBT implementation in all states.
+
+Please consider joining us in this effort to ensure the security of SNAP benefits for our constituents and their families."""
+title = "Secure Consumer Technology for SNAP Benefits"
+url = "https://www.palegis.us/house/co-sponsorship/memo?memoID=49933"
+
+[[sponsors]]
+district = "159"
+member_id = "kazeem"
+palegis_bio_id = "1976"
+palegis_name = "Carol Kazeem"
+party = "D"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+district = "192"
+member_id = "cephas"
+palegis_bio_id = "1759"
+palegis_name = "Morgan Cephas"
+party = "D"
+role = "prime"
+seq = 1
+
+[[sponsors]]
+district = "190"
+member_id = "cephas"
+palegis_bio_id = "1759"
+palegis_name = "G. Roni Green"
+party = "D"
+role = "prime"
+seq = 2

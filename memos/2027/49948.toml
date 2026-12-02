@@ -1,0 +1,36 @@
+chamber = "house"
+circulated_date = "2026-12-01"
+circulated_to = "All House Members"
+circulated_utc = "2026-12-01T21:10:00Z"
+memo_id = "49948"
+prime_sponsor = "shusterman"
+session_year = "2027"
+text = """
+Just this year, in NYC’s Central Park, there have been two tragic horse-drawn carriage incidents. In the first incident, a horse collapsed and soon died[1]. In the second, a spooked horse caused an accident that resulted in the death of an 18-year-old passenger of another carriage[2]. These events have renewed and elevated calls from the public and animal rights advocates to end animal-drawn carriage rides in cities, as the practice forces animals to work in dangerous, stressful, and unnatural conditions. NYC recently enacted an ordinance to phase out animal-drawn carriage rides within the city.
+
+Earlier this year, Philadelphia’s City Council voted to prohibit horse drawn carriage rides[3]. This is a step in the right direction towards protecting animals in our Commonwealth. To address this issue at the state level, I plan to re-introduce legislation that would prohibit the use of animal-drawn carriages in the course of business, or for monetary gain, in cities with a population of 100,000 or more.
+
+I believe we have a responsibility to protect our animal friends and to end this inhumane and dangerous practice. I hope that you will join me in supporting this important legislation.
+
+[1]
+
+Central Park carriage horse died after eating toxic shrub, examination finds - Gothamist
+
+[2]
+
+Teen dies after runaway Central Park carriage horse crashes, NYPD says - Gothamist
+
+[3]
+
+Philly bans horse-drawn carriages, a longtime tourism attraction in Old City | PhillyVoice"""
+title = "Animal Drawn Carriages"
+url = "https://www.palegis.us/house/co-sponsorship/memo?memoID=49948"
+
+[[sponsors]]
+district = "157"
+member_id = "shusterman"
+palegis_bio_id = "1851"
+palegis_name = "Melissa Shusterman"
+party = "D"
+role = "prime"
+seq = 0

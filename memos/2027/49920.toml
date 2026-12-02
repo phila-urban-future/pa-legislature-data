@@ -1,0 +1,63 @@
+chamber = "house"
+circulated_date = "2026-12-01"
+circulated_to = "All House Members"
+circulated_utc = "2026-12-01T20:47:00Z"
+last_updated_utc = "2026-12-01T20:48:00Z"
+memo_id = "49920"
+prime_sponsor = "solomon"
+session_year = "2027"
+text = """
+“Unaffiliated” is now the fastest-growing political designation in our Commonwealth. More than one million Pennsylvanians are registered without a political party affiliation, including many veterans and younger voters. While these independent voters contribute to our tax base and fund our electoral system, they are excluded from voting for candidates in primary elections. This constitutes taxation without representation, and it must change.
+
+Our proposed legislation would establish a semi-open primary system, allowing unaffiliated voters to choose one political party’s primary ballot to vote for candidates for public office. Voters could not participate in multiple parties’ nominating contests, and their selection would not change their party registration or allow them to vote for internal party offices. This system fosters greater civic engagement, encourages new ideas, and strengthens our democracy.
+
+Currently, Pennsylvania is one of only eight states with closed primaries. It is time for Pennsylvania to extend the same opportunity and allow independent voters to express their preferences for primary candidates in local, state, and federal elections. No individual should be treated as a second-class citizen or have their constitutional right to vote undermined by state law.
+
+Please join us in co-sponsoring this important legislation."""
+title = "Giving Independent Voters a Voice in Primary Elections"
+url = "https://www.palegis.us/house/co-sponsorship/memo?memoID=49920"
+
+[[sponsors]]
+district = "202"
+member_id = "solomon"
+palegis_bio_id = "1761"
+palegis_name = "Jared Solomon"
+party = "D"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+district = "28"
+member_id = "shaffer"
+palegis_bio_id = "2023"
+palegis_name = "Jeremy Shaffer"
+party = "R"
+role = "prime"
+seq = 1
+
+[[sponsors]]
+district = "181"
+member_id = "shaffer"
+palegis_bio_id = "2023"
+palegis_name = "Malcolm Kenyatta"
+party = "D"
+role = "prime"
+seq = 2
+
+[[sponsors]]
+district = "83"
+member_id = "kenyatta"
+palegis_bio_id = "1860"
+palegis_name = "Jamie Flick"
+party = "R"
+role = "prime"
+seq = 3
+
+[[sponsors]]
+district = "29"
+member_id = "flick"
+palegis_bio_id = "1954"
+palegis_name = "Tim Brennan"
+party = "D"
+role = "prime"
+seq = 4

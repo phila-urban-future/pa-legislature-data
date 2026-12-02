@@ -1,0 +1,34 @@
+chamber = "house"
+circulated_date = "2026-12-01"
+circulated_to = "All House Members"
+circulated_utc = "2026-12-01T20:13:00Z"
+last_updated_utc = "2026-12-01T20:22:00Z"
+memo_id = "49899"
+prime_sponsor = "mcneill"
+session_year = "2027"
+text = """
+Every Pennsylvania homeowner must deal with general wear and tear as their home ages. An issue that many face is water leaks. When a leak goes unnoticed, it has the potential to cause damage to other parts of the home and property, as well as produce outrageously high water bills. Although resources are available for municipal authorities and public utility companies to detect potential leaks and track or identify high water bills, they are not required to provide these services to residents.
+
+We will be reintroducing former HB 1213, which would amend Title 53 (Municipalities Generally) and Title 66 (Public Utilities) of the Pennsylvania Consolidated Statutes to require municipal authorities and public utility companies to provide notice to utility customers if they determine that a property’s water usage has increased by 200 percent above average for one month. Additionally, this legislation would require the municipal authority or public utility to make reasonable efforts to inform the utility customer of the increase in usage and assist the utility customer in identifying any potential leaks or other wasteful inefficiencies on the property.
+
+By working together, we can help homeowners in Pennsylvania be more informed about potential issues, and prevent the stress of surprise bills."""
+title = "Water Usage Red Flags"
+url = "https://www.palegis.us/house/co-sponsorship/memo?memoID=49899"
+
+[[sponsors]]
+district = "133"
+member_id = "mcneill"
+palegis_bio_id = "1793"
+palegis_name = "Jeanne McNeill"
+party = "D"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+district = "156"
+member_id = "pielli"
+palegis_bio_id = "1975"
+palegis_name = "Chris Pielli"
+party = "D"
+role = "prime"
+seq = 1

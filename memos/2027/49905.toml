@@ -1,0 +1,36 @@
+chamber = "house"
+circulated_date = "2026-12-01"
+circulated_to = "All House Members"
+circulated_utc = "2026-12-01T20:21:00Z"
+last_updated_utc = "2026-12-01T20:22:00Z"
+memo_id = "49905"
+prime_sponsor = "mcneill"
+session_year = "2027"
+text = """
+Many of us know someone who has been treated for cancer. While a cancer diagnosis is terrifying and traumatic, chemotherapy remains one of the most common methods of treatment for cancer. Although chemotherapy provides life-saving treatment, one of the side effects includes hair loss – a loss that is often devastating for cancer patients.
+
+However, scalp cooling systems or cold caps are essential in reducing hair loss as a result of chemotherapy. These devices lower the temperature of the scalp, restricting blood flow. This process reduces the amount of chemo that attacks hair follicle cells. Protecting hair follicle cells from damage associated with chemo can assist in reducing or preventing hair loss for some cancer patients.
+
+We plan to reintroduce former House Bill 2022, which would require each insurance policy that is offered within the Commonwealth and provides coverage for cancer chemotherapy treatment to include coverage for scalp cooling system treatment. This legislation would be pivotal in increasing access to cancer patients who would like to use scalp cooling treatment.
+
+As legislators, we believe it is important to demonstrate compassion and care for those who are struggling with the many difficulties associated with cancer and chemotherapy. Please join us in co-sponsoring this legislation for those who are fighting against cancer."""
+title = "Scalp Cooling Treatment for Cancer Patients"
+url = "https://www.palegis.us/house/co-sponsorship/memo?memoID=49905"
+
+[[sponsors]]
+district = "133"
+member_id = "mcneill"
+palegis_bio_id = "1793"
+palegis_name = "Jeanne McNeill"
+party = "D"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+district = "83"
+member_id = "flick"
+palegis_bio_id = "1954"
+palegis_name = "Jamie Flick"
+party = "R"
+role = "prime"
+seq = 1

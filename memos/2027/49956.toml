@@ -1,0 +1,52 @@
+chamber = "house"
+circulated_date = "2026-12-01"
+circulated_to = "All House Members"
+circulated_utc = "2026-12-01T21:14:00Z"
+last_updated_utc = "2026-12-01T21:15:00Z"
+memo_id = "49956"
+prime_sponsor = "kazeem"
+session_year = "2027"
+text = """
+Access to maternal health care in Pennsylvania is becoming increasingly hard to come by. A 2023 report from the March of Dimes noted that 7.5% of the Commonwealth’s 67 counties met the criteria to be classified as maternity care deserts. With rural hospital closures also becoming more common, at least 21 counties have no hospitals that provide maternity care services, meaning that pregnant women are traveling farther, waiting longer to receive needed care. Research shows that longer travel times negatively affect outcomes for both mothers and children, and we simply must do more to ensure that families have access to care without enduring long travel times.
+
+To rectify these issues, I plan to introduce legislation targeted at expanding access to maternal care throughout our state, with a special focus on increasing the number of birth centers in maternal care deserts and in regions where there are hospital closures. My legislation will establish a grant program to assist birth centers with certain costs related to facility operations, as well as a tax credit as further incentive. Additionally, my legislation will promote equitable resource distribution across rural areas and chronically underfunded areas of our state.
+
+Please consider joining me in co-sponsoring this legislation to increase the accessibility of maternal care and improve birthing equity in Pennsylvania."""
+title = "Birthing Equity Act"
+url = "https://www.palegis.us/house/co-sponsorship/memo?memoID=49956"
+
+[[sponsors]]
+district = "159"
+member_id = "kazeem"
+palegis_bio_id = "1976"
+palegis_name = "Carol Kazeem"
+party = "D"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+district = "192"
+member_id = "cephas"
+palegis_bio_id = "1759"
+palegis_name = "Morgan Cephas"
+party = "D"
+role = "prime"
+seq = 1
+
+[[sponsors]]
+district = "164"
+member_id = "cephas"
+palegis_bio_id = "1759"
+palegis_name = "Gina Curry"
+party = "D"
+role = "prime"
+seq = 2
+
+[[sponsors]]
+district = "24"
+member_id = "curry"
+palegis_bio_id = "1932"
+palegis_name = "La'Tasha Mayes"
+party = "D"
+role = "prime"
+seq = 3

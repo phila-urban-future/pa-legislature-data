@@ -1,0 +1,44 @@
+chamber = "house"
+circulated_date = "2026-12-01"
+circulated_to = "All House Members"
+circulated_utc = "2026-12-01T21:15:00Z"
+memo_id = "49958"
+prime_sponsor = "kazeem"
+session_year = "2027"
+text = """
+The way that emergency responders assist individuals who are going through mental health crises or who have disabilities is often criticized, and new, alternate ways of handling these situations have been proposed. One tool that a few localities across the country have adopted is the creation of voluntary registries with emergency responders for vulnerable populations, including individuals who live with physical and mental disabilities.
+
+To give our 911 call centers and first responders better information at the first point of contact, we will be introducing legislation requiring the Pennsylvania Emergency Management Agency.to establish a database that allow individuals with disabilities and their family members to voluntarily provide information on the individuals’ specific disabilities and information that could enhance first responders’ ability to respond in the event of an emergency.
+
+These voluntary registries are legal and ethical ways for our first responders to have more information when they are called to situations concerning individuals with disabilities, thus reducing the chances that these calls end in tragedy.
+
+I look forward to your support for this legislation to give our first responders another tool in the toolbox to allow them to better assist vulnerable populations."""
+title = "Improving Emergency Responses for Individuals with Disabilities"
+url = "https://www.palegis.us/house/co-sponsorship/memo?memoID=49958"
+
+[[sponsors]]
+district = "159"
+member_id = "kazeem"
+palegis_bio_id = "1976"
+palegis_name = "Carol Kazeem"
+party = "D"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+district = "189"
+member_id = "probst"
+palegis_bio_id = "1982"
+palegis_name = "Tarah Probst"
+party = "D"
+role = "prime"
+seq = 1
+
+[[sponsors]]
+district = "144"
+member_id = "probst"
+palegis_bio_id = "1982"
+palegis_name = "Brian Munroe"
+party = "D"
+role = "prime"
+seq = 2

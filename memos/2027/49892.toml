@@ -1,0 +1,37 @@
+chamber = "house"
+circulated_date = "2026-12-01"
+circulated_to = "All House Members"
+circulated_utc = "2026-12-01T19:48:00Z"
+memo_id = "49892"
+prime_sponsor = "brennan"
+session_year = "2027"
+text = """
+The Pennsylvania Agricultural Conservation Easement Purchase Program (ACEP) was established in 1988 to strengthen Pennsylvania’s agricultural economy and protect prime farmland. Today, the program has preserved 6,180 farms consisting of 622,238 acres. However, Pennsylvania has still lost about 6% of its farmland from 2012 to 2017; the number of farms fell by 10% over the same period.
+
+This trend could result in decreased food production, could increase the cost of food locally and could limit open land available for environmental preservation and protection.
+
+To support our agricultural community and preserve this valuable natural resource, additional funds must be used for preservation efforts. This legislation would insure the thorough and efficient use of available funds and would help eligible nonprofit entities invest in these preservation efforts, easing the burden on taxpayers.
+
+Saving our farmlands retains our ability to provide healthy, nutritious food to our children and families without relying on imports. In short, preserving our farmlands preserves our nutritional independence.
+
+Please join us in co-sponsoring this legislation to ensure that our agricultural lands are protected and will continue to produce food for generations to come."""
+title = "Agricultural Preservation Funds Use (Former HB1059)"
+url = "https://www.palegis.us/house/co-sponsorship/memo?memoID=49892"
+
+[[sponsors]]
+district = "29"
+member_id = "brennan"
+palegis_bio_id = "1943"
+palegis_name = "Tim Brennan"
+party = "D"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+district = "43"
+member_id = "greiner"
+palegis_bio_id = "1632"
+palegis_name = "Keith Greiner"
+party = "R"
+role = "prime"
+seq = 1

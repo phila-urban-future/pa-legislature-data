@@ -1,0 +1,32 @@
+chamber = "house"
+circulated_date = "2026-12-01"
+circulated_to = "All House Members"
+circulated_utc = "2026-12-01T20:20:00Z"
+last_updated_utc = "2026-12-01T20:22:00Z"
+memo_id = "49904"
+session_year = "2027"
+text = """
+Underemployment is one of the greatest issues that veterans can face following their service, with nearly one-third of veteran job seekers underemployed, which is 15.6% higher than non-veteran job seekers. Veterans, particularly those who do not possess a college degree, are often only hired for low-skill jobs, even though their training and experience from their service would make them desirable for other positions.
+
+However, at the same time, the sustainability sector is growing, increasing the demand for positions within the green job market. For this reason, I will soon be reintroducing legislation to establish the Veterans Entering the Sustainability Sector Program within the Department of Community and Economic Development to provide veterans with apprenticeship training and an opportunity to enter the workforce within the sustainability sector. Under this program, employers who hire veterans that have successfully completed or are expected to complete the apprenticeship will have the opportunity to apply for a grant in an amount based on the vocation of the hiring.
+
+Please join me in co-sponsoring this legislation to prioritize the hiring of our honorable veterans and simultaneously fill positions within the sustainability sector."""
+title = "Veterans Entering the Sustainability Sector Program"
+url = "https://www.palegis.us/house/co-sponsorship/memo?memoID=49904"
+
+[[sponsors]]
+district = "143"
+palegis_bio_id = "2074"
+palegis_name = "Tim Hayes"
+party = "D"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+district = "150"
+member_id = "webster"
+palegis_bio_id = "1848"
+palegis_name = "Joe Webster"
+party = "D"
+role = "prime"
+seq = 1

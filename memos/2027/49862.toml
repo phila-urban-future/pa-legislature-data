@@ -1,0 +1,36 @@
+chamber = "house"
+circulated_date = "2026-12-01"
+circulated_to = "All House Members"
+circulated_utc = "2026-12-01T19:01:00Z"
+last_updated_utc = "2026-12-01T19:02:00Z"
+memo_id = "49862"
+prime_sponsor = "brennan"
+session_year = "2027"
+text = """
+Working people should receive workers’ compensation benefits when a work injury puts them out of work. Whether a worker ultimately receives benefits and whether such benefits continue often hinges on the forms that are filed by insurers with the Department of Labor and Industry.
+
+Unlike in the case of Pennsylvania unemployment benefits, where a multilingual addendum is provided, Pennsylvania workers’ compensation forms do not provide substantive notices in multiple languages. Importantly, some of these forms can lead to an immediate cessation of benefits, without due process or judicial review, if a timely response is not made.
+
+Our bill will address this issue by requiring workers’ compensation forms to include short substantive notices in multiple languages, as is already occurring for unemployment benefits.
+
+Please join us by sponsoring this bill to protect all Pennsylvanians. Workers’ compensation protects working people and it is time to reduce this barrier to accessing benefits."""
+title = "Protecting the Rights of Workers and Removing Language Barriers to Access Workers’ Compensation (Former HB1621)"
+url = "https://www.palegis.us/house/co-sponsorship/memo?memoID=49862"
+
+[[sponsors]]
+district = "29"
+member_id = "brennan"
+palegis_bio_id = "1943"
+palegis_name = "Tim Brennan"
+party = "D"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+district = "180"
+member_id = "giral"
+palegis_bio_id = "1980"
+palegis_name = "Jose Giral"
+party = "D"
+role = "prime"
+seq = 1

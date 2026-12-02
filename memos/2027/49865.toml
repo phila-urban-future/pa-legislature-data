@@ -1,0 +1,44 @@
+chamber = "house"
+circulated_date = "2026-12-01"
+circulated_to = "All House Members"
+circulated_utc = "2026-12-01T19:05:00Z"
+memo_id = "49865"
+prime_sponsor = "rivera"
+session_year = "2027"
+text = """
+Dry needling is a technique used to treat muscle pain and dysfunction. It is already performed by physical therapists in most states and is supported by national professional standards, including the American Physical Therapy Association. A majority of states recognize dry needling as within the scope of practice for physical therapists, including neighboring states such as Delaware, Maryland, New Jersey, Ohio, and West Virginia. Pennsylvania law, however, remains unclear, limiting patient access to coordinated care.
+
+To modernize our practice laws and expand access to safe, non-opioid pain treatment, we are introducing legislation to clearly allow licensed physical therapists in Pennsylvania to perform dry needling with proper training and clear regulations.
+
+Allowing properly trained physical therapists to perform dry needling gives patients another option to manage pain, recover from injuries, and regain mobility. Our legislation also establishes training standards and regulatory oversight through the State Board of Physical Therapy to ensure patient safety.
+
+Please join us in cosponsoring this legislation to update Pennsylvania’s Physical Therapy Practice Act and expand access to safe, effective care across the Commonwealth."""
+title = "Expanding Access to Safe, Non-Opioid Pain Treatment Through Physical Therapy"
+url = "https://www.palegis.us/house/co-sponsorship/memo?memoID=49865"
+
+[[sponsors]]
+district = "96"
+member_id = "rivera"
+palegis_bio_id = "2030"
+palegis_name = "Nikki Rivera"
+party = "D"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+district = "101"
+member_id = "schlegel"
+palegis_bio_id = "1958"
+palegis_name = "John Schlegel"
+party = "R"
+role = "prime"
+seq = 1
+
+[[sponsors]]
+district = "194"
+member_id = "schlegel"
+palegis_bio_id = "1958"
+palegis_name = "Tarik Khan"
+party = "D"
+role = "prime"
+seq = 2

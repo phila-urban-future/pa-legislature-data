@@ -1,0 +1,25 @@
+chamber = "house"
+circulated_date = "2026-12-01"
+circulated_to = "All House Members"
+circulated_utc = "2026-12-01T19:15:00Z"
+last_updated_utc = "2026-12-01T19:16:00Z"
+memo_id = "49875"
+prime_sponsor = "stambaugh"
+session_year = "2027"
+text = """
+In the near future, I plan to propose an amendment to the Pennsylvania Constitution (House Bill 301 from last session) that would limit the length of service for members of the state House and state Senate to a maximum of 12 years in each chamber (six consecutive two-year terms in the House; three consecutive four-year terms in the Senate; any number of terms or partial terms exclusively served in the House or exclusively served in the Senate adding up to 12). Members of the House or Senate who reach the maximum number of years of service in one of the chambers may seek election/re-election to either chamber after a hiatus of four years. Any member who reaches the 12-year maximum in the middle of a term may complete that term.
+
+By setting term limits, my proposed amendment enables Pennsylvania to retain fresh perspectives in government while allowing those members who are elected to focus on public service, not self-service.
+
+I hope you will join me in co-sponsoring this important piece of legislation."""
+title = "Term Limits for Members of the General Assembly (former HB 301)"
+url = "https://www.palegis.us/house/co-sponsorship/memo?memoID=49875"
+
+[[sponsors]]
+district = "86"
+member_id = "stambaugh"
+palegis_bio_id = "1905"
+palegis_name = "Perry A. Stambaugh"
+party = "R"
+role = "prime"
+seq = 0

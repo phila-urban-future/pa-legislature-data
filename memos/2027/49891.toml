@@ -1,0 +1,43 @@
+chamber = "senate"
+circulated_date = "2026-12-01"
+circulated_to = "All Senate Members"
+circulated_utc = "2026-12-01T19:41:00Z"
+last_updated_utc = "2026-12-01T19:47:00Z"
+memo_id = "49891"
+prime_sponsor = "boscola"
+session_year = "2027"
+text = """
+In the near future, I plan to reintroduce legislation to address the ongoing issue of unpaid Pennsylvania Turnpike tolls by intercepting certain lottery winnings and state income tax refunds of individuals with outstanding toll obligations.
+
+Although the General Assembly has acted in recent years by enacting Act 165 of 2016 and Act 112 of 2022 to provide the Pennsylvania Turnpike Commission with additional enforcement tools, millions of dollars in tolls continue to go unpaid.
+
+In August 2026, the Pennsylvania Auditor General released a performance audit of the Turnpike Commission, identifying approximately $229 million in unbillable and uncollected tolls from June 2024 through May 2025. Of that amount, more than $171 million was attributable to motorists failing to pay their toll invoices.¹
+
+Unfortunately, motorists who continue to pay their tolls trip after trip are left to bear the financial burden of operating and maintaining our Turnpike. I believe we must continue to provide the Commission with additional tools to collect outstanding toll obligations.
+
+My legislation would authorize the Department of Revenue, in consultation with the Turnpike Commission, to deduct outstanding toll obligations from Pennsylvania Lottery prizes exceeding $2,500 and state personal income tax refunds, while preserving existing priority claims and the right to appeal.
+
+This legislation previously passed the Senate unanimously in October 2023 as Senate Bill 473.
+
+I encourage my colleagues to join me in cosponsoring this legislation.
+
+Last session, as Senate Bill 572, this legislation was cosponsored by Senators FONTANA, TARTAGLIONE, COSTA, SANTARSIERO, MASTRIANO, FARRY and FLYNN.
+
+---
+
+¹ Pennsylvania Department of the Auditor General, “[A Performance Audit: Pennsylvania Turnpike Commission, June 1, 2022, Through May 31, 2025](
+
+https://paauditor.b-cdn.net/wp-content/uploads/spePTC081426.pdf#page=57
+
+),” Aug. 14, 2026, p. 50, Table 2."""
+title = "Recovering Unpaid Turnpike Tolls"
+url = "https://www.palegis.us/senate/co-sponsorship/memo?memoID=49891"
+
+[[sponsors]]
+district = "18"
+member_id = "boscola"
+palegis_bio_id = "179"
+palegis_name = "Lisa Boscola"
+party = "D"
+role = "prime"
+seq = 0

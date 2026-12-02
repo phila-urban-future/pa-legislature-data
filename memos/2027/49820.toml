@@ -1,0 +1,35 @@
+chamber = "house"
+circulated_date = "2026-12-01"
+circulated_to = "All House Members"
+circulated_utc = "2026-12-01T18:36:00Z"
+memo_id = "49820"
+prime_sponsor = "davidson"
+session_year = "2027"
+text = """
+For years, electric grid reliability has been a concern due to extreme weather and aging infrastructure. Now, the rapid growth of cloud computing, artificial intelligence, and advanced manufacturing is driving unprecedented increases in energy demand, placing even greater strain on the grid. Without action, families and businesses could face more frequent outages and higher utility bills. Fortunately, innovative solutions are emerging nationwide, including Virtual Power Plants (VPPs).
+
+A VPP is a network of distributed energy resources, such as rooftop solar, battery storage, smart thermostats, and other connected devices located in homes and businesses. When coordinated, these resources can reduce energy use or supply electricity during periods of peak demand, relieving stress on the grid. Traditionally, utilities have relied on expensive "peaker plants" during these periods, with high costs passed on to customers. VPPs offer a more affordable and reliable alternative, helping reduce costs, improve reliability, and strengthen energy resilience.
+
+States including New York, Maryland, and Massachusetts have already adopted policies to support VPPs, and Pennsylvania should do the same. Our legislation will establish VPP programs that allow customers to voluntarily enroll eligible devices and receive compensation for reducing energy use or supplying electricity when the grid is stressed. Participants may opt out at any time.
+
+By modernizing our electric grid with VPPs, Pennsylvania can improve reliability, lower energy costs, reduce peak electricity demand, and better prepare for future growth. Please join us in co-sponsoring this important legislation."""
+title = "Establishing Virtual Power Plant Programs"
+url = "https://www.palegis.us/house/co-sponsorship/memo?memoID=49820"
+
+[[sponsors]]
+district = "103"
+member_id = "davidson"
+palegis_bio_id = "2031"
+palegis_name = "Nathan Davidson"
+party = "D"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+district = "184"
+member_id = "fiedler"
+palegis_bio_id = "1861"
+palegis_name = "Elizabeth Fiedler"
+party = "D"
+role = "prime"
+seq = 1

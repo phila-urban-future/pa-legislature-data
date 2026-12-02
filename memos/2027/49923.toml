@@ -1,0 +1,37 @@
+chamber = "senate"
+circulated_date = "2026-12-01"
+circulated_to = "All Senate Members"
+circulated_utc = "2026-12-01T20:56:00Z"
+memo_id = "49923"
+prime_sponsor = "comitta"
+session_year = "2027"
+text = """
+Making our government more efficient and effective often means innovating ways to more closely align bureaucratic processes with best practice solutions. Pennsylvania’s method of compensating our invaluable Direct Support Professionals (DSPs) is one such opportunity. Over 55,000 Pennsylvanians with intellectual disabilities and autism need some assistance during the day to reach their highest level of independence and opportunity. These people and their families rely upon our committed DSPs to support some of the most personal tasks and make sure they live safely while engaging in the community. Often, our DSPs become like family to their clients.
+
+Sadly, if you looked at the pay DSPs receive in Pennsylvania you would not know how critical they are to those who need their services. Despite best efforts, too many great staff leave the profession due to necessity in order to support themselves and their families. This often leads to a very high staff turnover rate even amongst our best providers, which has a negative effect on their clients.
+
+Regulation requires a three-year refresh of market-based data in order to adopt a fee schedule, but there is no requirement for Pennsylvania to change rates at all - no matter what happens to inflation. Under this process, rates are already a year behind by the time they become effective. Last year’s rate increase was 3-4% below actual inflation, without any guarantee of correction for at least 3 years. For many providers, annual increases to health insurance, worker’s compensation, liability and other factors far exceed the available funds.
+
+To help stabilize this workforce and provide better care for individuals with intellectual disabilities and autism, Senator Lindsey Williams and I will soon introduce legislation to amend the Human Services Code requiring that rates annually be set based on a national market consumer index. The adoption of a nationally recognized market index will help provide stability to this system and also support the hard-working DSPs that are essential to the delivery of services for Pennsylvanians with intellectual disabilities and autism.
+
+We hope you will join us in cosponsoring this important legislation"""
+title = "ID/A Market Index for DSP Services"
+url = "https://www.palegis.us/senate/co-sponsorship/memo?memoID=49923"
+
+[[sponsors]]
+district = "19"
+member_id = "comitta"
+palegis_bio_id = "1790"
+palegis_name = "Carolyn Comitta"
+party = "D"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+district = "38"
+member_id = "williams_lindsey"
+palegis_bio_id = "1803"
+palegis_name = "Lindsey Williams"
+party = "D"
+role = "prime"
+seq = 1

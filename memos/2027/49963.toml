@@ -1,0 +1,55 @@
+chamber = "house"
+circulated_date = "2026-12-01"
+circulated_to = "All House Members"
+circulated_utc = "2026-12-01T21:23:00Z"
+memo_id = "49963"
+prime_sponsor = "khan"
+session_year = "2027"
+text = """
+Play is crucial to a child’s physical, social, cognitive, and emotional development. Unfortunately, research shows that children with disabilities tend to be excluded from some forms of play because of structural barriers in typical playgrounds. Some areas of the state have recognized the importance of inclusive play by prioritizing accessibility in their recreation policy and funding initiatives.
+
+For instance, Philadelphia’s city council passed a bill in 2016 that led to more than a dozen playgrounds receiving accessibility upgrades, including sensory play equipment, adaptations for blind and visually impaired individuals, and apparatuses for wheelchair users. We can replicate this success throughout the rest of Pennsylvania, which is why we plan to introduce legislation requiring our state’s Department of Conservation and Natural Resources to prioritize grant funding to park and recreation construction projects that establish or upgrade playgrounds for the inclusion of children with disabilities. By following Philadelphia’s lead in prioritizing accessibility, we can ensure that all children have what the United Nations has identified as
+
+the right to engage in play
+
+.
+
+Children with disabilities and their families have been shut out of play opportunities for far too long. Please join us in correcting this by signing on to this long overdue proposal."""
+title = "Improving Playground Accessibility (Former HB824)"
+url = "https://www.palegis.us/house/co-sponsorship/memo?memoID=49963"
+
+[[sponsors]]
+district = "194"
+member_id = "khan"
+palegis_bio_id = "1983"
+palegis_name = "Tarik Khan"
+party = "D"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+district = "83"
+member_id = "flick"
+palegis_bio_id = "1954"
+palegis_name = "Jamie Flick"
+party = "R"
+role = "prime"
+seq = 1
+
+[[sponsors]]
+district = "151"
+member_id = "flick"
+palegis_bio_id = "1954"
+palegis_name = "Melissa Cerrato"
+party = "D"
+role = "prime"
+seq = 2
+
+[[sponsors]]
+district = "61"
+member_id = "cerrato"
+palegis_bio_id = "1974"
+palegis_name = "Liz Hanbidge"
+party = "D"
+role = "prime"
+seq = 3

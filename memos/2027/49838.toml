@@ -1,0 +1,43 @@
+chamber = "house"
+circulated_date = "2026-12-01"
+circulated_to = "All House Members"
+circulated_utc = "2026-12-01T18:46:00Z"
+last_updated_utc = "2026-12-01T20:07:00Z"
+memo_id = "49838"
+prime_sponsor = "cephas"
+session_year = "2027"
+text = """
+In the near future, we plan to introduce legislation to improve safety and accountability within our child welfare system and enhance protections for children entrusted to the care of the Commonwealth.
+
+The tragic death of 10-year-old Malayshia Allford, who was placed in foster care in West Philadelphia, underscores the urgent need to strengthen our existing laws, improve oversight of service providers and information sharing, and ensure that children who have experienced abuse are afforded appropriate protections throughout the entire statewide child welfare system.
+
+Specifically, this legislation will provide county agencies with access to the current statewide child protective services database to verify and evaluate service providers, including foster parents, operating under their oversight; address gaps that arise when records are expunged so decision makers can consider critical safety information; and seek to enhance protections for children who are alleged victims of abuse during administrative and judicial proceedings.
+
+We have a responsibility to ensure that every child entrusted to our child welfare system is safe, protected, and heard. Our laws, policies, and practices must reflect that commitment and reinforce accountability across the system."""
+title = "Strengthening Accountability in Foster Care and Enhancing Child Welfare (SAFE Child Welfare Act)"
+url = "https://www.palegis.us/house/co-sponsorship/memo?memoID=49838"
+
+[[sponsors]]
+district = "192"
+member_id = "cephas"
+palegis_bio_id = "1759"
+palegis_name = "Morgan Cephas"
+party = "D"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+district = "195"
+palegis_bio_id = "2073"
+palegis_name = "Sierra McNeil"
+party = "D"
+role = "prime"
+seq = 1
+
+[[sponsors]]
+district = "181"
+palegis_bio_id = "2073"
+palegis_name = "Malcolm Kenyatta"
+party = "D"
+role = "prime"
+seq = 2

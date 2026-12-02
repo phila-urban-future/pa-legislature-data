@@ -1,0 +1,58 @@
+chamber = "house"
+circulated_date = "2026-12-01"
+circulated_to = "All House Members"
+circulated_utc = "2026-12-01T19:09:00Z"
+last_updated_utc = "2026-12-01T19:10:00Z"
+memo_id = "49871"
+prime_sponsor = "borowski"
+session_year = "2027"
+text = """
+Chiropractors here in Pennsylvania are allowed to delegate certain in-office tasks to unlicensed support personnel, so long as these tasks do not require the expertise of a licensed chiropractor and are performed under the supervision of a chiropractor. However, there are still ambiguities as to the specific tasks that can be delegated. These ambiguities lead to increased delays and barriers to care for patients, as well as unnecessary administrative burdens for chiropractors.
+
+For this reason, we will be introducing legislation to establish Certified Chiropractic Assistants (CCAs) with defined responsibilities to guarantee quality care while tasks are being delegated. This new certification will alleviate the impact of current restrictions, improve patient satisfaction, and maintain high standards of care. Further, this legislation has been crafted to protect both the patients' right to accessible healthcare and the integrity of chiropractic practice.
+
+This legislation is strongly supported by the Pennsylvania Chiropractic Association and aligns with the best practices outlined by the Federation of Chiropractic Licensing Boards. We look forward to your support in modernizing and strengthening chiropractic care in Pennsylvania and ensuring that it meets the evolving needs of patients and practitioners alike.
+
+This legislation was introduced last session as
+
+HB1106
+
+."""
+title = "Removing Administrative Burdens for Chiropractors"
+url = "https://www.palegis.us/house/co-sponsorship/memo?memoID=49871"
+
+[[sponsors]]
+district = "168"
+member_id = "borowski"
+palegis_bio_id = "1977"
+palegis_name = "Lisa Borowski"
+party = "D"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+district = "165"
+member_id = "o_mara"
+palegis_bio_id = "1855"
+palegis_name = "Jennifer O'Mara"
+party = "D"
+role = "prime"
+seq = 1
+
+[[sponsors]]
+district = "29"
+member_id = "o_mara"
+palegis_bio_id = "1855"
+palegis_name = "Tim Brennan"
+party = "D"
+role = "prime"
+seq = 2
+
+[[sponsors]]
+district = "180"
+member_id = "brennan"
+palegis_bio_id = "1943"
+palegis_name = "Jose Giral"
+party = "D"
+role = "prime"
+seq = 3

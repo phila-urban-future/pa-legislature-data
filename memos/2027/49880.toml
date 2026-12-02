@@ -1,0 +1,45 @@
+chamber = "senate"
+circulated_date = "2026-12-01"
+circulated_to = "All Senate Members"
+circulated_utc = "2026-12-01T19:30:00Z"
+memo_id = "49880"
+prime_sponsor = "miller_nick"
+session_year = "2027"
+text = """
+In the near future, we plan to reintroduce legislation establishing a first-time homebuyers savings accounts program and fund here in Pennsylvania.
+
+Since the 2009 financial crisis, the number of first-time homebuyers has decreased significantly. According to the National Association of Realtors, the share of first-time homebuyers in the national home sale market has fallen to nearly 22%, roughly half of the historic norm that was previously seen before 2009.
+
+In response, several states have passed legislation to allow first-time homebuyers to deposit money into a savings account, where it goes for the exclusive purpose of purchasing a first home, and the money can be deducted from their state income tax.
+
+It is estimated that this type of savings account program in Pennsylvania could result in an annual increase of up to 4,000 home purchases within the state. The result would be an overall positive impact on Pennsylvania’s economy, spurring additional economic activity, job creation and earnings for households. It’s estimated that the economic impact could range between $7.8 million to $68.8 million.
+
+Home ownership strengthens communities and provides stability for families. A first-time homebuyers savings account can be a tool in helping people overcome financial obstacles to begin home ownership, particularly as data indicates that the median age of first-time homebuyers in the U.S. has reached a recorded high of 40 years old and up.
+
+Previous cosponsors of this Senate legislation (
+
+SB 803
+
+) included: Comitta, Argall, Fontana, Haywood, Kane, Stefano, Farry, Dush and Collett. It was also sponsored in the House of Representatives by Rep. Bizzarro as House Bill 818 last session.
+
+We ask that you please join us in encouraging homeownership for Pennsylvania’s residents and providing a fiscally responsible manner to help consumers purchase their first home."""
+title = "First-Time Homebuyers Savings Accounts"
+url = "https://www.palegis.us/senate/co-sponsorship/memo?memoID=49880"
+
+[[sponsors]]
+district = "14"
+member_id = "miller_nick"
+palegis_bio_id = "2009"
+palegis_name = "Nick Miller"
+party = "D"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+district = "5"
+member_id = "picozzi"
+palegis_bio_id = "2036"
+palegis_name = "Joe Picozzi"
+party = "R"
+role = "prime"
+seq = 1

@@ -1,0 +1,70 @@
+chamber = "house"
+circulated_date = "2026-12-01"
+circulated_to = "All House Members"
+circulated_utc = "2026-12-01T21:15:00Z"
+memo_id = "49959"
+prime_sponsor = "khan"
+session_year = "2027"
+text = """
+Generative artificial intelligence (GenAI) combines machine-learning algorithms with human-generated content to produce realistic images, videos, audio, and written content. While this technology has the potential to make content creation more efficient, it also has the power to spread disinformation through deceptively realistic content. As it becomes more widely available, bad actors have used GenAI to produce content targeting political candidates, public officials, and government programs.
+
+The Federal Election Commission (FEC) is considering
+
+a proposal
+
+to limit false AI-generated political content, but whether the FEC will take regulatory action is uncertain. In the meantime,
+
+at least 14 states
+
+have adopted resolutions or enacted laws related to AI. Pennsylvania must join these states now if we are to temper GenAI technology’s growing influence on our elections and our political discourse.
+
+That is why we are introducing a bill prohibiting the fraudulent misrepresentation of a candidate. Under our bill, the dissemination of a campaign advertisement containing an artificially generated impersonation of a candidate would be prohibited if done without consent and with the intent to unduly influence the outcome of the election.
+
+Voters need accurate information on political candidates to make the best and most informed decisions for their families and communities. Please join us in protecting Pennsylvania voters against deception and manipulation by signing on to this proposal."""
+title = "Prohibiting the Misuse of Artificial Intelligence in Campaigns (Former HB811)"
+url = "https://www.palegis.us/house/co-sponsorship/memo?memoID=49959"
+
+[[sponsors]]
+district = "194"
+member_id = "khan"
+palegis_bio_id = "1983"
+palegis_name = "Tarik Khan"
+party = "D"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+district = "28"
+member_id = "shaffer"
+palegis_bio_id = "2023"
+palegis_name = "Jeremy Shaffer"
+party = "R"
+role = "prime"
+seq = 1
+
+[[sponsors]]
+district = "190"
+member_id = "shaffer"
+palegis_bio_id = "2023"
+palegis_name = "G. Roni Green"
+party = "D"
+role = "prime"
+seq = 2
+
+[[sponsors]]
+district = "2"
+member_id = "green"
+palegis_bio_id = "1874"
+palegis_name = "Robert Merski"
+party = "D"
+role = "prime"
+seq = 3
+
+[[sponsors]]
+district = "156"
+member_id = "merski"
+palegis_bio_id = "1822"
+palegis_name = "Chris Pielli"
+party = "D"
+role = "prime"
+seq = 4

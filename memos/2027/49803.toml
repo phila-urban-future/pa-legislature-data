@@ -2,7 +2,7 @@ chamber = "house"
 circulated_date = "2026-12-01"
 circulated_to = "All House Members"
 circulated_utc = "2026-12-01T18:11:00Z"
-last_updated_utc = "2026-12-01T18:15:00Z"
+last_updated_utc = "2026-12-01T18:23:00Z"
 memo_id = "49803"
 prime_sponsor = "green"
 session_year = "2027"
@@ -23,3 +23,30 @@ palegis_name = "G. Roni Green"
 party = "D"
 role = "prime"
 seq = 0
+
+[[sponsors]]
+district = "181"
+member_id = "kenyatta"
+palegis_bio_id = "1860"
+palegis_name = "Malcolm Kenyatta"
+party = "D"
+role = "prime"
+seq = 1
+
+[[sponsors]]
+district = "194"
+member_id = "kenyatta"
+palegis_bio_id = "1860"
+palegis_name = "Tarik Khan"
+party = "D"
+role = "prime"
+seq = 2
+
+[[sponsors]]
+district = "154"
+member_id = "khan"
+palegis_bio_id = "1983"
+palegis_name = "Napoleon J. Nelson"
+party = "D"
+role = "prime"
+seq = 3

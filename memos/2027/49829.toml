@@ -1,0 +1,40 @@
+chamber = "house"
+circulated_date = "2026-12-01"
+circulated_to = "All House Members"
+circulated_utc = "2026-12-01T18:42:00Z"
+last_updated_utc = "2026-12-01T18:43:00Z"
+memo_id = "49829"
+prime_sponsor = "davidson"
+session_year = "2027"
+text = """
+Access to affordable, reliable child care is a challenge in every community across the Commonwealth. Families are confronting rising costs and limited availability, while child care providers continue to struggle with staffing shortages, classroom closures, and growing operating expenses. Even when families can find an available space, the cost of care can consume a substantial portion of their household income.
+
+As a father, I understand that child care is not simply another item in a family’s budget. It shapes where parents can work, how many hours they can accept, and whether remaining in the workforce makes financial sense at all. No parent should have to choose between pursuing a career and ensuring that their child receives safe, dependable care. Yet too many Pennsylvania families are being forced to make exactly that calculation.
+
+When parents reduce their hours or leave the workforce because they cannot find or afford child care, the consequences extend beyond the household. Employers lose skilled workers, businesses face greater recruitment and retention challenges, and our Commonwealth loses valuable economic activity.
+
+To help address this problem, we plan to re-introduce legislation from the 2026 Session establishing a child care tri-share program in Pennsylvania. Under this model, participating families, employers, and the Commonwealth would each contribute a share of an eligible employee’s child care expenses. By distributing the cost among those who benefit, the program would make care more affordable for families, provide employers with a practical workforce recruitment and retention tool, and support Pennsylvania’s broader economic competitiveness.
+
+Several other states have implemented tri-share programs, demonstrating the potential of public-private partnerships to reduce costs and expand access without placing the full burden on families, employers, or taxpayers alone.
+
+Affordable child care is family infrastructure and workforce infrastructure. Please join us in co-sponsoring this legislation to help parents remain in the workforce, support Pennsylvania employers, and ensure more children have access to consistent, high-quality care."""
+title = "Tri-Share for Child Care"
+url = "https://www.palegis.us/house/co-sponsorship/memo?memoID=49829"
+
+[[sponsors]]
+district = "103"
+member_id = "davidson"
+palegis_bio_id = "2031"
+palegis_name = "Nathan Davidson"
+party = "D"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+district = "61"
+member_id = "hanbidge"
+palegis_bio_id = "1834"
+palegis_name = "Liz Hanbidge"
+party = "D"
+role = "prime"
+seq = 1

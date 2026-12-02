@@ -1,0 +1,38 @@
+chamber = "house"
+circulated_date = "2026-12-01"
+circulated_to = "All House Members"
+circulated_utc = "2026-12-01T19:54:00Z"
+last_updated_utc = "2026-12-01T19:55:00Z"
+memo_id = "49895"
+prime_sponsor = "fiedler"
+session_year = "2027"
+text = """
+Everyone deserves a guarantee of safety on the job. Unfortunately, thousands of Pennsylvania workers are subjected to long hours in potentially fatal extreme heat without guarantee of water, rest, or training on the signs of heat stroke. The risk is particularly great for outdoor construction workers, farm workers, and workers in warehouses or kitchens that lack adequate air conditioning—many of whom are immigrants.
+
+According to the US Bureau of Labor Statistics, an average of 45 workers per year died from exposure to extreme heat over the past decade, including 43 in 2021 alone. Each of these tragic deaths was preventable.
+
+2024 was the hottest year on record, and climate change all but guarantees more severe temperatures in the future. At a time when the fate of federal heat standards is uncertain, Pennsylvania must preserve existing federal rules and follow the lead of other states like nearby Maryland and act to adopt state-level protections.
+
+By establishing guidelines for extreme heat, we can protect the workers who put food on our tables, build our roads and homes, and make Pennsylvania run. Please join me in cosponsoring this important legislation.
+
+Previous cosponsors: Fiedler, Haddock, Sanchez, Hanbidge, McNeill, Krajewski, Hill-Evans, Waxman, Venkat, Neilson, Merski, Freeman, Harkins, Guzman, Pielli, Cepeda-Freytiz, Inglis, Giral, Rabb, Howard, Mayes, Steele, Daley, Rivera, Borowski, Parker, Goughnour, Hohenstein, Khan"""
+title = "Workplace Heat Protections"
+url = "https://www.palegis.us/house/co-sponsorship/memo?memoID=49895"
+
+[[sponsors]]
+district = "184"
+member_id = "fiedler"
+palegis_bio_id = "1861"
+palegis_name = "Elizabeth Fiedler"
+party = "D"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+district = "118"
+member_id = "haddock"
+palegis_bio_id = "1966"
+palegis_name = "Jim Haddock"
+party = "D"
+role = "prime"
+seq = 1
