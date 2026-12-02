@@ -11,11 +11,10 @@ Caveats that travel with the data. Read these before drawing conclusions.
   - Bills are filed under the year their session began: `bills/2023/` holds 2023 and 2024.
   - The Bill History file also lists a few administrative documents each session (discharge and regulatory-review
     resolutions and similar). They have no title and are left out; the loader prints how many it skipped.
-- **Roll calls.** 43 roll calls, for 15 of the 41 bills, collected earlier
-  by those two projects. Other votes on these bills exist on palegis but
-  aren't in the store yet.
-- **Members.** Only legislators who sponsored or voted on a bill in the
-  store are included.
+- **Roll calls.** Member-by-member votes are loaded for 43 roll calls on 15 bills, collected earlier by PA
+  Housing Votes and Transit Forward Philly. Every other vote appears only as a tally in its bill's action history;
+  the member-by-member pages are on palegis and aren't in the store yet.
+- **Members.** Legislators who sponsored or voted on a bill in the store, plus every member seated for 2027-28.
 - **Committees.** Every committee palegis lists for 2023-24 and
   2025-26, in both chambers: 56 committees. Committee membership isn't in
   the store yet.
