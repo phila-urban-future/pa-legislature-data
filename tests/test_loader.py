@@ -36,9 +36,14 @@ class Scope(unittest.TestCase):
         members = [{"member_id": "a"}]
         self.assertEqual(L.scope("members", members, {"a": "x"}, {"2025"}), (members, {"a": "x"}))
 
-    def test_a_member_is_never_deleted_by_a_load(self):
-        self.assertIn("members", L.NEVER_DELETE)
-        self.assertNotIn("bills", L.NEVER_DELETE)
+    def test_members_are_add_only_and_absent_ones_are_kept_not_an_error(self):
+        self.assertEqual(L.deletions("members", ["a", "b", "c"], 0), ([], None))
+
+    def test_other_sheets_stop_past_the_limit_and_otherwise_delete(self):
+        self.assertEqual(L.deletions("bills", ["a"], 25), (["a"], None))
+        gone, problem = L.deletions("bills", ["a", "b"], 1)
+        self.assertEqual(gone, ["a", "b"])
+        self.assertIn("2 records", problem)
 
     def test_only_this_repositorys_sheets_are_loaded(self):
         self.assertEqual(L.SHEETS, ["members", "bills", "districts", "committees", "memos", "leadership"])

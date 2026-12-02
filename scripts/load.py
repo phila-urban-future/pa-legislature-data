@@ -38,8 +38,19 @@ import gitsheets
 SHEETS = ["members", "bills", "districts", "committees", "memos", "leadership"]
 # Sheets partitioned by session_year; --partitions scopes these and leaves the rest whole.
 SESSIONED = {"bills", "memos", "leadership"}
-# A member_id is permanent, so a load never deletes a member record, whatever --max-deletes says.
+# A member_id is permanent, so a load never deletes a member record. These sheets are add-and-update only: a
+# record the import does not have (a refresh that covers one session sees only that session's members) is
+# kept, not deleted and not an error.
 NEVER_DELETE = {"members"}
+
+
+def deletions(sheet: str, delete: list[str], max_deletes: int):
+    """(paths to delete, problem or None). An add-only sheet deletes nothing; others stop past the limit."""
+    if sheet in NEVER_DELETE:
+        return [], None
+    if len(delete) > max_deletes:
+        return delete, f"would remove {len(delete)} records (> {max_deletes})"
+    return delete, None
 MAX_ISSUES = 20
 
 
@@ -136,7 +147,7 @@ def main() -> int:
     # Commit to the checked-out branch, not a configured default branch.
     repo = gitsheets.resolve_binding(".", branch=False)
 
-    parts = {x for x in args.partitions.split(",") if x}
+    parts = {x.strip() for x in args.partitions.split(",") if x.strip()}
     # Only the sheets this import produced; the rest stay as committed.
     sheets = [s for s in SHEETS if os.path.exists(os.path.join(args.src, f"{s}.ndjson"))]
     data, plans, ok = {}, {}, True
@@ -150,13 +161,18 @@ def main() -> int:
             print(f"{sheet}: {len(p['issues'])} problem(s)", file=sys.stderr)
             for line in p["issues"][:MAX_ISSUES]:
                 print(f"  {line}", file=sys.stderr)
-        limit = 0 if sheet in NEVER_DELETE else args.max_deletes
-        if len(p["delete"]) > limit:
+        gone, problem = deletions(sheet, p["delete"], args.max_deletes)
+        if sheet in NEVER_DELETE and p["delete"]:
+            print(f"{sheet}: {len(p['delete'])} committed records are not in this import; kept", file=sys.stderr)
+        if problem:
             ok = False
-            print(f"{sheet}: would remove {len(p['delete'])} records (> {limit}):",
-                  file=sys.stderr)
+            print(f"{sheet}: {problem}:", file=sys.stderr)
             for path in p["delete"][:30]:
                 print(f"  {path}", file=sys.stderr)
+        p["delete"] = gone
+        if parts and sheet == "bills" and not data[sheet]:
+            ok = False
+            print(f"bills: --partitions {sorted(parts)} matches no record in the import", file=sys.stderr)
     if not ok:
         print("stopping before any write", file=sys.stderr)
         return 1
