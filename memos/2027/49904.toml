@@ -4,6 +4,7 @@ circulated_to = "All House Members"
 circulated_utc = "2026-12-01T20:20:00Z"
 last_updated_utc = "2026-12-01T20:22:00Z"
 memo_id = "49904"
+prime_sponsor = "hayes"
 session_year = "2027"
 text = """
 Underemployment is one of the greatest issues that veterans can face following their service, with nearly one-third of veteran job seekers underemployed, which is 15.6% higher than non-veteran job seekers. Veterans, particularly those who do not possess a college degree, are often only hired for low-skill jobs, even though their training and experience from their service would make them desirable for other positions.
@@ -16,6 +17,7 @@ url = "https://www.palegis.us/house/co-sponsorship/memo?memoID=49904"
 
 [[sponsors]]
 district = "143"
+member_id = "hayes"
 palegis_bio_id = "2074"
 palegis_name = "Tim Hayes"
 party = "D"

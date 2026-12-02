@@ -4,6 +4,7 @@ circulated_to = "All House Members"
 circulated_utc = "2026-12-01T13:50:00Z"
 last_updated_utc = "2026-12-01T13:51:00Z"
 memo_id = "49479"
+prime_sponsor = "hayes"
 session_year = "2027"
 text = """
 Since 1988, Pennsylvania has provided a small educational gratuity to the children of military servicemembers who were killed or disabled while serving our nation in combat. However, the cost of higher education continues to rise, and, after nearly 40 years without an increase, this assistance is no longer enough.
@@ -16,6 +17,7 @@ url = "https://www.palegis.us/house/co-sponsorship/memo?memoID=49479"
 
 [[sponsors]]
 district = "143"
+member_id = "hayes"
 palegis_bio_id = "2074"
 palegis_name = "Tim Hayes"
 party = "D"
