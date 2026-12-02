@@ -39,12 +39,18 @@ const active = (p: string) => (p === "/" ? path === "/" : path.startsWith(p));
     </header>
     <main class="wrap"><slot /></main>
     <footer class="site-footer">
-      <div class="wrap">
+      <div class="wrap site-footer__inner">
+        <a class="site-footer__logo" href="https://cpuf.org/">
+          <img src={`${base}/cpuf-logo-horizontal-whiteline.svg`} alt="Center for Philadelphia's Urban Future" width="125" height="45" />
+        </a>
+        <p class="site-footer__text">
+        A product of the Center for Philadelphia&rsquo;s Urban Future. <a href="https://cpuf.org/">cpuf.org</a><br />
         Built from the records in
         <a href="https://github.com/phila-urban-future/pa-legislature-data">phila-urban-future/pa-legislature-data</a>.
         Source: <a href="https://www.palegis.us/">palegis.us</a>. Data licensed
         <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.
         Read the <a href="https://github.com/phila-urban-future/pa-legislature-data/blob/main/docs/DATA_NOTES.md">data notes</a> before drawing conclusions.
+        </p>
       </div>
     </footer>
   </body>
@@ -82,7 +88,11 @@ const active = (p: string) => (p === "/" ? path === "/" : path.startsWith(p));
     .site-nav { display: flex; flex-wrap: wrap; gap: 4px 16px; }
   .site-nav a { color: #fff; opacity: 0.85; font-size: 0.95rem; }
   .site-nav a[aria-current="page"] { opacity: 1; font-weight: 600; text-decoration: underline; text-underline-offset: 4px; }
-  .site-footer { border-top: 1px solid var(--line); padding: 20px 0 40px; color: var(--muted); font-size: 0.85rem; }
+  .site-footer { background: var(--accent); color: rgba(255,255,255,0.85); padding: 24px 0 32px; font-size: 0.85rem; }
+  .site-footer__inner { display: flex; align-items: center; gap: 16px 28px; flex-wrap: wrap; }
+  .site-footer__logo img { height: 45px; width: auto; display: block; }
+  .site-footer__text { margin: 0; flex: 1 1 320px; }
+  .site-footer a { color: #fff; text-decoration: underline; text-underline-offset: 2px; }
 
   .chip { display: inline-block; font-size: 0.75rem; font-weight: 600; padding: 2px 8px; border-radius: 999px; background: var(--panel); border: 1px solid var(--line); white-space: nowrap; }
   .tone-law { background: #d1fae5; border-color: #6ee7b7; color: #065f46; }
