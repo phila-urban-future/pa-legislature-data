@@ -3,7 +3,6 @@ bill_id = "sb695"
 chamber = "senate"
 outcome = "passed"
 palegis_id = "20190SB0695"
-prime_sponsor = "withdrew"
 session_year = "2019"
 status = "Act No. 19"
 title = "An Act amending the act of June 13, 1967 (P.L.31, No.21), known as the Human Services Code, in public assistance, further providing for medical assistance payments for institutional care and for nonemergency medical transportation services and providing for uniform Statewide preferred drug list; in nursing facility assessments, further providing for definitions, for calculation, for remedies, for repayment and for time periods; in intermediate care facilities for persons with an intellectual disability assessments, further providing for definitions and for time periods; and making a related repeal."
@@ -289,12 +288,6 @@ seq = 3
 [[printers_numbers]]
 pn = "0833"
 seq = 4
-
-[[sponsors]]
-member_id = "withdrew"
-palegis_name = "PRIME SPONSOR WITHDREW"
-role = "prime"
-seq = 0
 
 [[sponsors]]
 member_id = "browne"

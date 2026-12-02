@@ -102,6 +102,29 @@ class WordBoundaries(unittest.TestCase):
                               "Code, in public assistance, further providing for definitions.")[0], "health_human")
 
 
+class AuditFindings(unittest.TestCase):
+    """Four cases an independent audit found on main, each reproduced over all 31,506 bills before fixing."""
+
+    def test_an_honor_with_a_policy_word_and_a_committee_is_still_ceremonial(self):
+        acts = [{"action": "Referred to", "body": "EDUCATION"}]
+        self.assertEqual(area("A Resolution recognizing the month of April as School Director Recognition Month.", acts)[0],
+                         "ceremonial")
+
+    def test_committees_that_name_one_area_give_it_one_vote(self):
+        acts = [{"action": "Referred to", "body": "HEALTH"}, {"action": "Referred to", "body": "HUMAN SERVICES"}]
+        v, _ = B.votes_for({"bill_id": "t", "title": "An Act providing for nothing.", "actions": acts})
+        self.assertEqual(v["health_human"], 1)
+
+    def test_a_title_name_must_start_with_the_expected_words(self):
+        with self.assertRaises(SystemExit):
+            area("An Act amending Title 1 (Municipalities Generally) of the Pennsylvania Consolidated Statutes.")
+
+    def test_a_wrong_bills_folder_is_an_error_not_an_empty_file(self):
+        with tempfile.TemporaryDirectory() as d, contextlib.redirect_stdout(io.StringIO()):
+            with self.assertRaises(SystemExit):
+                B.main(["--bills", d, "--out", os.path.join(d, "x.csv")])
+
+
 class Output(unittest.TestCase):
     """The rules run over every bill in the store, and every committed row is what they give that bill now.
 
@@ -146,11 +169,18 @@ class Output(unittest.TestCase):
         argv = sys.argv
         try:
             with tempfile.TemporaryDirectory() as d:
-                sys.argv = ["build_areas", "--bills", os.path.join(d, "none"), "--out", os.path.join(d, "a.csv")]
+                os.makedirs(os.path.join(d, "bills", "2025"))
+                with open(os.path.join(d, "bills", "2025", "hb1.toml"), "w", encoding="utf-8") as fh:
+                    fh.write('bill_id = "hb1"\nsession_year = "2025"\ntitle = "An Act amending Title 75 (Vehicles) of the '
+                             'Pennsylvania Consolidated Statutes."\n')
+                sys.argv = ["build_areas", "--bills", os.path.join(d, "bills"), "--out", os.path.join(d, "a.csv")]
                 with contextlib.redirect_stdout(io.StringIO()):
                     B.main()
                 with open(os.path.join(d, "a.csv"), encoding="utf-8") as fh:
-                    self.assertEqual(fh.read().strip(), ",".join(B.FIELDS))
+                    lines = fh.read().strip().splitlines()
+                self.assertEqual(lines[0], ",".join(B.FIELDS))
+                self.assertEqual(len(lines), 2)
+                self.assertIn("transport", lines[1])
         finally:
             sys.argv = argv
 

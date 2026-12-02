@@ -2,7 +2,6 @@ bill_id = "hb56"
 chamber = "house"
 outcome = "died"
 palegis_id = "20190HB0056"
-prime_sponsor = "withdrew"
 session_year = "2019"
 status = "Corrective Reprint, Printer's No. 986, March 18, 2019 [House]"
 title = "An Act amending Title 71 (State Government) of the Pennsylvania Consolidated Statutes, in boards and offices, providing for information technology; establishing the Office of Information Technology and the Information Technology Fund; providing for administrative and procurement procedures and for the Joint Cybersecurity Oversight Committee; and imposing penalties."
@@ -33,12 +32,6 @@ seq = 1
 [[printers_numbers]]
 pn = "0912"
 seq = 2
-
-[[sponsors]]
-member_id = "withdrew"
-palegis_name = "PRIME SPONSOR WITHDREW"
-role = "prime"
-seq = 0
 
 [[sponsors]]
 member_id = "grove"

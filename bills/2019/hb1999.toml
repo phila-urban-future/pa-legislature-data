@@ -2,7 +2,6 @@ bill_id = "hb1999"
 chamber = "house"
 outcome = "died"
 palegis_id = "20190HB1999"
-prime_sponsor = "withdrew"
 session_year = "2019"
 status = "Referred to AGRICULTURE AND RURAL AFFAIRS, Oct. 25, 2019 [House]"
 title = "An Act amending the act of July 10, 1981 (P.L.234, No.76), known as the Donated Food Limited Liability Act, further providing for donor immunity."
@@ -21,12 +20,6 @@ seq = 1
 [[printers_numbers]]
 pn = "2800"
 seq = 1
-
-[[sponsors]]
-member_id = "withdrew"
-palegis_name = "PRIME SPONSOR WITHDREW"
-role = "prime"
-seq = 0
 
 [[sponsors]]
 member_id = "driscoll"

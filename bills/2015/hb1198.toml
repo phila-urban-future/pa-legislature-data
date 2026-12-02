@@ -3,7 +3,6 @@ bill_id = "hb1198"
 chamber = "house"
 outcome = "passed"
 palegis_id = "20150HB1198"
-prime_sponsor = "withdrew"
 session_year = "2015"
 status = "Act No. 84"
 title = "An Act amending the act of March 4, 1971 (P.L.6, No.2), known as the Tax Reform Code of 1971, in tax for education, further providing for crimes; and, in corporate net income tax, providing for amended reports."
@@ -376,12 +375,6 @@ seq = 3
 [[printers_numbers]]
 pn = "1573"
 seq = 4
-
-[[sponsors]]
-member_id = "withdrew"
-palegis_name = "PRIME SPONSOR WITHDREW"
-role = "prime"
-seq = 0
 
 [[sponsors]]
 member_id = "barrar"

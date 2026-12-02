@@ -2,7 +2,6 @@ bill_id = "hb2344"
 chamber = "house"
 outcome = "died"
 palegis_id = "20190HB2344"
-prime_sponsor = "withdrew"
 session_year = "2019"
 status = "Corrective Reprint, Printer's No. 3501, March 25, 2020 [House]"
 title = "An Act amending Title 18 (Crimes and Offenses) of the Pennsylvania Consolidated Statutes, in firearms and other dangerous articles, further providing for definitions, for persons not to possess, use, manufacture, control, sell or transfer firearms, for sale or transfer of firearms, for Pennsylvania State Police, for firearm sales surcharge, for Firearm Records Check Fund, for retail dealer required to be licensed and for licensing of dealers, providing for ammunition purchase authorization permits, establishing the Ammunition Safety and Enforcement Fund and providing for transporting ammunition into this Commonwealth."
@@ -33,12 +32,6 @@ seq = 1
 [[printers_numbers]]
 pn = "3449"
 seq = 2
-
-[[sponsors]]
-member_id = "withdrew"
-palegis_name = "PRIME SPONSOR WITHDREW"
-role = "prime"
-seq = 0
 
 [[sponsors]]
 member_id = "zabel"

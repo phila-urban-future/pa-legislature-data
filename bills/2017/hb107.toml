@@ -2,7 +2,6 @@ bill_id = "hb107"
 chamber = "house"
 outcome = "died"
 palegis_id = "20170HB0107"
-prime_sponsor = "withdrew"
 session_year = "2017"
 status = "Corrective Reprint, Printer's No. 4133, Oct. 1, 2018 [House]"
 title = "An Act amending Title 66 (Public Utilities) of the Pennsylvania Consolidated Statutes, in rates and distribution systems, providing for recovery of natural gas distribution system extension costs."
@@ -101,12 +100,6 @@ seq = 3
 [[printers_numbers]]
 pn = "0084"
 seq = 4
-
-[[sponsors]]
-member_id = "withdrew"
-palegis_name = "PRIME SPONSOR WITHDREW"
-role = "prime"
-seq = 0
 
 [[sponsors]]
 member_id = "baker_h68"

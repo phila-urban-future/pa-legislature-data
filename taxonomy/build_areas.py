@@ -54,7 +54,7 @@ def votes_for(bill):
     for num, name in statute_titles(title):
         if num not in R.TITLE_AREA:
             raise SystemExit(f"{bill['bill_id']}: Title {num} ({name}) is not in rules.TITLE_AREA; add it")
-        if not re.search(R.TITLE_NAMES[num], name, re.I) and (num, name.lower()) not in R.TITLE_NAME_ERRORS:
+        if not re.match(R.TITLE_NAMES[num], name.strip(), re.I) and (num, name.lower()) not in R.TITLE_NAME_ERRORS:
             raise SystemExit(f"{bill['bill_id']}: Title {num} is printed as {name!r}, expected {R.TITLE_NAMES[num]!r}")
         area, w = R.TITLE_AREA[num]
         votes[area] += w
@@ -67,7 +67,7 @@ def votes_for(bill):
                 basis.append("act")
                 break
     if R.HONOR.search(title):
-        votes["ceremonial"] += R.STRONG
+        votes["ceremonial"] += R.HONOR_VOTES
         basis.append("honor")
     if R.CONSTITUTION.search(title):
         votes["govt_ethics"] += R.WEAK
@@ -81,13 +81,16 @@ def votes_for(bill):
         votes[area] += 2
         basis.append("words")
     bodies = {a.get("body", "") for a in bill.get("actions", []) if REFERRAL.search(a.get("action", ""))}
+    voted = set()
     for body_name in sorted(bodies):
         if not body_name or R.POOLED.match(body_name):
             continue
         for rx, area in R.COMMITTEE_RULES:
             if re.search(rx, body_name, re.I):
-                votes[area] += 1
-                basis.append("committee")
+                if area not in voted:        # HEALTH and HUMAN SERVICES are one vote for health_human, not two
+                    voted.add(area)
+                    votes[area] += 1
+                    basis.append("committee")
                 break
     return votes, basis
 
@@ -133,6 +136,8 @@ def main(argv=None):
     a = ap.parse_args(argv)
     order = area_order()
     rows = classify(a.bills, order)
+    if not rows:
+        raise SystemExit(f"no bill records found under {a.bills}")
     with open(a.out, "w", newline="", encoding="utf-8") as fh:
         w = csv.DictWriter(fh, fieldnames=FIELDS)
         w.writeheader()

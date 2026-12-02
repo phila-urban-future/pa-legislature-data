@@ -2,7 +2,6 @@ bill_id = "hb1066"
 chamber = "house"
 outcome = "died"
 palegis_id = "20170HB1066"
-prime_sponsor = "withdrew"
 session_year = "2017"
 status = "Corrective Reprint, Printer's No. 3332, April 16, 2018 [House]"
 title = "An Act amending the act of July 14, 1961 (P.L.604, No.304), known as The Apprenticeship and Training Act, further providing for powers and duties; providing for supervision; and abrogating a regulation."
@@ -33,12 +32,6 @@ seq = 1
 [[printers_numbers]]
 pn = "1257"
 seq = 2
-
-[[sponsors]]
-member_id = "withdrew"
-palegis_name = "PRIME SPONSOR WITHDREW"
-role = "prime"
-seq = 0
 
 [[sponsors]]
 member_id = "tobash"
