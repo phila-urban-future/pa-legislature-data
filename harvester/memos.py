@@ -258,29 +258,51 @@ def member_ids_by_bio(members_ndjson: str | None = None) -> dict[str, str]:
     return out
 
 
+def committed_records(session: str) -> dict[str, dict]:
+    """The memos already in the sheet, memo_id -> record."""
+    out = {}
+    for f in glob.glob(os.path.join(ROOT, "memos", session, "*.toml")):
+        with open(f, "rb") as fh:
+            r = tomllib.load(fh)
+        out[r["memo_id"]] = r
+    return out
+
+
 def parse(args):
+    """Every memo in the sheet, refreshed from the cache where a page was fetched.
+
+    A memo with no cached page keeps its committed record. That covers memos that
+    have fallen off palegis's search (it lists at most 250 per chamber, newest
+    first) and a runner whose cache is empty, so a run never drops memos.
+    """
     d = cache_dir(args.session)
-    meta = json.load(open(os.path.join(d, "fetched.json")))
+    meta_path = os.path.join(d, "fetched.json")
+    meta = json.load(open(meta_path)) if os.path.exists(meta_path) else {}
     by_bio = member_ids_by_bio(args.members)
-    recs, unresolved = [], set()
-    for memo_id, m in sorted(meta.items(), key=lambda kv: int(kv[0])):
-        with open(os.path.join(d, "memo", f"{memo_id}.html"), encoding="utf-8") as fh:
-            rec = parse_memo(fh.read(), memo_id, m["chamber"], args.session)
+    recs = committed_records(args.session)
+    kept = len(recs)
+    unresolved = set()
+    for memo_id, m in meta.items():
+        path = os.path.join(d, "memo", f"{memo_id}.html")
+        if not os.path.exists(path):
+            continue
+        with open(path, encoding="utf-8") as fh:
+            recs[memo_id] = parse_memo(fh.read(), memo_id, m["chamber"], args.session)
+    for rec in recs.values():
         for s in rec["sponsors"]:
             mid = by_bio.get(s.get("palegis_bio_id", ""))
             if mid:
                 s["member_id"] = mid
-            else:
+            elif not s.get("member_id"):
                 unresolved.add((s.get("palegis_bio_id"), s["palegis_name"]))
         if rec["sponsors"][0].get("member_id"):
             rec["prime_sponsor"] = rec["sponsors"][0]["member_id"]
-        recs.append(rec)
     os.makedirs(args.out, exist_ok=True)
     with open(os.path.join(args.out, "memos.ndjson"), "w", encoding="utf-8") as fh:
-        for r in recs:
-            fh.write(json.dumps(r, ensure_ascii=False, sort_keys=True) + "\n")
-    print(f"memos: {len(recs)} records; {len(unresolved)} sponsors without a "
-          f"member_id (not yet in members/)", file=sys.stderr)
+        for k in sorted(recs, key=int):
+            fh.write(json.dumps(recs[k], ensure_ascii=False, sort_keys=True) + "\n")
+    print(f"memos: {len(recs)} records ({kept} already committed, {len(meta)} in cache); "
+          f"{len(unresolved)} sponsors without a member_id (not yet in members/)", file=sys.stderr)
 
 
 def main():
