@@ -1,12 +1,14 @@
 # Pennsylvania General Assembly legislative record
 
-Bills and resolutions in the Pennsylvania House and Senate, with:
+Every bill and resolution in the Pennsylvania House and Senate from the
+2015–16 session through 2025–26, about 31,500 in all, with:
 
 - sponsors;
 - printer's numbers;
 - action histories;
 - amendments;
-- floor and committee roll calls with each member's vote.
+- floor and committee roll calls with each member's vote, where loaded (see Coverage);
+- a subject area for every bill, shared with Philadelphia's record.
 
 The record also covers the legislators involved, every House and Senate
 district, and the committees of both chambers. Each record is a plain-text
@@ -18,21 +20,31 @@ to [`phl-council-data`](https://github.com/phila-urban-future/phl-council-data)
 names and conventions. The data comes from
 [palegis.us](https://www.palegis.us/data).
 
-> **Growing.** The store holds 41 bills for now, from the 2023–24 and
-> 2025–26 sessions. The harvester that will load every bill in a session
-> is in progress; see [`docs/ORGANIZATION.md`](docs/ORGANIZATION.md).
+## Coverage
+
+- **Bills:** every regular session from 2015–16 through 2025–26, plus the
+  2023–24 special session. 2025–26 is as of November 30, 2026, when that
+  session ended. Daily updates for 2027–28 are not built yet.
+- **Votes:** each bill's action history includes the tally of every floor
+  and committee vote. **Member-by-member votes are loaded for only 43 roll
+  calls on 15 bills so far.** The rest are on palegis and coming next.
+- **Members:** everyone who sponsored or voted on a bill here, plus all 253
+  members seated for 2027–28.
+
+[`docs/DATA_NOTES.md`](docs/DATA_NOTES.md) has the details.
 
 ## What's here
 
 | Folder | One file per | Count |
 |---|---|---:|
-| [`bills/`](bills) `<session_year>/<bill_id>.toml` | bill or resolution, with its sponsors, printer's numbers, actions, amendments and roll calls | 41 |
-| [`members/`](members) `<member_id>.toml` | legislator who sponsored or voted on one of those bills, with their seats | 263 |
+| [`bills/`](bills) `<session_year>/<bill_id>.toml` | bill or resolution, with its sponsors, printer's numbers, actions, amendments and roll calls | 31,506 |
+| [`members/`](members) `<member_id>.toml` | legislator, with their seats | 530 |
 | [`districts/`](districts) `<map>/<district_id>.toml` | House or Senate district under the 2022 map, with population, counties, municipalities and Census facts | 253 |
 | [`district_shapes/`](district_shapes) `<map>/<chamber>.geojson` | district boundaries, one file per chamber | 2 |
 | [`committees/`](committees) `<chamber>/<code>.toml` | House or Senate committee, with its name and palegis page in each session, 2023-24 and 2025-26 | 56 |
-| [`memos/`](memos) `<session_year>/<memo_id>.toml` | co-sponsorship memo, with its text, when it circulated, its sponsors and the bill it became | 395 |
+| [`memos/`](memos) `<session_year>/<memo_id>.toml` | co-sponsorship memo, with its text, when it circulated, its sponsors and the bill it became | 554 |
 | [`leadership/`](leadership) `<session_year>/<chamber>/<post_id>.toml` | caucus leadership post for a session, with its holder, status and source | 34 |
+| [`taxonomy/bill_areas.csv`](taxonomy) | one row per bill: its subject area, built by published rules (see [`taxonomy/README.md`](taxonomy/README.md)) | 31,506 |
 
 The records are a [gitsheets](https://github.com/JarvusInnovations/gitsheets)
 store. Each folder is a *sheet* declared in [`.gitsheets/`](.gitsheets),
@@ -76,7 +88,7 @@ It says what is and isn't covered yet.
 Bill History export and writes one JSON record per bill, member and
 district. Its other inputs are:
 
-- `scripts/bill_list.csv`, which lists the bills to load;
+- with `--all`, every bill in the exports (how the store is built now), or the subset in `scripts/bill_list.csv`;
 - roll calls and districts collected earlier by
   [PA Housing Votes](https://github.com/jongeeting/pa-housing-votes) and
   [Transit Forward Philly](https://github.com/transit-forward-philly/data).
@@ -108,11 +120,11 @@ every record validates and is in canonical form.
 ## License
 
 - **Data** (`bills/`, `members/`, `districts/`, `district_shapes/`,
-  `committees/`) is
+  `committees/`, `memos/`, `leadership/`, `taxonomy/bill_areas.csv`) is
   licensed under [Creative Commons Attribution 4.0](LICENSE-DATA) (CC BY
   4.0). Credit *"Center for Philadelphia's Urban Future, Pennsylvania
   General Assembly legislative record"* and link to this repository.
-- **Code** (`scripts/`, `.gitsheets/`) is licensed under the
+- **Code** (`scripts/`, `harvester/`, `taxonomy/*.py`, `site/`, `.gitsheets/`) is licensed under the
   [Apache License 2.0](LICENSE).
 
 The license covers what this project adds: the compilation, cleaning,
