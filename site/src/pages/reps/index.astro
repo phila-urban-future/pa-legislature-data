@@ -1,0 +1,182 @@
+---
+// Your representatives: an address (geocoded by the U.S. Census Bureau), your current
+// location, or a tap on the map, then the House and Senate districts that contain it,
+// found in this repository's own district shapes, and who holds each seat.
+import Layout from "../../layouts/Layout.astro";
+import { getStore, holderOf, seatSession, sessionLabel } from "../../lib/data";
+const base = import.meta.env.BASE_URL.replace(/\/$/, "");
+const { districts } = getStore();
+const seat = seatSession();
+const prev = String(Number(seat) - 2);
+type Who = { id: string; name: string; party?: string };
+const who = (c: "house" | "senate", d: string, s: string): Who | undefined => {
+  const h = holderOf(c, d, s);
+  return h && { id: h.member.member_id, name: h.member.full_name, party: h.term.party };
+};
+// Everything the page needs per district, keyed "house-182".
+const info: Record<string, { now?: Who; before?: Who; county?: string; nest: { d: string; share: number }[] }> = {};
+for (const d of districts.values()) {
+  if (d.map !== "2022") continue;
+  const now = who(d.chamber, d.district, seat);
+  const before = who(d.chamber, d.district, prev);
+  info[d.district_id] = {
+    now, before: before && before.id !== now?.id ? before : undefined,
+    county: d.top_counties?.[0]?.name,
+    nest: (d.overlapping_districts ?? []).map((o) => ({
+      d: o.district,
+      share: (d.chamber === "house" ? o.share_of_house_district : o.share_of_senate_district) ?? 0,
+    })).sort((a, b) => b.share - a.share),
+  };
+}
+const payload = JSON.stringify({ base, seat: sessionLabel(seat), prev: sessionLabel(prev), info });
+---
+<Layout title="Your representatives" description="Find your Pennsylvania state representative and state senator by address.">
+  <h1>Your representatives</h1>
+  <p class="lede">Find the state representative and state senator for any address in Pennsylvania, and how your House district sits inside your Senate district.</p>
+
+  <form id="find" class="find" onsubmit="return false">
+    <label for="addr" class="sr">Address</label>
+    <input id="addr" name="addr" type="text" autocomplete="street-address" placeholder="Street address, city, PA" />
+    <button type="submit">Find</button>
+    <button type="button" id="here" class="secondary">Use my location</button>
+  </form>
+  <p class="small muted">The address you type goes to the U.S. Census Bureau&rsquo;s public geocoder to find its location. This site doesn&rsquo;t store it. &ldquo;Use my location&rdquo; stays in your browser. You can also tap the map.</p>
+  <p id="status" class="small" role="status"></p>
+
+  <div id="result" class="result" hidden>
+    <div class="who" id="who-house"></div>
+    <div class="who" id="who-senate"></div>
+  </div>
+  <p id="nest" class="small"></p>
+
+  <div id="repmap" class="repmap" data-payload={payload}></div>
+</Layout>
+
+<style>
+  .lede { font-size: 1.05rem; max-width: 760px; }
+  .find { display: flex; flex-wrap: wrap; gap: 8px; margin: 16px 0 6px; }
+  .find input { flex: 1 1 320px; padding: 10px 12px; font: inherit; border: 1px solid var(--line); border-radius: 6px; background: var(--card); }
+  .find button { padding: 10px 18px; font: inherit; font-weight: 600; border-radius: 6px; border: 1px solid var(--accent); background: var(--accent); color: #fff; cursor: pointer; }
+  .find button.secondary { background: transparent; color: var(--accent); }
+  .sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
+  .result { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 12px; margin: 16px 0 8px; }
+  .who { border: 1px solid var(--line); border-radius: 10px; padding: 14px 16px; background: var(--card); }
+  :global(.who h2) { margin: 0 0 4px; font-size: 0.85rem; text-transform: uppercase; letter-spacing: 0.05em; color: var(--muted); font-family: inherit; }
+  :global(.who .name) { font-size: 1.3rem; font-weight: 700; }
+  :global(.who p) { margin: 4px 0 0; }
+  .repmap { height: 460px; border: 1px solid var(--line); border-radius: 8px; margin-top: 16px; background: var(--panel); }
+</style>
+
+<script>
+  import maplibregl from "maplibre-gl";
+  import "maplibre-gl/dist/maplibre-gl.css";
+
+  type Who = { id: string; name: string; party?: string };
+  type Info = { now?: Who; before?: Who; county?: string; nest: { d: string; share: number }[] };
+  const el = document.getElementById("repmap")!;
+  const P = JSON.parse(el.dataset.payload!) as { base: string; seat: string; prev: string; info: Record<string, Info> };
+  const status = document.getElementById("status")!;
+  const shapes = (c: string) => fetch(`${P.base}/data/shapes/2022/${c}.geojson`).then((r) => r.json());
+  const ready = Promise.all([shapes("house"), shapes("senate")]);
+
+  // Point in polygon (ray casting) over Polygon and MultiPolygon rings; holes count against.
+  function inRing(x: number, y: number, ring: number[][]) {
+    let inside = false;
+    for (let i = 0, j = ring.length - 1; i < ring.length; j = i++) {
+      const [xi, yi] = ring[i], [xj, yj] = ring[j];
+      if ((yi > y) !== (yj > y) && x < ((xj - xi) * (y - yi)) / (yj - yi) + xi) inside = !inside;
+    }
+    return inside;
+  }
+  function contains(geom: any, x: number, y: number) {
+    const polys = geom.type === "Polygon" ? [geom.coordinates] : geom.coordinates;
+    return polys.some((rings: number[][][]) => inRing(x, y, rings[0]) && !rings.slice(1).some((h) => inRing(x, y, h)));
+  }
+  const find = (gj: any, x: number, y: number) => gj.features.find((f: any) => contains(f.geometry, x, y))?.properties.district as string | undefined;
+
+  const esc = (s: string) => s.replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]!));
+  const person = (w?: Who) => w
+    ? `<a class="name" href="${P.base}/members/${w.id}/">${esc(w.name)}</a> <span class="party-${w.party}">${w.party ?? ""}</span>`
+    : `<span class="muted">No member on record</span>`;
+  function card(chamber: "house" | "senate", d: string) {
+    const i = P.info[`${chamber}-${d}`] ?? { nest: [] };
+    const label = chamber === "house" ? "State representative" : "State senator";
+    return `<h2>${label} · <a href="${P.base}/districts/2022/${chamber}-${d}/">${chamber === "house" ? "House" : "Senate"} District ${d}</a></h2>
+      <div>${person(i.now)}</div>
+      <p class="small muted">${P.seat} session${i.county ? ` · ${esc(i.county)} County` : ""}</p>
+      ${i.before ? `<p class="small muted">${P.prev}: ${esc(i.before.name)} <span class="party-${i.before.party}">${i.before.party ?? ""}</span></p>` : ""}`;
+  }
+
+  let marker: maplibregl.Marker | null = null;
+  async function show(x: number, y: number, where: string) {
+    const [house, senate] = await ready;
+    const hd = find(house, x, y), sd = find(senate, x, y);
+    if (!hd || !sd) { status.textContent = `${where} isn't inside a Pennsylvania district.`; return; }
+    status.textContent = where;
+    document.getElementById("who-house")!.innerHTML = card("house", hd);
+    document.getElementById("who-senate")!.innerHTML = card("senate", sd);
+    (document.getElementById("result") as HTMLElement).hidden = false;
+    const inSenate = P.info[`house-${hd}`]?.nest.find((n) => n.d === sd);
+    const others = (P.info[`senate-${sd}`]?.nest ?? []).filter((n) => n.d !== hd).slice(0, 8).map((n) => `<a href="${P.base}/districts/2022/house-${n.d}/">${n.d}</a>`);
+    document.getElementById("nest")!.innerHTML =
+      `House District ${hd} ${inSenate && inSenate.share >= 0.95 ? "sits entirely inside" : `has ${Math.round((inSenate?.share ?? 0) * 100)}% of its land in`} Senate District ${sd}.` +
+      (others.length ? ` Other House districts in Senate District ${sd}: ${others.join(", ")}.` : "");
+    marker?.remove();
+    marker = new maplibregl.Marker({ color: "#6a1a49" }).setLngLat([x, y]).addTo(map);
+    map.easeTo({ center: [x, y], zoom: Math.max(map.getZoom(), 9) });
+    map.setFilter("hd-on", ["==", ["get", "district"], hd]);
+    map.setFilter("sd-on", ["==", ["get", "district"], sd]);
+  }
+
+  // The Census geocoder has no CORS header, so it's called as JSONP.
+  function geocode(address: string): Promise<{ x: number; y: number; matched: string } | null> {
+    return new Promise((resolve) => {
+      const cb = `cpufGeo${Date.now()}`;
+      const s = document.createElement("script");
+      (window as any)[cb] = (d: any) => {
+        const m = d?.result?.addressMatches?.[0];
+        resolve(m ? { x: m.coordinates.x, y: m.coordinates.y, matched: m.matchedAddress } : null);
+        delete (window as any)[cb]; s.remove();
+      };
+      s.onerror = () => { resolve(null); s.remove(); };
+      const q = /\bPA\b|pennsylvania/i.test(address) ? address : `${address}, PA`;
+      s.src = `https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=${encodeURIComponent(q)}&benchmark=Public_AR_Current&format=jsonp&callback=${cb}`;
+      document.head.appendChild(s);
+    });
+  }
+
+  const map = new maplibregl.Map({
+    container: el,
+    style: { version: 8, sources: {}, layers: [{ id: "bg", type: "background", paint: { "background-color": "#efe8e0" } }] },
+    center: [-77.6, 40.9], zoom: 6, attributionControl: false, dragRotate: false, cooperativeGestures: true,
+  });
+  map.addControl(new maplibregl.NavigationControl({ showCompass: false }));
+  map.on("load", async () => {
+    const [house, senate] = await ready;
+    map.fitBounds([[-80.52, 39.72], [-74.69, 42.27]], { padding: 12, duration: 0 });
+    map.addSource("hd", { type: "geojson", data: house });
+    map.addSource("sd", { type: "geojson", data: senate });
+    map.addLayer({ id: "hd-fill", type: "fill", source: "hd", paint: { "fill-color": "#ddd3c8", "fill-opacity": 0.9 } });
+    map.addLayer({ id: "hd-line", type: "line", source: "hd", paint: { "line-color": "#f7f2ec", "line-width": 0.6 } });
+    map.addLayer({ id: "hd-on", type: "fill", source: "hd", filter: ["==", ["get", "district"], ""], paint: { "fill-color": "#a78bfa", "fill-opacity": 0.75 } });
+    map.addLayer({ id: "sd-line", type: "line", source: "sd", paint: { "line-color": "#6a1a49", "line-width": 1, "line-opacity": 0.5 } });
+    map.addLayer({ id: "sd-on", type: "line", source: "sd", filter: ["==", ["get", "district"], ""], paint: { "line-color": "#6a1a49", "line-width": 3 } });
+    map.on("click", (e) => show(e.lngLat.lng, e.lngLat.lat, "The point you tapped"));
+  });
+
+  document.getElementById("find")!.addEventListener("submit", async () => {
+    const a = (document.getElementById("addr") as HTMLInputElement).value.trim();
+    if (!a) return;
+    status.textContent = "Looking up the address…";
+    const g = await geocode(a);
+    if (!g) { status.textContent = "The Census geocoder couldn't find that address. Try adding the city and ZIP, or tap the map."; return; }
+    show(g.x, g.y, g.matched);
+  });
+  document.getElementById("here")!.addEventListener("click", () => {
+    if (!navigator.geolocation) { status.textContent = "Your browser can't share its location."; return; }
+    status.textContent = "Finding your location…";
+    navigator.geolocation.getCurrentPosition(
+      (p) => show(p.coords.longitude, p.coords.latitude, "Your current location"),
+      () => { status.textContent = "Location wasn't shared. Type an address or tap the map instead."; });
+  });
+</script>
