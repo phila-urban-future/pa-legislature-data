@@ -49,6 +49,98 @@ class Roster(tempfile.TemporaryDirectory):
         return str(Path(self.name) / "records")
 
 
+def committed_members(people):
+    """A temporary committed members sheet. people: (member_id, full_name, chamber, district, party, bio)."""
+    d = tempfile.TemporaryDirectory()
+    for mid, name, chamber, district, party, bio in people:
+        Path(d.name, f"{mid}.toml").write_text(
+            f'member_id = "{mid}"\nfull_name = "{name}"\npalegis_names = ["{name}"]\nnote = "outside the roster"\n'
+            + (f'palegis_bio_id = "{bio}"\n' if bio else "")
+            + f'\n[[terms]]\nchamber = "{chamber}"\ndistrict = "{district}"\nparty = "{party}"\nsession_year = "2025"\n')
+    return d
+
+
+class CommittedIdsWin(unittest.TestCase):
+    def test_a_committed_id_is_reused_whatever_order_people_are_met_in(self):
+        with Roster() as r, committed_members([("killion", "Killion", "house", "168", "R", "")]) as c:
+            for order in (("senate", "house"), ("house", "senate")):
+                m = I.Members(r.path, c)
+                got = {ch: m.resolve(ch, "9" if ch == "senate" else "168", "KILLION", "R", "2025") for ch in order}
+                self.assertEqual(got["house"], "killion", order)
+                self.assertNotEqual(got["senate"], "killion", order)
+
+    def test_two_committed_people_who_could_be_this_one_stop_the_load(self):
+        with Roster() as r, committed_members([("lewis_a", "A. Lewis", "house", "1", "D", ""),
+                                               ("lewis_b", "B. Lewis", "house", "1", "D", "")]) as c:
+            m = I.Members(r.path, c)
+            with self.assertRaises(SystemExit):
+                m.resolve("house", "1", "LEWIS", "D", "2025")
+
+    def test_a_new_person_never_takes_a_committed_id(self):
+        with Roster() as r, committed_members([("smith", "Smith", "house", "5", "R", "")]) as c:
+            m = I.Members(r.path, c)
+            self.assertNotEqual(m.resolve("house", "77", "SMITH", "D", "2025"), "smith")
+
+
+class Names(unittest.TestCase):
+    def test_an_initial_glued_to_the_surname_is_two_words(self):
+        self.assertEqual(I.name_parts("J.HARRIS"), ("j", "harris"))
+        self.assertEqual(I.name_parts("M. MACKENZIE"), ("m", "mackenzie"))
+
+    def test_a_glued_initial_matches_the_roster_member(self):
+        with Roster([("Jordan Harris", "Harris", "house", "186", "D", "7")]) as r:
+            m = I.Members(r.path)
+            self.assertEqual(m.resolve("house", "186", "J.HARRIS", "D", "2023"), "harris")
+
+
+def sponsored_bill(names):
+    sp = "".join(f'<sponsor sequenceNumber="{i + 1:02d}" party="D" body="H" districtNumber="{i + 10}">{n}</sponsor>'
+                 for i, n in enumerate(names))
+    return (bill_xml("H", "B", "0001").replace("<sponsors/>", f"<sponsors>{sp}</sponsors>"))
+
+
+class Sponsors(unittest.TestCase):
+    def build(self, names):
+        with tempfile.TemporaryDirectory() as d, Roster() as r:
+            f = write(d, "a.xml", [sponsored_bill(names)])
+            return list(I.load_history([f], None, I.Members(r.path)).values())[0]
+
+    def test_a_withdrawn_prime_sponsor_is_not_a_member_and_leaves_no_prime(self):
+        rec = self.build(["PRIME SPONSOR WITHDREW", "NELSON"])
+        self.assertNotIn("prime_sponsor", rec)
+        self.assertEqual([s["role"] for s in rec["sponsors"]], ["co"])
+
+    def test_sponsors_withdrawn_is_not_a_member(self):
+        rec = self.build(["NELSON", "SPONSORS WITHDRAWN"])
+        self.assertEqual(len(rec["sponsors"]), 1)
+        self.assertEqual(rec["prime_sponsor"], rec["sponsors"][0]["member_id"])
+
+
+def rc(chamber="house", kind="committee", tally="22-15", votes=None, **kw):
+    return {"chamber": chamber, "kind": kind, "tally": tally, "votes": votes or {"a": "Ayes", "b": "Nays"}, **kw}
+
+
+class RollCalls(unittest.TestCase):
+    def test_the_same_vote_from_two_sources_is_kept_once(self):
+        bills = {("2025", "hb1"): {}}
+        I.attach_roll_calls(bills, [{("2025", "hb1"): [rc(committee_code="62", rc_number=751)]},
+                                    {("2025", "hb1"): [rc(date="2025-06-16", motion="Re-report")]}])
+        self.assertEqual(len(bills[("2025", "hb1")]["roll_calls"]), 1)
+
+    def test_a_roll_call_number_repeated_in_another_session_or_bill_is_kept(self):
+        a, b = ("2023", "hb1"), ("2025", "hb1")
+        bills = {a: {}, b: {}}
+        I.attach_roll_calls(bills, [{a: [rc(kind="floor", rc_number=13, votes={"a": "Ayes"})],
+                                     b: [rc(kind="floor", rc_number=13, votes={"b": "Nays"})]}])
+        self.assertEqual((len(bills[a]["roll_calls"]), len(bills[b]["roll_calls"])), (1, 1))
+
+    def test_different_votes_on_one_bill_are_both_kept(self):
+        bills = {("2025", "hb1"): {}}
+        I.attach_roll_calls(bills, [{("2025", "hb1"): [rc(rc_number=1, committee_code="1"),
+                                                      rc(rc_number=2, committee_code="1", votes={"a": "Nays"})]}])
+        self.assertEqual(len(bills[("2025", "hb1")]["roll_calls"]), 2)
+
+
 class LoadHistory(unittest.TestCase):
     def setUp(self):
         self.d = tempfile.TemporaryDirectory()
@@ -68,6 +160,12 @@ class LoadHistory(unittest.TestCase):
         f = write(self.d.name, "a.xml", [bill_xml("H", "B", "0001")], total=2)
         with self.assertRaises(SystemExit):
             I.load_history([f], None, self.members)
+
+    def test_a_file_with_no_document_count_cannot_be_checked_and_stops(self):
+        path = Path(self.d.name) / "a.xml"
+        path.write_text("<historyExport><session>" + bill_xml("H", "B", "0001") + "</session></historyExport>")
+        with self.assertRaises(SystemExit):
+            I.load_history([str(path)], None, self.members)
 
     def test_a_bill_listed_twice_stops_the_load(self):
         f = write(self.d.name, "a.xml", [bill_xml("H", "B", "0001"), bill_xml("H", "B", "0001")])

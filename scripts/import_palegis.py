@@ -75,15 +75,22 @@ def bill_key(palegis_type, number, special="0"):
 # --------------------------------------------------------------------------- members
 
 SUFFIX = {"jr", "sr", "ii", "iii", "iv"}
+# Text palegis puts in a sponsor list when a sponsor withdrew: not a legislator, never a member record.
+PLACEHOLDER = re.compile(r"^(?:prime\s+)?sponsors?\s+withdr(?:awn|ew)$", re.I)
 # Districts were redrawn for the 2022 elections; sessions from 2023-0 on use that map.
 # A district number means a different place under each map, so (map, chamber,
 # district) is the key that joins a member's term to districts/.
 MAP_2022 = "2022"
 
 
+def spaced(printed):
+    """'J.HARRIS' -> 'J. HARRIS': palegis sometimes prints an initial glued to the surname."""
+    return re.sub(r"\b([A-Za-z])\.(?=[A-Za-z])", r"\1. ", printed)
+
+
 def name_parts(printed):
     """'M. MACKENZIE' -> ('m', 'mackenzie'); 'John Inglis III' -> ('j', 'inglis')."""
-    words = [w for w in re.split(r"[\s,]+", printed.strip()) if slug(w) not in SUFFIX and w]
+    words = [w for w in re.split(r"[\s,]+", spaced(printed).strip()) if slug(w) not in SUFFIX and w]
     last = slug(words[-1]) if words else ""
     first = slug(words[0])[:1] if len(words) > 1 else None
     return first, last
@@ -106,8 +113,9 @@ class Members:
     identity until a verified bridge to the roster exists.
     """
 
-    def __init__(self, roster_dir):
+    def __init__(self, roster_dir, committed_dir=None):
         self.roster = []
+        self.committed = []  # people outside the roster, as already committed: their ids are permanent
         self.outside = []
         self.conflicts = []  # two districts for one member in one chamber and session: a wrong merge
         self.people = {}     # member_id -> record
@@ -127,6 +135,16 @@ class Members:
         # A surname shared by two roster members is never used bare, so a later
         # arrival with that surname also gets a first name.
         self.taken = {p["member_id"] for p in self.roster} | {p["last"] for p in self.roster}
+        for f in sorted(Path(committed_dir).glob("*.toml")) if committed_dir and Path(committed_dir).is_dir() else []:
+            c = tomllib.loads(f.read_text())
+            self.taken.add(c["member_id"])
+            if c.get("note"):
+                first, last = name_parts((c.get("palegis_names") or [c["full_name"]])[0])
+                self.committed.append({"member_id": c["member_id"], "full_name": c["full_name"], "last": last,
+                                       "first": first, "bio_id": c.get("palegis_bio_id"), "note": c["note"],
+                                       "chambers": {t["chamber"] for t in c.get("terms", [])},
+                                       "districts": {t["district"] for t in c.get("terms", []) if t.get("district")},
+                                       "party": next((t["party"] for t in c.get("terms", []) if t.get("party")), None)})
 
     def find(self, pool, chamber, district, first, last, bio_id):
         if bio_id:
@@ -168,8 +186,27 @@ class Members:
             t["party"] = party or p["party"]
         return p["member_id"]
 
+    def committed_id(self, chamber, district, first, last, bio_id):
+        """The id this person already has in the committed members sheet, or None. Ids are permanent and are
+        never remade from the order files happen to be read in. Two possible people is an error, not a guess."""
+        hit = [c for c in self.committed if c["last"] == last and chamber in c["chambers"]
+               and (not bio_id or not c["bio_id"] or c["bio_id"] == bio_id)
+               and (not first or not c["first"] or c["first"] == first)
+               and (not district or not c["districts"] or district in c["districts"])]
+        if len(hit) > 1:
+            raise SystemExit(f"{last} ({chamber} {district}): more than one committed member could be this "
+                             f"person: {sorted(c['member_id'] for c in hit)}")
+        return hit[0] if hit else None
+
     def add_outside(self, chamber, district, printed, first, last, party, bio_id):
         full = printed if printed != printed.upper() else printed.title()
+        known = self.committed_id(chamber, district, first, last, bio_id)
+        if known:
+            p = {"member_id": known["member_id"], "full_name": known["full_name"], "last": last, "first": first,
+                 "chamber": chamber, "district": district, "party": party, "bio_id": bio_id or known["bio_id"],
+                 "note": known["note"]}
+            self.outside.append(p)
+            return p
         mid = last
         if mid in self.taken:
             mid = f"{last}_{slug(full.split()[0])}" if len(full.split()) > 1 and len(full.split()[0]) > 2 \
@@ -239,7 +276,11 @@ def bill_record(b, members):
         rec["cosponsorship_memo_title"] = (memo.text or "").strip()
 
     sponsors = []
-    for i, s in enumerate(sorted(b.iter("sponsor"), key=lambda s: int(s.get("sequenceNumber")))):
+    listed = sorted(b.iter("sponsor"), key=lambda s: int(s.get("sequenceNumber")))
+    prime_withdrew = bool(listed) and bool(PLACEHOLDER.match(listed[0].text.strip()))
+    for i, s in enumerate(listed):
+        if PLACEHOLDER.match(s.text.strip()):
+            continue
         # The 2023-24 export spells the attribute "distictNumber".
         district = s.get("districtNumber") or s.get("distictNumber")
         mid = members.resolve(CHAMBER[s.get("body")], district, s.text.strip(),
@@ -247,7 +288,8 @@ def bill_record(b, members):
         sponsors.append({"member_id": mid, "palegis_name": s.text.strip(),
                          "role": "prime" if i == 0 else "co", "seq": i})
     if sponsors:
-        rec["prime_sponsor"] = sponsors[0]["member_id"]
+        if sponsors[0]["role"] == "prime":
+            rec["prime_sponsor"] = sponsors[0]["member_id"]
         rec["sponsors"] = sponsors
 
     rec["printers_numbers"] = [
@@ -437,6 +479,30 @@ def write_ndjson(path, records):
 
 # --------------------------------------------------------------------------- main
 
+def attach_roll_calls(bills, sources):
+    """Attach each source's roll calls to the loaded bills, once per vote.
+
+    Two keys catch a repeat: the numbered identity (bill, chamber, kind, committee code, roll-call number), or,
+    when a source has no number, its url, date and motion. The same vote also reaches us from two sources with
+    different keys, so identical chamber, tally and member-by-member votes on one bill is also a repeat."""
+    seen = set()
+    for source in sources:
+        for key, rcs in source.items():
+            if key not in bills:
+                continue
+            for rc in rcs:
+                ident = (key, rc["chamber"], rc["kind"], rc.get("committee_code"), rc.get("rc_number")) \
+                    if rc.get("rc_number") is not None else \
+                    (key, rc["chamber"], rc["kind"], rc.get("url"), rc.get("date"), rc.get("motion"))
+                if ident in seen:
+                    continue
+                if any(x["chamber"] == rc["chamber"] and x["tally"] == rc["tally"] and x["votes"] == rc["votes"]
+                       for x in bills[key].get("roll_calls", [])):
+                    continue
+                seen.add(ident)
+                bills[key].setdefault("roll_calls", []).append(rc)
+
+
 # The store holds bills and resolutions. A Bill History export also lists a few administrative documents per
 # session (discharge resolutions, regulatory-review resolutions, an annex report, a higher-education property
 # request): no title, no actions, and outside the schema. They are skipped, counted and printed, never silent.
@@ -468,7 +534,9 @@ def load_history(paths, want, members, skipped=None):
                 raise SystemExit(f"{path}: {key} appears twice")
             bills[key] = bill_record(b, members)
         total = root.get("totalDocuments")
-        if total is not None and int(total) != n:
+        if total is None:
+            raise SystemExit(f"{path}: no totalDocuments attribute, so the file cannot be checked for truncation")
+        if int(total) != n:
             raise SystemExit(f"{path}: the file says {total} documents and {n} were read")
     return bills
 
@@ -487,6 +555,8 @@ def main():
     ap.add_argument("--seated", nargs="*", default=[],
                     help="harvester/roster.py output, one file per session")
     ap.add_argument("--boundaries", help="needed unless --no-districts")
+    ap.add_argument("--committed-members", default=root / "members",
+                    help="the committed members sheet: ids already there are permanent and win")
     ap.add_argument("--no-districts", action="store_true",
                     help="write bills and members only; districts are left as committed (loaders skip the sheet)")
     ap.add_argument("--history", nargs="+", required=True)
@@ -497,7 +567,7 @@ def main():
     args = ap.parse_args()
 
     want = None if args.all else wanted(args.bill_list)
-    members = Members(args.roster)
+    members = Members(args.roster, args.committed_members)
     # Seated rosters go first: they carry palegis's bio ID and full name, so a new member's id is made from
     # their full name rather than from a sponsor list's "D. MILLER".
     for path in args.seated:
@@ -512,26 +582,19 @@ def main():
     # name seen and is permanent, so roll calls go first: Dan Miller must be miller_dan, not miller_h42.
     rc_sources = (rollcalls_phv(args.rollcalls, members), rollcalls_tfp(args.tfp_votes, members))
     skipped = Counter()
-    bills = load_history(args.history, want, members, skipped)
+    # Canonical order (the file names carry the session), so the same inputs always mint the same ids.
+    bills = load_history(sorted(args.history, key=lambda p: Path(p).name), want, members, skipped)
 
-    seen = set()
-    for source in rc_sources:
-        for key, rcs in source.items():
-            if key not in bills:
-                continue
-            for rc in rcs:
-                ident = (rc["chamber"], rc["kind"], rc.get("committee_code"), rc.get("rc_number"))
-                if ident in seen:
-                    continue
-                seen.add(ident)
-                bills[key].setdefault("roll_calls", []).append(rc)
+    attach_roll_calls(bills, rc_sources)
 
     out = Path(args.out)
     write_ndjson(out / "bills.ndjson", (bills[k] for k in sorted(bills)))
     write_ndjson(out / "members.ndjson", (rec for _, rec in members.records()))
 
     districts = []
-    if not args.no_districts:
+    if args.no_districts:
+        (out / "districts.ndjson").unlink(missing_ok=True)   # a stale file would be loaded as if it were new
+    else:
         if not args.boundaries:
             raise SystemExit("--boundaries is required unless --no-districts is given")
         for chamber, rec, geo in district_records(args.boundaries):
