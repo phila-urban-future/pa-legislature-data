@@ -1,0 +1,36 @@
+chamber = "house"
+circulated_date = "2026-12-03"
+circulated_to = "All House Members"
+circulated_utc = "2026-12-03T19:43:00Z"
+last_updated_utc = "2026-12-03T19:47:00Z"
+memo_id = "50288"
+prime_sponsor = "kinkead"
+session_year = "2027"
+text = """
+Data from the Pennsylvania Insurance Department notes that in 2024, individual market qualified health plans denied more than three million claims in Pennsylvania. These denials may have been issued for a variety of reasons, including administrative reasons, concerns regarding medical necessity, or even as cost control measures through prior authorization. However, adverse benefit determinations in health care have serious, sometimes life-threatening, consequences. Covered people being seriously injured or dying because they were denied coverage for medically necessary care is unacceptable, and insurers must be held accountable for harm that occurs due to these benefit determinations.
+
+As such, we plan to reintroduce legislation (previously HB 2611 of 2025-2026) to add a category of aggravated assault that would apply to Chief Executive Officers (CEOs) of insurance companies if a covered person is caused serious bodily injury or dies as the result of an adverse benefit determination for a medically necessary service. Our bill will establish a penalty for CEOs whose companies are responsible for harm or death and will consequently help ensure that covered people receive the care they need.
+
+Please join us in this effort to hold insurance companies and their CEOs accountable for serious injuries or deaths caused by adverse benefit determinations.
+
+The following Members co-sponsored HB 2611 last session: Rivera, Guzman, Hill-Evans, Parker, Waxman, Probst, Guenst, Hohenstein, McNeill, and Mayes."""
+title = "Denied Claims Accountability for Insurers (previously 2611)"
+url = "https://www.palegis.us/house/co-sponsorship/memo?memoID=50288"
+
+[[sponsors]]
+district = "20"
+member_id = "kinkead"
+palegis_bio_id = "1896"
+palegis_name = "Emily Kinkead"
+party = "D"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+district = "26"
+member_id = "friel"
+palegis_bio_id = "1942"
+palegis_name = "Paul Friel"
+party = "D"
+role = "prime"
+seq = 1

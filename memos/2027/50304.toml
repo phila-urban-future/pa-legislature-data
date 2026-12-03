@@ -1,0 +1,56 @@
+chamber = "senate"
+circulated_date = "2026-12-03"
+circulated_to = "All Senate Members"
+circulated_utc = "2026-12-03T20:24:00Z"
+last_updated_utc = "2026-12-03T20:25:00Z"
+memo_id = "50304"
+prime_sponsor = "mastriano"
+session_year = "2027"
+text = """
+In the near future, we will reintroduce SB 1428, which would increase the revenues for the Veterans Trust Fund through Special Veterans License Plates.
+
+The Veterans Trust Fund assists and supports Pennsylvania veterans and their families. According to the PA Department of Miliary & Veterans Affairs, the solvency of the Veterans Trust Fund is in question without dedicated sustainable sources of funding.
+
+Our legislation would increase the fees nominally ($5) for approximately 50 military and veterans license plates -- with the proceeds going to the State Veterans Trust Fund. Additionally, Veterans would be able to purchase these special license plates for their motor homes or trailers.
+
+Last Session, SB 1428 was sponsored by Senators Mastriano, Dush, Pennycuick, Robinson, Rothman, Yaw, Fontana and Vogel.
+
+Please join us in sponsoring this important measure -- “Veterans Helping Veterans.”"""
+title = "Veterans Helping Veterans"
+url = "https://www.palegis.us/senate/co-sponsorship/memo?memoID=50304"
+
+[[sponsors]]
+district = "33"
+member_id = "mastriano"
+palegis_bio_id = "1869"
+palegis_name = "Doug Mastriano"
+party = "R"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+district = "25"
+member_id = "dush"
+palegis_bio_id = "1687"
+palegis_name = "Cris Dush"
+party = "R"
+role = "prime"
+seq = 1
+
+[[sponsors]]
+district = "37"
+member_id = "dush"
+palegis_bio_id = "1687"
+palegis_name = "Devlin Robinson"
+party = "R"
+role = "prime"
+seq = 2
+
+[[sponsors]]
+district = "23"
+member_id = "robinson"
+palegis_bio_id = "1924"
+palegis_name = "Gene Yaw"
+party = "R"
+role = "prime"
+seq = 3

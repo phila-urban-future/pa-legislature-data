@@ -1,0 +1,43 @@
+chamber = "house"
+circulated_date = "2026-12-03"
+circulated_to = "All House Members"
+circulated_utc = "2026-12-03T19:19:00Z"
+last_updated_utc = "2026-12-03T19:20:00Z"
+memo_id = "50276"
+prime_sponsor = "scott"
+session_year = "2027"
+text = """
+Increased premium costs beginning in 2027 are driving thousands of people across our state to drop their health insurance coverage. For many, this means more susceptibility to both health and financial risks, leaving their families teetering on the brink of financial ruin if, or when, unexpected hospital trips or medical bills come. It is clear that we need a new system of health insurance coverage that our constituents can rely on.
+
+It is for those reasons that we plan to introduce legislation to establish a program to guarantee health insurance to all Pennsylvania residents, similar to Medicare for All proposals on the federal level. Our legislation will protect the care of thousands of Pennsylvanians who are struggling to pay their current premiums, those who have dropped their coverage, and those who were previously uninsured, while also bolstering our struggling health care system.
+
+Please join us in co-sponsoring this legislation to guarantee affordable health insurance for every resident of our Commonwealth."""
+title = "Universal Healthcare"
+url = "https://www.palegis.us/house/co-sponsorship/memo?memoID=50276"
+
+[[sponsors]]
+district = "54"
+member_id = "scott"
+palegis_bio_id = "1950"
+palegis_name = "Greg Scott"
+party = "D"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+district = "21"
+member_id = "powell"
+palegis_bio_id = "2016"
+palegis_name = "Lindsay Powell"
+party = "D"
+role = "prime"
+seq = 1
+
+[[sponsors]]
+district = "194"
+member_id = "powell"
+palegis_bio_id = "2016"
+palegis_name = "Tarik Khan"
+party = "D"
+role = "prime"
+seq = 2

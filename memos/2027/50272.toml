@@ -1,0 +1,24 @@
+chamber = "house"
+circulated_date = "2026-12-03"
+circulated_to = "All House Members"
+circulated_utc = "2026-12-03T19:01:00Z"
+memo_id = "50272"
+prime_sponsor = "scott"
+session_year = "2027"
+text = """
+In recent years, car owners in Pennsylvania have seen their auto insurance prices rise sharply, including a 38% increase from 2023-2024. That increase was the fourth highest of any state that year.
+
+It is for these reasons that I will be introducing legislation that would cap the amount an insurance company can increase vehicle insurance premiums annually for drivers who have gone without a motor vehicle-related conviction and no at-fault accidents in the policy year. In doing so, this legislation will aim to keep as much money in Pennsylvanians’ pockets as possible by minimizing excessive premium increases.
+
+Please join me in co-sponsoring this crucial legislation to combat the ever-increasing vehicle insurance premiums that Pennsylvanians experience yearly."""
+title = "Capping Vehicle Insurance Premiums"
+url = "https://www.palegis.us/house/co-sponsorship/memo?memoID=50272"
+
+[[sponsors]]
+district = "54"
+member_id = "scott"
+palegis_bio_id = "1950"
+palegis_name = "Greg Scott"
+party = "D"
+role = "prime"
+seq = 0

@@ -1,0 +1,34 @@
+chamber = "house"
+circulated_date = "2026-12-03"
+circulated_to = "All House Members"
+circulated_utc = "2026-12-03T19:48:00Z"
+last_updated_utc = "2026-12-03T19:49:00Z"
+memo_id = "50291"
+prime_sponsor = "waxman"
+session_year = "2027"
+text = """
+Broadcast workers are not only individuals in front of the camera like the local news station reporter, anchor, sportscaster, or meteorologist, but also the producers and editors working behind the scenes for local television and radio stations. These individuals are too often subject to non-compete agreements with their employers. Non-compete agreements restrict broadcast workers from seeking other employment opportunities for a certain timeframe or in a specific geographic location. These restrictions keep broadcast workers from seeking out potentially better employment opportunities.
+
+In the near future, we will be reintroducing former House Bill 2558, legislation that would prohibit non-compete agreements in the contracts of broadcast workers if that agreement restricts the broadcast worker from moving to a new employer or performing services within a specific geographic area. This bill would also void any existing non-compete agreement between a broadcast worker and their employer.
+
+Now more than ever, the public needs access to quality journalists and broadcasters. Non-compete agreements unfairly penalize these workers. Please join us in supporting our broadcasters by co-sponsoring this important legislation."""
+title = "Prohibiting Non-Compete Agreements for Broadcast Workers"
+url = "https://www.palegis.us/house/co-sponsorship/memo?memoID=50291"
+
+[[sponsors]]
+district = "182"
+member_id = "waxman"
+palegis_bio_id = "1981"
+palegis_name = "Ben Waxman"
+party = "D"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+district = "180"
+member_id = "giral"
+palegis_bio_id = "1980"
+palegis_name = "Jose Giral"
+party = "D"
+role = "prime"
+seq = 1

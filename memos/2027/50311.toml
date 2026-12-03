@@ -1,0 +1,48 @@
+chamber = "house"
+circulated_date = "2026-12-03"
+circulated_to = "All House Members"
+circulated_utc = "2026-12-03T21:14:00Z"
+last_updated_utc = "2026-12-03T21:15:00Z"
+memo_id = "50311"
+prime_sponsor = "zimmerman"
+session_year = "2027"
+text = """
+Currently, there are over 2,600 municipal authorities across the Commonwealth that manage and directly raise funds from our constituents. The governing bodies of municipal authorities can alter the authority’s rates or rules without having to go before the voters. Municipal authorities, which have the power to reach into our wallets, should not operate without voter oversight.
+
+In the near future, we will be reintroducing legislation to provide for the election of municipal authority board members. Authorities incorporated by one municipality will have a board of five members. Authorities incorporated by two or more municipalities will have a board of at least five members. Three will be elected from the authority at large and one from each municipality that incorporated or joined.
+
+Terms will be six years with one-third of the board up for election every municipal election.
+
+We hope you will cosponsor this important piece of legislation to let the voters have oversight of their municipal authorities.
+
+Previous cosponsors of HB 1196 (2025-2026):
+
+KRUPA
+
+,
+
+MOUL
+
+and
+
+GILLEN"""
+title = "Electing Municipal Authority Board Members (former HB 1196, 2025-2026)"
+url = "https://www.palegis.us/house/co-sponsorship/memo?memoID=50311"
+
+[[sponsors]]
+district = "99"
+member_id = "zimmerman"
+palegis_bio_id = "1711"
+palegis_name = "David Zimmerman"
+party = "R"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+district = "100"
+member_id = "nissley"
+palegis_bio_id = "2070"
+palegis_name = "Dave Nissley"
+party = "R"
+role = "prime"
+seq = 1

@@ -1,0 +1,35 @@
+chamber = "house"
+circulated_date = "2026-12-03"
+circulated_to = "All House Members"
+circulated_utc = "2026-12-03T20:11:00Z"
+memo_id = "50302"
+prime_sponsor = "merski"
+session_year = "2027"
+text = """
+Artificial intelligence (AI) and deepfake technology are becoming increasingly sophisticated and accessible. As a result, individuals face a growing risk of having their voice, image, or likeness replicated and disseminated without their knowledge or consent, creating new opportunities for fraud, deception, harassment, and other harmful conduct.
+
+As AI technology continues to evolve and become more widely used, it is incumbent upon us to take proactive measures to combat disinformation and protect individuals from the unauthorized creation and distribution of artificially generated impersonations.
+
+For this reason, we are introducing legislation to establish the offense of unauthorized dissemination of an artificially generated impersonation of an individual. Under this legislation, a person who knowingly disseminates an AI-generated or computer-generated impersonation of another individual without that individual's consent would commit a misdemeanor of the first degree. If the dissemination is undertaken with the intent to defraud or injure another person, the offense would be graded as a felony of the third degree.
+
+Please join us in supporting this important legislation."""
+title = "Unauthorized Dissemination of Artificially Generated Impersonations or Deepfakes"
+url = "https://www.palegis.us/house/co-sponsorship/memo?memoID=50302"
+
+[[sponsors]]
+district = "2"
+member_id = "merski"
+palegis_bio_id = "1822"
+palegis_name = "Robert Merski"
+party = "D"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+district = "156"
+member_id = "pielli"
+palegis_bio_id = "1975"
+palegis_name = "Chris Pielli"
+party = "D"
+role = "prime"
+seq = 1

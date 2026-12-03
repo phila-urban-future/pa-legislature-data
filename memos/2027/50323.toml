@@ -1,0 +1,51 @@
+chamber = "house"
+circulated_date = "2026-12-03"
+circulated_to = "All House Members"
+circulated_utc = "2026-12-03T21:46:00Z"
+memo_id = "50323"
+prime_sponsor = "gallagher"
+session_year = "2027"
+text = """
+Colorectal cancer is the second most deadly type of cancer and occurs more frequently now in adults aged 55 and under. In Pennsylvania, colorectal cancer rates are higher than the national average. In rural parts of our commonwealth, the incidence of colon cancer is higher than in urban or suburban areas, and rural Pennsylvanians are also more likely to die of colorectal cancer. These disparities are primarily due to a lack of screening, often due to insurance coverage.
+
+Early detection of colorectal cancer is essential because 90% of patients who are diagnosed early survive. While the most common symptoms include blood in the stool, lower abdominal pain, changes in bowel habits, narrow stools, and unexplained weight loss, colorectal cancer is often known as the “silent killer” because people may not have or recognize symptoms. Several states, like New Jersey, offer a free early detection program to allow free cancer screenings for colorectal cancer, breast, and cervical cancer for people who are uninsured or underinsured. Pennsylvania offers an early detection program for breast and cervical cancer, which the Centers for Disease Control and Prevention (CDC) funds. Pennsylvania’s early detection program, however, does not include cervical cancer. Our bill will simply expand Pennsylvania’s existing program to cover colorectal cancer screening.
+
+Please join us in saving hundreds of Pennsylvania lives by clicking on to co-sponsor this important legislation."""
+title = "Supporting Lifesaving Colorectal Cancer Screenings in the Commonwealth"
+url = "https://www.palegis.us/house/co-sponsorship/memo?memoID=50323"
+
+[[sponsors]]
+district = "173"
+member_id = "gallagher"
+palegis_bio_id = "1978"
+palegis_name = "Pat Gallagher"
+party = "D"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+district = "186"
+member_id = "harris_jordan"
+palegis_bio_id = "1633"
+palegis_name = "Jordan Harris"
+party = "D"
+role = "prime"
+seq = 1
+
+[[sponsors]]
+district = "23"
+member_id = "harris_jordan"
+palegis_bio_id = "1633"
+palegis_name = "Dan Frankel"
+party = "D"
+role = "prime"
+seq = 2
+
+[[sponsors]]
+district = "194"
+member_id = "frankel"
+palegis_bio_id = "84"
+palegis_name = "Tarik Khan"
+party = "D"
+role = "prime"
+seq = 3

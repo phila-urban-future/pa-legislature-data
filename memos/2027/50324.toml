@@ -1,0 +1,33 @@
+chamber = "house"
+circulated_date = "2026-12-03"
+circulated_to = "All House Members"
+circulated_utc = "2026-12-03T21:46:00Z"
+memo_id = "50324"
+prime_sponsor = "gallagher"
+session_year = "2027"
+text = """
+The PA-529 program has a proven track record of success. It has helped families save for college and career-technical education, with more than 300,000 accounts that are worth $7.8 billion in contributions and investment growth.
+
+In 2017, a change to federal law allowed 529 plans to be used for K-12 tuition, in addition to post-secondary expenses. The PA Treasury needs expanded authority to fully administer these federal changes. Therefore, my legislation would update the Tuition Account Programs and College Savings Bond Act (TAP Act) to align the provisions of the PA-529 program and the Treasury’s administrative capacity with federal law. This would allow families to use the successful PA-529 program to save for all stages of their child’s education. Our legislation will also move the Keystone Scholars Grant Program, which gives every child born to a Pennsylvania family a $100 education investment, from the Fiscal Code into the TAP Act.
+
+Please join us in co-sponsoring this important bill so that we may ensure families can make use of the full spectrum of PA-529 benefits."""
+title = "529 TAP Accounts/Keystone Scholars"
+url = "https://www.palegis.us/house/co-sponsorship/memo?memoID=50324"
+
+[[sponsors]]
+district = "173"
+member_id = "gallagher"
+palegis_bio_id = "1978"
+palegis_name = "Pat Gallagher"
+party = "D"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+district = "178"
+member_id = "marcell"
+palegis_bio_id = "1979"
+palegis_name = "Kristin Marcell"
+party = "R"
+role = "prime"
+seq = 1

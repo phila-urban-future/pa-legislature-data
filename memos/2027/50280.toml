@@ -1,0 +1,37 @@
+chamber = "house"
+circulated_date = "2026-12-03"
+circulated_to = "All House Members"
+circulated_utc = "2026-12-03T19:27:00Z"
+memo_id = "50280"
+prime_sponsor = "scott"
+session_year = "2027"
+text = """
+Currently, our Pennsylvania National Guard members face gaps in healthcare coverage under TRICARE Reserve Select (TRS), a premium-based insurance plan available for certain members of the Selected Reserve and their families. While TRS provides health and vision benefits, it excludes dental coverage for our service members.
+
+I will soon be introducing legislation to establish a TRICARE Premium Reimbursement Grant Program within the Department of Military and Veterans Affairs. My bill would provide eligible Pennsylvania National Guard members and their families with reimbursement grants covering up to $60 per month for premiums paid under the TRS Program.
+
+Additionally, I will be introducing a resolution urging Congress to expand TRS eligibility to include members of reserve components of the Armed Forces who are enrolled or eligible to enroll in the Federal Employees Health Benefits Program. This current exclusion disincentivizes federal government employment and penalizes members of the Selected Reserve who serve the federal government in civilian capacities. Expanding TRS eligibility can help attract and retain talented individuals who contribute to both our national and statewide defense efforts.
+
+Our National Guard members deserve comprehensive healthcare, including dental coverage. By partially reimbursing premiums for TRS and advocating for expanded eligibility at the federal level, we can alleviate financial strain and significantly enhance the health and wellbeing of our service members and their families. Beyond addressing immediate healthcare needs, these initiatives support our military readiness and underscore our commitment to those who serve.
+
+Please join me in support of these two pieces of legislation to demonstrate our commitment to the those who serve our Commonwealth and our country. With your support, we can make a meaningful difference in the lives of our Pennsylvania National Guard members and their families."""
+title = "Expanding TRICARE and Establishing a TRICARE Reimbursement Grant Program"
+url = "https://www.palegis.us/house/co-sponsorship/memo?memoID=50280"
+
+[[sponsors]]
+district = "54"
+member_id = "scott"
+palegis_bio_id = "1950"
+palegis_name = "Greg Scott"
+party = "D"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+district = "152"
+member_id = "guenst"
+palegis_bio_id = "1913"
+palegis_name = "Nancy Guenst"
+party = "D"
+role = "prime"
+seq = 1

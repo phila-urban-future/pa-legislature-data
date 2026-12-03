@@ -1,0 +1,42 @@
+chamber = "house"
+circulated_date = "2026-12-03"
+circulated_to = "All House Members"
+circulated_utc = "2026-12-03T19:16:00Z"
+memo_id = "50273"
+prime_sponsor = "scott"
+session_year = "2027"
+text = """
+Health care is a basic human right. This fundamental truth is acknowledged by the World Health Organization and embraced by scores of nations – developed and lower income countries alike – that have built health systems devoted to providing equal access to quality health care for all citizens. These great foreign achievements cast a sad reminder that Pennsylvanians are not afforded the same rights and protections. The COVID-19 pandemic made clear that our health system discriminates against marginalized people, and we can no longer ignore or delay righting this destructive state of affairs.
+
+That is why we plan to introduce legislation to establish the Office of Health Equity within the Department of Health. This office will devote itself to the ideals of equal health access and ensure for future generations that everyone – no matter where you are born or who you are – will receive high quality care. Repairing such a massive and complex problem as the glaring inequities in our health care involves making a long-term commitment and this legislation is the first step in correcting a multi-generational problem.
+
+We believe that establishing the office in statute will ensure our continued commitment to the health of every citizen of our state. Please join us in supporting this legislation to protect the health of all present and future Pennsylvanians. Thank you."""
+title = "Making a Commitment to Health Equity"
+url = "https://www.palegis.us/house/co-sponsorship/memo?memoID=50273"
+
+[[sponsors]]
+district = "54"
+member_id = "scott"
+palegis_bio_id = "1950"
+palegis_name = "Greg Scott"
+party = "D"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+district = "201"
+member_id = "carroll"
+palegis_bio_id = "2019"
+palegis_name = "Andre Carroll"
+party = "D"
+role = "prime"
+seq = 1
+
+[[sponsors]]
+district = "24"
+member_id = "carroll"
+palegis_bio_id = "2019"
+palegis_name = "La'Tasha Mayes"
+party = "D"
+role = "prime"
+seq = 2

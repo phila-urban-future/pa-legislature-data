@@ -1,0 +1,33 @@
+chamber = "house"
+circulated_date = "2026-12-03"
+circulated_to = "All House Members"
+circulated_utc = "2026-12-03T19:22:00Z"
+memo_id = "50277"
+prime_sponsor = "prokopiak"
+session_year = "2027"
+text = """
+In a time of economic uncertainty, many school districts across the country are looking to reduce costs while maintaining and improving student education. Under current law, Pennsylvania school districts have options including consolidating, sharing services, or establishing joint schools with another district. Joint schools are partnerships that allow participating districts to establish and maintain an elementary or high school together, which can help districts reduce costs, improve learning opportunities for students, and increase a sense of community as these districts learn from one another.
+
+Current law permits districts to form joint schools with the approval of the Pennsylvania Department of Education (PDE). However, while there is state assistance available to help school districts determine whether consolidation is an appropriate option, this assistance does not currently extend to the creation of joint schools. To address this, our legislation would allow grants under PDE’s Administrative, Instructional Programming Partnership and Feasibility Studies Grant Program to be utilized by school districts to explore the feasibility of forming joint schools.
+
+As public servants, parents, and members of our communities, we need to help teachers, administrators, and students succeed. Please join us in ensuring that school districts have the proper financial support to determine whether joint schools are appropriate to reduce costs and provide the quality education that Pennsylvania students deserve."""
+title = "Incentivizing Joint Schools"
+url = "https://www.palegis.us/house/co-sponsorship/memo?memoID=50277"
+
+[[sponsors]]
+district = "140"
+member_id = "prokopiak"
+palegis_bio_id = "2017"
+palegis_name = "Jim Prokopiak"
+party = "D"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+district = "38"
+member_id = "inglis"
+palegis_bio_id = "2024"
+palegis_name = "John Inglis III"
+party = "D"
+role = "prime"
+seq = 1

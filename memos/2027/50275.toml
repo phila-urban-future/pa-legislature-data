@@ -1,0 +1,35 @@
+chamber = "house"
+circulated_date = "2026-12-03"
+circulated_to = "All House Members"
+circulated_utc = "2026-12-03T19:17:00Z"
+memo_id = "50275"
+prime_sponsor = "fiedler"
+session_year = "2027"
+text = """
+Pennsylvania families and businesses are facing rising energy costs while new energy projects often face unnecessary delays from inconsistent and outdated local permitting processes. Inspired by successful reforms adopted in other states, we will soon introduce legislation that modernizes permitting for qualifying distributed energy projects through the use of standardized, automated permitting systems that reduce red tape, shorten approval timelines, and increase certainty for property owners and installers.
+
+By streamlining approvals for projects that already meet applicable safety and building code requirements, we can accelerate the deployment of new energy resources, create more work for Pennsylvania electricians, contractors, and skilled tradespeople, and reduce administrative burdens on local governments. Automated permitting has been shown to save time, lower project costs, and free municipal staff to focus on other priorities while maintaining public safety standards.
+
+Faster permitting means more energy projects built, more family-sustaining jobs, and lower energy bills through increased access to cost-saving technologies.
+
+We invite you to join us in co-sponsoring this common-sense legislation to streamline Pennsylvania's energy permitting process, increase our energy supply, and help reduce energy costs for residents and businesses"""
+title = "Automated Permitting for Small, Simple Energy Generation Projects"
+url = "https://www.palegis.us/house/co-sponsorship/memo?memoID=50275"
+
+[[sponsors]]
+district = "184"
+member_id = "fiedler"
+palegis_bio_id = "1861"
+palegis_name = "Elizabeth Fiedler"
+party = "D"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+district = "28"
+member_id = "shaffer"
+palegis_bio_id = "2023"
+palegis_name = "Jeremy Shaffer"
+party = "R"
+role = "prime"
+seq = 1

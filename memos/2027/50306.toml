@@ -1,0 +1,34 @@
+chamber = "house"
+circulated_date = "2026-12-03"
+circulated_to = "All House Members"
+circulated_utc = "2026-12-03T20:42:00Z"
+last_updated_utc = "2026-12-03T20:43:00Z"
+memo_id = "50306"
+prime_sponsor = "scott"
+session_year = "2027"
+text = """
+Firefighters put their lives on the line to serve their communities. With this service, firefighters are exposed to hazardous chemicals that can cause cancer. In 2011, Pennsylvania recognized that certain cancers that develop in firefighters are an occupational disease and their treatment is covered under worker’s compensation. However, since 2011, there have been instances where firefighters have been denied benefits and have to instead prove that their cancer was caused by firefighting.
+
+I believe this has to change. These men and women deserve better and my legislation would strengthen Pennsylvania’s current law for firefighters to ensure they receive workers’ compensation benefits to help them treat their disease. In order to deny a claim, there would have to be clear and convincing medical evidence that the cancer was not caused by firefighting and evidence that firefighting in no way contributed to the cancer. By making this change, the burden is taken off of firefighters who already gave so much to their communities.
+
+Please co-sponsor this important legislation to support firefighters. Every day they protect us; therefore, we need to be there for them when they are fighting diseases that they contracted in the line of duty."""
+title = "Workers’ Compensation for Firefighters with Cancer"
+url = "https://www.palegis.us/house/co-sponsorship/memo?memoID=50306"
+
+[[sponsors]]
+district = "54"
+member_id = "scott"
+palegis_bio_id = "1950"
+palegis_name = "Greg Scott"
+party = "D"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+district = "168"
+member_id = "borowski"
+palegis_bio_id = "1977"
+palegis_name = "Lisa Borowski"
+party = "D"
+role = "prime"
+seq = 1

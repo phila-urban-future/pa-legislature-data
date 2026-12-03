@@ -1,0 +1,35 @@
+chamber = "house"
+circulated_date = "2026-12-03"
+circulated_to = "All House Members"
+circulated_utc = "2026-12-03T21:04:00Z"
+memo_id = "50310"
+prime_sponsor = "friel"
+session_year = "2027"
+text = """
+Pennsylvania’s school transportation laws must keep pace with the changing needs of students and school districts. Outdated administrative requirements and limited transportation data can make it difficult for school entities to accurately track transportation costs, evaluate services, and identify opportunities for improvement. As transportation expenses continue to place demands on school district budgets, policymakers need better information to understand how public education dollars are being spent and where additional support may be needed.
+
+Our legislation would modernize school transportation reporting requirements by allowing school entities to use technology to accurately calculate transportation distances without requiring manual distance recording. It would also require school entities to report detailed information on transportation services and expenditures, including transportation for charter school, nonpublic school and other students, extraordinary transportation expenses, and students experiencing homelessness. Additionally, the legislation would require the Department of Education to make this information publicly available and prohibit school districts from authorizing transportation for students attending schools located outside the boundaries of Pennsylvania.
+
+Improving the collection and accessibility of school transportation data will help lawmakers, school administrators, and taxpayers better understand the costs and needs associated with transporting students throughout our state. By reducing unnecessary administrative burdens and increasing transparency, this legislation will provide a stronger foundation for evaluating existing transportation policies and making informed decisions about the future of school transportation funding. It will also help ensure that limited school district resources are directed toward the educational needs of Pennsylvania students.
+
+We invite you to join us in supporting this legislation to reduce administrative burdens, strengthen accountability, and ensure that school transportation policies reflect the needs of students and taxpayers across Pennsylvania. Please join us as a co-sponsor of this important legislation."""
+title = "Increasing Efficiency and Transparency in School Transportation"
+url = "https://www.palegis.us/house/co-sponsorship/memo?memoID=50310"
+
+[[sponsors]]
+district = "26"
+member_id = "friel"
+palegis_bio_id = "1942"
+palegis_name = "Paul Friel"
+party = "D"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+district = "101"
+member_id = "schlegel"
+palegis_bio_id = "1958"
+palegis_name = "John Schlegel"
+party = "R"
+role = "prime"
+seq = 1
