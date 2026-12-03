@@ -1,0 +1,26 @@
+chamber = "senate"
+circulated_date = "2026-12-03"
+circulated_to = "All Senate Members"
+circulated_utc = "2026-12-03T17:23:00Z"
+memo_id = "50239"
+prime_sponsor = "argall"
+session_year = "2027"
+text = """
+Few things are more important than having clear and concise statutes that govern the continuity of our state government when one of our leaders is unable to perform the duties of their office.
+
+During a public hearing of the State Government Committee, we heard from several experts that our law, the Governor and Lieutenant Governor Disability Procedure Law (Act 347 of 1974), is in dire need of an update and I am re-introducing legislation to do so.
+
+After 52 years, it is essential that we modernize this important act. Last session, the bill advanced unanimously through both the Senate State Government Committee and the Senate Appropriations Committee.
+
+Please join me in co-sponsoring this legislation."""
+title = "Continuity in State Government"
+url = "https://www.palegis.us/senate/co-sponsorship/memo?memoID=50239"
+
+[[sponsors]]
+district = "29"
+member_id = "argall"
+palegis_bio_id = "69"
+palegis_name = "David Argall"
+party = "R"
+role = "prime"
+seq = 0

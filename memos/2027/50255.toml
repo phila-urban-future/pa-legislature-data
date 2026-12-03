@@ -1,0 +1,25 @@
+chamber = "house"
+circulated_date = "2026-12-03"
+circulated_to = "All House Members"
+circulated_utc = "2026-12-03T18:20:00Z"
+last_updated_utc = "2026-12-03T18:21:00Z"
+memo_id = "50255"
+prime_sponsor = "steele"
+session_year = "2027"
+text = """
+The Pennsylvania Game Commission (PGC) purchases land to preserve local water and air quality, mitigate flood risks, protect wildlife, and make State Game Lands more accessible to the public. Unfortunately, current Pennsylvania law serves as a barrier to success when the PGC seeks to acquire land.
+
+By law, the PGC is capped at a purchase price of $400 per acre except in a County of the Second Class. This makes it incredibly difficult for the commission to acquire land with significantly higher values and slows the development of new and expanding State Game Lands. To boost its efforts to conserve land for public access and protect vulnerable habitats, I will be introducing legislation to allow the PGC to acquire land at a fair and reasonable price in all counties.
+
+Through its land acquisitions, the PGC serves as a steward of our shared environment and provides more Pennsylvanians with access to green spaces close to home. Please join me in helping the commission to fulfill its mission by signing on to this important conservation measure."""
+title = "Pennsylvania Game Commission Land Purchases"
+url = "https://www.palegis.us/house/co-sponsorship/memo?memoID=50255"
+
+[[sponsors]]
+district = "33"
+member_id = "steele"
+palegis_bio_id = "1945"
+palegis_name = "Mandy Steele"
+party = "D"
+role = "prime"
+seq = 0

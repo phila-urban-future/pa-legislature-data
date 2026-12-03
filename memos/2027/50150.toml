@@ -1,0 +1,35 @@
+chamber = "house"
+circulated_date = "2026-12-02"
+circulated_to = "All House Members"
+circulated_utc = "2026-12-03T00:52:00Z"
+last_updated_utc = "2026-12-03T00:53:00Z"
+memo_id = "50150"
+prime_sponsor = "diamond"
+session_year = "2027"
+text = """
+In the near future, I will be re-introducing a joint resolution (HB617 of 2025-26) proposing a constitutional amendment to secure the right to medical freedom for all Pennsylvanians.
+
+My legislation would add the following language as a new section to Article I of the constitution:
+
+***********
+
+Right to medical freedom.
+
+The right of an individual to refuse any medical procedure, treatment, injection, vaccine or prophylactic shall not be questioned or interfered with in any manner. Equality of rights under the law shall not be denied or abridged to any person in this Commonwealth because of the exercise of the right under this section.
+
+***********
+
+Please join me in cosponsoring this important legislation.
+
+Previous Cosponsors: BOROWICZ, COOPER, GREINER, HAMM, JAMES, KAUFFMAN, KRUPA, MACKENZIE, SCIALABBA, STEHR, ZIMMERMAN"""
+title = "Medical Freedom"
+url = "https://www.palegis.us/house/co-sponsorship/memo?memoID=50150"
+
+[[sponsors]]
+district = "102"
+member_id = "diamond"
+palegis_bio_id = "1686"
+palegis_name = "Russ Diamond"
+party = "R"
+role = "prime"
+seq = 0

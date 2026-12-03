@@ -1,0 +1,24 @@
+chamber = "senate"
+circulated_date = "2026-12-03"
+circulated_to = "All Senate Members"
+circulated_utc = "2026-12-03T18:43:00Z"
+memo_id = "50263"
+prime_sponsor = "mastriano"
+session_year = "2027"
+text = """
+In the near future, I will be re-introducing SB 1479 (sponsored last session by Senator Coleman). Earlier this year, the Lehigh County Controller proposed enacting a “wealth tax” on county residents and small business owners under Pennsylvania’s Intangible Personal Property Tax Law, Act 335 of 1913. While a provision of this law that exempted stock holdings of in-state corporations from the tax was ruled unconstitutional, and associated legal uncertainties have deterred any counties from imposing the tax since 1998, the bulk of the statute remains in effect and an obvious temptation to those county officials who wish to find yet another way to tax their residents.
+
+Calling the Intangible Personal Property Tax a “wealth tax” inaccurately suggests it applies only to those taxpayers over a certain asset or income threshold. In reality, Act 335 allows counties to tax the stocks, bonds, and mutual funds held by all individuals, and compel burdensome and privacy-invasive reporting requirements to county officials. The tax could even apply to college savings plans and health savings accounts that didn’t even exist at the time of the original act’s passage but have become a significant portion of many families’ assets. Small business owners could be saddled with an onerous new tax based simply on their organizational structure.
+
+We need to protect Pennsylvanians from higher taxes and remove the temptation from counties to impose them by repealing Act 335 and expressly prohibiting local governments from taxing personal property, including financial assets. The parents trying to save for college, the seniors relying on income from taxable accounts during their retirement and struggling small business owners are depending on us."""
+title = "Repealing the Intangible Personal Property Tax (“Wealth Tax”)"
+url = "https://www.palegis.us/senate/co-sponsorship/memo?memoID=50263"
+
+[[sponsors]]
+district = "33"
+member_id = "mastriano"
+palegis_bio_id = "1869"
+palegis_name = "Doug Mastriano"
+party = "R"
+role = "prime"
+seq = 0

@@ -1,0 +1,47 @@
+chamber = "house"
+circulated_date = "2026-12-03"
+circulated_to = "All House Members"
+circulated_utc = "2026-12-03T13:48:00Z"
+last_updated_utc = "2026-12-03T13:49:00Z"
+memo_id = "50174"
+prime_sponsor = "khan"
+session_year = "2027"
+text = """
+When your heat goes out, your roof leaks or you’re facing eviction, you deserve to speak to a real person, not a chatbot.
+
+As landlords increasingly turn to artificial intelligence to manage rentals, tenants should not be left at the mercy of an AI.
+
+We will introduce legislation prohibiting AI from replacing human property managers. Our bill will guarantee tenants timely access to a real person and prohibit AI from independently making major housing decisions involving evictions, lease disputes, disability accommodations and serious maintenance issues.
+
+Technology should make life easier for Pennsylvanians, not give landlords another way to avoid accountability.
+
+Please join us in co-sponsoring this legislation to protect tenants and put people before algorithms."""
+title = "Putting People Before AI in Property Management"
+url = "https://www.palegis.us/house/co-sponsorship/memo?memoID=50174"
+
+[[sponsors]]
+district = "194"
+member_id = "khan"
+palegis_bio_id = "1983"
+palegis_name = "Tarik Khan"
+party = "D"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+district = "188"
+member_id = "krajewski"
+palegis_bio_id = "1918"
+palegis_name = "Rick Krajewski"
+party = "D"
+role = "prime"
+seq = 1
+
+[[sponsors]]
+district = "148"
+member_id = "krajewski"
+palegis_bio_id = "1918"
+palegis_name = "Megan Griffin-Shelley"
+party = "D"
+role = "prime"
+seq = 2

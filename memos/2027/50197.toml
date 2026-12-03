@@ -1,0 +1,44 @@
+chamber = "house"
+circulated_date = "2026-12-03"
+circulated_to = "All House Members"
+circulated_utc = "2026-12-03T15:15:00Z"
+memo_id = "50197"
+prime_sponsor = "prokopiak"
+session_year = "2027"
+text = """
+Today, over 90% of Americans own a smartphone, according to a Pew Research Study. For better or for worse, internet connected devices are an integral part of our personal and business lives. They allow us to keep in touch with friends and families, transact business, and even summon help in our time of need. However, without an adequate wireless communications system supporting those devices, that ability to communicate would be jeopardized.
+
+That is why we plan to introduce legislation amending the tax code to clarify an outdated provision relating to sales tax on wireless network equipment. Currently, companies that produce traditional communication tools and wiring like landline phones are exempt from the six percent state sales tax. However, the tax exemption on this equipment was created before the invention of the smart phone, and wireless connectivity was almost exclusively voice communications. While wireless equipment is exempt from the sales tax, current law does not make it clear that it also applies to equipment that produces internet data services. Therefore, our legislation will clarify that the sales tax exemption applies to all equipment, parts, and supplies used to build and maintain wireless networks, like it already does for landline companies.
+
+To date, we as a legislature have achieved a number of bipartisan successes in the area of broadband infrastructure deployment, including the creation of the Broadband Development Authority, the streamlining of permitting processes, and the creation of a mapping inventory as a means to target resources. Despite this work, many areas of the Commonwealth still do not have reliable access, due to either a lack of adequate wireless services or capacity issues where significant usage of the network can degrade service. While telecom and wireless operators invest billions in capital annually to build and maintain their broadband networks, we need to further incentivize deployment here in the Commonwealth as we compete with other states for investment. Bridging the digital divide will take not only funding but also sound state and local polices to expedite the roll out of the much-needed infrastructure in all areas of the Commonwealth.
+
+Please join us in making this simple clarification to ensure that all communications equipment that produces and distributes internet access are exempt from the sales tax."""
+title = "Wireless Equipment Sales Tax Exemption Clarification (Fromer HB1503)"
+url = "https://www.palegis.us/house/co-sponsorship/memo?memoID=50197"
+
+[[sponsors]]
+district = "140"
+member_id = "prokopiak"
+palegis_bio_id = "2017"
+palegis_name = "Jim Prokopiak"
+party = "D"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+district = "58"
+member_id = "davanzo"
+palegis_bio_id = "1875"
+palegis_name = "Eric Davanzo"
+party = "R"
+role = "prime"
+seq = 1
+
+[[sponsors]]
+district = "26"
+member_id = "davanzo"
+palegis_bio_id = "1875"
+palegis_name = "Paul Friel"
+party = "D"
+role = "prime"
+seq = 2

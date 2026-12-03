@@ -1,0 +1,72 @@
+chamber = "house"
+circulated_date = "2026-12-03"
+circulated_to = "All House Members"
+circulated_utc = "2026-12-03T13:40:00Z"
+last_updated_utc = "2026-12-03T13:41:00Z"
+memo_id = "50166"
+prime_sponsor = "khan"
+session_year = "2027"
+text = """
+Whether Pennsylvanians ride a bike to get to work, exercise, save money on gas or enjoy the outdoors, they deserve safe roads.
+
+Several states have modernized their traffic laws to allow bicyclists to treat stop signs as yield signs and red lights as stop signs, a practice commonly known as the Idaho Stop. Federal research has identified safety benefits associated with these laws.
+
+We will introduce legislation allowing bicyclists to treat stop signs as yield signs and proceed through red lights after coming to a complete stop, yielding to pedestrians and other traffic, and determining it is safe to proceed.
+
+Please join us in co-sponsoring this commonsense legislation to improve roadway safety and make Pennsylvania more bicycle-friendly."""
+title = "Making Our Roads Safer for Bicyclists (Idaho Stop)"
+url = "https://www.palegis.us/house/co-sponsorship/memo?memoID=50166"
+
+[[sponsors]]
+district = "194"
+member_id = "khan"
+palegis_bio_id = "1983"
+palegis_name = "Tarik Khan"
+party = "D"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+district = "22"
+member_id = "gerlach"
+palegis_bio_id = "2075"
+palegis_name = "Ce-Ce Gerlach"
+party = "D"
+role = "prime"
+seq = 1
+
+[[sponsors]]
+district = "29"
+member_id = "gerlach"
+palegis_bio_id = "2075"
+palegis_name = "Tim Brennan"
+party = "D"
+role = "prime"
+seq = 2
+
+[[sponsors]]
+district = "1"
+member_id = "brennan"
+palegis_bio_id = "1943"
+palegis_name = "Patrick Harkins"
+party = "D"
+role = "prime"
+seq = 3
+
+[[sponsors]]
+district = "182"
+member_id = "harkins"
+palegis_bio_id = "1081"
+palegis_name = "Ben Waxman"
+party = "D"
+role = "prime"
+seq = 4
+
+[[sponsors]]
+district = "148"
+member_id = "waxman"
+palegis_bio_id = "1981"
+palegis_name = "Megan Griffin-Shelley"
+party = "D"
+role = "prime"
+seq = 5

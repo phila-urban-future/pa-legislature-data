@@ -1,0 +1,43 @@
+chamber = "senate"
+circulated_date = "2026-12-03"
+circulated_to = "All Senate Members"
+circulated_utc = "2026-12-03T17:33:00Z"
+memo_id = "50246"
+prime_sponsor = "miller_nick"
+session_year = "2027"
+text = """
+In the near future, we plan to reintroduce our legislation (
+
+SB 1487
+
+of last session) to increase the funding cap for the Neighborhood Assistance Program (NAP). We invite you to join in cosponsorship.
+
+Established by the General Assembly in 1967, NAP remains an important tool for businesses, nonprofits, and underserved communities. Its purpose is to revitalize distressed areas and promote neighborhood stability by fostering partnerships between community organizations and the private sector. To be eligible, applicants must meet criteria in at least one of the following areas: community service, workforce development, crime prevention, or neighborhood assistance.
+
+NAP includes several subprograms: the Special Priorities Program (SPP), Neighborhood Partnership Program (NPP), Charitable Food Program (CFP), and Enterprise Zone Program (EZP). Increasing NAP funding would expand resources across all of these initiatives.
+
+Tax credit programs continue to be a compelling incentive for organizations and businesses seeking to invest in their communities. NAP continues to contribute to job creation, strengthen state and local sales tax revenues, and increase property tax revenues in targeted areas. Its effectiveness is reflected in the growing demand from communities looking to participate in the program. This demand has led to applications now exceeding the cap on the NAP and its subprograms.
+
+Our proposed legislation would raise NAP funding from $72 million to $108 million per year. It will also update the maximum tax credit a business can receive in a year for supported projects.
+
+We encourage your support for this legislation to help sustain and strengthen community partnerships across the Commonwealth."""
+title = "Neighborhood Assistance Program Expansion"
+url = "https://www.palegis.us/senate/co-sponsorship/memo?memoID=50246"
+
+[[sponsors]]
+district = "14"
+member_id = "miller_nick"
+palegis_bio_id = "2009"
+palegis_name = "Nick Miller"
+party = "D"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+district = "23"
+member_id = "yaw"
+palegis_bio_id = "1186"
+palegis_name = "Gene Yaw"
+party = "R"
+role = "prime"
+seq = 1

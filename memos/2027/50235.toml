@@ -1,0 +1,25 @@
+chamber = "senate"
+circulated_date = "2026-12-03"
+circulated_to = "All Senate Members"
+circulated_utc = "2026-12-03T17:17:00Z"
+last_updated_utc = "2026-12-03T17:21:00Z"
+memo_id = "50235"
+prime_sponsor = "argall"
+session_year = "2027"
+text = """
+To break down barriers of entry into the health care workforce in Pennsylvania, I am once again introducing two important pieces of legislation to support both residents and staff.
+
+With Pennsylvania’s 65 and older population expected to double in a few short years, many nursing facilities are reporting that direct care positions remain vacant and beds are being taken off-line due to low staffing.
+
+Please join me by supporting both initiatives:"""
+title = "Addressing Pennsylvania’s Long-Term Care Workforce Crisis"
+url = "https://www.palegis.us/senate/co-sponsorship/memo?memoID=50235"
+
+[[sponsors]]
+district = "29"
+member_id = "argall"
+palegis_bio_id = "69"
+palegis_name = "David Argall"
+party = "R"
+role = "prime"
+seq = 0

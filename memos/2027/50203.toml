@@ -1,0 +1,27 @@
+chamber = "senate"
+circulated_date = "2026-12-03"
+circulated_to = "All Senate Members"
+circulated_utc = "2026-12-03T15:38:00Z"
+last_updated_utc = "2026-12-03T15:39:00Z"
+memo_id = "50203"
+prime_sponsor = "boscola"
+session_year = "2027"
+text = """
+In the near future, I intend to reintroduce legislation to establish an annual sales tax holiday on the purchase of back-to-school supplies.
+
+High inflation continues to plague families across Pennsylvania, complicating the already difficult balance of providing a healthy upbringing for the next generation and keeping up with everyday expenses such as gas and groceries. While everyone is hurting from the effects of inflation, the impact on families with children and college students is amplified when it’s time to purchase essential school supplies. Like most items, prices of school supplies have risen sharply with inflation. I believe we can do something to help these Pennsylvanians.
+
+My legislation would create an annual sales tax holiday that would take place from the first Saturday in August through the third Saturday in August. During this holiday, school supplies, art supplies and instructional materials with a sales price of not more than $50 would be exempt from state sales tax. Personal computers and tablets with a sale price of not more than $1,500 would also be exempt.
+
+Please join me in co-sponsoring this legislation to keep money in the pockets of Pennsylvania families and students."""
+title = "Establishing a Back-to-School Sales Tax Holiday"
+url = "https://www.palegis.us/senate/co-sponsorship/memo?memoID=50203"
+
+[[sponsors]]
+district = "18"
+member_id = "boscola"
+palegis_bio_id = "179"
+palegis_name = "Lisa Boscola"
+party = "D"
+role = "prime"
+seq = 0

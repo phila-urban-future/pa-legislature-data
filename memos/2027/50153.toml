@@ -1,0 +1,30 @@
+chamber = "house"
+circulated_date = "2026-12-02"
+circulated_to = "All House Members"
+circulated_utc = "2026-12-03T01:30:00Z"
+memo_id = "50153"
+prime_sponsor = "diamond"
+session_year = "2027"
+text = """
+Pennsylvania ranks among the worst states in the country for radon levels, which exposes many homes and people in this Commonwealth to harmful radioactive particles. People concerned about radon levels on their property may seek testing information from the Department of Environmental Protection if the data is available.
+
+Current law contains reasonable protections for the confidentiality of this data, but it is only available to a property’s current owner. If a previous property owner had radon data collected while they owned the property, the Department of Environmental Protection is not legally allowed to disclose that data to them.
+
+In the near future, I plan on re-introducing legislation (HB448 of 2025-26) which would amend the Radon Certification Act to allow previous owners of a property to obtain from DEP any radon data collected during the period when they owned the property.
+
+HB448 was passed by the House on a 175-27 vote during the 2025-26 legislative session.
+
+I hope you will join me in co-sponsoring this common sense legislation that would improve Pennsylvanians’ access to important radon data which may better inform them and the healthcare professionals they rely on.
+
+Previous Cosponsors: BRENNAN, GILLEN, HARRIS, KHAN"""
+title = "Radon Data for Previous Owners"
+url = "https://www.palegis.us/house/co-sponsorship/memo?memoID=50153"
+
+[[sponsors]]
+district = "102"
+member_id = "diamond"
+palegis_bio_id = "1686"
+palegis_name = "Russ Diamond"
+party = "R"
+role = "prime"
+seq = 0

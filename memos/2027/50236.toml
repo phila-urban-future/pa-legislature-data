@@ -1,0 +1,24 @@
+chamber = "senate"
+circulated_date = "2026-12-03"
+circulated_to = "All Senate Members"
+circulated_utc = "2026-12-03T17:22:00Z"
+memo_id = "50236"
+prime_sponsor = "argall"
+session_year = "2027"
+text = """
+l will re-introduce legislation that would amend the state Constitution to allow gubernatorial candidates to select their own running mate. This will be done in a manner like the process in which Presidential candidates select their running mates.
+
+Under my bill, the candidates for governor and lieutenant governor can run as a team with a shared vision for the Commonwealth. This bill would provide for greater trust in the executive branch to delegate duties while avoiding potential division and friction between the two office holders.
+
+This bipartisan bill passed the legislature in the past with overwhelming, bipartisan votes and has been supported by Republican and Democratic former Lieutenant Governors."""
+title = "Reforming the Process of Electing the Lieutenant Governor"
+url = "https://www.palegis.us/senate/co-sponsorship/memo?memoID=50236"
+
+[[sponsors]]
+district = "29"
+member_id = "argall"
+palegis_bio_id = "69"
+palegis_name = "David Argall"
+party = "R"
+role = "prime"
+seq = 0

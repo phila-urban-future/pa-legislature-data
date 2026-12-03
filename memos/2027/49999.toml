@@ -2,6 +2,7 @@ chamber = "house"
 circulated_date = "2026-12-02"
 circulated_to = "All House Members"
 circulated_utc = "2026-12-02T15:02:00Z"
+last_updated_utc = "2026-12-02T18:19:00Z"
 memo_id = "49999"
 prime_sponsor = "fleming"
 session_year = "2027"
@@ -22,3 +23,12 @@ palegis_name = "Justin Fleming"
 party = "D"
 role = "prime"
 seq = 0
+
+[[sponsors]]
+district = "40"
+member_id = "mihalek"
+palegis_bio_id = "1830"
+palegis_name = "Natalie Mihalek"
+party = "R"
+role = "prime"
+seq = 1

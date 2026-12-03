@@ -1,0 +1,58 @@
+chamber = "house"
+circulated_date = "2026-12-03"
+circulated_to = "All House Members"
+circulated_utc = "2026-12-03T14:27:00Z"
+last_updated_utc = "2026-12-03T14:34:00Z"
+memo_id = "50188"
+prime_sponsor = "fiedler"
+session_year = "2027"
+text = """
+Pennsylvania has the fourth most unfair tax system in the country. Due to “flat” taxation, school districts and local governments are facing incredible financial challenges, such as how to fund schools and critical local infrastructure and programs without raising taxes. As costs have risen, budget challenges have only intensified for many municipalities.
+
+Meanwhile, middle class and low-income families feel the unfair burden too: they pay as much as 15% of their household income in taxes, while the wealthiest households pay as little as 6%.
+
+This disparity is in large part due to the Uniformity Clause in the state Constitution, which prohibits Pennsylvania from adopting progressive tax assessments that increase with higher income.
+
+We will soon introduce a bill to amend the Pennsylvania Constitution to repeal the Uniformity Clause. This legislation will allow us to consider new tax policies that would finally provide tax fairness to Pennsylvania families.
+
+Please join us in cosponsoring this important legislation to repeal this outdated rule.
+
+Previous cosponsors: Fiedler, Cephas, Siegel, Khan, Krajewski, Giral, Kinkead, Pielli, Probst, Kenyatta, Sanchez, Cepeda-Freytiz, Hohenstein, Delloso, Donahue, Freeman, Hill-Evans, Fleming, Webster, Haddock, Otten, Waxman, Green, Boyd, Mazzocco"""
+title = "Uniformity Clause Repeal"
+url = "https://www.palegis.us/house/co-sponsorship/memo?memoID=50188"
+
+[[sponsors]]
+district = "184"
+member_id = "fiedler"
+palegis_bio_id = "1861"
+palegis_name = "Elizabeth Fiedler"
+party = "D"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+district = "192"
+member_id = "cephas"
+palegis_bio_id = "1759"
+palegis_name = "Morgan Cephas"
+party = "D"
+role = "prime"
+seq = 1
+
+[[sponsors]]
+district = "21"
+member_id = "cephas"
+palegis_bio_id = "1759"
+palegis_name = "Lindsay Powell"
+party = "D"
+role = "prime"
+seq = 2
+
+[[sponsors]]
+district = "26"
+member_id = "powell"
+palegis_bio_id = "2016"
+palegis_name = "Paul Friel"
+party = "D"
+role = "prime"
+seq = 3

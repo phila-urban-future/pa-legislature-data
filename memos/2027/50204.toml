@@ -1,0 +1,48 @@
+chamber = "house"
+circulated_date = "2026-12-03"
+circulated_to = "All House Members"
+circulated_utc = "2026-12-03T15:41:00Z"
+memo_id = "50204"
+prime_sponsor = "johnson"
+session_year = "2027"
+text = """
+A paper statement fee is an additional charge that a bank, credit card company, or other business may charge consumers when they request a printed copy of their account statement. Many large financial institutions charge these fees, which typically range from $0 to $5, but can add up to high annual costs if sent monthly. These fees can take a toll on people with lower incomes, older adults, and those with limited access to technology. It is evident that these additional costs hurt and penalize our most vulnerable populations. Therefore, we believe we must take steps to remove these fees and prevent consumers from being forced to pay these burdensome extra costs.
+
+For these reasons, we will be reintroducing legislation that would prohibit any person, partnership, corporation, association, or other business entity from charging additional fees to consumers for a paper statement. Under this legislation, any business entity that requires consumers to pay a paper statement fee would be considered an unfair or deceptive practice under Act 387 of 1968 (Unfair Trade Practices and Consumer Protection Law).
+
+The bill will also specify that there is no prohibition in any person, partnership, corporation, association, or other business entity from creating incentives for a consumer to select an alternative to a paper statement. This would allow these entities to reduce costs for consumers should they wish to receive an electronic or other form of account statement, but not raise costs for receiving a paper statement.
+
+This legislation will allow consumers to receive a physical copy of their account statement without any additional costs, which will save money for consumers and prevent further financial distress on lower-income households and older adults. Pennsylvania consumers should not be forced to pay unnecessary fees to receive a physical copy of their account statement. It is simply unfair for consumers to pay these fees when they are just trying to view their spending, track their finances, or pay their bills.
+
+Last session, this bill passed the State House with wide bipartisan support (prior HB 81).
+
+We hope that you will join us in supporting this legislation to prohibit paper statement fees and provide greater protections for consumers."""
+title = "Prohibiting Additional Paper Account Statement Fees"
+url = "https://www.palegis.us/house/co-sponsorship/memo?memoID=50204"
+
+[[sponsors]]
+district = "200"
+member_id = "johnson"
+palegis_bio_id = "2088"
+palegis_name = "Christopher Johnson"
+party = "D"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+district = "30"
+member_id = "venkat"
+palegis_bio_id = "1944"
+palegis_name = "Arvind Venkat"
+party = "D"
+role = "prime"
+seq = 1
+
+[[sponsors]]
+district = "16"
+member_id = "venkat"
+palegis_bio_id = "1944"
+palegis_name = "Robert Matzie"
+party = "D"
+role = "prime"
+seq = 2

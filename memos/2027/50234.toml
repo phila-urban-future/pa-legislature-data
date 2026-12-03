@@ -1,0 +1,26 @@
+chamber = "house"
+circulated_date = "2026-12-03"
+circulated_to = "All House Members"
+circulated_utc = "2026-12-03T17:20:00Z"
+memo_id = "50234"
+prime_sponsor = "shaffer"
+session_year = "2027"
+text = """
+In the near future, I intend to introduce legislation to help protect children waiting for their school bus.
+
+School boards would be required to notify families if their child’s bus stop is located near residences belonging to individuals required to register as a sex offender. Parents would be able to request alternate stops, and school boards would be required to grant those requests by establishing a new stop further away.
+
+I believe that we as Representatives in the General Assembly have an obligation to provide for the safety of our youngest and most vulnerable constituents.
+
+Please join me in cosponsoring this important, commonsense legislation."""
+title = "Keeping School Bus Stops Away from Sex Offenders"
+url = "https://www.palegis.us/house/co-sponsorship/memo?memoID=50234"
+
+[[sponsors]]
+district = "28"
+member_id = "shaffer"
+palegis_bio_id = "2023"
+palegis_name = "Jeremy Shaffer"
+party = "R"
+role = "prime"
+seq = 0

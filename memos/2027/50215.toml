@@ -1,0 +1,35 @@
+chamber = "senate"
+circulated_date = "2026-12-03"
+circulated_to = "All Senate Members"
+circulated_utc = "2026-12-03T16:08:00Z"
+memo_id = "50215"
+prime_sponsor = "boscola"
+session_year = "2027"
+text = """
+In the near future, we will be reintroducing legislation to update the burial benefit under Pennsylvania’s workers’ compensation system in the event of a fatal workplace injury. Current law provides a $7,000 burial benefit. That amount has not kept pace with reality. Today, the average cost of funeral and burial services in Pennsylvania exceeds $20,000, leaving a substantial gap that families are forced to absorb during a time of grief.
+
+In some instances, the burial benefit is the only compensation available, particularly where the deceased worker has no dependents. This can leave families with little support at the very moment they are navigating an unexpected loss.
+
+Our legislation is intended to modernize the burial benefit to better reflect current costs and provide a more reasonable level of support. Specifically, the bill will increase the burial benefit to $20,000. This is a straightforward, compassionate update that aligns the law with present-day costs and recognizes the realities faced by Pennsylvania families after a workplace tragedy.
+
+We invite you to join us in co-sponsoring this legislation."""
+title = "Modernizing Workers’ Compensation Burial Benefits"
+url = "https://www.palegis.us/senate/co-sponsorship/memo?memoID=50215"
+
+[[sponsors]]
+district = "18"
+member_id = "boscola"
+palegis_bio_id = "179"
+palegis_name = "Lisa Boscola"
+party = "D"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+district = "9"
+member_id = "kane"
+palegis_bio_id = "1925"
+palegis_name = "John Kane"
+party = "D"
+role = "prime"
+seq = 1

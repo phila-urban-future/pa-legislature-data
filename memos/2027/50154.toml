@@ -1,0 +1,36 @@
+chamber = "house"
+circulated_date = "2026-12-02"
+circulated_to = "All House Members"
+circulated_utc = "2026-12-03T01:30:00Z"
+last_updated_utc = "2026-12-03T01:32:00Z"
+memo_id = "50154"
+prime_sponsor = "hanbidge"
+session_year = "2027"
+text = """
+Under current Pennsylvania law, both publicly run and privately run residential juvenile facilities are responsible for providing educational services to the juveniles under their supervision. If juveniles at a facility cannot attend a local public school, facilities can contract with local public schools or intermediate units for these services, or they can use other Pennsylvania Department of Education (PDE) approved programs to provide educational services. Unfortunately, according to the Juvenile Justice Task Force’s 2021 report, some juveniles who have spent time in privately run facilities describe receiving educational instruction that is far below grade level and earning credits that are not transferable when they return to public school.
+
+Juveniles who receive subpar educational services risk falling behind their peers and face more difficulty when they return to public schools in their community of origin. The resulting frustration and stress are not conducive to successful transitions or outcomes.
+
+One of the Juvenile Justice Task Force’s recommendations in the 2021 report was to establish an oversight office for education in the juvenile justice system. It is time to implement that recommendation. That is why we plan on introducing legislation that will create a juvenile education oversight office within PDE, which will ensure that existing educational standards are upheld in residential juvenile facilities. The office will be tasked with, among other things, conducting routine inspections of educational curricula, materials, and classrooms to ensure that juveniles are being given the proper educational opportunities.
+
+Pennsylvania’s juvenile justice system is meant to be rehabilitative, not punitive. Placing juveniles in facilities that lack adequate educational services risks putting them at a permanent disadvantage and undermines the goal of juvenile justice. We hope you will join us in ensuring that juveniles in Pennsylvania, no matter their circumstances, have the opportunity to receive a quality education."""
+title = "Upholding Educational Standards in the Juvenile Justice System"
+url = "https://www.palegis.us/house/co-sponsorship/memo?memoID=50154"
+
+[[sponsors]]
+district = "61"
+member_id = "hanbidge"
+palegis_bio_id = "1834"
+palegis_name = "Liz Hanbidge"
+party = "D"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+district = "20"
+member_id = "kinkead"
+palegis_bio_id = "1896"
+palegis_name = "Emily Kinkead"
+party = "D"
+role = "prime"
+seq = 1

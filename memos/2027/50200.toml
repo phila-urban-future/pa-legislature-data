@@ -1,0 +1,29 @@
+chamber = "house"
+circulated_date = "2026-12-03"
+circulated_to = "All House Members"
+circulated_utc = "2026-12-03T15:21:00Z"
+last_updated_utc = "2026-12-03T15:24:00Z"
+memo_id = "50200"
+prime_sponsor = "brown_marla"
+session_year = "2027"
+text = """
+I will soon be re-introducing House Bill 2588 (2025-2026 Session) that will not allow data centers to be built on prime farmland where normal agricultural operations are currently taking place.
+
+Data Centers are already here in Pennsylvania and will not be going away.
+
+While there Is a great need for data based on the rise of AI and our everyday, personal technological needs, we need to keep in mind that Pennsylvania is one of the states that feeds the entire world. In ensuring proper development, we need to protect one of our most vital resources in the state—prime farmland.
+
+To accomplish this, I will be introducing legislation that will not allow data centers to be built on prime soil where normal agricultural operations are currently taking place.
+
+Please join me in co-sponsoring this important legislation. We do not want to fall behind in the data race as a state or country. However, we need to proceed with a responsible plan to move forward with as little negative impact on our bountiful food supply and robust agricultural industry in Pennsylvania."""
+title = "Not Allowing Data Centers Be Built on Farmland"
+url = "https://www.palegis.us/house/co-sponsorship/memo?memoID=50200"
+
+[[sponsors]]
+district = "9"
+member_id = "brown_marla"
+palegis_bio_id = "1938"
+palegis_name = "Marla Brown"
+party = "R"
+role = "prime"
+seq = 0

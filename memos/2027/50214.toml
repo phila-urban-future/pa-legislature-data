@@ -1,0 +1,29 @@
+chamber = "senate"
+circulated_date = "2026-12-03"
+circulated_to = "All Senate Members"
+circulated_utc = "2026-12-03T16:06:00Z"
+last_updated_utc = "2026-12-03T16:07:00Z"
+memo_id = "50214"
+prime_sponsor = "boscola"
+session_year = "2027"
+text = """
+In the near future, I intend to reintroduce legislation to amend the Pennsylvania Election Code to require any election to fill a vacant seat in the Pennsylvania House of Representatives or Senate be held in conjunction with the next regularly scheduled primary or general election.
+
+Pennsylvania currently holds more special elections for legislative vacancies than any other state. Since 2017, the Commonwealth has conducted more than 50 special elections to fill vacant seats, many of which occurred on dates separate from regularly scheduled elections.
+
+Special elections often experience significantly lower voter participation than regularly scheduled elections. Holding these elections on stand-alone dates leads to reduced engagement from voters and diminished representation in the electoral process. These elections can also be costly. According to reports on state election administration, 22 special legislative elections held outside regular election days since 2017 have cost taxpayers more than $4.4 million, with counties often bearing additional unreimbursed expenses.
+
+In addition to the financial burden, special elections place significant administrative strain on county election officials. Counties must complete the same preparation required for any election, including testing voting machines, printing pollbooks, securing polling locations, and distributing mail ballots, often with little downtime between elections. When these elections occur shortly before regularly scheduled elections, county staff and poll workers may have little opportunity to recover before administering the next statewide election.
+
+Aligning vacancy elections with already scheduled primary or general elections would reduce unnecessary costs, allow taxpayer dollars to be used more efficiently, and increase voter participation. I hope you will join me in co-sponsoring this legislation."""
+title = "Special Elections"
+url = "https://www.palegis.us/senate/co-sponsorship/memo?memoID=50214"
+
+[[sponsors]]
+district = "18"
+member_id = "boscola"
+palegis_bio_id = "179"
+palegis_name = "Lisa Boscola"
+party = "D"
+role = "prime"
+seq = 0

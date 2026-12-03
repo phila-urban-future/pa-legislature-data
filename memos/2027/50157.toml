@@ -1,0 +1,91 @@
+chamber = "house"
+circulated_date = "2026-12-03"
+circulated_to = "All House Members"
+circulated_utc = "2026-12-03T13:20:00Z"
+last_updated_utc = "2026-12-03T15:22:00Z"
+memo_id = "50157"
+prime_sponsor = "khan"
+session_year = "2027"
+text = """
+Our government should answer to the people, not wealthy special interests hiding behind shadowy political organizations.
+
+Since the Supreme Court’s Citizens United decision in 2010, unlimited outside spending has flooded our elections. Pennsylvanians are bombarded with negative and often misleading political ads funded by organizations with names that mean nothing to the average voter.
+
+Right now, wealthy donors can funnel money through multiple organizations without voters ever knowing who is really behind it.
+
+Our legislation will:
+
+• Put the names of the five biggest individual donors behind political committees on their outside campaign ads.
+
+• Stop donors from hiding earmarked political contributions behind a web of organizations.
+
+• Require political ads funded with earmarked dollars to name the person who directed the money.
+
+Regardless of political party, Pennsylvanians deserve to know who is spending money to influence their vote.
+
+Please join us in co-sponsoring the Follow the Money Act to shine a light on dark money and put power back where it belongs: in the hands of the people."""
+title = "The Follow the Money Act – Taking on Dark Money in Pennsylvania Politics"
+url = "https://www.palegis.us/house/co-sponsorship/memo?memoID=50157"
+
+[[sponsors]]
+district = "194"
+member_id = "khan"
+palegis_bio_id = "1983"
+palegis_name = "Tarik Khan"
+party = "D"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+district = "150"
+member_id = "webster"
+palegis_bio_id = "1848"
+palegis_name = "Joe Webster"
+party = "D"
+role = "prime"
+seq = 1
+
+[[sponsors]]
+district = "200"
+member_id = "webster"
+palegis_bio_id = "1848"
+palegis_name = "Christopher Johnson"
+party = "D"
+role = "prime"
+seq = 2
+
+[[sponsors]]
+district = "136"
+member_id = "johnson"
+palegis_bio_id = "2088"
+palegis_name = "Robert Freeman"
+party = "D"
+role = "prime"
+seq = 3
+
+[[sponsors]]
+district = "202"
+member_id = "freeman"
+palegis_bio_id = "136"
+palegis_name = "Jared Solomon"
+party = "D"
+role = "prime"
+seq = 4
+
+[[sponsors]]
+district = "33"
+member_id = "solomon"
+palegis_bio_id = "1761"
+palegis_name = "Mandy Steele"
+party = "D"
+role = "prime"
+seq = 5
+
+[[sponsors]]
+district = "181"
+member_id = "steele"
+palegis_bio_id = "1945"
+palegis_name = "Malcolm Kenyatta"
+party = "D"
+role = "prime"
+seq = 6

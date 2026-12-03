@@ -1,0 +1,67 @@
+chamber = "senate"
+circulated_date = "2026-12-03"
+circulated_to = "All Senate Members"
+circulated_utc = "2026-12-03T16:56:00Z"
+last_updated_utc = "2026-12-03T16:59:00Z"
+memo_id = "50229"
+prime_sponsor = "mastriano"
+session_year = "2027"
+text = """
+In the near future, we plan to reintroduce SB 1340, which will support military families that are home schooling their children.
+
+On behalf of the U.S. Defense – State Liaison Office, this legislation would make two changes to our Home School Law:
+
+1. Provides a 30-day compliance window to understand and meet new state homeschool requirements without immediately falling into noncompliance. This will help prevent educational disruption during cross-state transitions and eliminates administrative burdens for military families during relocation.
+
+2. Makes clear that home schooled students can participate in JROTC in their local school district. While PA law already allows homeschool interscholastic participation, this language will remove any ambiguity within the Home School Law.
+
+Last Session, SB 1340 was sponsored by Senators Mastriano, Dush, Pennycuick, Robinson, Rothman, and Yaw.
+
+Please join us in supporting our military families."""
+title = "Home School Law Updates for Military Families"
+url = "https://www.palegis.us/senate/co-sponsorship/memo?memoID=50229"
+
+[[sponsors]]
+district = "33"
+member_id = "mastriano"
+palegis_bio_id = "1869"
+palegis_name = "Doug Mastriano"
+party = "R"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+district = "25"
+member_id = "dush"
+palegis_bio_id = "1687"
+palegis_name = "Cris Dush"
+party = "R"
+role = "prime"
+seq = 1
+
+[[sponsors]]
+district = "37"
+member_id = "dush"
+palegis_bio_id = "1687"
+palegis_name = "Devlin Robinson"
+party = "R"
+role = "prime"
+seq = 2
+
+[[sponsors]]
+district = "34"
+member_id = "robinson"
+palegis_bio_id = "1924"
+palegis_name = "Greg Rothman"
+party = "R"
+role = "prime"
+seq = 3
+
+[[sponsors]]
+district = "23"
+member_id = "rothman"
+palegis_bio_id = "1733"
+palegis_name = "Gene Yaw"
+party = "R"
+role = "prime"
+seq = 4

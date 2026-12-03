@@ -1,0 +1,34 @@
+chamber = "house"
+circulated_date = "2026-12-02"
+circulated_to = "All House Members"
+circulated_utc = "2026-12-02T22:00:00Z"
+last_updated_utc = "2026-12-02T22:01:00Z"
+memo_id = "50148"
+prime_sponsor = "scott"
+session_year = "2027"
+text = """
+Currently in Pennsylvania, fortune telling can result in misdemeanor of the third degree. As a result, the livelihood of individuals engaged in fortune telling, including tarot card reading, is put at risk. I have had constituents reach out calling for a repeal of this law, believing it to improperly target fortune telling and other amusements.
+
+I agree that it is time to update Pennsylvania’s laws. Because of this, I plan to introduce legislation to repeal Title 18 (Crimes and Offenses), Section 7104 (Fortune Telling) of the Pennsylvania Consolidated Statutes. By repealing Section 7104, fortune tellers will be able to practice without fear of being targeted.
+
+Thank you for your consideration, I hope you join me in modernizing this law."""
+title = "Fortune Telling"
+url = "https://www.palegis.us/house/co-sponsorship/memo?memoID=50148"
+
+[[sponsors]]
+district = "54"
+member_id = "scott"
+palegis_bio_id = "1950"
+palegis_name = "Greg Scott"
+party = "D"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+district = "182"
+member_id = "waxman"
+palegis_bio_id = "1981"
+palegis_name = "Ben Waxman"
+party = "D"
+role = "prime"
+seq = 1
