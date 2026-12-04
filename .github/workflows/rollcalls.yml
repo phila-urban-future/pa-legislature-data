@@ -1,0 +1,94 @@
+# Harvest floor and committee roll calls into the bills sheet (harvester/rollcalls.py).
+#
+# Run it by hand with a session year. Each run fetches for up to five hours, keeps the fetched pages in
+# actions/cache, loads what it has into bills/<session>/, and pushes. If pages are left, it starts the
+# next run itself, so a whole session's backfill (about 5,000 roll calls for 2025-26) finishes over a few
+# runs without anyone watching. A roll call never changes once taken, so cached pages are never refetched.
+#
+# On a pull request that touches the harvester, it fetches three pages and parses, without loading or
+# pushing.
+name: rollcalls
+
+on:
+  workflow_dispatch:
+    inputs:
+      session:
+        description: "Year the session began, e.g. 2025"
+        required: true
+        default: "2025"
+      continue:
+        description: "Start another run while pages are left"
+        type: boolean
+        default: true
+  pull_request:
+    paths:
+      - harvester/rollcalls.py
+      - .github/workflows/rollcalls.yml
+
+permissions:
+  contents: write
+  actions: write
+
+concurrency:
+  group: rollcalls-${{ inputs.session || 'pr' }}
+  cancel-in-progress: false
+
+jobs:
+  rollcalls:
+    runs-on: ubuntu-latest
+    timeout-minutes: 340
+    env:
+      SESSION: ${{ inputs.session || '2025' }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Restore the roll-call page cache
+        uses: actions/cache@v4
+        with:
+          path: build/cache/rollcalls
+          key: rollcalls-${{ env.SESSION }}-${{ github.run_id }}
+          restore-keys: rollcalls-${{ env.SESSION }}-
+
+      - name: Fetch
+        id: fetch
+        run: |
+          if [ "${{ github.event_name }}" = "pull_request" ]; then
+            python harvester/rollcalls.py fetch --session "$SESSION" --limit 3
+          else
+            python harvester/rollcalls.py fetch --session "$SESSION" --max-minutes 290
+          fi
+
+      - name: Parse
+        run: python harvester/rollcalls.py parse --session "$SESSION"
+
+      - name: Load and push
+        if: github.event_name != 'pull_request'
+        run: |
+          pip install --quiet gitsheets==0.8.0
+          git config user.name "cpuf-data-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          before=$(git rev-parse HEAD)
+          python scripts/load.py build/ndjson --partitions "$SESSION" \
+            --message "palegis roll calls ${SESSION} $(date -u +%Y-%m-%dT%H:%MZ)"
+          if [ "$(git rev-parse HEAD)" != "$before" ]; then
+            for attempt in 1 2 3; do
+              git pull --rebase --quiet origin main && git push origin HEAD:main && exit 0
+              sleep 10
+            done
+            echo "could not push the roll-call commit after 3 tries" >&2
+            exit 1
+          else
+            echo "no roll-call changes"
+          fi
+
+      - name: Start the next run
+        if: github.event_name == 'workflow_dispatch' && inputs.continue && steps.fetch.outputs.left != '0'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          echo "${{ steps.fetch.outputs.left }} roll calls left; starting another run"
+          gh workflow run rollcalls.yml --ref "${{ github.ref_name }}" -f session="$SESSION" -f continue=true

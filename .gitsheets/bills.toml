@@ -93,7 +93,7 @@ type = 'array'
 items = { type = 'object', required = ['number'], additionalProperties = false, properties = { number = { type = 'string' }, chamber = { enum = ['house', 'senate'] }, date = { type = 'string', format = 'date' }, amends_pn = { type = 'string' }, url = { type = 'string', format = 'uri' } } }
 
 [gitsheet.schema.properties.roll_calls]
-description = "Floor and committee roll calls with each member's vote. votes maps member_id to Ayes/Nays/Excused/Not voting; palegis_names maps member_id to the name palegis printed. Committee roll calls are identified by palegis committee_code and roll call id (rc_number); palegis does not show their date inline."
+description = "Floor and committee roll calls with each member's vote. votes maps member_id to Ayes/Nays/Excused/Not voting; palegis_names maps member_id to the name palegis printed. Committee roll calls are identified by palegis committee_code and roll call id (rc_number); palegis added a date to the committee roll-call page in 2026, so harvested ones have it."
 type = 'array'
 items = { type = 'object', required = ['chamber', 'kind', 'tally', 'url', 'votes'], additionalProperties = false, properties = { chamber = { enum = ['house', 'senate'] }, kind = { enum = ['floor', 'committee'] }, committee_code = { type = 'integer' }, rc_number = { type = 'integer' }, date = { type = 'string', format = 'date' }, motion = { type = 'string' }, tally = { type = 'string' }, url = { type = 'string', format = 'uri' }, note = { type = 'string' }, votes = { type = 'object', additionalProperties = { enum = ['Ayes', 'Nays', 'Excused', 'Not voting'] } }, palegis_names = { type = 'object', additionalProperties = { type = 'string' } } } }
 
