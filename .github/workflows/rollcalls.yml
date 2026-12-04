@@ -1,9 +1,14 @@
 # Harvest floor and committee roll calls into the bills sheet (harvester/rollcalls.py).
 #
-# Run it by hand with a session year. Each run fetches for up to five hours, keeps the fetched pages in
-# actions/cache, loads what it has into bills/<session>/, and pushes. If pages are left, it starts the
-# next run itself, so a whole session's backfill (about 5,000 roll calls for 2025-26) finishes over a few
-# runs without anyone watching. A roll call never changes once taken, so cached pages are never refetched.
+# Run it by hand with one or more session years, e.g. "2025 2023 2021 2019 2017 2015". Each run works on
+# the first: it fetches for up to five hours, keeps the fetched pages in actions/cache, loads what it has
+# into bills/<session>/, and pushes. It then starts the next run itself: the same sessions while pages are
+# left, the rest of the list once the first is done. Sessions go one at a time, never in parallel, to keep
+# the load on palegis to one request a second. 2025-26 has about 6,400 roll calls, a run and a half.
+# A roll call never changes once taken, so cached pages are never refetched.
+#
+# A run stops starting others if it fetched nothing or palegis stopped answering; it still loads and
+# keeps what it got. Dispatch it again to resume.
 #
 # On a pull request that touches the harvester, it fetches three pages and parses, without loading or
 # pushing.
@@ -12,10 +17,13 @@ name: rollcalls
 on:
   workflow_dispatch:
     inputs:
-      session:
-        description: "Year the session began, e.g. 2025"
+      sessions:
+        description: "Years the sessions began, in order, e.g. 2025 2023 2021"
         required: true
         default: "2025"
+      session:
+        description: "Older name for sessions, kept so runs already in flight can start their next run"
+        required: false
       continue:
         description: "Start another run while pages are left"
         type: boolean
@@ -30,7 +38,9 @@ permissions:
   actions: write
 
 concurrency:
-  group: rollcalls-${{ inputs.session || 'pr' }}
+  # One group for every backfill run, so runs never overlap and each restores the cache the last one saved.
+  # (Named for the first backfill's group, which runs started before this change are still in.)
+  group: rollcalls-${{ github.event_name == 'pull_request' && 'pr' || '2025' }}
   cancel-in-progress: false
 
 jobs:
@@ -38,9 +48,16 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 340
     env:
-      SESSION: ${{ inputs.session || '2025' }}
+      SESSIONS: ${{ inputs.session || inputs.sessions || '2025' }}
     steps:
       - uses: actions/checkout@v4
+
+      - name: Pick the session
+        run: |
+          set -- $SESSIONS
+          echo "SESSION=$1" >> "$GITHUB_ENV"
+          shift
+          echo "REST=$*" >> "$GITHUB_ENV"
 
       - uses: actions/setup-python@v5
         with:
@@ -86,9 +103,25 @@ jobs:
           fi
 
       - name: Start the next run
-        if: github.event_name == 'workflow_dispatch' && inputs.continue && steps.fetch.outputs.left != '0'
+        if: github.event_name == 'workflow_dispatch' && inputs.continue
         env:
           GH_TOKEN: ${{ github.token }}
+          LEFT: ${{ steps.fetch.outputs.left }}
+          FETCHED: ${{ steps.fetch.outputs.fetched }}
+          STOPPED: ${{ steps.fetch.outputs.stopped }}
         run: |
-          echo "${{ steps.fetch.outputs.left }} roll calls left; starting another run"
-          gh workflow run rollcalls.yml --ref "${{ github.ref_name }}" -f session="$SESSION" -f continue=true
+          if [ "$STOPPED" = "blocked" ]; then
+            echo "::warning::palegis stopped answering; not starting another run. Dispatch again to resume $SESSIONS."
+          elif [ "$LEFT" != "0" ] && [ "$FETCHED" = "0" ]; then
+            echo "::warning::$LEFT roll calls left but this run fetched none; not starting another run."
+          elif [ "$LEFT" != "0" ]; then
+            echo "$LEFT roll calls left in $SESSION; starting another run"
+            gh workflow run rollcalls.yml --ref "${{ github.ref_name }}" -f sessions="$SESSIONS" -f continue=true \
+              || echo "::warning::could not start the next run; dispatch it by hand"
+          elif [ -n "$REST" ]; then
+            echo "$SESSION done; starting $REST"
+            gh workflow run rollcalls.yml --ref "${{ github.ref_name }}" -f sessions="$REST" -f continue=true \
+              || echo "::warning::could not start the next run; dispatch it by hand"
+          else
+            echo "$SESSION done; no sessions left"
+          fi

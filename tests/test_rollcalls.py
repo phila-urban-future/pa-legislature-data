@@ -65,5 +65,34 @@ class HelpersTest(unittest.TestCase):
         self.assertIsNone(R.bill_of('<a href="/legislation/bills/2023/hb1">', "2025"))
 
 
+class EdgeCaseTest(unittest.TestCase):
+    def test_session_with_no_votes_yet(self):
+        self.assertEqual(R.floor_max("<title>Roll Calls - 2027-2028 Regular Session</title>", "house"), 0)
+        with self.assertRaises(SystemExit):
+            R.floor_max("<html>maintenance</html>", "house")
+
+    def test_committee_names_match_action_bodies(self):
+        self.assertEqual(R.norm("Tourism, Recreation & Economic Development"),
+                         R.norm("TOURISM, RECREATION AND ECONOMIC DEVELOPMENT"))
+
+    def members(self):
+        m = R.Members.__new__(R.Members)
+        m.session, m.learned = "2019", {}
+        m.recs = {
+            "smith": {"member_id": "smith", "full_name": "Jane Smith", "palegis_bio_id": "100",
+                      "terms": [{"chamber": "house", "session_year": "2023", "district": "5"}]},
+            "smith_h5": {"member_id": "smith_h5", "full_name": "Jane Smith",
+                         "terms": [{"chamber": "house", "session_year": "2019", "district": "9"}]},
+        }
+        m.by_bio = {"100": "smith"}
+        return m
+
+    def test_bio_id_counts_only_within_the_session(self):
+        m = self.members()
+        v = {"bio_id": "100", "name": "Jane Smith", "party": "D", "district": "9", "vote": "Yea"}
+        self.assertEqual(m.resolve("house", v), "smith_h5")
+        self.assertEqual(m.learned, {}, "a bio ID another record has is never copied")
+
+
 if __name__ == "__main__":
     unittest.main()
