@@ -104,6 +104,40 @@ seq = 1
 
 [[roll_calls]]
 chamber = "senate"
+committee_code = 3
+date = "2025-01-29"
+kind = "committee"
+motion = "Re-Reported as Committed"
+rc_number = 25
+tally = "19-3"
+url = "https://www.palegis.us/senate/committees/roll-call-votes/vote-list/vote-summary?committeecode=3&rollcallid=25&sessYr=2025&sessInd=0"
+
+[roll_calls.votes]
+brown_rosemary = "Ayes"
+cappelletti = "Ayes"
+coleman = "Ayes"
+costa = "Ayes"
+culver = "Ayes"
+dush = "Ayes"
+gebhard = "Ayes"
+haywood = "Ayes"
+hughes = "Nays"
+kearney = "Nays"
+kim = "Nays"
+langerholc = "Ayes"
+martin = "Ayes"
+pennycuick = "Ayes"
+phillips_hill = "Ayes"
+picozzi = "Ayes"
+pittman = "Ayes"
+rothman = "Ayes"
+schwank = "Ayes"
+street = "Ayes"
+vogel = "Ayes"
+ward_kim = "Ayes"
+
+[[roll_calls]]
+chamber = "senate"
 committee_code = 7
 date = "2025-01-27"
 kind = "committee"

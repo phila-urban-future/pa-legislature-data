@@ -50,6 +50,44 @@ pdf_url = "https://www.palegis.us/legislation/bills/text/PDF/2025/0/HB0620/PN063
 pn = "0631"
 seq = 1
 
+[[roll_calls]]
+chamber = "house"
+committee_code = 30
+date = "2025-03-19"
+kind = "committee"
+motion = "Report Bill As Committed (passed)"
+rc_number = 185
+tally = "14-12"
+url = "https://www.palegis.us/house/committees/roll-call-votes/vote-list/vote-summary?committeecode=30&rollcallid=185&sessYr=2025&sessInd=0"
+
+[roll_calls.votes]
+banta = "Nays"
+borowski = "Ayes"
+donahue = "Ayes"
+fink = "Nays"
+fleming = "Ayes"
+flick = "Nays"
+freeman = "Ayes"
+haddock = "Ayes"
+hanbidge = "Ayes"
+jones_tom = "Nays"
+kazeem = "Ayes"
+kozak = "Nays"
+kuzma = "Nays"
+madsen = "Ayes"
+miller_brett = "Nays"
+munroe = "Ayes"
+probst = "Ayes"
+prokopiak = "Ayes"
+reichard = "Nays"
+ryncavage = "Nays"
+salisbury = "Ayes"
+sappey = "Ayes"
+smith_wade_el = "Ayes"
+watro = "Nays"
+weaknecht = "Nays"
+wentling = "Nays"
+
 [[sponsors]]
 member_id = "isaacson"
 palegis_name = "ISAACSON"

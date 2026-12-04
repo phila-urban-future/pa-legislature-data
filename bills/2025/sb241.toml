@@ -127,6 +127,40 @@ ward_kim = "Ayes"
 
 [[roll_calls]]
 chamber = "senate"
+committee_code = 3
+date = "2025-09-08"
+kind = "committee"
+motion = "Re-Reported as Committed"
+rc_number = 433
+tally = "13-6"
+url = "https://www.palegis.us/senate/committees/roll-call-votes/vote-list/vote-summary?committeecode=3&rollcallid=433&sessYr=2025&sessInd=0"
+
+[roll_calls.votes]
+brown_rosemary = "Ayes"
+cappelletti = "Nays"
+coleman = "Ayes"
+costa = "Nays"
+culver = "Ayes"
+dush = "Ayes"
+haywood = "Not voting"
+hughes = "Nays"
+kearney = "Not voting"
+kim = "Nays"
+langerholc = "Ayes"
+laughlin = "Ayes"
+martin = "Ayes"
+pennycuick = "Not voting"
+phillips_hill = "Ayes"
+picozzi = "Ayes"
+pittman = "Ayes"
+robinson = "Ayes"
+schwank = "Nays"
+street = "Nays"
+vogel = "Ayes"
+ward_kim = "Ayes"
+
+[[roll_calls]]
+chamber = "senate"
 date = "2025-09-10"
 kind = "floor"
 motion = "Final Passage"

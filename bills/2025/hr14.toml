@@ -42,6 +42,44 @@ pdf_url = "https://www.palegis.us/legislation/bills/text/PDF/2025/0/HR0014/PN022
 pn = "0222"
 seq = 1
 
+[[roll_calls]]
+chamber = "house"
+committee_code = 42
+date = "2025-03-25"
+kind = "committee"
+motion = "Report Bill As Committed (passed)"
+rc_number = 211
+tally = "26-0"
+url = "https://www.palegis.us/house/committees/roll-call-votes/vote-list/vote-summary?committeecode=42&rollcallid=211&sessYr=2025&sessInd=0"
+
+[roll_calls.votes]
+banta = "Ayes"
+bashline = "Ayes"
+borowski = "Ayes"
+brown_amen = "Ayes"
+cooper = "Ayes"
+dougherty = "Ayes"
+gillen = "Ayes"
+guenst = "Ayes"
+haddock = "Ayes"
+hamm = "Ayes"
+inglis = "Ayes"
+kerwin = "Ayes"
+krupa = "Ayes"
+major = "Ayes"
+munroe = "Ayes"
+o_mara = "Ayes"
+pielli = "Ayes"
+rigby = "Ayes"
+sappey = "Ayes"
+scott = "Ayes"
+solomon = "Ayes"
+stender = "Ayes"
+takac = "Ayes"
+watro = "Ayes"
+webster = "Ayes"
+williams_craig = "Ayes"
+
 [[sponsors]]
 member_id = "benninghoff"
 palegis_name = "BENNINGHOFF"

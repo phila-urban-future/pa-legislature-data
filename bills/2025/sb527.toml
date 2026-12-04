@@ -134,6 +134,40 @@ ward_kim = "Ayes"
 
 [[roll_calls]]
 chamber = "senate"
+committee_code = 3
+date = "2025-06-23"
+kind = "committee"
+motion = "Re-Reported as Committed"
+rc_number = 282
+tally = "13-9"
+url = "https://www.palegis.us/senate/committees/roll-call-votes/vote-list/vote-summary?committeecode=3&rollcallid=282&sessYr=2025&sessInd=0"
+
+[roll_calls.votes]
+brown_rosemary = "Ayes"
+cappelletti = "Nays"
+coleman = "Ayes"
+costa = "Nays"
+culver = "Ayes"
+dush = "Ayes"
+haywood = "Nays"
+hughes = "Nays"
+kearney = "Nays"
+kim = "Nays"
+langerholc = "Ayes"
+laughlin = "Ayes"
+martin = "Ayes"
+pennycuick = "Ayes"
+phillips_hill = "Ayes"
+picozzi = "Nays"
+pittman = "Ayes"
+robinson = "Ayes"
+schwank = "Nays"
+street = "Nays"
+vogel = "Ayes"
+ward_kim = "Ayes"
+
+[[roll_calls]]
+chamber = "senate"
 date = "2025-06-23"
 kind = "floor"
 motion = "Motion to table HAYWOOD Amendment No. A-1248"

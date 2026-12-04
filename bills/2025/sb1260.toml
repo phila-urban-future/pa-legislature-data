@@ -1885,6 +1885,40 @@ yaw = "Ayes"
 
 [[roll_calls]]
 chamber = "senate"
+committee_code = 3
+date = "2026-06-09"
+kind = "committee"
+motion = "Re-Reported as Committed"
+rc_number = 876
+tally = "21-1"
+url = "https://www.palegis.us/senate/committees/roll-call-votes/vote-list/vote-summary?committeecode=3&rollcallid=876&sessYr=2025&sessInd=0"
+
+[roll_calls.votes]
+brown_rosemary = "Ayes"
+cappelletti = "Ayes"
+coleman = "Ayes"
+costa = "Ayes"
+culver = "Ayes"
+dush = "Ayes"
+haywood = "Ayes"
+hughes = "Ayes"
+kearney = "Ayes"
+kim = "Ayes"
+langerholc = "Ayes"
+laughlin = "Ayes"
+martin = "Ayes"
+pennycuick = "Ayes"
+phillips_hill = "Ayes"
+picozzi = "Ayes"
+pittman = "Ayes"
+robinson = "Ayes"
+schwank = "Nays"
+street = "Ayes"
+vogel = "Ayes"
+ward_kim = "Ayes"
+
+[[roll_calls]]
+chamber = "senate"
 committee_code = 7
 date = "2026-06-03"
 kind = "committee"

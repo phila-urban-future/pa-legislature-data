@@ -53,6 +53,44 @@ seq = 1
 
 [[roll_calls]]
 chamber = "house"
+committee_code = 36
+date = "2025-05-13"
+kind = "committee"
+motion = "Report Bill As Committed (passed)"
+rc_number = 553
+tally = "16-10"
+url = "https://www.palegis.us/house/committees/roll-call-votes/vote-list/vote-summary?committeecode=36&rollcallid=553&sessYr=2025&sessInd=0"
+
+[roll_calls.votes]
+banta = "Nays"
+barger = "Nays"
+bonner = "Ayes"
+boyd = "Ayes"
+brennan = "Ayes"
+brown_marla = "Nays"
+davidson = "Ayes"
+diamond = "Nays"
+fink = "Nays"
+green = "Ayes"
+guenst = "Ayes"
+hill_evans = "Ayes"
+howard = "Ayes"
+inglis = "Ayes"
+kenyatta = "Ayes"
+kozak = "Nays"
+probst = "Ayes"
+roae = "Nays"
+sanchez = "Ayes"
+scialabba = "Nays"
+shaffer = "Ayes"
+shusterman = "Ayes"
+walsh = "Nays"
+waxman = "Ayes"
+weaknecht = "Nays"
+webster = "Ayes"
+
+[[roll_calls]]
+chamber = "house"
 date = "2025-06-11"
 kind = "floor"
 motion = "Short Title"

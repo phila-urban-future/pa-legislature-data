@@ -93,6 +93,40 @@ seq = 1
 
 [[roll_calls]]
 chamber = "senate"
+committee_code = 3
+date = "2025-10-06"
+kind = "committee"
+motion = "Reported as Committed"
+rc_number = 457
+tally = "14-6"
+url = "https://www.palegis.us/senate/committees/roll-call-votes/vote-list/vote-summary?committeecode=3&rollcallid=457&sessYr=2025&sessInd=0"
+
+[roll_calls.votes]
+brown_rosemary = "Ayes"
+cappelletti = "Not voting"
+coleman = "Ayes"
+costa = "Nays"
+culver = "Ayes"
+dush = "Ayes"
+haywood = "Nays"
+hughes = "Not voting"
+kearney = "Nays"
+kim = "Nays"
+langerholc = "Ayes"
+laughlin = "Ayes"
+martin = "Ayes"
+pennycuick = "Ayes"
+phillips_hill = "Ayes"
+picozzi = "Ayes"
+pittman = "Ayes"
+robinson = "Ayes"
+schwank = "Nays"
+street = "Nays"
+vogel = "Ayes"
+ward_kim = "Ayes"
+
+[[roll_calls]]
+chamber = "senate"
 date = "2025-10-07"
 kind = "floor"
 motion = "Motion to Agree on 2nd Consideration"

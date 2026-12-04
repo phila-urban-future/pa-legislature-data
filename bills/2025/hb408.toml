@@ -62,6 +62,82 @@ pdf_url = "https://www.palegis.us/legislation/bills/text/PDF/2025/0/HB0408/PN038
 pn = "0380"
 seq = 2
 
+[[roll_calls]]
+chamber = "house"
+committee_code = 36
+date = "2025-03-17"
+kind = "committee"
+motion = "Adopt Amendment (passed)"
+rc_number = 132
+tally = "26-0"
+url = "https://www.palegis.us/house/committees/roll-call-votes/vote-list/vote-summary?committeecode=36&rollcallid=132&sessYr=2025&sessInd=0"
+
+[roll_calls.votes]
+banta = "Ayes"
+barger = "Ayes"
+bonner = "Ayes"
+boyd = "Ayes"
+brennan = "Ayes"
+brown_marla = "Ayes"
+davidson = "Ayes"
+diamond = "Ayes"
+fink = "Ayes"
+green = "Ayes"
+guenst = "Ayes"
+hill_evans = "Ayes"
+howard = "Ayes"
+inglis = "Ayes"
+kenyatta = "Ayes"
+kozak = "Ayes"
+probst = "Ayes"
+roae = "Ayes"
+sanchez = "Ayes"
+scialabba = "Ayes"
+shaffer = "Ayes"
+shusterman = "Ayes"
+walsh = "Ayes"
+waxman = "Ayes"
+weaknecht = "Ayes"
+webster = "Ayes"
+
+[[roll_calls]]
+chamber = "house"
+committee_code = 36
+date = "2025-03-17"
+kind = "committee"
+motion = "Report Bill As Amended (passed)"
+rc_number = 133
+tally = "14-12"
+url = "https://www.palegis.us/house/committees/roll-call-votes/vote-list/vote-summary?committeecode=36&rollcallid=133&sessYr=2025&sessInd=0"
+
+[roll_calls.votes]
+banta = "Nays"
+barger = "Nays"
+bonner = "Nays"
+boyd = "Ayes"
+brennan = "Ayes"
+brown_marla = "Nays"
+davidson = "Ayes"
+diamond = "Nays"
+fink = "Nays"
+green = "Ayes"
+guenst = "Ayes"
+hill_evans = "Ayes"
+howard = "Ayes"
+inglis = "Ayes"
+kenyatta = "Ayes"
+kozak = "Nays"
+probst = "Ayes"
+roae = "Nays"
+sanchez = "Ayes"
+scialabba = "Nays"
+shaffer = "Nays"
+shusterman = "Ayes"
+walsh = "Nays"
+waxman = "Ayes"
+weaknecht = "Nays"
+webster = "Ayes"
+
 [[sponsors]]
 member_id = "deasy"
 palegis_name = "DEASY"

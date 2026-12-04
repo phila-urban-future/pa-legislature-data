@@ -53,6 +53,44 @@ seq = 1
 
 [[roll_calls]]
 chamber = "house"
+committee_code = 55
+date = "2025-12-17"
+kind = "committee"
+motion = "Report Bill As Committed (passed)"
+rc_number = 1557
+tally = "14-12"
+url = "https://www.palegis.us/house/committees/roll-call-votes/vote-list/vote-summary?committeecode=55&rollcallid=1557&sessYr=2025&sessInd=0"
+
+[roll_calls.votes]
+benham = "Ayes"
+bonner = "Nays"
+borowicz = "Nays"
+borowski = "Ayes"
+boyd = "Ayes"
+brown_marla = "Nays"
+day = "Nays"
+frankel = "Ayes"
+hanbidge = "Ayes"
+howard = "Ayes"
+khan = "Ayes"
+kosierowski = "Ayes"
+krajewski = "Ayes"
+krupa = "Nays"
+mayes = "Ayes"
+otten = "Ayes"
+rapp = "Nays"
+roae = "Nays"
+rossi = "Nays"
+sanchez = "Ayes"
+shusterman = "Ayes"
+stehr = "Nays"
+twardzik = "Nays"
+venkat = "Ayes"
+walsh = "Nays"
+zimmerman = "Nays"
+
+[[roll_calls]]
+chamber = "house"
 date = "2025-12-17"
 kind = "floor"
 motion = "Short Title"

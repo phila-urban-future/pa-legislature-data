@@ -48,6 +48,44 @@ pdf_url = "https://www.palegis.us/legislation/bills/text/PDF/2025/0/HB0862/PN089
 pn = "0899"
 seq = 1
 
+[[roll_calls]]
+chamber = "house"
+committee_code = 36
+date = "2025-05-13"
+kind = "committee"
+motion = "Report Bill As Committed (passed)"
+rc_number = 555
+tally = "26-0"
+url = "https://www.palegis.us/house/committees/roll-call-votes/vote-list/vote-summary?committeecode=36&rollcallid=555&sessYr=2025&sessInd=0"
+
+[roll_calls.votes]
+banta = "Ayes"
+barger = "Ayes"
+bonner = "Ayes"
+boyd = "Ayes"
+brennan = "Ayes"
+brown_marla = "Ayes"
+davidson = "Ayes"
+diamond = "Ayes"
+fink = "Ayes"
+green = "Ayes"
+guenst = "Ayes"
+hill_evans = "Ayes"
+howard = "Ayes"
+inglis = "Ayes"
+kenyatta = "Ayes"
+kozak = "Ayes"
+probst = "Ayes"
+roae = "Ayes"
+sanchez = "Ayes"
+scialabba = "Ayes"
+shaffer = "Ayes"
+shusterman = "Ayes"
+walsh = "Ayes"
+waxman = "Ayes"
+weaknecht = "Ayes"
+webster = "Ayes"
+
 [[sponsors]]
 member_id = "owlett"
 palegis_name = "OWLETT"

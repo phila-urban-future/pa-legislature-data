@@ -43,6 +43,44 @@ pdf_url = "https://www.palegis.us/legislation/bills/text/PDF/2025/0/HB0038/PN001
 pn = "0017"
 seq = 1
 
+[[roll_calls]]
+chamber = "house"
+committee_code = 38
+date = "2025-02-03"
+kind = "committee"
+motion = "Re-refer Bill To Another Committee (passed)"
+rc_number = 32
+tally = "26-0"
+url = "https://www.palegis.us/house/committees/roll-call-votes/vote-list/vote-summary?committeecode=38&rollcallid=32&sessYr=2025&sessInd=0"
+
+[roll_calls.votes]
+bellmon = "Ayes"
+benninghoff = "Ayes"
+bernstine = "Ayes"
+curry = "Ayes"
+davanzo = "Ayes"
+flood = "Ayes"
+guzman = "Ayes"
+hamm = "Ayes"
+hohenstein = "Ayes"
+isaacson = "Ayes"
+labs = "Ayes"
+madsen = "Ayes"
+mcandrew = "Ayes"
+mullins = "Ayes"
+neilson = "Ayes"
+o_mara = "Ayes"
+powell = "Ayes"
+ryncavage = "Ayes"
+sappey = "Ayes"
+scheuren = "Ayes"
+schmitt = "Ayes"
+shusterman = "Ayes"
+siegel = "Ayes"
+smith = "Ayes"
+stambaugh = "Ayes"
+tomlinson = "Ayes"
+
 [[sponsors]]
 member_id = "conklin"
 palegis_name = "CONKLIN"

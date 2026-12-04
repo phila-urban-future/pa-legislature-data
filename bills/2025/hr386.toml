@@ -42,6 +42,44 @@ pdf_url = "https://www.palegis.us/legislation/bills/text/PDF/2025/0/HR0386/PN274
 pn = "2743"
 seq = 1
 
+[[roll_calls]]
+chamber = "house"
+committee_code = 60
+date = "2026-01-28"
+kind = "committee"
+motion = "Report Bill As Committed (passed)"
+rc_number = 1590
+tally = "26-0"
+url = "https://www.palegis.us/house/committees/roll-call-votes/vote-list/vote-summary?committeecode=60&rollcallid=1590&sessYr=2025&sessInd=0"
+
+[roll_calls.votes]
+abney = "Ayes"
+bonner = "Ayes"
+borowicz = "Ayes"
+briggs = "Ayes"
+carroll = "Ayes"
+donahue = "Ayes"
+hamm = "Ayes"
+hanbidge = "Ayes"
+hohenstein = "Ayes"
+howard = "Ayes"
+kail = "Ayes"
+kauffman = "Ayes"
+kenyatta = "Ayes"
+kerwin = "Ayes"
+kinkead = "Ayes"
+klunk = "Ayes"
+kuzma = "Ayes"
+leadbeter = "Ayes"
+mayes = "Ayes"
+pielli = "Ayes"
+pugh = "Ayes"
+rabb = "Ayes"
+rigby = "Ayes"
+sanchez = "Ayes"
+scialabba = "Ayes"
+shusterman = "Ayes"
+
 [[sponsors]]
 member_id = "young"
 palegis_name = "YOUNG"

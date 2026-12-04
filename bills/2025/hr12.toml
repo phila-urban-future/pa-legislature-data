@@ -45,6 +45,44 @@ seq = 1
 
 [[roll_calls]]
 chamber = "house"
+committee_code = 36
+date = "2025-02-04"
+kind = "committee"
+motion = "Adopt Resolution (passed)"
+rc_number = 45
+tally = "22-4"
+url = "https://www.palegis.us/house/committees/roll-call-votes/vote-list/vote-summary?committeecode=36&rollcallid=45&sessYr=2025&sessInd=0"
+
+[roll_calls.votes]
+banta = "Nays"
+barger = "Ayes"
+bonner = "Ayes"
+boyd = "Ayes"
+brennan = "Ayes"
+brown_marla = "Ayes"
+davidson = "Ayes"
+diamond = "Ayes"
+fink = "Nays"
+green = "Ayes"
+guenst = "Ayes"
+hill_evans = "Ayes"
+howard = "Ayes"
+inglis = "Ayes"
+kenyatta = "Ayes"
+kozak = "Ayes"
+probst = "Ayes"
+roae = "Ayes"
+sanchez = "Ayes"
+scialabba = "Nays"
+shaffer = "Ayes"
+shusterman = "Ayes"
+walsh = "Nays"
+waxman = "Ayes"
+weaknecht = "Ayes"
+webster = "Ayes"
+
+[[roll_calls]]
+chamber = "house"
 date = "2025-02-05"
 kind = "floor"
 motion = "Short Title"

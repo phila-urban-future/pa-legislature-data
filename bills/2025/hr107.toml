@@ -53,6 +53,44 @@ seq = 1
 
 [[roll_calls]]
 chamber = "house"
+committee_code = 12
+date = "2025-03-17"
+kind = "committee"
+motion = "Report Bill As Committed (passed)"
+rc_number = 110
+tally = "26-0"
+url = "https://www.palegis.us/house/committees/roll-call-votes/vote-list/vote-summary?committeecode=12&rollcallid=110&sessYr=2025&sessInd=0"
+
+[roll_calls.votes]
+abney = "Ayes"
+anderson = "Ayes"
+cooper = "Ayes"
+curry = "Ayes"
+cutler = "Ayes"
+d_orsie = "Ayes"
+friel = "Ayes"
+gleim = "Ayes"
+isaacson = "Ayes"
+kazeem = "Ayes"
+kozak = "Ayes"
+mackenzie = "Ayes"
+nelson_napoleon = "Ayes"
+o_mara = "Ayes"
+ortitay = "Ayes"
+otten = "Ayes"
+probst = "Ayes"
+prokopiak = "Ayes"
+rasel = "Ayes"
+schlegel = "Ayes"
+schweyer = "Ayes"
+scialabba = "Ayes"
+smith_wade_el = "Ayes"
+takac = "Ayes"
+watro = "Ayes"
+young = "Ayes"
+
+[[roll_calls]]
+chamber = "house"
 date = "2025-03-19"
 kind = "floor"
 motion = "Short Title"

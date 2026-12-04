@@ -99,6 +99,40 @@ robinson = "Ayes"
 tartaglione = "Ayes"
 ward_kim = "Ayes"
 
+[[roll_calls]]
+chamber = "senate"
+committee_code = 3
+date = "2025-09-08"
+kind = "committee"
+motion = "Re-Reported as Committed"
+rc_number = 436
+tally = "17-2"
+url = "https://www.palegis.us/senate/committees/roll-call-votes/vote-list/vote-summary?committeecode=3&rollcallid=436&sessYr=2025&sessInd=0"
+
+[roll_calls.votes]
+brown_rosemary = "Ayes"
+cappelletti = "Ayes"
+coleman = "Nays"
+costa = "Ayes"
+culver = "Ayes"
+dush = "Nays"
+haywood = "Not voting"
+hughes = "Ayes"
+kearney = "Not voting"
+kim = "Ayes"
+langerholc = "Ayes"
+laughlin = "Ayes"
+martin = "Ayes"
+pennycuick = "Not voting"
+phillips_hill = "Ayes"
+picozzi = "Ayes"
+pittman = "Ayes"
+robinson = "Ayes"
+schwank = "Ayes"
+street = "Ayes"
+vogel = "Ayes"
+ward_kim = "Ayes"
+
 [[sponsors]]
 member_id = "miller_nick"
 palegis_name = "MILLER"

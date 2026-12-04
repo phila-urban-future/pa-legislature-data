@@ -42,6 +42,44 @@ pdf_url = "https://www.palegis.us/legislation/bills/text/PDF/2025/0/HR0222/PN157
 pn = "1575"
 seq = 1
 
+[[roll_calls]]
+chamber = "house"
+committee_code = 55
+date = "2025-05-07"
+kind = "committee"
+motion = "Report Bill As Committed (passed)"
+rc_number = 465
+tally = "26-0"
+url = "https://www.palegis.us/house/committees/roll-call-votes/vote-list/vote-summary?committeecode=55&rollcallid=465&sessYr=2025&sessInd=0"
+
+[roll_calls.votes]
+benham = "Ayes"
+bonner = "Ayes"
+borowicz = "Ayes"
+borowski = "Ayes"
+boyd = "Ayes"
+brown_marla = "Ayes"
+day = "Ayes"
+frankel = "Ayes"
+hanbidge = "Ayes"
+howard = "Ayes"
+khan = "Ayes"
+kosierowski = "Ayes"
+krajewski = "Ayes"
+krupa = "Ayes"
+mayes = "Ayes"
+otten = "Ayes"
+rapp = "Ayes"
+roae = "Ayes"
+rossi = "Ayes"
+sanchez = "Ayes"
+shusterman = "Ayes"
+stehr = "Ayes"
+twardzik = "Ayes"
+venkat = "Ayes"
+walsh = "Ayes"
+zimmerman = "Ayes"
+
 [[sponsors]]
 member_id = "frankel"
 palegis_name = "FRANKEL"

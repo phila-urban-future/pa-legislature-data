@@ -160,6 +160,40 @@ williams_lindsey = "Nays"
 
 [[roll_calls]]
 chamber = "senate"
+committee_code = 3
+date = "2025-09-09"
+kind = "committee"
+motion = "Re-Reported as Committed"
+rc_number = 448
+tally = "17-4"
+url = "https://www.palegis.us/senate/committees/roll-call-votes/vote-list/vote-summary?committeecode=3&rollcallid=448&sessYr=2025&sessInd=0"
+
+[roll_calls.votes]
+brown_rosemary = "Ayes"
+cappelletti = "Nays"
+coleman = "Ayes"
+costa = "Ayes"
+culver = "Ayes"
+dush = "Ayes"
+haywood = "Not voting"
+hughes = "Ayes"
+kearney = "Nays"
+kim = "Nays"
+langerholc = "Ayes"
+laughlin = "Ayes"
+martin = "Ayes"
+pennycuick = "Ayes"
+phillips_hill = "Ayes"
+picozzi = "Ayes"
+pittman = "Ayes"
+robinson = "Ayes"
+schwank = "Nays"
+street = "Ayes"
+vogel = "Ayes"
+ward_kim = "Ayes"
+
+[[roll_calls]]
+chamber = "senate"
 date = "2025-09-10"
 kind = "floor"
 motion = "Final Passage"

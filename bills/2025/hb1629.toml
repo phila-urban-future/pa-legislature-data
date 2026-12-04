@@ -68,6 +68,82 @@ pdf_url = "https://www.palegis.us/legislation/bills/text/PDF/2025/0/HB1629/PN197
 pn = "1970"
 seq = 1
 
+[[roll_calls]]
+chamber = "house"
+committee_code = 60
+date = "2025-06-23"
+kind = "committee"
+motion = "Bill failed (failed)"
+rc_number = 841
+tally = "13-13"
+url = "https://www.palegis.us/house/committees/roll-call-votes/vote-list/vote-summary?committeecode=60&rollcallid=841&sessYr=2025&sessInd=0"
+
+[roll_calls.votes]
+bonner = "Nays"
+borowicz = "Nays"
+briggs = "Ayes"
+carroll = "Ayes"
+donahue = "Ayes"
+ecker = "Nays"
+hamm = "Nays"
+hanbidge = "Ayes"
+hohenstein = "Ayes"
+howard = "Ayes"
+kail = "Nays"
+kauffman = "Nays"
+kenyatta = "Nays"
+kerwin = "Nays"
+kinkead = "Ayes"
+klunk = "Nays"
+kuzma = "Nays"
+leadbeter = "Nays"
+mayes = "Ayes"
+miller_dan = "Ayes"
+pielli = "Ayes"
+rabb = "Ayes"
+rigby = "Nays"
+sanchez = "Ayes"
+scialabba = "Nays"
+shusterman = "Ayes"
+
+[[roll_calls]]
+chamber = "house"
+committee_code = 60
+date = "2025-06-30"
+kind = "committee"
+motion = "Report Bill As Committed (passed)"
+rc_number = 961
+tally = "14-12"
+url = "https://www.palegis.us/house/committees/roll-call-votes/vote-list/vote-summary?committeecode=60&rollcallid=961&sessYr=2025&sessInd=0"
+
+[roll_calls.votes]
+bonner = "Nays"
+borowicz = "Nays"
+briggs = "Ayes"
+carroll = "Ayes"
+donahue = "Ayes"
+ecker = "Nays"
+hamm = "Nays"
+hanbidge = "Ayes"
+hohenstein = "Ayes"
+howard = "Ayes"
+kail = "Nays"
+kauffman = "Nays"
+kenyatta = "Ayes"
+kerwin = "Nays"
+kinkead = "Ayes"
+klunk = "Nays"
+kuzma = "Nays"
+leadbeter = "Nays"
+mayes = "Ayes"
+miller_dan = "Ayes"
+pielli = "Ayes"
+rabb = "Ayes"
+rigby = "Nays"
+sanchez = "Ayes"
+scialabba = "Nays"
+shusterman = "Ayes"
+
 [[sponsors]]
 member_id = "rabb"
 palegis_name = "RABB"
