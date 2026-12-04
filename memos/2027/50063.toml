@@ -2,11 +2,12 @@ chamber = "house"
 circulated_date = "2026-12-02"
 circulated_to = "All House Members"
 circulated_utc = "2026-12-02T18:19:00Z"
+last_updated_utc = "2026-12-03T16:16:00Z"
 memo_id = "50063"
 prime_sponsor = "kinkead"
 session_year = "2027"
 text = """
-I, along with Representative Khan and Representative Davidson, will soon be re-introducing legislation that provides free school meals – breakfast and lunch -- to all K-12 students.
+I, along with Representative Khan, Representative Davidson, and Representative Scott, will soon be re-introducing legislation that provides free school meals – breakfast and lunch -- to all K-12 students.
 
 No child should go hungry or feel shame about not being able to afford a meal in school. Research has also shown time and again that school meals are as critical to learning as textbooks and teachers. Unfortunately, despite having meals covered during the pandemic, low-income students and families once again have to pay for school meals and many children are going hungry as a result.
 
@@ -56,3 +57,12 @@ palegis_name = "Nathan Davidson"
 party = "D"
 role = "prime"
 seq = 2
+
+[[sponsors]]
+district = "54"
+member_id = "davidson"
+palegis_bio_id = "2031"
+palegis_name = "Greg Scott"
+party = "D"
+role = "prime"
+seq = 3

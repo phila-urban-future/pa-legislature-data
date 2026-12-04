@@ -1,0 +1,33 @@
+chamber = "house"
+circulated_date = "2026-12-03"
+circulated_to = "All House Members"
+circulated_utc = "2026-12-03T21:47:00Z"
+memo_id = "50326"
+prime_sponsor = "gallagher"
+session_year = "2027"
+text = """
+Pennsylvania has no shortage of remarkable waterfront property. From the famous Three Rivers in Pittsburgh to the shores of Lake Erie, and the banks of the Susquehanna, Schuylkill, and Delaware Rivers, Pennsylvania has beautiful waterfront landscapes that are full of opportunities to advance the economy of the Commonwealth and provide recreation for our friends and families.
+
+Our legislation will create the Waterfront Redevelopment Grant Program to promote economic development in underdeveloped waterfront areas. This program will be designed to protect and revitalize waterfronts across Pennsylvania, create new jobs and stimulate private investment. Through thoughtful and targeted expenditures, we can increase property values and protect and enhance the health and well-being of the environment.
+
+The ability to provide purpose to underdeveloped property while promoting economic development and environmental health would be a win for Pennsylvania on various levels. Please join us in providing a solution to both economic needs and environmental needs by co-sponsoring this bill."""
+title = "Waterfront Redevelopment Grant Program"
+url = "https://www.palegis.us/house/co-sponsorship/memo?memoID=50326"
+
+[[sponsors]]
+district = "173"
+member_id = "gallagher"
+palegis_bio_id = "1978"
+palegis_name = "Pat Gallagher"
+party = "D"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+district = "129"
+member_id = "cepeda_freytiz"
+palegis_bio_id = "1969"
+palegis_name = "Johanny Cepeda-Freytiz"
+party = "D"
+role = "prime"
+seq = 1

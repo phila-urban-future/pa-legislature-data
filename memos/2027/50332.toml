@@ -1,0 +1,28 @@
+chamber = "senate"
+circulated_date = "2026-12-03"
+circulated_to = "All Senate Members"
+circulated_utc = "2026-12-03T22:53:00Z"
+memo_id = "50332"
+prime_sponsor = "miller_nick"
+session_year = "2027"
+text = """
+In the near future, I intend to introduce legislation requiring transparency in development.
+
+A growing practice among developers of major data center projects has been to require local governments to sign non-disclosure agreements. This practice prevents our local officials from being able to communicate openly and honestly with constituents, answer questions and address concerns. This controversial practice has been met with increasing scrutiny and pushback across the country.
+
+I plan to introduce legislation from our previous session that would empower our residents by prohibiting state and local government agencies from entering into non-disclosure agreements for data center development. This will remove a barrier to communication and dialogue about this important issue and make sure that key decisions about the future of local communities are made with transparency and the ability for the public to fully participate.
+
+Please join me in co-sponsoring this legislation to ensure that residents can’t be kept in the dark and that data center development in Pennsylvania can only happen with informed, open discussion between local governments and their constituents. This measure is similar to Senate Bill 1408 of 2026 which was reported from Senate Communications and Technology Committee.
+
+Please join me in co-sponsoring this important legislation."""
+title = "Prohibiting NDAs in Data Center Development"
+url = "https://www.palegis.us/senate/co-sponsorship/memo?memoID=50332"
+
+[[sponsors]]
+district = "14"
+member_id = "miller_nick"
+palegis_bio_id = "2009"
+palegis_name = "Nick Miller"
+party = "D"
+role = "prime"
+seq = 0

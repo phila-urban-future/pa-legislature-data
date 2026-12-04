@@ -2,6 +2,7 @@ chamber = "house"
 circulated_date = "2026-12-02"
 circulated_to = "All House Members"
 circulated_utc = "2026-12-02T18:33:00Z"
+last_updated_utc = "2026-12-03T15:35:00Z"
 memo_id = "50071"
 prime_sponsor = "khan"
 session_year = "2027"
@@ -98,3 +99,12 @@ palegis_name = "Anthony Bellmon"
 party = "D"
 role = "prime"
 seq = 6
+
+[[sponsors]]
+district = "180"
+member_id = "bellmon"
+palegis_bio_id = "1984"
+palegis_name = "Jose Giral"
+party = "D"
+role = "prime"
+seq = 7
