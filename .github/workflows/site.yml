@@ -41,6 +41,10 @@ jobs:
         working-directory: site
       - run: npm run build
         working-directory: site
+        env:
+          # The email signup form appears once this repository variable is set
+          # (Settings > Secrets and variables > Actions > Variables).
+          BUTTONDOWN_USERNAME: ${{ vars.BUTTONDOWN_USERNAME }}
       - uses: actions/upload-pages-artifact@v3
         if: github.event_name != 'pull_request'
         with:

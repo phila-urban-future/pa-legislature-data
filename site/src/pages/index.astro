@@ -1,6 +1,7 @@
 ---
 import Layout from "../layouts/Layout.astro";
 import BillCard from "../components/BillCard.astro";
+import Signup from "../components/Signup.astro";
 import RollCall from "../components/RollCall.astro";
 import { billLabel, cap, fmtDate, getStore, lastAction, leadership, memos, rollCallId, rollCallLabel, seatSession, sessionLabel } from "../lib/data";
 import { stageOf } from "../lib/stage";
@@ -52,6 +53,8 @@ const nextParty = (c: string, p: string) => seatedNext.filter((m) => m.terms.som
       </div>
     </section>
   )}
+
+  <Signup variant="compact" />
 
   <h1>Pennsylvania General Assembly, {sessionLabel(current)}</h1>
   <p class="lede">Every bill and resolution in the record, who sponsored it, where it stands, and how each member voted, mapped by district.</p>
