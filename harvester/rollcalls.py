@@ -307,9 +307,16 @@ def parse_floor(page: str, chamber: str, session: str, n: int) -> dict:
     when = after(L, "Vote Date", k)
     if when and date_of(when):
         rc["date"] = date_of(when)
-    motion = after(L, "Action", k)
-    if motion:
-        rc["motion"] = motion
+    # "Action" is blank on a vote on an amendment: the amendment number sits under the bill instead.
+    labels = {"Short Title", "Prime Sponsor", "Vote Summary", "Bill"}
+    action = after(L, "Action", k)
+    action = None if action in labels else action
+    end = L.index("Action", k) if "Action" in L[k:] else k
+    amendment = next((s for s in L[k:end] if re.match(r"^A\d{3,6}$", s)), None)
+    if action and amendment:
+        rc["motion"] = f"{action} ({amendment})"
+    elif action or amendment:
+        rc["motion"] = action or f"Amendment {amendment}"
     voters = []
     seen = set()
     for block in re.split(r'<div class="rc-member d-flex', page)[1:]:
