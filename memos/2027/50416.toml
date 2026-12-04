@@ -1,0 +1,36 @@
+chamber = "senate"
+circulated_date = "2026-12-04"
+circulated_to = "All Senate Members"
+circulated_utc = "2026-12-04T19:04:00Z"
+memo_id = "50416"
+prime_sponsor = "flynn"
+session_year = "2027"
+text = """
+In the 2027-2028 legislative session, I intend to reintroduce legislation to improve patient awareness and transparency regarding the limitations of laboratory testing for Lyme disease. This was introduced as
+
+Senate Bill 826
+
+in the 2025-2025 session.
+
+Lyme disease remains a significant public health concern, particularly in Pennsylvania. Although laboratory testing is an important diagnostic tool, the accuracy and interpretation of test results can be influenced by the timing of testing and an individual’s immune response to infection.
+
+According to the Centers for Disease Control and Prevention (CDC), antibodies associated with Lyme disease may take several weeks to develop, potentially resulting in a negative test during the early stages of infection. Conversely, antibodies may remain detectable for months or years after an infection has resolved, meaning a positive result does not necessarily indicate an active infection.
+
+My legislation would require health care providers to furnish patients undergoing laboratory testing for Lyme disease with a notice explaining these limitations. Specifically, the notice would inform patients that a negative test result does not necessarily rule out Lyme disease and encourage individuals experiencing persistent or unexplained symptoms to seek further medical evaluation.
+
+Similar notification requirements have been enacted in Maryland, Rhode Island, and Virginia, recognizing the importance of ensuring patients are adequately informed when making decisions regarding their health.
+
+By increasing transparency in the diagnostic process, we can promote greater patient awareness, encourage appropriate follow-up care, and reduce the potential for delayed diagnosis and treatment.
+
+Please join me in co-sponsoring this legislation to promote informed health care decisions and improve patient awareness of Lyme disease in Pennsylvania."""
+title = "Notification of False Negative results in Lyme Disease Lab Testing"
+url = "https://www.palegis.us/senate/co-sponsorship/memo?memoID=50416"
+
+[[sponsors]]
+district = "22"
+member_id = "flynn"
+palegis_bio_id = "1626"
+palegis_name = "Marty Flynn"
+party = "D"
+role = "prime"
+seq = 0

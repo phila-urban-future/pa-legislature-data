@@ -1,0 +1,37 @@
+chamber = "house"
+circulated_date = "2026-12-04"
+circulated_to = "All House Members"
+circulated_utc = "2026-12-04T19:40:00Z"
+memo_id = "50433"
+prime_sponsor = "merski"
+session_year = "2027"
+text = """
+Pennsylvania has a long and proud outdoor heritage rooted in hunting, trapping, wildlife conservation, and responsible stewardship of natural resources. To promote conservation, increase understanding of wildlife management, and encourage future generations to participate safely and responsibly in these traditions, it is important that students have opportunities to learn about hunting and trapping education.
+
+To support this goal, we are introducing legislation directing the Pennsylvania Game Commission (PGC) to develop an age-appropriate hunting and trapping education program for students. The program would include firearm safety instruction for students in grades six through twelve. Any firearm safety instruction would be required to meet the standards of the PGC's basic hunter-trapper education course and be taught by a PGC-certified firearm safety instructor. No firearms or ammunition would be permitted in a school building as part of the instruction.
+
+Currently, individuals seeking to obtain a hunting license must complete the PGC's basic hunter-trapper education course, which covers responsible hunting practices, firearm safety, shooting skills, wildlife management, outdoor preparedness, hunting techniques, and trapping fundamentals.
+
+Under this legislation, school entities could offer a PGC-approved hunting and trapping education program as an optional extracurricular activity or as part of an existing course related to outdoor recreation. Students who successfully complete the program would be deemed to have satisfied the hunter-trapper education requirement necessary to obtain a hunting license under Pennsylvania law.
+
+Please join us in supporting this legislation to help preserve Pennsylvania's outdoor heritage and promote safe, responsible participation in hunting and trapping for future generations."""
+title = "Hunting and Trapping Education in Schools"
+url = "https://www.palegis.us/house/co-sponsorship/memo?memoID=50433"
+
+[[sponsors]]
+district = "2"
+member_id = "merski"
+palegis_bio_id = "1822"
+palegis_name = "Robert Merski"
+party = "D"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+district = "33"
+member_id = "steele"
+palegis_bio_id = "1945"
+palegis_name = "Mandy Steele"
+party = "D"
+role = "prime"
+seq = 1

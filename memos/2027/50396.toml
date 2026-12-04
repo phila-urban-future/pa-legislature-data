@@ -1,0 +1,36 @@
+chamber = "senate"
+circulated_date = "2026-12-04"
+circulated_to = "All Senate Members"
+circulated_utc = "2026-12-04T17:47:00Z"
+last_updated_utc = "2026-12-04T17:48:00Z"
+memo_id = "50396"
+prime_sponsor = "cappelletti"
+session_year = "2027"
+text = """
+Abortion rights are under attack. Following the 2022 U.S. Supreme Court Dobbs decision, abortion is now illegal in many states. While abortion remains safe and legal here in Pennsylvania, it is by no means easily accessible. The Abortion Control Act imposes several medically unnecessary restrictions, creating an unfairly burdensome and discriminatory legal framework.
+
+This framework, which existed long before Dobbs was decided, willfully discriminates against abortion providers. This Abortion Control Act purposefully makes abortion expensive, inconvenient, and stigmatized. Though Pennsylvania has been touted as a haven for abortion care, we have less than twenty operational clinics in a state of nearly 13 million people.
+
+In the near future, we will be introducing The Reproductive Freedom Act. This legislation repeals the Abortion Control Act and replaces it with a new legal framework aimed at accessibility, privacy, and patient wellbeing.
+
+With a 6-3 anti-choice majority on the United States Supreme Court, we cannot afford to pretend that the status quo of abortion rights is acceptable, or that the current law in Pennsylvania is sufficient. Pennsylvania must ensure that it's residents' rights—and the rights of people from other states—are robust and wide-ranging. Please join us in taking this step towards ensuring a more secure and accessible future for reproductive rights."""
+title = "Reproductive Freedom Act"
+url = "https://www.palegis.us/senate/co-sponsorship/memo?memoID=50396"
+
+[[sponsors]]
+district = "17"
+member_id = "cappelletti"
+palegis_bio_id = "1923"
+palegis_name = "Amanda Cappelletti"
+party = "D"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+district = "11"
+member_id = "schwank"
+palegis_bio_id = "1234"
+palegis_name = "Judith Schwank"
+party = "D"
+role = "prime"
+seq = 1

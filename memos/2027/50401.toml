@@ -1,0 +1,26 @@
+chamber = "senate"
+circulated_date = "2026-12-04"
+circulated_to = "All Senate Members"
+circulated_utc = "2026-12-04T18:15:00Z"
+memo_id = "50401"
+prime_sponsor = "brooks"
+session_year = "2027"
+text = """
+Currently, Pennsylvania is one of only five states that still imposes an inheritance tax, along with Kentucky, Maryland, Nebraska and New Jersey. Iowa was the most recent to eliminate the inheritance tax for deaths occuring on or after January 1, 2025.
+
+Families should not have to concern themselves with paying an additional tax to the state while dealing with the loss of a family member. To help alleviate this burden, I will be introducing legislation exempting the first $100,000 from being subject to the inheritance tax for family members.
+
+This legislation was Senate Bill 100 of the previous session, cosponsored by Senators Laughlin, Rothman, Fontana, Baker, Costa, Stefano, J. Ward, Mastriano, Phillips-Hill and Keefer, and was unanimously reported from the Senate Finance Committee.
+
+I hope you will join me in cosponsoring this important legislation. Thank you."""
+title = "Exempting the First $100,000 from Being Subject to the Inheritance Tax for Family Members"
+url = "https://www.palegis.us/senate/co-sponsorship/memo?memoID=50401"
+
+[[sponsors]]
+district = "50"
+member_id = "brooks"
+palegis_bio_id = "1087"
+palegis_name = "Michele Brooks"
+party = "R"
+role = "prime"
+seq = 0

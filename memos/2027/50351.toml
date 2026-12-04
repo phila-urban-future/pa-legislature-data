@@ -1,0 +1,24 @@
+chamber = "house"
+circulated_date = "2026-12-04"
+circulated_to = "All House Members"
+circulated_utc = "2026-12-04T13:58:00Z"
+memo_id = "50351"
+prime_sponsor = "webster"
+session_year = "2027"
+text = """
+We need to ensure that Pennsylvanians receive the most accurate, secure information possible—especially when it concerns our elections. For this reason, I plan to introduce legislation requiring that county boards of elections maintain a publicly accessible Internet website using a .gov top-level domain (TLD). This measure has been enacted in Ohio and proposed in New York.
+
+The .gov TLD makes government services easily identifiable on the Internet. The domain is only permitted for United States-based government entities at the federal, state, and local levels. Visiting a .gov website shows residents that they are using a trusted and secure source with reliable information. Nevertheless, there are no requirements in statute for state and local agencies to maintain a .gov TLD. This leaves the door open for potentially nefarious actions by individuals looking to confuse or scam residents with unofficial websites around voting and elections.
+
+This is a commonsense solution that will allow residents to better participate in our democracy and further secure our elections-related websites. Please join me in co-sponsoring this legislation."""
+title = "Election Website Domain Requirements"
+url = "https://www.palegis.us/house/co-sponsorship/memo?memoID=50351"
+
+[[sponsors]]
+district = "150"
+member_id = "webster"
+palegis_bio_id = "1848"
+palegis_name = "Joe Webster"
+party = "D"
+role = "prime"
+seq = 0

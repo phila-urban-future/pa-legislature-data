@@ -1,0 +1,41 @@
+chamber = "house"
+circulated_date = "2026-12-04"
+circulated_to = "All House Members"
+circulated_utc = "2026-12-04T20:22:00Z"
+memo_id = "50441"
+prime_sponsor = "merski"
+session_year = "2027"
+text = """
+Recent closures and abrupt disruptions at institutions of higher education, both in Pennsylvania and nationwide, have left students without clear pathways to complete their degrees and, in some cases, have jeopardized access to their academic records. To better protect students and taxpayers, we are introducing legislation to establish transparency, accountability, and consumer protection standards for institutions of higher education operating within the Commonwealth.
+
+The legislation would:
+
+Require institutions of higher education receiving Commonwealth funding to annually demonstrate financial stability and administrative capacity. Institutions would be required to report key data to the Department of Education, including enrollment figures, tuition and fees, retention and graduation rates, licensure examination pass rates, governance information, and financial data necessary to assess institutional viability.
+
+Authorize the Secretary of Education to take appropriate action when significant financial or administrative concerns are identified by the Department or an institution's accrediting agency. Such actions may include requiring corrective measures, suspending access to state funding, prohibiting new enrollment, or, when necessary, revoking an institution's authority to operate.
+
+Require institutions considering closure or a significant curtailment of services to provide at least 180 days' notice to the Department and maintain approved teach-out plans to ensure students have a pathway to complete their studies.
+
+Authorize the Department to establish a centralized repository for student records when an institution closes without securing adequate long-term record retention and access.
+
+Please join us in supporting this important legislation."""
+title = "Transparency and Accountability Standards for Institutions of Higher Education"
+url = "https://www.palegis.us/house/co-sponsorship/memo?memoID=50441"
+
+[[sponsors]]
+district = "2"
+member_id = "merski"
+palegis_bio_id = "1822"
+palegis_name = "Robert Merski"
+party = "D"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+district = "186"
+member_id = "harris_jordan"
+palegis_bio_id = "1633"
+palegis_name = "Jordan Harris"
+party = "D"
+role = "prime"
+seq = 1

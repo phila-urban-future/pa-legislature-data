@@ -1,0 +1,53 @@
+chamber = "house"
+circulated_date = "2026-12-04"
+circulated_to = "All House Members"
+circulated_utc = "2026-12-04T16:19:00Z"
+memo_id = "50379"
+prime_sponsor = "merski"
+session_year = "2027"
+text = """
+Energy costs are among the largest expenses faced by our local governments and emergency service providers. To help reduce these costs and promote long-term savings, we are reintroducing legislation to establish the Municipal and Emergency Responder Solar Grant Program. This proposal is modeled after the Solar for Schools Program, which passed the House in June of 2023 and was enacted as Act 68 of 2024.
+
+Under the legislation, grants would be awarded to eligible political subdivisions and local authorities to help fund solar energy projects at local government and emergency service facilities. Grants would cover up to 50 percent of eligible project costs, including the purchase and installation of solar equipment, permit fees, energy storage, utility interconnection, and the prepayment, in whole or in part, of a solar lease or power purchase agreement.
+
+By helping eligible entities invest in solar energy, this legislation would reduce operating costs for local governments and emergency service providers while supporting job creation and economic growth in Pennsylvania's expanding clean energy sector.
+
+Please join us in supporting this legislation."""
+title = "Municipal and Emergency Responder Solar Grant Program Act"
+url = "https://www.palegis.us/house/co-sponsorship/memo?memoID=50379"
+
+[[sponsors]]
+district = "2"
+member_id = "merski"
+palegis_bio_id = "1822"
+palegis_name = "Robert Merski"
+party = "D"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+district = "184"
+member_id = "fiedler"
+palegis_bio_id = "1861"
+palegis_name = "Elizabeth Fiedler"
+party = "D"
+role = "prime"
+seq = 1
+
+[[sponsors]]
+district = "165"
+member_id = "fiedler"
+palegis_bio_id = "1861"
+palegis_name = "Jennifer O'Mara"
+party = "D"
+role = "prime"
+seq = 2
+
+[[sponsors]]
+district = "82"
+member_id = "o_mara"
+palegis_bio_id = "1855"
+palegis_name = "Paul Takac"
+party = "D"
+role = "prime"
+seq = 3

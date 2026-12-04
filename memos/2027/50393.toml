@@ -1,0 +1,42 @@
+chamber = "house"
+circulated_date = "2026-12-04"
+circulated_to = "All House Members"
+circulated_utc = "2026-12-04T17:25:00Z"
+memo_id = "50393"
+prime_sponsor = "merski"
+session_year = "2027"
+text = """
+To honor the founding of the City of Erie, we are introducing a resolution recognizing April 18, 2027, as Erie Day in Pennsylvania.
+
+On April 18, 1795, the General Assembly authorized the surveying of land near Presque Isle on the southeastern shore of Lake Erie to facilitate the planning of the City of Erie and help resolve the boundary between Pennsylvania and New York. Erie was subsequently established as a borough on March 29, 1805, and remained under that form of government until its incorporation as a city on April 14, 1851. According to the 2020 Census, Erie is Pennsylvania's fifth-most populous city and the largest city in northwestern Pennsylvania, with a population of 94,831.
+
+Please join us in recognizing the founding of the City of Erie by cosponsoring this resolution."""
+title = "Resolution recognizing April 18, 2027 as Erie Day in Pennsylvania"
+url = "https://www.palegis.us/house/co-sponsorship/memo?memoID=50393"
+
+[[sponsors]]
+district = "2"
+member_id = "merski"
+palegis_bio_id = "1822"
+palegis_name = "Robert Merski"
+party = "D"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+district = "3"
+member_id = "bizzarro"
+palegis_bio_id = "1619"
+palegis_name = "Ryan Bizzarro"
+party = "D"
+role = "prime"
+seq = 1
+
+[[sponsors]]
+district = "1"
+member_id = "bizzarro"
+palegis_bio_id = "1619"
+palegis_name = "Patrick Harkins"
+party = "D"
+role = "prime"
+seq = 2

@@ -1,0 +1,39 @@
+chamber = "house"
+circulated_date = "2026-12-04"
+circulated_to = "All House Members"
+circulated_utc = "2026-12-04T13:51:00Z"
+memo_id = "50344"
+prime_sponsor = "smith_wade_el"
+session_year = "2027"
+text = """
+Municipalities in our districts – cities, boroughs, and townships alike – are telling us that the decades-old local taxing structure is not keeping pace with today’s expenses. With an increasing revenue deficit from tax-exempt properties and lack of flexibility in taxing options, municipalities facing fiscal instability or distress move ever closer to distressed status under Act 47.
+
+We have seen in recent years that, when a municipality enters Act 47 status, its recovery plan may permit an increase in the Local Services Tax (LST) of up to $156 per year. A more effective public policy would be to prevent fiscal distress by permitting an optional raise in allowable LST before a municipality enters Act 47, rather than waiting until it is already in distress to offer a lifeline.
+
+In 1965, The Local Tax Enabling Act (Act 511) set out the taxing power for municipalities for all taxes except the property tax. Few substantive changes have occurred in the ensuing 60 years, unless a municipality is deemed fiscally distressed under Act 47. Twenty years ago, the $10 Occupational Privilege Tax was replaced with the LST, levied at a rate of up to $52 per year on those working in a municipality. The LST uses are restricted to public safety, road construction and maintenance, and property tax relief.
+
+Much has changed in municipal operations since 1965. The cost of everything has drastically increased: services have expanded; personnel costs, including salaries, pensions, and health insurance, have risen; the number of tax-exempt properties has grown; and population shifts have significantly altered tax bases. Unfortunately, new revenue tools to meet the changes and challenges faced by local government in the 21st Century have not materialized.
+
+In the near future, we intend to re-introduce bipartisan legislation that takes a step toward modernizing our local taxing structure by authorizing an optional increase in the LST up to $156 per year, providing local elected officials in all classes of municipalities with an option to decide if an increase from $52 per year makes sense for their communities. To ensure this increase does not hurt our lowest-income residents, the bill would provide an exemption of the LST for individuals earning less than $15,600 per year.
+
+Please join us in giving more municipalities access to a proven revenue tool that will help them keep pace with today’s costs in the ever-evolving landscape of local government"""
+title = "Preventing Municipal Fiscal Distress"
+url = "https://www.palegis.us/house/co-sponsorship/memo?memoID=50344"
+
+[[sponsors]]
+district = "49"
+member_id = "smith_wade_el"
+palegis_bio_id = "1948"
+palegis_name = "Ismail Smith-Wade-El"
+party = "D"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+district = "83"
+member_id = "flick"
+palegis_bio_id = "1954"
+palegis_name = "Jamie Flick"
+party = "R"
+role = "prime"
+seq = 1

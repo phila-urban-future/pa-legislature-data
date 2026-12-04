@@ -1,0 +1,28 @@
+chamber = "house"
+circulated_date = "2026-12-04"
+circulated_to = "All House Members"
+circulated_utc = "2026-12-04T14:25:00Z"
+memo_id = "50357"
+prime_sponsor = "ciresi"
+session_year = "2027"
+text = """
+While most candidates running for office may only run in their own party’s primary election, the Pennsylvania Election Code allows an exception for candidates for school board and certain judicial offices, offices traditionally viewed as nonpartisan, allowing them to cross-file nomination petitions for multiple political parties.
+
+However, a different section of the Election Code that requires petition circulators to be of the same party as the one listed on their petition provides an exception for Court of Common Pleas, Philadelphia Municipal Court, and justice of the peace, but omits candidates for school board, making it the only office eligible for cross-filing restricted by the party of circulator rule.
+
+Because of this rule, school board candidates, unlike candidates for other offices eligible for cross-filing, cannot circulate even their own petitions for every party that they have cross-filed for, and those who are not registered with a major political party cannot circulate their own petitions at all.
+
+My legislation would correct this discrepancy by adding school board to the list of offices that are exempt from the rule requiring circulators to be registered to the same party as their petitions. This would put all offices eligible for cross-filing on an equal footing, and eliminate an obstacle that makes it more difficult to run for our state’s only all-volunteer elected office.
+
+Prior Co-Sponsors (HB 231): CIRESI, PIELLI, PROBST, GUENST, HOWARD, MALAGARI, FREEMAN, DONAHUE, HILL-EVANS, OTTEN, SAMUELSON, O'MARA, CERRATO and GREEN"""
+title = "Cross-filed School Board Petition Circulation"
+url = "https://www.palegis.us/house/co-sponsorship/memo?memoID=50357"
+
+[[sponsors]]
+district = "146"
+member_id = "ciresi"
+palegis_bio_id = "1847"
+palegis_name = "Joe Ciresi"
+party = "D"
+role = "prime"
+seq = 0

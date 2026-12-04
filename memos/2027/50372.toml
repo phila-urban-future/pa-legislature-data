@@ -1,0 +1,36 @@
+chamber = "senate"
+circulated_date = "2026-12-04"
+circulated_to = "All Senate Members"
+circulated_utc = "2026-12-04T15:16:00Z"
+memo_id = "50372"
+prime_sponsor = "bartolotta"
+session_year = "2027"
+text = """
+In the near future, I will reintroduce legislation creating a real-time reporting system to identify available psychiatric beds across the Commonwealth. This database would be administered by the Department of Health to give providers information on the availability of these beds at participating hospitals with the goal of improving patient care and easing overcrowding in emergency departments.
+
+Under federal law, a hospital is required to find a bed for an emergency room patient with a severe and immediate medical need. However, if a hospital is unable to treat an individual with an acute psychiatric problem, emergency room personnel must contact other hospitals to find a vacancy.
+
+Media outlets, particularly The Pittsburgh Post-Gazette, have reported on this issue and have found beds in hospital psychiatric units in Pennsylvania regularly sitting empty due to a lack of direct communication between providers seeking care for these patients and facilities with available services for them. This presents a burden on our already overwhelmed emergency rooms and creates unnecessary delays for patients in need.
+
+Specifically, the registry will:
+
+· Include contact information and descriptive details for participating psychiatric facilities throughout the state. This information would also apply to residential crisis stabilization units;
+
+· Provide real-time information regarding the number of beds available at each facility; the type of patient who may be admitted; and level of security; and
+
+· Identify appropriate facilities for detention and treatment of individuals who meet the criteria for temporary detention.
+
+Prior cosponsors include: Schwank, Tartaglione, Costa, Comitta, Kane, Collett, Stefano, Brown, Culver and Santarsiero.
+
+Please join me to cosponsor this legislation and join the numerous other states and the District of Columbia that have such a registry in place."""
+title = "Subject: Mental Health Treatment - Database for Availability of Services"
+url = "https://www.palegis.us/senate/co-sponsorship/memo?memoID=50372"
+
+[[sponsors]]
+district = "46"
+member_id = "bartolotta"
+palegis_bio_id = "1698"
+palegis_name = "Camera Bartolotta"
+party = "R"
+role = "prime"
+seq = 0

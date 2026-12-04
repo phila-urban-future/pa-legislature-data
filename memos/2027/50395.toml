@@ -1,0 +1,35 @@
+chamber = "house"
+circulated_date = "2026-12-04"
+circulated_to = "All House Members"
+circulated_utc = "2026-12-04T17:45:00Z"
+memo_id = "50395"
+prime_sponsor = "solomon"
+session_year = "2027"
+text = """
+Voters should choose their representatives, not the other way around. When congressional districts are drawn to favor political interests, communities can be divided and public trust in our elections can be weakened. Pennsylvanians deserve a fair and transparent redistricting process that puts voters first.
+
+To that end, we will be introducing legislation to establish a 15-member Independent Congressional Redistricting Commission composed of five members from each of the Commonwealth's two largest political parties and five registered with neither. Pennsylvanians will be able to apply through an open process, and the Commission will be chosen to reflect the diversity of our Commonwealth. To ensure impartiality, certain elected officials, political party officers, political consultants, and lobbyists will be prohibited from serving.
+
+The Commission will be responsible for drawing congressional districts that comply with federal and state laws, remain geographically contiguous, protect minority voting rights, respect communities of interest, and do not unfairly favor any political party or candidate. The process will also include public hearings, opportunities for public input, and the publication of proposed maps, giving Pennsylvanians a meaningful voice in shaping their representation.
+
+Please join us in co-sponsoring this legislation to strengthen fairness, transparency, and public trust in Pennsylvania's congressional redistricting process."""
+title = "Establishing an Independent Congressional Redistricting Commission"
+url = "https://www.palegis.us/house/co-sponsorship/memo?memoID=50395"
+
+[[sponsors]]
+district = "202"
+member_id = "solomon"
+palegis_bio_id = "1761"
+palegis_name = "Jared Solomon"
+party = "D"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+district = "106"
+member_id = "mehaffie"
+palegis_bio_id = "1751"
+palegis_name = "Thomas Mehaffie"
+party = "R"
+role = "prime"
+seq = 1

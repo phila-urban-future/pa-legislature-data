@@ -1,0 +1,37 @@
+chamber = "senate"
+circulated_date = "2026-12-04"
+circulated_to = "All Senate Members"
+circulated_utc = "2026-12-04T19:04:00Z"
+memo_id = "50417"
+prime_sponsor = "brooks"
+session_year = "2027"
+text = """
+In the near future, we plan to reintroduce legislation scheduling medetomidine as a Schedule III controlled substance in the Commonwealth of Pennsylvania, similar to how Act 17 of 2024 did for xylazine. This legislation will also criminalize illicit possession of medetomidine, with an exemption for veterinary purposes.
+
+Medetomidine, a potent non-opioid drug used in veterinary anesthesia for cats and dogs, is up to 200 times more potent than xylazine. According to
+
+DATA | PAGroundhogs
+
+, the drug had been found in 68% of opioid samples in the first three months of 2025 in Pennsylvania, compared to zero at the same time the previous year, and it was found in 75% of opioid samples in the first three months of 2026.
+
+We must combat the illicit use of medetomidine, while also allowing veterinarians in the commonwealth to legally continue to use the drug for its intended purposes. We appreciate your consideration of cosponsoring this important legislation, which was Senate Bill 866 of last session, cosponsored by Senators Tartaglione and Boscola, and overwhelmingly passed the Senate by a vote of 47-2."""
+title = "Scheduling Medetomidine as a Schedule III Controlled Substance in PA and Criminalizing the Illicit Possession, with Veterinary Use Exemptions"
+url = "https://www.palegis.us/senate/co-sponsorship/memo?memoID=50417"
+
+[[sponsors]]
+district = "50"
+member_id = "brooks"
+palegis_bio_id = "1087"
+palegis_name = "Michele Brooks"
+party = "R"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+district = "33"
+member_id = "mastriano"
+palegis_bio_id = "1869"
+palegis_name = "Doug Mastriano"
+party = "R"
+role = "prime"
+seq = 1

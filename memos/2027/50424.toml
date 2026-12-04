@@ -1,0 +1,42 @@
+chamber = "senate"
+circulated_date = "2026-12-04"
+circulated_to = "All Senate Members"
+circulated_utc = "2026-12-04T19:11:00Z"
+last_updated_utc = "2026-12-04T19:12:00Z"
+memo_id = "50424"
+prime_sponsor = "brooks"
+session_year = "2027"
+text = """
+In the near future, we plan to reintroduce Senate Bill 865 of the previous session to require a general acute care hospital to include testing for medetomidine in a urine drug screening if the hospital conducts a urine drug screening to assist in diagnosing the patient’s condition, similar to how Act 43 of 2023 did for fentanyl and xylazine. SB 865 was cosponsored by Senator Tartaglione, and unanimously reported from the Senate Health & Human Services Committee.
+
+Fentanyl is the number one cause of death for Americans ages 18-45. This overdose crisis has affected communities across the commonwealth. Medetomidine, a potent non-opioid dog and cat sedative, is up to 200 times more potent than xylazine, and is often mixed with fentanyl and xylazine.
+
+According to
+
+DATA | PAGroundhogs
+
+, the drug had been found in 68% of opioid samples in the first three months of 2025 in Pennsylvania, compared to zero at the same time the previous year, and it was found in 75% of opioid samples in the first three months of 2026.
+
+Testing for medetomidine can play a key role in saving someone’s life. Due to the new and rapidly increasing illicit use of medetomidine, current routine hospital drug screens do not capture use, and some patients are unaware that they are even using the dangerous drug.
+
+This legislation will ensure that medetomidine is included in drug toxicological testing at all hospitals. We hope you will join us in cosponsoring this important legislation to combat the growing overdose crisis and potentially save lives through expanded testing."""
+title = "Medetomidine Testing in Hospitals"
+url = "https://www.palegis.us/senate/co-sponsorship/memo?memoID=50424"
+
+[[sponsors]]
+district = "50"
+member_id = "brooks"
+palegis_bio_id = "1087"
+palegis_name = "Michele Brooks"
+party = "R"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+district = "33"
+member_id = "mastriano"
+palegis_bio_id = "1869"
+palegis_name = "Doug Mastriano"
+party = "R"
+role = "prime"
+seq = 1

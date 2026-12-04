@@ -2,6 +2,7 @@ chamber = "senate"
 circulated_date = "2026-12-03"
 circulated_to = "All Senate Members"
 circulated_utc = "2026-12-03T13:40:00Z"
+last_updated_utc = "2026-12-04T16:04:00Z"
 memo_id = "50165"
 prime_sponsor = "mastriano"
 session_year = "2027"
@@ -28,3 +29,12 @@ palegis_name = "Doug Mastriano"
 party = "R"
 role = "prime"
 seq = 0
+
+[[sponsors]]
+district = "50"
+member_id = "brooks"
+palegis_bio_id = "1087"
+palegis_name = "Michele Brooks"
+party = "R"
+role = "prime"
+seq = 1

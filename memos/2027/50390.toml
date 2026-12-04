@@ -1,0 +1,30 @@
+chamber = "senate"
+circulated_date = "2026-12-04"
+circulated_to = "All Senate Members"
+circulated_utc = "2026-12-04T17:00:00Z"
+memo_id = "50390"
+prime_sponsor = "flynn"
+session_year = "2027"
+text = """
+Our legislative district offices serve as an important connection between Pennsylvanians and their state government, frequently assisting constituents in accessing government programs and services.
+
+In the 2027-2028 legislative session, I intend to reintroduce legislation authorizing legislative district offices to issue replacement vehicle registration plates and temporary disability parking placards to eligible constituents.
+
+Currently, motorists seeking to replace an illegible registration plate must complete an application, obtain certification from a law enforcement officer or authorized inspection station, and submit the application to PennDOT before receiving a replacement plate by mail. With the exception of specialty and personalized registration plates, my legislation would allow this transaction to be initiated and completed at a legislative district office.
+
+Similarly, individuals applying for disability parking placards may experience delays while awaiting processing and issuance by PennDOT. For individuals with mobility limitations, these delays can create unnecessary hardships. My legislation would authorize legislative district offices to accept completed applications and issue temporary placards valid for 14 days while PennDOT processes the application for the appropriate placard.
+
+By leveraging our existing network of legislative district offices, we can reduce unnecessary delays, improve access to essential services, and provide a more efficient and responsive constituent experience without compromising existing eligibility or verification requirements.
+
+Please join me in co-sponsoring this commonsense legislation to make government services more accessible and efficient for all Pennsylvanians."""
+title = "District Office Placard and Plate Issuance"
+url = "https://www.palegis.us/senate/co-sponsorship/memo?memoID=50390"
+
+[[sponsors]]
+district = "22"
+member_id = "flynn"
+palegis_bio_id = "1626"
+palegis_name = "Marty Flynn"
+party = "D"
+role = "prime"
+seq = 0

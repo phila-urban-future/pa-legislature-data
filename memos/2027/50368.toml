@@ -1,0 +1,26 @@
+chamber = "house"
+circulated_date = "2026-12-04"
+circulated_to = "All House Members"
+circulated_utc = "2026-12-04T14:47:00Z"
+memo_id = "50368"
+prime_sponsor = "greiner"
+session_year = "2027"
+text = """
+Please join me in cosponsoring legislation that would exempt the first $500,000 of an inheritance from Pennsylvania's inheritance tax.
+
+One of the continuing concerns I hear from my constituents is that the states inheritance tax would force them to sell the family home simply to pay the taxes owed to the state when their parents pass away.
+
+According to Zillow the average house in Pennsylvania sells for around $310,000, and according to the Federal Reserve the average inheritance is roughly $125,000.
+
+By changing the inheritance tax to exclude the first $500,000, this legislation will protect family homes and family savings from being sold or disposed of just to satisfy the state's inheritance tax."""
+title = "Establishing a Floor for the Pennsylvania Inheritance Tax"
+url = "https://www.palegis.us/house/co-sponsorship/memo?memoID=50368"
+
+[[sponsors]]
+district = "43"
+member_id = "greiner"
+palegis_bio_id = "1632"
+palegis_name = "Keith Greiner"
+party = "R"
+role = "prime"
+seq = 0

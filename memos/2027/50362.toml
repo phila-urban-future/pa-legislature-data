@@ -1,0 +1,35 @@
+chamber = "house"
+circulated_date = "2026-12-04"
+circulated_to = "All House Members"
+circulated_utc = "2026-12-04T14:29:00Z"
+last_updated_utc = "2026-12-04T14:30:00Z"
+memo_id = "50362"
+prime_sponsor = "ciresi"
+session_year = "2027"
+text = """
+I will soon be re-introducing legislation to amend the Public School Code by updating Section 520.1 to provide school districts with enhanced flexibility during declared emergencies.
+
+This proposal allows school boards, with approval from the Secretary of Education, to implement temporary emergency provisions and empowers school boards to declare an emergency if the annual General Appropriations Act is not enacted within 60 days of the fiscal year’s start. Specifically, the bill authorizes districts to:
+
+Adjust the number of instructional days per week;
+
+Reduce daily instructional hours;
+
+Transition students to full or partial virtual learning;
+
+Importantly, districts utilizing these provisions will retain eligibility for state reimbursements. The bill provides local control and flexibility to be able to navigate school operations during emergencies and budget impasses.
+
+Please join me in co-sponsoring this legislation to ensure our public schools can respond swiftly and effectively to emergencies while maintaining educational continuity.
+
+Prior Co-Sponsors (HB 2067): CIRESI, GUENST, SANCHEZ, HILL-EVANS, SHUSTERMAN, STEELE, MERSKI, CEPEDA-FREYTIZ and WARREN"""
+title = "Emergency Instructional Flexibility for School Districts"
+url = "https://www.palegis.us/house/co-sponsorship/memo?memoID=50362"
+
+[[sponsors]]
+district = "146"
+member_id = "ciresi"
+palegis_bio_id = "1847"
+palegis_name = "Joe Ciresi"
+party = "D"
+role = "prime"
+seq = 0

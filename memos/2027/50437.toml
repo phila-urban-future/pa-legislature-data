@@ -1,0 +1,44 @@
+chamber = "senate"
+circulated_date = "2026-12-04"
+circulated_to = "All Senate Members"
+circulated_utc = "2026-12-04T20:09:00Z"
+last_updated_utc = "2026-12-04T20:15:00Z"
+memo_id = "50437"
+prime_sponsor = "brooks"
+session_year = "2027"
+text = """
+As we have been hearing from constituents throughout the 50th and 46th Senatorial Districts about how difficult it can be to see the lines on state-owned roadways, especially in snow, rain and fog, creating dangerous conditions for both Commercial and passenger vehicles, we plan to reintroduce Senate Bill 1381 of last session, cosponsored by Senators Robinson, L. Williams, Mastriano, Hutchinson and Pisciottano.
+
+We have seen firsthand roadway lines so faint or barely reflective in the evenings and inclement weather, that drivers strain to maintain a safe visual. This is a public safety issue and we must do better.
+
+This legislation will require the waterborne paint application on a State roadway of center and edge lines to meet the following requirements:
+
+The use of advanced resin technology in waterborne paints to improve line durability in low-temperature climates
+
+A minimum thickness of 18 mils
+
+Center and edge lines that are no less than four inches wide on a State roadway more than 16 feet wide
+
+Be repainted at least once every 24 months
+
+Improving visibility is one small way in which we can make all drivers and their passengers feel safer on our roadways. We hope you will join us in cosponsoring this simple, common sense safety measure."""
+title = "Improving Roadway Safety by Increasing Line Paint Standards on State Roadways"
+url = "https://www.palegis.us/senate/co-sponsorship/memo?memoID=50437"
+
+[[sponsors]]
+district = "50"
+member_id = "brooks"
+palegis_bio_id = "1087"
+palegis_name = "Michele Brooks"
+party = "R"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+district = "46"
+member_id = "bartolotta"
+palegis_bio_id = "1698"
+palegis_name = "Camera Bartolotta"
+party = "R"
+role = "prime"
+seq = 1

@@ -1,0 +1,49 @@
+chamber = "senate"
+circulated_date = "2026-12-04"
+circulated_to = "All Senate Members"
+circulated_utc = "2026-12-04T16:59:00Z"
+last_updated_utc = "2026-12-04T17:00:00Z"
+memo_id = "50389"
+prime_sponsor = "flynn"
+session_year = "2027"
+text = """
+Soon, I intend to reintroduce legislation establishing a comprehensive regulatory framework governing commercial data centers and other large-load energy users in Pennsylvania. This was introduced as
+
+SB 1323
+
+in the prior session.
+
+The rapid expansion of artificial intelligence, cloud computing, and other digital technologies has resulted in growing demand for large-scale data centers across the Commonwealth. The significant energy consumption associated with these facilities raises serious concerns regarding electric grid reliability, infrastructure capacity, and rising utility costs for residential and small business ratepayers.
+
+At a time when Pennsylvanians are already struggling with rising energy costs, households and small businesses should not be expected to subsidize the electricity and infrastructure needs of large commercial enterprises.
+
+Specifically, my legislation would:
+
+Require cost responsibility by ensuring large-load energy users bear the costs associated with their interconnection, transmission, infrastructure upgrades, and impacts on the electric grid.
+
+Strengthen regulatory oversight by requiring contracts between utilities and commercial data centers to be filed with and reviewed by the Pennsylvania Public Utility Commission (PUC).
+
+Expand consumer assistance by establishing a dedicated funding mechanism to supplement the Low-Income Home Energy Assistance Program (LIHEAP) and provide additional support to financially vulnerable households.
+
+Require responsible energy consumption by obligating large-load energy users to support clean and reliable energy resources.
+
+Protect electric grid reliability by establishing operational and disclosure requirements governing backup generation, energy curtailment during periods of grid stress, and projected electricity demand.
+
+This proposal builds upon the legislative framework introduced by Representative Matzie through House Bill 1834 during the 2025-2026 legislative session.
+
+As large-scale data center development continues, the Commonwealth has a responsibility to establish meaningful safeguards that protect consumers and hold these facilities accountable for the costs and demands they impose on our energy infrastructure.
+
+The interests of large commercial energy users must not come at the expense of affordable and reliable electricity for Pennsylvania families and small businesses.
+
+Please join me in co-sponsoring this legislation to protect Pennsylvania ratepayers, preserve the reliability of our electric grid, and ensure that large-load energy users bear their fair share of the costs they generate."""
+title = "Protecting Pennsylvania Ratepayers from the Impacts of Large-Scale Data Centers"
+url = "https://www.palegis.us/senate/co-sponsorship/memo?memoID=50389"
+
+[[sponsors]]
+district = "22"
+member_id = "flynn"
+palegis_bio_id = "1626"
+palegis_name = "Marty Flynn"
+party = "D"
+role = "prime"
+seq = 0

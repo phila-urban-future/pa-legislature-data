@@ -1,0 +1,26 @@
+chamber = "house"
+circulated_date = "2026-12-04"
+circulated_to = "All House Members"
+circulated_utc = "2026-12-04T13:51:00Z"
+memo_id = "50345"
+prime_sponsor = "webster"
+session_year = "2027"
+text = """
+I plan to introduce legislation to prohibit third-party organizations from sending ballot applications to eligible voters, and I hope you will join me as a co-sponsor of this bill.
+
+More than 1.1 million Pennsylvanians safely cast their ballot by mail in the November 2026 general election. Nevertheless, many eligible voters across the state have been left frustrated and confused by mail-in ballot applications sent to them by third-party organizations. Most third-party organizations do not ensure the accuracy of their mail-in ballot applications, leading to outdated or inaccurate prefilled information being sent to our voters.
+
+Voting by mail is convenient and secure, but our residents continue to be inundated by ballot applications with incorrect prefilled information. We need to do more to protect our voters. Voters already face an onslaught of election-related information each cycle. They do not need to sift through countless ballot applications sent by an untold number of third-party organizations. This is a commonsense solution that will lead to less frustration for our residents.
+
+Please join me in co-sponsoring this legislation."""
+title = "One Voter, One Ballot Application"
+url = "https://www.palegis.us/house/co-sponsorship/memo?memoID=50345"
+
+[[sponsors]]
+district = "150"
+member_id = "webster"
+palegis_bio_id = "1848"
+palegis_name = "Joe Webster"
+party = "D"
+role = "prime"
+seq = 0

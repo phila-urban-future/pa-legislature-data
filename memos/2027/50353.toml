@@ -1,0 +1,36 @@
+chamber = "house"
+circulated_date = "2026-12-04"
+circulated_to = "All House Members"
+circulated_utc = "2026-12-04T14:16:00Z"
+last_updated_utc = "2026-12-04T14:18:00Z"
+memo_id = "50353"
+prime_sponsor = "neilson"
+session_year = "2027"
+text = """
+The repair and maintenance of Pennsylvania’s roads and bridges are funded primarily by the Motor License Fund (MLF). The MLF receives its revenues from the gas tax, motor vehicle fees, driver’s license fees, and other Vehicle Code provisions. Since 1937, a portion of the Pennsylvania State Police (PSP) annual budget has been funded by the MLF, peaking at approximately $800 million in 2016. The PSP performs an invaluable service to our Commonwealth and must continue to be fully funded. However, every dollar taken from the MLF is one less dollar spent on our aging roads and bridges.
+
+The General Assembly previously passed Act 85 of 2016 which gradually decreased the annual transfer from the MLF to the PSP over several years and eventually capped it at $500 million; with the General Assembly accelerating the reduction even further in subsequent sessions. While this is significant progress, we need to do more to maintain our transportation infrastructure. Since 2013, the PSP has received over $8 billion that should have been spent on roads and bridges.
+
+For this reason, we are planning to re-introduce bipartisan legislation to completely remove the PSP from the MLF within the next two fiscal years. Our proposal is a measured, responsible, and reasonable approach to ensuring that money in the MLF goes fully toward our roads and bridges, while the General Assembly also ensures adequate funding for the PSP. The people of Pennsylvania deserve both well-maintained transportation infrastructure and properly funded law enforcement, and these two goals do not need to be mutually exclusive.
+
+Please join us in co-sponsoring this legislation."""
+title = "Removing the State Police from the Motor License Fund"
+url = "https://www.palegis.us/house/co-sponsorship/memo?memoID=50353"
+
+[[sponsors]]
+district = "174"
+member_id = "neilson"
+palegis_bio_id = "1615"
+palegis_name = "Ed Neilson"
+party = "D"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+district = "171"
+member_id = "benninghoff"
+palegis_bio_id = "215"
+palegis_name = "Kerry Benninghoff"
+party = "R"
+role = "prime"
+seq = 1

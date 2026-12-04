@@ -1,0 +1,24 @@
+chamber = "house"
+circulated_date = "2026-12-04"
+circulated_to = "All House Members"
+circulated_utc = "2026-12-04T14:40:00Z"
+memo_id = "50365"
+prime_sponsor = "greiner"
+session_year = "2027"
+text = """
+Federal installment sales refer to the sale of property where at least one payment is received after the tax year of the sale. The IRS allows taxpayers to defer a portion of the gain on the sale of intangible personal property with an installment sale agreement.
+
+However, the PA Department of Revenue does not allow for similar agreements to be entered. Revenue requires the seller to make a payment on the full amount of the sale in a lump sum, and does not allow the seller to spread the tax liability over the duration of the payments by the purchaser. My legislation would require the Department to conform with the Federal Tax Code and allow a seller to spread out their tax liability over the duration of their payments.
+
+Please join me in sponsoring this important legislation."""
+title = "Aligning the State Tax Code with Federal Law on Installment Sales"
+url = "https://www.palegis.us/house/co-sponsorship/memo?memoID=50365"
+
+[[sponsors]]
+district = "43"
+member_id = "greiner"
+palegis_bio_id = "1632"
+palegis_name = "Keith Greiner"
+party = "R"
+role = "prime"
+seq = 0

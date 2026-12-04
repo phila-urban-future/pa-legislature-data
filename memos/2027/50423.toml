@@ -1,0 +1,38 @@
+chamber = "house"
+circulated_date = "2026-12-04"
+circulated_to = "All House Members"
+circulated_utc = "2026-12-04T19:08:00Z"
+last_updated_utc = "2026-12-04T19:09:00Z"
+memo_id = "50423"
+prime_sponsor = "fleming"
+session_year = "2027"
+text = """
+Pennsylvania homeowners deserve the right to choose native plant species they desire for landscaping around their homes. However, work is needed to remove bottlenecks for homeowners to select native vegetation for their desired landscaping.
+
+This legislation will prevent homeowners associations (HOAs) from unreasonably prohibiting the use of native plants for landscaping on private property. This ensures homeowners residing within an HOA the same ability to choose native landscaping as other homeowners.
+
+Native plants provide many beneficial functions that many homeowners desire. These include being aesthetically pleasing and providing habitat for pollinators while being adapted to the site and typically requiring lower maintenance than non-native plants.
+
+To protect homeowner rights and benefit native pollinators, we will be introducing legislation to enable the use of native landscaping.
+
+Please join us in co-sponsoring this legislation to protect homeowners’ rights."""
+title = "HOA Native Landscaping (HB 1878)"
+url = "https://www.palegis.us/house/co-sponsorship/memo?memoID=50423"
+
+[[sponsors]]
+district = "105"
+member_id = "fleming"
+palegis_bio_id = "1960"
+palegis_name = "Justin Fleming"
+party = "D"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+district = "34"
+member_id = "salisbury"
+palegis_bio_id = "2012"
+palegis_name = "Abigail Salisbury"
+party = "D"
+role = "prime"
+seq = 1

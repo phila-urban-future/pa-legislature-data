@@ -1,0 +1,53 @@
+chamber = "house"
+circulated_date = "2026-12-04"
+circulated_to = "All House Members"
+circulated_utc = "2026-12-04T19:07:00Z"
+memo_id = "50420"
+prime_sponsor = "sabih"
+session_year = "2027"
+text = """
+Raising a family is expensive, and every dollar counts. Parents shouldn’t have to pay more for the books, puzzles and educational toys that help their children learn and grow.
+
+We will be introducing the Little Tykes Act to permanently exempt children’s educational toys, learning aids, puzzles and books priced at $30 or less from Pennsylvania’s sales tax. The $30 threshold would be adjusted for inflation to ensure families continue to benefit for years to come.
+
+Every child deserves the opportunity to learn, play and thrive, regardless of their family’s income.
+
+Please join us in co-sponsoring this commonsense legislation to make life a little more affordable for Pennsylvania’s working families."""
+title = "Little Tykes Act: Making Learning More Affordable for Families"
+url = "https://www.palegis.us/house/co-sponsorship/memo?memoID=50420"
+
+[[sponsors]]
+district = "131"
+member_id = "sabih"
+palegis_bio_id = "2091"
+palegis_name = "Meriam Sabih"
+party = "D"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+district = "194"
+member_id = "khan"
+palegis_bio_id = "1983"
+palegis_name = "Tarik Khan"
+party = "D"
+role = "prime"
+seq = 1
+
+[[sponsors]]
+district = "61"
+member_id = "khan"
+palegis_bio_id = "1983"
+palegis_name = "Liz Hanbidge"
+party = "D"
+role = "prime"
+seq = 2
+
+[[sponsors]]
+district = "151"
+member_id = "hanbidge"
+palegis_bio_id = "1834"
+palegis_name = "Melissa Cerrato"
+party = "D"
+role = "prime"
+seq = 3

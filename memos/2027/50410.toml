@@ -1,0 +1,36 @@
+chamber = "house"
+circulated_date = "2026-12-04"
+circulated_to = "All House Members"
+circulated_utc = "2026-12-04T18:56:00Z"
+last_updated_utc = "2026-12-04T18:57:00Z"
+memo_id = "50410"
+prime_sponsor = "fleming"
+session_year = "2027"
+text = """
+In the near future, I will be introducing legislation to create the Child Adoption Tax Credit, designed to reduce the financial barriers that too often prevent loving families from adopting children in need of permanent, stable homes.
+
+Every year, thousands of children across Pennsylvania and the United States wait for adoptive families. Yet even when a family is ready to open their hearts and homes the cost of adoption can be prohibitive. These expenses may include agency fees, legal costs, travel, home studies, and post-placement services. This legislation, which is the House version of Senator Pennycuick’s SB 1084, will provide a $1000 refundable tax credit to families who adopt children. By establishing a targeted state tax credit, we can help ease these burdens and support families who are willing to provide a forever-home to children who deserve safety, care, and stability.
+
+I invite you to join me in supporting this compassionate and fiscally responsible effort to assist adoptive families and ensure that every child in Pennsylvania has the opportunity to grow up in a safe and nurturing environment.
+
+Please consider co-sponsoring this legislation."""
+title = "The Child Adoption Tax Credit (Former HB 2195)"
+url = "https://www.palegis.us/house/co-sponsorship/memo?memoID=50410"
+
+[[sponsors]]
+district = "105"
+member_id = "fleming"
+palegis_bio_id = "1960"
+palegis_name = "Justin Fleming"
+party = "D"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+district = "85"
+member_id = "rowe"
+palegis_bio_id = "1871"
+palegis_name = "David Rowe"
+party = "R"
+role = "prime"
+seq = 1

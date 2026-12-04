@@ -1,0 +1,42 @@
+chamber = "house"
+circulated_date = "2026-12-04"
+circulated_to = "All House Members"
+circulated_utc = "2026-12-04T14:07:00Z"
+memo_id = "50352"
+prime_sponsor = "young"
+session_year = "2027"
+text = """
+State law requires that each electric distribution company must complete an energy efficiency and conservation plan that is approved by the Pennsylvania Public Utility Commission (PUC). As such, the PUC is tasked with approving plans that are cost-effective and reduce energy consumption. However, several plans are unnecessarily waiting for PUC approval due to their usage of mechanical insulation. Mechanical insulation has been approved as an interim measure protocol and incorporated into the Technical Resource Manual (TRM) and thus should not be a reason why a plan stalls waiting for approval or is disapproved all together.
+
+To address this, we will be reintroducing former House Bill 543, which will prohibit the PUC from disapproving a plan due to the inclusion of mechanical insulation. This would eliminate unnecessary waiting periods and enable electric distribution companies to continue their work toward energy efficiency without delay. Last session, this bill passed the House with overwhelming bipartisan support and we are hopeful that it will once again receive similar support and be signed into law.
+
+I ask that you join us in co-sponsoring this important legislation to prevent unnecessary waiting periods and permit electric distribution companies to use the best materials available."""
+title = "Expanding the Use of Mechanical Insulation in Energy Efficiency and Conservation Programs (Former HB 543)"
+url = "https://www.palegis.us/house/co-sponsorship/memo?memoID=50352"
+
+[[sponsors]]
+district = "185"
+member_id = "young"
+palegis_bio_id = "1917"
+palegis_name = "Regina G. Young"
+party = "D"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+district = "133"
+member_id = "mcneill"
+palegis_bio_id = "1793"
+palegis_name = "Jeanne McNeill"
+party = "D"
+role = "prime"
+seq = 1
+
+[[sponsors]]
+district = "106"
+member_id = "mcneill"
+palegis_bio_id = "1793"
+palegis_name = "Thomas Mehaffie"
+party = "R"
+role = "prime"
+seq = 2

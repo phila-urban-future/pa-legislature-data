@@ -1,0 +1,51 @@
+chamber = "house"
+circulated_date = "2026-12-04"
+circulated_to = "All House Members"
+circulated_utc = "2026-12-04T13:38:00Z"
+memo_id = "50337"
+prime_sponsor = "webster"
+session_year = "2027"
+text = """
+Since the United States Supreme Court’s decision in Citizens United v. Federal Election Commission in 2010, the influence of wealthy donors and corporations in our elections has increased significantly. In 2024 alone, federal elections saw over $4 billion in outside spending, nearly 12 times more than the amount spent in 2008. This trend has caused the voices of ordinary voters in our elections to be drowned out by corporations.
+
+It is time for us to rein in the nearly limitless influence that corporations have over our elections. That is why we are introducing legislation to revoke the power of corporations in Pennsylvania to make political expenditures. This legislation will mitigate the influence that outside money has on our elections and ensure elected officials are accountable to their voters, rather than corporations.
+
+Every Pennsylvania voter has a constitutional right to fair and free elections, and this measure is a key step in protecting that right. Please help us establish this critical reform in our election process by co-sponsoring this important legislation."""
+title = "Prohibiting Political Expenditures by Corporations"
+url = "https://www.palegis.us/house/co-sponsorship/memo?memoID=50337"
+
+[[sponsors]]
+district = "150"
+member_id = "webster"
+palegis_bio_id = "1848"
+palegis_name = "Joe Webster"
+party = "D"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+district = "26"
+member_id = "friel"
+palegis_bio_id = "1942"
+palegis_name = "Paul Friel"
+party = "D"
+role = "prime"
+seq = 1
+
+[[sponsors]]
+district = "194"
+member_id = "friel"
+palegis_bio_id = "1942"
+palegis_name = "Tarik Khan"
+party = "D"
+role = "prime"
+seq = 2
+
+[[sponsors]]
+district = "182"
+member_id = "khan"
+palegis_bio_id = "1983"
+palegis_name = "Ben Waxman"
+party = "D"
+role = "prime"
+seq = 3

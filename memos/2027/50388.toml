@@ -1,0 +1,47 @@
+chamber = "senate"
+circulated_date = "2026-12-04"
+circulated_to = "All Senate Members"
+circulated_utc = "2026-12-04T16:54:00Z"
+last_updated_utc = "2026-12-04T16:55:00Z"
+memo_id = "50388"
+prime_sponsor = "flynn"
+session_year = "2027"
+text = """
+In the 2027-2028 legislative session, I intend to reintroduce legislation establishing a comprehensive framework to hold artificial intelligence (AI) developers and operators accountable for knowingly generating, facilitating, or distributing child sexual abuse material in Pennsylvania.
+
+The rapid advancement of generative artificial intelligence presents unprecedented challenges to existing child protection laws. The federal appellate decision in United States v. Anderegg highlighted potential constitutional limitations on criminalizing the private possession of wholly AI-generated obscene material that does not depict an actual child. However, the decision did not invalidate prohibitions on the production or distribution of such material.
+
+Pennsylvania took an important step through Act 125 of 2024, which incorporated artificially generated child sexual abuse material into the Commonwealth’s criminal laws. However, additional safeguards are necessary to address the responsibilities of companies developing and operating these technologies. Reporting prohibited material after its discovery is essential, but it should not serve as a substitute for reasonable preventative measures.
+
+Specifically, my legislation would:
+
+Prohibit the knowing generation and distribution of child sexual abuse material, including material depicting actual children, sexual deepfakes of identifiable minors, and wholly synthetic depictions that meet the legal definition of obscenity.
+
+Prohibit the intentional development or marketing of AI systems primarily designed to generate such material.
+
+Prohibit the knowing acquisition or use of actual child sexual abuse material for AI training purposes.
+
+Establish mandatory response protocols requiring companies to promptly disable access to prohibited material, securely preserve relevant evidence, and report it to the National Center for Missing and Exploited Children.
+
+Strengthen developer accountability by limiting existing statutory protections to companies that maintain reasonable safeguards and respond appropriately to inadvertent generation.
+
+Establish enforcement mechanisms authorizing the Attorney General to pursue injunctions and civil penalties, while reserving criminal penalties for knowing or intentional violations.
+
+Preserve legitimate exceptions for law enforcement, judicial proceedings, and bona fide child-safety research.
+
+These additional steps would establish clear standards of corporate responsibility while respecting constitutional protections.
+
+Technological advancement must not come at the expense of child safety. Companies that develop and operate artificial intelligence systems have a responsibility to implement reasonable safeguards against their misuse and prevent the knowing exploitation of these technologies to generate prohibited material.
+
+Please join me in co-sponsoring this legislation to strengthen Pennsylvania’s child protection laws, establish meaningful corporate accountability, and address the emerging challenges presented by artificial intelligence."""
+title = "Holding Artificial Intelligence Companies Accountable for Child Sexual Abuse Material"
+url = "https://www.palegis.us/senate/co-sponsorship/memo?memoID=50388"
+
+[[sponsors]]
+district = "22"
+member_id = "flynn"
+palegis_bio_id = "1626"
+palegis_name = "Marty Flynn"
+party = "D"
+role = "prime"
+seq = 0

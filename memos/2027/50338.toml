@@ -1,0 +1,24 @@
+chamber = "house"
+circulated_date = "2026-12-04"
+circulated_to = "All House Members"
+circulated_utc = "2026-12-04T13:39:00Z"
+memo_id = "50338"
+prime_sponsor = "webster"
+session_year = "2027"
+text = """
+Current law prohibits foreign citizens and groups from spending on elections in the United States but allows domestic corporations to spend money on elections, even if they are partially or fully owned by foreign individuals or entities. This loophole in our laws has allowed foreign entities to influence our elections.
+
+No one and nothing should influence the outcome of Pennsylvania’s elections except Pennsylvania voters. That is why I am introducing legislation that will prohibit corporations that are substantially foreign owned from making expenditures and contributions in support of the success or defeat of a candidate or ballot question.
+
+By addressing deficiencies in election finance laws, we can boost voter confidence and protect our electoral process. Please join me in safeguarding the integrity and fairness of our elections by signing on to this proposal."""
+title = "Stopping Foreign Interference in Elections"
+url = "https://www.palegis.us/house/co-sponsorship/memo?memoID=50338"
+
+[[sponsors]]
+district = "150"
+member_id = "webster"
+palegis_bio_id = "1848"
+palegis_name = "Joe Webster"
+party = "D"
+role = "prime"
+seq = 0
