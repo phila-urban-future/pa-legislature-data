@@ -11,11 +11,19 @@ fetch
     Floor roll calls are numbered from 1 in each chamber and session ("RCS No."):
     the chamber's roll-call page gives the latest number, and every number up to
     it is fetched. Committee roll calls are found from the chamber's committee
-    roll-call index, then each committee's vote list. Pages land in
+    roll-call index, then each committee's vote list. palegis shows at most 100
+    roll calls on a vote list, so a committee at that cap is listed again one
+    meeting day at a time, the days taken from the bills' action histories.
+    Pages land in
     build/cache/rollcalls/<session>/ (git-ignored, gzipped) and a cached page is never
     fetched again: a roll call doesn't change once taken. Index pages are fetched
     every run. --max-minutes stops cleanly with the cache intact, so a long
-    backfill continues on the next run. Requests are spaced --delay seconds apart.
+    backfill continues on the next run, and so does palegis failing to answer: the
+    run keeps what it fetched. A roll call palegis serves without votes is tried
+    again a week later, up to three times. A session with no votes yet lists
+    nothing. Requests are spaced --delay seconds apart.
+
+    Special sessions (sessInd 1 and up) aren't harvested.
 
 parse
     Reads the cache, matches each voter to a member_id, and writes
@@ -63,22 +71,29 @@ def cache_dir(session: str) -> str:
     return os.path.join(ROOT, "build", "cache", "rollcalls", session)
 
 
+class Blocked(Exception):
+    """palegis answered with something that isn't its page: an outage or a bot challenge."""
+
+
 def get(url: str) -> str | None:
-    """The page, or None if palegis says it doesn't exist."""
+    """The page, or None if palegis says it doesn't exist. Raises Blocked if palegis keeps failing."""
     req = urllib.request.Request(url, headers={"User-Agent": UA})
     for attempt in range(4):
         try:
             with urllib.request.urlopen(req, timeout=60) as r:
-                return r.read().decode("utf-8", "replace")
+                body = r.read().decode("utf-8", "replace")
+            if "palegis" not in body.lower() and "general assembly" not in body.lower():
+                raise Blocked(f"{url}: the response isn't a palegis page")
+            return body
         except urllib.error.HTTPError as e:
             if e.code == 404:
                 return None
-            if attempt == 3:
-                raise
-        except (urllib.error.URLError, TimeoutError):
-            if attempt == 3:
-                raise
-        time.sleep(10 * (attempt + 1))
+            err = e
+        except (urllib.error.URLError, TimeoutError, ConnectionError, Blocked) as e:
+            err = e
+        if attempt < 3:
+            time.sleep(15 * (attempt + 1))
+    raise Blocked(f"{url}: {err}")
 
 
 def floor_url(chamber: str, session: str, n: int) -> str:
@@ -90,13 +105,27 @@ def committee_url(chamber: str, session: str, code: int, rc: int) -> str:
             f"?committeecode={code}&rollcallid={rc}&sessYr={session}&sessInd=0")
 
 
+def vote_list_url(chamber: str, session: str, code: int, date: str | None = None) -> str:
+    day = f"rollcalldate={date}&" if date else ""
+    return f"{BASE}/{chamber}/committees/roll-call-votes/vote-list?{day}committeecode={code}&sessyr={session}&sessind=0"
+
+
 # ---------------------------------------------------------------------- fetch
 
+# palegis lists at most this many roll calls on a committee's vote list, newest first, and ignores every
+# paging parameter tried (2026-12-04). A committee at the cap is listed again one meeting day at a time.
+LIST_CAP = 100
+MISSING_RETRY_DAYS = 7     # a page palegis served without votes is tried again after this many days
+MISSING_TRIES = 3          # ... and given up on after this many tries
+
+
 def floor_max(page: str, chamber: str) -> int:
+    """The highest floor roll-call number on the chamber's roll-call page; 0 if the session has no votes yet."""
     nums = [int(n) for n in re.findall(rf"/{chamber}/roll-calls/summary\?[^\"']*rcNum=(\d+)", page)]
-    if not nums:
-        raise SystemExit(f"{chamber}: no roll-call numbers on the roll-call page; the format may have changed")
-    return max(nums)
+    if not nums and "Roll Call" not in page:
+        raise SystemExit(f"{chamber}: the roll-call page has no roll calls and doesn't look like one; "
+                         "the format may have changed")
+    return max(nums, default=0)
 
 
 def committee_codes(page: str, chamber: str) -> list[int]:
@@ -108,54 +137,129 @@ def committee_rc_ids(page: str) -> list[int]:
     return sorted({int(x) for x in re.findall(r"vote-summary\?[^\"']*rollcallid=(\d+)", page, re.I)})
 
 
+def committee_name(page: str) -> str:
+    m = re.search(r'"COMMITTEENAME":"([^"]*)"', page)
+    return html.unescape(m.group(1)) if m else ""
+
+
+def norm(name: str) -> str:
+    return re.sub(r"[^a-z]", "", name.lower().replace("&", "and"))
+
+
+def meeting_dates(session: str, chamber: str, name: str) -> list[str]:
+    """Days a committee may have voted, from the committed bills' action histories: every action of this
+    chamber that names the committee, except referrals, which happen on the floor. If no action names it
+    (palegis spells committees differently in places), every day any committee of the chamber acted."""
+    mine, any_cmte = set(), set()
+    for f in glob.glob(os.path.join(ROOT, "bills", session, "*.toml")):
+        with open(f, "rb") as fh:
+            r = tomllib.load(fh)
+        for a in r.get("actions", []):
+            if a.get("chamber") != chamber or not a.get("body") or not a.get("date"):
+                continue
+            if re.match(r"^(Re-?)?referred", a.get("action", ""), re.I):
+                continue
+            any_cmte.add(a["date"])
+            if norm(a["body"]) == norm(name):
+                mine.add(a["date"])
+    return sorted(mine or any_cmte)
+
+
 def fetch(args):
     d = cache_dir(args.session)
-    os.makedirs(d, exist_ok=True)
+    os.makedirs(os.path.join(d, "lists"), exist_ok=True)
     stop_at = time.monotonic() + args.max_minutes * 60
-    fetched, missing = 0, 0
+    today = dt.date.today().isoformat()
+
+    def wait():
+        time.sleep(args.delay)
+
     todo: list[tuple[str, str]] = []   # (cache file, url)
     for chamber in CHAMBERS:
         page = get(f"{BASE}/{chamber}/roll-calls?sessYr={args.session}&sessInd=0")
-        time.sleep(args.delay)
-        top = floor_max(page, chamber)
+        wait()
+        top = floor_max(page or "", chamber)
         print(f"{chamber}: floor roll calls 1-{top}", file=sys.stderr)
         todo += [(f"{chamber}-floor-{n}.html.gz", floor_url(chamber, args.session, n)) for n in range(1, top + 1)]
-        page = get(f"{BASE}/{chamber}/committees/roll-call-votes?sessYr={args.session}&sessInd=0")
-        time.sleep(args.delay)
-        codes = committee_codes(page, chamber)
-        n_cmte = 0
-        for code in codes:
-            lst = get(f"{BASE}/{chamber}/committees/roll-call-votes/vote-list"
-                      f"?committeecode={code}&sessyr={args.session}&sessind=0") or ""
-            time.sleep(args.delay)
-            ids = committee_rc_ids(lst)
-            n_cmte += len(ids)
-            todo += [(f"{chamber}-cmte{code}-{rc}.html.gz", committee_url(chamber, args.session, code, rc)) for rc in ids]
-        print(f"{chamber}: {len(codes)} committees, {n_cmte} committee roll calls", file=sys.stderr)
+        page = get(f"{BASE}/{chamber}/committees/roll-call-votes?sessYr={args.session}&sessInd=0") or ""
+        wait()
+        ids: dict[tuple[int, int], None] = {}
+        capped = []
+        for code in committee_codes(page, chamber):
+            lst = get(vote_list_url(chamber, args.session, code)) or ""
+            wait()
+            got = committee_rc_ids(lst)
+            ids.update(((code, rc), None) for rc in got)
+            if len(got) >= LIST_CAP:
+                capped.append((code, committee_name(lst)))
+        for code, name in capped:
+            days = meeting_dates(args.session, chamber, name)
+            before = len(ids)
+            for day in days:
+                # A past day's list can't change, so it's cached; today's and yesterday's are fetched again.
+                path = os.path.join(d, "lists", f"{chamber}-cmte{code}-{day}.html.gz")
+                recent = day >= (dt.date.today() - dt.timedelta(days=1)).isoformat()
+                if os.path.exists(path) and not recent:
+                    with gzip.open(path, "rt", encoding="utf-8") as fh:
+                        lst = fh.read()
+                else:
+                    lst = get(vote_list_url(chamber, args.session, code, day)) or ""
+                    wait()
+                    with gzip.open(path, "wt", encoding="utf-8") as fh:
+                        fh.write(lst)
+                ids.update(((code, rc), None) for rc in committee_rc_ids(lst))
+            print(f"{chamber}: committee {code} ({name}) is at the {LIST_CAP}-row list cap; "
+                  f"{len(days)} meeting days added {len(ids) - before} roll calls", file=sys.stderr)
+        print(f"{chamber}: {len(ids)} committee roll calls", file=sys.stderr)
+        todo += [(f"{chamber}-cmte{code}-{rc}.html.gz", committee_url(chamber, args.session, code, rc))
+                 for code, rc in ids]
+
     gone_path = os.path.join(d, "missing.json")
-    gone = set(json.load(open(gone_path))) if os.path.exists(gone_path) else set()
-    pending = [(f, u) for f, u in todo if f not in gone and not os.path.exists(os.path.join(d, f))]
-    print(f"{len(todo)} roll calls listed, {len(pending)} not yet cached", file=sys.stderr)
+    gone = json.load(open(gone_path)) if os.path.exists(gone_path) else {}
+    if isinstance(gone, list):   # the first format: a plain list, tried once
+        gone = {f: {"tries": 1, "last": today} for f in gone}
+
+    def due(f):
+        g = gone.get(f)
+        return not g or (g["tries"] < MISSING_TRIES and
+                         (dt.date.fromisoformat(today) - dt.date.fromisoformat(g["last"])).days >= MISSING_RETRY_DAYS)
+
+    pending = [(f, u) for f, u in todo if not os.path.exists(os.path.join(d, f)) and due(f)]
+    print(f"{len(todo)} roll calls listed, {len(pending)} to fetch", file=sys.stderr)
+    fetched = missing = 0
+    stopped = ""
     for f, u in pending:
-        if (args.limit and fetched + missing >= args.limit) or time.monotonic() > stop_at:
+        if args.limit and fetched + missing >= args.limit:
             break
-        body = get(u)
-        time.sleep(args.delay)
-        if body is None or "rc-member" not in body and "voteRow" not in body:
-            gone.add(f)
+        if time.monotonic() > stop_at:
+            stopped = "time"
+            break
+        try:
+            body = get(u)
+        except Blocked as e:
+            # Keep what this run has; the workflow loads it and saves the cache, and doesn't start another run.
+            print(f"::warning::palegis stopped answering: {e}", file=sys.stderr)
+            stopped = "blocked"
+            break
+        wait()
+        if body is None or ("rc-member" not in body and "voteRow" not in body):
+            g = gone.setdefault(f, {"tries": 0, "last": today})
+            g["tries"] += 1
+            g["last"] = today
             missing += 1
             continue
+        gone.pop(f, None)
         with gzip.open(os.path.join(d, f), "wt", encoding="utf-8") as fh:
             fh.write(body)
         fetched += 1
     with open(gone_path, "w") as fh:
-        json.dump(sorted(gone), fh, indent=0)
-    left = len(pending) - fetched - missing
-    print(f"fetched {fetched} roll calls ({missing} without a vote list); {left} left for the next run",
-          file=sys.stderr)
+        json.dump(gone, fh, indent=0, sort_keys=True)
+    left = sum(1 for f, _ in pending if not os.path.exists(os.path.join(d, f)) and f not in gone)
+    print(f"fetched {fetched} roll calls ({missing} served without votes, to retry later); "
+          f"{left} left for the next run", file=sys.stderr)
     if args.github_output:
         with open(args.github_output, "a") as fh:
-            fh.write(f"left={left}\n")
+            fh.write(f"left={left}\nfetched={fetched}\nstopped={stopped}\n")
 
 
 # ---------------------------------------------------------------------- parse
@@ -277,9 +381,16 @@ class Members:
     def _names(self, r) -> set[str]:
         return {surname(n) for n in [r["full_name"], *r.get("palegis_names", [])]} | {r["member_id"].split("_")[0]}
 
+    def _serves(self, mid: str, chamber: str) -> bool:
+        return any(t["chamber"] == chamber and t["session_year"] == self.session
+                   for t in self.recs[mid].get("terms", []))
+
     def resolve(self, chamber: str, v: dict) -> str | None:
-        if v["bio_id"] in self.by_bio:
-            return self.by_bio[v["bio_id"]]
+        # A bio ID names a person, but a sitting member's pre-2023 terms can be a separate record (see
+        # docs/ORGANIZATION.md), so the bio ID counts only if that record served in this chamber and session.
+        mid = self.by_bio.get(v["bio_id"])
+        if mid and self._serves(mid, chamber):
+            return mid
         last = surname(v["name"])
         cands = []
         for mid, r in self.recs.items():
@@ -296,8 +407,10 @@ class Members:
         if len(cands) != 1:
             return None
         mid = cands[0]
-        self.by_bio[v["bio_id"]] = mid
-        self.learned[mid] = v["bio_id"]
+        # Record the bio ID only if no other record has it: two records with one bio ID is a merge to make by hand.
+        if v["bio_id"] not in self.by_bio and not self.recs[mid].get("palegis_bio_id"):
+            self.by_bio[v["bio_id"]] = mid
+            self.learned[mid] = v["bio_id"]
         return mid
 
 
@@ -321,6 +434,8 @@ def parse(args):
     harvested = collections.defaultdict(list)
     stats = collections.Counter()
     unresolved = collections.Counter()
+    odd_words = collections.Counter()
+    cmte_ids = collections.defaultdict(set)
     for f in sorted(glob.glob(os.path.join(d, "*.html.gz"))):
         base = os.path.basename(f)[:-len(".html.gz")]
         with gzip.open(f, "rt", encoding="utf-8") as fh:
@@ -332,6 +447,7 @@ def parse(args):
             got = parse_floor(page, chamber, args.session, int(fm.group(2)))
         elif cm:
             chamber = cm.group(1)
+            cmte_ids[chamber].add(int(cm.group(3)))
             got = parse_committee(page, chamber, args.session, int(cm.group(2)), int(cm.group(3)))
         else:
             continue
@@ -340,9 +456,13 @@ def parse(args):
             stats[f"{kind}: not on a bill in the sheet"] += 1
             continue
         votes, blank = {}, []
-        yea = nay = 0
+        # The tally is palegis's count of the page, whether or not every voter is matched to a member.
+        yea = sum(v["vote"] == "Yea" for v in got["voters"])
+        nay = sum(v["vote"] == "Nay" for v in got["voters"])
         for v in got["voters"]:
             if v["vote"] not in VOTE:
+                if v["vote"]:
+                    odd_words[v["vote"]] += 1
                 blank.append(v["name"])
                 continue
             mid = members.resolve(chamber, v)
@@ -351,8 +471,6 @@ def parse(args):
                 blank.append(v["name"])
                 continue
             votes[mid] = VOTE[v["vote"]]
-            yea += v["vote"] == "Yea"
-            nay += v["vote"] == "Nay"
         if not votes:
             stats[f"{kind}: no member votes on the page"] += 1
             continue
@@ -381,6 +499,14 @@ def parse(args):
                                     sort_keys=True) + "\n")
     for k, v in sorted(stats.items()):
         print(f"{k}: {v}", file=sys.stderr)
+    # Committee roll-call ids run in one sequence per chamber and session, so ids missing from the middle of
+    # the range are roll calls no vote list showed us: a coverage check on the meeting-day lists.
+    for chamber, got in sorted(cmte_ids.items()):
+        gaps = (max(got) - min(got) + 1) - len(got)
+        print(f"{chamber}: committee roll-call ids {min(got)}-{max(got)}: {len(got)} harvested, "
+              f"{gaps} ids in that range not found", file=sys.stderr)
+    for word, n in odd_words.most_common():
+        print(f"::warning::unknown vote word {word!r} on {n} votes: add it to VOTE", file=sys.stderr)
     print(f"roll calls attached to {changed} bills; {len(members.learned)} members newly matched to a bio ID; "
           f"{len(unresolved)} voters unmatched", file=sys.stderr)
     for (ch, bio, name, dist), n in unresolved.most_common(25):

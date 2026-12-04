@@ -53,6 +53,17 @@ Caveats that travel with the data. Read these before drawing conclusions.
   chamber and session (palegis's "RCS No."), stored as `rc_number`. Committee
   roll calls are found from each committee's vote list and identified by
   palegis's numeric `committee_code` and roll call id (`rc_number`).
+- **Committee vote lists stop at 100.** palegis lists a committee's 100 most
+  recent roll calls and ignores paging. For a committee at that cap the
+  harvester lists each meeting day separately, taking the days from the bills'
+  action histories. A vote on a day with no recorded action on any bill (a
+  failed motion, say) can still be missed. Each run prints how many ids in the
+  chamber's committee roll-call range it didn't find.
+- **Special sessions aren't harvested** (the 2023-24 special session, for
+  example).
+- **2027-28 votes need 2027-28 bills.** A roll call is stored on its bill, and
+  the bills sheet doesn't have 2027-28 bills until the daily bill refresh is
+  built, so votes taken before then are skipped until it is.
 - **Only votes on a bill or resolution are kept.** A floor vote on a
   procedural motion or an election, with no bill attached, has nowhere to go
   in the bills sheet and is skipped. The harvester prints how many.
