@@ -11,9 +11,10 @@ Caveats that travel with the data. Read these before drawing conclusions.
   - Bills are filed under the year their session began: `bills/2023/` holds 2023 and 2024.
   - The Bill History file also lists a few administrative documents each session (discharge and regulatory-review
     resolutions and similar). They have no title and are left out; the loader prints how many it skipped.
-- **Roll calls.** Member-by-member votes are loaded for 43 roll calls on 15 bills, collected earlier by PA
-  Housing Votes and Transit Forward Philly. Every other vote appears only as a tally in its bill's action history;
-  the member-by-member pages are on palegis and aren't in the store yet.
+- **Roll calls.** Member-by-member floor and committee roll calls come from palegis's roll-call pages, harvested
+  by `harvester/rollcalls.py` and the `rollcalls` workflow one session at a time, 2025-26 first. A session not
+  yet harvested has only the 43 roll calls on 15 bills collected earlier by PA Housing Votes and Transit Forward
+  Philly; its other votes are tallies in each bill's action history.
 - **Members.** Legislators who sponsored or voted on a bill in the store, plus every member seated for 2027-28.
 - **Committees.** Every committee palegis lists for 2023-24 and
   2025-26, in both chambers: 56 committees. Committee membership isn't in
@@ -48,15 +49,29 @@ Caveats that travel with the data. Read these before drawing conclusions.
 
 ## Roll calls
 
-- **Committee roll calls have no date.** palegis doesn't show one inline on
-  the roll-call page. They're identified by palegis's numeric
-  `committee_code` and `rc_number`. To name the committee, join
+- **Where they come from.** Floor roll calls are numbered from 1 in each
+  chamber and session (palegis's "RCS No."), stored as `rc_number`. Committee
+  roll calls are found from each committee's vote list and identified by
+  palegis's numeric `committee_code` and roll call id (`rc_number`).
+- **Only votes on a bill or resolution are kept.** A floor vote on a
+  procedural motion or an election, with no bill attached, has nowhere to go
+  in the bills sheet and is skipped. The harvester prints how many.
+- **Committee roll calls** now carry a date: palegis added one to the
+  roll-call page. The 2025-26 harvest has it; roll calls loaded earlier from
+  PA Housing Votes may not. `motion` is palegis's "Type of Motion" plus the
+  result, e.g. "Report Bill As Committed (passed)". To name the committee, join
   `(chamber, committee_code)` to `committees/<chamber>/<code>.toml` and
   take the name from the session that matches the bill's `session_year`.
 - **Vote values.**
   - Yea and Nay are stored as `Ayes` and `Nays`, Philly's words.
-  - palegis's "not voting" is stored as `Not voting`. Philly has no
-    equivalent.
+  - palegis's "No Vote" (or "Not Voting") is stored as `Not voting`.
+    Philly has no equivalent.
+  - The House's "Leave" is stored as `Excused`.
+- `tally` is Yea-Nay counted from the member votes stored.
+- Harvested roll calls don't repeat each member's printed name
+  (`palegis_names`): every vote points to a `members/` record, which has it.
+  Roll calls loaded earlier from PA Housing Votes keep theirs until the
+  harvest replaces them.
 - One SB 121 roll call left a senator's vote blank on palegis. That vote is
   skipped, with a `note` on the roll call.
 - The `motion` text on five floor votes comes from Transit Forward Philly's

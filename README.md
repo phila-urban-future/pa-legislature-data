@@ -26,8 +26,9 @@ names and conventions. The data comes from
   2023–24 special session. 2025–26 is as of November 30, 2026, when that
   session ended. Daily updates for 2027–28 are not built yet.
 - **Votes:** each bill's action history includes the tally of every floor
-  and committee vote. **Member-by-member votes are loaded for only 43 roll
-  calls on 15 bills so far.** The rest are on palegis and coming next.
+  and committee vote. **Member-by-member roll calls are being loaded from
+  palegis by `harvester/rollcalls.py`, 2025–26 first, then each earlier
+  session.** Until a session is loaded, most of its votes are tallies only.
 - **Members:** everyone who sponsored or voted on a bill here, plus all 253
   members seated for 2027–28.
 
