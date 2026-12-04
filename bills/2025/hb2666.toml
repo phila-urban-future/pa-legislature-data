@@ -50,6 +50,44 @@ pdf_url = "https://www.palegis.us/legislation/bills/text/PDF/2025/0/HB2666/PN370
 pn = "3701"
 seq = 1
 
+[[roll_calls]]
+chamber = "house"
+committee_code = 68
+date = "2026-10-07"
+kind = "committee"
+motion = "Report Bill As Committed (passed)"
+rc_number = 3012
+tally = "15-11"
+url = "https://www.palegis.us/house/committees/roll-call-votes/vote-list/vote-summary?committeecode=68&rollcallid=3012&sessYr=2025&sessInd=0"
+
+[roll_calls.votes]
+carroll = "Ayes"
+ciresi = "Ayes"
+curry = "Ayes"
+d_orsie = "Nays"
+davidson = "Ayes"
+day = "Nays"
+dougherty = "Ayes"
+gaydos = "Ayes"
+inglis = "Ayes"
+irvin = "Nays"
+leadbeter = "Nays"
+mazzocco = "Ayes"
+nelson_eric = "Nays"
+nelson_napoleon = "Ayes"
+ortitay = "Nays"
+powell = "Ayes"
+prokopiak = "Ayes"
+reichard = "Nays"
+rigby = "Nays"
+rivera = "Ayes"
+rusnock = "Ayes"
+stehr = "Nays"
+takac = "Ayes"
+verobish = "Nays"
+wallen = "Nays"
+waxman = "Ayes"
+
 [[sponsors]]
 member_id = "waxman"
 palegis_name = "WAXMAN"

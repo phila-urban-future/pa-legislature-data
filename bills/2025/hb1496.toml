@@ -50,6 +50,44 @@ pdf_url = "https://www.palegis.us/legislation/bills/text/PDF/2025/0/HB1496/PN175
 pn = "1753"
 seq = 1
 
+[[roll_calls]]
+chamber = "house"
+committee_code = 63
+date = "2025-09-30"
+kind = "committee"
+motion = "Report Bill As Committed (passed)"
+rc_number = 1157
+tally = "17-9"
+url = "https://www.palegis.us/house/committees/roll-call-votes/vote-list/vote-summary?committeecode=63&rollcallid=1157&sessYr=2025&sessInd=0"
+
+[roll_calls.votes]
+benham = "Ayes"
+borowski = "Ayes"
+burgos = "Ayes"
+cephas = "Ayes"
+gallagher = "Ayes"
+haddock = "Ayes"
+hogan = "Ayes"
+hohenstein = "Ayes"
+isaacson = "Ayes"
+kail = "Nays"
+kauffman = "Nays"
+kutz = "Nays"
+major = "Nays"
+malagari = "Ayes"
+mehaffie = "Nays"
+metzgar = "Nays"
+mihalek = "Nays"
+mullins = "Ayes"
+munroe = "Ayes"
+nelson_napoleon = "Ayes"
+pielli = "Ayes"
+ryncavage = "Nays"
+steele = "Ayes"
+tomlinson = "Ayes"
+warner = "Nays"
+williams_craig = "Ayes"
+
 [[sponsors]]
 member_id = "abney"
 palegis_name = "ABNEY"

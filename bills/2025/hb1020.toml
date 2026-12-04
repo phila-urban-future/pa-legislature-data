@@ -50,6 +50,44 @@ pdf_url = "https://www.palegis.us/legislation/bills/text/PDF/2025/0/HB1020/PN110
 pn = "1100"
 seq = 1
 
+[[roll_calls]]
+chamber = "house"
+committee_code = 64
+date = "2025-04-08"
+kind = "committee"
+motion = "Report Bill As Committed (passed)"
+rc_number = 266
+tally = "25-1"
+url = "https://www.palegis.us/house/committees/roll-call-votes/vote-list/vote-summary?committeecode=64&rollcallid=266&sessYr=2025&sessInd=0"
+
+[roll_calls.votes]
+abney = "Ayes"
+bashline = "Ayes"
+boyd = "Ayes"
+brown_amen = "Ayes"
+cephas = "Ayes"
+green = "Ayes"
+irvin = "Ayes"
+jones_tom = "Ayes"
+kephart = "Nays"
+krajewski = "Ayes"
+mackenzie = "Ayes"
+madsen = "Ayes"
+major = "Ayes"
+markosek = "Ayes"
+mayes = "Ayes"
+powell = "Ayes"
+probst = "Ayes"
+rasel = "Ayes"
+rossi = "Ayes"
+shaffer = "Ayes"
+siegel = "Ayes"
+smith_wade_el = "Ayes"
+tomlinson = "Ayes"
+walsh = "Ayes"
+waxman = "Ayes"
+weaknecht = "Ayes"
+
 [[sponsors]]
 member_id = "twardzik"
 palegis_name = "TWARDZIK"

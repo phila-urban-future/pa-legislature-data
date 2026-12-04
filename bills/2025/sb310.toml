@@ -141,6 +141,136 @@ pdf_url = "https://www.palegis.us/legislation/bills/text/PDF/2025/0/SB0310/PN020
 pn = "0206"
 seq = 3
 
+[[roll_calls]]
+chamber = "senate"
+committee_code = 23
+date = "2025-05-06"
+kind = "committee"
+motion = "Adopt Amendment"
+rc_number = 144
+tally = "11-0"
+url = "https://www.palegis.us/senate/committees/roll-call-votes/vote-list/vote-summary?committeecode=23&rollcallid=144&sessYr=2025&sessInd=0"
+
+[roll_calls.votes]
+argall = "Ayes"
+coleman = "Ayes"
+comitta = "Ayes"
+culver = "Ayes"
+kearney = "Ayes"
+keefer = "Ayes"
+mastriano = "Ayes"
+rothman = "Ayes"
+ward_kim = "Ayes"
+williams_anthony = "Ayes"
+williams_lindsey = "Ayes"
+
+[[roll_calls]]
+chamber = "senate"
+committee_code = 23
+date = "2025-05-06"
+kind = "committee"
+motion = "Adopt Amendment"
+rc_number = 145
+tally = "9-2"
+url = "https://www.palegis.us/senate/committees/roll-call-votes/vote-list/vote-summary?committeecode=23&rollcallid=145&sessYr=2025&sessInd=0"
+
+[roll_calls.votes]
+argall = "Ayes"
+coleman = "Ayes"
+comitta = "Ayes"
+culver = "Ayes"
+kearney = "Nays"
+keefer = "Ayes"
+mastriano = "Ayes"
+rothman = "Ayes"
+ward_kim = "Ayes"
+williams_anthony = "Ayes"
+williams_lindsey = "Nays"
+
+[[roll_calls]]
+chamber = "senate"
+committee_code = 23
+date = "2025-05-06"
+kind = "committee"
+motion = "Reported as Amended"
+rc_number = 146
+tally = "9-2"
+url = "https://www.palegis.us/senate/committees/roll-call-votes/vote-list/vote-summary?committeecode=23&rollcallid=146&sessYr=2025&sessInd=0"
+
+[roll_calls.votes]
+argall = "Ayes"
+coleman = "Ayes"
+comitta = "Ayes"
+culver = "Ayes"
+kearney = "Nays"
+keefer = "Nays"
+mastriano = "Ayes"
+rothman = "Ayes"
+ward_kim = "Ayes"
+williams_anthony = "Ayes"
+williams_lindsey = "Ayes"
+
+[[roll_calls]]
+chamber = "senate"
+date = "2025-05-13"
+kind = "floor"
+motion = "Final Passage"
+rc_number = 78
+tally = "47-2"
+url = "https://www.palegis.us/senate/roll-calls/summary?sessYr=2025&sessInd=0&rcNum=78"
+
+[roll_calls.votes]
+argall = "Ayes"
+baker = "Ayes"
+bartolotta = "Ayes"
+boscola = "Ayes"
+brooks = "Nays"
+brown_rosemary = "Ayes"
+cappelletti = "Ayes"
+coleman = "Ayes"
+collett = "Ayes"
+comitta = "Ayes"
+costa = "Ayes"
+culver = "Ayes"
+dush = "Ayes"
+farry = "Not voting"
+flynn = "Ayes"
+fontana = "Ayes"
+gebhard = "Ayes"
+haywood = "Ayes"
+hughes = "Ayes"
+hutchinson = "Ayes"
+kane = "Ayes"
+kearney = "Ayes"
+keefer = "Nays"
+kim = "Ayes"
+langerholc = "Ayes"
+laughlin = "Ayes"
+malone = "Ayes"
+martin = "Ayes"
+mastriano = "Ayes"
+miller_nick = "Ayes"
+muth = "Ayes"
+pennycuick = "Ayes"
+phillips_hill = "Ayes"
+picozzi = "Ayes"
+pisciottano = "Ayes"
+pittman = "Ayes"
+robinson = "Ayes"
+rothman = "Ayes"
+santarsiero = "Ayes"
+saval = "Ayes"
+schwank = "Ayes"
+stefano = "Ayes"
+street = "Ayes"
+tartaglione = "Ayes"
+vogel = "Ayes"
+ward_judy = "Ayes"
+ward_kim = "Ayes"
+williams_anthony = "Ayes"
+williams_lindsey = "Ayes"
+yaw = "Ayes"
+
 [[sponsors]]
 member_id = "martin"
 palegis_name = "MARTIN"

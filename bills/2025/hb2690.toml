@@ -68,6 +68,44 @@ pdf_url = "https://www.palegis.us/legislation/bills/text/PDF/2025/0/HB2690/PN364
 pn = "3640"
 seq = 1
 
+[[roll_calls]]
+chamber = "house"
+committee_code = 18
+date = "2026-06-24"
+kind = "committee"
+motion = "Report Bill As Committed (passed)"
+rc_number = 2583
+tally = "19-7"
+url = "https://www.palegis.us/house/committees/roll-call-votes/vote-list/vote-summary?committeecode=18&rollcallid=2583&sessYr=2025&sessInd=0"
+
+[roll_calls.votes]
+anderson = "Nays"
+banta = "Nays"
+cook = "Nays"
+davanzo = "Ayes"
+davidson = "Ayes"
+dougherty = "Ayes"
+goughnour = "Ayes"
+guenst = "Ayes"
+haddock = "Ayes"
+harris_keith = "Ayes"
+hohenstein = "Ayes"
+inglis = "Ayes"
+kazeem = "Ayes"
+kerwin = "Ayes"
+kulik = "Ayes"
+kuzma = "Ayes"
+labs = "Ayes"
+maloney = "Nays"
+merski = "Ayes"
+olsommer = "Ayes"
+reichard = "Nays"
+rusnock = "Ayes"
+smith = "Nays"
+steele = "Ayes"
+wentling = "Nays"
+young = "Ayes"
+
 [[sponsors]]
 member_id = "mehaffie"
 palegis_name = "MEHAFFIE"

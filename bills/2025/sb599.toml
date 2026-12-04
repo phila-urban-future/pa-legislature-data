@@ -66,6 +66,29 @@ pdf_url = "https://www.palegis.us/legislation/bills/text/PDF/2025/0/SB0599/PN060
 pn = "0605"
 seq = 1
 
+[[roll_calls]]
+chamber = "senate"
+committee_code = 41
+date = "2026-06-02"
+kind = "committee"
+motion = "Reported as Committed"
+rc_number = 793
+tally = "7-4"
+url = "https://www.palegis.us/senate/committees/roll-call-votes/vote-list/vote-summary?committeecode=41&rollcallid=793&sessYr=2025&sessInd=0"
+
+[roll_calls.votes]
+argall = "Ayes"
+dush = "Ayes"
+mastriano = "Ayes"
+muth = "Nays"
+phillips_hill = "Ayes"
+santarsiero = "Nays"
+saval = "Nays"
+stefano = "Ayes"
+ward_judy = "Ayes"
+ward_kim = "Ayes"
+williams_anthony = "Nays"
+
 [[sponsors]]
 member_id = "dush"
 palegis_name = "DUSH"

@@ -59,6 +59,32 @@ pdf_url = "https://www.palegis.us/legislation/bills/text/PDF/2025/0/SB1296/PN160
 pn = "1600"
 seq = 1
 
+[[roll_calls]]
+chamber = "senate"
+committee_code = 19
+date = "2026-04-21"
+kind = "committee"
+motion = "Reported as Committed"
+rc_number = 718
+tally = "10-4"
+url = "https://www.palegis.us/senate/committees/roll-call-votes/vote-list/vote-summary?committeecode=19&rollcallid=718&sessYr=2025&sessInd=0"
+
+[roll_calls.votes]
+bartolotta = "Ayes"
+brown_rosemary = "Ayes"
+flynn = "Nays"
+kearney = "Nays"
+langerholc = "Ayes"
+miller_nick = "Ayes"
+robinson = "Ayes"
+rothman = "Ayes"
+saval = "Nays"
+stefano = "Ayes"
+vogel = "Ayes"
+ward_judy = "Ayes"
+ward_kim = "Ayes"
+williams_lindsey = "Nays"
+
 [[sponsors]]
 member_id = "ward_judy"
 palegis_name = "J. WARD"

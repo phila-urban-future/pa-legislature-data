@@ -42,6 +42,32 @@ pdf_url = "https://www.palegis.us/legislation/bills/text/PDF/2025/0/SR0332/PN178
 pn = "1782"
 seq = 1
 
+[[roll_calls]]
+chamber = "senate"
+committee_code = 37
+date = "2026-06-09"
+kind = "committee"
+motion = "Reported as Committed"
+rc_number = 849
+tally = "13-0"
+url = "https://www.palegis.us/senate/committees/roll-call-votes/vote-list/vote-summary?committeecode=37&rollcallid=849&sessYr=2025&sessInd=0"
+
+[roll_calls.votes]
+baker = "Ayes"
+boscola = "Ayes"
+flynn = "Ayes"
+gebhard = "Ayes"
+kim = "Ayes"
+martin = "Ayes"
+phillips_hill = "Ayes"
+robinson = "Ayes"
+rothman = "Ayes"
+street = "Ayes"
+vogel = "Ayes"
+ward_kim = "Ayes"
+williams_anthony = "Not voting"
+yaw = "Ayes"
+
 [[sponsors]]
 member_id = "gebhard"
 palegis_name = "GEBHARD"

@@ -68,6 +68,44 @@ pdf_url = "https://www.palegis.us/legislation/bills/text/PDF/2025/0/HB2643/PN362
 pn = "3622"
 seq = 1
 
+[[roll_calls]]
+chamber = "house"
+committee_code = 6
+date = "2026-06-22"
+kind = "committee"
+motion = "Report Bill As Committed (passed)"
+rc_number = 2519
+tally = "16-10"
+url = "https://www.palegis.us/house/committees/roll-call-votes/vote-list/vote-summary?committeecode=6&rollcallid=2519&sessYr=2025&sessInd=0"
+
+[roll_calls.votes]
+barger = "Nays"
+bellmon = "Ayes"
+brown_amen = "Ayes"
+brown_marla = "Nays"
+carroll = "Ayes"
+cepeda_freytiz = "Ayes"
+cephas = "Ayes"
+conklin = "Ayes"
+d_orsie = "Nays"
+gaydos = "Ayes"
+gleim = "Nays"
+harris_keith = "Ayes"
+kenyatta = "Ayes"
+labs = "Nays"
+lawrence = "Nays"
+marcell = "Nays"
+munroe = "Ayes"
+nelson_napoleon = "Ayes"
+olsommer = "Nays"
+parker = "Ayes"
+pielli = "Ayes"
+rabb = "Ayes"
+sanchez = "Ayes"
+scheuren = "Nays"
+shaffer = "Ayes"
+twardzik = "Nays"
+
 [[sponsors]]
 member_id = "ciresi"
 palegis_name = "CIRESI"

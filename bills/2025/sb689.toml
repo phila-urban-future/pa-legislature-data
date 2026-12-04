@@ -50,6 +50,29 @@ pdf_url = "https://www.palegis.us/legislation/bills/text/PDF/2025/0/SB0689/PN066
 pn = "0668"
 seq = 1
 
+[[roll_calls]]
+chamber = "senate"
+committee_code = 27
+date = "2025-05-06"
+kind = "committee"
+motion = "Reported as Committed"
+rc_number = 129
+tally = "11-0"
+url = "https://www.palegis.us/senate/committees/roll-call-votes/vote-list/vote-summary?committeecode=27&rollcallid=129&sessYr=2025&sessInd=0"
+
+[roll_calls.votes]
+argall = "Ayes"
+brooks = "Ayes"
+comitta = "Ayes"
+malone = "Ayes"
+mastriano = "Ayes"
+rothman = "Ayes"
+schwank = "Ayes"
+street = "Ayes"
+vogel = "Ayes"
+ward_kim = "Ayes"
+yaw = "Ayes"
+
 [[sponsors]]
 member_id = "vogel"
 palegis_name = "VOGEL"

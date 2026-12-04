@@ -59,6 +59,29 @@ pdf_url = "https://www.palegis.us/legislation/bills/text/PDF/2025/0/SB0181/PN011
 pn = "0119"
 seq = 1
 
+[[roll_calls]]
+chamber = "senate"
+committee_code = 41
+date = "2025-06-03"
+kind = "committee"
+motion = "Reported as Committed"
+rc_number = 207
+tally = "11-0"
+url = "https://www.palegis.us/senate/committees/roll-call-votes/vote-list/vote-summary?committeecode=41&rollcallid=207&sessYr=2025&sessInd=0"
+
+[roll_calls.votes]
+argall = "Ayes"
+dush = "Ayes"
+mastriano = "Ayes"
+muth = "Ayes"
+phillips_hill = "Ayes"
+santarsiero = "Ayes"
+saval = "Ayes"
+stefano = "Ayes"
+ward_judy = "Ayes"
+ward_kim = "Ayes"
+williams_anthony = "Ayes"
+
 [[sponsors]]
 member_id = "costa"
 palegis_name = "COSTA"

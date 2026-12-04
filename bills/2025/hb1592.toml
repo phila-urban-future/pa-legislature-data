@@ -50,6 +50,44 @@ pdf_url = "https://www.palegis.us/legislation/bills/text/PDF/2025/0/HB1592/PN190
 pn = "1901"
 seq = 1
 
+[[roll_calls]]
+chamber = "house"
+committee_code = 38
+date = "2026-10-05"
+kind = "committee"
+motion = "Report Bill As Committed (passed)"
+rc_number = 2936
+tally = "25-1"
+url = "https://www.palegis.us/house/committees/roll-call-votes/vote-list/vote-summary?committeecode=38&rollcallid=2936&sessYr=2025&sessInd=0"
+
+[roll_calls.votes]
+bellmon = "Ayes"
+benninghoff = "Ayes"
+bernstine = "Ayes"
+curry = "Ayes"
+davanzo = "Ayes"
+flood = "Ayes"
+guzman = "Ayes"
+hamm = "Ayes"
+hohenstein = "Ayes"
+isaacson = "Ayes"
+labs = "Ayes"
+madsen = "Ayes"
+mazzocco = "Ayes"
+mcandrew = "Ayes"
+mullins = "Ayes"
+neilson = "Ayes"
+o_mara = "Ayes"
+powell = "Ayes"
+ryncavage = "Ayes"
+sappey = "Ayes"
+scheuren = "Nays"
+shaffer = "Ayes"
+shusterman = "Ayes"
+smith = "Ayes"
+stambaugh = "Ayes"
+tomlinson = "Ayes"
+
 [[sponsors]]
 member_id = "guzman"
 palegis_name = "GUZMAN"

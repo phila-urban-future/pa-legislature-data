@@ -42,6 +42,44 @@ pdf_url = "https://www.palegis.us/legislation/bills/text/PDF/2025/0/HR0519/PN337
 pn = "3379"
 seq = 1
 
+[[roll_calls]]
+chamber = "house"
+committee_code = 60
+date = "2026-06-08"
+kind = "committee"
+motion = "Report Bill As Committed (passed)"
+rc_number = 2297
+tally = "18-8"
+url = "https://www.palegis.us/house/committees/roll-call-votes/vote-list/vote-summary?committeecode=60&rollcallid=2297&sessYr=2025&sessInd=0"
+
+[roll_calls.votes]
+abney = "Ayes"
+bonner = "Ayes"
+borowicz = "Nays"
+briggs = "Ayes"
+carroll = "Ayes"
+donahue = "Ayes"
+hamm = "Nays"
+hanbidge = "Ayes"
+hohenstein = "Ayes"
+howard = "Ayes"
+kail = "Nays"
+kauffman = "Ayes"
+kenyatta = "Ayes"
+kerwin = "Nays"
+kinkead = "Ayes"
+klunk = "Nays"
+krupa = "Ayes"
+kuzma = "Nays"
+leadbeter = "Nays"
+mayes = "Ayes"
+pielli = "Ayes"
+pugh = "Nays"
+rabb = "Ayes"
+rigby = "Ayes"
+sanchez = "Ayes"
+shusterman = "Ayes"
+
 [[sponsors]]
 member_id = "bonner"
 palegis_name = "BONNER"

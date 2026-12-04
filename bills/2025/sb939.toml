@@ -46,6 +46,29 @@ pdf_url = "https://www.palegis.us/legislation/bills/text/PDF/2025/0/SB0939/PN104
 pn = "1048"
 seq = 2
 
+[[roll_calls]]
+chamber = "senate"
+committee_code = 5
+date = "2026-02-04"
+kind = "committee"
+motion = "Adopt Amendment"
+rc_number = 636
+tally = "10-0"
+url = "https://www.palegis.us/senate/committees/roll-call-votes/vote-list/vote-summary?committeecode=5&rollcallid=636&sessYr=2025&sessInd=0"
+
+[roll_calls.votes]
+baker = "Not voting"
+boscola = "Ayes"
+farry = "Ayes"
+gebhard = "Ayes"
+kane = "Ayes"
+malone = "Ayes"
+miller_nick = "Ayes"
+pennycuick = "Ayes"
+phillips_hill = "Ayes"
+picozzi = "Ayes"
+ward_kim = "Ayes"
+
 [[sponsors]]
 member_id = "rothman"
 palegis_name = "ROTHMAN"

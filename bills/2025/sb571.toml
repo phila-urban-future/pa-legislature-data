@@ -71,6 +71,58 @@ pdf_url = "https://www.palegis.us/legislation/bills/text/PDF/2025/0/SB0571/PN058
 pn = "0581"
 seq = 2
 
+[[roll_calls]]
+chamber = "senate"
+committee_code = 7
+date = "2026-02-04"
+kind = "committee"
+motion = "Adopt Amendment"
+rc_number = 640
+tally = "14-0"
+url = "https://www.palegis.us/senate/committees/roll-call-votes/vote-list/vote-summary?committeecode=7&rollcallid=640&sessYr=2025&sessInd=0"
+
+[roll_calls.votes]
+boscola = "Ayes"
+brooks = "Ayes"
+brown_rosemary = "Ayes"
+culver = "Ayes"
+farry = "Ayes"
+flynn = "Ayes"
+gebhard = "Ayes"
+keefer = "Ayes"
+phillips_hill = "Ayes"
+pisciottano = "Ayes"
+santarsiero = "Ayes"
+stefano = "Ayes"
+tartaglione = "Ayes"
+ward_kim = "Ayes"
+
+[[roll_calls]]
+chamber = "senate"
+committee_code = 7
+date = "2026-02-04"
+kind = "committee"
+motion = "Reported as Amended"
+rc_number = 641
+tally = "14-0"
+url = "https://www.palegis.us/senate/committees/roll-call-votes/vote-list/vote-summary?committeecode=7&rollcallid=641&sessYr=2025&sessInd=0"
+
+[roll_calls.votes]
+boscola = "Ayes"
+brooks = "Ayes"
+brown_rosemary = "Ayes"
+culver = "Ayes"
+farry = "Ayes"
+flynn = "Ayes"
+gebhard = "Ayes"
+keefer = "Ayes"
+phillips_hill = "Ayes"
+pisciottano = "Ayes"
+santarsiero = "Ayes"
+stefano = "Ayes"
+tartaglione = "Ayes"
+ward_kim = "Ayes"
+
 [[sponsors]]
 member_id = "boscola"
 palegis_name = "BOSCOLA"

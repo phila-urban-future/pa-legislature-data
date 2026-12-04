@@ -50,6 +50,29 @@ pdf_url = "https://www.palegis.us/legislation/bills/text/PDF/2025/0/SR0116/PN088
 pn = "0885"
 seq = 1
 
+[[roll_calls]]
+chamber = "senate"
+committee_code = 21
+date = "2025-06-24"
+kind = "committee"
+motion = "Reported as Committed"
+rc_number = 329
+tally = "11-0"
+url = "https://www.palegis.us/senate/committees/roll-call-votes/vote-list/vote-summary?committeecode=21&rollcallid=329&sessYr=2025&sessInd=0"
+
+[roll_calls.votes]
+baker = "Ayes"
+brooks = "Ayes"
+dush = "Ayes"
+kane = "Ayes"
+langerholc = "Ayes"
+mastriano = "Ayes"
+muth = "Ayes"
+pennycuick = "Ayes"
+pisciottano = "Ayes"
+ward_kim = "Ayes"
+williams_lindsey = "Ayes"
+
 [[sponsors]]
 member_id = "mastriano"
 palegis_name = "MASTRIANO"

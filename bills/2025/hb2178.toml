@@ -50,6 +50,44 @@ pdf_url = "https://www.palegis.us/legislation/bills/text/PDF/2025/0/HB2178/PN314
 pn = "3142"
 seq = 1
 
+[[roll_calls]]
+chamber = "house"
+committee_code = 70
+date = "2026-04-27"
+kind = "committee"
+motion = "Report Bill As Committed (passed)"
+rc_number = 1986
+tally = "14-12"
+url = "https://www.palegis.us/house/committees/roll-call-votes/vote-list/vote-summary?committeecode=70&rollcallid=1986&sessYr=2025&sessInd=0"
+
+[roll_calls.votes]
+bashline = "Nays"
+brown_amen = "Ayes"
+day = "Nays"
+fleming = "Ayes"
+flick = "Nays"
+hohenstein = "Ayes"
+isaacson = "Ayes"
+james = "Nays"
+kazeem = "Ayes"
+kephart = "Nays"
+mazzocco = "Ayes"
+mehaffie = "Nays"
+otten = "Ayes"
+pielli = "Ayes"
+pugh = "Nays"
+rader = "Nays"
+salisbury = "Ayes"
+steele = "Ayes"
+stender = "Nays"
+takac = "Ayes"
+tiburcio = "Ayes"
+twardzik = "Nays"
+vitali = "Ayes"
+webster = "Ayes"
+wentling = "Nays"
+zimmerman = "Nays"
+
 [[sponsors]]
 member_id = "warren"
 palegis_name = "WARREN"

@@ -84,6 +84,44 @@ pdf_url = "https://www.palegis.us/legislation/bills/text/PDF/2025/0/HB1676/PN204
 pn = "2045"
 seq = 1
 
+[[roll_calls]]
+chamber = "house"
+committee_code = 26
+date = "2025-07-01"
+kind = "committee"
+motion = "Report Bill As Committed (passed)"
+rc_number = 1001
+tally = "14-12"
+url = "https://www.palegis.us/house/committees/roll-call-votes/vote-list/vote-summary?committeecode=26&rollcallid=1001&sessYr=2025&sessInd=0"
+
+[roll_calls.votes]
+anderson = "Nays"
+barger = "Nays"
+bernstine = "Nays"
+brennan = "Ayes"
+cooper = "Nays"
+d_orsie = "Nays"
+dawkins = "Ayes"
+donahue = "Ayes"
+ecker = "Nays"
+fink = "Nays"
+giral = "Ayes"
+gleim = "Nays"
+green = "Ayes"
+grove = "Nays"
+haddock = "Ayes"
+jones_mike = "Nays"
+kinkead = "Ayes"
+krajewski = "Ayes"
+merski = "Ayes"
+miller_dan = "Ayes"
+o_mara = "Ayes"
+reichard = "Nays"
+rossi = "Nays"
+scott = "Ayes"
+siegel = "Ayes"
+young = "Ayes"
+
 [[sponsors]]
 member_id = "kosierowski"
 palegis_name = "KOSIEROWSKI"

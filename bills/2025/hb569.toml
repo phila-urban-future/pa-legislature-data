@@ -50,6 +50,44 @@ pdf_url = "https://www.palegis.us/legislation/bills/text/PDF/2025/0/HB0569/PN057
 pn = "0573"
 seq = 1
 
+[[roll_calls]]
+chamber = "house"
+committee_code = 26
+date = "2025-03-25"
+kind = "committee"
+motion = "Report Bill As Committed (passed)"
+rc_number = 218
+tally = "26-0"
+url = "https://www.palegis.us/house/committees/roll-call-votes/vote-list/vote-summary?committeecode=26&rollcallid=218&sessYr=2025&sessInd=0"
+
+[roll_calls.votes]
+anderson = "Ayes"
+barger = "Ayes"
+bernstine = "Ayes"
+brennan = "Ayes"
+cooper = "Ayes"
+d_orsie = "Ayes"
+dawkins = "Ayes"
+donahue = "Ayes"
+ecker = "Ayes"
+fink = "Ayes"
+giral = "Ayes"
+gleim = "Ayes"
+green = "Ayes"
+grove = "Ayes"
+haddock = "Ayes"
+jones_mike = "Ayes"
+kinkead = "Ayes"
+krajewski = "Ayes"
+merski = "Ayes"
+miller_dan = "Ayes"
+o_mara = "Ayes"
+reichard = "Ayes"
+rossi = "Ayes"
+scott = "Ayes"
+siegel = "Ayes"
+young = "Ayes"
+
 [[sponsors]]
 member_id = "hamm"
 palegis_name = "HAMM"

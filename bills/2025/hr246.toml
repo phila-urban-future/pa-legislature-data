@@ -42,6 +42,44 @@ pdf_url = "https://www.palegis.us/legislation/bills/text/PDF/2025/0/HR0246/PN180
 pn = "1803"
 seq = 1
 
+[[roll_calls]]
+chamber = "house"
+committee_code = 65
+date = "2025-06-23"
+kind = "committee"
+motion = "Report Bill As Committed (passed)"
+rc_number = 827
+tally = "18-8"
+url = "https://www.palegis.us/house/committees/roll-call-votes/vote-list/vote-summary?committeecode=65&rollcallid=827&sessYr=2025&sessInd=0"
+
+[roll_calls.votes]
+armanini = "Nays"
+banta = "Nays"
+barger = "Nays"
+bellmon = "Ayes"
+boyd = "Ayes"
+brennan = "Ayes"
+cepeda_freytiz = "Ayes"
+cerrato = "Ayes"
+cook = "Nays"
+cooper = "Ayes"
+daley = "Ayes"
+flick = "Ayes"
+james = "Nays"
+jones_tom = "Nays"
+pickett = "Nays"
+powell = "Ayes"
+probst = "Ayes"
+prokopiak = "Ayes"
+rivera = "Ayes"
+rusnock = "Ayes"
+smith = "Nays"
+steele = "Ayes"
+takac = "Ayes"
+twardzik = "Ayes"
+wentling = "Ayes"
+young = "Ayes"
+
 [[sponsors]]
 member_id = "scott"
 palegis_name = "SCOTT"

@@ -50,6 +50,44 @@ pdf_url = "https://www.palegis.us/legislation/bills/text/PDF/2025/0/HB2755/PN385
 pn = "3856"
 seq = 1
 
+[[roll_calls]]
+chamber = "house"
+committee_code = 69
+date = "2026-09-30"
+kind = "committee"
+motion = "Report Bill As Committed (passed)"
+rc_number = 2903
+tally = "22-4"
+url = "https://www.palegis.us/house/committees/roll-call-votes/vote-list/vote-summary?committeecode=69&rollcallid=2903&sessYr=2025&sessInd=0"
+
+[roll_calls.votes]
+armanini = "Ayes"
+barton = "Nays"
+boyd = "Ayes"
+brown_amen = "Ayes"
+causer = "Ayes"
+cerrato = "Ayes"
+cook = "Ayes"
+davidson = "Ayes"
+donahue = "Ayes"
+fiedler = "Ayes"
+friel = "Ayes"
+giral = "Ayes"
+hamm = "Ayes"
+inglis = "Ayes"
+kail = "Ayes"
+kephart = "Nays"
+mcandrew = "Ayes"
+mihalek = "Ayes"
+nelson_eric = "Nays"
+pielli = "Ayes"
+rapp = "Nays"
+rusnock = "Ayes"
+stambaugh = "Ayes"
+steele = "Ayes"
+venkat = "Ayes"
+williams_craig = "Ayes"
+
 [[sponsors]]
 member_id = "pielli"
 palegis_name = "PIELLI"

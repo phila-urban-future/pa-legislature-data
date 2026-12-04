@@ -66,6 +66,82 @@ pdf_url = "https://www.palegis.us/legislation/bills/text/PDF/2025/0/HB1777/PN218
 pn = "2184"
 seq = 1
 
+[[roll_calls]]
+chamber = "house"
+committee_code = 30
+date = "2025-11-19"
+kind = "committee"
+motion = "Report Bill As Committed (passed)"
+rc_number = 1492
+tally = "26-0"
+url = "https://www.palegis.us/house/committees/roll-call-votes/vote-list/vote-summary?committeecode=30&rollcallid=1492&sessYr=2025&sessInd=0"
+
+[roll_calls.votes]
+banta = "Ayes"
+borowski = "Ayes"
+cooper = "Ayes"
+donahue = "Ayes"
+fink = "Ayes"
+fleming = "Ayes"
+freeman = "Ayes"
+haddock = "Ayes"
+hanbidge = "Ayes"
+jones_tom = "Ayes"
+kazeem = "Ayes"
+kozak = "Ayes"
+kuzma = "Ayes"
+madsen = "Ayes"
+miller_brett = "Ayes"
+munroe = "Ayes"
+probst = "Ayes"
+prokopiak = "Ayes"
+reichard = "Ayes"
+ryncavage = "Ayes"
+salisbury = "Ayes"
+sappey = "Ayes"
+smith_wade_el = "Ayes"
+watro = "Ayes"
+weaknecht = "Ayes"
+wentling = "Ayes"
+
+[[roll_calls]]
+chamber = "house"
+committee_code = 42
+date = "2025-09-29"
+kind = "committee"
+motion = "' Re-refer Bill To Another Committee (passed)"
+rc_number = 1135
+tally = "26-0"
+url = "https://www.palegis.us/house/committees/roll-call-votes/vote-list/vote-summary?committeecode=42&rollcallid=1135&sessYr=2025&sessInd=0"
+
+[roll_calls.votes]
+banta = "Ayes"
+bashline = "Ayes"
+borowski = "Ayes"
+brown_amen = "Ayes"
+cooper = "Ayes"
+dougherty = "Ayes"
+gillen = "Ayes"
+guenst = "Ayes"
+haddock = "Ayes"
+hamm = "Ayes"
+inglis = "Ayes"
+kerwin = "Ayes"
+krupa = "Ayes"
+major = "Ayes"
+munroe = "Ayes"
+o_mara = "Ayes"
+pielli = "Ayes"
+rigby = "Ayes"
+sappey = "Ayes"
+scott = "Ayes"
+solomon = "Ayes"
+stender = "Ayes"
+takac = "Ayes"
+watro = "Ayes"
+webster = "Ayes"
+williams_craig = "Ayes"
+
 [[sponsors]]
 member_id = "miller_brett"
 palegis_name = "B. MILLER"

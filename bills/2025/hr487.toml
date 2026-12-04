@@ -42,6 +42,44 @@ pdf_url = "https://www.palegis.us/legislation/bills/text/PDF/2025/0/HR0487/PN324
 pn = "3243"
 seq = 1
 
+[[roll_calls]]
+chamber = "house"
+committee_code = 71
+date = "2026-06-09"
+kind = "committee"
+motion = "Report Bill As Committed (passed)"
+rc_number = 2324
+tally = "14-12"
+url = "https://www.palegis.us/house/committees/roll-call-votes/vote-list/vote-summary?committeecode=71&rollcallid=2324&sessYr=2025&sessInd=0"
+
+[roll_calls.votes]
+barton = "Nays"
+bernstine = "Nays"
+borowicz = "Nays"
+borowski = "Ayes"
+carroll = "Ayes"
+cepeda_freytiz = "Ayes"
+davidson = "Ayes"
+delloso = "Ayes"
+donahue = "Ayes"
+dougherty = "Ayes"
+fink = "Nays"
+fleming = "Ayes"
+goughnour = "Ayes"
+jones_mike = "Nays"
+kutz = "Nays"
+madsen = "Ayes"
+major = "Nays"
+olsommer = "Nays"
+probst = "Ayes"
+rasel = "Nays"
+rusnock = "Ayes"
+salisbury = "Ayes"
+scheuren = "Nays"
+staats = "Nays"
+tiburcio = "Ayes"
+wallen = "Nays"
+
 [[sponsors]]
 member_id = "cepeda_freytiz"
 palegis_name = "CEPEDA-FREYTIZ"

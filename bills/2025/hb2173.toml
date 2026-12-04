@@ -68,6 +68,44 @@ pdf_url = "https://www.palegis.us/legislation/bills/text/PDF/2025/0/HB2173/PN294
 pn = "2947"
 seq = 1
 
+[[roll_calls]]
+chamber = "house"
+committee_code = 34
+date = "2026-06-03"
+kind = "committee"
+motion = "Report Bill As Committed (passed)"
+rc_number = 2253
+tally = "26-0"
+url = "https://www.palegis.us/house/committees/roll-call-votes/vote-list/vote-summary?committeecode=34&rollcallid=2253&sessYr=2025&sessInd=0"
+
+[roll_calls.votes]
+armanini = "Ayes"
+burns = "Ayes"
+davidson = "Ayes"
+emrick = "Ayes"
+gallagher = "Ayes"
+gaydos = "Ayes"
+guenst = "Ayes"
+guzman = "Ayes"
+kenyatta = "Ayes"
+kosierowski = "Ayes"
+kuzma = "Ayes"
+major = "Ayes"
+mako = "Ayes"
+malagari = "Ayes"
+marcell = "Ayes"
+mehaffie = "Ayes"
+mentzer = "Ayes"
+merski = "Ayes"
+mullins = "Ayes"
+munroe = "Ayes"
+rivera = "Ayes"
+scheuren = "Ayes"
+smith_wade_el = "Ayes"
+tomlinson = "Ayes"
+venkat = "Ayes"
+watro = "Ayes"
+
 [[sponsors]]
 member_id = "mullins"
 palegis_name = "MULLINS"

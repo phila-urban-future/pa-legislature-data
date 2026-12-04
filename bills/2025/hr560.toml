@@ -42,6 +42,44 @@ pdf_url = "https://www.palegis.us/legislation/bills/text/PDF/2025/0/HR0560/PN357
 pn = "3571"
 seq = 1
 
+[[roll_calls]]
+chamber = "house"
+committee_code = 68
+date = "2026-06-23"
+kind = "committee"
+motion = "Report Bill As Committed (passed)"
+rc_number = 2553
+tally = "26-0"
+url = "https://www.palegis.us/house/committees/roll-call-votes/vote-list/vote-summary?committeecode=68&rollcallid=2553&sessYr=2025&sessInd=0"
+
+[roll_calls.votes]
+carroll = "Ayes"
+ciresi = "Ayes"
+curry = "Ayes"
+d_orsie = "Ayes"
+davidson = "Ayes"
+day = "Ayes"
+dougherty = "Ayes"
+gaydos = "Ayes"
+inglis = "Ayes"
+irvin = "Ayes"
+leadbeter = "Ayes"
+mazzocco = "Ayes"
+nelson_eric = "Ayes"
+nelson_napoleon = "Ayes"
+ortitay = "Ayes"
+powell = "Ayes"
+prokopiak = "Ayes"
+reichard = "Ayes"
+rigby = "Ayes"
+rivera = "Ayes"
+rusnock = "Ayes"
+stehr = "Ayes"
+takac = "Ayes"
+verobish = "Ayes"
+wallen = "Ayes"
+waxman = "Ayes"
+
 [[sponsors]]
 member_id = "pickett"
 palegis_name = "PICKETT"

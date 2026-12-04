@@ -58,6 +58,32 @@ pdf_url = "https://www.palegis.us/legislation/bills/text/PDF/2025/0/SB0666/PN069
 pn = "0690"
 seq = 1
 
+[[roll_calls]]
+chamber = "senate"
+committee_code = 31
+date = "2025-05-07"
+kind = "committee"
+motion = "Reported as Committed"
+rc_number = 153
+tally = "9-5"
+url = "https://www.palegis.us/senate/committees/roll-call-votes/vote-list/vote-summary?committeecode=31&rollcallid=153&sessYr=2025&sessInd=0"
+
+[roll_calls.votes]
+bartolotta = "Ayes"
+brown_rosemary = "Ayes"
+coleman = "Ayes"
+farry = "Ayes"
+fontana = "Nays"
+gebhard = "Ayes"
+kim = "Nays"
+miller_nick = "Nays"
+muth = "Nays"
+robinson = "Ayes"
+stefano = "Ayes"
+ward_kim = "Ayes"
+williams_anthony = "Nays"
+yaw = "Ayes"
+
 [[sponsors]]
 member_id = "laughlin"
 palegis_name = "LAUGHLIN"

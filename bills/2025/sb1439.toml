@@ -80,6 +80,92 @@ pdf_url = "https://www.palegis.us/legislation/bills/text/PDF/2025/0/SB1439/PN190
 pn = "1907"
 seq = 2
 
+[[roll_calls]]
+chamber = "senate"
+committee_code = 3
+date = "2026-10-19"
+kind = "committee"
+motion = "Re-Reported as Committed"
+rc_number = 1129
+tally = "22-0"
+url = "https://www.palegis.us/senate/committees/roll-call-votes/vote-list/vote-summary?committeecode=3&rollcallid=1129&sessYr=2025&sessInd=0"
+
+[roll_calls.votes]
+brown_rosemary = "Ayes"
+cappelletti = "Ayes"
+coleman = "Ayes"
+costa = "Ayes"
+culver = "Ayes"
+dush = "Ayes"
+haywood = "Ayes"
+hughes = "Ayes"
+kearney = "Ayes"
+kim = "Ayes"
+langerholc = "Ayes"
+laughlin = "Ayes"
+martin = "Ayes"
+pennycuick = "Ayes"
+phillips_hill = "Ayes"
+picozzi = "Ayes"
+pittman = "Ayes"
+robinson = "Ayes"
+schwank = "Ayes"
+street = "Ayes"
+vogel = "Ayes"
+ward_kim = "Ayes"
+
+[[roll_calls]]
+chamber = "senate"
+committee_code = 37
+date = "2026-10-06"
+kind = "committee"
+motion = "Adopt Amendment"
+rc_number = 1083
+tally = "14-0"
+url = "https://www.palegis.us/senate/committees/roll-call-votes/vote-list/vote-summary?committeecode=37&rollcallid=1083&sessYr=2025&sessInd=0"
+
+[roll_calls.votes]
+baker = "Ayes"
+boscola = "Ayes"
+flynn = "Ayes"
+gebhard = "Ayes"
+kim = "Ayes"
+martin = "Ayes"
+phillips_hill = "Ayes"
+robinson = "Ayes"
+rothman = "Ayes"
+street = "Ayes"
+vogel = "Ayes"
+ward_kim = "Ayes"
+williams_anthony = "Ayes"
+yaw = "Ayes"
+
+[[roll_calls]]
+chamber = "senate"
+committee_code = 37
+date = "2026-10-06"
+kind = "committee"
+motion = "Reported as Amended"
+rc_number = 1084
+tally = "14-0"
+url = "https://www.palegis.us/senate/committees/roll-call-votes/vote-list/vote-summary?committeecode=37&rollcallid=1084&sessYr=2025&sessInd=0"
+
+[roll_calls.votes]
+baker = "Ayes"
+boscola = "Ayes"
+flynn = "Ayes"
+gebhard = "Ayes"
+kim = "Ayes"
+martin = "Ayes"
+phillips_hill = "Ayes"
+robinson = "Ayes"
+rothman = "Ayes"
+street = "Ayes"
+vogel = "Ayes"
+ward_kim = "Ayes"
+williams_anthony = "Ayes"
+yaw = "Ayes"
+
 [[sponsors]]
 member_id = "pennycuick"
 palegis_name = "PENNYCUICK"

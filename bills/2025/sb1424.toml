@@ -68,6 +68,65 @@ pdf_url = "https://www.palegis.us/legislation/bills/text/PDF/2025/0/SB1424/PN189
 pn = "1899"
 seq = 1
 
+[[roll_calls]]
+chamber = "senate"
+committee_code = 3
+date = "2026-10-19"
+kind = "committee"
+motion = "Re-Reported as Committed"
+rc_number = 1128
+tally = "22-0"
+url = "https://www.palegis.us/senate/committees/roll-call-votes/vote-list/vote-summary?committeecode=3&rollcallid=1128&sessYr=2025&sessInd=0"
+
+[roll_calls.votes]
+brown_rosemary = "Ayes"
+cappelletti = "Ayes"
+coleman = "Ayes"
+costa = "Ayes"
+culver = "Ayes"
+dush = "Ayes"
+haywood = "Ayes"
+hughes = "Ayes"
+kearney = "Ayes"
+kim = "Ayes"
+langerholc = "Ayes"
+laughlin = "Ayes"
+martin = "Ayes"
+pennycuick = "Ayes"
+phillips_hill = "Ayes"
+picozzi = "Ayes"
+pittman = "Ayes"
+robinson = "Ayes"
+schwank = "Ayes"
+street = "Ayes"
+vogel = "Ayes"
+ward_kim = "Ayes"
+
+[[roll_calls]]
+chamber = "senate"
+committee_code = 33
+date = "2026-10-06"
+kind = "committee"
+motion = "Reported as Committed"
+rc_number = 1066
+tally = "13-0"
+url = "https://www.palegis.us/senate/committees/roll-call-votes/vote-list/vote-summary?committeecode=33&rollcallid=1066&sessYr=2025&sessInd=0"
+
+[roll_calls.votes]
+brooks = "Ayes"
+cappelletti = "Ayes"
+collett = "Ayes"
+culver = "Ayes"
+farry = "Ayes"
+haywood = "Ayes"
+hutchinson = "Ayes"
+laughlin = "Ayes"
+schwank = "Ayes"
+stefano = "Ayes"
+street = "Ayes"
+ward_judy = "Ayes"
+ward_kim = "Ayes"
+
 [[sponsors]]
 member_id = "cappelletti"
 palegis_name = "CAPPELLETTI"

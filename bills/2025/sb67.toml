@@ -71,6 +71,75 @@ pdf_url = "https://www.palegis.us/legislation/bills/text/PDF/2025/0/SB0067/PN031
 pn = "0312"
 seq = 2
 
+[[roll_calls]]
+chamber = "senate"
+committee_code = 11
+date = "2025-06-24"
+kind = "committee"
+motion = "Adopt Amendment"
+rc_number = 319
+tally = "7-4"
+url = "https://www.palegis.us/senate/committees/roll-call-votes/vote-list/vote-summary?committeecode=11&rollcallid=319&sessYr=2025&sessInd=0"
+
+[roll_calls.votes]
+boscola = "Nays"
+coleman = "Ayes"
+dush = "Nays"
+hutchinson = "Ayes"
+laughlin = "Ayes"
+malone = "Ayes"
+picozzi = "Ayes"
+rothman = "Ayes"
+schwank = "Nays"
+ward_kim = "Ayes"
+williams_lindsey = "Nays"
+
+[[roll_calls]]
+chamber = "senate"
+committee_code = 11
+date = "2025-06-24"
+kind = "committee"
+motion = "Amendment Defeated"
+rc_number = 320
+tally = "5-6"
+url = "https://www.palegis.us/senate/committees/roll-call-votes/vote-list/vote-summary?committeecode=11&rollcallid=320&sessYr=2025&sessInd=0"
+
+[roll_calls.votes]
+boscola = "Ayes"
+coleman = "Nays"
+dush = "Ayes"
+hutchinson = "Nays"
+laughlin = "Nays"
+malone = "Ayes"
+picozzi = "Nays"
+rothman = "Nays"
+schwank = "Ayes"
+ward_kim = "Nays"
+williams_lindsey = "Ayes"
+
+[[roll_calls]]
+chamber = "senate"
+committee_code = 11
+date = "2025-06-24"
+kind = "committee"
+motion = "Reported as Amended"
+rc_number = 321
+tally = "6-5"
+url = "https://www.palegis.us/senate/committees/roll-call-votes/vote-list/vote-summary?committeecode=11&rollcallid=321&sessYr=2025&sessInd=0"
+
+[roll_calls.votes]
+boscola = "Nays"
+coleman = "Ayes"
+dush = "Nays"
+hutchinson = "Nays"
+laughlin = "Ayes"
+malone = "Ayes"
+picozzi = "Ayes"
+rothman = "Ayes"
+schwank = "Nays"
+ward_kim = "Ayes"
+williams_lindsey = "Nays"
+
 [[sponsors]]
 member_id = "laughlin"
 palegis_name = "LAUGHLIN"

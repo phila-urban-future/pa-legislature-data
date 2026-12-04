@@ -50,6 +50,44 @@ pdf_url = "https://www.palegis.us/legislation/bills/text/PDF/2025/0/HB2147/PN277
 pn = "2773"
 seq = 1
 
+[[roll_calls]]
+chamber = "house"
+committee_code = 28
+date = "2026-03-09"
+kind = "committee"
+motion = "Report Bill As Committed (passed)"
+rc_number = 1734
+tally = "26-0"
+url = "https://www.palegis.us/house/committees/roll-call-votes/vote-list/vote-summary?committeecode=28&rollcallid=1734&sessYr=2025&sessInd=0"
+
+[roll_calls.votes]
+armanini = "Ayes"
+benham = "Ayes"
+brown_amen = "Ayes"
+deasy = "Ayes"
+fee = "Ayes"
+fritz = "Ayes"
+gaydos = "Ayes"
+giral = "Ayes"
+goughnour = "Ayes"
+guzman = "Ayes"
+isaacson = "Ayes"
+kenyatta = "Ayes"
+leadbeter = "Ayes"
+major = "Ayes"
+malagari = "Ayes"
+mcandrew = "Ayes"
+mehaffie = "Ayes"
+mihalek = "Ayes"
+mustello = "Ayes"
+otten = "Ayes"
+powell = "Ayes"
+rigby = "Ayes"
+salisbury = "Ayes"
+shusterman = "Ayes"
+smith = "Ayes"
+stehr = "Ayes"
+
 [[sponsors]]
 member_id = "hohenstein"
 palegis_name = "HOHENSTEIN"

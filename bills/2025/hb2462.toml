@@ -68,6 +68,44 @@ pdf_url = "https://www.palegis.us/legislation/bills/text/PDF/2025/0/HB2462/PN329
 pn = "3297"
 seq = 1
 
+[[roll_calls]]
+chamber = "house"
+committee_code = 60
+date = "2026-06-08"
+kind = "committee"
+motion = "Report Bill As Committed (passed)"
+rc_number = 2289
+tally = "15-11"
+url = "https://www.palegis.us/house/committees/roll-call-votes/vote-list/vote-summary?committeecode=60&rollcallid=2289&sessYr=2025&sessInd=0"
+
+[roll_calls.votes]
+abney = "Ayes"
+bonner = "Ayes"
+borowicz = "Nays"
+briggs = "Ayes"
+carroll = "Ayes"
+donahue = "Ayes"
+hamm = "Nays"
+hanbidge = "Ayes"
+hohenstein = "Ayes"
+howard = "Ayes"
+kail = "Nays"
+kauffman = "Nays"
+kenyatta = "Ayes"
+kerwin = "Nays"
+kinkead = "Ayes"
+klunk = "Nays"
+krupa = "Nays"
+kuzma = "Nays"
+leadbeter = "Nays"
+mayes = "Ayes"
+pielli = "Ayes"
+pugh = "Nays"
+rabb = "Ayes"
+rigby = "Nays"
+sanchez = "Ayes"
+shusterman = "Ayes"
+
 [[sponsors]]
 member_id = "brennan"
 palegis_name = "BRENNAN"

@@ -59,6 +59,32 @@ pdf_url = "https://www.palegis.us/legislation/bills/text/PDF/2025/0/SB0875/PN097
 pn = "0976"
 seq = 1
 
+[[roll_calls]]
+chamber = "senate"
+committee_code = 39
+date = "2025-06-26"
+kind = "committee"
+motion = "Reported as Committed"
+rc_number = 384
+tally = "10-4"
+url = "https://www.palegis.us/senate/committees/roll-call-votes/vote-list/vote-summary?committeecode=39&rollcallid=384&sessYr=2025&sessInd=0"
+
+[roll_calls.votes]
+baker = "Ayes"
+bartolotta = "Ayes"
+brown_rosemary = "Ayes"
+cappelletti = "Nays"
+collett = "Nays"
+dush = "Ayes"
+haywood = "Nays"
+langerholc = "Ayes"
+mastriano = "Ayes"
+pennycuick = "Ayes"
+santarsiero = "Ayes"
+saval = "Nays"
+ward_kim = "Ayes"
+yaw = "Ayes"
+
 [[sponsors]]
 member_id = "langerholc"
 palegis_name = "LANGERHOLC"

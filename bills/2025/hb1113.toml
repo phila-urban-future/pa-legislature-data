@@ -66,6 +66,44 @@ pdf_url = "https://www.palegis.us/legislation/bills/text/PDF/2025/0/HB1113/PN123
 pn = "1235"
 seq = 1
 
+[[roll_calls]]
+chamber = "house"
+committee_code = 36
+date = "2025-10-28"
+kind = "committee"
+motion = "Report Bill As Committed (passed)"
+rc_number = 1338
+tally = "14-12"
+url = "https://www.palegis.us/house/committees/roll-call-votes/vote-list/vote-summary?committeecode=36&rollcallid=1338&sessYr=2025&sessInd=0"
+
+[roll_calls.votes]
+banta = "Nays"
+barger = "Nays"
+bonner = "Nays"
+boyd = "Ayes"
+brennan = "Ayes"
+brown_marla = "Nays"
+davidson = "Ayes"
+diamond = "Nays"
+fink = "Nays"
+green = "Ayes"
+guenst = "Ayes"
+hill_evans = "Ayes"
+howard = "Ayes"
+inglis = "Ayes"
+kenyatta = "Ayes"
+kozak = "Nays"
+probst = "Ayes"
+roae = "Nays"
+sanchez = "Ayes"
+scialabba = "Nays"
+shaffer = "Nays"
+shusterman = "Ayes"
+walsh = "Nays"
+waxman = "Ayes"
+weaknecht = "Nays"
+webster = "Ayes"
+
 [[sponsors]]
 member_id = "smith_wade_el"
 palegis_name = "SMITH-WADE-EL"

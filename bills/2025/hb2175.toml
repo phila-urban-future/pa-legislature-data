@@ -43,6 +43,44 @@ pdf_url = "https://www.palegis.us/legislation/bills/text/PDF/2025/0/HB2175/PN283
 pn = "2831"
 seq = 1
 
+[[roll_calls]]
+chamber = "house"
+committee_code = 6
+date = "2026-03-04"
+kind = "committee"
+motion = "Re-refer Bill To Another Committee (passed)"
+rc_number = 1732
+tally = "25-0"
+url = "https://www.palegis.us/house/committees/roll-call-votes/vote-list/vote-summary?committeecode=6&rollcallid=1732&sessYr=2025&sessInd=0"
+
+[roll_calls.votes]
+barger = "Ayes"
+bellmon = "Ayes"
+brown_amen = "Ayes"
+brown_marla = "Ayes"
+carroll = "Ayes"
+cepeda_freytiz = "Ayes"
+cephas = "Ayes"
+conklin = "Ayes"
+d_orsie = "Ayes"
+gaydos = "Ayes"
+gleim = "Not voting"
+harris_keith = "Ayes"
+kenyatta = "Ayes"
+labs = "Ayes"
+lawrence = "Ayes"
+marcell = "Ayes"
+munroe = "Ayes"
+nelson_napoleon = "Ayes"
+olsommer = "Ayes"
+parker = "Ayes"
+pielli = "Ayes"
+rabb = "Ayes"
+sanchez = "Ayes"
+scheuren = "Ayes"
+shaffer = "Ayes"
+twardzik = "Ayes"
+
 [[sponsors]]
 member_id = "shusterman"
 palegis_name = "SHUSTERMAN"

@@ -68,6 +68,44 @@ pdf_url = "https://www.palegis.us/legislation/bills/text/PDF/2025/0/HB1606/PN191
 pn = "1916"
 seq = 1
 
+[[roll_calls]]
+chamber = "house"
+committee_code = 32
+date = "2025-06-23"
+kind = "committee"
+motion = "Report Bill As Committed (passed)"
+rc_number = 820
+tally = "26-0"
+url = "https://www.palegis.us/house/committees/roll-call-votes/vote-list/vote-summary?committeecode=32&rollcallid=820&sessYr=2025&sessInd=0"
+
+[roll_calls.votes]
+benham = "Ayes"
+borowski = "Ayes"
+brown_marla = "Ayes"
+carroll = "Ayes"
+cerrato = "Ayes"
+gleim = "Ayes"
+goughnour = "Ayes"
+harris_keith = "Ayes"
+jones_mike = "Ayes"
+khan = "Ayes"
+kosierowski = "Ayes"
+kozak = "Ayes"
+labs = "Ayes"
+madden = "Ayes"
+marcell = "Ayes"
+mentzer = "Ayes"
+nelson_eric = "Ayes"
+parker = "Ayes"
+powell = "Ayes"
+prokopiak = "Ayes"
+pugh = "Ayes"
+rasel = "Ayes"
+rivera = "Ayes"
+schlegel = "Ayes"
+smith_wade_el = "Ayes"
+stehr = "Ayes"
+
 [[sponsors]]
 member_id = "sanchez"
 palegis_name = "SANCHEZ"

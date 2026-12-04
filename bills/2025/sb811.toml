@@ -71,6 +71,52 @@ pdf_url = "https://www.palegis.us/legislation/bills/text/PDF/2025/0/SB0811/PN090
 pn = "0901"
 seq = 2
 
+[[roll_calls]]
+chamber = "senate"
+committee_code = 72
+date = "2025-06-10"
+kind = "committee"
+motion = "Reported as Amended"
+rc_number = 235
+tally = "11-0"
+url = "https://www.palegis.us/senate/committees/roll-call-votes/vote-list/vote-summary?committeecode=72&rollcallid=235&sessYr=2025&sessInd=0"
+
+[roll_calls.votes]
+argall = "Ayes"
+brooks = "Ayes"
+collett = "Ayes"
+farry = "Ayes"
+gebhard = "Ayes"
+haywood = "Ayes"
+kearney = "Ayes"
+robinson = "Ayes"
+santarsiero = "Ayes"
+ward_judy = "Ayes"
+ward_kim = "Ayes"
+
+[[roll_calls]]
+chamber = "senate"
+committee_code = 72
+date = "2025-06-10"
+kind = "committee"
+motion = "Adopt Amendment"
+rc_number = 236
+tally = "11-0"
+url = "https://www.palegis.us/senate/committees/roll-call-votes/vote-list/vote-summary?committeecode=72&rollcallid=236&sessYr=2025&sessInd=0"
+
+[roll_calls.votes]
+argall = "Ayes"
+brooks = "Ayes"
+collett = "Ayes"
+farry = "Ayes"
+gebhard = "Ayes"
+haywood = "Ayes"
+kearney = "Ayes"
+robinson = "Ayes"
+santarsiero = "Ayes"
+ward_judy = "Ayes"
+ward_kim = "Ayes"
+
 [[sponsors]]
 member_id = "farry"
 palegis_name = "FARRY"

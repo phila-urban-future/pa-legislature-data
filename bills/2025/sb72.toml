@@ -50,6 +50,29 @@ pdf_url = "https://www.palegis.us/legislation/bills/text/PDF/2025/0/SB0072/PN081
 pn = "0818"
 seq = 1
 
+[[roll_calls]]
+chamber = "senate"
+committee_code = 13
+date = "2025-06-09"
+kind = "committee"
+motion = "Reported as Committed"
+rc_number = 226
+tally = "11-0"
+url = "https://www.palegis.us/senate/committees/roll-call-votes/vote-list/vote-summary?committeecode=13&rollcallid=226&sessYr=2025&sessInd=0"
+
+[roll_calls.votes]
+baker = "Ayes"
+bartolotta = "Ayes"
+brown_rosemary = "Ayes"
+flynn = "Ayes"
+kane = "Ayes"
+laughlin = "Ayes"
+picozzi = "Ayes"
+pisciottano = "Ayes"
+robinson = "Ayes"
+tartaglione = "Ayes"
+ward_kim = "Ayes"
+
 [[sponsors]]
 member_id = "kane"
 palegis_name = "KANE"

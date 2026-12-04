@@ -62,6 +62,52 @@ pdf_url = "https://www.palegis.us/legislation/bills/text/PDF/2025/0/SB0812/PN085
 pn = "0858"
 seq = 2
 
+[[roll_calls]]
+chamber = "senate"
+committee_code = 41
+date = "2025-06-03"
+kind = "committee"
+motion = "Adopt Amendment"
+rc_number = 210
+tally = "11-0"
+url = "https://www.palegis.us/senate/committees/roll-call-votes/vote-list/vote-summary?committeecode=41&rollcallid=210&sessYr=2025&sessInd=0"
+
+[roll_calls.votes]
+argall = "Ayes"
+dush = "Ayes"
+mastriano = "Ayes"
+muth = "Ayes"
+phillips_hill = "Ayes"
+santarsiero = "Ayes"
+saval = "Ayes"
+stefano = "Ayes"
+ward_judy = "Ayes"
+ward_kim = "Ayes"
+williams_anthony = "Ayes"
+
+[[roll_calls]]
+chamber = "senate"
+committee_code = 41
+date = "2025-06-03"
+kind = "committee"
+motion = "Reported as Amended"
+rc_number = 211
+tally = "11-0"
+url = "https://www.palegis.us/senate/committees/roll-call-votes/vote-list/vote-summary?committeecode=41&rollcallid=211&sessYr=2025&sessInd=0"
+
+[roll_calls.votes]
+argall = "Ayes"
+dush = "Ayes"
+mastriano = "Ayes"
+muth = "Ayes"
+phillips_hill = "Ayes"
+santarsiero = "Ayes"
+saval = "Ayes"
+stefano = "Ayes"
+ward_judy = "Ayes"
+ward_kim = "Ayes"
+williams_anthony = "Ayes"
+
 [[sponsors]]
 member_id = "santarsiero"
 palegis_name = "SANTARSIERO"

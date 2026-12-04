@@ -42,6 +42,44 @@ pdf_url = "https://www.palegis.us/legislation/bills/text/PDF/2025/0/HR0079/PN068
 pn = "0681"
 seq = 1
 
+[[roll_calls]]
+chamber = "house"
+committee_code = 6
+date = "2025-03-18"
+kind = "committee"
+motion = "Report Bill As Committed (passed)"
+rc_number = 156
+tally = "26-0"
+url = "https://www.palegis.us/house/committees/roll-call-votes/vote-list/vote-summary?committeecode=6&rollcallid=156&sessYr=2025&sessInd=0"
+
+[roll_calls.votes]
+barger = "Ayes"
+bellmon = "Ayes"
+brown_amen = "Ayes"
+brown_marla = "Ayes"
+carroll = "Ayes"
+cepeda_freytiz = "Ayes"
+cephas = "Ayes"
+conklin = "Ayes"
+d_orsie = "Ayes"
+gaydos = "Ayes"
+gleim = "Ayes"
+harris_keith = "Ayes"
+kenyatta = "Ayes"
+labs = "Ayes"
+lawrence = "Ayes"
+marcell = "Ayes"
+munroe = "Ayes"
+nelson_napoleon = "Ayes"
+olsommer = "Ayes"
+parker = "Ayes"
+pielli = "Ayes"
+rabb = "Ayes"
+sanchez = "Ayes"
+scheuren = "Ayes"
+shaffer = "Ayes"
+twardzik = "Ayes"
+
 [[sponsors]]
 member_id = "mako"
 palegis_name = "MAKO"

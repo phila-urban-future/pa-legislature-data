@@ -78,6 +78,52 @@ pdf_url = "https://www.palegis.us/legislation/bills/text/PDF/2025/0/SB0406/PN036
 pn = "0361"
 seq = 2
 
+[[roll_calls]]
+chamber = "senate"
+committee_code = 13
+date = "2026-06-10"
+kind = "committee"
+motion = "Adopt Amendment"
+rc_number = 884
+tally = "11-0"
+url = "https://www.palegis.us/senate/committees/roll-call-votes/vote-list/vote-summary?committeecode=13&rollcallid=884&sessYr=2025&sessInd=0"
+
+[roll_calls.votes]
+baker = "Ayes"
+bartolotta = "Ayes"
+brown_rosemary = "Ayes"
+flynn = "Ayes"
+kane = "Ayes"
+laughlin = "Ayes"
+picozzi = "Ayes"
+pisciottano = "Ayes"
+robinson = "Ayes"
+tartaglione = "Ayes"
+ward_kim = "Ayes"
+
+[[roll_calls]]
+chamber = "senate"
+committee_code = 13
+date = "2026-06-10"
+kind = "committee"
+motion = "Reported as Amended"
+rc_number = 885
+tally = "10-1"
+url = "https://www.palegis.us/senate/committees/roll-call-votes/vote-list/vote-summary?committeecode=13&rollcallid=885&sessYr=2025&sessInd=0"
+
+[roll_calls.votes]
+baker = "Ayes"
+bartolotta = "Ayes"
+brown_rosemary = "Ayes"
+flynn = "Ayes"
+kane = "Ayes"
+laughlin = "Nays"
+picozzi = "Ayes"
+pisciottano = "Ayes"
+robinson = "Ayes"
+tartaglione = "Ayes"
+ward_kim = "Ayes"
+
 [[sponsors]]
 member_id = "tartaglione"
 palegis_name = "TARTAGLIONE"

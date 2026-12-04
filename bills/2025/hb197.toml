@@ -80,6 +80,82 @@ pdf_url = "https://www.palegis.us/legislation/bills/text/PDF/2025/0/HB0197/PN014
 pn = "0144"
 seq = 2
 
+[[roll_calls]]
+chamber = "house"
+committee_code = 68
+date = "2025-06-03"
+kind = "committee"
+motion = "Adopt Amendment (passed)"
+rc_number = 609
+tally = "26-0"
+url = "https://www.palegis.us/house/committees/roll-call-votes/vote-list/vote-summary?committeecode=68&rollcallid=609&sessYr=2025&sessInd=0"
+
+[roll_calls.votes]
+carroll = "Ayes"
+ciresi = "Ayes"
+curry = "Ayes"
+d_orsie = "Ayes"
+davidson = "Ayes"
+day = "Ayes"
+dougherty = "Ayes"
+ecker = "Ayes"
+gaydos = "Ayes"
+inglis = "Ayes"
+irvin = "Ayes"
+leadbeter = "Ayes"
+nelson_eric = "Ayes"
+nelson_napoleon = "Ayes"
+ortitay = "Ayes"
+powell = "Ayes"
+prokopiak = "Ayes"
+reichard = "Ayes"
+rigby = "Ayes"
+rivera = "Ayes"
+rusnock = "Ayes"
+scialabba = "Ayes"
+siegel = "Ayes"
+stehr = "Ayes"
+takac = "Ayes"
+waxman = "Ayes"
+
+[[roll_calls]]
+chamber = "house"
+committee_code = 68
+date = "2025-06-03"
+kind = "committee"
+motion = "Report Bill As Amended (passed)"
+rc_number = 610
+tally = "26-0"
+url = "https://www.palegis.us/house/committees/roll-call-votes/vote-list/vote-summary?committeecode=68&rollcallid=610&sessYr=2025&sessInd=0"
+
+[roll_calls.votes]
+carroll = "Ayes"
+ciresi = "Ayes"
+curry = "Ayes"
+d_orsie = "Ayes"
+davidson = "Ayes"
+day = "Ayes"
+dougherty = "Ayes"
+ecker = "Ayes"
+gaydos = "Ayes"
+inglis = "Ayes"
+irvin = "Ayes"
+leadbeter = "Ayes"
+nelson_eric = "Ayes"
+nelson_napoleon = "Ayes"
+ortitay = "Ayes"
+powell = "Ayes"
+prokopiak = "Ayes"
+reichard = "Ayes"
+rigby = "Ayes"
+rivera = "Ayes"
+rusnock = "Ayes"
+scialabba = "Ayes"
+siegel = "Ayes"
+stehr = "Ayes"
+takac = "Ayes"
+waxman = "Ayes"
+
 [[sponsors]]
 member_id = "ciresi"
 palegis_name = "CIRESI"

@@ -68,6 +68,44 @@ pdf_url = "https://www.palegis.us/legislation/bills/text/PDF/2025/0/HB1503/PN175
 pn = "1758"
 seq = 1
 
+[[roll_calls]]
+chamber = "house"
+committee_code = 16
+date = "2025-06-11"
+kind = "committee"
+motion = "Report Bill As Committed (passed)"
+rc_number = 724
+tally = "26-0"
+url = "https://www.palegis.us/house/committees/roll-call-votes/vote-list/vote-summary?committeecode=16&rollcallid=724&sessYr=2025&sessInd=0"
+
+[roll_calls.votes]
+abney = "Ayes"
+cepeda_freytiz = "Ayes"
+davanzo = "Ayes"
+fleming = "Ayes"
+fritz = "Ayes"
+gallagher = "Ayes"
+gaydos = "Ayes"
+goughnour = "Ayes"
+greiner = "Ayes"
+harris_keith = "Ayes"
+inglis = "Ayes"
+jones_mike = "Ayes"
+kephart = "Ayes"
+krajewski = "Ayes"
+kutz = "Ayes"
+mako = "Ayes"
+rabb = "Ayes"
+rossi = "Ayes"
+ryncavage = "Ayes"
+samuelson = "Ayes"
+scott = "Ayes"
+stambaugh = "Ayes"
+stender = "Ayes"
+venkat = "Ayes"
+waxman = "Ayes"
+webster = "Ayes"
+
 [[sponsors]]
 member_id = "prokopiak"
 palegis_name = "PROKOPIAK"

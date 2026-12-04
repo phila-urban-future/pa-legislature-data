@@ -54,6 +54,82 @@ pdf_url = "https://www.palegis.us/legislation/bills/text/PDF/2025/0/HR0278/PN206
 pn = "2064"
 seq = 2
 
+[[roll_calls]]
+chamber = "house"
+committee_code = 71
+date = "2025-10-06"
+kind = "committee"
+motion = "Adopt Amendment (passed)"
+rc_number = 1219
+tally = "14-12"
+url = "https://www.palegis.us/house/committees/roll-call-votes/vote-list/vote-summary?committeecode=71&rollcallid=1219&sessYr=2025&sessInd=0"
+
+[roll_calls.votes]
+barton = "Nays"
+bernstine = "Nays"
+borowicz = "Nays"
+borowski = "Ayes"
+carroll = "Ayes"
+cepeda_freytiz = "Ayes"
+davidson = "Ayes"
+delloso = "Ayes"
+donahue = "Ayes"
+dougherty = "Ayes"
+fink = "Nays"
+goughnour = "Ayes"
+jones_mike = "Nays"
+kutz = "Nays"
+madsen = "Ayes"
+major = "Nays"
+mentzer = "Nays"
+miller_dan = "Ayes"
+olsommer = "Nays"
+probst = "Ayes"
+rasel = "Nays"
+rivera = "Ayes"
+rusnock = "Ayes"
+salisbury = "Ayes"
+scheuren = "Nays"
+staats = "Nays"
+
+[[roll_calls]]
+chamber = "house"
+committee_code = 71
+date = "2025-10-06"
+kind = "committee"
+motion = "Report Bill As Amended (passed)"
+rc_number = 1220
+tally = "14-12"
+url = "https://www.palegis.us/house/committees/roll-call-votes/vote-list/vote-summary?committeecode=71&rollcallid=1220&sessYr=2025&sessInd=0"
+
+[roll_calls.votes]
+barton = "Nays"
+bernstine = "Nays"
+borowicz = "Nays"
+borowski = "Ayes"
+carroll = "Ayes"
+cepeda_freytiz = "Ayes"
+davidson = "Ayes"
+delloso = "Ayes"
+donahue = "Ayes"
+dougherty = "Ayes"
+fink = "Nays"
+goughnour = "Ayes"
+jones_mike = "Nays"
+kutz = "Nays"
+madsen = "Ayes"
+major = "Nays"
+mentzer = "Nays"
+miller_dan = "Ayes"
+olsommer = "Nays"
+probst = "Ayes"
+rasel = "Nays"
+rivera = "Ayes"
+rusnock = "Ayes"
+salisbury = "Ayes"
+scheuren = "Nays"
+staats = "Nays"
+
 [[sponsors]]
 member_id = "borowicz"
 palegis_name = "BOROWICZ"

@@ -50,6 +50,32 @@ pdf_url = "https://www.palegis.us/legislation/bills/text/PDF/2025/0/SB1324/PN167
 pn = "1679"
 seq = 1
 
+[[roll_calls]]
+chamber = "senate"
+committee_code = 7
+date = "2026-05-06"
+kind = "committee"
+motion = "Reported as Committed"
+rc_number = 770
+tally = "13-1"
+url = "https://www.palegis.us/senate/committees/roll-call-votes/vote-list/vote-summary?committeecode=7&rollcallid=770&sessYr=2025&sessInd=0"
+
+[roll_calls.votes]
+boscola = "Ayes"
+brooks = "Nays"
+brown_rosemary = "Ayes"
+culver = "Ayes"
+farry = "Ayes"
+flynn = "Ayes"
+gebhard = "Ayes"
+keefer = "Ayes"
+phillips_hill = "Ayes"
+pisciottano = "Ayes"
+santarsiero = "Ayes"
+stefano = "Ayes"
+tartaglione = "Ayes"
+ward_kim = "Ayes"
+
 [[sponsors]]
 member_id = "bartolotta"
 palegis_name = "BARTOLOTTA"

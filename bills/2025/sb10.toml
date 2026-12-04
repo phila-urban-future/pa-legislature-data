@@ -82,6 +82,29 @@ pdf_url = "https://www.palegis.us/legislation/bills/text/PDF/2025/0/SB0010/PN069
 pn = "0692"
 seq = 1
 
+[[roll_calls]]
+chamber = "senate"
+committee_code = 23
+date = "2025-05-06"
+kind = "committee"
+motion = "Reported as Committed"
+rc_number = 137
+tally = "8-3"
+url = "https://www.palegis.us/senate/committees/roll-call-votes/vote-list/vote-summary?committeecode=23&rollcallid=137&sessYr=2025&sessInd=0"
+
+[roll_calls.votes]
+argall = "Ayes"
+coleman = "Ayes"
+comitta = "Nays"
+culver = "Ayes"
+kearney = "Nays"
+keefer = "Ayes"
+mastriano = "Ayes"
+rothman = "Ayes"
+ward_kim = "Ayes"
+williams_anthony = "Ayes"
+williams_lindsey = "Nays"
+
 [[sponsors]]
 member_id = "ward_judy"
 palegis_name = "J. WARD"

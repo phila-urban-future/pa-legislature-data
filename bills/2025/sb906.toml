@@ -51,6 +51,29 @@ pdf_url = "https://www.palegis.us/legislation/bills/text/PDF/2025/0/SB0906/PN102
 pn = "1021"
 seq = 1
 
+[[roll_calls]]
+chamber = "senate"
+committee_code = 13
+date = "2026-06-10"
+kind = "committee"
+motion = "Reported as Committed"
+rc_number = 886
+tally = "9-2"
+url = "https://www.palegis.us/senate/committees/roll-call-votes/vote-list/vote-summary?committeecode=13&rollcallid=886&sessYr=2025&sessInd=0"
+
+[roll_calls.votes]
+baker = "Nays"
+bartolotta = "Ayes"
+brown_rosemary = "Ayes"
+flynn = "Ayes"
+kane = "Ayes"
+laughlin = "Ayes"
+picozzi = "Ayes"
+pisciottano = "Ayes"
+robinson = "Ayes"
+tartaglione = "Ayes"
+ward_kim = "Nays"
+
 [[sponsors]]
 member_id = "robinson"
 palegis_name = "ROBINSON"

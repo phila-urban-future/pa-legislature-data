@@ -51,6 +51,29 @@ pdf_url = "https://www.palegis.us/legislation/bills/text/PDF/2025/0/SB0100/PN077
 pn = "0776"
 seq = 1
 
+[[roll_calls]]
+chamber = "senate"
+committee_code = 25
+date = "2026-03-18"
+kind = "committee"
+motion = "Reported as Committed"
+rc_number = 681
+tally = "11-0"
+url = "https://www.palegis.us/senate/committees/roll-call-votes/vote-list/vote-summary?committeecode=25&rollcallid=681&sessYr=2025&sessInd=0"
+
+[roll_calls.votes]
+coleman = "Ayes"
+fontana = "Ayes"
+haywood = "Ayes"
+hutchinson = "Ayes"
+keefer = "Ayes"
+laughlin = "Ayes"
+muth = "Ayes"
+pennycuick = "Ayes"
+pisciottano = "Ayes"
+rothman = "Ayes"
+ward_kim = "Ayes"
+
 [[sponsors]]
 member_id = "brooks"
 palegis_name = "BROOKS"

@@ -76,6 +76,31 @@ pdf_url = "https://www.palegis.us/legislation/bills/text/PDF/2025/0/SB0270/PN022
 pn = "0224"
 seq = 1
 
+[[roll_calls]]
+chamber = "senate"
+committee_code = 33
+date = "2025-10-28"
+kind = "committee"
+motion = "Reported as Committed"
+rc_number = 535
+tally = "12-0"
+url = "https://www.palegis.us/senate/committees/roll-call-votes/vote-list/vote-summary?committeecode=33&rollcallid=535&sessYr=2025&sessInd=0"
+
+[roll_calls.votes]
+brooks = "Ayes"
+cappelletti = "Ayes"
+collett = "Ayes"
+culver = "Ayes"
+farry = "Ayes"
+haywood = "Ayes"
+hutchinson = "Ayes"
+laughlin = "Ayes"
+schwank = "Ayes"
+stefano = "Not voting"
+street = "Ayes"
+ward_judy = "Ayes"
+ward_kim = "Ayes"
+
 [[sponsors]]
 member_id = "cappelletti"
 palegis_name = "CAPPELLETTI"

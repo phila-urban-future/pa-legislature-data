@@ -59,6 +59,32 @@ pdf_url = "https://www.palegis.us/legislation/bills/text/PDF/2025/0/SB1096/PN131
 pn = "1317"
 seq = 1
 
+[[roll_calls]]
+chamber = "senate"
+committee_code = 19
+date = "2025-11-19"
+kind = "committee"
+motion = "Reported as Committed"
+rc_number = 582
+tally = "14-0"
+url = "https://www.palegis.us/senate/committees/roll-call-votes/vote-list/vote-summary?committeecode=19&rollcallid=582&sessYr=2025&sessInd=0"
+
+[roll_calls.votes]
+bartolotta = "Ayes"
+brown_rosemary = "Ayes"
+flynn = "Ayes"
+kearney = "Ayes"
+langerholc = "Ayes"
+miller_nick = "Ayes"
+robinson = "Ayes"
+rothman = "Ayes"
+saval = "Ayes"
+stefano = "Ayes"
+vogel = "Ayes"
+ward_judy = "Ayes"
+ward_kim = "Ayes"
+williams_lindsey = "Ayes"
+
 [[sponsors]]
 member_id = "ward_judy"
 palegis_name = "J. WARD"

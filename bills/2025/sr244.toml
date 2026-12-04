@@ -70,6 +70,52 @@ pdf_url = "https://www.palegis.us/legislation/bills/text/PDF/2025/0/SR0244/PN149
 pn = "1496"
 seq = 2
 
+[[roll_calls]]
+chamber = "senate"
+committee_code = 5
+date = "2026-05-06"
+kind = "committee"
+motion = "Adopt Amendment"
+rc_number = 755
+tally = "11-0"
+url = "https://www.palegis.us/senate/committees/roll-call-votes/vote-list/vote-summary?committeecode=5&rollcallid=755&sessYr=2025&sessInd=0"
+
+[roll_calls.votes]
+baker = "Ayes"
+boscola = "Ayes"
+farry = "Ayes"
+gebhard = "Ayes"
+kane = "Ayes"
+malone = "Ayes"
+miller_nick = "Ayes"
+pennycuick = "Ayes"
+phillips_hill = "Ayes"
+picozzi = "Ayes"
+ward_kim = "Ayes"
+
+[[roll_calls]]
+chamber = "senate"
+committee_code = 5
+date = "2026-05-06"
+kind = "committee"
+motion = "Reported as Amended"
+rc_number = 756
+tally = "11-0"
+url = "https://www.palegis.us/senate/committees/roll-call-votes/vote-list/vote-summary?committeecode=5&rollcallid=756&sessYr=2025&sessInd=0"
+
+[roll_calls.votes]
+baker = "Ayes"
+boscola = "Ayes"
+farry = "Ayes"
+gebhard = "Ayes"
+kane = "Ayes"
+malone = "Ayes"
+miller_nick = "Ayes"
+pennycuick = "Ayes"
+phillips_hill = "Ayes"
+picozzi = "Ayes"
+ward_kim = "Ayes"
+
 [[sponsors]]
 member_id = "pennycuick"
 palegis_name = "PENNYCUICK"

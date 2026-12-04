@@ -62,6 +62,82 @@ pdf_url = "https://www.palegis.us/legislation/bills/text/PDF/2025/0/HB2758/PN385
 pn = "3855"
 seq = 2
 
+[[roll_calls]]
+chamber = "house"
+committee_code = 60
+date = "2026-09-24"
+kind = "committee"
+motion = "Adopt Amendment (passed)"
+rc_number = 2768
+tally = "14-12"
+url = "https://www.palegis.us/house/committees/roll-call-votes/vote-list/vote-summary?committeecode=60&rollcallid=2768&sessYr=2025&sessInd=0"
+
+[roll_calls.votes]
+abney = "Ayes"
+bonner = "Nays"
+borowicz = "Nays"
+briggs = "Ayes"
+carroll = "Ayes"
+donahue = "Ayes"
+hamm = "Nays"
+hanbidge = "Ayes"
+hohenstein = "Ayes"
+howard = "Ayes"
+kauffman = "Nays"
+kenyatta = "Ayes"
+kerwin = "Nays"
+kinkead = "Ayes"
+klunk = "Nays"
+krupa = "Nays"
+kuzma = "Nays"
+leadbeter = "Nays"
+margetas = "Nays"
+mayes = "Ayes"
+pielli = "Ayes"
+pugh = "Nays"
+rabb = "Ayes"
+rigby = "Nays"
+sanchez = "Ayes"
+shusterman = "Ayes"
+
+[[roll_calls]]
+chamber = "house"
+committee_code = 60
+date = "2026-09-24"
+kind = "committee"
+motion = "Report Bill As Amended (passed)"
+rc_number = 2769
+tally = "14-12"
+url = "https://www.palegis.us/house/committees/roll-call-votes/vote-list/vote-summary?committeecode=60&rollcallid=2769&sessYr=2025&sessInd=0"
+
+[roll_calls.votes]
+abney = "Ayes"
+bonner = "Nays"
+borowicz = "Nays"
+briggs = "Ayes"
+carroll = "Ayes"
+donahue = "Ayes"
+hamm = "Nays"
+hanbidge = "Ayes"
+hohenstein = "Ayes"
+howard = "Ayes"
+kauffman = "Nays"
+kenyatta = "Ayes"
+kerwin = "Nays"
+kinkead = "Ayes"
+klunk = "Nays"
+krupa = "Nays"
+kuzma = "Nays"
+leadbeter = "Nays"
+margetas = "Nays"
+mayes = "Ayes"
+pielli = "Ayes"
+pugh = "Nays"
+rabb = "Ayes"
+rigby = "Nays"
+sanchez = "Ayes"
+shusterman = "Ayes"
+
 [[sponsors]]
 member_id = "kenyatta"
 palegis_name = "KENYATTA"

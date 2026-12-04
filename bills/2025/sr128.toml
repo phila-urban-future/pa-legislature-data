@@ -42,6 +42,32 @@ pdf_url = "https://www.palegis.us/legislation/bills/text/PDF/2025/0/SR0128/PN097
 pn = "0975"
 seq = 1
 
+[[roll_calls]]
+chamber = "senate"
+committee_code = 31
+date = "2025-11-19"
+kind = "committee"
+motion = "Reported as Committed"
+rc_number = 583
+tally = "13-0"
+url = "https://www.palegis.us/senate/committees/roll-call-votes/vote-list/vote-summary?committeecode=31&rollcallid=583&sessYr=2025&sessInd=0"
+
+[roll_calls.votes]
+bartolotta = "Ayes"
+brown_rosemary = "Ayes"
+coleman = "Ayes"
+farry = "Ayes"
+fontana = "Ayes"
+gebhard = "Ayes"
+kim = "Ayes"
+miller_nick = "Ayes"
+muth = "Not voting"
+robinson = "Ayes"
+stefano = "Ayes"
+ward_kim = "Ayes"
+williams_anthony = "Ayes"
+yaw = "Ayes"
+
 [[sponsors]]
 member_id = "phillips_hill"
 palegis_name = "PHILLIPS-HILL"

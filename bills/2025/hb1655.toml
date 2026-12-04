@@ -68,6 +68,44 @@ pdf_url = "https://www.palegis.us/legislation/bills/text/PDF/2025/0/HB1655/PN200
 pn = "2009"
 seq = 1
 
+[[roll_calls]]
+chamber = "house"
+committee_code = 54
+date = "2025-06-26"
+kind = "committee"
+motion = "Report Bill As Committed (passed)"
+rc_number = 949
+tally = "18-8"
+url = "https://www.palegis.us/house/committees/roll-call-votes/vote-list/vote-summary?committeecode=54&rollcallid=949&sessYr=2025&sessInd=0"
+
+[roll_calls.votes]
+benninghoff = "Nays"
+carroll = "Ayes"
+cepeda_freytiz = "Ayes"
+diamond = "Nays"
+donahue = "Ayes"
+dougherty = "Ayes"
+friel = "Ayes"
+fritz = "Nays"
+gallagher = "Ayes"
+giral = "Ayes"
+guzman = "Ayes"
+harkins = "Ayes"
+harris_keith = "Ayes"
+hogan = "Ayes"
+kephart = "Nays"
+mcandrew = "Ayes"
+mehaffie = "Ayes"
+merski = "Ayes"
+mustello = "Nays"
+rossi = "Nays"
+rusnock = "Ayes"
+ryncavage = "Nays"
+scott = "Ayes"
+tomlinson = "Ayes"
+warner = "Nays"
+williams_craig = "Ayes"
+
 [[sponsors]]
 member_id = "harkins"
 palegis_name = "HARKINS"

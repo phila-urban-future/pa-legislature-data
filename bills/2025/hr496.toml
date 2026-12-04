@@ -42,6 +42,44 @@ pdf_url = "https://www.palegis.us/legislation/bills/text/PDF/2025/0/HR0496/PN330
 pn = "3307"
 seq = 1
 
+[[roll_calls]]
+chamber = "house"
+committee_code = 18
+date = "2026-05-06"
+kind = "committee"
+motion = "Report Bill As Committed (passed)"
+rc_number = 2161
+tally = "26-0"
+url = "https://www.palegis.us/house/committees/roll-call-votes/vote-list/vote-summary?committeecode=18&rollcallid=2161&sessYr=2025&sessInd=0"
+
+[roll_calls.votes]
+anderson = "Ayes"
+banta = "Ayes"
+cook = "Ayes"
+davanzo = "Ayes"
+davidson = "Ayes"
+dougherty = "Ayes"
+goughnour = "Ayes"
+guenst = "Ayes"
+haddock = "Ayes"
+harris_keith = "Ayes"
+hohenstein = "Ayes"
+inglis = "Ayes"
+kazeem = "Ayes"
+kerwin = "Ayes"
+kulik = "Ayes"
+kuzma = "Ayes"
+labs = "Ayes"
+maloney = "Ayes"
+merski = "Ayes"
+olsommer = "Ayes"
+reichard = "Ayes"
+rusnock = "Ayes"
+smith = "Ayes"
+steele = "Ayes"
+wentling = "Ayes"
+young = "Ayes"
+
 [[sponsors]]
 member_id = "hohenstein"
 palegis_name = "HOHENSTEIN"

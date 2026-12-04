@@ -92,6 +92,110 @@ pdf_url = "https://www.palegis.us/legislation/bills/text/PDF/2025/0/SB1408/PN189
 pn = "1891"
 seq = 3
 
+[[roll_calls]]
+chamber = "senate"
+committee_code = 17
+date = "2026-10-05"
+kind = "committee"
+motion = "Adopt Amendment"
+rc_number = 1059
+tally = "16-0"
+url = "https://www.palegis.us/senate/committees/roll-call-votes/vote-list/vote-summary?committeecode=17&rollcallid=1059&sessYr=2025&sessInd=0"
+
+[roll_calls.votes]
+argall = "Ayes"
+bartolotta = "Ayes"
+brooks = "Ayes"
+collett = "Ayes"
+costa = "Ayes"
+gebhard = "Ayes"
+hughes = "Not voting"
+langerholc = "Ayes"
+miller_nick = "Ayes"
+pittman = "Ayes"
+rothman = "Ayes"
+santarsiero = "Ayes"
+stefano = "Ayes"
+tartaglione = "Ayes"
+ward_judy = "Ayes"
+ward_kim = "Ayes"
+yaw = "Ayes"
+
+[[roll_calls]]
+chamber = "senate"
+committee_code = 17
+date = "2026-10-05"
+kind = "committee"
+motion = "Re-Reported as Amended"
+rc_number = 1060
+tally = "16-0"
+url = "https://www.palegis.us/senate/committees/roll-call-votes/vote-list/vote-summary?committeecode=17&rollcallid=1060&sessYr=2025&sessInd=0"
+
+[roll_calls.votes]
+argall = "Ayes"
+bartolotta = "Ayes"
+brooks = "Ayes"
+collett = "Ayes"
+costa = "Ayes"
+gebhard = "Ayes"
+hughes = "Not voting"
+langerholc = "Ayes"
+miller_nick = "Ayes"
+pittman = "Ayes"
+rothman = "Ayes"
+santarsiero = "Ayes"
+stefano = "Ayes"
+tartaglione = "Ayes"
+ward_judy = "Ayes"
+ward_kim = "Ayes"
+yaw = "Ayes"
+
+[[roll_calls]]
+chamber = "senate"
+committee_code = 5
+date = "2026-09-29"
+kind = "committee"
+motion = "Adopt Amendment"
+rc_number = 1015
+tally = "11-0"
+url = "https://www.palegis.us/senate/committees/roll-call-votes/vote-list/vote-summary?committeecode=5&rollcallid=1015&sessYr=2025&sessInd=0"
+
+[roll_calls.votes]
+baker = "Ayes"
+boscola = "Ayes"
+farry = "Ayes"
+gebhard = "Ayes"
+kane = "Ayes"
+malone = "Ayes"
+miller_nick = "Ayes"
+pennycuick = "Ayes"
+phillips_hill = "Ayes"
+picozzi = "Ayes"
+ward_kim = "Ayes"
+
+[[roll_calls]]
+chamber = "senate"
+committee_code = 5
+date = "2026-09-29"
+kind = "committee"
+motion = "Reported as Amended"
+rc_number = 1016
+tally = "11-0"
+url = "https://www.palegis.us/senate/committees/roll-call-votes/vote-list/vote-summary?committeecode=5&rollcallid=1016&sessYr=2025&sessInd=0"
+
+[roll_calls.votes]
+baker = "Ayes"
+boscola = "Ayes"
+farry = "Ayes"
+gebhard = "Ayes"
+kane = "Ayes"
+malone = "Ayes"
+miller_nick = "Ayes"
+pennycuick = "Ayes"
+phillips_hill = "Ayes"
+picozzi = "Ayes"
+ward_kim = "Ayes"
+
 [[sponsors]]
 member_id = "pennycuick"
 palegis_name = "PENNYCUICK"

@@ -43,6 +43,44 @@ pdf_url = "https://www.palegis.us/legislation/bills/text/PDF/2025/0/HB1214/PN136
 pn = "1362"
 seq = 1
 
+[[roll_calls]]
+chamber = "house"
+committee_code = 16
+date = "2025-10-28"
+kind = "committee"
+motion = "Re-refer Bill To Another Committee (passed)"
+rc_number = 1357
+tally = "26-0"
+url = "https://www.palegis.us/house/committees/roll-call-votes/vote-list/vote-summary?committeecode=16&rollcallid=1357&sessYr=2025&sessInd=0"
+
+[roll_calls.votes]
+abney = "Ayes"
+cepeda_freytiz = "Ayes"
+davanzo = "Ayes"
+fleming = "Ayes"
+fritz = "Ayes"
+gallagher = "Ayes"
+gaydos = "Ayes"
+goughnour = "Ayes"
+greiner = "Ayes"
+harris_keith = "Ayes"
+inglis = "Ayes"
+jones_mike = "Ayes"
+kephart = "Ayes"
+krajewski = "Ayes"
+kutz = "Ayes"
+mako = "Ayes"
+rabb = "Ayes"
+rossi = "Ayes"
+ryncavage = "Ayes"
+samuelson = "Ayes"
+scott = "Ayes"
+stambaugh = "Ayes"
+stender = "Ayes"
+venkat = "Ayes"
+waxman = "Ayes"
+webster = "Ayes"
+
 [[sponsors]]
 member_id = "solomon"
 palegis_name = "SOLOMON"

@@ -71,6 +71,52 @@ pdf_url = "https://www.palegis.us/legislation/bills/text/PDF/2025/0/SB0576/PN057
 pn = "0576"
 seq = 2
 
+[[roll_calls]]
+chamber = "senate"
+committee_code = 25
+date = "2026-06-03"
+kind = "committee"
+motion = "Adopt Amendment"
+rc_number = 826
+tally = "10-1"
+url = "https://www.palegis.us/senate/committees/roll-call-votes/vote-list/vote-summary?committeecode=25&rollcallid=826&sessYr=2025&sessInd=0"
+
+[roll_calls.votes]
+coleman = "Ayes"
+fontana = "Ayes"
+haywood = "Ayes"
+hutchinson = "Ayes"
+keefer = "Ayes"
+laughlin = "Ayes"
+muth = "Nays"
+pennycuick = "Ayes"
+pisciottano = "Ayes"
+rothman = "Ayes"
+ward_kim = "Ayes"
+
+[[roll_calls]]
+chamber = "senate"
+committee_code = 25
+date = "2026-06-03"
+kind = "committee"
+motion = "Reported as Amended"
+rc_number = 827
+tally = "10-1"
+url = "https://www.palegis.us/senate/committees/roll-call-votes/vote-list/vote-summary?committeecode=25&rollcallid=827&sessYr=2025&sessInd=0"
+
+[roll_calls.votes]
+coleman = "Ayes"
+fontana = "Ayes"
+haywood = "Ayes"
+hutchinson = "Ayes"
+keefer = "Ayes"
+laughlin = "Ayes"
+muth = "Nays"
+pennycuick = "Ayes"
+pisciottano = "Ayes"
+rothman = "Ayes"
+ward_kim = "Ayes"
+
 [[sponsors]]
 member_id = "robinson"
 palegis_name = "ROBINSON"

@@ -62,6 +62,82 @@ pdf_url = "https://www.palegis.us/legislation/bills/text/PDF/2025/0/HB1759/PN216
 pn = "2167"
 seq = 2
 
+[[roll_calls]]
+chamber = "house"
+committee_code = 70
+date = "2026-02-04"
+kind = "committee"
+motion = "Adopt Amendment (passed)"
+rc_number = 1713
+tally = "26-0"
+url = "https://www.palegis.us/house/committees/roll-call-votes/vote-list/vote-summary?committeecode=70&rollcallid=1713&sessYr=2025&sessInd=0"
+
+[roll_calls.votes]
+bashline = "Ayes"
+brown_amen = "Ayes"
+day = "Ayes"
+fleming = "Ayes"
+flick = "Ayes"
+hohenstein = "Ayes"
+isaacson = "Ayes"
+james = "Ayes"
+kazeem = "Ayes"
+kephart = "Ayes"
+mehaffie = "Ayes"
+otten = "Ayes"
+pielli = "Ayes"
+pugh = "Ayes"
+rader = "Ayes"
+rivera = "Ayes"
+salisbury = "Ayes"
+schlossberg = "Ayes"
+steele = "Ayes"
+stender = "Ayes"
+takac = "Ayes"
+twardzik = "Ayes"
+vitali = "Ayes"
+webster = "Ayes"
+wentling = "Ayes"
+zimmerman = "Ayes"
+
+[[roll_calls]]
+chamber = "house"
+committee_code = 70
+date = "2026-02-04"
+kind = "committee"
+motion = "Report Bill As Amended (passed)"
+rc_number = 1714
+tally = "14-12"
+url = "https://www.palegis.us/house/committees/roll-call-votes/vote-list/vote-summary?committeecode=70&rollcallid=1714&sessYr=2025&sessInd=0"
+
+[roll_calls.votes]
+bashline = "Nays"
+brown_amen = "Ayes"
+day = "Nays"
+fleming = "Ayes"
+flick = "Nays"
+hohenstein = "Ayes"
+isaacson = "Ayes"
+james = "Nays"
+kazeem = "Ayes"
+kephart = "Nays"
+mehaffie = "Nays"
+otten = "Ayes"
+pielli = "Ayes"
+pugh = "Nays"
+rader = "Nays"
+rivera = "Ayes"
+salisbury = "Ayes"
+schlossberg = "Ayes"
+steele = "Ayes"
+stender = "Nays"
+takac = "Ayes"
+twardzik = "Nays"
+vitali = "Ayes"
+webster = "Ayes"
+wentling = "Nays"
+zimmerman = "Nays"
+
 [[sponsors]]
 member_id = "scott"
 palegis_name = "SCOTT"

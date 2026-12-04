@@ -42,6 +42,44 @@ pdf_url = "https://www.palegis.us/legislation/bills/text/PDF/2025/0/HR0173/PN124
 pn = "1245"
 seq = 1
 
+[[roll_calls]]
+chamber = "house"
+committee_code = 30
+date = "2025-05-14"
+kind = "committee"
+motion = "Report Bill As Committed (passed)"
+rc_number = 580
+tally = "14-12"
+url = "https://www.palegis.us/house/committees/roll-call-votes/vote-list/vote-summary?committeecode=30&rollcallid=580&sessYr=2025&sessInd=0"
+
+[roll_calls.votes]
+banta = "Nays"
+borowski = "Ayes"
+cooper = "Nays"
+donahue = "Ayes"
+fink = "Nays"
+fleming = "Ayes"
+freeman = "Ayes"
+haddock = "Ayes"
+hanbidge = "Ayes"
+jones_tom = "Nays"
+kazeem = "Ayes"
+kozak = "Nays"
+kuzma = "Nays"
+madsen = "Ayes"
+miller_brett = "Nays"
+munroe = "Ayes"
+probst = "Ayes"
+prokopiak = "Ayes"
+reichard = "Nays"
+ryncavage = "Nays"
+salisbury = "Ayes"
+sappey = "Ayes"
+smith_wade_el = "Ayes"
+watro = "Nays"
+weaknecht = "Nays"
+wentling = "Nays"
+
 [[sponsors]]
 member_id = "ciresi"
 palegis_name = "CIRESI"

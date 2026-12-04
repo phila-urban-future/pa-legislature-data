@@ -66,6 +66,82 @@ pdf_url = "https://www.palegis.us/legislation/bills/text/PDF/2025/0/HB0501/PN147
 pn = "1478"
 seq = 1
 
+[[roll_calls]]
+chamber = "house"
+committee_code = 70
+date = "2025-06-02"
+kind = "committee"
+motion = "Adopt Amendment (failed)"
+rc_number = 591
+tally = "12-14"
+url = "https://www.palegis.us/house/committees/roll-call-votes/vote-list/vote-summary?committeecode=70&rollcallid=591&sessYr=2025&sessInd=0"
+
+[roll_calls.votes]
+bashline = "Ayes"
+brown_amen = "Nays"
+day = "Ayes"
+fleming = "Nays"
+flick = "Ayes"
+hohenstein = "Nays"
+isaacson = "Nays"
+james = "Ayes"
+kazeem = "Nays"
+mehaffie = "Ayes"
+otten = "Nays"
+pielli = "Nays"
+pugh = "Ayes"
+rader = "Ayes"
+rivera = "Nays"
+salisbury = "Nays"
+schmitt = "Ayes"
+shaffer = "Ayes"
+siegel = "Nays"
+steele = "Nays"
+stender = "Ayes"
+takac = "Nays"
+twardzik = "Ayes"
+vitali = "Nays"
+webster = "Nays"
+wentling = "Ayes"
+
+[[roll_calls]]
+chamber = "house"
+committee_code = 70
+date = "2025-06-02"
+kind = "committee"
+motion = "Report Bill As Committed (passed)"
+rc_number = 592
+tally = "14-12"
+url = "https://www.palegis.us/house/committees/roll-call-votes/vote-list/vote-summary?committeecode=70&rollcallid=592&sessYr=2025&sessInd=0"
+
+[roll_calls.votes]
+bashline = "Nays"
+brown_amen = "Ayes"
+day = "Nays"
+fleming = "Ayes"
+flick = "Nays"
+hohenstein = "Ayes"
+isaacson = "Ayes"
+james = "Nays"
+kazeem = "Ayes"
+mehaffie = "Nays"
+otten = "Ayes"
+pielli = "Ayes"
+pugh = "Nays"
+rader = "Nays"
+rivera = "Ayes"
+salisbury = "Ayes"
+schmitt = "Nays"
+shaffer = "Nays"
+siegel = "Ayes"
+steele = "Ayes"
+stender = "Nays"
+takac = "Ayes"
+twardzik = "Nays"
+vitali = "Ayes"
+webster = "Ayes"
+wentling = "Nays"
+
 [[sponsors]]
 member_id = "otten"
 palegis_name = "OTTEN"

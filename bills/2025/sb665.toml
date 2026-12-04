@@ -59,6 +59,32 @@ pdf_url = "https://www.palegis.us/legislation/bills/text/PDF/2025/0/SB0665/PN068
 pn = "0688"
 seq = 1
 
+[[roll_calls]]
+chamber = "senate"
+committee_code = 31
+date = "2025-06-10"
+kind = "committee"
+motion = "Reported as Committed"
+rc_number = 247
+tally = "14-0"
+url = "https://www.palegis.us/senate/committees/roll-call-votes/vote-list/vote-summary?committeecode=31&rollcallid=247&sessYr=2025&sessInd=0"
+
+[roll_calls.votes]
+bartolotta = "Ayes"
+brown_rosemary = "Ayes"
+coleman = "Ayes"
+farry = "Ayes"
+fontana = "Ayes"
+gebhard = "Ayes"
+kim = "Ayes"
+miller_nick = "Ayes"
+muth = "Ayes"
+robinson = "Ayes"
+stefano = "Ayes"
+ward_kim = "Ayes"
+williams_anthony = "Ayes"
+yaw = "Ayes"
+
 [[sponsors]]
 member_id = "langerholc"
 palegis_name = "LANGERHOLC"

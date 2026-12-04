@@ -70,6 +70,82 @@ pdf_url = "https://www.palegis.us/legislation/bills/text/PDF/2025/0/HB0678/PN069
 pn = "0692"
 seq = 2
 
+[[roll_calls]]
+chamber = "house"
+committee_code = 26
+date = "2026-03-23"
+kind = "committee"
+motion = "Adopt Amendment (passed)"
+rc_number = 1778
+tally = "26-0"
+url = "https://www.palegis.us/house/committees/roll-call-votes/vote-list/vote-summary?committeecode=26&rollcallid=1778&sessYr=2025&sessInd=0"
+
+[roll_calls.votes]
+anderson = "Ayes"
+barger = "Ayes"
+bernstine = "Ayes"
+brennan = "Ayes"
+cooper = "Ayes"
+d_orsie = "Ayes"
+dawkins = "Ayes"
+donahue = "Ayes"
+fink = "Ayes"
+giral = "Ayes"
+gleim = "Ayes"
+goughnour = "Ayes"
+green = "Ayes"
+haddock = "Ayes"
+inglis = "Ayes"
+james = "Ayes"
+jones_mike = "Ayes"
+kinkead = "Ayes"
+krajewski = "Ayes"
+merski = "Ayes"
+o_mara = "Ayes"
+rasel = "Ayes"
+reichard = "Ayes"
+rossi = "Ayes"
+scott = "Ayes"
+young = "Ayes"
+
+[[roll_calls]]
+chamber = "house"
+committee_code = 26
+date = "2026-03-23"
+kind = "committee"
+motion = "Report Bill As Amended (passed)"
+rc_number = 1779
+tally = "14-12"
+url = "https://www.palegis.us/house/committees/roll-call-votes/vote-list/vote-summary?committeecode=26&rollcallid=1779&sessYr=2025&sessInd=0"
+
+[roll_calls.votes]
+anderson = "Nays"
+barger = "Nays"
+bernstine = "Nays"
+brennan = "Ayes"
+cooper = "Nays"
+d_orsie = "Nays"
+dawkins = "Ayes"
+donahue = "Ayes"
+fink = "Nays"
+giral = "Ayes"
+gleim = "Nays"
+goughnour = "Ayes"
+green = "Ayes"
+haddock = "Ayes"
+inglis = "Ayes"
+james = "Nays"
+jones_mike = "Nays"
+kinkead = "Ayes"
+krajewski = "Ayes"
+merski = "Ayes"
+o_mara = "Ayes"
+rasel = "Nays"
+reichard = "Nays"
+rossi = "Nays"
+scott = "Ayes"
+young = "Ayes"
+
 [[sponsors]]
 member_id = "mcneill"
 palegis_name = "McNEILL"

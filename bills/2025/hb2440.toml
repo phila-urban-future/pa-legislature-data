@@ -50,6 +50,82 @@ pdf_url = "https://www.palegis.us/legislation/bills/text/PDF/2025/0/HB2440/PN328
 pn = "3284"
 seq = 1
 
+[[roll_calls]]
+chamber = "house"
+committee_code = 18
+date = "2026-05-06"
+kind = "committee"
+motion = "Report Bill As Committed (passed)"
+rc_number = 2157
+tally = "17-9"
+url = "https://www.palegis.us/house/committees/roll-call-votes/vote-list/vote-summary?committeecode=18&rollcallid=2157&sessYr=2025&sessInd=0"
+
+[roll_calls.votes]
+anderson = "Nays"
+banta = "Nays"
+cook = "Nays"
+davanzo = "Ayes"
+davidson = "Ayes"
+dougherty = "Ayes"
+goughnour = "Ayes"
+guenst = "Ayes"
+haddock = "Ayes"
+harris_keith = "Ayes"
+hohenstein = "Ayes"
+inglis = "Ayes"
+kazeem = "Ayes"
+kerwin = "Ayes"
+kulik = "Ayes"
+kuzma = "Nays"
+labs = "Ayes"
+maloney = "Nays"
+merski = "Ayes"
+olsommer = "Nays"
+reichard = "Nays"
+rusnock = "Ayes"
+smith = "Nays"
+steele = "Ayes"
+wentling = "Nays"
+young = "Ayes"
+
+[[roll_calls]]
+chamber = "house"
+committee_code = 18
+date = "2026-05-06"
+kind = "committee"
+motion = "Adopt Amendment (failed)"
+rc_number = 2158
+tally = "11-15"
+url = "https://www.palegis.us/house/committees/roll-call-votes/vote-list/vote-summary?committeecode=18&rollcallid=2158&sessYr=2025&sessInd=0"
+
+[roll_calls.votes]
+anderson = "Ayes"
+banta = "Ayes"
+cook = "Ayes"
+davanzo = "Nays"
+davidson = "Nays"
+dougherty = "Nays"
+goughnour = "Nays"
+guenst = "Nays"
+haddock = "Nays"
+harris_keith = "Nays"
+hohenstein = "Nays"
+inglis = "Nays"
+kazeem = "Nays"
+kerwin = "Ayes"
+kulik = "Nays"
+kuzma = "Ayes"
+labs = "Ayes"
+maloney = "Ayes"
+merski = "Nays"
+olsommer = "Ayes"
+reichard = "Ayes"
+rusnock = "Nays"
+smith = "Ayes"
+steele = "Nays"
+wentling = "Ayes"
+young = "Nays"
+
 [[sponsors]]
 member_id = "mehaffie"
 palegis_name = "MEHAFFIE"

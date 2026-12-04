@@ -50,6 +50,44 @@ pdf_url = "https://www.palegis.us/legislation/bills/text/PDF/2025/0/HB2090/PN282
 pn = "2827"
 seq = 1
 
+[[roll_calls]]
+chamber = "house"
+committee_code = 16
+date = "2026-02-04"
+kind = "committee"
+motion = "Report Bill As Committed (passed)"
+rc_number = 1675
+tally = "14-12"
+url = "https://www.palegis.us/house/committees/roll-call-votes/vote-list/vote-summary?committeecode=16&rollcallid=1675&sessYr=2025&sessInd=0"
+
+[roll_calls.votes]
+abney = "Ayes"
+cepeda_freytiz = "Ayes"
+davanzo = "Nays"
+davis = "Ayes"
+fleming = "Ayes"
+fritz = "Nays"
+gallagher = "Ayes"
+gaydos = "Nays"
+goughnour = "Ayes"
+greiner = "Nays"
+harris_keith = "Ayes"
+jones_mike = "Nays"
+kephart = "Nays"
+krajewski = "Ayes"
+kutz = "Nays"
+mako = "Nays"
+rabb = "Ayes"
+rossi = "Nays"
+ryncavage = "Nays"
+samuelson = "Ayes"
+scott = "Ayes"
+stambaugh = "Nays"
+stender = "Nays"
+venkat = "Ayes"
+waxman = "Ayes"
+webster = "Ayes"
+
 [[sponsors]]
 member_id = "gallagher"
 palegis_name = "GALLAGHER"

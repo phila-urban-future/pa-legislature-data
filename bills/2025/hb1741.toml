@@ -48,6 +48,44 @@ pdf_url = "https://www.palegis.us/legislation/bills/text/PDF/2025/0/HB1741/PN214
 pn = "2143"
 seq = 1
 
+[[roll_calls]]
+chamber = "house"
+committee_code = 2
+date = "2025-11-17"
+kind = "committee"
+motion = "Reported As Committed (passed)"
+rc_number = 1437
+tally = "25-1"
+url = "https://www.palegis.us/house/committees/roll-call-votes/vote-list/vote-summary?committeecode=2&rollcallid=1437&sessYr=2025&sessInd=0"
+
+[roll_calls.votes]
+borowicz = "Ayes"
+cepeda_freytiz = "Ayes"
+cook = "Ayes"
+dougherty = "Ayes"
+friel = "Ayes"
+green = "Ayes"
+hamm = "Ayes"
+hanbidge = "Ayes"
+howard = "Ayes"
+jones_tom = "Ayes"
+kerwin = "Ayes"
+khan = "Ayes"
+kinkead = "Ayes"
+krupa = "Nays"
+lawrence = "Ayes"
+moul = "Ayes"
+mustello = "Ayes"
+parker = "Ayes"
+pashinski = "Ayes"
+rabb = "Ayes"
+sappey = "Ayes"
+stambaugh = "Ayes"
+steele = "Ayes"
+stender = "Ayes"
+takac = "Ayes"
+zimmerman = "Ayes"
+
 [[sponsors]]
 member_id = "mihalek"
 palegis_name = "MIHALEK"

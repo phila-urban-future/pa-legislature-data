@@ -50,6 +50,44 @@ pdf_url = "https://www.palegis.us/legislation/bills/text/PDF/2025/0/HB2774/PN388
 pn = "3882"
 seq = 1
 
+[[roll_calls]]
+chamber = "house"
+committee_code = 34
+date = "2026-09-30"
+kind = "committee"
+motion = "Report Bill As Committed (passed)"
+rc_number = 2879
+tally = "17-9"
+url = "https://www.palegis.us/house/committees/roll-call-votes/vote-list/vote-summary?committeecode=34&rollcallid=2879&sessYr=2025&sessInd=0"
+
+[roll_calls.votes]
+armanini = "Nays"
+burns = "Ayes"
+davidson = "Ayes"
+emrick = "Nays"
+gallagher = "Ayes"
+gaydos = "Ayes"
+guenst = "Ayes"
+guzman = "Ayes"
+kenyatta = "Ayes"
+kosierowski = "Ayes"
+kuzma = "Nays"
+major = "Nays"
+mako = "Nays"
+malagari = "Ayes"
+marcell = "Ayes"
+mehaffie = "Nays"
+mentzer = "Nays"
+merski = "Ayes"
+mullins = "Ayes"
+munroe = "Ayes"
+rivera = "Ayes"
+scheuren = "Nays"
+smith_wade_el = "Ayes"
+tomlinson = "Ayes"
+venkat = "Ayes"
+watro = "Nays"
+
 [[sponsors]]
 member_id = "abney"
 palegis_name = "ABNEY"

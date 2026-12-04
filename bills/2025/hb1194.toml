@@ -48,6 +48,44 @@ pdf_url = "https://www.palegis.us/legislation/bills/text/PDF/2025/0/HB1194/PN134
 pn = "1343"
 seq = 1
 
+[[roll_calls]]
+chamber = "house"
+committee_code = 30
+date = "2025-05-14"
+kind = "committee"
+motion = "Report Bill As Committed (passed)"
+rc_number = 583
+tally = "26-0"
+url = "https://www.palegis.us/house/committees/roll-call-votes/vote-list/vote-summary?committeecode=30&rollcallid=583&sessYr=2025&sessInd=0"
+
+[roll_calls.votes]
+banta = "Ayes"
+borowski = "Ayes"
+cooper = "Ayes"
+donahue = "Ayes"
+fink = "Ayes"
+fleming = "Ayes"
+freeman = "Ayes"
+haddock = "Ayes"
+hanbidge = "Ayes"
+jones_tom = "Ayes"
+kazeem = "Ayes"
+kozak = "Ayes"
+kuzma = "Ayes"
+madsen = "Ayes"
+miller_brett = "Ayes"
+munroe = "Ayes"
+probst = "Ayes"
+prokopiak = "Ayes"
+reichard = "Ayes"
+ryncavage = "Ayes"
+salisbury = "Ayes"
+sappey = "Ayes"
+smith_wade_el = "Ayes"
+watro = "Ayes"
+weaknecht = "Ayes"
+wentling = "Ayes"
+
 [[sponsors]]
 member_id = "james"
 palegis_name = "JAMES"

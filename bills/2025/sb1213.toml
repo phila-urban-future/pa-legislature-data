@@ -59,6 +59,29 @@ pdf_url = "https://www.palegis.us/legislation/bills/text/PDF/2025/0/SB1213/PN149
 pn = "1494"
 seq = 1
 
+[[roll_calls]]
+chamber = "senate"
+committee_code = 11
+date = "2026-09-29"
+kind = "committee"
+motion = "Reported as Committed"
+rc_number = 1018
+tally = "11-0"
+url = "https://www.palegis.us/senate/committees/roll-call-votes/vote-list/vote-summary?committeecode=11&rollcallid=1018&sessYr=2025&sessInd=0"
+
+[roll_calls.votes]
+boscola = "Ayes"
+coleman = "Ayes"
+dush = "Ayes"
+hutchinson = "Ayes"
+laughlin = "Ayes"
+malone = "Ayes"
+picozzi = "Ayes"
+rothman = "Ayes"
+schwank = "Ayes"
+ward_kim = "Ayes"
+williams_lindsey = "Ayes"
+
 [[sponsors]]
 member_id = "laughlin"
 palegis_name = "LAUGHLIN"

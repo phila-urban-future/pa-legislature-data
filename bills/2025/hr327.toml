@@ -42,6 +42,44 @@ pdf_url = "https://www.palegis.us/legislation/bills/text/PDF/2025/0/HR0327/PN235
 pn = "2351"
 seq = 1
 
+[[roll_calls]]
+chamber = "house"
+committee_code = 2
+date = "2025-11-17"
+kind = "committee"
+motion = "Reported As Committed (passed)"
+rc_number = 1438
+tally = "24-2"
+url = "https://www.palegis.us/house/committees/roll-call-votes/vote-list/vote-summary?committeecode=2&rollcallid=1438&sessYr=2025&sessInd=0"
+
+[roll_calls.votes]
+borowicz = "Nays"
+cepeda_freytiz = "Ayes"
+cook = "Ayes"
+dougherty = "Ayes"
+friel = "Ayes"
+green = "Ayes"
+hamm = "Nays"
+hanbidge = "Ayes"
+howard = "Ayes"
+jones_tom = "Ayes"
+kerwin = "Ayes"
+khan = "Ayes"
+kinkead = "Ayes"
+krupa = "Ayes"
+lawrence = "Ayes"
+moul = "Ayes"
+mustello = "Ayes"
+parker = "Ayes"
+pashinski = "Ayes"
+rabb = "Ayes"
+sappey = "Ayes"
+stambaugh = "Ayes"
+steele = "Ayes"
+stender = "Ayes"
+takac = "Ayes"
+zimmerman = "Ayes"
+
 [[sponsors]]
 member_id = "green"
 palegis_name = "GREEN"

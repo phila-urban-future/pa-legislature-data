@@ -59,6 +59,29 @@ pdf_url = "https://www.palegis.us/legislation/bills/text/PDF/2025/0/SB0803/PN085
 pn = "0851"
 seq = 1
 
+[[roll_calls]]
+chamber = "senate"
+committee_code = 35
+date = "2026-05-06"
+kind = "committee"
+motion = "Reported as Committed"
+rc_number = 758
+tally = "11-0"
+url = "https://www.palegis.us/senate/committees/roll-call-votes/vote-list/vote-summary?committeecode=35&rollcallid=758&sessYr=2025&sessInd=0"
+
+[roll_calls.votes]
+argall = "Ayes"
+coleman = "Ayes"
+farry = "Ayes"
+fontana = "Ayes"
+keefer = "Ayes"
+miller_nick = "Ayes"
+picozzi = "Ayes"
+saval = "Ayes"
+street = "Ayes"
+vogel = "Ayes"
+ward_kim = "Ayes"
+
 [[sponsors]]
 member_id = "brown_rosemary"
 palegis_name = "BROWN"

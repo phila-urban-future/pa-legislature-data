@@ -50,6 +50,44 @@ pdf_url = "https://www.palegis.us/legislation/bills/text/PDF/2025/0/HB2161/PN280
 pn = "2804"
 seq = 1
 
+[[roll_calls]]
+chamber = "house"
+committee_code = 70
+date = "2026-03-23"
+kind = "committee"
+motion = "Report Bill As Committed (passed)"
+rc_number = 1761
+tally = "14-12"
+url = "https://www.palegis.us/house/committees/roll-call-votes/vote-list/vote-summary?committeecode=70&rollcallid=1761&sessYr=2025&sessInd=0"
+
+[roll_calls.votes]
+bashline = "Nays"
+brown_amen = "Ayes"
+day = "Nays"
+fleming = "Ayes"
+flick = "Nays"
+hohenstein = "Ayes"
+isaacson = "Ayes"
+james = "Nays"
+kazeem = "Ayes"
+kephart = "Nays"
+mehaffie = "Nays"
+otten = "Ayes"
+pielli = "Ayes"
+pugh = "Nays"
+rader = "Nays"
+rivera = "Ayes"
+salisbury = "Ayes"
+schlossberg = "Ayes"
+steele = "Ayes"
+stender = "Nays"
+takac = "Ayes"
+twardzik = "Nays"
+vitali = "Ayes"
+webster = "Ayes"
+wentling = "Nays"
+zimmerman = "Nays"
+
 [[sponsors]]
 member_id = "salisbury"
 palegis_name = "SALISBURY"

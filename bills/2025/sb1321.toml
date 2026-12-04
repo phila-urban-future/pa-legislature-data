@@ -66,6 +66,32 @@ pdf_url = "https://www.palegis.us/legislation/bills/text/PDF/2025/0/SB1321/PN167
 pn = "1675"
 seq = 1
 
+[[roll_calls]]
+chamber = "senate"
+committee_code = 37
+date = "2026-05-06"
+kind = "committee"
+motion = "Reported as Committed"
+rc_number = 763
+tally = "10-4"
+url = "https://www.palegis.us/senate/committees/roll-call-votes/vote-list/vote-summary?committeecode=37&rollcallid=763&sessYr=2025&sessInd=0"
+
+[roll_calls.votes]
+baker = "Ayes"
+boscola = "Ayes"
+flynn = "Nays"
+gebhard = "Ayes"
+kim = "Nays"
+martin = "Ayes"
+phillips_hill = "Ayes"
+robinson = "Ayes"
+rothman = "Ayes"
+street = "Nays"
+vogel = "Ayes"
+ward_kim = "Ayes"
+williams_anthony = "Nays"
+yaw = "Ayes"
+
 [[sponsors]]
 member_id = "gebhard"
 palegis_name = "GEBHARD"

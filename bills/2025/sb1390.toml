@@ -54,6 +54,52 @@ pdf_url = "https://www.palegis.us/legislation/bills/text/PDF/2025/0/SB1390/PN182
 pn = "1826"
 seq = 2
 
+[[roll_calls]]
+chamber = "senate"
+committee_code = 21
+date = "2026-10-19"
+kind = "committee"
+motion = "Adopt Amendment"
+rc_number = 1120
+tally = "7-4"
+url = "https://www.palegis.us/senate/committees/roll-call-votes/vote-list/vote-summary?committeecode=21&rollcallid=1120&sessYr=2025&sessInd=0"
+
+[roll_calls.votes]
+baker = "Ayes"
+brooks = "Ayes"
+dush = "Ayes"
+kane = "Nays"
+langerholc = "Ayes"
+mastriano = "Ayes"
+muth = "Nays"
+pennycuick = "Ayes"
+pisciottano = "Nays"
+ward_kim = "Ayes"
+williams_lindsey = "Nays"
+
+[[roll_calls]]
+chamber = "senate"
+committee_code = 21
+date = "2026-10-19"
+kind = "committee"
+motion = "Reported as Amended"
+rc_number = 1121
+tally = "7-4"
+url = "https://www.palegis.us/senate/committees/roll-call-votes/vote-list/vote-summary?committeecode=21&rollcallid=1121&sessYr=2025&sessInd=0"
+
+[roll_calls.votes]
+baker = "Ayes"
+brooks = "Ayes"
+dush = "Ayes"
+kane = "Nays"
+langerholc = "Ayes"
+mastriano = "Ayes"
+muth = "Nays"
+pennycuick = "Ayes"
+pisciottano = "Nays"
+ward_kim = "Ayes"
+williams_lindsey = "Nays"
+
 [[sponsors]]
 member_id = "argall"
 palegis_name = "ARGALL"

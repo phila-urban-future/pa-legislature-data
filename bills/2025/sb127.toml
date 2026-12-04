@@ -106,6 +106,29 @@ pdf_url = "https://www.palegis.us/legislation/bills/text/PDF/2025/0/SB0127/PN007
 pn = "0076"
 seq = 1
 
+[[roll_calls]]
+chamber = "senate"
+committee_code = 23
+date = "2025-05-06"
+kind = "committee"
+motion = "Reported as Committed"
+rc_number = 140
+tally = "6-5"
+url = "https://www.palegis.us/senate/committees/roll-call-votes/vote-list/vote-summary?committeecode=23&rollcallid=140&sessYr=2025&sessInd=0"
+
+[roll_calls.votes]
+argall = "Ayes"
+coleman = "Ayes"
+comitta = "Nays"
+culver = "Ayes"
+kearney = "Nays"
+keefer = "Nays"
+mastriano = "Ayes"
+rothman = "Ayes"
+ward_kim = "Ayes"
+williams_anthony = "Nays"
+williams_lindsey = "Nays"
+
 [[sponsors]]
 member_id = "mastriano"
 palegis_name = "MASTRIANO"

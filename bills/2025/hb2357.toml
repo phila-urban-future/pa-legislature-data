@@ -50,6 +50,44 @@ pdf_url = "https://www.palegis.us/legislation/bills/text/PDF/2025/0/HB2357/PN313
 pn = "3131"
 seq = 1
 
+[[roll_calls]]
+chamber = "house"
+committee_code = 64
+date = "2026-04-13"
+kind = "committee"
+motion = "Report Bill As Committed (passed)"
+rc_number = 1919
+tally = "14-12"
+url = "https://www.palegis.us/house/committees/roll-call-votes/vote-list/vote-summary?committeecode=64&rollcallid=1919&sessYr=2025&sessInd=0"
+
+[roll_calls.votes]
+abney = "Ayes"
+bashline = "Nays"
+boyd = "Ayes"
+brown_amen = "Ayes"
+cephas = "Ayes"
+green = "Ayes"
+irvin = "Nays"
+jones_tom = "Nays"
+kephart = "Nays"
+krajewski = "Ayes"
+mackenzie = "Nays"
+madsen = "Ayes"
+major = "Nays"
+markosek = "Ayes"
+mayes = "Ayes"
+powell = "Ayes"
+probst = "Ayes"
+rasel = "Nays"
+rossi = "Nays"
+shaffer = "Nays"
+smith_wade_el = "Ayes"
+tiburcio = "Ayes"
+twardzik = "Nays"
+walsh = "Nays"
+waxman = "Ayes"
+weaknecht = "Nays"
+
 [[sponsors]]
 member_id = "smith_wade_el"
 palegis_name = "SMITH-WADE-EL"

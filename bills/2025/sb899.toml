@@ -70,6 +70,56 @@ pdf_url = "https://www.palegis.us/legislation/bills/text/PDF/2025/0/SB0899/PN102
 pn = "1029"
 seq = 2
 
+[[roll_calls]]
+chamber = "senate"
+committee_code = 33
+date = "2025-11-18"
+kind = "committee"
+motion = "Adopt Amendment"
+rc_number = 566
+tally = "9-3"
+url = "https://www.palegis.us/senate/committees/roll-call-votes/vote-list/vote-summary?committeecode=33&rollcallid=566&sessYr=2025&sessInd=0"
+
+[roll_calls.votes]
+brooks = "Ayes"
+cappelletti = "Nays"
+collett = "Nays"
+culver = "Ayes"
+farry = "Ayes"
+haywood = "Not voting"
+hutchinson = "Ayes"
+laughlin = "Ayes"
+schwank = "Ayes"
+stefano = "Ayes"
+street = "Nays"
+ward_judy = "Ayes"
+ward_kim = "Ayes"
+
+[[roll_calls]]
+chamber = "senate"
+committee_code = 33
+date = "2025-11-18"
+kind = "committee"
+motion = "Reported as Amended"
+rc_number = 567
+tally = "9-3"
+url = "https://www.palegis.us/senate/committees/roll-call-votes/vote-list/vote-summary?committeecode=33&rollcallid=567&sessYr=2025&sessInd=0"
+
+[roll_calls.votes]
+brooks = "Ayes"
+cappelletti = "Nays"
+collett = "Nays"
+culver = "Ayes"
+farry = "Ayes"
+haywood = "Not voting"
+hutchinson = "Ayes"
+laughlin = "Ayes"
+schwank = "Ayes"
+stefano = "Ayes"
+street = "Nays"
+ward_judy = "Ayes"
+ward_kim = "Ayes"
+
 [[sponsors]]
 member_id = "pennycuick"
 palegis_name = "PENNYCUICK"

@@ -152,23 +152,12 @@ ward_kim = "Ayes"
 [[roll_calls]]
 chamber = "senate"
 committee_code = 35
+date = "2026-05-06"
 kind = "committee"
+motion = "Reported as Committed"
 rc_number = 759
 tally = "9-2"
 url = "https://www.palegis.us/senate/committees/roll-call-votes/vote-list/vote-summary?committeecode=35&rollcallid=759&sessYr=2025&sessInd=0"
-
-[roll_calls.palegis_names]
-argall = "David G. Argall"
-coleman = "Jarrett Coleman"
-farry = "Frank A. Farry"
-fontana = "Wayne D. Fontana"
-keefer = "Dawn W. Keefer"
-miller_nick = "Nick Miller"
-picozzi = "Joe Picozzi"
-saval = "Nikil Saval"
-street = "Sharif Street"
-vogel = "Elder A. Vogel"
-ward_kim = "Kim L. Ward"
 
 [roll_calls.votes]
 argall = "Ayes"
