@@ -34,6 +34,11 @@ class FloorTest(unittest.TestCase):
         self.assertEqual((abney["bio_id"], abney["name"], abney["party"], abney["district"]),
                          ("1933", "Aerion Abney", "D", "19"))
 
+    def test_amendment_vote_has_a_motion(self):
+        g = R.parse_floor(page("house-floor-1054"), "house", "2025", 1054)
+        self.assertEqual(g["bill"], "hb2186")
+        self.assertEqual(g["rc"]["motion"], "Amendment A3220")
+
     def test_senate_vote_on_a_house_bill(self):
         g = R.parse_floor(page("senate-floor-300"), "senate", "2025", 300)
         self.assertEqual(g["bill"], "hb1651")
