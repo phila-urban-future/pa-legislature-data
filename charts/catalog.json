@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "about": "Chart-ready tables built from the bill records by scripts/publish_charts.py. The CPUF chart maker reads this file to offer them. Each dataset names its file, its columns and the source line to print under a chart.",
+  "datasets": [
+    {
+      "id": "pa-bills-by-year",
+      "title": "Pennsylvania bills and resolutions by year",
+      "description": "How many bills and resolutions were introduced in the Pennsylvania House and Senate each year, 2015 to 2026, split by chamber, kind and final outcome.",
+      "file": "bills_by_year.csv",
+      "repo": "phila-urban-future/pa-legislature-data",
+      "source": "Pennsylvania General Assembly (palegis.us), compiled by the Center for Philadelphia's Urban Future",
+      "license": "CC BY 4.0",
+      "measure": "bills",
+      "columns": [
+        { "name": "year", "role": "time", "description": "Calendar year of the bill's first action (when it was introduced or first referred)." },
+        { "name": "session", "role": "category", "description": "The two-year session the bill belongs to, such as 2025-26. The 2023-24 special session is its own value." },
+        { "name": "chamber", "role": "category", "description": "Chamber of origin.", "values": ["house", "senate"] },
+        { "name": "kind", "role": "category", "description": "Bill or resolution.", "values": ["bill", "resolution"] },
+        { "name": "outcome", "role": "category", "description": "Where the bill stands.", "values": ["passed", "vetoed", "died", "pending"] },
+        { "name": "bills", "role": "count", "description": "Number of bills in that row." }
+      ],
+      "defaults": { "label": "year", "series": "chamber", "filters": { "kind": "bill" } },
+      "notes": [
+        "Outcome is the bill's final outcome, counted in the year it was introduced, not the year it passed.",
+        "Even-numbered years have fewer bills than odd-numbered ones because most bills are introduced in the first year of a session.",
+        "Every 2025-26 bill that had not passed by the end of the session on 2026-11-30 died with it, but the records still say pending until they are updated.",
+        "Compare bills with bills. The number of resolutions that passed changes sharply from session to session (for example 1,422 in 2015-16 and 81 in 2021-22), and we have not yet checked whether that is real or a gap in the record.",
+        "142 records with no dated action are left out."
+      ]
+    }
+  ]
+}

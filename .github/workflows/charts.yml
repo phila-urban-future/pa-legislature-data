@@ -1,0 +1,59 @@
+# Keep charts/ in step with the bill records.
+#
+# charts/bills_by_year.csv is built from bills/ by scripts/publish_charts.py, and the CPUF chart maker
+# (https://phila-urban-future.github.io/brand/chart.html) reads it straight from this repository. Daily, after the
+# morning memo run, rebuild it and push only if the counts changed. A push made with the workflow's own token does
+# not start other workflows, so this runs on a schedule instead of on every push to bills/.
+#
+# On a pull request that touches the script or the tables, it checks that charts/ is current without pushing.
+name: charts
+
+on:
+  schedule:
+    - cron: "40 14 * * *"   # 9:40am Eastern (EST), after the 8am memo run
+  workflow_dispatch:
+  pull_request:
+    paths:
+      - scripts/publish_charts.py
+      - charts/**
+      - .github/workflows/charts.yml
+
+permissions:
+  contents: write
+
+concurrency:
+  group: charts
+  cancel-in-progress: false
+
+jobs:
+  charts:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Check (pull requests)
+        if: github.event_name == 'pull_request'
+        run: python scripts/publish_charts.py --check
+
+      - name: Rebuild and push
+        if: github.event_name != 'pull_request'
+        run: |
+          python scripts/publish_charts.py
+          if git diff --quiet -- charts; then
+            echo "no chart changes"
+            exit 0
+          fi
+          git config user.name "cpuf-data-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add charts
+          git commit -m "charts: rebuild from the bill records"
+          for attempt in 1 2 3; do
+            git pull --rebase --quiet origin main && git push origin HEAD:main && exit 0
+            sleep 10
+          done
+          echo "could not push the chart tables after 3 tries" >&2
+          exit 1
