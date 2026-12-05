@@ -60,6 +60,52 @@ seq = 1
 pn = "0916"
 seq = 2
 
+[[roll_calls]]
+chamber = "senate"
+committee_code = 35
+date = "2023-06-21"
+kind = "committee"
+motion = "Adopt Amendment"
+rc_number = 303
+tally = "10-1"
+url = "https://www.palegis.us/senate/committees/roll-call-votes/vote-list/vote-summary?committeecode=35&rollcallid=303&sessYr=2023&sessInd=0"
+
+[roll_calls.votes]
+argall = "Ayes"
+brown_rosemary = "Ayes"
+coleman = "Nays"
+culver = "Ayes"
+disanto = "Ayes"
+farry = "Ayes"
+fontana = "Ayes"
+miller_nick = "Ayes"
+saval = "Ayes"
+street = "Ayes"
+ward_kim = "Ayes"
+
+[[roll_calls]]
+chamber = "senate"
+committee_code = 35
+date = "2023-06-21"
+kind = "committee"
+motion = "Reported as Amended"
+rc_number = 304
+tally = "10-1"
+url = "https://www.palegis.us/senate/committees/roll-call-votes/vote-list/vote-summary?committeecode=35&rollcallid=304&sessYr=2023&sessInd=0"
+
+[roll_calls.votes]
+argall = "Ayes"
+brown_rosemary = "Ayes"
+coleman = "Nays"
+culver = "Ayes"
+disanto = "Ayes"
+farry = "Ayes"
+fontana = "Ayes"
+miller_nick = "Ayes"
+saval = "Ayes"
+street = "Ayes"
+ward_kim = "Ayes"
+
 [[sponsors]]
 member_id = "farry"
 palegis_name = "FARRY"

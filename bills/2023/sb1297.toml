@@ -39,6 +39,29 @@ seq = 3
 pn = "1837"
 seq = 1
 
+[[roll_calls]]
+chamber = "senate"
+committee_code = 27
+date = "2024-10-07"
+kind = "committee"
+motion = "Reported as Committed"
+rc_number = 1327
+tally = "11-0"
+url = "https://www.palegis.us/senate/committees/roll-call-votes/vote-list/vote-summary?committeecode=27&rollcallid=1327&sessYr=2023&sessInd=0"
+
+[roll_calls.votes]
+argall = "Ayes"
+brooks = "Ayes"
+comitta = "Ayes"
+mastriano = "Ayes"
+rothman = "Ayes"
+schwank = "Ayes"
+street = "Ayes"
+vogel = "Ayes"
+ward_kim = "Ayes"
+williams_lindsey = "Ayes"
+yaw = "Ayes"
+
 [[sponsors]]
 member_id = "vogel"
 palegis_name = "VOGEL"

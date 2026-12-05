@@ -51,6 +51,82 @@ seq = 1
 pn = "1266"
 seq = 2
 
+[[roll_calls]]
+chamber = "house"
+committee_code = 64
+date = "2024-05-21"
+kind = "committee"
+motion = "Adopt Amendment (passed)"
+rc_number = 1759
+tally = "14-11"
+url = "https://www.palegis.us/house/committees/roll-call-votes/vote-list/vote-summary?committeecode=64&rollcallid=1759&sessYr=2023&sessInd=0"
+
+[roll_calls.votes]
+abney = "Ayes"
+barton = "Nays"
+bellmon = "Ayes"
+brown_amen = "Ayes"
+cephas = "Ayes"
+cooper = "Nays"
+donahue = "Ayes"
+gaydos = "Nays"
+green = "Ayes"
+irvin = "Nays"
+jones_tom = "Nays"
+khan = "Ayes"
+krajewski = "Ayes"
+kutz = "Nays"
+kuzma = "Nays"
+mackenzie = "Nays"
+madsen = "Ayes"
+major = "Nays"
+olsommer = "Not voting"
+powell = "Ayes"
+probst = "Ayes"
+siegel = "Ayes"
+smith_wade_el = "Ayes"
+stender = "Nays"
+sturla = "Ayes"
+twardzik = "Nays"
+
+[[roll_calls]]
+chamber = "house"
+committee_code = 64
+date = "2024-05-21"
+kind = "committee"
+motion = "Report Bill As Amended (passed)"
+rc_number = 1760
+tally = "14-11"
+url = "https://www.palegis.us/house/committees/roll-call-votes/vote-list/vote-summary?committeecode=64&rollcallid=1760&sessYr=2023&sessInd=0"
+
+[roll_calls.votes]
+abney = "Ayes"
+barton = "Nays"
+bellmon = "Ayes"
+brown_amen = "Ayes"
+cephas = "Ayes"
+cooper = "Nays"
+donahue = "Ayes"
+gaydos = "Nays"
+green = "Ayes"
+irvin = "Nays"
+jones_tom = "Nays"
+khan = "Ayes"
+krajewski = "Ayes"
+kutz = "Nays"
+kuzma = "Nays"
+mackenzie = "Nays"
+madsen = "Ayes"
+major = "Nays"
+olsommer = "Not voting"
+powell = "Ayes"
+probst = "Ayes"
+siegel = "Ayes"
+smith_wade_el = "Ayes"
+stender = "Nays"
+sturla = "Ayes"
+twardzik = "Nays"
+
 [[sponsors]]
 member_id = "borowski"
 palegis_name = "BOROWSKI"

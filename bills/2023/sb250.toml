@@ -60,6 +60,121 @@ seq = 1
 pn = "0439"
 seq = 2
 
+[[roll_calls]]
+chamber = "senate"
+committee_code = 41
+date = "2024-03-19"
+kind = "committee"
+motion = "Adopt Amendment"
+rc_number = 793
+tally = "11-0"
+url = "https://www.palegis.us/senate/committees/roll-call-votes/vote-list/vote-summary?committeecode=41&rollcallid=793&sessYr=2023&sessInd=0"
+
+[roll_calls.votes]
+argall = "Ayes"
+boscola = "Ayes"
+cappelletti = "Ayes"
+dush = "Ayes"
+mastriano = "Ayes"
+muth = "Ayes"
+phillips_hill = "Ayes"
+stefano = "Ayes"
+ward_judy = "Ayes"
+ward_kim = "Ayes"
+williams_anthony = "Ayes"
+
+[[roll_calls]]
+chamber = "senate"
+committee_code = 41
+date = "2024-03-19"
+kind = "committee"
+motion = "Reported as Amended"
+rc_number = 794
+tally = "7-4"
+url = "https://www.palegis.us/senate/committees/roll-call-votes/vote-list/vote-summary?committeecode=41&rollcallid=794&sessYr=2023&sessInd=0"
+
+[roll_calls.votes]
+argall = "Ayes"
+boscola = "Nays"
+cappelletti = "Nays"
+dush = "Ayes"
+mastriano = "Ayes"
+muth = "Nays"
+phillips_hill = "Ayes"
+stefano = "Ayes"
+ward_judy = "Ayes"
+ward_kim = "Ayes"
+williams_anthony = "Nays"
+
+[[roll_calls]]
+chamber = "senate"
+committee_code = 41
+date = "2024-03-19"
+kind = "committee"
+motion = "Amendment failed"
+rc_number = 795
+tally = "4-7"
+url = "https://www.palegis.us/senate/committees/roll-call-votes/vote-list/vote-summary?committeecode=41&rollcallid=795&sessYr=2023&sessInd=0"
+
+[roll_calls.votes]
+argall = "Nays"
+boscola = "Ayes"
+cappelletti = "Ayes"
+dush = "Nays"
+mastriano = "Nays"
+muth = "Ayes"
+phillips_hill = "Nays"
+stefano = "Nays"
+ward_judy = "Nays"
+ward_kim = "Nays"
+williams_anthony = "Ayes"
+
+[[roll_calls]]
+chamber = "senate"
+committee_code = 41
+date = "2024-03-19"
+kind = "committee"
+motion = "Amendment failed"
+rc_number = 796
+tally = "4-7"
+url = "https://www.palegis.us/senate/committees/roll-call-votes/vote-list/vote-summary?committeecode=41&rollcallid=796&sessYr=2023&sessInd=0"
+
+[roll_calls.votes]
+argall = "Nays"
+boscola = "Ayes"
+cappelletti = "Ayes"
+dush = "Nays"
+mastriano = "Nays"
+muth = "Ayes"
+phillips_hill = "Nays"
+stefano = "Nays"
+ward_judy = "Nays"
+ward_kim = "Nays"
+williams_anthony = "Ayes"
+
+[[roll_calls]]
+chamber = "senate"
+committee_code = 41
+date = "2024-03-19"
+kind = "committee"
+motion = "Amendment failed"
+rc_number = 797
+tally = "4-7"
+url = "https://www.palegis.us/senate/committees/roll-call-votes/vote-list/vote-summary?committeecode=41&rollcallid=797&sessYr=2023&sessInd=0"
+
+[roll_calls.votes]
+argall = "Nays"
+boscola = "Ayes"
+cappelletti = "Ayes"
+dush = "Nays"
+mastriano = "Nays"
+muth = "Ayes"
+phillips_hill = "Nays"
+stefano = "Nays"
+ward_judy = "Nays"
+ward_kim = "Nays"
+williams_anthony = "Ayes"
+
 [[sponsors]]
 member_id = "dush"
 palegis_name = "DUSH"

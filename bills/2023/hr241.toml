@@ -39,6 +39,42 @@ seq = 3
 pn = "2138"
 seq = 1
 
+[[roll_calls]]
+chamber = "house"
+committee_code = 12
+date = "2023-10-17"
+kind = "committee"
+motion = "Report Bill As Committed (passed)"
+rc_number = 971
+tally = "24-0"
+url = "https://www.palegis.us/house/committees/roll-call-votes/vote-list/vote-summary?committeecode=12&rollcallid=971&sessYr=2023&sessInd=0"
+
+[roll_calls.votes]
+abney = "Ayes"
+ciresi = "Ayes"
+cooper = "Ayes"
+curry = "Ayes"
+d_orsie = "Ayes"
+friel = "Ayes"
+gleim = "Ayes"
+hill_evans = "Ayes"
+isaacson = "Ayes"
+kazeem = "Ayes"
+mackenzie = "Ayes"
+madden = "Ayes"
+mercuri = "Ayes"
+nelson_napoleon = "Ayes"
+ortitay = "Ayes"
+probst = "Ayes"
+rozzi = "Ayes"
+schlegel = "Ayes"
+schweyer = "Ayes"
+scialabba = "Ayes"
+smith_wade_el = "Ayes"
+staats = "Ayes"
+topper = "Ayes"
+watro = "Ayes"
+
 [[sponsors]]
 member_id = "kinsey"
 palegis_name = "KINSEY"

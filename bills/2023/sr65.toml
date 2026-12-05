@@ -39,6 +39,29 @@ seq = 3
 pn = "0402"
 seq = 1
 
+[[roll_calls]]
+chamber = "senate"
+committee_code = 41
+date = "2023-04-24"
+kind = "committee"
+motion = "Reported as Committed"
+rc_number = 82
+tally = "10-0"
+url = "https://www.palegis.us/senate/committees/roll-call-votes/vote-list/vote-summary?committeecode=41&rollcallid=82&sessYr=2023&sessInd=0"
+
+[roll_calls.votes]
+argall = "Ayes"
+boscola = "Ayes"
+cappelletti = "Ayes"
+dush = "Ayes"
+mastriano = "Not voting"
+muth = "Ayes"
+phillips_hill = "Ayes"
+stefano = "Ayes"
+ward_judy = "Ayes"
+ward_kim = "Ayes"
+williams_anthony = "Ayes"
+
 [[sponsors]]
 member_id = "martin"
 palegis_name = "MARTIN"

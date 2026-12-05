@@ -56,6 +56,29 @@ seq = 5
 pn = "1698"
 seq = 1
 
+[[roll_calls]]
+chamber = "senate"
+committee_code = 13
+date = "2024-06-11"
+kind = "committee"
+motion = "Reported as Committed"
+rc_number = 1009
+tally = "11-0"
+url = "https://www.palegis.us/senate/committees/roll-call-votes/vote-list/vote-summary?committeecode=13&rollcallid=1009&sessYr=2023&sessInd=0"
+
+[roll_calls.votes]
+baker = "Ayes"
+bartolotta = "Ayes"
+brown_rosemary = "Ayes"
+dillon = "Ayes"
+disanto = "Ayes"
+flynn = "Ayes"
+kane = "Ayes"
+laughlin = "Ayes"
+robinson = "Ayes"
+tartaglione = "Ayes"
+ward_kim = "Ayes"
+
 [[sponsors]]
 member_id = "brooks"
 palegis_name = "BROOKS"

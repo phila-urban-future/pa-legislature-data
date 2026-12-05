@@ -47,6 +47,43 @@ seq = 4
 pn = "3618"
 seq = 1
 
+[[roll_calls]]
+chamber = "house"
+committee_code = 12
+date = "2024-10-07"
+kind = "committee"
+motion = "Report Bill As Committed (passed)"
+rc_number = 2493
+tally = "14-11"
+url = "https://www.palegis.us/house/committees/roll-call-votes/vote-list/vote-summary?committeecode=12&rollcallid=2493&sessYr=2023&sessInd=0"
+
+[roll_calls.votes]
+abney = "Ayes"
+ciresi = "Ayes"
+cooper = "Nays"
+curry = "Ayes"
+d_orsie = "Nays"
+friel = "Ayes"
+gleim = "Nays"
+isaacson = "Ayes"
+kazeem = "Ayes"
+mackenzie = "Nays"
+mercuri = "Nays"
+nelson_napoleon = "Ayes"
+ortitay = "Nays"
+probst = "Ayes"
+prokopiak = "Ayes"
+rozzi = "Ayes"
+schlegel = "Nays"
+schweyer = "Ayes"
+scialabba = "Nays"
+smith_wade_el = "Ayes"
+staats = "Nays"
+takac = "Ayes"
+topper = "Nays"
+watro = "Nays"
+young = "Ayes"
+
 [[sponsors]]
 member_id = "probst"
 palegis_name = "PROBST"

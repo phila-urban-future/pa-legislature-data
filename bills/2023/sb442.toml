@@ -68,6 +68,58 @@ seq = 1
 pn = "0427"
 seq = 2
 
+[[roll_calls]]
+chamber = "senate"
+committee_code = 37
+date = "2023-06-27"
+kind = "committee"
+motion = "Adopt Amendment"
+rc_number = 374
+tally = "13-0"
+url = "https://www.palegis.us/senate/committees/roll-call-votes/vote-list/vote-summary?committeecode=37&rollcallid=374&sessYr=2023&sessInd=0"
+
+[roll_calls.votes]
+baker = "Ayes"
+boscola = "Ayes"
+brewster = "Ayes"
+disanto = "Ayes"
+gebhard = "Ayes"
+laughlin = "Not voting"
+phillips_hill = "Ayes"
+robinson = "Ayes"
+santarsiero = "Ayes"
+street = "Ayes"
+vogel = "Ayes"
+ward_kim = "Ayes"
+williams_anthony = "Ayes"
+yaw = "Ayes"
+
+[[roll_calls]]
+chamber = "senate"
+committee_code = 37
+date = "2023-06-27"
+kind = "committee"
+motion = "Reported as Amended"
+rc_number = 375
+tally = "13-0"
+url = "https://www.palegis.us/senate/committees/roll-call-votes/vote-list/vote-summary?committeecode=37&rollcallid=375&sessYr=2023&sessInd=0"
+
+[roll_calls.votes]
+baker = "Ayes"
+boscola = "Ayes"
+brewster = "Ayes"
+disanto = "Ayes"
+gebhard = "Ayes"
+laughlin = "Not voting"
+phillips_hill = "Ayes"
+robinson = "Ayes"
+santarsiero = "Ayes"
+street = "Ayes"
+vogel = "Ayes"
+ward_kim = "Ayes"
+williams_anthony = "Ayes"
+yaw = "Ayes"
+
 [[sponsors]]
 member_id = "santarsiero"
 palegis_name = "SANTARSIERO"

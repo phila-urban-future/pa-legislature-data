@@ -47,6 +47,43 @@ seq = 4
 pn = "0252"
 seq = 1
 
+[[roll_calls]]
+chamber = "house"
+committee_code = 36
+date = "2023-11-14"
+kind = "committee"
+motion = "Report Bill As Committed (passed)"
+rc_number = 1104
+tally = "24-1"
+url = "https://www.palegis.us/house/committees/roll-call-votes/vote-list/vote-summary?committeecode=36&rollcallid=1104&sessYr=2023&sessInd=0"
+
+[roll_calls.votes]
+banta = "Ayes"
+barton = "Ayes"
+bonner = "Ayes"
+brennan = "Ayes"
+conklin = "Ayes"
+davanzo = "Ayes"
+fink = "Nays"
+guenst = "Ayes"
+howard = "Ayes"
+keefer_h92 = "Ayes"
+kenyatta = "Ayes"
+madden = "Ayes"
+mcandrew = "Ayes"
+miller_brett = "Ayes"
+probst = "Ayes"
+roae = "Ayes"
+sanchez = "Ayes"
+schemel = "Ayes"
+schmitt = "Ayes"
+shusterman = "Ayes"
+siegel = "Ayes"
+staats = "Ayes"
+waxman = "Ayes"
+webster = "Ayes"
+young = "Ayes"
+
 [[sponsors]]
 member_id = "rabb"
 palegis_name = "RABB"

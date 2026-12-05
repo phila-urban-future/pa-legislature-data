@@ -85,6 +85,94 @@ seq = 1
 pn = "0387"
 seq = 2
 
+[[roll_calls]]
+chamber = "senate"
+committee_code = 3
+date = "2024-07-02"
+kind = "committee"
+motion = "Re-Reported as Committed"
+rc_number = 1178
+tally = "15-9"
+url = "https://www.palegis.us/senate/committees/roll-call-votes/vote-list/vote-summary?committeecode=3&rollcallid=1178&sessYr=2023&sessInd=0"
+
+[roll_calls.votes]
+brown_rosemary = "Ayes"
+coleman = "Ayes"
+costa = "Nays"
+culver = "Ayes"
+dush = "Ayes"
+farry = "Ayes"
+haywood = "Nays"
+hughes = "Nays"
+kearney = "Nays"
+langerholc = "Ayes"
+martin = "Ayes"
+miller_nick = "Nays"
+pennycuick = "Ayes"
+phillips_hill = "Ayes"
+pittman = "Ayes"
+robinson = "Ayes"
+rothman = "Ayes"
+santarsiero = "Nays"
+saval = "Nays"
+schwank = "Nays"
+stefano = "Ayes"
+street = "Nays"
+vogel = "Ayes"
+ward_kim = "Ayes"
+
+[[roll_calls]]
+chamber = "senate"
+committee_code = 7
+date = "2024-07-01"
+kind = "committee"
+motion = "Adopt Amendment"
+rc_number = 1174
+tally = "8-6"
+url = "https://www.palegis.us/senate/committees/roll-call-votes/vote-list/vote-summary?committeecode=7&rollcallid=1174&sessYr=2023&sessInd=0"
+
+[roll_calls.votes]
+aument = "Ayes"
+boscola = "Nays"
+coleman = "Nays"
+collett = "Nays"
+dillon = "Nays"
+farry = "Ayes"
+flynn = "Nays"
+gebhard = "Ayes"
+pennycuick = "Ayes"
+regan = "Ayes"
+robinson = "Ayes"
+santarsiero = "Nays"
+stefano = "Ayes"
+ward_kim = "Ayes"
+
+[[roll_calls]]
+chamber = "senate"
+committee_code = 7
+date = "2024-07-01"
+kind = "committee"
+motion = "Reported as Amended"
+rc_number = 1175
+tally = "9-5"
+url = "https://www.palegis.us/senate/committees/roll-call-votes/vote-list/vote-summary?committeecode=7&rollcallid=1175&sessYr=2023&sessInd=0"
+
+[roll_calls.votes]
+aument = "Ayes"
+boscola = "Nays"
+coleman = "Ayes"
+collett = "Nays"
+dillon = "Nays"
+farry = "Ayes"
+flynn = "Nays"
+gebhard = "Ayes"
+pennycuick = "Ayes"
+regan = "Ayes"
+robinson = "Ayes"
+santarsiero = "Nays"
+stefano = "Ayes"
+ward_kim = "Ayes"
+
 [[sponsors]]
 member_id = "bartolotta"
 palegis_name = "BARTOLOTTA"

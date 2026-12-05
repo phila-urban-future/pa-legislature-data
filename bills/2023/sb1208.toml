@@ -47,6 +47,29 @@ seq = 4
 pn = "1756"
 seq = 1
 
+[[roll_calls]]
+chamber = "senate"
+committee_code = 23
+date = "2024-06-25"
+kind = "committee"
+motion = "Reported as Committed"
+rc_number = 1098
+tally = "7-4"
+url = "https://www.palegis.us/senate/committees/roll-call-votes/vote-list/vote-summary?committeecode=23&rollcallid=1098&sessYr=2023&sessInd=0"
+
+[roll_calls.votes]
+argall = "Ayes"
+aument = "Ayes"
+brooks = "Ayes"
+coleman = "Ayes"
+comitta = "Nays"
+disanto = "Ayes"
+kearney = "Nays"
+mastriano = "Ayes"
+ward_kim = "Ayes"
+williams_anthony = "Nays"
+williams_lindsey = "Nays"
+
 [[sponsors]]
 member_id = "aument"
 palegis_name = "AUMENT"

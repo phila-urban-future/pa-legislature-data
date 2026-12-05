@@ -56,6 +56,32 @@ seq = 5
 pn = "1269"
 seq = 1
 
+[[roll_calls]]
+chamber = "senate"
+committee_code = 7
+date = "2023-12-13"
+kind = "committee"
+motion = "Reported as Committed"
+rc_number = 715
+tally = "14-0"
+url = "https://www.palegis.us/senate/committees/roll-call-votes/vote-list/vote-summary?committeecode=7&rollcallid=715&sessYr=2023&sessInd=0"
+
+[roll_calls.votes]
+aument = "Ayes"
+boscola = "Ayes"
+coleman = "Ayes"
+collett = "Ayes"
+dillon = "Ayes"
+farry = "Ayes"
+flynn = "Ayes"
+gebhard = "Ayes"
+pennycuick = "Ayes"
+regan = "Ayes"
+robinson = "Ayes"
+santarsiero = "Ayes"
+stefano = "Ayes"
+ward_kim = "Ayes"
+
 [[sponsors]]
 member_id = "stefano"
 palegis_name = "STEFANO"

@@ -107,6 +107,52 @@ seq = 1
 pn = "0318"
 seq = 2
 
+[[roll_calls]]
+chamber = "senate"
+committee_code = 23
+date = "2023-06-19"
+kind = "committee"
+motion = "Adopt Amendment"
+rc_number = 255
+tally = "11-0"
+url = "https://www.palegis.us/senate/committees/roll-call-votes/vote-list/vote-summary?committeecode=23&rollcallid=255&sessYr=2023&sessInd=0"
+
+[roll_calls.votes]
+argall = "Ayes"
+aument = "Ayes"
+brooks = "Ayes"
+coleman = "Ayes"
+comitta = "Ayes"
+disanto = "Ayes"
+kearney = "Ayes"
+mastriano = "Ayes"
+ward_kim = "Ayes"
+williams_anthony = "Ayes"
+williams_lindsey = "Ayes"
+
+[[roll_calls]]
+chamber = "senate"
+committee_code = 23
+date = "2023-06-19"
+kind = "committee"
+motion = "Reported as Amended"
+rc_number = 257
+tally = "11-0"
+url = "https://www.palegis.us/senate/committees/roll-call-votes/vote-list/vote-summary?committeecode=23&rollcallid=257&sessYr=2023&sessInd=0"
+
+[roll_calls.votes]
+argall = "Ayes"
+aument = "Ayes"
+brooks = "Ayes"
+coleman = "Ayes"
+comitta = "Ayes"
+disanto = "Ayes"
+kearney = "Ayes"
+mastriano = "Ayes"
+ward_kim = "Ayes"
+williams_anthony = "Ayes"
+williams_lindsey = "Ayes"
+
 [[sponsors]]
 member_id = "brown_rosemary"
 palegis_name = "BROWN"

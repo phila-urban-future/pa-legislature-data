@@ -60,6 +60,72 @@ seq = 1
 pn = "1578"
 seq = 2
 
+[[roll_calls]]
+chamber = "senate"
+committee_code = 21
+date = "2024-06-11"
+kind = "committee"
+motion = "Adopt Amendment"
+rc_number = 1013
+tally = "10-0"
+url = "https://www.palegis.us/senate/committees/roll-call-votes/vote-list/vote-summary?committeecode=21&rollcallid=1013&sessYr=2023&sessInd=0"
+
+[roll_calls.votes]
+bartolotta = "Ayes"
+brooks = "Ayes"
+dush = "Ayes"
+kane = "Ayes"
+langerholc = "Ayes"
+mastriano = "Ayes"
+muth = "Ayes"
+tartaglione = "Ayes"
+ward_kim = "Ayes"
+williams_lindsey = "Ayes"
+
+[[roll_calls]]
+chamber = "senate"
+committee_code = 21
+date = "2024-06-11"
+kind = "committee"
+motion = "Adopt Amendment"
+rc_number = 1014
+tally = "10-0"
+url = "https://www.palegis.us/senate/committees/roll-call-votes/vote-list/vote-summary?committeecode=21&rollcallid=1014&sessYr=2023&sessInd=0"
+
+[roll_calls.votes]
+bartolotta = "Ayes"
+brooks = "Ayes"
+dush = "Ayes"
+kane = "Ayes"
+langerholc = "Ayes"
+mastriano = "Ayes"
+muth = "Ayes"
+tartaglione = "Ayes"
+ward_kim = "Ayes"
+williams_lindsey = "Ayes"
+
+[[roll_calls]]
+chamber = "senate"
+committee_code = 21
+date = "2024-06-11"
+kind = "committee"
+motion = "Reported as Amended"
+rc_number = 1015
+tally = "10-0"
+url = "https://www.palegis.us/senate/committees/roll-call-votes/vote-list/vote-summary?committeecode=21&rollcallid=1015&sessYr=2023&sessInd=0"
+
+[roll_calls.votes]
+bartolotta = "Ayes"
+brooks = "Ayes"
+dush = "Ayes"
+kane = "Ayes"
+langerholc = "Ayes"
+mastriano = "Ayes"
+muth = "Ayes"
+tartaglione = "Ayes"
+ward_kim = "Ayes"
+williams_lindsey = "Ayes"
+
 [[sponsors]]
 member_id = "mastriano"
 palegis_name = "MASTRIANO"

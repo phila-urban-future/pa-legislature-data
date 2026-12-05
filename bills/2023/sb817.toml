@@ -56,6 +56,29 @@ seq = 5
 pn = "0894"
 seq = 1
 
+[[roll_calls]]
+chamber = "senate"
+committee_code = 33
+date = "2023-06-20"
+kind = "committee"
+motion = "Reported as Committed"
+rc_number = 283
+tally = "11-0"
+url = "https://www.palegis.us/senate/committees/roll-call-votes/vote-list/vote-summary?committeecode=33&rollcallid=283&sessYr=2023&sessInd=0"
+
+[roll_calls.votes]
+brooks = "Ayes"
+cappelletti = "Ayes"
+collett = "Ayes"
+culver = "Ayes"
+farry = "Ayes"
+haywood = "Ayes"
+hutchinson = "Ayes"
+schwank = "Ayes"
+stefano = "Ayes"
+ward_judy = "Ayes"
+ward_kim = "Ayes"
+
 [[sponsors]]
 member_id = "brooks"
 palegis_name = "BROOKS"

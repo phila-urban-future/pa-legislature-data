@@ -39,6 +39,43 @@ seq = 3
 pn = "2110"
 seq = 1
 
+[[roll_calls]]
+chamber = "house"
+committee_code = 55
+date = "2023-10-18"
+kind = "committee"
+motion = "Report Bill As Committed (passed)"
+rc_number = 1005
+tally = "25-0"
+url = "https://www.palegis.us/house/committees/roll-call-votes/vote-list/vote-summary?committeecode=55&rollcallid=1005&sessYr=2023&sessInd=0"
+
+[roll_calls.votes]
+benham = "Ayes"
+bonner = "Ayes"
+borowicz = "Ayes"
+borowski = "Ayes"
+boyd = "Ayes"
+brown_marla = "Ayes"
+fiedler = "Ayes"
+frankel = "Ayes"
+gergely = "Ayes"
+keefer_h92 = "Ayes"
+khan = "Ayes"
+kosierowski = "Ayes"
+krajewski = "Ayes"
+mayes = "Ayes"
+otten = "Ayes"
+rapp = "Ayes"
+rossi = "Ayes"
+rowe = "Ayes"
+sanchez = "Ayes"
+schemel = "Ayes"
+shusterman = "Ayes"
+stehr = "Ayes"
+twardzik = "Ayes"
+venkat = "Ayes"
+zimmerman = "Ayes"
+
 [[sponsors]]
 member_id = "mackenzie"
 palegis_name = "M. MACKENZIE"

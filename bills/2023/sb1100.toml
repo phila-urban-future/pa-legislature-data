@@ -59,6 +59,52 @@ seq = 1
 pn = "1611"
 seq = 2
 
+[[roll_calls]]
+chamber = "senate"
+committee_code = 23
+date = "2024-10-09"
+kind = "committee"
+motion = "Adopt Amendment"
+rc_number = 1364
+tally = "7-4"
+url = "https://www.palegis.us/senate/committees/roll-call-votes/vote-list/vote-summary?committeecode=23&rollcallid=1364&sessYr=2023&sessInd=0"
+
+[roll_calls.votes]
+argall = "Ayes"
+aument = "Ayes"
+brooks = "Ayes"
+coleman = "Ayes"
+comitta = "Nays"
+disanto = "Ayes"
+kearney = "Nays"
+mastriano = "Ayes"
+ward_kim = "Ayes"
+williams_anthony = "Nays"
+williams_lindsey = "Nays"
+
+[[roll_calls]]
+chamber = "senate"
+committee_code = 23
+date = "2024-10-09"
+kind = "committee"
+motion = "Reported as Amended"
+rc_number = 1365
+tally = "7-4"
+url = "https://www.palegis.us/senate/committees/roll-call-votes/vote-list/vote-summary?committeecode=23&rollcallid=1365&sessYr=2023&sessInd=0"
+
+[roll_calls.votes]
+argall = "Ayes"
+aument = "Ayes"
+brooks = "Ayes"
+coleman = "Ayes"
+comitta = "Nays"
+disanto = "Ayes"
+kearney = "Nays"
+mastriano = "Ayes"
+ward_kim = "Ayes"
+williams_anthony = "Nays"
+williams_lindsey = "Nays"
+
 [[sponsors]]
 member_id = "mastriano"
 palegis_name = "MASTRIANO"

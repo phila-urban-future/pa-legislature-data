@@ -77,6 +77,88 @@ seq = 1
 pn = "0890"
 seq = 2
 
+[[roll_calls]]
+chamber = "senate"
+committee_code = 3
+date = "2023-06-28"
+kind = "committee"
+motion = "Re-Reported as Committed"
+rc_number = 417
+tally = "15-9"
+url = "https://www.palegis.us/senate/committees/roll-call-votes/vote-list/vote-summary?committeecode=3&rollcallid=417&sessYr=2023&sessInd=0"
+
+[roll_calls.votes]
+aument = "Ayes"
+brown_rosemary = "Ayes"
+costa = "Nays"
+culver = "Ayes"
+dush = "Ayes"
+farry = "Ayes"
+haywood = "Nays"
+hughes = "Nays"
+kearney = "Nays"
+langerholc = "Ayes"
+martin = "Ayes"
+miller_nick = "Nays"
+pennycuick = "Ayes"
+phillips_hill = "Ayes"
+pittman = "Ayes"
+robinson = "Ayes"
+rothman = "Ayes"
+santarsiero = "Nays"
+saval = "Nays"
+schwank = "Nays"
+stefano = "Ayes"
+street = "Nays"
+vogel = "Ayes"
+ward_kim = "Ayes"
+
+[[roll_calls]]
+chamber = "senate"
+committee_code = 41
+date = "2023-06-26"
+kind = "committee"
+motion = "Reported as Amended"
+rc_number = 355
+tally = "10-1"
+url = "https://www.palegis.us/senate/committees/roll-call-votes/vote-list/vote-summary?committeecode=41&rollcallid=355&sessYr=2023&sessInd=0"
+
+[roll_calls.votes]
+argall = "Ayes"
+boscola = "Ayes"
+cappelletti = "Ayes"
+dush = "Ayes"
+mastriano = "Ayes"
+muth = "Nays"
+phillips_hill = "Ayes"
+stefano = "Ayes"
+ward_judy = "Ayes"
+ward_kim = "Ayes"
+williams_anthony = "Ayes"
+
+[[roll_calls]]
+chamber = "senate"
+committee_code = 41
+date = "2023-06-26"
+kind = "committee"
+motion = "Reported as Amended"
+rc_number = 356
+tally = "7-4"
+url = "https://www.palegis.us/senate/committees/roll-call-votes/vote-list/vote-summary?committeecode=41&rollcallid=356&sessYr=2023&sessInd=0"
+
+[roll_calls.votes]
+argall = "Ayes"
+boscola = "Nays"
+cappelletti = "Nays"
+dush = "Ayes"
+mastriano = "Ayes"
+muth = "Nays"
+phillips_hill = "Ayes"
+stefano = "Ayes"
+ward_judy = "Ayes"
+ward_kim = "Ayes"
+williams_anthony = "Nays"
+
 [[sponsors]]
 member_id = "dush"
 palegis_name = "DUSH"

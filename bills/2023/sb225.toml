@@ -60,6 +60,52 @@ seq = 1
 pn = "0852"
 seq = 2
 
+[[roll_calls]]
+chamber = "senate"
+committee_code = 15
+date = "2023-06-21"
+kind = "committee"
+motion = "Adopt Amendment"
+rc_number = 305
+tally = "11-0"
+url = "https://www.palegis.us/senate/committees/roll-call-votes/vote-list/vote-summary?committeecode=15&rollcallid=305&sessYr=2023&sessInd=0"
+
+[roll_calls.votes]
+brewster = "Ayes"
+brown_rosemary = "Ayes"
+coleman = "Ayes"
+comitta = "Ayes"
+dush = "Ayes"
+fontana = "Ayes"
+hutchinson = "Ayes"
+kearney = "Ayes"
+regan = "Ayes"
+robinson = "Ayes"
+ward_kim = "Ayes"
+
+[[roll_calls]]
+chamber = "senate"
+committee_code = 15
+date = "2023-06-21"
+kind = "committee"
+motion = "Reported as Amended"
+rc_number = 306
+tally = "11-0"
+url = "https://www.palegis.us/senate/committees/roll-call-votes/vote-list/vote-summary?committeecode=15&rollcallid=306&sessYr=2023&sessInd=0"
+
+[roll_calls.votes]
+brewster = "Ayes"
+brown_rosemary = "Ayes"
+coleman = "Ayes"
+comitta = "Ayes"
+dush = "Ayes"
+fontana = "Ayes"
+hutchinson = "Ayes"
+kearney = "Ayes"
+regan = "Ayes"
+robinson = "Ayes"
+ward_kim = "Ayes"
+
 [[sponsors]]
 member_id = "dush"
 palegis_name = "DUSH"

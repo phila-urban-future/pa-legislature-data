@@ -31,6 +31,80 @@ seq = 2
 pn = "3127"
 seq = 1
 
+[[roll_calls]]
+chamber = "house"
+committee_code = 6
+date = "2024-10-01"
+kind = "committee"
+motion = "Re-refer Bill To Another Committee (passed)"
+rc_number = 2415
+tally = "11-14"
+url = "https://www.palegis.us/house/committees/roll-call-votes/vote-list/vote-summary?committeecode=6&rollcallid=2415&sessYr=2023&sessInd=0"
+
+[roll_calls.votes]
+armanini = "Ayes"
+bellmon = "Nays"
+bernstine = "Ayes"
+brown_amen = "Nays"
+brown_marla = "Ayes"
+carroll = "Nays"
+cepeda_freytiz = "Nays"
+conklin = "Nays"
+d_orsie = "Ayes"
+emrick = "Ayes"
+gaydos = "Ayes"
+kenyatta = "Nays"
+kephart = "Ayes"
+munroe = "Nays"
+parker = "Nays"
+pielli = "Nays"
+pisciottano_h38 = "Nays"
+powell = "Nays"
+rabb = "Nays"
+salisbury = "Nays"
+scheuren = "Ayes"
+stambaugh = "Ayes"
+stender = "Ayes"
+twardzik = "Ayes"
+waxman = "Nays"
+
+[[roll_calls]]
+chamber = "house"
+committee_code = 6
+date = "2024-10-01"
+kind = "committee"
+motion = "Report Bill As Committed (passed)"
+rc_number = 2416
+tally = "24-1"
+url = "https://www.palegis.us/house/committees/roll-call-votes/vote-list/vote-summary?committeecode=6&rollcallid=2416&sessYr=2023&sessInd=0"
+
+[roll_calls.votes]
+armanini = "Nays"
+bellmon = "Ayes"
+bernstine = "Ayes"
+brown_amen = "Ayes"
+brown_marla = "Ayes"
+carroll = "Ayes"
+cepeda_freytiz = "Ayes"
+conklin = "Ayes"
+d_orsie = "Ayes"
+emrick = "Ayes"
+gaydos = "Ayes"
+kenyatta = "Ayes"
+kephart = "Ayes"
+munroe = "Ayes"
+parker = "Ayes"
+pielli = "Ayes"
+pisciottano_h38 = "Ayes"
+powell = "Ayes"
+rabb = "Ayes"
+salisbury = "Ayes"
+scheuren = "Ayes"
+stambaugh = "Ayes"
+stender = "Ayes"
+twardzik = "Ayes"
+waxman = "Ayes"
+
 [[sponsors]]
 member_id = "conklin"
 palegis_name = "CONKLIN"

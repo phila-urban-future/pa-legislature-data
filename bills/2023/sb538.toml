@@ -60,6 +60,52 @@ seq = 1
 pn = "0581"
 seq = 2
 
+[[roll_calls]]
+chamber = "senate"
+committee_code = 29
+date = "2023-06-21"
+kind = "committee"
+motion = "Adopt Amendment"
+rc_number = 299
+tally = "10-1"
+url = "https://www.palegis.us/senate/committees/roll-call-votes/vote-list/vote-summary?committeecode=29&rollcallid=299&sessYr=2023&sessInd=0"
+
+[roll_calls.votes]
+brewster = "Ayes"
+culver = "Ayes"
+dillon = "Ayes"
+farry = "Ayes"
+flynn = "Ayes"
+gebhard = "Ayes"
+regan = "Ayes"
+robinson = "Ayes"
+tartaglione = "Ayes"
+ward_judy = "Nays"
+ward_kim = "Ayes"
+
+[[roll_calls]]
+chamber = "senate"
+committee_code = 29
+date = "2023-06-21"
+kind = "committee"
+motion = "Reported as Amended"
+rc_number = 300
+tally = "10-1"
+url = "https://www.palegis.us/senate/committees/roll-call-votes/vote-list/vote-summary?committeecode=29&rollcallid=300&sessYr=2023&sessInd=0"
+
+[roll_calls.votes]
+brewster = "Ayes"
+culver = "Ayes"
+dillon = "Ayes"
+farry = "Ayes"
+flynn = "Ayes"
+gebhard = "Ayes"
+regan = "Ayes"
+robinson = "Ayes"
+tartaglione = "Ayes"
+ward_judy = "Nays"
+ward_kim = "Ayes"
+
 [[sponsors]]
 member_id = "laughlin"
 palegis_name = "LAUGHLIN"

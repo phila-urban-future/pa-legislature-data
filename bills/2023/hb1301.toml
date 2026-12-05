@@ -47,6 +47,43 @@ seq = 4
 pn = "1420"
 seq = 1
 
+[[roll_calls]]
+chamber = "house"
+committee_code = 30
+date = "2023-10-18"
+kind = "committee"
+motion = "Report Bill As Committed (passed)"
+rc_number = 1024
+tally = "25-0"
+url = "https://www.palegis.us/house/committees/roll-call-votes/vote-list/vote-summary?committeecode=30&rollcallid=1024&sessYr=2023&sessInd=0"
+
+[roll_calls.votes]
+adams = "Ayes"
+banta = "Ayes"
+borowski = "Ayes"
+cerrato = "Ayes"
+donahue = "Ayes"
+fink = "Ayes"
+fleming = "Ayes"
+freeman = "Ayes"
+hanbidge = "Ayes"
+hill_evans = "Ayes"
+james = "Ayes"
+jones_tom = "Ayes"
+kazeem = "Ayes"
+kuzma = "Ayes"
+madsen = "Ayes"
+miller_brett = "Ayes"
+munroe = "Ayes"
+probst = "Ayes"
+rader = "Ayes"
+ryncavage = "Ayes"
+salisbury = "Ayes"
+sappey = "Ayes"
+smith_wade_el = "Ayes"
+watro = "Ayes"
+wentling = "Ayes"
+
 [[sponsors]]
 member_id = "zimmerman"
 palegis_name = "ZIMMERMAN"

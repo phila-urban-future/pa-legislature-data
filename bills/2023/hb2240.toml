@@ -47,6 +47,43 @@ seq = 4
 pn = "3000"
 seq = 1
 
+[[roll_calls]]
+chamber = "house"
+committee_code = 30
+date = "2024-09-25"
+kind = "committee"
+motion = "Report Bill As Committed (passed)"
+rc_number = 2357
+tally = "14-11"
+url = "https://www.palegis.us/house/committees/roll-call-votes/vote-list/vote-summary?committeecode=30&rollcallid=2357&sessYr=2023&sessInd=0"
+
+[roll_calls.votes]
+banta = "Nays"
+borowski = "Ayes"
+cerrato = "Ayes"
+donahue = "Ayes"
+fink = "Nays"
+fleming = "Ayes"
+freeman = "Ayes"
+fritz = "Nays"
+hanbidge = "Ayes"
+james = "Nays"
+jones_tom = "Nays"
+kazeem = "Ayes"
+kuzma = "Nays"
+madsen = "Ayes"
+miller_brett = "Nays"
+munroe = "Ayes"
+probst = "Ayes"
+prokopiak = "Ayes"
+rader = "Nays"
+ryncavage = "Nays"
+salisbury = "Ayes"
+sappey = "Ayes"
+smith_wade_el = "Ayes"
+watro = "Nays"
+wentling = "Nays"
+
 [[sponsors]]
 member_id = "brennan"
 palegis_name = "BRENNAN"

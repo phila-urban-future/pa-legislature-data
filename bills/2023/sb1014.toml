@@ -51,6 +51,58 @@ seq = 1
 pn = "1295"
 seq = 2
 
+[[roll_calls]]
+chamber = "senate"
+committee_code = 31
+date = "2024-02-05"
+kind = "committee"
+motion = "Adopt Amendment"
+rc_number = 740
+tally = "9-5"
+url = "https://www.palegis.us/senate/committees/roll-call-votes/vote-list/vote-summary?committeecode=31&rollcallid=740&sessYr=2023&sessInd=0"
+
+[roll_calls.votes]
+boscola = "Nays"
+brown_rosemary = "Ayes"
+dillon = "Nays"
+farry = "Ayes"
+fontana = "Nays"
+gebhard = "Ayes"
+laughlin = "Ayes"
+miller_nick = "Nays"
+regan = "Ayes"
+robinson = "Ayes"
+stefano = "Ayes"
+ward_kim = "Ayes"
+williams_anthony = "Nays"
+yaw = "Ayes"
+
+[[roll_calls]]
+chamber = "senate"
+committee_code = 31
+date = "2024-02-05"
+kind = "committee"
+motion = "Adopt Amendment"
+rc_number = 741
+tally = "9-5"
+url = "https://www.palegis.us/senate/committees/roll-call-votes/vote-list/vote-summary?committeecode=31&rollcallid=741&sessYr=2023&sessInd=0"
+
+[roll_calls.votes]
+boscola = "Nays"
+brown_rosemary = "Ayes"
+dillon = "Nays"
+farry = "Ayes"
+fontana = "Nays"
+gebhard = "Ayes"
+laughlin = "Ayes"
+miller_nick = "Nays"
+regan = "Ayes"
+robinson = "Ayes"
+stefano = "Ayes"
+ward_kim = "Ayes"
+williams_anthony = "Nays"
+yaw = "Ayes"
+
 [[sponsors]]
 member_id = "laughlin"
 palegis_name = "LAUGHLIN"

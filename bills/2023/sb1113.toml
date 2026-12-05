@@ -60,6 +60,58 @@ seq = 1
 pn = "1463"
 seq = 2
 
+[[roll_calls]]
+chamber = "senate"
+committee_code = 19
+date = "2024-10-09"
+kind = "committee"
+motion = "Adopt Amendment"
+rc_number = 1371
+tally = "12-2"
+url = "https://www.palegis.us/senate/committees/roll-call-votes/vote-list/vote-summary?committeecode=19&rollcallid=1371&sessYr=2023&sessInd=0"
+
+[roll_calls.votes]
+argall = "Ayes"
+bartolotta = "Ayes"
+brewster = "Ayes"
+brown_rosemary = "Ayes"
+disanto = "Nays"
+flynn = "Ayes"
+kane = "Nays"
+kearney = "Ayes"
+langerholc = "Ayes"
+rothman = "Ayes"
+stefano = "Ayes"
+vogel = "Ayes"
+ward_kim = "Ayes"
+williams_lindsey = "Ayes"
+
+[[roll_calls]]
+chamber = "senate"
+committee_code = 19
+date = "2024-10-09"
+kind = "committee"
+motion = "Reported as Amended"
+rc_number = 1372
+tally = "10-4"
+url = "https://www.palegis.us/senate/committees/roll-call-votes/vote-list/vote-summary?committeecode=19&rollcallid=1372&sessYr=2023&sessInd=0"
+
+[roll_calls.votes]
+argall = "Ayes"
+bartolotta = "Ayes"
+brewster = "Ayes"
+brown_rosemary = "Ayes"
+disanto = "Nays"
+flynn = "Ayes"
+kane = "Nays"
+kearney = "Nays"
+langerholc = "Ayes"
+rothman = "Ayes"
+stefano = "Ayes"
+vogel = "Ayes"
+ward_kim = "Ayes"
+williams_lindsey = "Nays"
+
 [[sponsors]]
 member_id = "stefano"
 palegis_name = "STEFANO"

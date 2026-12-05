@@ -39,6 +39,43 @@ seq = 3
 pn = "3060"
 seq = 1
 
+[[roll_calls]]
+chamber = "house"
+committee_code = 36
+date = "2024-06-03"
+kind = "committee"
+motion = "Report Bill As Committed (passed)"
+rc_number = 1804
+tally = "15-10"
+url = "https://www.palegis.us/house/committees/roll-call-votes/vote-list/vote-summary?committeecode=36&rollcallid=1804&sessYr=2023&sessInd=0"
+
+[roll_calls.votes]
+banta = "Nays"
+barton = "Nays"
+bonner = "Ayes"
+boyd = "Ayes"
+brennan = "Ayes"
+davanzo = "Nays"
+fink = "Nays"
+gergely = "Ayes"
+guenst = "Ayes"
+hill_evans = "Ayes"
+howard = "Ayes"
+keefer_h92 = "Nays"
+kenyatta = "Ayes"
+miller_brett = "Nays"
+probst = "Ayes"
+roae = "Nays"
+sanchez = "Ayes"
+schemel = "Nays"
+schmitt = "Nays"
+shusterman = "Ayes"
+siegel = "Ayes"
+staats = "Nays"
+waxman = "Ayes"
+webster = "Ayes"
+young = "Ayes"
+
 [[sponsors]]
 member_id = "benham"
 palegis_name = "BENHAM"

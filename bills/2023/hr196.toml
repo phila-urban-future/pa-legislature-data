@@ -39,6 +39,43 @@ seq = 3
 pn = "1959"
 seq = 1
 
+[[roll_calls]]
+chamber = "house"
+committee_code = 63
+date = "2023-10-03"
+kind = "committee"
+motion = "Report Bill As Committed (passed)"
+rc_number = 884
+tally = "25-0"
+url = "https://www.palegis.us/house/committees/roll-call-votes/vote-list/vote-summary?committeecode=63&rollcallid=884&sessYr=2023&sessInd=0"
+
+[roll_calls.votes]
+adams = "Ayes"
+borowski = "Ayes"
+burgos = "Ayes"
+cephas = "Ayes"
+ciresi = "Ayes"
+gallagher = "Ayes"
+gergely = "Ayes"
+hogan = "Ayes"
+isaacson = "Ayes"
+kaufer = "Ayes"
+malagari = "Ayes"
+markosek = "Ayes"
+marshall = "Ayes"
+matzie = "Ayes"
+mehaffie = "Ayes"
+mihalek = "Ayes"
+miller_brett = "Ayes"
+mullins = "Ayes"
+munroe = "Ayes"
+pisciottano_h38 = "Ayes"
+ryncavage = "Ayes"
+steele = "Ayes"
+tomlinson = "Ayes"
+warner = "Ayes"
+williams_craig = "Ayes"
+
 [[sponsors]]
 member_id = "matzie"
 palegis_name = "MATZIE"

@@ -51,6 +51,58 @@ seq = 1
 pn = "0131"
 seq = 2
 
+[[roll_calls]]
+chamber = "senate"
+committee_code = 39
+date = "2023-06-06"
+kind = "committee"
+motion = "Reported as Amended"
+rc_number = 219
+tally = "13-0"
+url = "https://www.palegis.us/senate/committees/roll-call-votes/vote-list/vote-summary?committeecode=39&rollcallid=219&sessYr=2023&sessInd=0"
+
+[roll_calls.votes]
+baker = "Ayes"
+bartolotta = "Ayes"
+brown_rosemary = "Ayes"
+cappelletti = "Ayes"
+collett = "Ayes"
+dush = "Ayes"
+haywood = "Not voting"
+langerholc = "Ayes"
+pennycuick = "Ayes"
+regan = "Ayes"
+santarsiero = "Ayes"
+saval = "Ayes"
+ward_kim = "Ayes"
+yaw = "Ayes"
+
+[[roll_calls]]
+chamber = "senate"
+committee_code = 39
+date = "2023-06-06"
+kind = "committee"
+motion = "Adopt Amendment"
+rc_number = 223
+tally = "13-0"
+url = "https://www.palegis.us/senate/committees/roll-call-votes/vote-list/vote-summary?committeecode=39&rollcallid=223&sessYr=2023&sessInd=0"
+
+[roll_calls.votes]
+baker = "Ayes"
+bartolotta = "Ayes"
+brown_rosemary = "Ayes"
+cappelletti = "Ayes"
+collett = "Ayes"
+dush = "Ayes"
+haywood = "Not voting"
+langerholc = "Ayes"
+pennycuick = "Ayes"
+regan = "Ayes"
+santarsiero = "Ayes"
+saval = "Ayes"
+ward_kim = "Ayes"
+yaw = "Ayes"
+
 [[sponsors]]
 member_id = "langerholc"
 palegis_name = "LANGERHOLC"

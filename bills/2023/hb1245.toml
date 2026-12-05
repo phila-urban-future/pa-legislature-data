@@ -47,6 +47,43 @@ seq = 4
 pn = "1345"
 seq = 1
 
+[[roll_calls]]
+chamber = "house"
+committee_code = 60
+date = "2024-02-14"
+kind = "committee"
+motion = "Report Bill As Committed (passed)"
+rc_number = 1314
+tally = "15-10"
+url = "https://www.palegis.us/house/committees/roll-call-votes/vote-list/vote-summary?committeecode=60&rollcallid=1314&sessYr=2023&sessInd=0"
+
+[roll_calls.votes]
+bonner = "Nays"
+briggs = "Ayes"
+donahue = "Ayes"
+ecker = "Nays"
+hamm = "Nays"
+hanbidge = "Ayes"
+hohenstein = "Ayes"
+howard = "Ayes"
+kauffman = "Nays"
+kenyatta = "Ayes"
+kinkead = "Ayes"
+klunk = "Nays"
+leadbeter = "Nays"
+mayes = "Ayes"
+owlett = "Nays"
+pielli = "Ayes"
+rabb = "Ayes"
+rigby = "Ayes"
+rowe = "Nays"
+sanchez = "Ayes"
+schemel = "Nays"
+scialabba = "Nays"
+shusterman = "Ayes"
+warren = "Ayes"
+williams_dan = "Ayes"
+
 [[sponsors]]
 member_id = "innamorato"
 palegis_name = "INNAMORATO"

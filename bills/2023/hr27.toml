@@ -39,6 +39,39 @@ seq = 3
 pn = "0201"
 seq = 1
 
+[[roll_calls]]
+chamber = "house"
+committee_code = 65
+date = "2023-05-03"
+kind = "committee"
+motion = "Report Bill as Committed (passed)"
+rc_number = 163
+tally = "21-0"
+url = "https://www.palegis.us/house/committees/roll-call-votes/vote-list/vote-summary?committeecode=65&rollcallid=163&sessYr=2023&sessInd=0"
+
+[roll_calls.votes]
+armanini = "Ayes"
+barton = "Ayes"
+bellmon = "Ayes"
+brennan = "Ayes"
+cepeda_freytiz = "Ayes"
+cerrato = "Ayes"
+ciresi = "Ayes"
+cook = "Ayes"
+daley = "Ayes"
+hill_evans = "Ayes"
+hogan = "Ayes"
+jones_tom = "Ayes"
+krajewski = "Ayes"
+o_mara = "Ayes"
+oberlander = "Ayes"
+rader = "Ayes"
+sappey = "Ayes"
+smith = "Ayes"
+takac = "Ayes"
+wentling = "Ayes"
+young = "Ayes"
+
 [[sponsors]]
 member_id = "struzzi"
 palegis_name = "STRUZZI"

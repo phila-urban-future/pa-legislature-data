@@ -55,6 +55,29 @@ seq = 5
 pn = "1031"
 seq = 1
 
+[[roll_calls]]
+chamber = "senate"
+committee_code = 29
+date = "2023-10-17"
+kind = "committee"
+motion = "Reported as Committed"
+rc_number = 544
+tally = "7-4"
+url = "https://www.palegis.us/senate/committees/roll-call-votes/vote-list/vote-summary?committeecode=29&rollcallid=544&sessYr=2023&sessInd=0"
+
+[roll_calls.votes]
+brewster = "Nays"
+culver = "Ayes"
+dillon = "Nays"
+farry = "Ayes"
+flynn = "Nays"
+gebhard = "Ayes"
+regan = "Ayes"
+robinson = "Ayes"
+tartaglione = "Nays"
+ward_judy = "Ayes"
+ward_kim = "Ayes"
+
 [[sponsors]]
 member_id = "ward_judy"
 palegis_name = "J. WARD"

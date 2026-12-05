@@ -59,6 +59,80 @@ seq = 1
 pn = "1057"
 seq = 2
 
+[[roll_calls]]
+chamber = "house"
+committee_code = 38
+date = "2024-10-07"
+kind = "committee"
+motion = "Report Bill As Amended (passed)"
+rc_number = 2509
+tally = "22-3"
+url = "https://www.palegis.us/house/committees/roll-call-votes/vote-list/vote-summary?committeecode=38&rollcallid=2509&sessYr=2023&sessInd=0"
+
+[roll_calls.votes]
+bellmon = "Ayes"
+benninghoff = "Ayes"
+cabell = "Ayes"
+curry = "Ayes"
+davanzo = "Nays"
+delloso = "Ayes"
+hohenstein = "Ayes"
+labs = "Ayes"
+madsen = "Ayes"
+markosek = "Ayes"
+mcandrew = "Ayes"
+mullins = "Ayes"
+neilson = "Ayes"
+o_mara = "Ayes"
+ortitay = "Ayes"
+pisciottano_h38 = "Ayes"
+rozzi = "Ayes"
+scheuren = "Ayes"
+schmitt = "Ayes"
+shusterman = "Ayes"
+siegel = "Ayes"
+smith = "Ayes"
+stambaugh = "Nays"
+struzzi = "Nays"
+warner = "Ayes"
+
+[[roll_calls]]
+chamber = "house"
+committee_code = 38
+date = "2024-10-07"
+kind = "committee"
+motion = "Adopt Amendment (passed)"
+rc_number = 2510
+tally = "25-0"
+url = "https://www.palegis.us/house/committees/roll-call-votes/vote-list/vote-summary?committeecode=38&rollcallid=2510&sessYr=2023&sessInd=0"
+
+[roll_calls.votes]
+bellmon = "Ayes"
+benninghoff = "Ayes"
+cabell = "Ayes"
+curry = "Ayes"
+davanzo = "Ayes"
+delloso = "Ayes"
+hohenstein = "Ayes"
+labs = "Ayes"
+madsen = "Ayes"
+markosek = "Ayes"
+mcandrew = "Ayes"
+mullins = "Ayes"
+neilson = "Ayes"
+o_mara = "Ayes"
+ortitay = "Ayes"
+pisciottano_h38 = "Ayes"
+rozzi = "Ayes"
+scheuren = "Ayes"
+schmitt = "Ayes"
+shusterman = "Ayes"
+siegel = "Ayes"
+smith = "Ayes"
+stambaugh = "Ayes"
+struzzi = "Ayes"
+warner = "Ayes"
+
 [[sponsors]]
 member_id = "ciresi"
 palegis_name = "CIRESI"

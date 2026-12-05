@@ -83,6 +83,52 @@ seq = 1
 pn = "0616"
 seq = 2
 
+[[roll_calls]]
+chamber = "senate"
+committee_code = 13
+date = "2023-10-04"
+kind = "committee"
+motion = "Adopt Amendment"
+rc_number = 526
+tally = "9-2"
+url = "https://www.palegis.us/senate/committees/roll-call-votes/vote-list/vote-summary?committeecode=13&rollcallid=526&sessYr=2023&sessInd=0"
+
+[roll_calls.votes]
+baker = "Ayes"
+bartolotta = "Ayes"
+brown_rosemary = "Ayes"
+dillon = "Ayes"
+disanto = "Nays"
+flynn = "Ayes"
+kane = "Ayes"
+laughlin = "Ayes"
+robinson = "Ayes"
+tartaglione = "Nays"
+ward_kim = "Ayes"
+
+[[roll_calls]]
+chamber = "senate"
+committee_code = 13
+date = "2023-10-04"
+kind = "committee"
+motion = "Reported as Amended"
+rc_number = 527
+tally = "10-1"
+url = "https://www.palegis.us/senate/committees/roll-call-votes/vote-list/vote-summary?committeecode=13&rollcallid=527&sessYr=2023&sessInd=0"
+
+[roll_calls.votes]
+baker = "Ayes"
+bartolotta = "Ayes"
+brown_rosemary = "Ayes"
+dillon = "Ayes"
+disanto = "Nays"
+flynn = "Ayes"
+kane = "Ayes"
+laughlin = "Ayes"
+robinson = "Ayes"
+tartaglione = "Ayes"
+ward_kim = "Ayes"
+
 [[sponsors]]
 member_id = "kane"
 palegis_name = "KANE"

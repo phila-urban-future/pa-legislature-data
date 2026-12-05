@@ -51,6 +51,52 @@ seq = 1
 pn = "0343"
 seq = 2
 
+[[roll_calls]]
+chamber = "senate"
+committee_code = 41
+date = "2023-09-19"
+kind = "committee"
+motion = "Adopt Amendment"
+rc_number = 481
+tally = "7-3"
+url = "https://www.palegis.us/senate/committees/roll-call-votes/vote-list/vote-summary?committeecode=41&rollcallid=481&sessYr=2023&sessInd=0"
+
+[roll_calls.votes]
+argall = "Ayes"
+boscola = "Not voting"
+cappelletti = "Nays"
+dush = "Ayes"
+mastriano = "Ayes"
+muth = "Nays"
+phillips_hill = "Ayes"
+stefano = "Ayes"
+ward_judy = "Ayes"
+ward_kim = "Ayes"
+williams_anthony = "Nays"
+
+[[roll_calls]]
+chamber = "senate"
+committee_code = 41
+date = "2023-09-19"
+kind = "committee"
+motion = "Reported as Amended"
+rc_number = 482
+tally = "7-3"
+url = "https://www.palegis.us/senate/committees/roll-call-votes/vote-list/vote-summary?committeecode=41&rollcallid=482&sessYr=2023&sessInd=0"
+
+[roll_calls.votes]
+argall = "Ayes"
+boscola = "Not voting"
+cappelletti = "Nays"
+dush = "Ayes"
+mastriano = "Ayes"
+muth = "Nays"
+phillips_hill = "Ayes"
+stefano = "Ayes"
+ward_judy = "Ayes"
+ward_kim = "Ayes"
+williams_anthony = "Nays"
+
 [[sponsors]]
 member_id = "stefano"
 palegis_name = "STEFANO"

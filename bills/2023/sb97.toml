@@ -60,6 +60,52 @@ seq = 1
 pn = "0036"
 seq = 2
 
+[[roll_calls]]
+chamber = "senate"
+committee_code = 23
+date = "2023-05-02"
+kind = "committee"
+motion = "Adopt Amendment"
+rc_number = 124
+tally = "11-0"
+url = "https://www.palegis.us/senate/committees/roll-call-votes/vote-list/vote-summary?committeecode=23&rollcallid=124&sessYr=2023&sessInd=0"
+
+[roll_calls.votes]
+argall = "Ayes"
+aument = "Ayes"
+brooks = "Ayes"
+coleman = "Ayes"
+comitta = "Ayes"
+disanto = "Ayes"
+kearney = "Ayes"
+mastriano = "Ayes"
+ward_kim = "Ayes"
+williams_anthony = "Ayes"
+williams_lindsey = "Ayes"
+
+[[roll_calls]]
+chamber = "senate"
+committee_code = 23
+date = "2023-05-02"
+kind = "committee"
+motion = "Reported as Amended"
+rc_number = 125
+tally = "11-0"
+url = "https://www.palegis.us/senate/committees/roll-call-votes/vote-list/vote-summary?committeecode=23&rollcallid=125&sessYr=2023&sessInd=0"
+
+[roll_calls.votes]
+argall = "Ayes"
+aument = "Ayes"
+brooks = "Ayes"
+coleman = "Ayes"
+comitta = "Ayes"
+disanto = "Ayes"
+kearney = "Ayes"
+mastriano = "Ayes"
+ward_kim = "Ayes"
+williams_anthony = "Ayes"
+williams_lindsey = "Ayes"
+
 [[sponsors]]
 member_id = "langerholc"
 palegis_name = "LANGERHOLC"

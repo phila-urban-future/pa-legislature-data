@@ -51,6 +51,80 @@ seq = 1
 pn = "2007"
 seq = 2
 
+[[roll_calls]]
+chamber = "house"
+committee_code = 56
+date = "2023-11-13"
+kind = "committee"
+motion = "Report Bill As Amended (passed)"
+rc_number = 1089
+tally = "25-0"
+url = "https://www.palegis.us/house/committees/roll-call-votes/vote-list/vote-summary?committeecode=56&rollcallid=1089&sessYr=2023&sessInd=0"
+
+[roll_calls.votes]
+benham = "Ayes"
+cabell = "Ayes"
+cerrato = "Ayes"
+flick = "Ayes"
+giral = "Ayes"
+green = "Ayes"
+gregory = "Ayes"
+heffley = "Ayes"
+khan = "Ayes"
+kinkead = "Ayes"
+kinsey = "Ayes"
+krupa = "Ayes"
+labs = "Ayes"
+mackenzie = "Ayes"
+madden = "Ayes"
+madsen = "Ayes"
+mayes = "Ayes"
+otten = "Ayes"
+schlegel = "Ayes"
+smith_wade_el = "Ayes"
+struzzi = "Ayes"
+tomlinson = "Ayes"
+venkat = "Ayes"
+williams_craig = "Ayes"
+williams_dan = "Ayes"
+
+[[roll_calls]]
+chamber = "house"
+committee_code = 56
+date = "2023-11-13"
+kind = "committee"
+motion = "Adopt Amendment (passed)"
+rc_number = 1090
+tally = "25-0"
+url = "https://www.palegis.us/house/committees/roll-call-votes/vote-list/vote-summary?committeecode=56&rollcallid=1090&sessYr=2023&sessInd=0"
+
+[roll_calls.votes]
+benham = "Ayes"
+cabell = "Ayes"
+cerrato = "Ayes"
+flick = "Ayes"
+giral = "Ayes"
+green = "Ayes"
+gregory = "Ayes"
+heffley = "Ayes"
+khan = "Ayes"
+kinkead = "Ayes"
+kinsey = "Ayes"
+krupa = "Ayes"
+labs = "Ayes"
+mackenzie = "Ayes"
+madden = "Ayes"
+madsen = "Ayes"
+mayes = "Ayes"
+otten = "Ayes"
+schlegel = "Ayes"
+smith_wade_el = "Ayes"
+struzzi = "Ayes"
+tomlinson = "Ayes"
+venkat = "Ayes"
+williams_craig = "Ayes"
+williams_dan = "Ayes"
+
 [[sponsors]]
 member_id = "marcell"
 palegis_name = "MARCELL"

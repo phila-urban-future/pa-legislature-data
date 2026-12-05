@@ -47,6 +47,32 @@ seq = 4
 pn = "1706"
 seq = 1
 
+[[roll_calls]]
+chamber = "senate"
+committee_code = 7
+date = "2024-06-12"
+kind = "committee"
+motion = "Reported as Committed"
+rc_number = 1025
+tally = "11-0"
+url = "https://www.palegis.us/senate/committees/roll-call-votes/vote-list/vote-summary?committeecode=7&rollcallid=1025&sessYr=2023&sessInd=0"
+
+[roll_calls.votes]
+aument = "Not voting"
+boscola = "Ayes"
+coleman = "Ayes"
+collett = "Ayes"
+dillon = "Ayes"
+farry = "Ayes"
+flynn = "Ayes"
+gebhard = "Not voting"
+pennycuick = "Not voting"
+regan = "Ayes"
+robinson = "Ayes"
+santarsiero = "Ayes"
+stefano = "Ayes"
+ward_kim = "Ayes"
+
 [[sponsors]]
 member_id = "stefano"
 palegis_name = "STEFANO"

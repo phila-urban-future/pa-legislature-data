@@ -67,6 +67,80 @@ seq = 1
 pn = "0322"
 seq = 2
 
+[[roll_calls]]
+chamber = "house"
+committee_code = 48
+date = "2024-03-19"
+kind = "committee"
+motion = "Adopt Amendment (passed)"
+rc_number = 1382
+tally = "25-0"
+url = "https://www.palegis.us/house/committees/roll-call-votes/vote-list/vote-summary?committeecode=48&rollcallid=1382&sessYr=2023&sessInd=0"
+
+[roll_calls.votes]
+bellmon = "Ayes"
+boyd = "Ayes"
+bullock = "Ayes"
+cerrato = "Ayes"
+curry = "Ayes"
+fink = "Ayes"
+fleming = "Ayes"
+flick = "Ayes"
+guenst = "Ayes"
+hanbidge = "Ayes"
+hogan = "Ayes"
+howard = "Ayes"
+jozwiak = "Ayes"
+kazeem = "Ayes"
+krajewski = "Ayes"
+krupa = "Ayes"
+kutz = "Ayes"
+mackenzie = "Ayes"
+mcandrew = "Ayes"
+nelson_napoleon = "Ayes"
+powell = "Ayes"
+rossi = "Ayes"
+schlegel = "Ayes"
+watro = "Ayes"
+zimmerman = "Ayes"
+
+[[roll_calls]]
+chamber = "house"
+committee_code = 48
+date = "2024-03-19"
+kind = "committee"
+motion = "Report Bill As Amended (passed)"
+rc_number = 1383
+tally = "25-0"
+url = "https://www.palegis.us/house/committees/roll-call-votes/vote-list/vote-summary?committeecode=48&rollcallid=1383&sessYr=2023&sessInd=0"
+
+[roll_calls.votes]
+bellmon = "Ayes"
+boyd = "Ayes"
+bullock = "Ayes"
+cerrato = "Ayes"
+curry = "Ayes"
+fink = "Ayes"
+fleming = "Ayes"
+flick = "Ayes"
+guenst = "Ayes"
+hanbidge = "Ayes"
+hogan = "Ayes"
+howard = "Ayes"
+jozwiak = "Ayes"
+kazeem = "Ayes"
+krajewski = "Ayes"
+krupa = "Ayes"
+kutz = "Ayes"
+mackenzie = "Ayes"
+mcandrew = "Ayes"
+nelson_napoleon = "Ayes"
+powell = "Ayes"
+rossi = "Ayes"
+schlegel = "Ayes"
+watro = "Ayes"
+zimmerman = "Ayes"
+
 [[sponsors]]
 member_id = "krajewski"
 palegis_name = "KRAJEWSKI"

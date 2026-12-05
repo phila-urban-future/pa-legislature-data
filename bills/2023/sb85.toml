@@ -60,6 +60,52 @@ seq = 1
 pn = "0034"
 seq = 2
 
+[[roll_calls]]
+chamber = "senate"
+committee_code = 5
+date = "2024-04-30"
+kind = "committee"
+motion = "Adopt Amendment"
+rc_number = 860
+tally = "7-4"
+url = "https://www.palegis.us/senate/committees/roll-call-votes/vote-list/vote-summary?committeecode=5&rollcallid=860&sessYr=2023&sessInd=0"
+
+[roll_calls.votes]
+brooks = "Ayes"
+cappelletti = "Nays"
+coleman = "Ayes"
+dillon = "Nays"
+farry = "Ayes"
+kane = "Nays"
+pennycuick = "Ayes"
+phillips_hill = "Ayes"
+rothman = "Ayes"
+street = "Nays"
+ward_kim = "Ayes"
+
+[[roll_calls]]
+chamber = "senate"
+committee_code = 5
+date = "2024-04-30"
+kind = "committee"
+motion = "Reported as Amended"
+rc_number = 861
+tally = "7-4"
+url = "https://www.palegis.us/senate/committees/roll-call-votes/vote-list/vote-summary?committeecode=5&rollcallid=861&sessYr=2023&sessInd=0"
+
+[roll_calls.votes]
+brooks = "Ayes"
+cappelletti = "Nays"
+coleman = "Ayes"
+dillon = "Nays"
+farry = "Ayes"
+kane = "Nays"
+pennycuick = "Ayes"
+phillips_hill = "Ayes"
+rothman = "Ayes"
+street = "Nays"
+ward_kim = "Ayes"
+
 [[sponsors]]
 member_id = "phillips_hill"
 palegis_name = "PHILLIPS-HILL"

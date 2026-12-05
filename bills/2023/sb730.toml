@@ -56,6 +56,29 @@ seq = 5
 pn = "0815"
 seq = 1
 
+[[roll_calls]]
+chamber = "senate"
+committee_code = 29
+date = "2023-06-21"
+kind = "committee"
+motion = "Reported as Committed"
+rc_number = 297
+tally = "11-0"
+url = "https://www.palegis.us/senate/committees/roll-call-votes/vote-list/vote-summary?committeecode=29&rollcallid=297&sessYr=2023&sessInd=0"
+
+[roll_calls.votes]
+brewster = "Ayes"
+culver = "Ayes"
+dillon = "Ayes"
+farry = "Ayes"
+flynn = "Ayes"
+gebhard = "Ayes"
+regan = "Ayes"
+robinson = "Ayes"
+tartaglione = "Ayes"
+ward_judy = "Ayes"
+ward_kim = "Ayes"
+
 [[sponsors]]
 member_id = "williams_anthony"
 palegis_name = "A. WILLIAMS"

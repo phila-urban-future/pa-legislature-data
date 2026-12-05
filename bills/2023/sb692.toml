@@ -51,6 +51,58 @@ seq = 1
 pn = "0716"
 seq = 2
 
+[[roll_calls]]
+chamber = "senate"
+committee_code = 19
+date = "2023-05-10"
+kind = "committee"
+motion = "Adopt Amendment"
+rc_number = 182
+tally = "14-0"
+url = "https://www.palegis.us/senate/committees/roll-call-votes/vote-list/vote-summary?committeecode=19&rollcallid=182&sessYr=2023&sessInd=0"
+
+[roll_calls.votes]
+argall = "Ayes"
+bartolotta = "Ayes"
+brewster = "Ayes"
+brown_rosemary = "Ayes"
+disanto = "Ayes"
+flynn = "Ayes"
+kane = "Ayes"
+kearney = "Ayes"
+langerholc = "Ayes"
+rothman = "Ayes"
+stefano = "Ayes"
+vogel = "Ayes"
+ward_kim = "Ayes"
+williams_lindsey = "Ayes"
+
+[[roll_calls]]
+chamber = "senate"
+committee_code = 19
+date = "2023-05-10"
+kind = "committee"
+motion = "Reported as Amended"
+rc_number = 184
+tally = "9-5"
+url = "https://www.palegis.us/senate/committees/roll-call-votes/vote-list/vote-summary?committeecode=19&rollcallid=184&sessYr=2023&sessInd=0"
+
+[roll_calls.votes]
+argall = "Ayes"
+bartolotta = "Ayes"
+brewster = "Nays"
+brown_rosemary = "Ayes"
+disanto = "Nays"
+flynn = "Ayes"
+kane = "Nays"
+kearney = "Nays"
+langerholc = "Ayes"
+rothman = "Ayes"
+stefano = "Ayes"
+vogel = "Ayes"
+ward_kim = "Ayes"
+williams_lindsey = "Nays"
+
 [[sponsors]]
 member_id = "laughlin"
 palegis_name = "LAUGHLIN"

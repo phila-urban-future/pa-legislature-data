@@ -120,6 +120,29 @@ seq = 13
 pn = "0461"
 seq = 1
 
+[[roll_calls]]
+chamber = "senate"
+committee_code = 25
+date = "2023-05-09"
+kind = "committee"
+motion = "Reported as Committed"
+rc_number = 161
+tally = "11-0"
+url = "https://www.palegis.us/senate/committees/roll-call-votes/vote-list/vote-summary?committeecode=25&rollcallid=161&sessYr=2023&sessInd=0"
+
+[roll_calls.votes]
+argall = "Ayes"
+brooks = "Ayes"
+culver = "Ayes"
+fontana = "Ayes"
+haywood = "Ayes"
+hutchinson = "Ayes"
+miller_nick = "Ayes"
+muth = "Ayes"
+pennycuick = "Ayes"
+rothman = "Ayes"
+ward_kim = "Ayes"
+
 [[sponsors]]
 member_id = "rothman"
 palegis_name = "ROTHMAN"

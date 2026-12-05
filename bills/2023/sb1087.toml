@@ -99,6 +99,75 @@ seq = 1
 pn = "1379"
 seq = 2
 
+[[roll_calls]]
+chamber = "senate"
+committee_code = 11
+date = "2024-03-20"
+kind = "committee"
+motion = "Adopt Amendment"
+rc_number = 798
+tally = "11-0"
+url = "https://www.palegis.us/senate/committees/roll-call-votes/vote-list/vote-summary?committeecode=11&rollcallid=798&sessYr=2023&sessInd=0"
+
+[roll_calls.votes]
+boscola = "Ayes"
+brewster = "Ayes"
+dush = "Ayes"
+hutchinson = "Ayes"
+laughlin = "Ayes"
+martin = "Ayes"
+mastriano = "Ayes"
+rothman = "Ayes"
+schwank = "Ayes"
+ward_kim = "Ayes"
+williams_lindsey = "Ayes"
+
+[[roll_calls]]
+chamber = "senate"
+committee_code = 11
+date = "2024-03-20"
+kind = "committee"
+motion = "Adopt Amendment"
+rc_number = 799
+tally = "10-1"
+url = "https://www.palegis.us/senate/committees/roll-call-votes/vote-list/vote-summary?committeecode=11&rollcallid=799&sessYr=2023&sessInd=0"
+
+[roll_calls.votes]
+boscola = "Ayes"
+brewster = "Ayes"
+dush = "Ayes"
+hutchinson = "Ayes"
+laughlin = "Ayes"
+martin = "Ayes"
+mastriano = "Ayes"
+rothman = "Ayes"
+schwank = "Ayes"
+ward_kim = "Ayes"
+williams_lindsey = "Nays"
+
+[[roll_calls]]
+chamber = "senate"
+committee_code = 11
+date = "2024-03-20"
+kind = "committee"
+motion = "Reported as Amended"
+rc_number = 800
+tally = "10-1"
+url = "https://www.palegis.us/senate/committees/roll-call-votes/vote-list/vote-summary?committeecode=11&rollcallid=800&sessYr=2023&sessInd=0"
+
+[roll_calls.votes]
+boscola = "Ayes"
+brewster = "Ayes"
+dush = "Ayes"
+hutchinson = "Ayes"
+laughlin = "Ayes"
+martin = "Ayes"
+mastriano = "Ayes"
+rothman = "Ayes"
+schwank = "Ayes"
+ward_kim = "Ayes"
+williams_lindsey = "Nays"
+
 [[sponsors]]
 member_id = "rothman"
 palegis_name = "ROTHMAN"

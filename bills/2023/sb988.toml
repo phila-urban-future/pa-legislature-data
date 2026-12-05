@@ -52,6 +52,58 @@ seq = 1
 pn = "1654"
 seq = 2
 
+[[roll_calls]]
+chamber = "senate"
+committee_code = 39
+date = "2024-06-25"
+kind = "committee"
+motion = "Adopt Amendment"
+rc_number = 1076
+tally = "9-5"
+url = "https://www.palegis.us/senate/committees/roll-call-votes/vote-list/vote-summary?committeecode=39&rollcallid=1076&sessYr=2023&sessInd=0"
+
+[roll_calls.votes]
+baker = "Ayes"
+bartolotta = "Ayes"
+brown_rosemary = "Ayes"
+cappelletti = "Nays"
+collett = "Nays"
+dush = "Ayes"
+haywood = "Nays"
+langerholc = "Ayes"
+pennycuick = "Ayes"
+regan = "Ayes"
+santarsiero = "Nays"
+saval = "Nays"
+ward_kim = "Ayes"
+yaw = "Ayes"
+
+[[roll_calls]]
+chamber = "senate"
+committee_code = 39
+date = "2024-06-25"
+kind = "committee"
+motion = "Reported as Amended"
+rc_number = 1077
+tally = "8-6"
+url = "https://www.palegis.us/senate/committees/roll-call-votes/vote-list/vote-summary?committeecode=39&rollcallid=1077&sessYr=2023&sessInd=0"
+
+[roll_calls.votes]
+baker = "Ayes"
+bartolotta = "Ayes"
+brown_rosemary = "Ayes"
+cappelletti = "Nays"
+collett = "Nays"
+dush = "Nays"
+haywood = "Nays"
+langerholc = "Ayes"
+pennycuick = "Ayes"
+regan = "Ayes"
+santarsiero = "Nays"
+saval = "Nays"
+ward_kim = "Ayes"
+yaw = "Ayes"
+
 [[sponsors]]
 member_id = "farry"
 palegis_name = "FARRY"

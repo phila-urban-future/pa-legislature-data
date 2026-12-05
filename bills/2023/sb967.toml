@@ -43,6 +43,58 @@ seq = 1
 pn = "1244"
 seq = 2
 
+[[roll_calls]]
+chamber = "senate"
+committee_code = 37
+date = "2024-09-17"
+kind = "committee"
+motion = "Adopt Amendment"
+rc_number = 1265
+tally = "8-6"
+url = "https://www.palegis.us/senate/committees/roll-call-votes/vote-list/vote-summary?committeecode=37&rollcallid=1265&sessYr=2023&sessInd=0"
+
+[roll_calls.votes]
+baker = "Ayes"
+boscola = "Nays"
+brewster = "Nays"
+disanto = "Ayes"
+gebhard = "Ayes"
+laughlin = "Ayes"
+phillips_hill = "Ayes"
+robinson = "Nays"
+santarsiero = "Nays"
+street = "Nays"
+vogel = "Ayes"
+ward_kim = "Ayes"
+williams_anthony = "Nays"
+yaw = "Ayes"
+
+[[roll_calls]]
+chamber = "senate"
+committee_code = 37
+date = "2024-09-17"
+kind = "committee"
+motion = "Reported as Amended"
+rc_number = 1266
+tally = "8-6"
+url = "https://www.palegis.us/senate/committees/roll-call-votes/vote-list/vote-summary?committeecode=37&rollcallid=1266&sessYr=2023&sessInd=0"
+
+[roll_calls.votes]
+baker = "Ayes"
+boscola = "Nays"
+brewster = "Nays"
+disanto = "Ayes"
+gebhard = "Ayes"
+laughlin = "Ayes"
+phillips_hill = "Ayes"
+robinson = "Nays"
+santarsiero = "Nays"
+street = "Nays"
+vogel = "Ayes"
+ward_kim = "Ayes"
+williams_anthony = "Nays"
+yaw = "Ayes"
+
 [[sponsors]]
 member_id = "aument"
 palegis_name = "AUMENT"

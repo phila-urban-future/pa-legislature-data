@@ -82,6 +82,39 @@ seq = 8
 pn = "0462"
 seq = 1
 
+[[roll_calls]]
+chamber = "house"
+committee_code = 18
+date = "2023-06-28"
+kind = "committee"
+motion = "Report Bill As Committed (passed)"
+rc_number = 654
+tally = "20-1"
+url = "https://www.palegis.us/house/committees/roll-call-votes/vote-list/vote-summary?committeecode=18&rollcallid=654&sessYr=2023&sessInd=0"
+
+[roll_calls.votes]
+adams = "Ayes"
+banta = "Ayes"
+boyd = "Ayes"
+ciresi = "Ayes"
+davanzo = "Ayes"
+delloso = "Nays"
+friel = "Ayes"
+gergely = "Ayes"
+haddock = "Ayes"
+hohenstein = "Ayes"
+kerwin = "Ayes"
+kulik = "Ayes"
+kuzma = "Ayes"
+labs = "Ayes"
+maloney = "Ayes"
+mcneill = "Ayes"
+mehaffie = "Ayes"
+merski = "Ayes"
+pielli = "Ayes"
+steele = "Ayes"
+wentling = "Ayes"
+
 [[sponsors]]
 member_id = "maloney"
 palegis_name = "MALONEY"

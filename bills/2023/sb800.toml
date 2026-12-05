@@ -51,6 +51,75 @@ seq = 1
 pn = "1116"
 seq = 2
 
+[[roll_calls]]
+chamber = "senate"
+committee_code = 41
+date = "2024-04-30"
+kind = "committee"
+motion = "Adopt Amendment"
+rc_number = 872
+tally = "10-1"
+url = "https://www.palegis.us/senate/committees/roll-call-votes/vote-list/vote-summary?committeecode=41&rollcallid=872&sessYr=2023&sessInd=0"
+
+[roll_calls.votes]
+argall = "Ayes"
+boscola = "Ayes"
+cappelletti = "Ayes"
+dush = "Ayes"
+mastriano = "Ayes"
+muth = "Ayes"
+phillips_hill = "Ayes"
+stefano = "Ayes"
+ward_judy = "Ayes"
+ward_kim = "Ayes"
+williams_anthony = "Nays"
+
+[[roll_calls]]
+chamber = "senate"
+committee_code = 41
+date = "2024-04-30"
+kind = "committee"
+motion = "Adopt Amendment"
+rc_number = 873
+tally = "10-1"
+url = "https://www.palegis.us/senate/committees/roll-call-votes/vote-list/vote-summary?committeecode=41&rollcallid=873&sessYr=2023&sessInd=0"
+
+[roll_calls.votes]
+argall = "Ayes"
+boscola = "Ayes"
+cappelletti = "Ayes"
+dush = "Ayes"
+mastriano = "Ayes"
+muth = "Ayes"
+phillips_hill = "Ayes"
+stefano = "Ayes"
+ward_judy = "Ayes"
+ward_kim = "Ayes"
+williams_anthony = "Nays"
+
+[[roll_calls]]
+chamber = "senate"
+committee_code = 41
+date = "2024-04-30"
+kind = "committee"
+motion = "Reported as Amended"
+rc_number = 874
+tally = "10-1"
+url = "https://www.palegis.us/senate/committees/roll-call-votes/vote-list/vote-summary?committeecode=41&rollcallid=874&sessYr=2023&sessInd=0"
+
+[roll_calls.votes]
+argall = "Ayes"
+boscola = "Ayes"
+cappelletti = "Ayes"
+dush = "Ayes"
+mastriano = "Ayes"
+muth = "Ayes"
+phillips_hill = "Ayes"
+stefano = "Ayes"
+ward_judy = "Ayes"
+ward_kim = "Ayes"
+williams_anthony = "Nays"
+
 [[sponsors]]
 member_id = "dush"
 palegis_name = "DUSH"

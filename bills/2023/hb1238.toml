@@ -47,6 +47,43 @@ seq = 4
 pn = "1329"
 seq = 1
 
+[[roll_calls]]
+chamber = "house"
+committee_code = 16
+date = "2023-10-04"
+kind = "committee"
+motion = "Report Bill As Committed (passed)"
+rc_number = 895
+tally = "24-1"
+url = "https://www.palegis.us/house/committees/roll-call-votes/vote-list/vote-summary?committeecode=16&rollcallid=895&sessYr=2023&sessInd=0"
+
+[roll_calls.votes]
+adams = "Ayes"
+bernstine = "Ayes"
+brown_marla = "Ayes"
+cepeda_freytiz = "Ayes"
+delloso = "Ayes"
+fiedler = "Ayes"
+friel = "Ayes"
+fritz = "Ayes"
+gallagher = "Ayes"
+greiner = "Ayes"
+jones_mike = "Ayes"
+kenyatta = "Ayes"
+kephart = "Nays"
+mako = "Ayes"
+mcneill = "Ayes"
+mercuri = "Ayes"
+merski = "Ayes"
+rabb = "Ayes"
+rader = "Ayes"
+rossi = "Ayes"
+samuelson = "Ayes"
+scott = "Ayes"
+smith_wade_el = "Ayes"
+waxman = "Ayes"
+webster = "Ayes"
+
 [[sponsors]]
 member_id = "greiner"
 palegis_name = "GREINER"

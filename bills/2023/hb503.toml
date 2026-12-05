@@ -86,6 +86,72 @@ seq = 1
 pn = "0472"
 seq = 2
 
+[[roll_calls]]
+chamber = "house"
+committee_code = 36
+date = "2023-06-28"
+kind = "committee"
+motion = "Adopt Amendment (passed)"
+rc_number = 699
+tally = "18-3"
+url = "https://www.palegis.us/house/committees/roll-call-votes/vote-list/vote-summary?committeecode=36&rollcallid=699&sessYr=2023&sessInd=0"
+
+[roll_calls.votes]
+banta = "Ayes"
+barton = "Ayes"
+brennan = "Ayes"
+conklin = "Ayes"
+davanzo = "Ayes"
+fink = "Ayes"
+guenst = "Ayes"
+howard = "Ayes"
+keefer_h92 = "Ayes"
+kenyatta = "Nays"
+madden = "Ayes"
+miller_brett = "Ayes"
+probst = "Nays"
+roae = "Ayes"
+sanchez = "Ayes"
+schmitt = "Ayes"
+shusterman = "Ayes"
+siegel = "Ayes"
+staats = "Ayes"
+webster = "Nays"
+young = "Ayes"
+
+[[roll_calls]]
+chamber = "house"
+committee_code = 36
+date = "2023-06-28"
+kind = "committee"
+motion = "Report Bill As Amended (passed)"
+rc_number = 700
+tally = "16-5"
+url = "https://www.palegis.us/house/committees/roll-call-votes/vote-list/vote-summary?committeecode=36&rollcallid=700&sessYr=2023&sessInd=0"
+
+[roll_calls.votes]
+banta = "Ayes"
+barton = "Nays"
+brennan = "Ayes"
+conklin = "Ayes"
+davanzo = "Nays"
+fink = "Ayes"
+guenst = "Ayes"
+howard = "Ayes"
+keefer_h92 = "Nays"
+kenyatta = "Ayes"
+madden = "Ayes"
+miller_brett = "Nays"
+probst = "Ayes"
+roae = "Ayes"
+sanchez = "Ayes"
+schmitt = "Ayes"
+shusterman = "Ayes"
+siegel = "Ayes"
+staats = "Nays"
+webster = "Ayes"
+young = "Ayes"
+
 [[sponsors]]
 member_id = "guenst"
 palegis_name = "GUENST"

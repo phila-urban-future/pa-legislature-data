@@ -29,6 +29,51 @@ seq = 2
 pn = "3082"
 seq = 1
 
+[[roll_calls]]
+chamber = "house"
+committee_code = 67
+date = "2024-05-08"
+kind = "committee"
+motion = "Report Bill As Committed (passed)"
+note = "No vote recorded for: Jordan Harris."
+rc_number = 1724
+tally = "18-14"
+url = "https://www.palegis.us/house/committees/roll-call-votes/vote-list/vote-summary?committeecode=67&rollcallid=1724&sessYr=2023&sessInd=0"
+
+[roll_calls.votes]
+bizzarro = "Ayes"
+bradford = "Ayes"
+cutler = "Nays"
+daley = "Ayes"
+davis = "Ayes"
+delozier = "Nays"
+dunbar = "Nays"
+fee = "Nays"
+fiedler = "Ayes"
+frankel = "Ayes"
+fritz = "Nays"
+grove = "Nays"
+harkins = "Ayes"
+kail = "Not voting"
+kauffman = "Nays"
+kinsey = "Ayes"
+klunk = "Nays"
+kosierowski = "Ayes"
+krueger = "Ayes"
+lawrence = "Nays"
+mcclinton = "Ayes"
+mcneill = "Ayes"
+miller_dan = "Ayes"
+o_neal = "Nays"
+oberlander = "Nays"
+parker = "Ayes"
+pickett = "Nays"
+sanchez = "Ayes"
+schlossberg = "Ayes"
+shusterman = "Ayes"
+topper = "Nays"
+white = "Nays"
+
 [[sponsors]]
 member_id = "bradford"
 palegis_name = "BRADFORD"

@@ -82,6 +82,39 @@ seq = 8
 pn = "1458"
 seq = 1
 
+[[roll_calls]]
+chamber = "house"
+committee_code = 42
+date = "2023-06-26"
+kind = "committee"
+motion = "Report Bill As Committed (passed)"
+rc_number = 616
+tally = "21-0"
+url = "https://www.palegis.us/house/committees/roll-call-votes/vote-list/vote-summary?committeecode=42&rollcallid=616&sessYr=2023&sessInd=0"
+
+[roll_calls.votes]
+banta = "Ayes"
+borowski = "Ayes"
+gillen = "Ayes"
+guenst = "Ayes"
+hamm = "Ayes"
+hill_evans = "Ayes"
+kerwin = "Ayes"
+krupa = "Ayes"
+markosek = "Ayes"
+munroe = "Ayes"
+o_mara = "Ayes"
+rigby = "Ayes"
+sappey = "Ayes"
+scialabba = "Ayes"
+scott = "Ayes"
+solomon = "Ayes"
+takac = "Ayes"
+watro = "Ayes"
+webster = "Ayes"
+williams_craig = "Ayes"
+williams_dan = "Ayes"
+
 [[sponsors]]
 member_id = "mako"
 palegis_name = "MAKO"

@@ -51,6 +51,80 @@ seq = 1
 pn = "0998"
 seq = 2
 
+[[roll_calls]]
+chamber = "house"
+committee_code = 60
+date = "2024-10-02"
+kind = "committee"
+motion = "Adopt Amendment (passed)"
+rc_number = 2457
+tally = "25-0"
+url = "https://www.palegis.us/house/committees/roll-call-votes/vote-list/vote-summary?committeecode=60&rollcallid=2457&sessYr=2023&sessInd=0"
+
+[roll_calls.votes]
+bonner = "Ayes"
+briggs = "Ayes"
+carroll = "Ayes"
+donahue = "Ayes"
+ecker = "Ayes"
+hamm = "Ayes"
+hanbidge = "Ayes"
+hohenstein = "Ayes"
+howard = "Ayes"
+kauffman = "Ayes"
+kenyatta = "Ayes"
+kinkead = "Ayes"
+klunk = "Ayes"
+leadbeter = "Ayes"
+mayes = "Ayes"
+owlett = "Ayes"
+pielli = "Ayes"
+rabb = "Ayes"
+rigby = "Ayes"
+rowe = "Ayes"
+sanchez = "Ayes"
+schemel = "Ayes"
+scialabba = "Ayes"
+shusterman = "Ayes"
+williams_dan = "Ayes"
+
+[[roll_calls]]
+chamber = "house"
+committee_code = 60
+date = "2024-10-02"
+kind = "committee"
+motion = "Report Bill As Amended (passed)"
+rc_number = 2458
+tally = "20-5"
+url = "https://www.palegis.us/house/committees/roll-call-votes/vote-list/vote-summary?committeecode=60&rollcallid=2458&sessYr=2023&sessInd=0"
+
+[roll_calls.votes]
+bonner = "Ayes"
+briggs = "Ayes"
+carroll = "Ayes"
+donahue = "Ayes"
+ecker = "Ayes"
+hamm = "Ayes"
+hanbidge = "Ayes"
+hohenstein = "Nays"
+howard = "Ayes"
+kauffman = "Ayes"
+kenyatta = "Nays"
+kinkead = "Nays"
+klunk = "Ayes"
+leadbeter = "Ayes"
+mayes = "Nays"
+owlett = "Ayes"
+pielli = "Ayes"
+rabb = "Nays"
+rigby = "Ayes"
+rowe = "Ayes"
+sanchez = "Ayes"
+schemel = "Ayes"
+scialabba = "Ayes"
+shusterman = "Ayes"
+williams_dan = "Ayes"
+
 [[sponsors]]
 member_id = "kuzma"
 palegis_name = "KUZMA"

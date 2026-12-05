@@ -82,6 +82,39 @@ seq = 8
 pn = "0537"
 seq = 1
 
+[[roll_calls]]
+chamber = "house"
+committee_code = 34
+date = "2023-06-07"
+kind = "committee"
+motion = "Report Bill As Committed (passed)"
+rc_number = 355
+tally = "21-0"
+url = "https://www.palegis.us/house/committees/roll-call-votes/vote-list/vote-summary?committeecode=34&rollcallid=355&sessYr=2023&sessInd=0"
+
+[roll_calls.votes]
+burgos = "Ayes"
+burns = "Ayes"
+ecker = "Ayes"
+gallagher = "Ayes"
+guenst = "Ayes"
+guzman = "Ayes"
+klunk = "Ayes"
+kosierowski = "Ayes"
+kuzma = "Ayes"
+lawrence = "Ayes"
+mako = "Ayes"
+malagari = "Ayes"
+marcell = "Ayes"
+markosek = "Ayes"
+merski = "Ayes"
+metzgar = "Ayes"
+mullins = "Ayes"
+scheuren = "Ayes"
+tomlinson = "Ayes"
+venkat = "Ayes"
+williams_dan = "Ayes"
+
 [[sponsors]]
 member_id = "zimmerman"
 palegis_name = "ZIMMERMAN"
