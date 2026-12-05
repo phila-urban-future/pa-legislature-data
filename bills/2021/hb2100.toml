@@ -63,6 +63,43 @@ seq = 6
 pn = "2439"
 seq = 1
 
+[[roll_calls]]
+chamber = "house"
+committee_code = 38
+date = "2022-05-24"
+kind = "committee"
+motion = "Report Bill As Committed (passed)"
+rc_number = 1573
+tally = "19-6"
+url = "https://www.palegis.us/house/committees/roll-call-votes/vote-list/vote-summary?committeecode=38&rollcallid=1573&sessYr=2021&sessInd=0"
+
+[roll_calls.votes]
+brown_h189 = "Ayes"
+carroll_h118 = "Nays"
+culver_schlegel = "Ayes"
+curry = "Nays"
+davis_h35 = "Ayes"
+fee = "Ayes"
+heffley = "Ayes"
+hennessey = "Ayes"
+herrin = "Nays"
+hohenstein = "Nays"
+innamorato = "Ayes"
+kaufer = "Ayes"
+kinsey = "Nays"
+lawrence = "Ayes"
+marshall = "Ayes"
+mizgorski = "Ayes"
+mullins = "Ayes"
+mustello = "Ayes"
+o_mara = "Ayes"
+rothman_h87 = "Ayes"
+schmitt = "Ayes"
+schroeder = "Ayes"
+stephens = "Ayes"
+warner = "Ayes"
+warren = "Nays"
+
 [[sponsors]]
 member_id = "miller_brett"
 palegis_name = "B. MILLER"

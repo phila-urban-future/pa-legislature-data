@@ -89,6 +89,65 @@ seq = 9
 pn = "1079"
 seq = 1
 
+[[roll_calls]]
+chamber = "senate"
+committee_code = 1
+date = "2021-09-22"
+kind = "committee"
+motion = "Reported as Committed"
+rc_number = 486
+tally = "9-1"
+url = "https://www.palegis.us/senate/committees/roll-call-votes/vote-list/vote-summary?committeecode=1&rollcallid=486&sessYr=2021&sessInd=0"
+
+[roll_calls.votes]
+baker = "Ayes"
+browne = "Not voting"
+collett = "Ayes"
+corman = "Ayes"
+sabatina_s5 = "Ayes"
+saval = "Nays"
+scavello = "Ayes"
+schwank = "Ayes"
+stefano = "Ayes"
+ward_judy = "Ayes"
+yudichak = "Ayes"
+
+[[roll_calls]]
+chamber = "senate"
+committee_code = 3
+date = "2022-04-11"
+kind = "committee"
+motion = "Re-Reported as Committed"
+rc_number = 905
+tally = "21-3"
+url = "https://www.palegis.us/senate/committees/roll-call-votes/vote-list/vote-summary?committeecode=3&rollcallid=905&sessYr=2021&sessInd=0"
+
+[roll_calls.votes]
+argall = "Ayes"
+aument = "Ayes"
+browne = "Ayes"
+corman = "Ayes"
+costa = "Ayes"
+flynn = "Ayes"
+gebhard = "Ayes"
+haywood = "Ayes"
+hughes = "Ayes"
+kearney = "Nays"
+langerholc = "Ayes"
+laughlin = "Ayes"
+martin = "Ayes"
+mensch = "Ayes"
+phillips_hill = "Ayes"
+pittman = "Ayes"
+robinson = "Ayes"
+santarsiero = "Ayes"
+saval = "Nays"
+schwank = "Ayes"
+stefano = "Ayes"
+street = "Nays"
+vogel = "Ayes"
+ward_kim = "Ayes"
+
 [[sponsors]]
 member_id = "ward_judy"
 palegis_name = "J. WARD"

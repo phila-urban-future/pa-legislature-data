@@ -103,6 +103,32 @@ seq = 11
 pn = "0787"
 seq = 1
 
+[[roll_calls]]
+chamber = "senate"
+committee_code = 39
+date = "2021-05-25"
+kind = "committee"
+motion = "Reported as Committed"
+rc_number = 225
+tally = "13-0"
+url = "https://www.palegis.us/senate/committees/roll-call-votes/vote-list/vote-summary?committeecode=39&rollcallid=225&sessYr=2021&sessInd=0"
+
+[roll_calls.votes]
+aument = "Ayes"
+baker = "Ayes"
+cappelletti = "Ayes"
+collett = "Ayes"
+corman = "Not voting"
+gordner = "Ayes"
+haywood = "Ayes"
+langerholc = "Ayes"
+martin = "Ayes"
+pittman = "Ayes"
+regan = "Ayes"
+sabatina_s5 = "Ayes"
+santarsiero = "Ayes"
+yaw = "Ayes"
+
 [[sponsors]]
 member_id = "baker"
 palegis_name = "BAKER"

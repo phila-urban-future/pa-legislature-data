@@ -39,6 +39,29 @@ seq = 3
 pn = "1305"
 seq = 1
 
+[[roll_calls]]
+chamber = "senate"
+committee_code = 41
+date = "2022-10-24"
+kind = "committee"
+motion = "Reported as Committed"
+rc_number = 1501
+tally = "6-4"
+url = "https://www.palegis.us/senate/committees/roll-call-votes/vote-list/vote-summary?committeecode=41&rollcallid=1501&sessYr=2021&sessInd=0"
+
+[roll_calls.votes]
+argall = "Ayes"
+collett = "Nays"
+corman = "Not voting"
+dush = "Ayes"
+laughlin = "Ayes"
+mastriano = "Ayes"
+muth = "Nays"
+phillips_hill = "Ayes"
+stefano = "Ayes"
+street = "Nays"
+williams_anthony = "Nays"
+
 [[sponsors]]
 member_id = "mastriano"
 palegis_name = "MASTRIANO"

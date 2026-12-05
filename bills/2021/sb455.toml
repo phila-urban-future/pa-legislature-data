@@ -76,6 +76,29 @@ seq = 1
 pn = "0461"
 seq = 2
 
+[[roll_calls]]
+chamber = "senate"
+committee_code = 21
+date = "2021-03-23"
+kind = "committee"
+motion = "Reported as Committed"
+rc_number = 81
+tally = "11-0"
+url = "https://www.palegis.us/senate/committees/roll-call-votes/vote-list/vote-summary?committeecode=21&rollcallid=81&sessYr=2021&sessInd=0"
+
+[roll_calls.votes]
+baker = "Ayes"
+bartolotta = "Ayes"
+brooks = "Ayes"
+comitta = "Ayes"
+corman = "Ayes"
+dush = "Ayes"
+kane = "Ayes"
+muth = "Ayes"
+stefano = "Ayes"
+ward_kim = "Ayes"
+williams_lindsey = "Ayes"
+
 [[sponsors]]
 member_id = "bartolotta"
 palegis_name = "BARTOLOTTA"

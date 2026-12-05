@@ -56,6 +56,29 @@ seq = 5
 pn = "0014"
 seq = 1
 
+[[roll_calls]]
+chamber = "senate"
+committee_code = 57
+date = "2021-04-27"
+kind = "committee"
+motion = "Reported as Committed"
+rc_number = 132
+tally = "7-3"
+url = "https://www.palegis.us/senate/committees/roll-call-votes/vote-list/vote-summary?committeecode=57&rollcallid=132&sessYr=2021&sessInd=0"
+
+[roll_calls.votes]
+aument = "Ayes"
+bartolotta = "Ayes"
+corman = "Ayes"
+costa = "Nays"
+gordner = "Ayes"
+haywood = "Not voting"
+hutchinson = "Ayes"
+langerholc = "Ayes"
+mastriano = "Ayes"
+santarsiero = "Nays"
+williams_anthony = "Nays"
+
 [[sponsors]]
 member_id = "phillips_hill"
 palegis_name = "PHILLIPS-HILL"

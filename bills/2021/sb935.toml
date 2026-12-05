@@ -73,6 +73,65 @@ seq = 7
 pn = "1200"
 seq = 1
 
+[[roll_calls]]
+chamber = "senate"
+committee_code = 23
+date = "2021-11-08"
+kind = "committee"
+motion = "Reported as Committed"
+rc_number = 626
+tally = "6-4"
+url = "https://www.palegis.us/senate/committees/roll-call-votes/vote-list/vote-summary?committeecode=23&rollcallid=626&sessYr=2021&sessInd=0"
+
+[roll_calls.votes]
+aument = "Ayes"
+brewster = "Nays"
+brooks = "Ayes"
+comitta = "Nays"
+corman = "Not voting"
+disanto = "Ayes"
+kearney = "Nays"
+martin = "Ayes"
+mastriano = "Ayes"
+ward_judy = "Ayes"
+williams_lindsey = "Nays"
+
+[[roll_calls]]
+chamber = "senate"
+committee_code = 3
+date = "2022-01-25"
+kind = "committee"
+motion = "Re-Reported as Committed"
+rc_number = 791
+tally = "21-3"
+url = "https://www.palegis.us/senate/committees/roll-call-votes/vote-list/vote-summary?committeecode=3&rollcallid=791&sessYr=2021&sessInd=0"
+
+[roll_calls.votes]
+argall = "Ayes"
+aument = "Ayes"
+browne = "Ayes"
+corman = "Ayes"
+costa = "Ayes"
+flynn = "Ayes"
+gebhard = "Ayes"
+haywood = "Ayes"
+hughes = "Ayes"
+kearney = "Nays"
+langerholc = "Ayes"
+laughlin = "Ayes"
+martin = "Ayes"
+mensch = "Ayes"
+phillips_hill = "Ayes"
+pittman = "Ayes"
+robinson = "Ayes"
+santarsiero = "Ayes"
+saval = "Nays"
+schwank = "Ayes"
+stefano = "Ayes"
+street = "Nays"
+vogel = "Ayes"
+ward_kim = "Ayes"
+
 [[sponsors]]
 member_id = "martin"
 palegis_name = "MARTIN"

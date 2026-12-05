@@ -52,6 +52,58 @@ seq = 1
 pn = "0640"
 seq = 2
 
+[[roll_calls]]
+chamber = "senate"
+committee_code = 31
+date = "2021-06-15"
+kind = "committee"
+motion = "A01651: Vote on Amendment Passes"
+rc_number = 323
+tally = "14-0"
+url = "https://www.palegis.us/senate/committees/roll-call-votes/vote-list/vote-summary?committeecode=31&rollcallid=323&sessYr=2021&sessInd=0"
+
+[roll_calls.votes]
+argall = "Ayes"
+boscola = "Ayes"
+cappelletti = "Ayes"
+corman = "Ayes"
+flynn = "Ayes"
+fontana = "Ayes"
+langerholc = "Ayes"
+laughlin = "Ayes"
+mensch = "Ayes"
+regan = "Ayes"
+robinson = "Ayes"
+sabatina_s5 = "Ayes"
+tomlinson_s6 = "Ayes"
+yudichak = "Ayes"
+
+[[roll_calls]]
+chamber = "senate"
+committee_code = 31
+date = "2021-06-15"
+kind = "committee"
+motion = "Reported as Amended"
+rc_number = 324
+tally = "14-0"
+url = "https://www.palegis.us/senate/committees/roll-call-votes/vote-list/vote-summary?committeecode=31&rollcallid=324&sessYr=2021&sessInd=0"
+
+[roll_calls.votes]
+argall = "Ayes"
+boscola = "Ayes"
+cappelletti = "Ayes"
+corman = "Ayes"
+flynn = "Ayes"
+fontana = "Ayes"
+langerholc = "Ayes"
+laughlin = "Ayes"
+mensch = "Ayes"
+regan = "Ayes"
+robinson = "Ayes"
+sabatina_s5 = "Ayes"
+tomlinson_s6 = "Ayes"
+yudichak = "Ayes"
+
 [[sponsors]]
 member_id = "ward_judy"
 palegis_name = "J. WARD"

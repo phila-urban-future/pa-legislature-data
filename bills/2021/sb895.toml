@@ -67,6 +67,58 @@ seq = 1
 pn = "1153"
 seq = 2
 
+[[roll_calls]]
+chamber = "senate"
+committee_code = 7
+date = "2022-04-13"
+kind = "committee"
+motion = "Reported as Amended"
+rc_number = 943
+tally = "14-0"
+url = "https://www.palegis.us/senate/committees/roll-call-votes/vote-list/vote-summary?committeecode=7&rollcallid=943&sessYr=2021&sessInd=0"
+
+[roll_calls.votes]
+aument = "Ayes"
+baker = "Ayes"
+boscola = "Ayes"
+collett = "Ayes"
+corman = "Ayes"
+gordner = "Ayes"
+kane = "Ayes"
+pittman = "Ayes"
+regan = "Ayes"
+santarsiero = "Ayes"
+scavello = "Ayes"
+stefano = "Ayes"
+tartaglione = "Ayes"
+tomlinson_s6 = "Ayes"
+
+[[roll_calls]]
+chamber = "senate"
+committee_code = 7
+date = "2022-04-13"
+kind = "committee"
+motion = "Reported as Amended"
+rc_number = 944
+tally = "14-0"
+url = "https://www.palegis.us/senate/committees/roll-call-votes/vote-list/vote-summary?committeecode=7&rollcallid=944&sessYr=2021&sessInd=0"
+
+[roll_calls.votes]
+aument = "Ayes"
+baker = "Ayes"
+boscola = "Ayes"
+collett = "Ayes"
+corman = "Ayes"
+gordner = "Ayes"
+kane = "Ayes"
+pittman = "Ayes"
+regan = "Ayes"
+santarsiero = "Ayes"
+scavello = "Ayes"
+stefano = "Ayes"
+tartaglione = "Ayes"
+tomlinson_s6 = "Ayes"
+
 [[sponsors]]
 member_id = "regan"
 palegis_name = "REGAN"

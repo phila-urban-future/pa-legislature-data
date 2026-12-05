@@ -60,6 +60,52 @@ seq = 1
 pn = "0907"
 seq = 2
 
+[[roll_calls]]
+chamber = "senate"
+committee_code = 23
+date = "2022-06-21"
+kind = "committee"
+motion = "Adopt Amendment"
+rc_number = 1156
+tally = "11-0"
+url = "https://www.palegis.us/senate/committees/roll-call-votes/vote-list/vote-summary?committeecode=23&rollcallid=1156&sessYr=2021&sessInd=0"
+
+[roll_calls.votes]
+aument = "Ayes"
+brewster = "Ayes"
+brooks = "Ayes"
+comitta = "Ayes"
+corman = "Ayes"
+disanto = "Ayes"
+kearney = "Ayes"
+martin = "Ayes"
+mastriano = "Ayes"
+ward_judy = "Ayes"
+williams_lindsey = "Ayes"
+
+[[roll_calls]]
+chamber = "senate"
+committee_code = 23
+date = "2022-06-21"
+kind = "committee"
+motion = "Reported as Amended"
+rc_number = 1158
+tally = "11-0"
+url = "https://www.palegis.us/senate/committees/roll-call-votes/vote-list/vote-summary?committeecode=23&rollcallid=1158&sessYr=2021&sessInd=0"
+
+[roll_calls.votes]
+aument = "Ayes"
+brewster = "Ayes"
+brooks = "Ayes"
+comitta = "Ayes"
+corman = "Ayes"
+disanto = "Ayes"
+kearney = "Ayes"
+martin = "Ayes"
+mastriano = "Ayes"
+ward_judy = "Ayes"
+williams_lindsey = "Ayes"
+
 [[sponsors]]
 member_id = "bartolotta"
 palegis_name = "BARTOLOTTA"

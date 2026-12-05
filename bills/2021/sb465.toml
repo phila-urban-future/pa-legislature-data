@@ -60,6 +60,29 @@ seq = 1
 pn = "0475"
 seq = 2
 
+[[roll_calls]]
+chamber = "senate"
+committee_code = 27
+date = "2021-06-07"
+kind = "committee"
+motion = "Reported as Amended"
+rc_number = 240
+tally = "11-0"
+url = "https://www.palegis.us/senate/committees/roll-call-votes/vote-list/vote-summary?committeecode=27&rollcallid=240&sessYr=2021&sessInd=0"
+
+[roll_calls.votes]
+argall = "Ayes"
+brooks = "Ayes"
+cappelletti = "Ayes"
+comitta = "Ayes"
+corman = "Ayes"
+mastriano = "Ayes"
+phillips_hill = "Ayes"
+schwank = "Ayes"
+street = "Ayes"
+vogel = "Ayes"
+yaw = "Ayes"
+
 [[sponsors]]
 member_id = "yaw"
 palegis_name = "YAW"

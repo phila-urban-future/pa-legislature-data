@@ -63,6 +63,43 @@ seq = 6
 pn = "0665"
 seq = 1
 
+[[roll_calls]]
+chamber = "house"
+committee_code = 40
+date = "2021-05-25"
+kind = "committee"
+motion = "Report Bill As Committed (passed)"
+rc_number = 474
+tally = "25-0"
+url = "https://www.palegis.us/house/committees/roll-call-votes/vote-list/vote-summary?committeecode=40&rollcallid=474&sessYr=2021&sessInd=0"
+
+[roll_calls.votes]
+brooks_h54 = "Ayes"
+brown_h189 = "Ayes"
+brown_h190 = "Ayes"
+bullock = "Ayes"
+delrosso = "Ayes"
+dowling = "Ayes"
+heffley = "Ayes"
+herrin = "Ayes"
+innamorato = "Ayes"
+kirkland = "Ayes"
+krajewski = "Ayes"
+labs = "Ayes"
+mackenzie = "Ayes"
+mercuri = "Ayes"
+merski = "Ayes"
+mizgorski = "Ayes"
+pennycuick_h147 = "Ayes"
+schmitt = "Ayes"
+smith = "Ayes"
+solomon = "Ayes"
+sturla = "Ayes"
+tomlinson = "Ayes"
+twardzik = "Ayes"
+williams_craig = "Ayes"
+williams_dan = "Ayes"
+
 [[sponsors]]
 member_id = "davis_h35"
 palegis_name = "A. DAVIS"

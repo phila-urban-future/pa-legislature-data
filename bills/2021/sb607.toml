@@ -47,6 +47,29 @@ seq = 4
 pn = "0669"
 seq = 1
 
+[[roll_calls]]
+chamber = "senate"
+committee_code = 11
+date = "2021-06-16"
+kind = "committee"
+motion = "Reported as Committed"
+rc_number = 346
+tally = "7-4"
+url = "https://www.palegis.us/senate/committees/roll-call-votes/vote-list/vote-summary?committeecode=11&rollcallid=346&sessYr=2021&sessInd=0"
+
+[roll_calls.votes]
+brewster = "Ayes"
+corman = "Nays"
+dush = "Nays"
+fontana = "Ayes"
+gebhard = "Ayes"
+hutchinson = "Nays"
+laughlin = "Ayes"
+mastriano = "Ayes"
+robinson = "Ayes"
+schwank = "Ayes"
+williams_lindsey = "Nays"
+
 [[sponsors]]
 member_id = "laughlin"
 palegis_name = "LAUGHLIN"

@@ -63,6 +63,43 @@ seq = 6
 pn = "0624"
 seq = 1
 
+[[roll_calls]]
+chamber = "house"
+committee_code = 28
+date = "2021-10-27"
+kind = "committee"
+motion = "Report Bill As Committed (passed)"
+rc_number = 1011
+tally = "14-10"
+url = "https://www.palegis.us/house/committees/roll-call-votes/vote-list/vote-summary?committeecode=28&rollcallid=1011&sessYr=2021&sessInd=0"
+
+[roll_calls.votes]
+deasy = "Nays"
+delloso = "Nays"
+diamond = "Ayes"
+dowling = "Not voting"
+gaydos = "Ayes"
+guzman = "Nays"
+harkins = "Nays"
+isaacson = "Nays"
+jozwiak = "Ayes"
+kenyatta = "Nays"
+kerwin = "Ayes"
+kulik = "Nays"
+major = "Ayes"
+malagari = "Nays"
+metzgar = "Ayes"
+mihalek = "Ayes"
+mustello = "Ayes"
+rigby = "Ayes"
+rothman_h87 = "Ayes"
+rozzi = "Nays"
+smith = "Ayes"
+staats = "Ayes"
+topper = "Ayes"
+wheeland = "Ayes"
+young = "Nays"
+
 [[sponsors]]
 member_id = "mihalek"
 palegis_name = "MIHALEK"

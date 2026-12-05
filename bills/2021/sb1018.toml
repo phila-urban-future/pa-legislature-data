@@ -67,6 +67,75 @@ seq = 1
 pn = "1331"
 seq = 2
 
+[[roll_calls]]
+chamber = "senate"
+committee_code = 41
+date = "2022-04-06"
+kind = "committee"
+motion = "Adopt Amendment"
+rc_number = 896
+tally = "7-4"
+url = "https://www.palegis.us/senate/committees/roll-call-votes/vote-list/vote-summary?committeecode=41&rollcallid=896&sessYr=2021&sessInd=0"
+
+[roll_calls.votes]
+argall = "Ayes"
+collett = "Nays"
+corman = "Ayes"
+dush = "Ayes"
+laughlin = "Ayes"
+mastriano = "Ayes"
+muth = "Nays"
+phillips_hill = "Ayes"
+stefano = "Ayes"
+street = "Nays"
+williams_anthony = "Nays"
+
+[[roll_calls]]
+chamber = "senate"
+committee_code = 41
+date = "2022-04-06"
+kind = "committee"
+motion = "Adopt Amendment"
+rc_number = 897
+tally = "7-4"
+url = "https://www.palegis.us/senate/committees/roll-call-votes/vote-list/vote-summary?committeecode=41&rollcallid=897&sessYr=2021&sessInd=0"
+
+[roll_calls.votes]
+argall = "Ayes"
+collett = "Nays"
+corman = "Ayes"
+dush = "Ayes"
+laughlin = "Ayes"
+mastriano = "Ayes"
+muth = "Nays"
+phillips_hill = "Ayes"
+stefano = "Ayes"
+street = "Nays"
+williams_anthony = "Nays"
+
+[[roll_calls]]
+chamber = "senate"
+committee_code = 41
+date = "2022-04-06"
+kind = "committee"
+motion = "Reported as Amended"
+rc_number = 898
+tally = "7-4"
+url = "https://www.palegis.us/senate/committees/roll-call-votes/vote-list/vote-summary?committeecode=41&rollcallid=898&sessYr=2021&sessInd=0"
+
+[roll_calls.votes]
+argall = "Ayes"
+collett = "Nays"
+corman = "Ayes"
+dush = "Ayes"
+laughlin = "Ayes"
+mastriano = "Ayes"
+muth = "Nays"
+phillips_hill = "Ayes"
+stefano = "Ayes"
+street = "Nays"
+williams_anthony = "Nays"
+
 [[sponsors]]
 member_id = "aument"
 palegis_name = "AUMENT"

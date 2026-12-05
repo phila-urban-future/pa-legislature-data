@@ -40,6 +40,43 @@ seq = 3
 pn = "1130"
 seq = 1
 
+[[roll_calls]]
+chamber = "house"
+committee_code = 56
+date = "2021-04-06"
+kind = "committee"
+motion = "Re-refer Bill To Another Committee (passed)"
+rc_number = 277
+tally = "21-0"
+url = "https://www.palegis.us/house/committees/roll-call-votes/vote-list/vote-summary?committeecode=56&rollcallid=277&sessYr=2021&sessInd=0"
+
+[roll_calls.votes]
+armanini = "Ayes"
+benham = "Ayes"
+bonner_h8 = "Ayes"
+cruz = "Ayes"
+delrosso = "Ayes"
+farry_h142 = "Ayes"
+fitzgerald = "Ayes"
+flood = "Ayes"
+guenst = "Not voting"
+kinkead = "Ayes"
+kinsey = "Ayes"
+labs = "Ayes"
+mackenzie = "Ayes"
+madden = "Ayes"
+mihalek = "Not voting"
+mustello = "Ayes"
+otten = "Not voting"
+polinchock = "Ayes"
+silvis = "Ayes"
+sims = "Ayes"
+struzzi = "Ayes"
+tomlinson = "Ayes"
+toohil = "Not voting"
+williams_craig = "Ayes"
+williams_dan = "Ayes"
+
 [[sponsors]]
 member_id = "kauffman"
 palegis_name = "KAUFFMAN"

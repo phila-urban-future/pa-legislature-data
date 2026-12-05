@@ -99,6 +99,80 @@ seq = 10
 pn = "1233"
 seq = 1
 
+[[roll_calls]]
+chamber = "house"
+committee_code = 16
+date = "2021-06-09"
+kind = "committee"
+motion = "Re-report Bill As Committed (passed)"
+rc_number = 588
+tally = "19-6"
+url = "https://www.palegis.us/house/committees/roll-call-votes/vote-list/vote-summary?committeecode=16&rollcallid=588&sessYr=2021&sessInd=0"
+
+[roll_calls.votes]
+boyle = "Nays"
+brooks_h54 = "Ayes"
+delloso = "Ayes"
+driscoll = "Nays"
+fritz = "Ayes"
+greiner = "Ayes"
+innamorato = "Nays"
+jones_mike = "Ayes"
+kaufer = "Ayes"
+keefer_h92 = "Ayes"
+kenyatta = "Nays"
+mako = "Ayes"
+mercuri = "Ayes"
+nelson_napoleon = "Ayes"
+o_mara = "Ayes"
+peifer = "Ayes"
+rabb = "Nays"
+rader = "Ayes"
+rossi = "Ayes"
+rowe = "Ayes"
+rozzi = "Ayes"
+ryan = "Ayes"
+sankey = "Ayes"
+staats = "Ayes"
+webster = "Nays"
+
+[[roll_calls]]
+chamber = "house"
+committee_code = 38
+date = "2021-05-05"
+kind = "committee"
+motion = "Re-refer Bill To Another Committee (passed)"
+rc_number = 388
+tally = "25-0"
+url = "https://www.palegis.us/house/committees/roll-call-votes/vote-list/vote-summary?committeecode=38&rollcallid=388&sessYr=2021&sessInd=0"
+
+[roll_calls.votes]
+brown_h189 = "Ayes"
+carroll_h118 = "Ayes"
+culver_schlegel = "Ayes"
+davis_h35 = "Ayes"
+fee = "Ayes"
+gainey = "Ayes"
+heffley = "Ayes"
+hennessey = "Ayes"
+herrin = "Ayes"
+hohenstein = "Ayes"
+innamorato = "Ayes"
+kaufer = "Ayes"
+kinsey = "Ayes"
+lawrence = "Ayes"
+marshall = "Ayes"
+mizgorski = "Ayes"
+mullins = "Ayes"
+mustello = "Ayes"
+o_mara = "Ayes"
+rothman_h87 = "Ayes"
+schmitt = "Ayes"
+schroeder = "Ayes"
+stephens = "Ayes"
+warner = "Ayes"
+warren = "Ayes"
+
 [[sponsors]]
 member_id = "kaufer"
 palegis_name = "KAUFER"

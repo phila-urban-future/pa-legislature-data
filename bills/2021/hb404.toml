@@ -63,6 +63,43 @@ seq = 6
 pn = "0378"
 seq = 1
 
+[[roll_calls]]
+chamber = "house"
+committee_code = 56
+date = "2021-05-25"
+kind = "committee"
+motion = "Report Bill As Committed (passed)"
+rc_number = 471
+tally = "24-0"
+url = "https://www.palegis.us/house/committees/roll-call-votes/vote-list/vote-summary?committeecode=56&rollcallid=471&sessYr=2021&sessInd=0"
+
+[roll_calls.votes]
+armanini = "Ayes"
+benham = "Ayes"
+bonner_h8 = "Not voting"
+cruz = "Ayes"
+delrosso = "Ayes"
+farry_h142 = "Ayes"
+fitzgerald = "Ayes"
+flood = "Ayes"
+guenst = "Ayes"
+kinkead = "Ayes"
+kinsey = "Ayes"
+labs = "Ayes"
+mackenzie = "Ayes"
+madden = "Ayes"
+mihalek = "Ayes"
+mustello = "Ayes"
+otten = "Ayes"
+polinchock = "Ayes"
+silvis = "Ayes"
+sims = "Ayes"
+struzzi = "Ayes"
+tomlinson = "Ayes"
+toohil = "Ayes"
+williams_craig = "Ayes"
+williams_dan = "Ayes"
+
 [[sponsors]]
 member_id = "galloway"
 palegis_name = "GALLOWAY"

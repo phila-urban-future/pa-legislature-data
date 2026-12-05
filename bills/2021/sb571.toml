@@ -56,6 +56,29 @@ seq = 5
 pn = "0607"
 seq = 1
 
+[[roll_calls]]
+chamber = "senate"
+committee_code = 33
+date = "2022-06-07"
+kind = "committee"
+motion = "Reported as Committed"
+rc_number = 1025
+tally = "8-3"
+url = "https://www.palegis.us/senate/committees/roll-call-votes/vote-list/vote-summary?committeecode=33&rollcallid=1025&sessYr=2021&sessInd=0"
+
+[roll_calls.votes]
+argall = "Ayes"
+brooks = "Ayes"
+cappelletti = "Nays"
+comitta = "Nays"
+corman = "Ayes"
+haywood = "Nays"
+hutchinson = "Ayes"
+mensch = "Ayes"
+robinson = "Ayes"
+schwank = "Ayes"
+ward_judy = "Ayes"
+
 [[sponsors]]
 member_id = "argall"
 palegis_name = "ARGALL"

@@ -63,6 +63,43 @@ seq = 6
 pn = "1904"
 seq = 1
 
+[[roll_calls]]
+chamber = "house"
+committee_code = 12
+date = "2021-09-28"
+kind = "committee"
+motion = "Report Bill As Committed (passed)"
+rc_number = 864
+tally = "15-10"
+url = "https://www.palegis.us/house/committees/roll-call-votes/vote-list/vote-summary?committeecode=12&rollcallid=864&sessYr=2021&sessInd=0"
+
+[roll_calls.votes]
+ciresi = "Nays"
+gainey = "Nays"
+gaydos = "Ayes"
+gillen = "Ayes"
+gleim = "Ayes"
+hickernell = "Ayes"
+hill_evans = "Nays"
+isaacson = "Nays"
+kail = "Ayes"
+kim_h103 = "Nays"
+lee = "Nays"
+lewis_h105 = "Ayes"
+longietti = "Nays"
+mackenzie = "Ayes"
+madden = "Nays"
+mercuri = "Ayes"
+nelson_napoleon = "Nays"
+ortitay = "Ayes"
+puskaric = "Ayes"
+schroeder = "Ayes"
+sonney = "Ayes"
+staats = "Ayes"
+topper = "Ayes"
+twardzik = "Ayes"
+zabel = "Nays"
+
 [[sponsors]]
 member_id = "topper"
 palegis_name = "TOPPER"

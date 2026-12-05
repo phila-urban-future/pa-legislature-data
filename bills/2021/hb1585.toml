@@ -81,6 +81,43 @@ seq = 8
 pn = "1740"
 seq = 1
 
+[[roll_calls]]
+chamber = "house"
+committee_code = 38
+date = "2021-06-15"
+kind = "committee"
+motion = "Report Bill As Committed (passed)"
+rc_number = 621
+tally = "25-0"
+url = "https://www.palegis.us/house/committees/roll-call-votes/vote-list/vote-summary?committeecode=38&rollcallid=621&sessYr=2021&sessInd=0"
+
+[roll_calls.votes]
+brown_h189 = "Ayes"
+carroll_h118 = "Ayes"
+culver_schlegel = "Ayes"
+davis_h35 = "Ayes"
+fee = "Ayes"
+gainey = "Ayes"
+heffley = "Ayes"
+hennessey = "Ayes"
+herrin = "Ayes"
+hohenstein = "Ayes"
+innamorato = "Ayes"
+kaufer = "Ayes"
+kinsey = "Ayes"
+lawrence = "Ayes"
+marshall = "Ayes"
+mizgorski = "Ayes"
+mullins = "Ayes"
+mustello = "Ayes"
+o_mara = "Ayes"
+rothman_h87 = "Ayes"
+schmitt = "Ayes"
+schroeder = "Ayes"
+stephens = "Ayes"
+warner = "Ayes"
+warren = "Ayes"
+
 [[sponsors]]
 member_id = "toohil"
 palegis_name = "TOOHIL"

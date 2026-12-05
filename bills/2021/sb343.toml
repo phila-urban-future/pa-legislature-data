@@ -56,6 +56,29 @@ seq = 5
 pn = "0377"
 seq = 1
 
+[[roll_calls]]
+chamber = "senate"
+committee_code = 25
+date = "2021-03-24"
+kind = "committee"
+motion = "Reported as Committed"
+rc_number = 93
+tally = "7-4"
+url = "https://www.palegis.us/senate/committees/roll-call-votes/vote-list/vote-summary?committeecode=25&rollcallid=93&sessYr=2021&sessInd=0"
+
+[roll_calls.votes]
+argall = "Ayes"
+brooks = "Ayes"
+browne = "Ayes"
+corman = "Ayes"
+fontana = "Nays"
+haywood = "Nays"
+hughes = "Nays"
+hutchinson = "Ayes"
+muth = "Nays"
+phillips_hill = "Ayes"
+ward_judy = "Ayes"
+
 [[sponsors]]
 member_id = "mastriano"
 palegis_name = "MASTRIANO"

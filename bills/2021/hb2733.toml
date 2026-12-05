@@ -72,6 +72,43 @@ seq = 7
 pn = "3362"
 seq = 1
 
+[[roll_calls]]
+chamber = "house"
+committee_code = 46
+date = "2022-10-24"
+kind = "committee"
+motion = "Report Bill As Committed (passed)"
+rc_number = 2086
+tally = "23-0"
+url = "https://www.palegis.us/house/committees/roll-call-votes/vote-list/vote-summary?committeecode=46&rollcallid=2086&sessYr=2021&sessInd=0"
+
+[roll_calls.votes]
+boback = "Ayes"
+ciresi = "Ayes"
+cook_h49 = "Ayes"
+daley = "Ayes"
+emrick = "Ayes"
+fee = "Ayes"
+gregory = "Ayes"
+heffley = "Ayes"
+helm = "Ayes"
+hill_evans = "Ayes"
+james = "Ayes"
+kirkland = "Not voting"
+malagari = "Ayes"
+maloney = "Ayes"
+mentzer = "Ayes"
+millard = "Ayes"
+moul = "Ayes"
+pisciottano_h38 = "Not voting"
+rader = "Ayes"
+shusterman = "Ayes"
+sims = "Ayes"
+smith = "Ayes"
+wentling_h17 = "Ayes"
+young = "Ayes"
+zabel = "Ayes"
+
 [[sponsors]]
 member_id = "armanini"
 palegis_name = "ARMANINI"

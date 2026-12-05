@@ -39,6 +39,29 @@ seq = 3
 pn = "0405"
 seq = 1
 
+[[roll_calls]]
+chamber = "senate"
+committee_code = 33
+date = "2022-10-18"
+kind = "committee"
+motion = "Reported as Committed"
+rc_number = 1440
+tally = "10-0"
+url = "https://www.palegis.us/senate/committees/roll-call-votes/vote-list/vote-summary?committeecode=33&rollcallid=1440&sessYr=2021&sessInd=0"
+
+[roll_calls.votes]
+argall = "Ayes"
+brooks = "Not voting"
+cappelletti = "Ayes"
+comitta = "Ayes"
+corman = "Ayes"
+haywood = "Ayes"
+hutchinson = "Ayes"
+mensch = "Ayes"
+robinson = "Ayes"
+schwank = "Ayes"
+ward_judy = "Ayes"
+
 [[sponsors]]
 member_id = "schwank"
 palegis_name = "SCHWANK"

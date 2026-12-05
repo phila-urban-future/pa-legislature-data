@@ -51,6 +51,29 @@ seq = 1
 pn = "0444"
 seq = 2
 
+[[roll_calls]]
+chamber = "senate"
+committee_code = 41
+date = "2021-03-23"
+kind = "committee"
+motion = "Reported as Amended"
+rc_number = 70
+tally = "11-0"
+url = "https://www.palegis.us/senate/committees/roll-call-votes/vote-list/vote-summary?committeecode=41&rollcallid=70&sessYr=2021&sessInd=0"
+
+[roll_calls.votes]
+argall = "Ayes"
+corman = "Ayes"
+dush = "Ayes"
+haywood = "Ayes"
+laughlin = "Ayes"
+mastriano = "Ayes"
+muth = "Ayes"
+phillips_hill = "Ayes"
+stefano = "Ayes"
+street = "Ayes"
+williams_anthony = "Ayes"
+
 [[sponsors]]
 member_id = "argall"
 palegis_name = "ARGALL"

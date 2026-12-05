@@ -47,6 +47,32 @@ seq = 4
 pn = "0219"
 seq = 1
 
+[[roll_calls]]
+chamber = "senate"
+committee_code = 7
+date = "2021-06-16"
+kind = "committee"
+motion = "Reported as Committed"
+rc_number = 343
+tally = "12-2"
+url = "https://www.palegis.us/senate/committees/roll-call-votes/vote-list/vote-summary?committeecode=7&rollcallid=343&sessYr=2021&sessInd=0"
+
+[roll_calls.votes]
+aument = "Ayes"
+baker = "Ayes"
+boscola = "Ayes"
+collett = "Ayes"
+corman = "Ayes"
+gordner = "Nays"
+kane = "Ayes"
+pittman = "Ayes"
+regan = "Nays"
+santarsiero = "Ayes"
+scavello = "Ayes"
+stefano = "Ayes"
+tartaglione = "Ayes"
+tomlinson_s6 = "Ayes"
+
 [[sponsors]]
 member_id = "bartolotta"
 palegis_name = "BARTOLOTTA"

@@ -103,6 +103,43 @@ seq = 11
 pn = "2108"
 seq = 1
 
+[[roll_calls]]
+chamber = "house"
+committee_code = 34
+date = "2022-01-24"
+kind = "committee"
+motion = "Report Bill As Committed (passed)"
+rc_number = 1246
+tally = "25-0"
+url = "https://www.palegis.us/house/committees/roll-call-votes/vote-list/vote-summary?committeecode=34&rollcallid=1246&sessYr=2021&sessInd=0"
+
+[roll_calls.votes]
+bullock = "Ayes"
+burgos = "Ayes"
+burns = "Ayes"
+culver_schlegel = "Ayes"
+day = "Ayes"
+emrick = "Ayes"
+fee = "Ayes"
+gillespie = "Ayes"
+guzman = "Ayes"
+harkins = "Ayes"
+hickernell = "Ayes"
+kaufer = "Ayes"
+kosierowski = "Ayes"
+kulik = "Ayes"
+lawrence = "Ayes"
+mako = "Ayes"
+markosek = "Ayes"
+mehaffie = "Ayes"
+mentzer = "Ayes"
+peifer = "Ayes"
+polinchock = "Ayes"
+schweyer_h22 = "Ayes"
+sonney = "Ayes"
+thomas_h178 = "Ayes"
+wheatley = "Ayes"
+
 [[sponsors]]
 member_id = "gillespie"
 palegis_name = "GILLESPIE"

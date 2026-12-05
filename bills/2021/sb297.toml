@@ -63,6 +63,29 @@ seq = 6
 pn = "0306"
 seq = 1
 
+[[roll_calls]]
+chamber = "senate"
+committee_code = 35
+date = "2022-03-30"
+kind = "committee"
+motion = "Reported as Committed"
+rc_number = 841
+tally = "8-3"
+url = "https://www.palegis.us/senate/committees/roll-call-votes/vote-list/vote-summary?committeecode=35&rollcallid=841&sessYr=2021&sessInd=0"
+
+[roll_calls.votes]
+boscola = "Nays"
+corman = "Ayes"
+disanto = "Ayes"
+fontana = "Ayes"
+gebhard = "Ayes"
+pittman = "Ayes"
+saval = "Nays"
+scavello = "Ayes"
+williams_lindsey = "Nays"
+yaw = "Ayes"
+yudichak = "Ayes"
+
 [[sponsors]]
 member_id = "argall"
 palegis_name = "ARGALL"

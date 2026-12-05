@@ -63,6 +63,43 @@ seq = 6
 pn = "1534"
 seq = 1
 
+[[roll_calls]]
+chamber = "house"
+committee_code = 42
+date = "2021-05-24"
+kind = "committee"
+motion = "Report Bill As Committed (passed)"
+rc_number = 445
+tally = "25-0"
+url = "https://www.palegis.us/house/committees/roll-call-votes/vote-list/vote-summary?committeecode=42&rollcallid=445&sessYr=2021&sessInd=0"
+
+[roll_calls.votes]
+armanini = "Ayes"
+boback = "Ayes"
+borowicz = "Ayes"
+burns = "Ayes"
+culver_schlegel = "Ayes"
+gillen = "Ayes"
+greiner = "Ayes"
+hamm = "Ayes"
+hill_evans = "Ayes"
+howard = "Ayes"
+kulik = "Ayes"
+mako = "Ayes"
+markosek = "Ayes"
+mihalek = "Ayes"
+o_mara = "Ayes"
+o_neal = "Ayes"
+pennycuick_h147 = "Ayes"
+polinchock = "Ayes"
+rigby = "Ayes"
+ryan = "Ayes"
+sainato = "Ayes"
+sappey = "Ayes"
+webster = "Ayes"
+williams_craig = "Ayes"
+williams_dan = "Ayes"
+
 [[sponsors]]
 member_id = "boback"
 palegis_name = "BOBACK"

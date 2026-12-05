@@ -72,6 +72,43 @@ seq = 7
 pn = "0308"
 seq = 1
 
+[[roll_calls]]
+chamber = "house"
+committee_code = 38
+date = "2021-03-16"
+kind = "committee"
+motion = "Report Bill As Committed (passed)"
+rc_number = 133
+tally = "16-9"
+url = "https://www.palegis.us/house/committees/roll-call-votes/vote-list/vote-summary?committeecode=38&rollcallid=133&sessYr=2021&sessInd=0"
+
+[roll_calls.votes]
+brown_h189 = "Ayes"
+carroll_h118 = "Nays"
+culver_schlegel = "Ayes"
+davis_h35 = "Nays"
+fee = "Ayes"
+gainey = "Nays"
+heffley = "Ayes"
+hennessey = "Ayes"
+herrin = "Ayes"
+hohenstein = "Nays"
+innamorato = "Nays"
+kaufer = "Ayes"
+kinsey = "Nays"
+lawrence = "Ayes"
+marshall = "Ayes"
+mizgorski = "Ayes"
+mullins = "Nays"
+mustello = "Ayes"
+o_mara = "Nays"
+rothman_h87 = "Ayes"
+schmitt = "Ayes"
+schroeder = "Ayes"
+stephens = "Ayes"
+warner = "Ayes"
+warren = "Nays"
+
 [[sponsors]]
 member_id = "jozwiak"
 palegis_name = "JOZWIAK"

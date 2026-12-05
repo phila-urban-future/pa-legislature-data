@@ -43,6 +43,52 @@ seq = 1
 pn = "0212"
 seq = 2
 
+[[roll_calls]]
+chamber = "senate"
+committee_code = 21
+date = "2022-09-20"
+kind = "committee"
+motion = "Adopt Amendment"
+rc_number = 1386
+tally = "11-0"
+url = "https://www.palegis.us/senate/committees/roll-call-votes/vote-list/vote-summary?committeecode=21&rollcallid=1386&sessYr=2021&sessInd=0"
+
+[roll_calls.votes]
+baker = "Ayes"
+bartolotta = "Ayes"
+brooks = "Ayes"
+comitta = "Ayes"
+corman = "Ayes"
+dush = "Ayes"
+gebhard = "Ayes"
+kane = "Ayes"
+muth = "Ayes"
+stefano = "Ayes"
+williams_lindsey = "Ayes"
+
+[[roll_calls]]
+chamber = "senate"
+committee_code = 21
+date = "2022-09-20"
+kind = "committee"
+motion = "Reported as Amended"
+rc_number = 1387
+tally = "11-0"
+url = "https://www.palegis.us/senate/committees/roll-call-votes/vote-list/vote-summary?committeecode=21&rollcallid=1387&sessYr=2021&sessInd=0"
+
+[roll_calls.votes]
+baker = "Ayes"
+bartolotta = "Ayes"
+brooks = "Ayes"
+comitta = "Ayes"
+corman = "Ayes"
+dush = "Ayes"
+gebhard = "Ayes"
+kane = "Ayes"
+muth = "Ayes"
+stefano = "Ayes"
+williams_lindsey = "Ayes"
+
 [[sponsors]]
 member_id = "pittman"
 palegis_name = "PITTMAN"

@@ -60,6 +60,52 @@ seq = 1
 pn = "1877"
 seq = 2
 
+[[roll_calls]]
+chamber = "senate"
+committee_code = 25
+date = "2022-09-20"
+kind = "committee"
+motion = "Adopt Amendment"
+rc_number = 1354
+tally = "7-4"
+url = "https://www.palegis.us/senate/committees/roll-call-votes/vote-list/vote-summary?committeecode=25&rollcallid=1354&sessYr=2021&sessInd=0"
+
+[roll_calls.votes]
+argall = "Ayes"
+brooks = "Ayes"
+browne = "Ayes"
+corman = "Ayes"
+dillon = "Nays"
+haywood = "Nays"
+hughes = "Nays"
+hutchinson = "Ayes"
+muth = "Nays"
+phillips_hill = "Ayes"
+ward_judy = "Ayes"
+
+[[roll_calls]]
+chamber = "senate"
+committee_code = 25
+date = "2022-09-20"
+kind = "committee"
+motion = "Reported as Amended"
+rc_number = 1355
+tally = "7-4"
+url = "https://www.palegis.us/senate/committees/roll-call-votes/vote-list/vote-summary?committeecode=25&rollcallid=1355&sessYr=2021&sessInd=0"
+
+[roll_calls.votes]
+argall = "Ayes"
+brooks = "Ayes"
+browne = "Ayes"
+corman = "Ayes"
+dillon = "Nays"
+haywood = "Nays"
+hughes = "Nays"
+hutchinson = "Ayes"
+muth = "Nays"
+phillips_hill = "Ayes"
+ward_judy = "Ayes"
+
 [[sponsors]]
 member_id = "phillips_hill"
 palegis_name = "PHILLIPS-HILL"

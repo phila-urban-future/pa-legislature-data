@@ -39,6 +39,52 @@ seq = 3
 pn = "0716"
 seq = 1
 
+[[roll_calls]]
+chamber = "senate"
+committee_code = 41
+date = "2021-12-14"
+kind = "committee"
+motion = "Motion to take from table"
+rc_number = 688
+tally = "7-4"
+url = "https://www.palegis.us/senate/committees/roll-call-votes/vote-list/vote-summary?committeecode=41&rollcallid=688&sessYr=2021&sessInd=0"
+
+[roll_calls.votes]
+argall = "Ayes"
+collett = "Nays"
+corman = "Ayes"
+dush = "Ayes"
+laughlin = "Ayes"
+mastriano = "Ayes"
+muth = "Nays"
+phillips_hill = "Ayes"
+stefano = "Ayes"
+street = "Nays"
+williams_anthony = "Nays"
+
+[[roll_calls]]
+chamber = "senate"
+committee_code = 41
+date = "2021-12-14"
+kind = "committee"
+motion = "Reported as Committed"
+rc_number = 689
+tally = "7-4"
+url = "https://www.palegis.us/senate/committees/roll-call-votes/vote-list/vote-summary?committeecode=41&rollcallid=689&sessYr=2021&sessInd=0"
+
+[roll_calls.votes]
+argall = "Ayes"
+collett = "Nays"
+corman = "Ayes"
+dush = "Ayes"
+laughlin = "Ayes"
+mastriano = "Ayes"
+muth = "Nays"
+phillips_hill = "Ayes"
+stefano = "Ayes"
+street = "Nays"
+williams_anthony = "Nays"
+
 [[sponsors]]
 member_id = "dush"
 palegis_name = "DUSH"

@@ -39,6 +39,29 @@ seq = 3
 pn = "1451"
 seq = 1
 
+[[roll_calls]]
+chamber = "senate"
+committee_code = 9
+date = "2022-04-06"
+kind = "committee"
+motion = "Reported as Committed"
+rc_number = 886
+tally = "11-0"
+url = "https://www.palegis.us/senate/committees/roll-call-votes/vote-list/vote-summary?committeecode=9&rollcallid=886&sessYr=2021&sessInd=0"
+
+[roll_calls.votes]
+aument = "Ayes"
+boscola = "Ayes"
+comitta = "Ayes"
+corman = "Ayes"
+hutchinson = "Ayes"
+martin = "Ayes"
+muth = "Ayes"
+pittman = "Ayes"
+santarsiero = "Ayes"
+vogel = "Ayes"
+yaw = "Ayes"
+
 [[sponsors]]
 member_id = "dush"
 palegis_name = "DUSH"

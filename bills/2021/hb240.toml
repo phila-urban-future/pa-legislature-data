@@ -63,6 +63,43 @@ seq = 6
 pn = "0210"
 seq = 1
 
+[[roll_calls]]
+chamber = "house"
+committee_code = 16
+date = "2021-11-09"
+kind = "committee"
+motion = "Report Bill As Committed (passed)"
+rc_number = 1027
+tally = "25-0"
+url = "https://www.palegis.us/house/committees/roll-call-votes/vote-list/vote-summary?committeecode=16&rollcallid=1027&sessYr=2021&sessInd=0"
+
+[roll_calls.votes]
+brooks_h54 = "Ayes"
+delloso = "Ayes"
+driscoll = "Ayes"
+fritz = "Ayes"
+greiner = "Ayes"
+innamorato = "Ayes"
+jones_mike = "Ayes"
+kaufer = "Ayes"
+keefer_h92 = "Ayes"
+kenyatta = "Ayes"
+kim_h103 = "Ayes"
+mako = "Ayes"
+mercuri = "Ayes"
+nelson_napoleon = "Ayes"
+o_mara = "Ayes"
+peifer = "Ayes"
+rabb = "Ayes"
+rader = "Ayes"
+rossi = "Ayes"
+rowe = "Ayes"
+rozzi = "Ayes"
+ryan = "Ayes"
+sankey = "Ayes"
+staats = "Ayes"
+webster = "Ayes"
+
 [[sponsors]]
 member_id = "driscoll"
 palegis_name = "DRISCOLL"

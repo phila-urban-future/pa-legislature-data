@@ -81,6 +81,124 @@ seq = 2
 pn = "1474"
 seq = 3
 
+[[roll_calls]]
+chamber = "senate"
+committee_code = 3
+date = "2022-07-07"
+kind = "committee"
+motion = "Adopt Amendment"
+rc_number = 1324
+tally = "24-0"
+url = "https://www.palegis.us/senate/committees/roll-call-votes/vote-list/vote-summary?committeecode=3&rollcallid=1324&sessYr=2021&sessInd=0"
+
+[roll_calls.votes]
+argall = "Ayes"
+aument = "Ayes"
+browne = "Ayes"
+corman = "Ayes"
+costa = "Ayes"
+flynn = "Ayes"
+gebhard = "Ayes"
+haywood = "Ayes"
+hughes = "Ayes"
+kearney = "Ayes"
+langerholc = "Ayes"
+laughlin = "Ayes"
+martin = "Ayes"
+mensch = "Ayes"
+phillips_hill = "Ayes"
+pittman = "Ayes"
+robinson = "Ayes"
+santarsiero = "Ayes"
+saval = "Ayes"
+schwank = "Ayes"
+stefano = "Ayes"
+street = "Ayes"
+vogel = "Ayes"
+ward_kim = "Ayes"
+
+[[roll_calls]]
+chamber = "senate"
+committee_code = 3
+date = "2022-07-07"
+kind = "committee"
+motion = "Re-Reported as Amended"
+rc_number = 1325
+tally = "22-2"
+url = "https://www.palegis.us/senate/committees/roll-call-votes/vote-list/vote-summary?committeecode=3&rollcallid=1325&sessYr=2021&sessInd=0"
+
+[roll_calls.votes]
+argall = "Ayes"
+aument = "Ayes"
+browne = "Ayes"
+corman = "Ayes"
+costa = "Ayes"
+flynn = "Ayes"
+gebhard = "Ayes"
+haywood = "Ayes"
+hughes = "Ayes"
+kearney = "Ayes"
+langerholc = "Ayes"
+laughlin = "Ayes"
+martin = "Nays"
+mensch = "Ayes"
+phillips_hill = "Nays"
+pittman = "Ayes"
+robinson = "Ayes"
+santarsiero = "Ayes"
+saval = "Ayes"
+schwank = "Ayes"
+stefano = "Ayes"
+street = "Ayes"
+vogel = "Ayes"
+ward_kim = "Ayes"
+
+[[roll_calls]]
+chamber = "senate"
+committee_code = 35
+date = "2022-06-20"
+kind = "committee"
+motion = "Adopt Amendment"
+rc_number = 1127
+tally = "9-2"
+url = "https://www.palegis.us/senate/committees/roll-call-votes/vote-list/vote-summary?committeecode=35&rollcallid=1127&sessYr=2021&sessInd=0"
+
+[roll_calls.votes]
+boscola = "Ayes"
+corman = "Ayes"
+disanto = "Ayes"
+fontana = "Ayes"
+gebhard = "Ayes"
+pittman = "Ayes"
+saval = "Ayes"
+scavello = "Nays"
+williams_lindsey = "Nays"
+yaw = "Ayes"
+yudichak = "Ayes"
+
+[[roll_calls]]
+chamber = "senate"
+committee_code = 35
+date = "2022-06-20"
+kind = "committee"
+motion = "Reported as Amended"
+rc_number = 1130
+tally = "7-4"
+url = "https://www.palegis.us/senate/committees/roll-call-votes/vote-list/vote-summary?committeecode=35&rollcallid=1130&sessYr=2021&sessInd=0"
+
+[roll_calls.votes]
+boscola = "Ayes"
+corman = "Ayes"
+disanto = "Nays"
+fontana = "Ayes"
+gebhard = "Nays"
+pittman = "Ayes"
+saval = "Ayes"
+scavello = "Nays"
+williams_lindsey = "Ayes"
+yaw = "Nays"
+yudichak = "Ayes"
+
 [[sponsors]]
 member_id = "saval"
 palegis_name = "SAVAL"

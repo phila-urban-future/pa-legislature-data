@@ -47,6 +47,32 @@ seq = 4
 pn = "1369"
 seq = 1
 
+[[roll_calls]]
+chamber = "senate"
+committee_code = 19
+date = "2022-02-07"
+kind = "committee"
+motion = "Reported as Committed"
+rc_number = 811
+tally = "14-0"
+url = "https://www.palegis.us/senate/committees/roll-call-votes/vote-list/vote-summary?committeecode=19&rollcallid=811&sessYr=2021&sessInd=0"
+
+[roll_calls.votes]
+bartolotta = "Ayes"
+brewster = "Ayes"
+corman = "Ayes"
+disanto = "Ayes"
+flynn = "Ayes"
+gordner = "Ayes"
+kane = "Ayes"
+kearney = "Ayes"
+langerholc = "Ayes"
+scavello = "Ayes"
+stefano = "Ayes"
+tomlinson_s6 = "Ayes"
+vogel = "Ayes"
+williams_lindsey = "Ayes"
+
 [[sponsors]]
 member_id = "flynn"
 palegis_name = "FLYNN"

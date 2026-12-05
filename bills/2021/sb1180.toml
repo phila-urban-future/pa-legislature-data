@@ -63,6 +63,29 @@ seq = 6
 pn = "1538"
 seq = 1
 
+[[roll_calls]]
+chamber = "senate"
+committee_code = 29
+date = "2022-04-05"
+kind = "committee"
+motion = "Reported as Committed"
+rc_number = 861
+tally = "11-0"
+url = "https://www.palegis.us/senate/committees/roll-call-votes/vote-list/vote-summary?committeecode=29&rollcallid=861&sessYr=2021&sessInd=0"
+
+[roll_calls.votes]
+brewster = "Ayes"
+browne = "Ayes"
+corman = "Ayes"
+fontana = "Ayes"
+laughlin = "Ayes"
+regan = "Ayes"
+robinson = "Ayes"
+tartaglione = "Ayes"
+ward_judy = "Ayes"
+williams_anthony = "Ayes"
+yudichak = "Ayes"
+
 [[sponsors]]
 member_id = "browne"
 palegis_name = "BROWNE"

@@ -63,6 +63,43 @@ seq = 6
 pn = "0046"
 seq = 1
 
+[[roll_calls]]
+chamber = "house"
+committee_code = 22
+date = "2021-01-26"
+kind = "committee"
+motion = "Report Bill As Committed (passed)"
+rc_number = 25
+tally = "25-0"
+url = "https://www.palegis.us/house/committees/roll-call-votes/vote-list/vote-summary?committeecode=22&rollcallid=25&sessYr=2021&sessInd=0"
+
+[roll_calls.votes]
+bernstine_h10 = "Ayes"
+cephas = "Ayes"
+cook_h49 = "Ayes"
+davis_h35 = "Ayes"
+dawkins = "Ayes"
+deluca = "Ayes"
+driscoll = "Ayes"
+flynn_h113 = "Ayes"
+fritz = "Ayes"
+irvin = "Ayes"
+kim_h103 = "Ayes"
+mcneill = "Ayes"
+mentzer = "Ayes"
+merski = "Ayes"
+nelson_eric = "Ayes"
+o_neal = "Ayes"
+pickett = "Ayes"
+puskaric = "Ayes"
+quinn_h168 = "Ayes"
+rothman_h87 = "Ayes"
+schmitt = "Ayes"
+struzzi = "Ayes"
+thomas_h178 = "Ayes"
+warren = "Ayes"
+zimmerman = "Ayes"
+
 [[sponsors]]
 member_id = "warren"
 palegis_name = "WARREN"

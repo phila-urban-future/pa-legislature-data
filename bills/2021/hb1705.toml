@@ -40,6 +40,43 @@ seq = 3
 pn = "1927"
 seq = 1
 
+[[roll_calls]]
+chamber = "house"
+committee_code = 12
+date = "2021-08-04"
+kind = "committee"
+motion = "Re-refer Bill To Another Committee (passed)"
+rc_number = 818
+tally = "15-0"
+url = "https://www.palegis.us/house/committees/roll-call-votes/vote-list/vote-summary?committeecode=12&rollcallid=818&sessYr=2021&sessInd=0"
+
+[roll_calls.votes]
+ciresi = "Not voting"
+gainey = "Not voting"
+gaydos = "Ayes"
+gillen = "Ayes"
+gleim = "Ayes"
+hickernell = "Not voting"
+hill_evans = "Not voting"
+isaacson = "Ayes"
+kail = "Not voting"
+kim_h103 = "Not voting"
+lee = "Not voting"
+lewis_h105 = "Ayes"
+longietti = "Ayes"
+mackenzie = "Ayes"
+madden = "Ayes"
+mercuri = "Ayes"
+nelson_napoleon = "Ayes"
+ortitay = "Ayes"
+puskaric = "Not voting"
+schroeder = "Ayes"
+sonney = "Ayes"
+staats = "Not voting"
+topper = "Ayes"
+twardzik = "Ayes"
+zabel = "Not voting"
+
 [[sponsors]]
 member_id = "ryan"
 palegis_name = "RYAN"

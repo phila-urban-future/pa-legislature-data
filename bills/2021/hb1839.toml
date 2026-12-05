@@ -63,6 +63,43 @@ seq = 6
 pn = "2085"
 seq = 1
 
+[[roll_calls]]
+chamber = "house"
+committee_code = 40
+date = "2021-09-28"
+kind = "committee"
+motion = "Report Bill As Committed (passed)"
+rc_number = 860
+tally = "14-11"
+url = "https://www.palegis.us/house/committees/roll-call-votes/vote-list/vote-summary?committeecode=40&rollcallid=860&sessYr=2021&sessInd=0"
+
+[roll_calls.votes]
+brooks_h54 = "Ayes"
+brown_h189 = "Ayes"
+brown_h190 = "Nays"
+bullock = "Nays"
+delrosso = "Ayes"
+dowling = "Ayes"
+herrin = "Nays"
+innamorato = "Nays"
+kirkland = "Nays"
+krajewski = "Nays"
+labs = "Ayes"
+mackenzie = "Ayes"
+major = "Ayes"
+mercuri = "Ayes"
+merski = "Nays"
+mizgorski = "Ayes"
+pennycuick_h147 = "Ayes"
+rossi = "Ayes"
+smith = "Ayes"
+solomon = "Nays"
+sturla = "Nays"
+tomlinson = "Nays"
+twardzik = "Ayes"
+williams_craig = "Ayes"
+williams_dan = "Nays"
+
 [[sponsors]]
 member_id = "smith"
 palegis_name = "SMITH"

@@ -56,6 +56,29 @@ seq = 5
 pn = "0206"
 seq = 1
 
+[[roll_calls]]
+chamber = "senate"
+committee_code = 23
+date = "2021-05-10"
+kind = "committee"
+motion = "Reported as Committed"
+rc_number = 172
+tally = "9-1"
+url = "https://www.palegis.us/senate/committees/roll-call-votes/vote-list/vote-summary?committeecode=23&rollcallid=172&sessYr=2021&sessInd=0"
+
+[roll_calls.votes]
+aument = "Ayes"
+brewster = "Not voting"
+brooks = "Ayes"
+comitta = "Ayes"
+corman = "Ayes"
+disanto = "Ayes"
+kearney = "Nays"
+martin = "Ayes"
+mastriano = "Ayes"
+ward_judy = "Ayes"
+williams_lindsey = "Ayes"
+
 [[sponsors]]
 member_id = "bartolotta"
 palegis_name = "BARTOLOTTA"

@@ -67,6 +67,80 @@ seq = 1
 pn = "3007"
 seq = 2
 
+[[roll_calls]]
+chamber = "house"
+committee_code = 26
+date = "2022-05-23"
+kind = "committee"
+motion = "Adopt Amendment (passed)"
+rc_number = 1566
+tally = "25-0"
+url = "https://www.palegis.us/house/committees/roll-call-votes/vote-list/vote-summary?committeecode=26&rollcallid=1566&sessYr=2021&sessInd=0"
+
+[roll_calls.votes]
+cephas = "Ayes"
+cox = "Ayes"
+davanzo = "Ayes"
+delloso = "Ayes"
+ecker = "Ayes"
+gleim = "Ayes"
+gregory = "Ayes"
+innamorato = "Ayes"
+irvin = "Ayes"
+jones_mike = "Ayes"
+keefer_h92 = "Ayes"
+klunk = "Ayes"
+krueger = "Ayes"
+mackenzie_h134 = "Ayes"
+maloney = "Ayes"
+mcneill = "Ayes"
+mizgorski = "Ayes"
+mullery = "Ayes"
+nelson_eric = "Ayes"
+o_mara = "Ayes"
+pisciottano_h38 = "Ayes"
+puskaric = "Ayes"
+rowe = "Ayes"
+snyder = "Ayes"
+young = "Ayes"
+
+[[roll_calls]]
+chamber = "house"
+committee_code = 26
+date = "2022-05-23"
+kind = "committee"
+motion = "Report Bill As Amended (passed)"
+rc_number = 1567
+tally = "25-0"
+url = "https://www.palegis.us/house/committees/roll-call-votes/vote-list/vote-summary?committeecode=26&rollcallid=1567&sessYr=2021&sessInd=0"
+
+[roll_calls.votes]
+cephas = "Ayes"
+cox = "Ayes"
+davanzo = "Ayes"
+delloso = "Ayes"
+ecker = "Ayes"
+gleim = "Ayes"
+gregory = "Ayes"
+innamorato = "Ayes"
+irvin = "Ayes"
+jones_mike = "Ayes"
+keefer_h92 = "Ayes"
+klunk = "Ayes"
+krueger = "Ayes"
+mackenzie_h134 = "Ayes"
+maloney = "Ayes"
+mcneill = "Ayes"
+mizgorski = "Ayes"
+mullery = "Ayes"
+nelson_eric = "Ayes"
+o_mara = "Ayes"
+pisciottano_h38 = "Ayes"
+puskaric = "Ayes"
+rowe = "Ayes"
+snyder = "Ayes"
+young = "Ayes"
+
 [[sponsors]]
 member_id = "shusterman"
 palegis_name = "SHUSTERMAN"

@@ -56,6 +56,29 @@ seq = 5
 pn = "0835"
 seq = 1
 
+[[roll_calls]]
+chamber = "senate"
+committee_code = 23
+date = "2021-06-07"
+kind = "committee"
+motion = "Reported as Committed"
+rc_number = 244
+tally = "7-4"
+url = "https://www.palegis.us/senate/committees/roll-call-votes/vote-list/vote-summary?committeecode=23&rollcallid=244&sessYr=2021&sessInd=0"
+
+[roll_calls.votes]
+aument = "Ayes"
+brewster = "Nays"
+brooks = "Ayes"
+comitta = "Nays"
+corman = "Ayes"
+disanto = "Ayes"
+kearney = "Nays"
+martin = "Ayes"
+mastriano = "Ayes"
+ward_judy = "Ayes"
+williams_lindsey = "Nays"
+
 [[sponsors]]
 member_id = "ward_judy"
 palegis_name = "J. WARD"

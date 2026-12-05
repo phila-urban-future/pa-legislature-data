@@ -63,6 +63,43 @@ seq = 6
 pn = "2007"
 seq = 1
 
+[[roll_calls]]
+chamber = "house"
+committee_code = 34
+date = "2021-11-15"
+kind = "committee"
+motion = "Report Bill As Committed (passed)"
+rc_number = 1069
+tally = "25-0"
+url = "https://www.palegis.us/house/committees/roll-call-votes/vote-list/vote-summary?committeecode=34&rollcallid=1069&sessYr=2021&sessInd=0"
+
+[roll_calls.votes]
+bullock = "Ayes"
+burgos = "Ayes"
+burns = "Ayes"
+culver_schlegel = "Ayes"
+day = "Ayes"
+emrick = "Ayes"
+fee = "Ayes"
+gillespie = "Ayes"
+guzman = "Ayes"
+harkins = "Ayes"
+hickernell = "Ayes"
+kosierowski = "Ayes"
+kulik = "Ayes"
+lawrence = "Ayes"
+mako = "Ayes"
+markosek = "Ayes"
+mehaffie = "Ayes"
+mentzer = "Ayes"
+peifer = "Ayes"
+polinchock = "Ayes"
+schweyer_h22 = "Ayes"
+sonney = "Ayes"
+thomas_h178 = "Ayes"
+toohil = "Ayes"
+wheatley = "Ayes"
+
 [[sponsors]]
 member_id = "sappey"
 palegis_name = "SAPPEY"

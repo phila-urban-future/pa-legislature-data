@@ -76,6 +76,29 @@ seq = 1
 pn = "0471"
 seq = 2
 
+[[roll_calls]]
+chamber = "senate"
+committee_code = 25
+date = "2021-04-19"
+kind = "committee"
+motion = "Reported as Amended"
+rc_number = 98
+tally = "8-3"
+url = "https://www.palegis.us/senate/committees/roll-call-votes/vote-list/vote-summary?committeecode=25&rollcallid=98&sessYr=2021&sessInd=0"
+
+[roll_calls.votes]
+argall = "Ayes"
+brooks = "Ayes"
+browne = "Ayes"
+corman = "Ayes"
+fontana = "Nays"
+haywood = "Nays"
+hughes = "Ayes"
+hutchinson = "Ayes"
+muth = "Nays"
+phillips_hill = "Ayes"
+ward_judy = "Ayes"
+
 [[sponsors]]
 member_id = "hutchinson"
 palegis_name = "HUTCHINSON"

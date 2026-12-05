@@ -67,6 +67,80 @@ seq = 1
 pn = "1770"
 seq = 2
 
+[[roll_calls]]
+chamber = "house"
+committee_code = 36
+date = "2021-10-25"
+kind = "committee"
+motion = "Adopt Amendment (passed)"
+rc_number = 956
+tally = "24-0"
+url = "https://www.palegis.us/house/committees/roll-call-votes/vote-list/vote-summary?committeecode=36&rollcallid=956&sessYr=2021&sessInd=0"
+
+[roll_calls.votes]
+conklin = "Ayes"
+diamond = "Ayes"
+dowling = "Not voting"
+fitzgerald = "Ayes"
+grove = "Ayes"
+howard = "Ayes"
+keefer_h92 = "Ayes"
+kenyatta = "Ayes"
+lewis_h105 = "Ayes"
+mackenzie_h134 = "Ayes"
+madden = "Ayes"
+miller_brett = "Ayes"
+nelson_eric = "Ayes"
+ortitay = "Ayes"
+owlett = "Ayes"
+ryan = "Ayes"
+sanchez = "Ayes"
+schemel = "Ayes"
+schmitt = "Ayes"
+sims = "Ayes"
+solomon = "Ayes"
+staats = "Ayes"
+webster = "Ayes"
+wheeland = "Ayes"
+young = "Ayes"
+
+[[roll_calls]]
+chamber = "house"
+committee_code = 36
+date = "2021-10-25"
+kind = "committee"
+motion = "Report Bill As Amended (passed)"
+rc_number = 957
+tally = "24-0"
+url = "https://www.palegis.us/house/committees/roll-call-votes/vote-list/vote-summary?committeecode=36&rollcallid=957&sessYr=2021&sessInd=0"
+
+[roll_calls.votes]
+conklin = "Ayes"
+diamond = "Ayes"
+dowling = "Not voting"
+fitzgerald = "Ayes"
+grove = "Ayes"
+howard = "Ayes"
+keefer_h92 = "Ayes"
+kenyatta = "Ayes"
+lewis_h105 = "Ayes"
+mackenzie_h134 = "Ayes"
+madden = "Ayes"
+miller_brett = "Ayes"
+nelson_eric = "Ayes"
+ortitay = "Ayes"
+owlett = "Ayes"
+ryan = "Ayes"
+sanchez = "Ayes"
+schemel = "Ayes"
+schmitt = "Ayes"
+sims = "Ayes"
+solomon = "Ayes"
+staats = "Ayes"
+webster = "Ayes"
+wheeland = "Ayes"
+young = "Ayes"
+
 [[sponsors]]
 member_id = "williams_craig"
 palegis_name = "C. WILLIAMS"

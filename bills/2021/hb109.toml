@@ -65,6 +65,43 @@ seq = 6
 pn = "0077"
 seq = 1
 
+[[roll_calls]]
+chamber = "house"
+committee_code = 56
+date = "2022-06-21"
+kind = "committee"
+motion = "Report Bill As Committed (passed)"
+rc_number = 1843
+tally = "25-0"
+url = "https://www.palegis.us/house/committees/roll-call-votes/vote-list/vote-summary?committeecode=56&rollcallid=1843&sessYr=2021&sessInd=0"
+
+[roll_calls.votes]
+armanini = "Ayes"
+benham = "Ayes"
+bonner_h8 = "Ayes"
+cruz = "Ayes"
+delrosso = "Ayes"
+farry_h142 = "Ayes"
+fitzgerald = "Ayes"
+flood = "Ayes"
+guenst = "Ayes"
+heffley = "Ayes"
+kinkead = "Ayes"
+kinsey = "Ayes"
+labs = "Ayes"
+mackenzie = "Ayes"
+madden = "Ayes"
+mustello = "Ayes"
+otten = "Ayes"
+polinchock = "Ayes"
+schnee = "Ayes"
+silvis = "Ayes"
+sims = "Ayes"
+struzzi = "Ayes"
+tomlinson = "Ayes"
+williams_craig = "Ayes"
+williams_dan = "Ayes"
+
 [[sponsors]]
 member_id = "thomas_h178"
 palegis_name = "THOMAS"

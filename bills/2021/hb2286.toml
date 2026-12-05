@@ -71,6 +71,80 @@ seq = 7
 pn = "2674"
 seq = 1
 
+[[roll_calls]]
+chamber = "house"
+committee_code = 6
+date = "2022-04-13"
+kind = "committee"
+motion = "Report Bill As Committed (passed)"
+rc_number = 1442
+tally = "24-1"
+url = "https://www.palegis.us/house/committees/roll-call-votes/vote-list/vote-summary?committeecode=6&rollcallid=1442&sessYr=2021&sessInd=0"
+
+[roll_calls.votes]
+armanini = "Ayes"
+bernstine_h10 = "Ayes"
+brooks_h54 = "Ayes"
+ciresi = "Ayes"
+driscoll = "Ayes"
+galloway = "Ayes"
+gaydos = "Ayes"
+greiner = "Ayes"
+herrin = "Nays"
+jones_mike = "Ayes"
+jozwiak = "Ayes"
+kenyatta = "Ayes"
+labs = "Ayes"
+mercuri = "Ayes"
+parker = "Ayes"
+pennycuick_h147 = "Ayes"
+pisciottano_h38 = "Ayes"
+puskaric = "Ayes"
+quinn_h168 = "Ayes"
+rabb = "Ayes"
+roae = "Ayes"
+shusterman = "Ayes"
+stambaugh = "Ayes"
+twardzik = "Ayes"
+warren = "Ayes"
+
+[[roll_calls]]
+chamber = "house"
+committee_code = 6
+date = "2022-04-13"
+kind = "committee"
+motion = "Re-refer Bill To Another Committee (failed)"
+rc_number = 1443
+tally = "10-15"
+url = "https://www.palegis.us/house/committees/roll-call-votes/vote-list/vote-summary?committeecode=6&rollcallid=1443&sessYr=2021&sessInd=0"
+
+[roll_calls.votes]
+armanini = "Nays"
+bernstine_h10 = "Nays"
+brooks_h54 = "Nays"
+ciresi = "Ayes"
+driscoll = "Ayes"
+galloway = "Ayes"
+gaydos = "Nays"
+greiner = "Nays"
+herrin = "Ayes"
+jones_mike = "Nays"
+jozwiak = "Nays"
+kenyatta = "Ayes"
+labs = "Nays"
+mercuri = "Nays"
+parker = "Ayes"
+pennycuick_h147 = "Nays"
+pisciottano_h38 = "Ayes"
+puskaric = "Nays"
+quinn_h168 = "Nays"
+rabb = "Ayes"
+roae = "Nays"
+shusterman = "Ayes"
+stambaugh = "Nays"
+twardzik = "Nays"
+warren = "Ayes"
+
 [[sponsors]]
 member_id = "pennycuick_h147"
 palegis_name = "PENNYCUICK"

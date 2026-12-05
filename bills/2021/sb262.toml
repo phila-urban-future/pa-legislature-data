@@ -56,6 +56,42 @@ seq = 5
 pn = "0239"
 seq = 1
 
+[[roll_calls]]
+chamber = "senate"
+committee_code = 3
+date = "2021-06-08"
+kind = "committee"
+motion = "Reported as Committed"
+rc_number = 276
+tally = "24-0"
+url = "https://www.palegis.us/senate/committees/roll-call-votes/vote-list/vote-summary?committeecode=3&rollcallid=276&sessYr=2021&sessInd=0"
+
+[roll_calls.votes]
+argall = "Ayes"
+aument = "Ayes"
+brewster = "Ayes"
+browne = "Ayes"
+corman = "Ayes"
+costa = "Ayes"
+dush = "Ayes"
+haywood = "Ayes"
+hughes = "Ayes"
+kearney = "Ayes"
+langerholc = "Ayes"
+laughlin = "Ayes"
+martin = "Ayes"
+mensch = "Ayes"
+phillips_hill = "Ayes"
+pittman = "Ayes"
+robinson = "Ayes"
+santarsiero = "Ayes"
+saval = "Ayes"
+schwank = "Ayes"
+stefano = "Ayes"
+street = "Ayes"
+vogel = "Ayes"
+ward_kim = "Ayes"
+
 [[sponsors]]
 member_id = "browne"
 palegis_name = "BROWNE"

@@ -51,6 +51,58 @@ seq = 1
 pn = "0492"
 seq = 2
 
+[[roll_calls]]
+chamber = "senate"
+committee_code = 19
+date = "2021-10-27"
+kind = "committee"
+motion = "Reported as Amended"
+rc_number = 590
+tally = "9-5"
+url = "https://www.palegis.us/senate/committees/roll-call-votes/vote-list/vote-summary?committeecode=19&rollcallid=590&sessYr=2021&sessInd=0"
+
+[roll_calls.votes]
+bartolotta = "Nays"
+brewster = "Ayes"
+corman = "Ayes"
+disanto = "Nays"
+flynn = "Ayes"
+gordner = "Nays"
+kane = "Nays"
+kearney = "Ayes"
+langerholc = "Ayes"
+sabatina_s5 = "Ayes"
+scavello = "Ayes"
+stefano = "Ayes"
+tomlinson_s6 = "Ayes"
+vogel = "Nays"
+
+[[roll_calls]]
+chamber = "senate"
+committee_code = 19
+date = "2021-10-27"
+kind = "committee"
+motion = "Adopt Amendment"
+rc_number = 591
+tally = "13-1"
+url = "https://www.palegis.us/senate/committees/roll-call-votes/vote-list/vote-summary?committeecode=19&rollcallid=591&sessYr=2021&sessInd=0"
+
+[roll_calls.votes]
+bartolotta = "Ayes"
+brewster = "Ayes"
+corman = "Ayes"
+disanto = "Nays"
+flynn = "Ayes"
+gordner = "Ayes"
+kane = "Ayes"
+kearney = "Ayes"
+langerholc = "Ayes"
+sabatina_s5 = "Ayes"
+scavello = "Ayes"
+stefano = "Ayes"
+tomlinson_s6 = "Ayes"
+vogel = "Ayes"
+
 [[sponsors]]
 member_id = "brooks"
 palegis_name = "BROOKS"

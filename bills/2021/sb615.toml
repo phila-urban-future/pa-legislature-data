@@ -60,6 +60,31 @@ seq = 1
 pn = "0692"
 seq = 2
 
+[[roll_calls]]
+chamber = "senate"
+committee_code = 19
+date = "2021-05-25"
+kind = "committee"
+motion = "Reported as Amended"
+rc_number = 219
+tally = "12-0"
+url = "https://www.palegis.us/senate/committees/roll-call-votes/vote-list/vote-summary?committeecode=19&rollcallid=219&sessYr=2021&sessInd=0"
+
+[roll_calls.votes]
+bartolotta = "Ayes"
+brewster = "Ayes"
+corman = "Not voting"
+disanto = "Ayes"
+gordner = "Ayes"
+kane = "Ayes"
+kearney = "Ayes"
+langerholc = "Ayes"
+sabatina_s5 = "Ayes"
+scavello = "Ayes"
+stefano = "Ayes"
+tomlinson_s6 = "Ayes"
+vogel = "Ayes"
+
 [[sponsors]]
 member_id = "hutchinson"
 palegis_name = "HUTCHINSON"

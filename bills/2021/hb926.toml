@@ -63,6 +63,43 @@ seq = 6
 pn = "0921"
 seq = 1
 
+[[roll_calls]]
+chamber = "house"
+committee_code = 30
+date = "2021-03-24"
+kind = "committee"
+motion = "Report Bill As Committed (passed)"
+rc_number = 241
+tally = "24-0"
+url = "https://www.palegis.us/house/committees/roll-call-votes/vote-list/vote-summary?committeecode=30&rollcallid=241&sessYr=2021&sessInd=0"
+
+[roll_calls.votes]
+brooks_h54 = "Ayes"
+emrick = "Ayes"
+freeman = "Ayes"
+hamm = "Ayes"
+hanbidge = "Ayes"
+hill_evans = "Not voting"
+irvin = "Ayes"
+james = "Ayes"
+kim_h103 = "Ayes"
+malagari = "Ayes"
+maloney = "Ayes"
+metzgar = "Ayes"
+miller_brett = "Ayes"
+mizgorski = "Ayes"
+mullins = "Ayes"
+rader = "Ayes"
+rigby = "Ayes"
+rowe = "Ayes"
+sanchez = "Ayes"
+sappey = "Ayes"
+stambaugh = "Ayes"
+warren = "Ayes"
+wentling_h17 = "Ayes"
+wheeland = "Ayes"
+young = "Ayes"
+
 [[sponsors]]
 member_id = "freeman"
 palegis_name = "FREEMAN"

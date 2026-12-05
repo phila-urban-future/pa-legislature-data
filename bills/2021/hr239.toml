@@ -31,6 +31,80 @@ seq = 2
 pn = "3590"
 seq = 1
 
+[[roll_calls]]
+chamber = "house"
+committee_code = 24
+date = "2022-10-25"
+kind = "committee"
+motion = "To Table (failed)"
+rc_number = 2097
+tally = "10-15"
+url = "https://www.palegis.us/house/committees/roll-call-votes/vote-list/vote-summary?committeecode=24&rollcallid=2097&sessYr=2021&sessInd=0"
+
+[roll_calls.votes]
+bonner_h8 = "Nays"
+briggs = "Ayes"
+dawkins = "Ayes"
+ecker = "Nays"
+hamm = "Nays"
+hanbidge = "Ayes"
+hershey = "Nays"
+hohenstein = "Ayes"
+jozwiak = "Nays"
+kail = "Nays"
+kauffman = "Nays"
+kinkead = "Ayes"
+klunk = "Nays"
+knowles = "Nays"
+lee = "Ayes"
+lewis_h105 = "Nays"
+millard = "Nays"
+rabb = "Ayes"
+rigby = "Nays"
+rowe = "Nays"
+schemel = "Nays"
+shusterman = "Ayes"
+solomon = "Ayes"
+stephens = "Nays"
+zabel = "Ayes"
+
+[[roll_calls]]
+chamber = "house"
+committee_code = 24
+date = "2022-10-25"
+kind = "committee"
+motion = "Report Bill As Committed (passed)"
+rc_number = 2098
+tally = "15-10"
+url = "https://www.palegis.us/house/committees/roll-call-votes/vote-list/vote-summary?committeecode=24&rollcallid=2098&sessYr=2021&sessInd=0"
+
+[roll_calls.votes]
+bonner_h8 = "Ayes"
+briggs = "Nays"
+dawkins = "Nays"
+ecker = "Ayes"
+hamm = "Ayes"
+hanbidge = "Nays"
+hershey = "Ayes"
+hohenstein = "Nays"
+jozwiak = "Ayes"
+kail = "Ayes"
+kauffman = "Ayes"
+kinkead = "Nays"
+klunk = "Ayes"
+knowles = "Ayes"
+lee = "Nays"
+lewis_h105 = "Ayes"
+millard = "Ayes"
+rabb = "Nays"
+rigby = "Ayes"
+rowe = "Ayes"
+schemel = "Ayes"
+shusterman = "Nays"
+solomon = "Nays"
+stephens = "Ayes"
+zabel = "Nays"
+
 [[sponsors]]
 member_id = "lawrence"
 palegis_name = "LAWRENCE"

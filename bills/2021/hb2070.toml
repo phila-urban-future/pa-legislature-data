@@ -103,6 +103,43 @@ seq = 11
 pn = "2391"
 seq = 1
 
+[[roll_calls]]
+chamber = "house"
+committee_code = 36
+date = "2021-11-16"
+kind = "committee"
+motion = "Report Bill As Committed (passed)"
+rc_number = 1093
+tally = "14-10"
+url = "https://www.palegis.us/house/committees/roll-call-votes/vote-list/vote-summary?committeecode=36&rollcallid=1093&sessYr=2021&sessInd=0"
+
+[roll_calls.votes]
+conklin = "Nays"
+diamond = "Ayes"
+dowling = "Not voting"
+fitzgerald = "Nays"
+grove = "Ayes"
+howard = "Nays"
+keefer_h92 = "Ayes"
+kenyatta = "Nays"
+lewis_h105 = "Ayes"
+mackenzie_h134 = "Ayes"
+madden = "Nays"
+miller_brett = "Ayes"
+nelson_eric = "Ayes"
+ortitay = "Ayes"
+owlett = "Ayes"
+ryan = "Ayes"
+sanchez = "Nays"
+schemel = "Ayes"
+schmitt = "Ayes"
+sims = "Nays"
+solomon = "Nays"
+staats = "Ayes"
+webster = "Nays"
+wheeland = "Ayes"
+young = "Nays"
+
 [[sponsors]]
 member_id = "cutler"
 palegis_name = "CUTLER"

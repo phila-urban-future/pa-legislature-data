@@ -79,6 +79,43 @@ seq = 8
 pn = "2350"
 seq = 1
 
+[[roll_calls]]
+chamber = "house"
+committee_code = 26
+date = "2022-01-25"
+kind = "committee"
+motion = "Report Bill As Committed (passed)"
+rc_number = 1262
+tally = "14-10"
+url = "https://www.palegis.us/house/committees/roll-call-votes/vote-list/vote-summary?committeecode=26&rollcallid=1262&sessYr=2021&sessInd=0"
+
+[roll_calls.votes]
+cephas = "Nays"
+cox = "Ayes"
+davanzo = "Ayes"
+delloso = "Nays"
+ecker = "Ayes"
+gleim = "Ayes"
+gregory = "Not voting"
+innamorato = "Nays"
+irvin = "Ayes"
+jones_mike = "Ayes"
+keefer_h92 = "Ayes"
+klunk = "Ayes"
+krueger = "Nays"
+mackenzie_h134 = "Ayes"
+maloney = "Ayes"
+mcneill = "Nays"
+mizgorski = "Ayes"
+mullery = "Nays"
+nelson_eric = "Ayes"
+o_mara = "Nays"
+pisciottano_h38 = "Nays"
+puskaric = "Ayes"
+rowe = "Ayes"
+snyder = "Nays"
+young = "Nays"
+
 [[sponsors]]
 member_id = "klunk"
 palegis_name = "KLUNK"

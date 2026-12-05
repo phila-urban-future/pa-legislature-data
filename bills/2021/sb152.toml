@@ -79,6 +79,52 @@ seq = 8
 pn = "0132"
 seq = 1
 
+[[roll_calls]]
+chamber = "senate"
+committee_code = 33
+date = "2022-01-25"
+kind = "committee"
+motion = "Failed Amendment"
+rc_number = 786
+tally = "4-7"
+url = "https://www.palegis.us/senate/committees/roll-call-votes/vote-list/vote-summary?committeecode=33&rollcallid=786&sessYr=2021&sessInd=0"
+
+[roll_calls.votes]
+argall = "Nays"
+brooks = "Nays"
+cappelletti = "Ayes"
+comitta = "Ayes"
+corman = "Nays"
+haywood = "Ayes"
+hutchinson = "Nays"
+mensch = "Nays"
+robinson = "Nays"
+schwank = "Ayes"
+ward_judy = "Nays"
+
+[[roll_calls]]
+chamber = "senate"
+committee_code = 33
+date = "2022-01-25"
+kind = "committee"
+motion = "Reported as Committed"
+rc_number = 787
+tally = "7-4"
+url = "https://www.palegis.us/senate/committees/roll-call-votes/vote-list/vote-summary?committeecode=33&rollcallid=787&sessYr=2021&sessInd=0"
+
+[roll_calls.votes]
+argall = "Ayes"
+brooks = "Ayes"
+cappelletti = "Nays"
+comitta = "Nays"
+corman = "Ayes"
+haywood = "Nays"
+hutchinson = "Ayes"
+mensch = "Ayes"
+robinson = "Ayes"
+schwank = "Nays"
+ward_judy = "Ayes"
+
 [[sponsors]]
 member_id = "ward_judy"
 palegis_name = "J. WARD"

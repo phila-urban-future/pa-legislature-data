@@ -63,6 +63,43 @@ seq = 6
 pn = "2148"
 seq = 1
 
+[[roll_calls]]
+chamber = "house"
+committee_code = 12
+date = "2021-09-28"
+kind = "committee"
+motion = "Report Bill As Committed (passed)"
+rc_number = 865
+tally = "24-1"
+url = "https://www.palegis.us/house/committees/roll-call-votes/vote-list/vote-summary?committeecode=12&rollcallid=865&sessYr=2021&sessInd=0"
+
+[roll_calls.votes]
+ciresi = "Ayes"
+gainey = "Ayes"
+gaydos = "Ayes"
+gillen = "Ayes"
+gleim = "Ayes"
+hickernell = "Ayes"
+hill_evans = "Ayes"
+isaacson = "Ayes"
+kail = "Ayes"
+kim_h103 = "Ayes"
+lee = "Ayes"
+lewis_h105 = "Ayes"
+longietti = "Ayes"
+mackenzie = "Nays"
+madden = "Ayes"
+mercuri = "Ayes"
+nelson_napoleon = "Ayes"
+ortitay = "Ayes"
+puskaric = "Ayes"
+schroeder = "Ayes"
+sonney = "Ayes"
+staats = "Ayes"
+topper = "Ayes"
+twardzik = "Ayes"
+zabel = "Ayes"
+
 [[sponsors]]
 member_id = "sonney"
 palegis_name = "SONNEY"

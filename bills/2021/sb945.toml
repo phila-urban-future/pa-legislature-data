@@ -60,6 +60,52 @@ seq = 1
 pn = "1245"
 seq = 2
 
+[[roll_calls]]
+chamber = "senate"
+committee_code = 9
+date = "2022-01-25"
+kind = "committee"
+motion = "Adopt Amendment"
+rc_number = 773
+tally = "8-3"
+url = "https://www.palegis.us/senate/committees/roll-call-votes/vote-list/vote-summary?committeecode=9&rollcallid=773&sessYr=2021&sessInd=0"
+
+[roll_calls.votes]
+aument = "Ayes"
+boscola = "Nays"
+comitta = "Nays"
+corman = "Ayes"
+hutchinson = "Ayes"
+martin = "Ayes"
+muth = "Nays"
+pittman = "Ayes"
+santarsiero = "Ayes"
+vogel = "Ayes"
+yaw = "Ayes"
+
+[[roll_calls]]
+chamber = "senate"
+committee_code = 9
+date = "2022-01-25"
+kind = "committee"
+motion = "Reported as Amended"
+rc_number = 774
+tally = "7-4"
+url = "https://www.palegis.us/senate/committees/roll-call-votes/vote-list/vote-summary?committeecode=9&rollcallid=774&sessYr=2021&sessInd=0"
+
+[roll_calls.votes]
+aument = "Ayes"
+boscola = "Nays"
+comitta = "Nays"
+corman = "Ayes"
+hutchinson = "Ayes"
+martin = "Ayes"
+muth = "Nays"
+pittman = "Ayes"
+santarsiero = "Nays"
+vogel = "Ayes"
+yaw = "Ayes"
+
 [[sponsors]]
 member_id = "yaw"
 palegis_name = "YAW"

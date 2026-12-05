@@ -81,6 +81,43 @@ seq = 8
 pn = "1237"
 seq = 1
 
+[[roll_calls]]
+chamber = "house"
+committee_code = 36
+date = "2021-06-15"
+kind = "committee"
+motion = "Report Bill As Committed (passed)"
+rc_number = 626
+tally = "24-1"
+url = "https://www.palegis.us/house/committees/roll-call-votes/vote-list/vote-summary?committeecode=36&rollcallid=626&sessYr=2021&sessInd=0"
+
+[roll_calls.votes]
+davidson_h164 = "Ayes"
+diamond = "Ayes"
+dowling = "Ayes"
+fitzgerald = "Ayes"
+grove = "Ayes"
+howard = "Ayes"
+keefer_h92 = "Ayes"
+kenyatta = "Ayes"
+lewis_h105 = "Ayes"
+mackenzie_h134 = "Ayes"
+madden = "Ayes"
+miller_brett = "Ayes"
+nelson_eric = "Ayes"
+ortitay = "Ayes"
+owlett = "Ayes"
+ryan = "Nays"
+sanchez = "Ayes"
+schemel = "Ayes"
+schmitt = "Ayes"
+sims = "Ayes"
+solomon = "Ayes"
+staats = "Ayes"
+webster = "Ayes"
+wheeland = "Ayes"
+young = "Ayes"
+
 [[sponsors]]
 member_id = "kinkead"
 palegis_name = "KINKEAD"

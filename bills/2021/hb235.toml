@@ -43,6 +43,43 @@ seq = 1
 pn = "0198"
 seq = 2
 
+[[roll_calls]]
+chamber = "house"
+committee_code = 24
+date = "2022-06-28"
+kind = "committee"
+motion = "Adopt Amendment (passed)"
+rc_number = 1896
+tally = "14-11"
+url = "https://www.palegis.us/house/committees/roll-call-votes/vote-list/vote-summary?committeecode=24&rollcallid=1896&sessYr=2021&sessInd=0"
+
+[roll_calls.votes]
+bonner_h8 = "Ayes"
+briggs = "Nays"
+dawkins = "Nays"
+ecker = "Ayes"
+hamm = "Ayes"
+hanbidge = "Nays"
+hershey = "Ayes"
+hohenstein = "Nays"
+jozwiak = "Ayes"
+kail = "Ayes"
+kauffman = "Ayes"
+kinkead = "Nays"
+klunk = "Ayes"
+knowles = "Ayes"
+lee = "Nays"
+lewis_h105 = "Ayes"
+millard = "Ayes"
+rabb = "Nays"
+rigby = "Ayes"
+rowe = "Ayes"
+schemel = "Ayes"
+shusterman = "Nays"
+solomon = "Nays"
+stephens = "Nays"
+zabel = "Nays"
+
 [[sponsors]]
 member_id = "warren"
 palegis_name = "WARREN"

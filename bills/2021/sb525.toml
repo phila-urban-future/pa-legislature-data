@@ -64,6 +64,29 @@ seq = 6
 pn = "0919"
 seq = 1
 
+[[roll_calls]]
+chamber = "senate"
+committee_code = 9
+date = "2021-09-28"
+kind = "committee"
+motion = "Reported as Committed"
+rc_number = 514
+tally = "10-1"
+url = "https://www.palegis.us/senate/committees/roll-call-votes/vote-list/vote-summary?committeecode=9&rollcallid=514&sessYr=2021&sessInd=0"
+
+[roll_calls.votes]
+aument = "Ayes"
+boscola = "Ayes"
+comitta = "Ayes"
+corman = "Ayes"
+hutchinson = "Nays"
+martin = "Ayes"
+muth = "Ayes"
+pittman = "Ayes"
+santarsiero = "Ayes"
+vogel = "Ayes"
+yaw = "Ayes"
+
 [[sponsors]]
 member_id = "gordner"
 palegis_name = "GORDNER"

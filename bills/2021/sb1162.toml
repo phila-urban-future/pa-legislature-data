@@ -56,6 +56,29 @@ seq = 5
 pn = "1518"
 seq = 1
 
+[[roll_calls]]
+chamber = "senate"
+committee_code = 13
+date = "2022-04-05"
+kind = "committee"
+motion = "Reported as Committed"
+rc_number = 865
+tally = "11-0"
+url = "https://www.palegis.us/senate/committees/roll-call-votes/vote-list/vote-summary?committeecode=13&rollcallid=865&sessYr=2021&sessInd=0"
+
+[roll_calls.votes]
+baker = "Ayes"
+bartolotta = "Ayes"
+corman = "Ayes"
+disanto = "Ayes"
+dush = "Ayes"
+kane = "Ayes"
+kearney = "Ayes"
+mensch = "Ayes"
+robinson = "Ayes"
+tartaglione = "Ayes"
+williams_lindsey = "Ayes"
+
 [[sponsors]]
 member_id = "bartolotta"
 palegis_name = "BARTOLOTTA"

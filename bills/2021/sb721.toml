@@ -60,6 +60,52 @@ seq = 1
 pn = "0821"
 seq = 2
 
+[[roll_calls]]
+chamber = "senate"
+committee_code = 25
+date = "2022-06-06"
+kind = "committee"
+motion = "Adopt Amendment"
+rc_number = 1008
+tally = "11-0"
+url = "https://www.palegis.us/senate/committees/roll-call-votes/vote-list/vote-summary?committeecode=25&rollcallid=1008&sessYr=2021&sessInd=0"
+
+[roll_calls.votes]
+argall = "Ayes"
+brooks = "Ayes"
+browne = "Ayes"
+corman = "Ayes"
+fontana = "Ayes"
+haywood = "Ayes"
+hughes = "Ayes"
+hutchinson = "Ayes"
+muth = "Ayes"
+phillips_hill = "Ayes"
+ward_judy = "Ayes"
+
+[[roll_calls]]
+chamber = "senate"
+committee_code = 25
+date = "2022-06-06"
+kind = "committee"
+motion = "Reported as Amended"
+rc_number = 1009
+tally = "7-4"
+url = "https://www.palegis.us/senate/committees/roll-call-votes/vote-list/vote-summary?committeecode=25&rollcallid=1009&sessYr=2021&sessInd=0"
+
+[roll_calls.votes]
+argall = "Ayes"
+brooks = "Ayes"
+browne = "Ayes"
+corman = "Ayes"
+fontana = "Nays"
+haywood = "Nays"
+hughes = "Nays"
+hutchinson = "Ayes"
+muth = "Nays"
+phillips_hill = "Ayes"
+ward_judy = "Ayes"
+
 [[sponsors]]
 member_id = "mensch"
 palegis_name = "MENSCH"

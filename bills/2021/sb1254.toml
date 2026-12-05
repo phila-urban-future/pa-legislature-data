@@ -60,6 +60,52 @@ seq = 1
 pn = "1688"
 seq = 2
 
+[[roll_calls]]
+chamber = "senate"
+committee_code = 35
+date = "2022-06-15"
+kind = "committee"
+motion = "Adopt Amendment"
+rc_number = 1110
+tally = "11-0"
+url = "https://www.palegis.us/senate/committees/roll-call-votes/vote-list/vote-summary?committeecode=35&rollcallid=1110&sessYr=2021&sessInd=0"
+
+[roll_calls.votes]
+boscola = "Ayes"
+corman = "Ayes"
+disanto = "Ayes"
+fontana = "Ayes"
+gebhard = "Ayes"
+pittman = "Ayes"
+saval = "Ayes"
+scavello = "Ayes"
+williams_lindsey = "Ayes"
+yaw = "Ayes"
+yudichak = "Ayes"
+
+[[roll_calls]]
+chamber = "senate"
+committee_code = 35
+date = "2022-06-15"
+kind = "committee"
+motion = "Reported as Amended"
+rc_number = 1111
+tally = "11-0"
+url = "https://www.palegis.us/senate/committees/roll-call-votes/vote-list/vote-summary?committeecode=35&rollcallid=1111&sessYr=2021&sessInd=0"
+
+[roll_calls.votes]
+boscola = "Ayes"
+corman = "Ayes"
+disanto = "Ayes"
+fontana = "Ayes"
+gebhard = "Ayes"
+pittman = "Ayes"
+saval = "Ayes"
+scavello = "Ayes"
+williams_lindsey = "Ayes"
+yaw = "Ayes"
+yudichak = "Ayes"
+
 [[sponsors]]
 member_id = "vogel"
 palegis_name = "VOGEL"

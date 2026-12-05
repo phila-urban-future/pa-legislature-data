@@ -114,6 +114,110 @@ seq = 2
 pn = "1306"
 seq = 3
 
+[[roll_calls]]
+chamber = "senate"
+committee_code = 19
+date = "2022-06-30"
+kind = "committee"
+motion = "Re-Reported as Amended"
+rc_number = 1286
+tally = "11-3"
+url = "https://www.palegis.us/senate/committees/roll-call-votes/vote-list/vote-summary?committeecode=19&rollcallid=1286&sessYr=2021&sessInd=0"
+
+[roll_calls.votes]
+bartolotta = "Ayes"
+brewster = "Nays"
+corman = "Ayes"
+disanto = "Ayes"
+flynn = "Ayes"
+gordner = "Ayes"
+kane = "Nays"
+kearney = "Nays"
+langerholc = "Ayes"
+scavello = "Ayes"
+stefano = "Ayes"
+tomlinson_s6 = "Ayes"
+vogel = "Ayes"
+williams_lindsey = "Ayes"
+
+[[roll_calls]]
+chamber = "senate"
+committee_code = 19
+date = "2022-06-30"
+kind = "committee"
+motion = "Adopt Amendment"
+rc_number = 1287
+tally = "10-4"
+url = "https://www.palegis.us/senate/committees/roll-call-votes/vote-list/vote-summary?committeecode=19&rollcallid=1287&sessYr=2021&sessInd=0"
+
+[roll_calls.votes]
+bartolotta = "Ayes"
+brewster = "Nays"
+corman = "Ayes"
+disanto = "Ayes"
+flynn = "Nays"
+gordner = "Ayes"
+kane = "Nays"
+kearney = "Nays"
+langerholc = "Ayes"
+scavello = "Ayes"
+stefano = "Ayes"
+tomlinson_s6 = "Ayes"
+vogel = "Ayes"
+williams_lindsey = "Ayes"
+
+[[roll_calls]]
+chamber = "senate"
+committee_code = 19
+date = "2022-01-26"
+kind = "committee"
+motion = "Reported as Amended"
+rc_number = 796
+tally = "12-2"
+url = "https://www.palegis.us/senate/committees/roll-call-votes/vote-list/vote-summary?committeecode=19&rollcallid=796&sessYr=2021&sessInd=0"
+
+[roll_calls.votes]
+bartolotta = "Ayes"
+brewster = "Ayes"
+corman = "Ayes"
+disanto = "Ayes"
+flynn = "Ayes"
+gordner = "Ayes"
+kane = "Nays"
+kearney = "Ayes"
+langerholc = "Ayes"
+scavello = "Ayes"
+stefano = "Ayes"
+tomlinson_s6 = "Ayes"
+vogel = "Ayes"
+williams_lindsey = "Nays"
+
+[[roll_calls]]
+chamber = "senate"
+committee_code = 19
+date = "2022-01-26"
+kind = "committee"
+motion = "Adopt Amendment"
+rc_number = 799
+tally = "14-0"
+url = "https://www.palegis.us/senate/committees/roll-call-votes/vote-list/vote-summary?committeecode=19&rollcallid=799&sessYr=2021&sessInd=0"
+
+[roll_calls.votes]
+bartolotta = "Ayes"
+brewster = "Ayes"
+corman = "Ayes"
+disanto = "Ayes"
+flynn = "Ayes"
+gordner = "Ayes"
+kane = "Ayes"
+kearney = "Ayes"
+langerholc = "Ayes"
+scavello = "Ayes"
+stefano = "Ayes"
+tomlinson_s6 = "Ayes"
+vogel = "Ayes"
+williams_lindsey = "Ayes"
+
 [[sponsors]]
 member_id = "langerholc"
 palegis_name = "LANGERHOLC"

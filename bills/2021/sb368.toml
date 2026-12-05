@@ -48,6 +48,29 @@ seq = 4
 pn = "0362"
 seq = 1
 
+[[roll_calls]]
+chamber = "senate"
+committee_code = 25
+date = "2021-06-08"
+kind = "committee"
+motion = "Reported as Committed"
+rc_number = 262
+tally = "9-2"
+url = "https://www.palegis.us/senate/committees/roll-call-votes/vote-list/vote-summary?committeecode=25&rollcallid=262&sessYr=2021&sessInd=0"
+
+[roll_calls.votes]
+argall = "Ayes"
+brooks = "Ayes"
+browne = "Ayes"
+corman = "Ayes"
+fontana = "Ayes"
+haywood = "Nays"
+hughes = "Nays"
+hutchinson = "Ayes"
+muth = "Ayes"
+phillips_hill = "Ayes"
+ward_judy = "Ayes"
+
 [[sponsors]]
 member_id = "bartolotta"
 palegis_name = "BARTOLOTTA"

@@ -83,6 +83,52 @@ seq = 1
 pn = "0601"
 seq = 2
 
+[[roll_calls]]
+chamber = "senate"
+committee_code = 23
+date = "2022-01-19"
+kind = "committee"
+motion = "Adopt Amendment"
+rc_number = 754
+tally = "7-4"
+url = "https://www.palegis.us/senate/committees/roll-call-votes/vote-list/vote-summary?committeecode=23&rollcallid=754&sessYr=2021&sessInd=0"
+
+[roll_calls.votes]
+aument = "Ayes"
+brewster = "Nays"
+brooks = "Ayes"
+comitta = "Nays"
+corman = "Ayes"
+disanto = "Ayes"
+kearney = "Nays"
+martin = "Ayes"
+mastriano = "Ayes"
+ward_judy = "Ayes"
+williams_lindsey = "Nays"
+
+[[roll_calls]]
+chamber = "senate"
+committee_code = 23
+date = "2022-01-19"
+kind = "committee"
+motion = "Reported as Amended"
+rc_number = 755
+tally = "7-4"
+url = "https://www.palegis.us/senate/committees/roll-call-votes/vote-list/vote-summary?committeecode=23&rollcallid=755&sessYr=2021&sessInd=0"
+
+[roll_calls.votes]
+aument = "Ayes"
+brewster = "Nays"
+brooks = "Ayes"
+comitta = "Nays"
+corman = "Ayes"
+disanto = "Ayes"
+kearney = "Nays"
+martin = "Ayes"
+mastriano = "Ayes"
+ward_judy = "Ayes"
+williams_lindsey = "Nays"
+
 [[sponsors]]
 member_id = "regan"
 palegis_name = "REGAN"

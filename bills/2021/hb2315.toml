@@ -72,6 +72,43 @@ seq = 7
 pn = "2693"
 seq = 1
 
+[[roll_calls]]
+chamber = "house"
+committee_code = 2
+date = "2022-02-08"
+kind = "committee"
+motion = "Report Bill As Committed (passed)"
+rc_number = 1328
+tally = "24-0"
+url = "https://www.palegis.us/house/committees/roll-call-votes/vote-list/vote-summary?committeecode=2&rollcallid=1328&sessYr=2021&sessInd=0"
+
+[roll_calls.votes]
+borowicz = "Ayes"
+burgos = "Ayes"
+diamond = "Ayes"
+fee = "Ayes"
+gillen = "Ayes"
+gleim = "Ayes"
+gregory = "Ayes"
+guenst = "Ayes"
+hanbidge = "Ayes"
+hershey = "Ayes"
+howard = "Not voting"
+irvin = "Ayes"
+kerwin = "Ayes"
+kinkead = "Ayes"
+lawrence = "Ayes"
+moul = "Ayes"
+mustello = "Ayes"
+owlett = "Ayes"
+parker = "Ayes"
+pashinski = "Ayes"
+rabb = "Ayes"
+sappey = "Ayes"
+silvis = "Ayes"
+snyder = "Ayes"
+zimmerman = "Ayes"
+
 [[sponsors]]
 member_id = "causer"
 palegis_name = "CAUSER"

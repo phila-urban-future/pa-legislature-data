@@ -22,6 +22,52 @@ seq = 1
 pn = "0770"
 seq = 1
 
+[[roll_calls]]
+chamber = "senate"
+committee_code = 33
+date = "2021-05-24"
+kind = "committee"
+motion = "Motion to Report Defeated"
+rc_number = 212
+tally = "5-5"
+url = "https://www.palegis.us/senate/committees/roll-call-votes/vote-list/vote-summary?committeecode=33&rollcallid=212&sessYr=2021&sessInd=0"
+
+[roll_calls.votes]
+argall = "Ayes"
+brooks = "Ayes"
+cappelletti = "Nays"
+comitta = "Nays"
+corman = "Not voting"
+haywood = "Nays"
+hutchinson = "Ayes"
+martin = "Nays"
+mensch = "Ayes"
+schwank = "Nays"
+ward_judy = "Ayes"
+
+[[roll_calls]]
+chamber = "senate"
+committee_code = 33
+date = "2021-05-24"
+kind = "committee"
+motion = "Motion to Reconsider"
+rc_number = 213
+tally = "6-4"
+url = "https://www.palegis.us/senate/committees/roll-call-votes/vote-list/vote-summary?committeecode=33&rollcallid=213&sessYr=2021&sessInd=0"
+
+[roll_calls.votes]
+argall = "Ayes"
+brooks = "Ayes"
+cappelletti = "Nays"
+comitta = "Nays"
+corman = "Not voting"
+haywood = "Nays"
+hutchinson = "Ayes"
+martin = "Ayes"
+mensch = "Ayes"
+schwank = "Nays"
+ward_judy = "Ayes"
+
 [[sponsors]]
 member_id = "brooks"
 palegis_name = "BROOKS"

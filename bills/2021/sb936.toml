@@ -56,6 +56,28 @@ seq = 5
 pn = "1202"
 seq = 1
 
+[[roll_calls]]
+chamber = "senate"
+committee_code = 1
+date = "2022-01-24"
+kind = "committee"
+motion = "Reported as Committed"
+rc_number = 753
+tally = "10-0"
+url = "https://www.palegis.us/senate/committees/roll-call-votes/vote-list/vote-summary?committeecode=1&rollcallid=753&sessYr=2021&sessInd=0"
+
+[roll_calls.votes]
+baker = "Ayes"
+browne = "Ayes"
+collett = "Ayes"
+corman = "Ayes"
+saval = "Ayes"
+scavello = "Ayes"
+schwank = "Ayes"
+stefano = "Ayes"
+ward_judy = "Ayes"
+yudichak = "Ayes"
+
 [[sponsors]]
 member_id = "boscola"
 palegis_name = "BOSCOLA"

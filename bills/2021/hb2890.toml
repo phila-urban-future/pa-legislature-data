@@ -72,6 +72,43 @@ seq = 7
 pn = "3577"
 seq = 1
 
+[[roll_calls]]
+chamber = "house"
+committee_code = 8
+date = "2022-10-24"
+kind = "committee"
+motion = "Report Bill As Committed (passed)"
+rc_number = 2088
+tally = "15-7"
+url = "https://www.palegis.us/house/committees/roll-call-votes/vote-list/vote-summary?committeecode=8&rollcallid=2088&sessYr=2021&sessInd=0"
+
+[roll_calls.votes]
+armanini = "Ayes"
+borowicz = "Ayes"
+cook_h49 = "Ayes"
+covington = "Nays"
+fiedler = "Nays"
+hamm = "Ayes"
+herrin = "Nays"
+hohenstein = "Nays"
+isaacson = "Nays"
+james = "Ayes"
+kail = "Ayes"
+krajewski = "Not voting"
+krueger = "Not voting"
+mackenzie_h134 = "Ayes"
+metcalfe = "Ayes"
+o_neal = "Ayes"
+ortitay = "Not voting"
+otten = "Nays"
+rapp = "Ayes"
+sankey = "Ayes"
+schemel = "Ayes"
+snyder = "Ayes"
+stambaugh = "Ayes"
+vitali = "Nays"
+warner = "Ayes"
+
 [[sponsors]]
 member_id = "heffley"
 palegis_name = "HEFFLEY"

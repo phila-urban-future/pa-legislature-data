@@ -47,6 +47,43 @@ seq = 4
 pn = "2638"
 seq = 1
 
+[[roll_calls]]
+chamber = "house"
+committee_code = 24
+date = "2022-09-13"
+kind = "committee"
+motion = "Report Bill As Committed (passed)"
+rc_number = 2019
+tally = "20-3"
+url = "https://www.palegis.us/house/committees/roll-call-votes/vote-list/vote-summary?committeecode=24&rollcallid=2019&sessYr=2021&sessInd=0"
+
+[roll_calls.votes]
+bonner_h8 = "Ayes"
+briggs = "Ayes"
+dawkins = "Ayes"
+ecker = "Ayes"
+hamm = "Ayes"
+hanbidge = "Ayes"
+hershey = "Ayes"
+hohenstein = "Nays"
+jozwiak = "Ayes"
+kail = "Ayes"
+kauffman = "Ayes"
+kinkead = "Nays"
+klunk = "Ayes"
+knowles = "Ayes"
+lee = "Nays"
+lewis_h105 = "Ayes"
+millard = "Ayes"
+rabb = "Not voting"
+rigby = "Ayes"
+rowe = "Ayes"
+schemel = "Ayes"
+shusterman = "Ayes"
+solomon = "Ayes"
+stephens = "Not voting"
+zabel = "Ayes"
+
 [[sponsors]]
 member_id = "mihalek"
 palegis_name = "MIHALEK"

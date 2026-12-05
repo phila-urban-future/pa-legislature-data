@@ -63,6 +63,43 @@ seq = 6
 pn = "0864"
 seq = 1
 
+[[roll_calls]]
+chamber = "house"
+committee_code = 6
+date = "2021-05-05"
+kind = "committee"
+motion = "Report Bill As Committed (passed)"
+rc_number = 385
+tally = "25-0"
+url = "https://www.palegis.us/house/committees/roll-call-votes/vote-list/vote-summary?committeecode=6&rollcallid=385&sessYr=2021&sessInd=0"
+
+[roll_calls.votes]
+armanini = "Ayes"
+bernstine_h10 = "Ayes"
+brooks_h54 = "Ayes"
+ciresi = "Ayes"
+driscoll = "Ayes"
+galloway = "Ayes"
+gaydos = "Ayes"
+greiner = "Ayes"
+herrin = "Ayes"
+jones_mike = "Ayes"
+jozwiak = "Ayes"
+kenyatta = "Ayes"
+labs = "Ayes"
+mercuri = "Ayes"
+parker = "Ayes"
+pennycuick_h147 = "Ayes"
+pisciottano_h38 = "Ayes"
+puskaric = "Ayes"
+quinn_h168 = "Ayes"
+rabb = "Ayes"
+roae = "Ayes"
+shusterman = "Ayes"
+stambaugh = "Ayes"
+twardzik = "Ayes"
+warren = "Ayes"
+
 [[sponsors]]
 member_id = "struzzi"
 palegis_name = "STRUZZI"

@@ -91,6 +91,32 @@ seq = 1
 pn = "0450"
 seq = 2
 
+[[roll_calls]]
+chamber = "senate"
+committee_code = 7
+date = "2021-03-23"
+kind = "committee"
+motion = "Reported as Committed"
+rc_number = 87
+tally = "13-0"
+url = "https://www.palegis.us/senate/committees/roll-call-votes/vote-list/vote-summary?committeecode=7&rollcallid=87&sessYr=2021&sessInd=0"
+
+[roll_calls.votes]
+aument = "Ayes"
+baker = "Ayes"
+boscola = "Ayes"
+collett = "Ayes"
+corman = "Ayes"
+gordner = "Ayes"
+kane = "Ayes"
+pittman = "Ayes"
+regan = "Not voting"
+santarsiero = "Ayes"
+scavello = "Ayes"
+stefano = "Ayes"
+tartaglione = "Ayes"
+tomlinson_s6 = "Ayes"
+
 [[sponsors]]
 member_id = "mensch"
 palegis_name = "MENSCH"

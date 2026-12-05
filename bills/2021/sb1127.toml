@@ -60,6 +60,52 @@ seq = 1
 pn = "1491"
 seq = 2
 
+[[roll_calls]]
+chamber = "senate"
+committee_code = 41
+date = "2022-05-25"
+kind = "committee"
+motion = "A03779"
+rc_number = 986
+tally = "11-0"
+url = "https://www.palegis.us/senate/committees/roll-call-votes/vote-list/vote-summary?committeecode=41&rollcallid=986&sessYr=2021&sessInd=0"
+
+[roll_calls.votes]
+argall = "Ayes"
+collett = "Ayes"
+corman = "Ayes"
+dush = "Ayes"
+laughlin = "Ayes"
+mastriano = "Ayes"
+muth = "Ayes"
+phillips_hill = "Ayes"
+stefano = "Ayes"
+street = "Ayes"
+williams_anthony = "Ayes"
+
+[[roll_calls]]
+chamber = "senate"
+committee_code = 41
+date = "2022-05-25"
+kind = "committee"
+motion = "Reported as Amended"
+rc_number = 987
+tally = "11-0"
+url = "https://www.palegis.us/senate/committees/roll-call-votes/vote-list/vote-summary?committeecode=41&rollcallid=987&sessYr=2021&sessInd=0"
+
+[roll_calls.votes]
+argall = "Ayes"
+collett = "Ayes"
+corman = "Ayes"
+dush = "Ayes"
+laughlin = "Ayes"
+mastriano = "Ayes"
+muth = "Ayes"
+phillips_hill = "Ayes"
+stefano = "Ayes"
+street = "Ayes"
+williams_anthony = "Ayes"
+
 [[sponsors]]
 member_id = "yaw"
 palegis_name = "YAW"

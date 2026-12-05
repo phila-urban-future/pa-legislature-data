@@ -40,6 +40,43 @@ seq = 3
 pn = "2374"
 seq = 1
 
+[[roll_calls]]
+chamber = "house"
+committee_code = 10
+date = "2022-05-24"
+kind = "committee"
+motion = "Re-refer Bill To Another Committee (passed)"
+rc_number = 1589
+tally = "25-0"
+url = "https://www.palegis.us/house/committees/roll-call-votes/vote-list/vote-summary?committeecode=10&rollcallid=1589&sessYr=2021&sessInd=0"
+
+[roll_calls.votes]
+bullock = "Ayes"
+davis_h35 = "Ayes"
+delozier = "Ayes"
+emrick = "Ayes"
+farry_h142 = "Ayes"
+kauffman = "Ayes"
+mackenzie_h134 = "Ayes"
+malagari = "Ayes"
+markosek = "Ayes"
+marshall = "Ayes"
+matzie = "Ayes"
+mehaffie = "Ayes"
+metzgar = "Ayes"
+miller_brett = "Ayes"
+mullins = "Ayes"
+nelson_eric = "Ayes"
+parker = "Ayes"
+pickett = "Ayes"
+pisciottano_h38 = "Ayes"
+quinn_h168 = "Ayes"
+sankey = "Ayes"
+schweyer_h22 = "Ayes"
+snyder = "Ayes"
+stephens = "Ayes"
+warner = "Ayes"
+
 [[sponsors]]
 member_id = "parker"
 palegis_name = "PARKER"

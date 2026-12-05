@@ -56,6 +56,29 @@ seq = 5
 pn = "1265"
 seq = 1
 
+[[roll_calls]]
+chamber = "senate"
+committee_code = 33
+date = "2021-12-14"
+kind = "committee"
+motion = "Reported as Committed"
+rc_number = 695
+tally = "10-0"
+url = "https://www.palegis.us/senate/committees/roll-call-votes/vote-list/vote-summary?committeecode=33&rollcallid=695&sessYr=2021&sessInd=0"
+
+[roll_calls.votes]
+argall = "Ayes"
+brooks = "Ayes"
+cappelletti = "Ayes"
+comitta = "Ayes"
+corman = "Ayes"
+haywood = "Ayes"
+hutchinson = "Ayes"
+mensch = "Ayes"
+robinson = "Ayes"
+schwank = "Ayes"
+ward_judy = "Not voting"
+
 [[sponsors]]
 member_id = "brooks"
 palegis_name = "BROOKS"

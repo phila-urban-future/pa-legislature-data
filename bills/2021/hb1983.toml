@@ -40,6 +40,43 @@ seq = 3
 pn = "2276"
 seq = 1
 
+[[roll_calls]]
+chamber = "house"
+committee_code = 40
+date = "2022-06-14"
+kind = "committee"
+motion = "Re-refer Bill To Another Committee (passed)"
+rc_number = 1746
+tally = "24-0"
+url = "https://www.palegis.us/house/committees/roll-call-votes/vote-list/vote-summary?committeecode=40&rollcallid=1746&sessYr=2021&sessInd=0"
+
+[roll_calls.votes]
+abney = "Ayes"
+brooks_h54 = "Ayes"
+brown_h189 = "Ayes"
+brown_h190 = "Ayes"
+bullock = "Ayes"
+delrosso = "Ayes"
+dowling = "Not voting"
+herrin = "Ayes"
+innamorato = "Ayes"
+kirkland = "Ayes"
+krajewski = "Ayes"
+labs = "Ayes"
+mackenzie = "Ayes"
+major = "Ayes"
+mercuri = "Ayes"
+merski = "Ayes"
+mizgorski = "Ayes"
+pennycuick_h147 = "Ayes"
+rossi = "Ayes"
+smith = "Ayes"
+solomon = "Ayes"
+sturla = "Ayes"
+tomlinson = "Ayes"
+twardzik = "Ayes"
+williams_craig = "Ayes"
+
 [[sponsors]]
 member_id = "gaydos"
 palegis_name = "GAYDOS"

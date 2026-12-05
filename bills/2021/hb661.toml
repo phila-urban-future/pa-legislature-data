@@ -63,6 +63,43 @@ seq = 6
 pn = "0623"
 seq = 1
 
+[[roll_calls]]
+chamber = "house"
+committee_code = 24
+date = "2021-12-13"
+kind = "committee"
+motion = "Report Bill As Committed (passed)"
+rc_number = 1133
+tally = "23-0"
+url = "https://www.palegis.us/house/committees/roll-call-votes/vote-list/vote-summary?committeecode=24&rollcallid=1133&sessYr=2021&sessInd=0"
+
+[roll_calls.votes]
+bonner_h8 = "Ayes"
+briggs = "Ayes"
+dawkins = "Ayes"
+dowling = "Not voting"
+ecker = "Ayes"
+hanbidge = "Ayes"
+hershey = "Ayes"
+hohenstein = "Not voting"
+jozwiak = "Ayes"
+kail = "Ayes"
+kauffman = "Ayes"
+kinkead = "Ayes"
+klunk = "Ayes"
+knowles = "Ayes"
+lee = "Ayes"
+lewis_h105 = "Ayes"
+mihalek = "Ayes"
+millard = "Ayes"
+rabb = "Ayes"
+rigby = "Ayes"
+schemel = "Ayes"
+shusterman = "Ayes"
+solomon = "Ayes"
+stephens = "Ayes"
+zabel = "Ayes"
+
 [[sponsors]]
 member_id = "mullery"
 palegis_name = "MULLERY"
