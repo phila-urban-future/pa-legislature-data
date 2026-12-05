@@ -45,6 +45,7 @@ names and conventions. The data comes from
 | [`committees/`](committees) `<chamber>/<code>.toml` | House or Senate committee, with its name and palegis page in each session, 2023-24 and 2025-26 | 56 |
 | [`memos/`](memos) `<session_year>/<memo_id>.toml` | co-sponsorship memo, with its text, when it circulated, its sponsors and the bill it became | 554 |
 | [`leadership/`](leadership) `<session_year>/<chamber>/<post_id>.toml` | caucus leadership post for a session, with its holder, status and source | 34 |
+| [`charts/`](charts) `bills_by_year.csv` | chart-ready counts of bills by year, session, chamber, kind and outcome, rebuilt daily by [`scripts/publish_charts.py`](scripts/publish_charts.py). [`catalog.json`](charts/catalog.json) describes each table. The [CPUF chart maker](https://phila-urban-future.github.io/brand/chart.html) reads them | 112 rows |
 | [`taxonomy/bill_areas.csv`](taxonomy) | one row per bill: its subject area, built by published rules (see [`taxonomy/README.md`](taxonomy/README.md)) | 31,506 |
 
 The records are a [gitsheets](https://github.com/JarvusInnovations/gitsheets)
