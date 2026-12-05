@@ -56,6 +56,42 @@ seq = 5
 pn = "0208"
 seq = 1
 
+[[roll_calls]]
+chamber = "senate"
+committee_code = 3
+date = "2019-03-18"
+kind = "committee"
+motion = "Reported as Committed"
+rc_number = 32
+tally = "21-0"
+url = "https://www.palegis.us/senate/committees/roll-call-votes/vote-list/vote-summary?committeecode=3&rollcallid=32&sessYr=2019&sessInd=0"
+
+[roll_calls.votes]
+argall = "Not voting"
+aument = "Ayes"
+blake = "Ayes"
+browne = "Ayes"
+collett = "Ayes"
+corman = "Ayes"
+costa = "Ayes"
+haywood = "Ayes"
+hughes = "Ayes"
+killion_s9 = "Not voting"
+langerholc = "Ayes"
+laughlin = "Ayes"
+leach = "Ayes"
+martin = "Ayes"
+mensch = "Ayes"
+phillips_hill = "Ayes"
+santarsiero = "Ayes"
+scarnati = "Ayes"
+scavello = "Ayes"
+schwank = "Ayes"
+street = "Ayes"
+vogel = "Ayes"
+ward_kim = "Ayes"
+yaw = "Not voting"
+
 [[sponsors]]
 member_id = "browne"
 palegis_name = "BROWNE"

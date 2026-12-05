@@ -111,6 +111,43 @@ seq = 12
 pn = "2345"
 seq = 1
 
+[[roll_calls]]
+chamber = "house"
+committee_code = 38
+date = "2019-10-21"
+kind = "committee"
+motion = "Report Bill As Committed (passed)"
+rc_number = 1181
+tally = "21-0"
+url = "https://www.palegis.us/house/committees/roll-call-votes/vote-list/vote-summary?committeecode=38&rollcallid=1181&sessYr=2019&sessInd=0"
+
+[roll_calls.votes]
+brown_h189 = "Ayes"
+carroll_h118 = "Ayes"
+culver_schlegel = "Ayes"
+donatucci = "Not voting"
+fee = "Ayes"
+gainey = "Not voting"
+hahn = "Ayes"
+heffley = "Ayes"
+hennessey = "Ayes"
+innamorato = "Ayes"
+kaufer = "Ayes"
+kinsey = "Ayes"
+lawrence = "Ayes"
+mizgorski = "Ayes"
+mullins = "Ayes"
+neilson = "Ayes"
+o_mara = "Ayes"
+rothman_h87 = "Ayes"
+schlossberg = "Ayes"
+schmitt = "Not voting"
+schroeder = "Ayes"
+stephens = "Ayes"
+warner = "Not voting"
+warren = "Ayes"
+white = "Ayes"
+
 [[sponsors]]
 member_id = "causer"
 palegis_name = "CAUSER"

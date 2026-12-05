@@ -60,6 +60,32 @@ seq = 1
 pn = "0525"
 seq = 2
 
+[[roll_calls]]
+chamber = "senate"
+committee_code = 19
+date = "2019-10-29"
+kind = "committee"
+motion = "Reported as Amended"
+rc_number = 584
+tally = "14-0"
+url = "https://www.palegis.us/senate/committees/roll-call-votes/vote-list/vote-summary?committeecode=19&rollcallid=584&sessYr=2019&sessInd=0"
+
+[roll_calls.votes]
+bartolotta = "Ayes"
+blake = "Ayes"
+brewster = "Ayes"
+gordner = "Ayes"
+kearney = "Ayes"
+mastriano = "Ayes"
+sabatina_s5 = "Ayes"
+scarnati = "Ayes"
+scavello = "Ayes"
+stefano = "Ayes"
+tomlinson_s6 = "Ayes"
+vogel = "Ayes"
+ward_kim = "Ayes"
+yudichak = "Ayes"
+
 [[sponsors]]
 member_id = "stefano"
 palegis_name = "STEFANO"

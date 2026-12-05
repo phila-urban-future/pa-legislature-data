@@ -43,6 +43,32 @@ seq = 1
 pn = "1847"
 seq = 2
 
+[[roll_calls]]
+chamber = "senate"
+committee_code = 37
+date = "2020-10-21"
+kind = "committee"
+motion = "Reported as Amended"
+rc_number = 1256
+tally = "9-5"
+url = "https://www.palegis.us/senate/committees/roll-call-votes/vote-list/vote-summary?committeecode=37&rollcallid=1256&sessYr=2019&sessInd=0"
+
+[roll_calls.votes]
+boscola = "Nays"
+brewster = "Nays"
+farnese = "Nays"
+killion_s9 = "Ayes"
+laughlin = "Ayes"
+phillips_hill = "Ayes"
+pittman = "Ayes"
+scarnati = "Ayes"
+scavello = "Ayes"
+street = "Nays"
+tartaglione = "Nays"
+vogel = "Ayes"
+ward_kim = "Ayes"
+yaw = "Ayes"
+
 [[sponsors]]
 member_id = "laughlin"
 palegis_name = "LAUGHLIN"

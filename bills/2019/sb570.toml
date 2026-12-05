@@ -56,6 +56,32 @@ seq = 5
 pn = "0761"
 seq = 1
 
+[[roll_calls]]
+chamber = "senate"
+committee_code = 31
+date = "2019-10-30"
+kind = "committee"
+motion = "Reported as Committed"
+rc_number = 605
+tally = "11-3"
+url = "https://www.palegis.us/senate/committees/roll-call-votes/vote-list/vote-summary?committeecode=31&rollcallid=605&sessYr=2019&sessInd=0"
+
+[roll_calls.votes]
+argall = "Ayes"
+boscola = "Ayes"
+disanto = "Ayes"
+fontana = "Ayes"
+iovino = "Nays"
+killion_s9 = "Ayes"
+laughlin = "Ayes"
+sabatina_s5 = "Nays"
+scarnati = "Ayes"
+scavello = "Ayes"
+stefano = "Ayes"
+tomlinson_s6 = "Ayes"
+ward_kim = "Ayes"
+williams_lindsey = "Nays"
+
 [[sponsors]]
 member_id = "langerholc"
 palegis_name = "LANGERHOLC"

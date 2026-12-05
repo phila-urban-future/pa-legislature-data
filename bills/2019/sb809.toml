@@ -107,6 +107,32 @@ seq = 1
 pn = "1116"
 seq = 2
 
+[[roll_calls]]
+chamber = "senate"
+committee_code = 39
+date = "2019-11-18"
+kind = "committee"
+motion = "Reported as Amended"
+rc_number = 625
+tally = "14-0"
+url = "https://www.palegis.us/senate/committees/roll-call-votes/vote-list/vote-summary?committeecode=39&rollcallid=625&sessYr=2019&sessInd=0"
+
+[roll_calls.votes]
+baker = "Ayes"
+bartolotta = "Ayes"
+collett = "Ayes"
+farnese = "Ayes"
+gordner = "Ayes"
+haywood = "Ayes"
+langerholc = "Ayes"
+martin = "Ayes"
+pittman = "Ayes"
+regan = "Ayes"
+sabatina_s5 = "Ayes"
+santarsiero = "Ayes"
+scarnati = "Ayes"
+yaw = "Ayes"
+
 [[sponsors]]
 member_id = "baker"
 palegis_name = "BAKER"

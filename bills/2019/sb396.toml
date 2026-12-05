@@ -72,6 +72,31 @@ seq = 7
 pn = "0378"
 seq = 1
 
+[[roll_calls]]
+chamber = "senate"
+committee_code = 39
+date = "2019-03-27"
+kind = "committee"
+motion = "Reported as Committed"
+rc_number = 79
+tally = "11-1"
+url = "https://www.palegis.us/senate/committees/roll-call-votes/vote-list/vote-summary?committeecode=39&rollcallid=79&sessYr=2019&sessInd=0"
+
+[roll_calls.votes]
+baker = "Ayes"
+bartolotta = "Ayes"
+collett = "Ayes"
+farnese = "Ayes"
+gordner = "Ayes"
+haywood = "Ayes"
+langerholc = "Ayes"
+martin = "Ayes"
+regan = "Ayes"
+sabatina_s5 = "Nays"
+santarsiero = "Ayes"
+scarnati = "Ayes"
+yaw = "Not voting"
+
 [[sponsors]]
 member_id = "baker"
 palegis_name = "BAKER"

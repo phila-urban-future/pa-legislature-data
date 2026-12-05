@@ -91,6 +91,80 @@ seq = 1
 pn = "3716"
 seq = 2
 
+[[roll_calls]]
+chamber = "house"
+committee_code = 55
+date = "2020-05-27"
+kind = "committee"
+motion = "Adopt Amendment (passed)"
+rc_number = 2090
+tally = "15-10"
+url = "https://www.palegis.us/house/committees/roll-call-votes/vote-list/vote-summary?committeecode=55&rollcallid=2090&sessYr=2019&sessInd=0"
+
+[roll_calls.votes]
+bernstine_h10 = "Ayes"
+bonner_h8 = "Ayes"
+borowicz = "Ayes"
+cox = "Ayes"
+daley = "Nays"
+dawkins = "Nays"
+delissio = "Nays"
+fiedler = "Nays"
+frankel = "Nays"
+gainey = "Nays"
+gaydos = "Ayes"
+hershey = "Ayes"
+innamorato = "Nays"
+kaufer = "Ayes"
+keefer_h92 = "Ayes"
+kinsey = "Nays"
+klunk = "Ayes"
+knowles = "Ayes"
+owlett = "Ayes"
+rapp = "Ayes"
+roae = "Ayes"
+schemel = "Ayes"
+schlossberg = "Nays"
+ullman = "Nays"
+zimmerman = "Ayes"
+
+[[roll_calls]]
+chamber = "house"
+committee_code = 55
+date = "2020-05-27"
+kind = "committee"
+motion = "Report Bill As Amended (passed)"
+rc_number = 2091
+tally = "16-9"
+url = "https://www.palegis.us/house/committees/roll-call-votes/vote-list/vote-summary?committeecode=55&rollcallid=2091&sessYr=2019&sessInd=0"
+
+[roll_calls.votes]
+bernstine_h10 = "Ayes"
+bonner_h8 = "Ayes"
+borowicz = "Ayes"
+cox = "Ayes"
+daley = "Nays"
+dawkins = "Nays"
+delissio = "Nays"
+fiedler = "Nays"
+frankel = "Nays"
+gainey = "Nays"
+gaydos = "Ayes"
+hershey = "Ayes"
+innamorato = "Nays"
+kaufer = "Ayes"
+keefer_h92 = "Ayes"
+kinsey = "Nays"
+klunk = "Ayes"
+knowles = "Ayes"
+owlett = "Ayes"
+rapp = "Ayes"
+roae = "Ayes"
+schemel = "Ayes"
+schlossberg = "Nays"
+ullman = "Ayes"
+zimmerman = "Ayes"
+
 [[sponsors]]
 member_id = "rothman_h87"
 palegis_name = "ROTHMAN"

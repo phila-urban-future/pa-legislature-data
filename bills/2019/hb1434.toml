@@ -81,6 +81,43 @@ seq = 8
 pn = "1772"
 seq = 1
 
+[[roll_calls]]
+chamber = "house"
+committee_code = 28
+date = "2019-06-04"
+kind = "committee"
+motion = "Report Bill As Committed (passed)"
+rc_number = 600
+tally = "25-0"
+url = "https://www.palegis.us/house/committees/roll-call-votes/vote-list/vote-summary?committeecode=28&rollcallid=600&sessYr=2019&sessInd=0"
+
+[roll_calls.votes]
+burns = "Ayes"
+deasy = "Ayes"
+delloso = "Ayes"
+donatucci = "Ayes"
+dowling = "Ayes"
+gaydos = "Ayes"
+isaacson = "Ayes"
+jozwiak = "Ayes"
+kail = "Ayes"
+kenyatta = "Ayes"
+kulik = "Ayes"
+lewis_h105 = "Ayes"
+malagari = "Ayes"
+mihalek = "Ayes"
+o_neal = "Ayes"
+pyle = "Ayes"
+ravenstahl = "Ayes"
+rothman_h87 = "Ayes"
+ryan = "Ayes"
+schweyer_h22 = "Ayes"
+simmons = "Ayes"
+staats = "Ayes"
+tobash = "Ayes"
+topper = "Ayes"
+wheeland = "Ayes"
+
 [[sponsors]]
 member_id = "kenyatta"
 palegis_name = "KENYATTA"

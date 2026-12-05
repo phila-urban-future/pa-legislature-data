@@ -119,6 +119,43 @@ seq = 13
 pn = "2257"
 seq = 1
 
+[[roll_calls]]
+chamber = "house"
+committee_code = 36
+date = "2019-10-23"
+kind = "committee"
+motion = "Report Bill As Committed (passed)"
+rc_number = 1261
+tally = "19-5"
+url = "https://www.palegis.us/house/committees/roll-call-votes/vote-list/vote-summary?committeecode=36&rollcallid=1261&sessYr=2019&sessInd=0"
+
+[roll_calls.votes]
+borowicz = "Nays"
+boyle = "Ayes"
+ciresi = "Ayes"
+delissio = "Ayes"
+diamond = "Nays"
+dowling = "Ayes"
+dush_h66 = "Nays"
+everett = "Ayes"
+fitzgerald = "Ayes"
+gabler = "Ayes"
+grove = "Ayes"
+hohenstein = "Ayes"
+keefer_h92 = "Ayes"
+kenyatta = "Ayes"
+knowles = "Nays"
+lewis_h105 = "Ayes"
+miller_brett = "Nays"
+ryan = "Ayes"
+schmitt = "Not voting"
+sims = "Ayes"
+solomon = "Ayes"
+staats = "Ayes"
+ullman = "Ayes"
+webster = "Ayes"
+wheeland = "Ayes"
+
 [[sponsors]]
 member_id = "kenyatta"
 palegis_name = "KENYATTA"

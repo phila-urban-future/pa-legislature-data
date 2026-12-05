@@ -59,6 +59,80 @@ seq = 1
 pn = "0455"
 seq = 2
 
+[[roll_calls]]
+chamber = "house"
+committee_code = 22
+date = "2020-04-27"
+kind = "committee"
+motion = "Adopt Amendment (passed)"
+rc_number = 1835
+tally = "25-0"
+url = "https://www.palegis.us/house/committees/roll-call-votes/vote-list/vote-summary?committeecode=22&rollcallid=1835&sessYr=2019&sessInd=0"
+
+[roll_calls.votes]
+bernstine_h10 = "Ayes"
+bizzarro = "Ayes"
+davidson_h164 = "Ayes"
+davis = "Ayes"
+davis_h35 = "Ayes"
+dawkins = "Ayes"
+deluca = "Ayes"
+driscoll = "Ayes"
+flynn_h113 = "Ayes"
+grove = "Ayes"
+irvin = "Ayes"
+keefer_h92 = "Ayes"
+kim_h103 = "Ayes"
+mentzer = "Ayes"
+nelson_eric = "Ayes"
+pickett = "Ayes"
+puskaric = "Ayes"
+rothman_h87 = "Ayes"
+schmitt = "Ayes"
+simmons = "Ayes"
+struzzi = "Ayes"
+thomas_h178 = "Ayes"
+tobash = "Ayes"
+warren = "Ayes"
+zimmerman = "Ayes"
+
+[[roll_calls]]
+chamber = "house"
+committee_code = 22
+date = "2020-04-27"
+kind = "committee"
+motion = "Re-refer Bill To Another Committee (passed)"
+rc_number = 1836
+tally = "15-10"
+url = "https://www.palegis.us/house/committees/roll-call-votes/vote-list/vote-summary?committeecode=22&rollcallid=1836&sessYr=2019&sessInd=0"
+
+[roll_calls.votes]
+bernstine_h10 = "Ayes"
+bizzarro = "Nays"
+davidson_h164 = "Nays"
+davis = "Nays"
+davis_h35 = "Nays"
+dawkins = "Nays"
+deluca = "Nays"
+driscoll = "Nays"
+flynn_h113 = "Nays"
+grove = "Ayes"
+irvin = "Ayes"
+keefer_h92 = "Ayes"
+kim_h103 = "Nays"
+mentzer = "Ayes"
+nelson_eric = "Ayes"
+pickett = "Ayes"
+puskaric = "Ayes"
+rothman_h87 = "Ayes"
+schmitt = "Ayes"
+simmons = "Ayes"
+struzzi = "Ayes"
+thomas_h178 = "Ayes"
+tobash = "Ayes"
+warren = "Nays"
+zimmerman = "Ayes"
+
 [[sponsors]]
 member_id = "frankel"
 palegis_name = "FRANKEL"

@@ -91,6 +91,80 @@ seq = 1
 pn = "3637"
 seq = 2
 
+[[roll_calls]]
+chamber = "house"
+committee_code = 6
+date = "2020-05-19"
+kind = "committee"
+motion = "Adopt Amendment (passed)"
+note = "No vote recorded for: Mark Keller."
+rc_number = 2025
+tally = "25-0"
+url = "https://www.palegis.us/house/committees/roll-call-votes/vote-list/vote-summary?committeecode=6&rollcallid=2025&sessYr=2019&sessInd=0"
+
+[roll_calls.votes]
+bernstine_h10 = "Ayes"
+bonner_h8 = "Ayes"
+brooks_h54 = "Ayes"
+ciresi = "Ayes"
+davidson_h164 = "Ayes"
+driscoll = "Ayes"
+dunbar = "Ayes"
+fritz = "Ayes"
+galloway = "Ayes"
+gaydos = "Ayes"
+greiner = "Ayes"
+hanbidge = "Ayes"
+jones_mike = "Ayes"
+jozwiak = "Ayes"
+kail = "Ayes"
+kenyatta = "Ayes"
+mackenzie_h134 = "Ayes"
+markosek = "Ayes"
+mcneill = "Ayes"
+metzgar = "Ayes"
+mustello = "Ayes"
+puskaric = "Ayes"
+rabb = "Ayes"
+zabel = "Ayes"
+
+[[roll_calls]]
+chamber = "house"
+committee_code = 6
+date = "2020-05-19"
+kind = "committee"
+motion = "Report Bill As Amended (passed)"
+note = "No vote recorded for: Mark Keller."
+rc_number = 2032
+tally = "24-0"
+url = "https://www.palegis.us/house/committees/roll-call-votes/vote-list/vote-summary?committeecode=6&rollcallid=2032&sessYr=2019&sessInd=0"
+
+[roll_calls.votes]
+bernstine_h10 = "Ayes"
+bonner_h8 = "Ayes"
+brooks_h54 = "Not voting"
+ciresi = "Ayes"
+davidson_h164 = "Ayes"
+driscoll = "Ayes"
+dunbar = "Ayes"
+fritz = "Ayes"
+galloway = "Ayes"
+gaydos = "Ayes"
+greiner = "Ayes"
+hanbidge = "Ayes"
+jones_mike = "Ayes"
+jozwiak = "Ayes"
+kail = "Ayes"
+kenyatta = "Ayes"
+mackenzie_h134 = "Ayes"
+markosek = "Ayes"
+mcneill = "Ayes"
+metzgar = "Ayes"
+mustello = "Ayes"
+puskaric = "Ayes"
+rabb = "Ayes"
+zabel = "Ayes"
+
 [[sponsors]]
 member_id = "ciresi"
 palegis_name = "CIRESI"

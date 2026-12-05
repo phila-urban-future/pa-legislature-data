@@ -92,6 +92,32 @@ seq = 1
 pn = "1088"
 seq = 2
 
+[[roll_calls]]
+chamber = "senate"
+committee_code = 31
+date = "2019-10-30"
+kind = "committee"
+motion = "Reported as Amended"
+rc_number = 606
+tally = "10-4"
+url = "https://www.palegis.us/senate/committees/roll-call-votes/vote-list/vote-summary?committeecode=31&rollcallid=606&sessYr=2019&sessInd=0"
+
+[roll_calls.votes]
+argall = "Ayes"
+boscola = "Ayes"
+disanto = "Ayes"
+fontana = "Ayes"
+iovino = "Nays"
+killion_s9 = "Ayes"
+laughlin = "Ayes"
+sabatina_s5 = "Nays"
+scarnati = "Ayes"
+scavello = "Ayes"
+stefano = "Ayes"
+tomlinson_s6 = "Nays"
+ward_kim = "Ayes"
+williams_lindsey = "Nays"
+
 [[sponsors]]
 member_id = "yaw"
 palegis_name = "YAW"

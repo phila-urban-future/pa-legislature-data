@@ -47,6 +47,32 @@ seq = 4
 pn = "1741"
 seq = 1
 
+[[roll_calls]]
+chamber = "senate"
+committee_code = 7
+date = "2020-06-09"
+kind = "committee"
+motion = "Reported as Committed"
+rc_number = 933
+tally = "14-0"
+url = "https://www.palegis.us/senate/committees/roll-call-votes/vote-list/vote-summary?committeecode=7&rollcallid=933&sessYr=2019&sessInd=0"
+
+[roll_calls.votes]
+baker = "Ayes"
+boscola = "Ayes"
+collett = "Ayes"
+dinniman = "Ayes"
+farnese = "Ayes"
+gordner = "Ayes"
+killion_s9 = "Ayes"
+regan = "Ayes"
+santarsiero = "Ayes"
+scarnati = "Ayes"
+scavello = "Ayes"
+tomlinson_s6 = "Ayes"
+ward_judy = "Ayes"
+ward_kim = "Ayes"
+
 [[sponsors]]
 member_id = "boscola"
 palegis_name = "BOSCOLA"

@@ -60,6 +60,27 @@ seq = 1
 pn = "0615"
 seq = 2
 
+[[roll_calls]]
+chamber = "senate"
+committee_code = 11
+date = "2019-05-07"
+kind = "committee"
+motion = "Reported as Amended"
+rc_number = 164
+tally = "9-0"
+url = "https://www.palegis.us/senate/committees/roll-call-votes/vote-list/vote-summary?committeecode=11&rollcallid=164&sessYr=2019&sessInd=0"
+
+[roll_calls.votes]
+boscola = "Ayes"
+brewster = "Ayes"
+dinniman = "Ayes"
+langerholc = "Ayes"
+laughlin = "Ayes"
+mensch = "Ayes"
+scarnati = "Ayes"
+vogel = "Ayes"
+yudichak = "Ayes"
+
 [[sponsors]]
 member_id = "stefano"
 palegis_name = "STEFANO"

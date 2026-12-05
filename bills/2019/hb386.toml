@@ -81,6 +81,43 @@ seq = 8
 pn = "0370"
 seq = 1
 
+[[roll_calls]]
+chamber = "house"
+committee_code = 56
+date = "2019-06-25"
+kind = "committee"
+motion = "Report Bill As Committed (passed)"
+rc_number = 917
+tally = "16-8"
+url = "https://www.palegis.us/house/committees/roll-call-votes/vote-list/vote-summary?committeecode=56&rollcallid=917&sessYr=2019&sessInd=0"
+
+[roll_calls.votes]
+burgos = "Ayes"
+cruz = "Nays"
+digirolamo = "Ayes"
+fitzgerald = "Nays"
+gleim = "Nays"
+gregory = "Ayes"
+heffley = "Ayes"
+hershey = "Ayes"
+hohenstein = "Ayes"
+howard = "Ayes"
+jones_mike = "Ayes"
+kinsey = "Nays"
+madden = "Nays"
+mihalek = "Ayes"
+miller_dan = "Not voting"
+mizgorski = "Ayes"
+murt = "Ayes"
+mustello = "Ayes"
+nelson_eric = "Ayes"
+polinchock = "Ayes"
+schlossberg = "Nays"
+simmons = "Ayes"
+sims = "Nays"
+struzzi = "Nays"
+toohil = "Ayes"
+
 [[sponsors]]
 member_id = "digirolamo"
 palegis_name = "DiGIROLAMO"

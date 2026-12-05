@@ -56,6 +56,28 @@ seq = 5
 pn = "0080"
 seq = 1
 
+[[roll_calls]]
+chamber = "senate"
+committee_code = 9
+date = "2019-06-04"
+kind = "committee"
+motion = "Reported as Committed"
+rc_number = 197
+tally = "10-0"
+url = "https://www.palegis.us/senate/committees/roll-call-votes/vote-list/vote-summary?committeecode=9&rollcallid=197&sessYr=2019&sessInd=0"
+
+[roll_calls.votes]
+bartolotta = "Ayes"
+dinniman = "Ayes"
+hutchinson = "Ayes"
+leach = "Ayes"
+martin = "Ayes"
+scarnati = "Ayes"
+vogel = "Ayes"
+williams_anthony = "Ayes"
+yaw = "Ayes"
+yudichak = "Ayes"
+
 [[sponsors]]
 member_id = "yaw"
 palegis_name = "YAW"

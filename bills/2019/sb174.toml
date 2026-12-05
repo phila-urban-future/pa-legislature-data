@@ -105,6 +105,65 @@ seq = 11
 pn = "0131"
 seq = 1
 
+[[roll_calls]]
+chamber = "senate"
+committee_code = 3
+date = "2019-05-06"
+kind = "committee"
+motion = "Re-Reported as Committed"
+rc_number = 146
+tally = "24-0"
+url = "https://www.palegis.us/senate/committees/roll-call-votes/vote-list/vote-summary?committeecode=3&rollcallid=146&sessYr=2019&sessInd=0"
+
+[roll_calls.votes]
+argall = "Ayes"
+aument = "Ayes"
+blake = "Ayes"
+browne = "Ayes"
+collett = "Ayes"
+corman = "Ayes"
+costa = "Ayes"
+haywood = "Ayes"
+hughes = "Ayes"
+killion_s9 = "Ayes"
+langerholc = "Ayes"
+laughlin = "Ayes"
+leach = "Ayes"
+martin = "Ayes"
+mensch = "Ayes"
+phillips_hill = "Ayes"
+santarsiero = "Ayes"
+scarnati = "Ayes"
+scavello = "Ayes"
+schwank = "Ayes"
+street = "Ayes"
+vogel = "Ayes"
+ward_kim = "Ayes"
+yaw = "Ayes"
+
+[[roll_calls]]
+chamber = "senate"
+committee_code = 35
+date = "2019-03-27"
+kind = "committee"
+motion = "Reported as Committed"
+rc_number = 76
+tally = "11-0"
+url = "https://www.palegis.us/senate/committees/roll-call-votes/vote-list/vote-summary?committeecode=35&rollcallid=76&sessYr=2019&sessInd=0"
+
+[roll_calls.votes]
+argall = "Ayes"
+disanto = "Ayes"
+fontana = "Ayes"
+kearney = "Ayes"
+killion_s9 = "Ayes"
+laughlin = "Ayes"
+martin = "Ayes"
+muth = "Ayes"
+scarnati = "Ayes"
+scavello = "Ayes"
+street = "Ayes"
+
 [[sponsors]]
 member_id = "browne"
 palegis_name = "BROWNE"

@@ -63,6 +63,43 @@ seq = 6
 pn = "3706"
 seq = 1
 
+[[roll_calls]]
+chamber = "house"
+committee_code = 54
+date = "2020-05-05"
+kind = "committee"
+motion = "Report Bill As Committed (passed)"
+rc_number = 1890
+tally = "20-0"
+url = "https://www.palegis.us/house/committees/roll-call-votes/vote-list/vote-summary?committeecode=54&rollcallid=1890&sessYr=2019&sessInd=0"
+
+[roll_calls.votes]
+conklin = "Ayes"
+cook_h49 = "Ayes"
+davanzo = "Ayes"
+delloso = "Not voting"
+diamond = "Ayes"
+dunbar = "Ayes"
+farry_h142 = "Ayes"
+green = "Ayes"
+hershey = "Ayes"
+kaufer = "Not voting"
+kirkland = "Not voting"
+madden = "Ayes"
+markosek = "Ayes"
+marshall = "Ayes"
+mcneill = "Ayes"
+mehaffie = "Ayes"
+merski = "Ayes"
+mustello = "Ayes"
+neilson = "Ayes"
+o_neal = "Ayes"
+ortitay = "Not voting"
+quinn_h168 = "Not voting"
+rozzi = "Ayes"
+schroeder = "Ayes"
+tomlinson = "Ayes"
+
 [[sponsors]]
 member_id = "conklin"
 palegis_name = "CONKLIN"

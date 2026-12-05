@@ -88,6 +88,43 @@ seq = 9
 pn = "2369"
 seq = 1
 
+[[roll_calls]]
+chamber = "house"
+committee_code = 8
+date = "2020-01-22"
+kind = "committee"
+motion = "Report Bill As Committed (passed)"
+rc_number = 1663
+tally = "17-8"
+url = "https://www.palegis.us/house/committees/roll-call-votes/vote-list/vote-summary?committeecode=8&rollcallid=1663&sessYr=2019&sessInd=0"
+
+[roll_calls.votes]
+causer = "Ayes"
+comitta_h156 = "Nays"
+daley = "Nays"
+dush_h66 = "Ayes"
+fiedler = "Nays"
+fritz = "Ayes"
+isaacson = "Nays"
+james = "Ayes"
+krueger = "Nays"
+mackenzie_h134 = "Ayes"
+metcalfe = "Ayes"
+metzgar = "Ayes"
+o_neal = "Ayes"
+ortitay = "Ayes"
+otten = "Nays"
+pyle = "Ayes"
+rapp = "Ayes"
+sankey = "Ayes"
+schemel = "Ayes"
+snyder = "Ayes"
+vitali = "Nays"
+warner = "Ayes"
+warren = "Nays"
+zabel = "Ayes"
+zimmerman = "Ayes"
+
 [[sponsors]]
 member_id = "wentling_h17"
 palegis_name = "WENTLING"

@@ -137,6 +137,43 @@ seq = 15
 pn = "1346"
 seq = 1
 
+[[roll_calls]]
+chamber = "house"
+committee_code = 16
+date = "2019-06-18"
+kind = "committee"
+motion = "Report Bill As Committed (passed)"
+rc_number = 772
+tally = "23-0"
+url = "https://www.palegis.us/house/committees/roll-call-votes/vote-list/vote-summary?committeecode=16&rollcallid=772&sessYr=2019&sessInd=0"
+
+[roll_calls.votes]
+brooks_h54 = "Ayes"
+daley = "Ayes"
+davidson_h164 = "Ayes"
+delloso = "Ayes"
+diamond = "Ayes"
+driscoll = "Ayes"
+dunbar = "Ayes"
+gabler = "Ayes"
+greiner = "Ayes"
+grove = "Ayes"
+howard = "Ayes"
+kaufer = "Ayes"
+lewis_h105 = "Ayes"
+mako = "Not voting"
+o_neal = "Ayes"
+peifer = "Ayes"
+rabb = "Ayes"
+rader = "Ayes"
+rozzi = "Ayes"
+ryan = "Ayes"
+sankey = "Ayes"
+sims = "Not voting"
+staats = "Ayes"
+webster = "Ayes"
+wheatley = "Ayes"
+
 [[sponsors]]
 member_id = "caltagirone"
 palegis_name = "CALTAGIRONE"

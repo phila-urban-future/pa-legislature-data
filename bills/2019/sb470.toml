@@ -60,6 +60,29 @@ seq = 1
 pn = "0520"
 seq = 2
 
+[[roll_calls]]
+chamber = "senate"
+committee_code = 41
+date = "2019-09-24"
+kind = "committee"
+motion = "Reported as Amended"
+rc_number = 506
+tally = "11-0"
+url = "https://www.palegis.us/senate/committees/roll-call-votes/vote-list/vote-summary?committeecode=41&rollcallid=506&sessYr=2019&sessInd=0"
+
+[roll_calls.votes]
+collett = "Ayes"
+corman = "Ayes"
+gordner = "Ayes"
+mastriano = "Ayes"
+muth = "Ayes"
+phillips_hill = "Ayes"
+scarnati = "Ayes"
+stefano = "Ayes"
+ward_judy = "Ayes"
+williams_anthony = "Ayes"
+williams_lindsey = "Ayes"
+
 [[sponsors]]
 member_id = "phillips_hill"
 palegis_name = "PHILLIPS-HILL"

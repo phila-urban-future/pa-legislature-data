@@ -60,6 +60,29 @@ seq = 1
 pn = "2015"
 seq = 2
 
+[[roll_calls]]
+chamber = "senate"
+committee_code = 25
+date = "2020-10-06"
+kind = "committee"
+motion = "Reported as Amended"
+rc_number = 1225
+tally = "11-0"
+url = "https://www.palegis.us/senate/committees/roll-call-votes/vote-list/vote-summary?committeecode=25&rollcallid=1225&sessYr=2019&sessInd=0"
+
+[roll_calls.votes]
+argall = "Ayes"
+arnold = "Ayes"
+aument = "Ayes"
+blake = "Ayes"
+browne = "Ayes"
+haywood = "Ayes"
+hughes = "Ayes"
+hutchinson = "Ayes"
+muth = "Ayes"
+scarnati = "Ayes"
+yudichak = "Ayes"
+
 [[sponsors]]
 member_id = "blake"
 palegis_name = "BLAKE"

@@ -191,6 +191,43 @@ seq = 22
 pn = "0856"
 seq = 1
 
+[[roll_calls]]
+chamber = "house"
+committee_code = 26
+date = "2019-03-18"
+kind = "committee"
+motion = "Report Bill As Committed (passed)"
+note = "No vote recorded for: Fred Keller."
+rc_number = 129
+tally = "15-10"
+url = "https://www.palegis.us/house/committees/roll-call-votes/vote-list/vote-summary?committeecode=26&rollcallid=129&sessYr=2019&sessInd=0"
+
+[roll_calls.votes]
+cephas = "Nays"
+cox = "Ayes"
+donatucci = "Nays"
+dush_h66 = "Ayes"
+ecker = "Ayes"
+fee = "Ayes"
+harkins = "Nays"
+irvin = "Ayes"
+keefer_h92 = "Ayes"
+klunk = "Ayes"
+krueger = "Nays"
+mackenzie_h134 = "Ayes"
+maloney = "Ayes"
+mcneill = "Nays"
+miller_dan = "Nays"
+mizgorski = "Ayes"
+mullery = "Nays"
+neilson = "Nays"
+nelson_eric = "Ayes"
+puskaric = "Ayes"
+ravenstahl = "Nays"
+schemel = "Ayes"
+snyder = "Nays"
+walsh_h58 = "Ayes"
+
 [[sponsors]]
 member_id = "klunk"
 palegis_name = "KLUNK"

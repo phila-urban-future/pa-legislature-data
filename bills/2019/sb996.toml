@@ -56,6 +56,29 @@ seq = 5
 pn = "1461"
 seq = 1
 
+[[roll_calls]]
+chamber = "senate"
+committee_code = 21
+date = "2020-01-27"
+kind = "committee"
+motion = "Reported as Committed"
+rc_number = 703
+tally = "7-4"
+url = "https://www.palegis.us/senate/committees/roll-call-votes/vote-list/vote-summary?committeecode=21&rollcallid=703&sessYr=2019&sessInd=0"
+
+[roll_calls.votes]
+baker = "Ayes"
+blake = "Nays"
+brooks = "Ayes"
+collett = "Nays"
+hutchinson = "Ayes"
+iovino = "Nays"
+mastriano = "Ayes"
+mensch = "Ayes"
+regan = "Ayes"
+scarnati = "Ayes"
+williams_lindsey = "Nays"
+
 [[sponsors]]
 member_id = "brooks"
 palegis_name = "BROOKS"

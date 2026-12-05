@@ -69,6 +69,68 @@ seq = 1
 pn = "1703"
 seq = 2
 
+[[roll_calls]]
+chamber = "senate"
+committee_code = 3
+date = "2020-10-05"
+kind = "committee"
+motion = "Re-Reported as Committed"
+rc_number = 1191
+tally = "14-10"
+url = "https://www.palegis.us/senate/committees/roll-call-votes/vote-list/vote-summary?committeecode=3&rollcallid=1191&sessYr=2019&sessInd=0"
+
+[roll_calls.votes]
+argall = "Ayes"
+blake = "Nays"
+browne = "Ayes"
+collett = "Nays"
+corman = "Ayes"
+costa = "Nays"
+haywood = "Nays"
+hughes = "Nays"
+iovino = "Nays"
+killion_s9 = "Ayes"
+langerholc = "Ayes"
+laughlin = "Nays"
+martin = "Ayes"
+mensch = "Ayes"
+phillips_hill = "Ayes"
+pittman = "Ayes"
+santarsiero = "Nays"
+scarnati = "Ayes"
+scavello = "Ayes"
+schwank = "Nays"
+stefano = "Ayes"
+street = "Nays"
+vogel = "Ayes"
+yaw = "Ayes"
+
+[[roll_calls]]
+chamber = "senate"
+committee_code = 39
+date = "2020-06-24"
+kind = "committee"
+motion = "Reported as Amended"
+rc_number = 1022
+tally = "10-4"
+url = "https://www.palegis.us/senate/committees/roll-call-votes/vote-list/vote-summary?committeecode=39&rollcallid=1022&sessYr=2019&sessInd=0"
+
+[roll_calls.votes]
+baker = "Ayes"
+bartolotta = "Ayes"
+collett = "Nays"
+farnese = "Nays"
+gordner = "Ayes"
+haywood = "Nays"
+langerholc = "Ayes"
+martin = "Ayes"
+pittman = "Ayes"
+regan = "Ayes"
+sabatina_s5 = "Ayes"
+santarsiero = "Nays"
+scarnati = "Ayes"
+yaw = "Ayes"
+
 [[sponsors]]
 member_id = "arnold"
 palegis_name = "ARNOLD"

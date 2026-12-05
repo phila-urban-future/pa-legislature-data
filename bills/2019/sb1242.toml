@@ -43,6 +43,29 @@ seq = 1
 pn = "1862"
 seq = 2
 
+[[roll_calls]]
+chamber = "senate"
+committee_code = 41
+date = "2020-09-22"
+kind = "committee"
+motion = "Reported as Amended"
+rc_number = 1173
+tally = "8-3"
+url = "https://www.palegis.us/senate/committees/roll-call-votes/vote-list/vote-summary?committeecode=41&rollcallid=1173&sessYr=2019&sessInd=0"
+
+[roll_calls.votes]
+arnold = "Ayes"
+collett = "Ayes"
+disanto = "Ayes"
+mastriano = "Nays"
+muth = "Ayes"
+phillips_hill = "Nays"
+scarnati = "Ayes"
+stefano = "Ayes"
+ward_judy = "Nays"
+williams_anthony = "Ayes"
+williams_lindsey = "Ayes"
+
 [[sponsors]]
 member_id = "killion_s9"
 palegis_name = "KILLION"

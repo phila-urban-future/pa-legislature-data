@@ -63,6 +63,43 @@ seq = 6
 pn = "4005"
 seq = 1
 
+[[roll_calls]]
+chamber = "house"
+committee_code = 38
+date = "2020-09-17"
+kind = "committee"
+motion = "Report Resolution As Committed (passed)"
+rc_number = 2472
+tally = "25-0"
+url = "https://www.palegis.us/house/committees/roll-call-votes/vote-list/vote-summary?committeecode=38&rollcallid=2472&sessYr=2019&sessInd=0"
+
+[roll_calls.votes]
+brown_h189 = "Ayes"
+carroll_h118 = "Ayes"
+culver_schlegel = "Ayes"
+donatucci = "Ayes"
+fee = "Ayes"
+gainey = "Ayes"
+hahn = "Ayes"
+heffley = "Ayes"
+hennessey = "Ayes"
+innamorato = "Ayes"
+kaufer = "Ayes"
+kinsey = "Ayes"
+lawrence = "Ayes"
+mizgorski = "Ayes"
+mullins = "Ayes"
+neilson = "Ayes"
+o_mara = "Ayes"
+rothman_h87 = "Ayes"
+schlossberg = "Ayes"
+schmitt = "Ayes"
+schroeder = "Ayes"
+stephens = "Ayes"
+warner = "Ayes"
+warren = "Ayes"
+white = "Ayes"
+
 [[sponsors]]
 member_id = "donatucci"
 palegis_name = "DONATUCCI"

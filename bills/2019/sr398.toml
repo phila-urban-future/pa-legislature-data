@@ -55,6 +55,35 @@ seq = 5
 pn = "2036"
 seq = 1
 
+[[roll_calls]]
+chamber = "senate"
+committee_code = 17
+date = "2020-10-05"
+kind = "committee"
+motion = "Reported as Committed"
+rc_number = 1183
+tally = "17-0"
+url = "https://www.palegis.us/senate/committees/roll-call-votes/vote-list/vote-summary?committeecode=17&rollcallid=1183&sessYr=2019&sessInd=0"
+
+[roll_calls.votes]
+aument = "Ayes"
+bartolotta = "Ayes"
+boscola = "Ayes"
+brooks = "Ayes"
+corman = "Ayes"
+costa = "Ayes"
+farnese = "Ayes"
+fontana = "Ayes"
+gordner = "Ayes"
+hughes = "Ayes"
+regan = "Ayes"
+scarnati = "Ayes"
+tomlinson_s6 = "Ayes"
+ward_judy = "Ayes"
+ward_kim = "Ayes"
+williams_anthony = "Ayes"
+yudichak = "Ayes"
+
 [[sponsors]]
 member_id = "killion_s9"
 palegis_name = "KILLION"

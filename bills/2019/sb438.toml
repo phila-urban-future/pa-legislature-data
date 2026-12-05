@@ -56,6 +56,29 @@ seq = 5
 pn = "0416"
 seq = 1
 
+[[roll_calls]]
+chamber = "senate"
+committee_code = 35
+date = "2019-06-19"
+kind = "committee"
+motion = "Reported as Committed"
+rc_number = 374
+tally = "11-0"
+url = "https://www.palegis.us/senate/committees/roll-call-votes/vote-list/vote-summary?committeecode=35&rollcallid=374&sessYr=2019&sessInd=0"
+
+[roll_calls.votes]
+argall = "Ayes"
+disanto = "Ayes"
+fontana = "Ayes"
+kearney = "Ayes"
+laughlin = "Ayes"
+martin = "Ayes"
+muth = "Ayes"
+scarnati = "Ayes"
+scavello = "Ayes"
+street = "Ayes"
+ward_judy = "Ayes"
+
 [[sponsors]]
 member_id = "brewster"
 palegis_name = "BREWSTER"

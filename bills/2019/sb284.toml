@@ -131,6 +131,32 @@ seq = 1
 pn = "0978"
 seq = 2
 
+[[roll_calls]]
+chamber = "senate"
+committee_code = 7
+date = "2019-06-19"
+kind = "committee"
+motion = "Reported as Amended"
+rc_number = 378
+tally = "14-0"
+url = "https://www.palegis.us/senate/committees/roll-call-votes/vote-list/vote-summary?committeecode=7&rollcallid=378&sessYr=2019&sessInd=0"
+
+[roll_calls.votes]
+baker = "Ayes"
+boscola = "Ayes"
+collett = "Ayes"
+farnese = "Ayes"
+gordner = "Ayes"
+killion_s9 = "Ayes"
+regan = "Ayes"
+santarsiero = "Ayes"
+scarnati = "Ayes"
+scavello = "Ayes"
+tomlinson_s6 = "Ayes"
+ward_judy = "Ayes"
+ward_kim = "Ayes"
+yudichak = "Ayes"
+
 [[sponsors]]
 member_id = "killion_s9"
 palegis_name = "KILLION"

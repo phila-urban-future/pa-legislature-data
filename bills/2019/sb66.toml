@@ -60,6 +60,31 @@ seq = 1
 pn = "0038"
 seq = 2
 
+[[roll_calls]]
+chamber = "senate"
+committee_code = 37
+date = "2019-06-10"
+kind = "committee"
+motion = "Reported as Amended"
+rc_number = 235
+tally = "13-0"
+url = "https://www.palegis.us/senate/committees/roll-call-votes/vote-list/vote-summary?committeecode=37&rollcallid=235&sessYr=2019&sessInd=0"
+
+[roll_calls.votes]
+boscola = "Ayes"
+brewster = "Ayes"
+farnese = "Ayes"
+killion_s9 = "Ayes"
+laughlin = "Ayes"
+phillips_hill = "Ayes"
+scarnati = "Ayes"
+scavello = "Ayes"
+street = "Ayes"
+tartaglione = "Ayes"
+vogel = "Ayes"
+ward_kim = "Ayes"
+yaw = "Ayes"
+
 [[sponsors]]
 member_id = "ward_judy"
 palegis_name = "J. WARD"

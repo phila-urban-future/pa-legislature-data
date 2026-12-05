@@ -60,6 +60,32 @@ seq = 1
 pn = "0374"
 seq = 2
 
+[[roll_calls]]
+chamber = "senate"
+committee_code = 7
+date = "2020-09-22"
+kind = "committee"
+motion = "Reported as Amended"
+rc_number = 1158
+tally = "13-0"
+url = "https://www.palegis.us/senate/committees/roll-call-votes/vote-list/vote-summary?committeecode=7&rollcallid=1158&sessYr=2019&sessInd=0"
+
+[roll_calls.votes]
+baker = "Not voting"
+boscola = "Ayes"
+collett = "Ayes"
+dinniman = "Ayes"
+farnese = "Ayes"
+gordner = "Ayes"
+killion_s9 = "Ayes"
+regan = "Ayes"
+santarsiero = "Ayes"
+scarnati = "Ayes"
+scavello = "Ayes"
+tomlinson_s6 = "Ayes"
+ward_judy = "Ayes"
+ward_kim = "Ayes"
+
 [[sponsors]]
 member_id = "gordner"
 palegis_name = "GORDNER"

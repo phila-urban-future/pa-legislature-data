@@ -56,6 +56,29 @@ seq = 5
 pn = "0236"
 seq = 1
 
+[[roll_calls]]
+chamber = "senate"
+committee_code = 33
+date = "2019-06-18"
+kind = "committee"
+motion = "Reported as Committed"
+rc_number = 324
+tally = "11-0"
+url = "https://www.palegis.us/senate/committees/roll-call-votes/vote-list/vote-summary?committeecode=33&rollcallid=324&sessYr=2019&sessInd=0"
+
+[roll_calls.votes]
+brooks = "Ayes"
+browne = "Ayes"
+haywood = "Ayes"
+hutchinson = "Ayes"
+martin = "Ayes"
+mensch = "Ayes"
+muth = "Ayes"
+scarnati = "Ayes"
+schwank = "Ayes"
+street = "Ayes"
+ward_judy = "Ayes"
+
 [[sponsors]]
 member_id = "brooks"
 palegis_name = "BROOKS"

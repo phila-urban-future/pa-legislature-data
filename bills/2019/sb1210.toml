@@ -60,6 +60,29 @@ seq = 1
 pn = "1811"
 seq = 2
 
+[[roll_calls]]
+chamber = "senate"
+committee_code = 33
+date = "2020-10-06"
+kind = "committee"
+motion = "Reported as Amended"
+rc_number = 1221
+tally = "11-0"
+url = "https://www.palegis.us/senate/committees/roll-call-votes/vote-list/vote-summary?committeecode=33&rollcallid=1221&sessYr=2019&sessInd=0"
+
+[roll_calls.votes]
+brooks = "Ayes"
+browne = "Ayes"
+haywood = "Ayes"
+hutchinson = "Ayes"
+martin = "Ayes"
+mensch = "Ayes"
+muth = "Ayes"
+scarnati = "Ayes"
+schwank = "Ayes"
+street = "Ayes"
+ward_judy = "Ayes"
+
 [[sponsors]]
 member_id = "ward_judy"
 palegis_name = "J. WARD"

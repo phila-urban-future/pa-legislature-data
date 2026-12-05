@@ -72,6 +72,43 @@ seq = 7
 pn = "0522"
 seq = 1
 
+[[roll_calls]]
+chamber = "house"
+committee_code = 42
+date = "2019-03-20"
+kind = "committee"
+motion = "Report Bill As Committed (passed)"
+rc_number = 150
+tally = "24-0"
+url = "https://www.palegis.us/house/committees/roll-call-votes/vote-list/vote-summary?committeecode=42&rollcallid=150&sessYr=2019&sessInd=0"
+
+[roll_calls.votes]
+barrar = "Ayes"
+bizzarro = "Ayes"
+borowicz = "Ayes"
+burns = "Ayes"
+culver_schlegel = "Ayes"
+ecker = "Ayes"
+farry_h142 = "Ayes"
+fitzgerald = "Ayes"
+gabler = "Not voting"
+gillen = "Ayes"
+greiner = "Ayes"
+hill_evans = "Ayes"
+james = "Ayes"
+kulik = "Ayes"
+mako = "Ayes"
+mihalek = "Ayes"
+o_mara = "Ayes"
+o_neal = "Ayes"
+polinchock = "Ayes"
+rigby = "Ayes"
+ryan = "Ayes"
+sainato = "Ayes"
+sappey = "Ayes"
+webster = "Ayes"
+williams_dan = "Ayes"
+
 [[sponsors]]
 member_id = "jozwiak"
 palegis_name = "JOZWIAK"

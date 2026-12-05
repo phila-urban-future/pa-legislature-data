@@ -48,6 +48,29 @@ seq = 4
 pn = "0007"
 seq = 1
 
+[[roll_calls]]
+chamber = "senate"
+committee_code = 25
+date = "2019-05-08"
+kind = "committee"
+motion = "Reported as Committed"
+rc_number = 176
+tally = "7-4"
+url = "https://www.palegis.us/senate/committees/roll-call-votes/vote-list/vote-summary?committeecode=25&rollcallid=176&sessYr=2019&sessInd=0"
+
+[roll_calls.votes]
+argall = "Ayes"
+aument = "Ayes"
+blake = "Nays"
+browne = "Ayes"
+disanto = "Ayes"
+folmer = "Ayes"
+haywood = "Nays"
+hughes = "Nays"
+hutchinson = "Ayes"
+muth = "Nays"
+scarnati = "Ayes"
+
 [[sponsors]]
 member_id = "brooks"
 palegis_name = "BROOKS"

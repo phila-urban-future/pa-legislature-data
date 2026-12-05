@@ -83,6 +83,31 @@ seq = 1
 pn = "0319"
 seq = 2
 
+[[roll_calls]]
+chamber = "senate"
+committee_code = 39
+date = "2019-03-27"
+kind = "committee"
+motion = "Reported as Amended"
+rc_number = 77
+tally = "12-0"
+url = "https://www.palegis.us/senate/committees/roll-call-votes/vote-list/vote-summary?committeecode=39&rollcallid=77&sessYr=2019&sessInd=0"
+
+[roll_calls.votes]
+baker = "Ayes"
+bartolotta = "Ayes"
+collett = "Ayes"
+farnese = "Ayes"
+gordner = "Ayes"
+haywood = "Ayes"
+langerholc = "Ayes"
+martin = "Ayes"
+regan = "Ayes"
+sabatina_s5 = "Ayes"
+santarsiero = "Ayes"
+scarnati = "Ayes"
+yaw = "Not voting"
+
 [[sponsors]]
 member_id = "schwank"
 palegis_name = "SCHWANK"

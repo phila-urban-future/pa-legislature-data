@@ -63,6 +63,43 @@ seq = 6
 pn = "3372"
 seq = 1
 
+[[roll_calls]]
+chamber = "house"
+committee_code = 55
+date = "2020-05-18"
+kind = "committee"
+motion = "Report Bill As Committed (passed)"
+rc_number = 1994
+tally = "25-0"
+url = "https://www.palegis.us/house/committees/roll-call-votes/vote-list/vote-summary?committeecode=55&rollcallid=1994&sessYr=2019&sessInd=0"
+
+[roll_calls.votes]
+bernstine_h10 = "Ayes"
+bonner_h8 = "Ayes"
+borowicz = "Ayes"
+cox = "Ayes"
+daley = "Ayes"
+dawkins = "Ayes"
+delissio = "Ayes"
+fiedler = "Ayes"
+frankel = "Ayes"
+gainey = "Ayes"
+gaydos = "Ayes"
+hershey = "Ayes"
+innamorato = "Ayes"
+kaufer = "Ayes"
+keefer_h92 = "Ayes"
+kinsey = "Ayes"
+klunk = "Ayes"
+knowles = "Ayes"
+owlett = "Ayes"
+rapp = "Ayes"
+roae = "Ayes"
+schemel = "Ayes"
+schlossberg = "Ayes"
+ullman = "Ayes"
+zimmerman = "Ayes"
+
 [[sponsors]]
 member_id = "longietti"
 palegis_name = "LONGIETTI"

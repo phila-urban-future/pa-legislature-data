@@ -83,6 +83,29 @@ seq = 1
 pn = "0180"
 seq = 2
 
+[[roll_calls]]
+chamber = "senate"
+committee_code = 15
+date = "2020-02-05"
+kind = "committee"
+motion = "Reported as Amended"
+rc_number = 741
+tally = "11-0"
+url = "https://www.palegis.us/senate/committees/roll-call-votes/vote-list/vote-summary?committeecode=15&rollcallid=741&sessYr=2019&sessInd=0"
+
+[roll_calls.votes]
+blake = "Ayes"
+brooks = "Ayes"
+browne = "Ayes"
+hutchinson = "Ayes"
+kearney = "Ayes"
+langerholc = "Ayes"
+martin = "Ayes"
+regan = "Ayes"
+santarsiero = "Ayes"
+scarnati = "Ayes"
+schwank = "Ayes"
+
 [[sponsors]]
 member_id = "disanto"
 palegis_name = "DiSANTO"

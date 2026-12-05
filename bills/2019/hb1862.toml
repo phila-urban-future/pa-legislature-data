@@ -135,6 +135,43 @@ seq = 15
 pn = "2795"
 seq = 1
 
+[[roll_calls]]
+chamber = "house"
+committee_code = 22
+date = "2019-10-29"
+kind = "committee"
+motion = "Report Bill As Committed (passed)"
+rc_number = 1288
+tally = "23-0"
+url = "https://www.palegis.us/house/committees/roll-call-votes/vote-list/vote-summary?committeecode=22&rollcallid=1288&sessYr=2019&sessInd=0"
+
+[roll_calls.votes]
+bernstine_h10 = "Not voting"
+bizzarro = "Ayes"
+davidson_h164 = "Ayes"
+davis = "Ayes"
+davis_h35 = "Ayes"
+dawkins = "Ayes"
+day = "Ayes"
+deluca = "Ayes"
+driscoll = "Ayes"
+flynn_h113 = "Ayes"
+grove = "Ayes"
+irvin = "Ayes"
+kim_h103 = "Ayes"
+mentzer = "Ayes"
+nelson_eric = "Not voting"
+nesbit = "Ayes"
+pickett = "Ayes"
+puskaric = "Ayes"
+rothman_h87 = "Ayes"
+simmons = "Ayes"
+struzzi = "Ayes"
+thomas_h178 = "Ayes"
+tobash = "Ayes"
+warren = "Ayes"
+zimmerman = "Ayes"
+
 [[sponsors]]
 member_id = "pickett"
 palegis_name = "PICKETT"

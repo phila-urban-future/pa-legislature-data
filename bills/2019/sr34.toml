@@ -75,6 +75,29 @@ seq = 1
 pn = "0323"
 seq = 2
 
+[[roll_calls]]
+chamber = "senate"
+committee_code = 23
+date = "2019-03-19"
+kind = "committee"
+motion = "Reported as Amended"
+rc_number = 48
+tally = "11-0"
+url = "https://www.palegis.us/senate/committees/roll-call-votes/vote-list/vote-summary?committeecode=23&rollcallid=48&sessYr=2019&sessInd=0"
+
+[roll_calls.votes]
+aument = "Ayes"
+brewster = "Ayes"
+browne = "Ayes"
+corman = "Ayes"
+dinniman = "Ayes"
+disanto = "Ayes"
+folmer = "Ayes"
+leach = "Ayes"
+scarnati = "Ayes"
+tomlinson_s6 = "Ayes"
+williams_lindsey = "Ayes"
+
 [[sponsors]]
 member_id = "dinniman"
 palegis_name = "DINNIMAN"

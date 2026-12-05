@@ -51,6 +51,29 @@ seq = 1
 pn = "1875"
 seq = 2
 
+[[roll_calls]]
+chamber = "senate"
+committee_code = 23
+date = "2020-09-22"
+kind = "committee"
+motion = "Reported as Amended"
+rc_number = 1166
+tally = "10-1"
+url = "https://www.palegis.us/senate/committees/roll-call-votes/vote-list/vote-summary?committeecode=23&rollcallid=1166&sessYr=2019&sessInd=0"
+
+[roll_calls.votes]
+arnold = "Ayes"
+aument = "Ayes"
+brewster = "Ayes"
+browne = "Ayes"
+dinniman = "Ayes"
+disanto = "Ayes"
+langerholc = "Ayes"
+leach = "Ayes"
+scarnati = "Ayes"
+tomlinson_s6 = "Ayes"
+williams_lindsey = "Nays"
+
 [[sponsors]]
 member_id = "dinniman"
 palegis_name = "DINNIMAN"

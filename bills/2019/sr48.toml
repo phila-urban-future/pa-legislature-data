@@ -51,6 +51,29 @@ seq = 1
 pn = "0657"
 seq = 2
 
+[[roll_calls]]
+chamber = "senate"
+committee_code = 5
+date = "2019-06-12"
+kind = "committee"
+motion = "Reported as Amended"
+rc_number = 288
+tally = "11-0"
+url = "https://www.palegis.us/senate/committees/roll-call-votes/vote-list/vote-summary?committeecode=5&rollcallid=288&sessYr=2019&sessInd=0"
+
+[roll_calls.votes]
+aument = "Ayes"
+baker = "Ayes"
+costa = "Ayes"
+hutchinson = "Ayes"
+iovino = "Ayes"
+kearney = "Ayes"
+phillips_hill = "Ayes"
+pittman = "Ayes"
+santarsiero = "Ayes"
+scarnati = "Ayes"
+stefano = "Ayes"
+
 [[sponsors]]
 member_id = "phillips_hill"
 palegis_name = "PHILLIPS-HILL"

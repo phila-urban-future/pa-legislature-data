@@ -56,6 +56,42 @@ seq = 5
 pn = "1531"
 seq = 1
 
+[[roll_calls]]
+chamber = "senate"
+committee_code = 3
+date = "2020-04-06"
+kind = "committee"
+motion = "Reported as Committed"
+rc_number = 771
+tally = "24-0"
+url = "https://www.palegis.us/senate/committees/roll-call-votes/vote-list/vote-summary?committeecode=3&rollcallid=771&sessYr=2019&sessInd=0"
+
+[roll_calls.votes]
+argall = "Ayes"
+blake = "Ayes"
+browne = "Ayes"
+collett = "Ayes"
+corman = "Ayes"
+costa = "Ayes"
+haywood = "Ayes"
+hughes = "Ayes"
+iovino = "Ayes"
+killion_s9 = "Ayes"
+langerholc = "Ayes"
+laughlin = "Ayes"
+martin = "Ayes"
+mensch = "Ayes"
+phillips_hill = "Ayes"
+pittman = "Ayes"
+santarsiero = "Ayes"
+scarnati = "Ayes"
+scavello = "Ayes"
+schwank = "Ayes"
+stefano = "Ayes"
+street = "Ayes"
+vogel = "Ayes"
+yaw = "Ayes"
+
 [[sponsors]]
 member_id = "browne"
 palegis_name = "BROWNE"

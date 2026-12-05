@@ -43,6 +43,32 @@ seq = 1
 pn = "1221"
 seq = 2
 
+[[roll_calls]]
+chamber = "senate"
+committee_code = 7
+date = "2020-10-06"
+kind = "committee"
+motion = "Reported as Amended"
+rc_number = 1212
+tally = "13-1"
+url = "https://www.palegis.us/senate/committees/roll-call-votes/vote-list/vote-summary?committeecode=7&rollcallid=1212&sessYr=2019&sessInd=0"
+
+[roll_calls.votes]
+baker = "Ayes"
+boscola = "Ayes"
+collett = "Ayes"
+dinniman = "Nays"
+farnese = "Ayes"
+gordner = "Ayes"
+killion_s9 = "Ayes"
+regan = "Ayes"
+santarsiero = "Ayes"
+scarnati = "Ayes"
+scavello = "Ayes"
+tomlinson_s6 = "Ayes"
+ward_judy = "Ayes"
+ward_kim = "Ayes"
+
 [[sponsors]]
 member_id = "killion_s9"
 palegis_name = "KILLION"

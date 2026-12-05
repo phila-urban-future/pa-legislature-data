@@ -35,6 +35,29 @@ seq = 1
 pn = "1953"
 seq = 2
 
+[[roll_calls]]
+chamber = "senate"
+committee_code = 41
+date = "2020-09-22"
+kind = "committee"
+motion = "Reported as Amended"
+rc_number = 1174
+tally = "7-4"
+url = "https://www.palegis.us/senate/committees/roll-call-votes/vote-list/vote-summary?committeecode=41&rollcallid=1174&sessYr=2019&sessInd=0"
+
+[roll_calls.votes]
+arnold = "Ayes"
+collett = "Nays"
+disanto = "Ayes"
+mastriano = "Ayes"
+muth = "Nays"
+phillips_hill = "Ayes"
+scarnati = "Ayes"
+stefano = "Ayes"
+ward_judy = "Ayes"
+williams_anthony = "Nays"
+williams_lindsey = "Nays"
+
 [[sponsors]]
 member_id = "disanto"
 palegis_name = "DiSANTO"

@@ -63,6 +63,43 @@ seq = 6
 pn = "0075"
 seq = 1
 
+[[roll_calls]]
+chamber = "house"
+committee_code = 40
+date = "2019-05-14"
+kind = "committee"
+motion = "Report Bill As Committed (passed)"
+rc_number = 546
+tally = "14-11"
+url = "https://www.palegis.us/house/committees/roll-call-votes/vote-list/vote-summary?committeecode=40&rollcallid=546&sessYr=2019&sessInd=0"
+
+[roll_calls.votes]
+brooks_h54 = "Nays"
+bullock = "Nays"
+caltagirone = "Nays"
+cook_h49 = "Ayes"
+davis_h35 = "Nays"
+dowling = "Ayes"
+dush_h66 = "Ayes"
+helm = "Ayes"
+hohenstein = "Nays"
+innamorato = "Nays"
+isaacson = "Nays"
+jones_mike = "Ayes"
+kirkland = "Nays"
+lewis_h105 = "Ayes"
+merski = "Nays"
+mizgorski = "Ayes"
+quinn_h168 = "Ayes"
+rigby = "Ayes"
+rothman_h87 = "Ayes"
+schmitt = "Ayes"
+simmons = "Ayes"
+solomon = "Nays"
+struzzi = "Ayes"
+white = "Ayes"
+williams_dan = "Nays"
+
 [[sponsors]]
 member_id = "rothman_h87"
 palegis_name = "ROTHMAN"

@@ -89,6 +89,63 @@ seq = 9
 pn = "0514"
 seq = 1
 
+[[roll_calls]]
+chamber = "senate"
+committee_code = 11
+date = "2019-04-30"
+kind = "committee"
+motion = "Reported as Committed"
+rc_number = 117
+tally = "9-0"
+url = "https://www.palegis.us/senate/committees/roll-call-votes/vote-list/vote-summary?committeecode=11&rollcallid=117&sessYr=2019&sessInd=0"
+
+[roll_calls.votes]
+boscola = "Ayes"
+brewster = "Ayes"
+dinniman = "Ayes"
+langerholc = "Ayes"
+laughlin = "Ayes"
+mensch = "Ayes"
+scarnati = "Ayes"
+vogel = "Ayes"
+yudichak = "Ayes"
+
+[[roll_calls]]
+chamber = "senate"
+committee_code = 3
+date = "2019-06-18"
+kind = "committee"
+motion = "Re-Reported as Committed"
+rc_number = 363
+tally = "23-1"
+url = "https://www.palegis.us/senate/committees/roll-call-votes/vote-list/vote-summary?committeecode=3&rollcallid=363&sessYr=2019&sessInd=0"
+
+[roll_calls.votes]
+argall = "Ayes"
+blake = "Ayes"
+browne = "Ayes"
+collett = "Ayes"
+corman = "Ayes"
+costa = "Ayes"
+haywood = "Ayes"
+hughes = "Ayes"
+killion_s9 = "Ayes"
+langerholc = "Ayes"
+laughlin = "Ayes"
+leach = "Ayes"
+martin = "Ayes"
+mensch = "Ayes"
+phillips_hill = "Ayes"
+pittman = "Ayes"
+santarsiero = "Ayes"
+scarnati = "Ayes"
+scavello = "Ayes"
+schwank = "Ayes"
+stefano = "Ayes"
+street = "Ayes"
+vogel = "Nays"
+yaw = "Ayes"
+
 [[sponsors]]
 member_id = "laughlin"
 palegis_name = "LAUGHLIN"

@@ -67,6 +67,80 @@ seq = 1
 pn = "0867"
 seq = 2
 
+[[roll_calls]]
+chamber = "house"
+committee_code = 46
+date = "2019-05-14"
+kind = "committee"
+motion = "Adopt Amendment (passed)"
+note = "No vote recorded for: Fred Keller."
+rc_number = 548
+tally = "23-0"
+url = "https://www.palegis.us/house/committees/roll-call-votes/vote-list/vote-summary?committeecode=46&rollcallid=548&sessYr=2019&sessInd=0"
+
+[roll_calls.votes]
+boback = "Ayes"
+burns = "Ayes"
+cook_h49 = "Ayes"
+day = "Ayes"
+emrick = "Ayes"
+gregory = "Ayes"
+hahn = "Ayes"
+heffley = "Ayes"
+helm = "Ayes"
+hill_evans = "Ayes"
+johnson_harrell = "Ayes"
+kenyatta = "Ayes"
+kirkland = "Ayes"
+longietti = "Ayes"
+madden = "Ayes"
+maloney = "Ayes"
+mentzer = "Ayes"
+millard = "Ayes"
+moul = "Ayes"
+otten = "Ayes"
+rader = "Not voting"
+shusterman = "Ayes"
+ullman = "Ayes"
+wentling_h17 = "Ayes"
+
+[[roll_calls]]
+chamber = "house"
+committee_code = 46
+date = "2019-05-14"
+kind = "committee"
+motion = "Report Bill As Amended (passed)"
+note = "No vote recorded for: Fred Keller."
+rc_number = 549
+tally = "23-1"
+url = "https://www.palegis.us/house/committees/roll-call-votes/vote-list/vote-summary?committeecode=46&rollcallid=549&sessYr=2019&sessInd=0"
+
+[roll_calls.votes]
+boback = "Ayes"
+burns = "Ayes"
+cook_h49 = "Ayes"
+day = "Ayes"
+emrick = "Ayes"
+gregory = "Ayes"
+hahn = "Ayes"
+heffley = "Ayes"
+helm = "Ayes"
+hill_evans = "Ayes"
+johnson_harrell = "Ayes"
+kenyatta = "Ayes"
+kirkland = "Ayes"
+longietti = "Ayes"
+madden = "Ayes"
+maloney = "Ayes"
+mentzer = "Ayes"
+millard = "Ayes"
+moul = "Ayes"
+otten = "Ayes"
+rader = "Ayes"
+shusterman = "Ayes"
+ullman = "Ayes"
+wentling_h17 = "Nays"
+
 [[sponsors]]
 member_id = "heffley"
 palegis_name = "HEFFLEY"

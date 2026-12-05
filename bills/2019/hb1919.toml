@@ -47,6 +47,43 @@ seq = 4
 pn = "3410"
 seq = 1
 
+[[roll_calls]]
+chamber = "house"
+committee_code = 56
+date = "2020-10-20"
+kind = "committee"
+motion = "Report Bill As Committed (passed)"
+rc_number = 2569
+tally = "22-0"
+url = "https://www.palegis.us/house/committees/roll-call-votes/vote-list/vote-summary?committeecode=56&rollcallid=2569&sessYr=2019&sessInd=0"
+
+[roll_calls.votes]
+bonner_h8 = "Ayes"
+burgos = "Ayes"
+cruz = "Ayes"
+davanzo = "Not voting"
+fitzgerald = "Ayes"
+gleim = "Ayes"
+gregory = "Ayes"
+heffley = "Ayes"
+hohenstein = "Ayes"
+howard = "Ayes"
+jones_mike = "Ayes"
+kinsey = "Ayes"
+madden = "Ayes"
+mihalek = "Not voting"
+miller_dan = "Ayes"
+murt = "Ayes"
+nelson_eric = "Ayes"
+polinchock = "Ayes"
+schlossberg = "Ayes"
+simmons = "Ayes"
+sims = "Ayes"
+struzzi = "Ayes"
+tomlinson = "Ayes"
+toohil = "Not voting"
+wentling_h17 = "Ayes"
+
 [[sponsors]]
 member_id = "murt"
 palegis_name = "MURT"

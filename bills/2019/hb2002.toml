@@ -47,6 +47,43 @@ seq = 4
 pn = "2807"
 seq = 1
 
+[[roll_calls]]
+chamber = "house"
+committee_code = 8
+date = "2020-09-30"
+kind = "committee"
+motion = "Report Bill As Committed (passed)"
+rc_number = 2524
+tally = "24-0"
+url = "https://www.palegis.us/house/committees/roll-call-votes/vote-list/vote-summary?committeecode=8&rollcallid=2524&sessYr=2019&sessInd=0"
+
+[roll_calls.votes]
+borowicz = "Ayes"
+comitta_h156 = "Ayes"
+daley = "Ayes"
+dush_h66 = "Ayes"
+fiedler = "Ayes"
+fritz = "Ayes"
+isaacson = "Ayes"
+james = "Ayes"
+krueger = "Ayes"
+mackenzie_h134 = "Ayes"
+metcalfe = "Ayes"
+metzgar = "Ayes"
+o_neal = "Ayes"
+ortitay = "Ayes"
+otten = "Ayes"
+pyle = "Ayes"
+rapp = "Ayes"
+sankey = "Ayes"
+schemel = "Not voting"
+snyder = "Ayes"
+vitali = "Ayes"
+warner = "Ayes"
+warren = "Ayes"
+zabel = "Ayes"
+zimmerman = "Ayes"
+
 [[sponsors]]
 member_id = "kaufer"
 palegis_name = "KAUFER"

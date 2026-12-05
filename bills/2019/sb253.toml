@@ -73,6 +73,65 @@ seq = 7
 pn = "0571"
 seq = 1
 
+[[roll_calls]]
+chamber = "senate"
+committee_code = 3
+date = "2020-09-08"
+kind = "committee"
+motion = "Re-Reported as Committed"
+rc_number = 1091
+tally = "14-10"
+url = "https://www.palegis.us/senate/committees/roll-call-votes/vote-list/vote-summary?committeecode=3&rollcallid=1091&sessYr=2019&sessInd=0"
+
+[roll_calls.votes]
+argall = "Ayes"
+blake = "Nays"
+browne = "Ayes"
+collett = "Nays"
+corman = "Ayes"
+costa = "Nays"
+haywood = "Nays"
+hughes = "Nays"
+iovino = "Nays"
+killion_s9 = "Nays"
+langerholc = "Ayes"
+laughlin = "Ayes"
+martin = "Ayes"
+mensch = "Ayes"
+phillips_hill = "Ayes"
+pittman = "Ayes"
+santarsiero = "Nays"
+scarnati = "Ayes"
+scavello = "Ayes"
+schwank = "Nays"
+stefano = "Ayes"
+street = "Nays"
+vogel = "Ayes"
+yaw = "Ayes"
+
+[[roll_calls]]
+chamber = "senate"
+committee_code = 57
+date = "2020-06-10"
+kind = "committee"
+motion = "Reported as Committed"
+rc_number = 957
+tally = "7-4"
+url = "https://www.palegis.us/senate/committees/roll-call-votes/vote-list/vote-summary?committeecode=57&rollcallid=957&sessYr=2019&sessInd=0"
+
+[roll_calls.votes]
+arnold = "Ayes"
+bartolotta = "Ayes"
+fontana = "Nays"
+haywood = "Nays"
+hughes = "Nays"
+killion_s9 = "Ayes"
+laughlin = "Ayes"
+mastriano = "Ayes"
+muth = "Nays"
+phillips_hill = "Ayes"
+scarnati = "Ayes"
+
 [[sponsors]]
 member_id = "phillips_hill"
 palegis_name = "PHILLIPS-HILL"

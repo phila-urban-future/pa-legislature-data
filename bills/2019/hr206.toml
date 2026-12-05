@@ -95,6 +95,80 @@ seq = 10
 pn = "1938"
 seq = 1
 
+[[roll_calls]]
+chamber = "house"
+committee_code = 36
+date = "2019-12-16"
+kind = "committee"
+motion = "Adopt Amendment (failed)"
+rc_number = 1496
+tally = "10-14"
+url = "https://www.palegis.us/house/committees/roll-call-votes/vote-list/vote-summary?committeecode=36&rollcallid=1496&sessYr=2019&sessInd=0"
+
+[roll_calls.votes]
+borowicz = "Nays"
+boyle = "Ayes"
+ciresi = "Ayes"
+delissio = "Ayes"
+diamond = "Nays"
+dowling = "Nays"
+dush_h66 = "Nays"
+everett = "Nays"
+fitzgerald = "Ayes"
+gabler = "Nays"
+grove = "Nays"
+hohenstein = "Ayes"
+keefer_h92 = "Nays"
+kenyatta = "Ayes"
+knowles = "Nays"
+lewis_h105 = "Nays"
+miller_brett = "Nays"
+ryan = "Nays"
+schmitt = "Not voting"
+sims = "Ayes"
+solomon = "Ayes"
+staats = "Nays"
+ullman = "Ayes"
+webster = "Ayes"
+wheeland = "Nays"
+
+[[roll_calls]]
+chamber = "house"
+committee_code = 36
+date = "2019-12-16"
+kind = "committee"
+motion = "Report Bill As Committed (passed)"
+rc_number = 1497
+tally = "13-11"
+url = "https://www.palegis.us/house/committees/roll-call-votes/vote-list/vote-summary?committeecode=36&rollcallid=1497&sessYr=2019&sessInd=0"
+
+[roll_calls.votes]
+borowicz = "Ayes"
+boyle = "Nays"
+ciresi = "Nays"
+delissio = "Nays"
+diamond = "Nays"
+dowling = "Ayes"
+dush_h66 = "Ayes"
+everett = "Ayes"
+fitzgerald = "Nays"
+gabler = "Ayes"
+grove = "Ayes"
+hohenstein = "Nays"
+keefer_h92 = "Ayes"
+kenyatta = "Nays"
+knowles = "Ayes"
+lewis_h105 = "Ayes"
+miller_brett = "Ayes"
+ryan = "Ayes"
+schmitt = "Not voting"
+sims = "Nays"
+solomon = "Nays"
+staats = "Ayes"
+ullman = "Nays"
+webster = "Nays"
+wheeland = "Ayes"
+
 [[sponsors]]
 member_id = "gabler"
 palegis_name = "GABLER"

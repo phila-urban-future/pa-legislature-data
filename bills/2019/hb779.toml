@@ -72,6 +72,43 @@ seq = 7
 pn = "0851"
 seq = 1
 
+[[roll_calls]]
+chamber = "house"
+committee_code = 16
+date = "2019-04-08"
+kind = "committee"
+motion = "Report Bill As Committed (passed)"
+note = "No vote recorded for: Fred Keller."
+rc_number = 230
+tally = "24-1"
+url = "https://www.palegis.us/house/committees/roll-call-votes/vote-list/vote-summary?committeecode=16&rollcallid=230&sessYr=2019&sessInd=0"
+
+[roll_calls.votes]
+brooks_h54 = "Ayes"
+daley = "Nays"
+davidson_h164 = "Ayes"
+delloso = "Ayes"
+diamond = "Ayes"
+driscoll = "Ayes"
+dunbar = "Ayes"
+gabler = "Ayes"
+greiner = "Ayes"
+grove = "Ayes"
+howard = "Ayes"
+kaufer = "Ayes"
+lewis_h105 = "Ayes"
+mako = "Ayes"
+peifer = "Ayes"
+rabb = "Ayes"
+rader = "Ayes"
+rozzi = "Ayes"
+ryan = "Ayes"
+sankey = "Ayes"
+sims = "Ayes"
+staats = "Ayes"
+webster = "Ayes"
+wheatley = "Ayes"
+
 [[sponsors]]
 member_id = "hickernell"
 palegis_name = "HICKERNELL"

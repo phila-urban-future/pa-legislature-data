@@ -75,6 +75,29 @@ seq = 1
 pn = "1539"
 seq = 2
 
+[[roll_calls]]
+chamber = "senate"
+committee_code = 57
+date = "2020-05-27"
+kind = "committee"
+motion = "Reported as Amended"
+rc_number = 898
+tally = "7-4"
+url = "https://www.palegis.us/senate/committees/roll-call-votes/vote-list/vote-summary?committeecode=57&rollcallid=898&sessYr=2019&sessInd=0"
+
+[roll_calls.votes]
+arnold = "Ayes"
+bartolotta = "Ayes"
+fontana = "Nays"
+haywood = "Nays"
+hughes = "Nays"
+killion_s9 = "Ayes"
+laughlin = "Ayes"
+mastriano = "Ayes"
+muth = "Nays"
+phillips_hill = "Ayes"
+scarnati = "Ayes"
+
 [[sponsors]]
 member_id = "phillips_hill"
 palegis_name = "PHILLIPS-HILL"

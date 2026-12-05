@@ -63,6 +63,43 @@ seq = 6
 pn = "2910"
 seq = 1
 
+[[roll_calls]]
+chamber = "house"
+committee_code = 40
+date = "2019-11-21"
+kind = "committee"
+motion = "Report Bill As Committed (passed)"
+rc_number = 1457
+tally = "22-0"
+url = "https://www.palegis.us/house/committees/roll-call-votes/vote-list/vote-summary?committeecode=40&rollcallid=1457&sessYr=2019&sessInd=0"
+
+[roll_calls.votes]
+brooks_h54 = "Not voting"
+bullock = "Ayes"
+caltagirone = "Ayes"
+cook_h49 = "Ayes"
+dowling = "Not voting"
+dush_h66 = "Ayes"
+helm = "Ayes"
+hohenstein = "Ayes"
+innamorato = "Ayes"
+isaacson = "Ayes"
+johnson_harrell = "Ayes"
+jones_mike = "Ayes"
+kirkland = "Ayes"
+lewis_h105 = "Not voting"
+merski = "Ayes"
+mizgorski = "Ayes"
+quinn_h168 = "Ayes"
+rigby = "Ayes"
+rothman_h87 = "Ayes"
+schmitt = "Ayes"
+simmons = "Ayes"
+solomon = "Ayes"
+struzzi = "Ayes"
+white = "Ayes"
+williams_dan = "Ayes"
+
 [[sponsors]]
 member_id = "rigby"
 palegis_name = "RIGBY"

@@ -39,6 +39,31 @@ seq = 3
 pn = "0518"
 seq = 1
 
+[[roll_calls]]
+chamber = "senate"
+committee_code = 37
+date = "2019-06-10"
+kind = "committee"
+motion = "Reported as Committed"
+rc_number = 239
+tally = "13-0"
+url = "https://www.palegis.us/senate/committees/roll-call-votes/vote-list/vote-summary?committeecode=37&rollcallid=239&sessYr=2019&sessInd=0"
+
+[roll_calls.votes]
+boscola = "Ayes"
+brewster = "Ayes"
+farnese = "Ayes"
+killion_s9 = "Ayes"
+laughlin = "Ayes"
+phillips_hill = "Ayes"
+scarnati = "Ayes"
+scavello = "Ayes"
+street = "Ayes"
+tartaglione = "Ayes"
+vogel = "Ayes"
+ward_kim = "Ayes"
+yaw = "Ayes"
+
 [[sponsors]]
 member_id = "street"
 palegis_name = "STREET"

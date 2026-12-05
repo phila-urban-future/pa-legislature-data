@@ -60,6 +60,29 @@ seq = 1
 pn = "0433"
 seq = 2
 
+[[roll_calls]]
+chamber = "senate"
+committee_code = 41
+date = "2019-06-18"
+kind = "committee"
+motion = "Reported as Amended"
+rc_number = 347
+tally = "10-1"
+url = "https://www.palegis.us/senate/committees/roll-call-votes/vote-list/vote-summary?committeecode=41&rollcallid=347&sessYr=2019&sessInd=0"
+
+[roll_calls.votes]
+collett = "Ayes"
+folmer = "Ayes"
+gordner = "Ayes"
+mastriano = "Ayes"
+muth = "Ayes"
+phillips_hill = "Ayes"
+scarnati = "Ayes"
+stefano = "Nays"
+ward_judy = "Ayes"
+williams_anthony = "Ayes"
+williams_lindsey = "Ayes"
+
 [[sponsors]]
 member_id = "schwank"
 palegis_name = "SCHWANK"

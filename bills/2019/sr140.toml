@@ -47,6 +47,29 @@ seq = 4
 pn = "0844"
 seq = 1
 
+[[roll_calls]]
+chamber = "senate"
+committee_code = 21
+date = "2019-06-11"
+kind = "committee"
+motion = "Reported as Committed"
+rc_number = 267
+tally = "11-0"
+url = "https://www.palegis.us/senate/committees/roll-call-votes/vote-list/vote-summary?committeecode=21&rollcallid=267&sessYr=2019&sessInd=0"
+
+[roll_calls.votes]
+baker = "Ayes"
+blake = "Ayes"
+brooks = "Ayes"
+collett = "Ayes"
+hutchinson = "Ayes"
+iovino = "Ayes"
+mastriano = "Ayes"
+mensch = "Ayes"
+regan = "Ayes"
+scarnati = "Ayes"
+williams_lindsey = "Ayes"
+
 [[sponsors]]
 member_id = "disanto"
 palegis_name = "DiSANTO"

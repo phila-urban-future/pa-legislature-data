@@ -63,6 +63,43 @@ seq = 6
 pn = "3222"
 seq = 1
 
+[[roll_calls]]
+chamber = "house"
+committee_code = 48
+date = "2020-05-27"
+kind = "committee"
+motion = "Report Bill As Committed (passed)"
+rc_number = 2094
+tally = "24-0"
+url = "https://www.palegis.us/house/committees/roll-call-votes/vote-list/vote-summary?committeecode=48&rollcallid=2094&sessYr=2019&sessInd=0"
+
+[roll_calls.votes]
+boback = "Ayes"
+bonner_h8 = "Ayes"
+burgos = "Ayes"
+gleim = "Ayes"
+howard = "Ayes"
+kirkland = "Not voting"
+lee = "Ayes"
+miller_brett = "Ayes"
+murt = "Ayes"
+otten = "Ayes"
+petrarca = "Ayes"
+polinchock = "Ayes"
+rader = "Ayes"
+rigby = "Ayes"
+rowe = "Ayes"
+rozzi = "Ayes"
+sanchez = "Ayes"
+schroeder = "Ayes"
+stephens = "Ayes"
+struzzi = "Ayes"
+thomas_h178 = "Ayes"
+tomlinson = "Ayes"
+toohil = "Ayes"
+ullman = "Ayes"
+williams_dan = "Ayes"
+
 [[sponsors]]
 member_id = "bullock"
 palegis_name = "BULLOCK"

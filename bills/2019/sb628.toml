@@ -56,6 +56,29 @@ seq = 5
 pn = "0778"
 seq = 1
 
+[[roll_calls]]
+chamber = "senate"
+committee_code = 25
+date = "2020-10-06"
+kind = "committee"
+motion = "Reported as Committed"
+rc_number = 1224
+tally = "8-3"
+url = "https://www.palegis.us/senate/committees/roll-call-votes/vote-list/vote-summary?committeecode=25&rollcallid=1224&sessYr=2019&sessInd=0"
+
+[roll_calls.votes]
+argall = "Ayes"
+arnold = "Ayes"
+aument = "Ayes"
+blake = "Ayes"
+browne = "Ayes"
+haywood = "Nays"
+hughes = "Nays"
+hutchinson = "Ayes"
+muth = "Nays"
+scarnati = "Ayes"
+yudichak = "Ayes"
+
 [[sponsors]]
 member_id = "scavello"
 palegis_name = "SCAVELLO"
