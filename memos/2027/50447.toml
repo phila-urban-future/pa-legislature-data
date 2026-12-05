@@ -1,0 +1,29 @@
+chamber = "house"
+circulated_date = "2026-12-04"
+circulated_to = "All House Members"
+circulated_utc = "2026-12-04T21:17:00Z"
+last_updated_utc = "2026-12-04T21:18:00Z"
+memo_id = "50447"
+prime_sponsor = "matzie"
+session_year = "2027"
+text = """
+Two years ago, I circulated a co-sponsor memo announcing legislation to regulate data centers. At that time, it was an emerging issue that garnered a moderate amount of interest. How times have changed. Now, there is arguably no bigger issue facing state and local officials.
+
+Last session, the House passed that data center bill (former HB 1834) in a bi-partisan manner, but it died in the Senate. So, I’ll try again.
+
+The language will be nearly identical to the aforementioned bill that passed the House. It will prohibit any data center costs from being passed on to ratepayers and will make sure the lights stay on for regular folks if there’s an energy shortfall. It will incentivize data center companies to invest in new energy resources and contain good neighbor provisions to return some of the company’s enormous profits back to our constituents.
+
+There’s no time to waste. The time for us to act on a state level regulatory framework is now.
+
+Sign on and let’s go."""
+title = "Data Centers"
+url = "https://www.palegis.us/house/co-sponsorship/memo?memoID=50447"
+
+[[sponsors]]
+district = "16"
+member_id = "matzie"
+palegis_bio_id = "1173"
+palegis_name = "Robert Matzie"
+party = "D"
+role = "prime"
+seq = 0

@@ -1,0 +1,33 @@
+chamber = "house"
+circulated_date = "2026-12-04"
+circulated_to = "All House Members"
+circulated_utc = "2026-12-04T20:51:00Z"
+memo_id = "50444"
+prime_sponsor = "mazzocco"
+session_year = "2027"
+text = """
+Property taxes are a crucial source of revenue for local governments as they help fund critical public services including roads, parks, police, and K-12 education. In Pennsylvania, to determine how much a person pays in property taxes, counties must assess the value of the person’s property. As property values change over time, counties should periodically reassess property values to ensure that the property tax burden is fairly distributed.
+
+Unfortunately, Pennsylvania is the only state in the country that does not require regular countywide property reassessments. Consequently, counties vary widely as to when they last conducted a property reassessment. For example, while some counties conducted a property reassessment in 2025, others have not done so in decades—Franklin County has not done so since 1961. For counties relying on decades-old valuations, some property owners are substantially overpaying their property taxes. Additionally, many local governments are not getting the correct property tax revenue to help fund public services.
+
+For these reasons, I am introducing legislation to require periodic property reassessments in Pennsylvania. My bill will ensure consistency across the state and correct tax imbalances, some that are decades old. Please join me in co-sponsoring this commonsense legislation to ensure that tax burdens are fairly distributed."""
+title = "Requiring Periodic Property Reassessments"
+url = "https://www.palegis.us/house/co-sponsorship/memo?memoID=50444"
+
+[[sponsors]]
+district = "42"
+member_id = "mazzocco"
+palegis_bio_id = "2063"
+palegis_name = "Jen Mazzocco"
+party = "D"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+district = "20"
+member_id = "kinkead"
+palegis_bio_id = "1896"
+palegis_name = "Emily Kinkead"
+party = "D"
+role = "prime"
+seq = 1
