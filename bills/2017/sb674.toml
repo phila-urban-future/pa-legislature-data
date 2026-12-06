@@ -47,6 +47,30 @@ seq = 4
 pn = "0793"
 seq = 1
 
+[[roll_calls]]
+chamber = "senate"
+committee_code = 33
+date = "2017-10-17"
+kind = "committee"
+motion = "Reported as Committed"
+rc_number = 468
+tally = "10-2"
+url = "https://www.palegis.us/senate/committees/roll-call-votes/vote-list/vote-summary?committeecode=33&rollcallid=468&sessYr=2017&sessInd=0"
+
+[roll_calls.votes]
+aument = "Ayes"
+baker = "Ayes"
+brooks = "Ayes"
+browne = "Ayes"
+costa = "Nays"
+haywood = "Ayes"
+hutchinson = "Ayes"
+martin = "Ayes"
+mensch = "Ayes"
+scarnati = "Ayes"
+schwank = "Ayes"
+street = "Nays"
+
 [[sponsors]]
 member_id = "rafferty"
 palegis_name = "RAFFERTY"

@@ -67,6 +67,33 @@ seq = 1
 pn = "0292"
 seq = 2
 
+[[roll_calls]]
+chamber = "senate"
+committee_code = 7
+date = "2017-02-08"
+kind = "committee"
+motion = "Reported as Amended"
+rc_number = 51
+tally = "15-0"
+url = "https://www.palegis.us/senate/committees/roll-call-votes/vote-list/vote-summary?committeecode=7&rollcallid=51&sessYr=2017&sessInd=0"
+
+[roll_calls.votes]
+baker = "Ayes"
+bartolotta = "Ayes"
+boscola = "Ayes"
+farnese = "Ayes"
+fontana = "Ayes"
+gordner = "Ayes"
+greenleaf = "Ayes"
+haywood = "Ayes"
+killion_s9 = "Ayes"
+rafferty = "Ayes"
+regan = "Ayes"
+scarnati = "Ayes"
+scavello = "Ayes"
+tomlinson_s6 = "Ayes"
+yudichak = "Ayes"
+
 [[sponsors]]
 member_id = "tomlinson_s6"
 palegis_name = "TOMLINSON"

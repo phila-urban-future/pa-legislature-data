@@ -63,6 +63,44 @@ seq = 6
 pn = "2660"
 seq = 1
 
+[[roll_calls]]
+chamber = "house"
+committee_code = 36
+date = "2018-04-10"
+kind = "committee"
+motion = "Report Bill As Committed (passed)"
+note = "No vote recorded for: Kristin Hill."
+rc_number = 1371
+tally = "24-0"
+url = "https://www.palegis.us/house/committees/roll-call-votes/vote-list/vote-summary?committeecode=36&rollcallid=1371&sessYr=2017&sessInd=0"
+
+[roll_calls.votes]
+barrar = "Ayes"
+bradford = "Ayes"
+bullock = "Ayes"
+daley = "Ayes"
+dean = "Not voting"
+delissio = "Ayes"
+dush_h66 = "Ayes"
+fitzgerald = "Ayes"
+grove = "Ayes"
+knowles = "Ayes"
+mccarter = "Ayes"
+metcalfe = "Ayes"
+miller_brett = "Ayes"
+rabb = "Ayes"
+roae = "Ayes"
+ryan = "Ayes"
+saccone = "Ayes"
+sankey = "Ayes"
+sims = "Ayes"
+solomon = "Ayes"
+staats = "Ayes"
+vazquez = "Not voting"
+walsh_h58 = "Ayes"
+ward_h80 = "Ayes"
+wheeland = "Ayes"
+
 [[sponsors]]
 member_id = "dush_h66"
 palegis_name = "DUSH"

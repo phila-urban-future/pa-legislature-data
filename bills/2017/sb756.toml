@@ -83,6 +83,30 @@ seq = 1
 pn = "0939"
 seq = 2
 
+[[roll_calls]]
+chamber = "senate"
+committee_code = 23
+date = "2017-06-19"
+kind = "committee"
+motion = "Reported as Amended"
+rc_number = 309
+tally = "8-4"
+url = "https://www.palegis.us/senate/committees/roll-call-votes/vote-list/vote-summary?committeecode=23&rollcallid=309&sessYr=2017&sessInd=0"
+
+[roll_calls.votes]
+aument = "Nays"
+brewster = "Nays"
+browne = "Ayes"
+dinniman = "Ayes"
+disanto = "Ayes"
+eichelberger = "Ayes"
+folmer = "Ayes"
+laughlin = "Ayes"
+leach = "Nays"
+scarnati = "Ayes"
+tomlinson_s6 = "Ayes"
+williams_anthony = "Nays"
+
 [[sponsors]]
 member_id = "dinniman"
 palegis_name = "DINNIMAN"

@@ -63,6 +63,44 @@ seq = 6
 pn = "1895"
 seq = 1
 
+[[roll_calls]]
+chamber = "house"
+committee_code = 34
+date = "2017-12-12"
+kind = "committee"
+motion = "Report Bill As Committed (passed)"
+note = "No vote recorded for: Dom Costa."
+rc_number = 1142
+tally = "26-0"
+url = "https://www.palegis.us/house/committees/roll-call-votes/vote-list/vote-summary?committeecode=34&rollcallid=1142&sessYr=2017&sessInd=0"
+
+[roll_calls.votes]
+briggs = "Ayes"
+brown_h189 = "Ayes"
+christiana = "Ayes"
+comitta_h156 = "Ayes"
+davis = "Ayes"
+day = "Ayes"
+deasy = "Ayes"
+emrick = "Ayes"
+gillespie = "Ayes"
+harris_jordan = "Ayes"
+helm = "Ayes"
+hickernell = "Ayes"
+knowles = "Ayes"
+kortz = "Ayes"
+maher = "Ayes"
+mako = "Ayes"
+mcclinton = "Ayes"
+mentzer = "Ayes"
+mustio = "Ayes"
+quinn = "Ayes"
+ravenstahl = "Ayes"
+readshaw = "Ayes"
+santora = "Ayes"
+sonney = "Ayes"
+toohil = "Ayes"
+
 [[sponsors]]
 member_id = "deasy"
 palegis_name = "DEASY"

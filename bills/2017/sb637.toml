@@ -60,6 +60,33 @@ seq = 1
 pn = "0716"
 seq = 2
 
+[[roll_calls]]
+chamber = "senate"
+committee_code = 37
+date = "2017-12-13"
+kind = "committee"
+motion = "Reported as Amended"
+rc_number = 601
+tally = "10-4"
+url = "https://www.palegis.us/senate/committees/roll-call-votes/vote-list/vote-summary?committeecode=37&rollcallid=601&sessYr=2017&sessInd=0"
+
+[roll_calls.votes]
+boscola = "Ayes"
+brewster = "Ayes"
+eichelberger = "Nays"
+farnese = "Not voting"
+killion_s9 = "Nays"
+laughlin = "Ayes"
+mcgarrigle = "Ayes"
+reschenthaler = "Ayes"
+scarnati = "Ayes"
+street = "Ayes"
+tartaglione = "Ayes"
+vogel = "Ayes"
+ward_kim = "Nays"
+white_s41 = "Ayes"
+yaw = "Nays"
+
 [[sponsors]]
 member_id = "white_s41"
 palegis_name = "WHITE"

@@ -107,6 +107,30 @@ seq = 1
 pn = "0532"
 seq = 2
 
+[[roll_calls]]
+chamber = "senate"
+committee_code = 41
+date = "2017-04-25"
+kind = "committee"
+motion = "Reported as Amended"
+rc_number = 127
+tally = "8-4"
+url = "https://www.palegis.us/senate/committees/roll-call-votes/vote-list/vote-summary?committeecode=41&rollcallid=127&sessYr=2017&sessInd=0"
+
+[roll_calls.votes]
+alloway = "Ayes"
+dinniman = "Nays"
+folmer = "Ayes"
+killion_s9 = "Ayes"
+leach = "Nays"
+mcilhinney = "Ayes"
+regan = "Ayes"
+scarnati = "Ayes"
+schwank = "Nays"
+stefano = "Ayes"
+white_s41 = "Ayes"
+williams_anthony = "Nays"
+
 [[sponsors]]
 member_id = "martin"
 palegis_name = "MARTIN"

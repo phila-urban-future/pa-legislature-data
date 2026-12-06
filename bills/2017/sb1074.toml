@@ -55,6 +55,33 @@ seq = 5
 pn = "1538"
 seq = 1
 
+[[roll_calls]]
+chamber = "senate"
+committee_code = 7
+date = "2018-06-12"
+kind = "committee"
+motion = "Reported as Committed"
+rc_number = 940
+tally = "15-0"
+url = "https://www.palegis.us/senate/committees/roll-call-votes/vote-list/vote-summary?committeecode=7&rollcallid=940&sessYr=2017&sessInd=0"
+
+[roll_calls.votes]
+baker = "Ayes"
+bartolotta = "Ayes"
+boscola = "Ayes"
+farnese = "Ayes"
+fontana = "Ayes"
+gordner = "Ayes"
+greenleaf = "Ayes"
+haywood = "Ayes"
+killion_s9 = "Ayes"
+rafferty = "Ayes"
+regan = "Ayes"
+scarnati = "Ayes"
+scavello = "Ayes"
+tomlinson_s6 = "Ayes"
+yudichak = "Ayes"
+
 [[sponsors]]
 member_id = "killion_s9"
 palegis_name = "KILLION"

@@ -56,6 +56,30 @@ seq = 5
 pn = "0672"
 seq = 1
 
+[[roll_calls]]
+chamber = "senate"
+committee_code = 25
+date = "2017-05-24"
+kind = "committee"
+motion = "Reported as Committed"
+rc_number = 200
+tally = "12-0"
+url = "https://www.palegis.us/senate/committees/roll-call-votes/vote-list/vote-summary?committeecode=25&rollcallid=200&sessYr=2017&sessInd=0"
+
+[roll_calls.votes]
+argall = "Ayes"
+aument = "Ayes"
+blake = "Ayes"
+browne = "Ayes"
+costa = "Ayes"
+disanto = "Ayes"
+eichelberger = "Ayes"
+haywood = "Ayes"
+hughes = "Ayes"
+hutchinson = "Ayes"
+scarnati = "Ayes"
+ward_kim = "Ayes"
+
 [[sponsors]]
 member_id = "stefano"
 palegis_name = "STEFANO"

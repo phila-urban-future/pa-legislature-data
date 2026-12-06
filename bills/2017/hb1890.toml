@@ -63,6 +63,45 @@ seq = 6
 pn = "2645"
 seq = 1
 
+[[roll_calls]]
+chamber = "house"
+committee_code = 30
+date = "2018-03-14"
+kind = "committee"
+motion = "Report Bill As Committed (passed)"
+rc_number = 1345
+tally = "23-0"
+url = "https://www.palegis.us/house/committees/roll-call-votes/vote-list/vote-summary?committeecode=30&rollcallid=1345&sessYr=2017&sessInd=0"
+
+[roll_calls.votes]
+comitta_h156 = "Ayes"
+cox = "Ayes"
+day = "Ayes"
+diamond = "Ayes"
+dowling = "Ayes"
+farry_h142 = "Ayes"
+fitzgerald = "Ayes"
+freeman = "Ayes"
+harper = "Ayes"
+hill_evans = "Not voting"
+irvin = "Ayes"
+james = "Ayes"
+kavulich = "Not voting"
+kim_h103 = "Ayes"
+kulik = "Ayes"
+maloney = "Ayes"
+mcneill = "Not voting"
+mehaffie = "Ayes"
+miller_brett = "Ayes"
+rader = "Ayes"
+schemel = "Ayes"
+snyder = "Ayes"
+vazquez = "Not voting"
+warren = "Ayes"
+wentling_h17 = "Ayes"
+wheeland = "Ayes"
+zimmerman = "Ayes"
+
 [[sponsors]]
 member_id = "kampf"
 palegis_name = "KAMPF"

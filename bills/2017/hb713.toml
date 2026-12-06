@@ -72,6 +72,45 @@ seq = 7
 pn = "0770"
 seq = 1
 
+[[roll_calls]]
+chamber = "house"
+committee_code = 55
+date = "2017-04-19"
+kind = "committee"
+motion = "Report Bill As Committed (passed)"
+note = "No vote recorded for: Kristin Hill."
+rc_number = 247
+tally = "26-0"
+url = "https://www.palegis.us/house/committees/roll-call-votes/vote-list/vote-summary?committeecode=55&rollcallid=247&sessYr=2017&sessInd=0"
+
+[roll_calls.votes]
+baker_h68 = "Ayes"
+bernstine_h10 = "Ayes"
+boyle = "Ayes"
+brown_h190 = "Ayes"
+charlton = "Ayes"
+corbin = "Ayes"
+cox = "Ayes"
+daley = "Ayes"
+dawkins = "Ayes"
+delissio = "Ayes"
+evankovich = "Ayes"
+fabrizio = "Not voting"
+gainey = "Ayes"
+kaufer = "Ayes"
+keefer_h92 = "Ayes"
+kinsey = "Ayes"
+kirkland = "Ayes"
+lawrence = "Ayes"
+lewis = "Ayes"
+mullery = "Ayes"
+schemel = "Ayes"
+schlossberg = "Ayes"
+topper = "Ayes"
+ward_h80 = "Ayes"
+white = "Ayes"
+zimmerman = "Ayes"
+
 [[sponsors]]
 member_id = "baker_h68"
 palegis_name = "BAKER"

@@ -56,6 +56,30 @@ seq = 5
 pn = "1348"
 seq = 1
 
+[[roll_calls]]
+chamber = "senate"
+committee_code = 15
+date = "2018-01-23"
+kind = "committee"
+motion = "Reported as Committed"
+rc_number = 621
+tally = "12-0"
+url = "https://www.palegis.us/senate/committees/roll-call-votes/vote-list/vote-summary?committeecode=15&rollcallid=621&sessYr=2017&sessInd=0"
+
+[roll_calls.votes]
+blake = "Ayes"
+brewster = "Ayes"
+brooks = "Ayes"
+eichelberger = "Ayes"
+hughes = "Ayes"
+hutchinson = "Ayes"
+langerholc = "Ayes"
+martin = "Ayes"
+mcgarrigle = "Ayes"
+scarnati = "Ayes"
+schwank = "Ayes"
+wagner = "Ayes"
+
 [[sponsors]]
 member_id = "eichelberger"
 palegis_name = "EICHELBERGER"

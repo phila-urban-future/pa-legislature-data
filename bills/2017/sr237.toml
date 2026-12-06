@@ -39,6 +39,30 @@ seq = 3
 pn = "1314"
 seq = 1
 
+[[roll_calls]]
+chamber = "senate"
+committee_code = 21
+date = "2017-12-13"
+kind = "committee"
+motion = "Reported as Committed"
+rc_number = 599
+tally = "12-0"
+url = "https://www.palegis.us/senate/committees/roll-call-votes/vote-list/vote-summary?committeecode=21&rollcallid=599&sessYr=2017&sessInd=0"
+
+[roll_calls.votes]
+aument = "Ayes"
+baker = "Ayes"
+blake = "Ayes"
+brooks = "Ayes"
+costa = "Ayes"
+dinniman = "Ayes"
+hutchinson = "Ayes"
+mensch = "Ayes"
+regan = "Ayes"
+scarnati = "Ayes"
+tartaglione = "Ayes"
+vulakovich = "Ayes"
+
 [[sponsors]]
 member_id = "mensch"
 palegis_name = "MENSCH"

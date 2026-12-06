@@ -56,6 +56,30 @@ seq = 5
 pn = "0606"
 seq = 1
 
+[[roll_calls]]
+chamber = "senate"
+committee_code = 25
+date = "2017-04-26"
+kind = "committee"
+motion = "Reported as Committed"
+rc_number = 145
+tally = "7-5"
+url = "https://www.palegis.us/senate/committees/roll-call-votes/vote-list/vote-summary?committeecode=25&rollcallid=145&sessYr=2017&sessInd=0"
+
+[roll_calls.votes]
+argall = "Ayes"
+aument = "Ayes"
+blake = "Nays"
+browne = "Nays"
+costa = "Nays"
+disanto = "Ayes"
+eichelberger = "Ayes"
+haywood = "Nays"
+hughes = "Nays"
+hutchinson = "Ayes"
+scarnati = "Ayes"
+ward_kim = "Ayes"
+
 [[sponsors]]
 member_id = "eichelberger"
 palegis_name = "EICHELBERGER"

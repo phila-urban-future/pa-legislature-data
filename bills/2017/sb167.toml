@@ -85,6 +85,68 @@ seq = 1
 pn = "0144"
 seq = 2
 
+[[roll_calls]]
+chamber = "senate"
+committee_code = 3
+date = "2017-02-06"
+kind = "committee"
+motion = "Re-Reported as Committed"
+rc_number = 40
+tally = "16-9"
+url = "https://www.palegis.us/senate/committees/roll-call-votes/vote-list/vote-summary?committeecode=3&rollcallid=40&sessYr=2017&sessInd=0"
+
+[roll_calls.votes]
+argall = "Ayes"
+baker = "Ayes"
+blake = "Nays"
+brewster = "Nays"
+browne = "Ayes"
+corman = "Ayes"
+costa = "Nays"
+eichelberger = "Ayes"
+greenleaf = "Nays"
+haywood = "Nays"
+hughes = "Nays"
+killion_s9 = "Ayes"
+langerholc = "Ayes"
+leach = "Nays"
+martin = "Ayes"
+mensch = "Ayes"
+scarnati = "Ayes"
+scavello = "Ayes"
+schwank = "Nays"
+street = "Nays"
+tartaglione = "Not voting"
+vogel = "Ayes"
+vulakovich = "Ayes"
+wagner = "Ayes"
+ward_kim = "Ayes"
+yaw = "Ayes"
+
+[[roll_calls]]
+chamber = "senate"
+committee_code = 41
+date = "2017-01-31"
+kind = "committee"
+motion = "Reported as Amended"
+rc_number = 24
+tally = "8-4"
+url = "https://www.palegis.us/senate/committees/roll-call-votes/vote-list/vote-summary?committeecode=41&rollcallid=24&sessYr=2017&sessInd=0"
+
+[roll_calls.votes]
+alloway = "Ayes"
+dinniman = "Nays"
+folmer = "Ayes"
+killion_s9 = "Ayes"
+leach = "Nays"
+mcilhinney = "Ayes"
+regan = "Ayes"
+scarnati = "Ayes"
+schwank = "Nays"
+stefano = "Ayes"
+white_s41 = "Ayes"
+williams_anthony = "Nays"
+
 [[sponsors]]
 member_id = "wagner"
 palegis_name = "WAGNER"

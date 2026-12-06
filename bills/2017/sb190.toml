@@ -60,6 +60,33 @@ seq = 1
 pn = "0179"
 seq = 2
 
+[[roll_calls]]
+chamber = "senate"
+committee_code = 37
+date = "2018-06-13"
+kind = "committee"
+motion = "Reported as Amended"
+rc_number = 949
+tally = "15-0"
+url = "https://www.palegis.us/senate/committees/roll-call-votes/vote-list/vote-summary?committeecode=37&rollcallid=949&sessYr=2017&sessInd=0"
+
+[roll_calls.votes]
+boscola = "Ayes"
+brewster = "Ayes"
+eichelberger = "Ayes"
+farnese = "Ayes"
+killion_s9 = "Ayes"
+laughlin = "Ayes"
+mcgarrigle = "Ayes"
+reschenthaler = "Ayes"
+scarnati = "Ayes"
+street = "Ayes"
+tartaglione = "Ayes"
+vogel = "Ayes"
+ward_kim = "Ayes"
+white_s41 = "Ayes"
+yaw = "Ayes"
+
 [[sponsors]]
 member_id = "mcgarrigle"
 palegis_name = "McGARRIGLE"

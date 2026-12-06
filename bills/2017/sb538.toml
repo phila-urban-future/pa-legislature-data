@@ -56,6 +56,30 @@ seq = 5
 pn = "0652"
 seq = 1
 
+[[roll_calls]]
+chamber = "senate"
+committee_code = 13
+date = "2017-10-23"
+kind = "committee"
+motion = "Reported as Committed"
+rc_number = 499
+tally = "11-1"
+url = "https://www.palegis.us/senate/committees/roll-call-votes/vote-list/vote-summary?committeecode=13&rollcallid=499&sessYr=2017&sessInd=0"
+
+[roll_calls.votes]
+disanto = "Ayes"
+folmer = "Nays"
+laughlin = "Ayes"
+leach = "Ayes"
+mcilhinney = "Ayes"
+sabatina_s5 = "Ayes"
+scarnati = "Ayes"
+tartaglione = "Ayes"
+vogel = "Ayes"
+wagner = "Ayes"
+ward_kim = "Ayes"
+yudichak = "Ayes"
+
 [[sponsors]]
 member_id = "wagner"
 palegis_name = "WAGNER"

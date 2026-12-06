@@ -40,6 +40,45 @@ seq = 3
 pn = "2062"
 seq = 1
 
+[[roll_calls]]
+chamber = "house"
+committee_code = 32
+date = "2017-10-18"
+kind = "committee"
+motion = "Re-refer Bill To Another Committee (passed)"
+rc_number = 1028
+tally = "25-0"
+url = "https://www.palegis.us/house/committees/roll-call-votes/vote-list/vote-summary?committeecode=32&rollcallid=1028&sessYr=2017&sessInd=0"
+
+[roll_calls.votes]
+bernstine_h10 = "Ayes"
+bullock = "Ayes"
+cephas = "Ayes"
+comitta_h156 = "Ayes"
+culver_schlegel = "Ayes"
+daley = "Ayes"
+dawkins = "Not voting"
+delissio = "Ayes"
+driscoll = "Ayes"
+dush_h66 = "Ayes"
+fitzgerald = "Ayes"
+fritz = "Ayes"
+hennessey = "Ayes"
+keefer_h92 = "Ayes"
+mako = "Ayes"
+mccarter = "Not voting"
+mentzer = "Ayes"
+miller_brett = "Ayes"
+nelson_eric = "Ayes"
+roe = "Ayes"
+ryan = "Ayes"
+samuelson = "Ayes"
+schemel = "Ayes"
+solomon = "Ayes"
+staats = "Ayes"
+tallman = "Ayes"
+wentling_h17 = "Ayes"
+
 [[sponsors]]
 member_id = "davis"
 palegis_name = "DAVIS"

@@ -67,6 +67,30 @@ seq = 1
 pn = "0142"
 seq = 2
 
+[[roll_calls]]
+chamber = "senate"
+committee_code = 21
+date = "2017-10-17"
+kind = "committee"
+motion = "Reported as Amended"
+rc_number = 471
+tally = "12-0"
+url = "https://www.palegis.us/senate/committees/roll-call-votes/vote-list/vote-summary?committeecode=21&rollcallid=471&sessYr=2017&sessInd=0"
+
+[roll_calls.votes]
+aument = "Ayes"
+baker = "Ayes"
+blake = "Ayes"
+brooks = "Ayes"
+costa = "Ayes"
+dinniman = "Ayes"
+hutchinson = "Ayes"
+mensch = "Ayes"
+regan = "Ayes"
+scarnati = "Ayes"
+tartaglione = "Ayes"
+vulakovich = "Ayes"
+
 [[sponsors]]
 member_id = "boscola"
 palegis_name = "BOSCOLA"

@@ -30,6 +30,44 @@ seq = 2
 pn = "0588"
 seq = 1
 
+[[roll_calls]]
+chamber = "house"
+committee_code = 36
+date = "2018-04-30"
+kind = "committee"
+motion = "Adopt Amendment (passed)"
+note = "No vote recorded for: Kristin Hill."
+rc_number = 1472
+tally = "15-10"
+url = "https://www.palegis.us/house/committees/roll-call-votes/vote-list/vote-summary?committeecode=36&rollcallid=1472&sessYr=2017&sessInd=0"
+
+[roll_calls.votes]
+barrar = "Ayes"
+bradford = "Nays"
+bullock = "Nays"
+daley = "Nays"
+dean = "Nays"
+delissio = "Nays"
+dush_h66 = "Ayes"
+fitzgerald = "Nays"
+grove = "Ayes"
+knowles = "Ayes"
+mccarter = "Nays"
+metcalfe = "Ayes"
+miller_brett = "Ayes"
+rabb = "Nays"
+roae = "Ayes"
+ryan = "Ayes"
+saccone = "Ayes"
+sankey = "Ayes"
+sims = "Not voting"
+solomon = "Nays"
+staats = "Ayes"
+vazquez = "Nays"
+walsh_h58 = "Ayes"
+ward_h80 = "Ayes"
+wheeland = "Ayes"
+
 [[sponsors]]
 member_id = "neilson"
 palegis_name = "NEILSON"

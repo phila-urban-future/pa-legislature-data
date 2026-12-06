@@ -89,6 +89,45 @@ seq = 9
 pn = "0991"
 seq = 1
 
+[[roll_calls]]
+chamber = "house"
+committee_code = 16
+date = "2017-06-07"
+kind = "committee"
+motion = "Report Bill As Committed (passed)"
+note = "No vote recorded for: Daniel McNeill."
+rc_number = 498
+tally = "23-0"
+url = "https://www.palegis.us/house/committees/roll-call-votes/vote-list/vote-summary?committeecode=16&rollcallid=498&sessYr=2017&sessInd=0"
+
+[roll_calls.votes]
+bernstine_h10 = "Ayes"
+bloom = "Ayes"
+boyle = "Ayes"
+corr = "Ayes"
+daley = "Ayes"
+davidson_h164 = "Ayes"
+dean = "Ayes"
+dunbar = "Ayes"
+evankovich = "Ayes"
+gabler = "Ayes"
+greiner = "Ayes"
+harris_jordan = "Ayes"
+james = "Ayes"
+kaufer = "Ayes"
+kavulich = "Ayes"
+keller_h85 = "Ayes"
+kinsey = "Ayes"
+lawrence = "Not voting"
+milne = "Not voting"
+o_neill = "Ayes"
+peifer = "Ayes"
+quigley = "Not voting"
+rabb = "Ayes"
+rozzi = "Not voting"
+sankey = "Ayes"
+wheatley = "Ayes"
+
 [[sponsors]]
 member_id = "taylor"
 palegis_name = "TAYLOR"

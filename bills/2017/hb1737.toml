@@ -63,6 +63,44 @@ seq = 6
 pn = "2321"
 seq = 1
 
+[[roll_calls]]
+chamber = "house"
+committee_code = 34
+date = "2017-09-27"
+kind = "committee"
+motion = "Report Bill As Committed (passed)"
+note = "No vote recorded for: Dom Costa."
+rc_number = 925
+tally = "22-0"
+url = "https://www.palegis.us/house/committees/roll-call-votes/vote-list/vote-summary?committeecode=34&rollcallid=925&sessYr=2017&sessInd=0"
+
+[roll_calls.votes]
+briggs = "Ayes"
+brown_h189 = "Ayes"
+christiana = "Ayes"
+comitta_h156 = "Ayes"
+davis = "Not voting"
+day = "Ayes"
+deasy = "Ayes"
+emrick = "Ayes"
+gillespie = "Not voting"
+harris_jordan = "Ayes"
+helm = "Ayes"
+hickernell = "Ayes"
+knowles = "Ayes"
+kortz = "Ayes"
+maher = "Ayes"
+mako = "Ayes"
+mcclinton = "Ayes"
+mentzer = "Ayes"
+mustio = "Ayes"
+quinn = "Not voting"
+ravenstahl = "Ayes"
+readshaw = "Ayes"
+santora = "Ayes"
+sonney = "Ayes"
+toohil = "Not voting"
+
 [[sponsors]]
 member_id = "ravenstahl"
 palegis_name = "RAVENSTAHL"

@@ -60,6 +60,30 @@ seq = 1
 pn = "0361"
 seq = 2
 
+[[roll_calls]]
+chamber = "senate"
+committee_code = 25
+date = "2018-01-31"
+kind = "committee"
+motion = "Reported as Amended"
+rc_number = 669
+tally = "12-0"
+url = "https://www.palegis.us/senate/committees/roll-call-votes/vote-list/vote-summary?committeecode=25&rollcallid=669&sessYr=2017&sessInd=0"
+
+[roll_calls.votes]
+argall = "Ayes"
+aument = "Ayes"
+blake = "Ayes"
+browne = "Ayes"
+costa = "Ayes"
+disanto = "Ayes"
+eichelberger = "Ayes"
+haywood = "Ayes"
+hughes = "Ayes"
+hutchinson = "Ayes"
+scarnati = "Ayes"
+ward_kim = "Ayes"
+
 [[sponsors]]
 member_id = "folmer"
 palegis_name = "FOLMER"

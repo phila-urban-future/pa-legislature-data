@@ -69,6 +69,82 @@ seq = 1
 pn = "3377"
 seq = 2
 
+[[roll_calls]]
+chamber = "house"
+committee_code = 36
+date = "2018-06-19"
+kind = "committee"
+motion = "Adopt Amendment (passed)"
+note = "No vote recorded for: Kristin Hill."
+rc_number = 1717
+tally = "15-11"
+url = "https://www.palegis.us/house/committees/roll-call-votes/vote-list/vote-summary?committeecode=36&rollcallid=1717&sessYr=2017&sessInd=0"
+
+[roll_calls.votes]
+bradford = "Nays"
+bullock = "Nays"
+daley = "Nays"
+dean = "Nays"
+delissio = "Nays"
+dowling = "Ayes"
+dush_h66 = "Ayes"
+fitzgerald = "Nays"
+grove = "Ayes"
+knowles = "Ayes"
+mccarter = "Nays"
+metcalfe = "Ayes"
+miller_brett = "Ayes"
+rabb = "Nays"
+roae = "Ayes"
+ryan = "Ayes"
+saccone = "Ayes"
+sankey = "Ayes"
+sims = "Nays"
+solomon = "Nays"
+staats = "Ayes"
+vazquez = "Nays"
+walsh_h58 = "Ayes"
+ward_h80 = "Ayes"
+wheeland = "Ayes"
+
+[[roll_calls]]
+chamber = "house"
+committee_code = 36
+date = "2018-06-19"
+kind = "committee"
+motion = "Report Bill As Amended (passed)"
+note = "No vote recorded for: Kristin Hill."
+rc_number = 1719
+tally = "15-11"
+url = "https://www.palegis.us/house/committees/roll-call-votes/vote-list/vote-summary?committeecode=36&rollcallid=1719&sessYr=2017&sessInd=0"
+
+[roll_calls.votes]
+bradford = "Nays"
+bullock = "Nays"
+daley = "Nays"
+dean = "Nays"
+delissio = "Nays"
+dowling = "Ayes"
+dush_h66 = "Ayes"
+fitzgerald = "Nays"
+grove = "Ayes"
+knowles = "Ayes"
+mccarter = "Nays"
+metcalfe = "Ayes"
+miller_brett = "Ayes"
+rabb = "Nays"
+roae = "Ayes"
+ryan = "Ayes"
+saccone = "Ayes"
+sankey = "Ayes"
+sims = "Nays"
+solomon = "Nays"
+staats = "Ayes"
+vazquez = "Nays"
+walsh_h58 = "Ayes"
+ward_h80 = "Ayes"
+wheeland = "Ayes"
+
 [[sponsors]]
 member_id = "dowling"
 palegis_name = "DOWLING"

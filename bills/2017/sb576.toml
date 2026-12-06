@@ -85,6 +85,68 @@ seq = 1
 pn = "0660"
 seq = 2
 
+[[roll_calls]]
+chamber = "senate"
+committee_code = 3
+date = "2018-04-24"
+kind = "committee"
+motion = "Re-Reported as Committed"
+rc_number = 816
+tally = "25-0"
+url = "https://www.palegis.us/senate/committees/roll-call-votes/vote-list/vote-summary?committeecode=3&rollcallid=816&sessYr=2017&sessInd=0"
+
+[roll_calls.votes]
+argall = "Ayes"
+baker = "Ayes"
+blake = "Ayes"
+brewster = "Ayes"
+browne = "Ayes"
+corman = "Ayes"
+costa = "Ayes"
+eichelberger = "Ayes"
+greenleaf = "Ayes"
+haywood = "Not voting"
+hughes = "Ayes"
+killion_s9 = "Ayes"
+langerholc = "Ayes"
+leach = "Ayes"
+martin = "Ayes"
+mensch = "Ayes"
+scarnati = "Ayes"
+scavello = "Ayes"
+schwank = "Ayes"
+street = "Ayes"
+tartaglione = "Ayes"
+vogel = "Ayes"
+vulakovich = "Ayes"
+wagner = "Ayes"
+ward_kim = "Ayes"
+yaw = "Ayes"
+
+[[roll_calls]]
+chamber = "senate"
+committee_code = 33
+date = "2018-03-20"
+kind = "committee"
+motion = "Reported as Amended"
+rc_number = 703
+tally = "12-0"
+url = "https://www.palegis.us/senate/committees/roll-call-votes/vote-list/vote-summary?committeecode=33&rollcallid=703&sessYr=2017&sessInd=0"
+
+[roll_calls.votes]
+aument = "Ayes"
+baker = "Ayes"
+brooks = "Ayes"
+browne = "Ayes"
+costa = "Ayes"
+haywood = "Ayes"
+hutchinson = "Ayes"
+martin = "Ayes"
+mensch = "Ayes"
+scarnati = "Ayes"
+schwank = "Ayes"
+street = "Ayes"
+
 [[sponsors]]
 member_id = "dinniman"
 palegis_name = "DINNIMAN"

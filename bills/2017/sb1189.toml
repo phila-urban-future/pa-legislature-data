@@ -56,6 +56,30 @@ seq = 5
 pn = "1812"
 seq = 1
 
+[[roll_calls]]
+chamber = "senate"
+committee_code = 9
+date = "2018-06-12"
+kind = "committee"
+motion = "Reported as Committed"
+rc_number = 915
+tally = "9-3"
+url = "https://www.palegis.us/senate/committees/roll-call-votes/vote-list/vote-summary?committeecode=9&rollcallid=915&sessYr=2017&sessInd=0"
+
+[roll_calls.votes]
+bartolotta = "Ayes"
+dinniman = "Nays"
+hutchinson = "Ayes"
+leach = "Nays"
+martin = "Ayes"
+scarnati = "Ayes"
+vogel = "Ayes"
+ward_kim = "Ayes"
+white_s41 = "Ayes"
+williams_anthony = "Nays"
+yaw = "Ayes"
+yudichak = "Ayes"
+
 [[sponsors]]
 member_id = "baker"
 palegis_name = "BAKER"

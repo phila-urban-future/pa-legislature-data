@@ -60,6 +60,30 @@ seq = 1
 pn = "1489"
 seq = 2
 
+[[roll_calls]]
+chamber = "senate"
+committee_code = 33
+date = "2018-05-22"
+kind = "committee"
+motion = "Reported as Amended"
+rc_number = 846
+tally = "7-5"
+url = "https://www.palegis.us/senate/committees/roll-call-votes/vote-list/vote-summary?committeecode=33&rollcallid=846&sessYr=2017&sessInd=0"
+
+[roll_calls.votes]
+aument = "Ayes"
+baker = "Ayes"
+brooks = "Ayes"
+browne = "Ayes"
+costa = "Nays"
+haywood = "Nays"
+hutchinson = "Ayes"
+martin = "Nays"
+mensch = "Ayes"
+scarnati = "Ayes"
+schwank = "Nays"
+street = "Nays"
+
 [[sponsors]]
 member_id = "brooks"
 palegis_name = "BROOKS"

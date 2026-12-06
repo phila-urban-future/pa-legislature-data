@@ -47,6 +47,45 @@ seq = 4
 pn = "1022"
 seq = 1
 
+[[roll_calls]]
+chamber = "house"
+committee_code = 24
+date = "2018-09-25"
+kind = "committee"
+motion = "Report Bill As Committed (passed)"
+note = "No vote recorded for: Dom Costa."
+rc_number = 1933
+tally = "25-0"
+url = "https://www.palegis.us/house/committees/roll-call-votes/vote-list/vote-summary?committeecode=24&rollcallid=1933&sessYr=2017&sessInd=0"
+
+[roll_calls.votes]
+barbin = "Ayes"
+bizzarro = "Ayes"
+bloom = "Ayes"
+briggs = "Ayes"
+corbin = "Ayes"
+davis = "Not voting"
+dawkins = "Ayes"
+dean = "Ayes"
+delozier = "Ayes"
+english = "Ayes"
+everett = "Ayes"
+jozwiak = "Ayes"
+klunk = "Ayes"
+knowles = "Ayes"
+marsico = "Not voting"
+mcclinton = "Ayes"
+miller_dan = "Ayes"
+mullery = "Ayes"
+nesbit = "Ayes"
+petrarca = "Ayes"
+saccone = "Ayes"
+schemel = "Ayes"
+stephens = "Ayes"
+toohil = "Ayes"
+topper = "Ayes"
+white = "Ayes"
+
 [[sponsors]]
 member_id = "taylor"
 palegis_name = "TAYLOR"

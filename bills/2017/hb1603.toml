@@ -71,6 +71,45 @@ seq = 7
 pn = "2121"
 seq = 1
 
+[[roll_calls]]
+chamber = "house"
+committee_code = 18
+date = "2018-05-01"
+kind = "committee"
+motion = "Report Bill As Committed (passed)"
+rc_number = 1513
+tally = "24-0"
+url = "https://www.palegis.us/house/committees/roll-call-votes/vote-list/vote-summary?committeecode=18&rollcallid=1513&sessYr=2017&sessInd=0"
+
+[roll_calls.votes]
+barbin = "Ayes"
+bernstine_h10 = "Ayes"
+cook_h49 = "Not voting"
+cox = "Ayes"
+davis_h35 = "Ayes"
+emrick = "Ayes"
+english = "Ayes"
+everett = "Ayes"
+fee = "Ayes"
+flynn_h113 = "Ayes"
+gillespie = "Ayes"
+haggerty = "Ayes"
+hanna = "Ayes"
+jozwiak = "Not voting"
+madden = "Not voting"
+maloney = "Ayes"
+mccarter = "Ayes"
+mcneill = "Ayes"
+mehaffie = "Ayes"
+moul = "Ayes"
+mullery = "Ayes"
+neilson = "Ayes"
+peifer = "Ayes"
+sims = "Ayes"
+walsh_h58 = "Ayes"
+warner = "Ayes"
+wentling_h17 = "Ayes"
+
 [[sponsors]]
 member_id = "miller_brett"
 palegis_name = "B. MILLER"

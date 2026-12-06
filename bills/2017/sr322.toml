@@ -55,6 +55,30 @@ seq = 5
 pn = "1671"
 seq = 1
 
+[[roll_calls]]
+chamber = "senate"
+committee_code = 23
+date = "2018-05-22"
+kind = "committee"
+motion = "Reported as Committed"
+rc_number = 854
+tally = "12-0"
+url = "https://www.palegis.us/senate/committees/roll-call-votes/vote-list/vote-summary?committeecode=23&rollcallid=854&sessYr=2017&sessInd=0"
+
+[roll_calls.votes]
+alloway = "Ayes"
+aument = "Ayes"
+brewster = "Ayes"
+browne = "Ayes"
+dinniman = "Ayes"
+disanto = "Ayes"
+eichelberger = "Ayes"
+folmer = "Ayes"
+leach = "Ayes"
+scarnati = "Ayes"
+tomlinson_s6 = "Ayes"
+williams_anthony = "Ayes"
+
 [[sponsors]]
 member_id = "aument"
 palegis_name = "AUMENT"

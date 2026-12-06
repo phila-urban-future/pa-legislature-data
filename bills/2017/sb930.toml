@@ -79,6 +79,33 @@ seq = 8
 pn = "1308"
 seq = 1
 
+[[roll_calls]]
+chamber = "senate"
+committee_code = 7
+date = "2018-04-24"
+kind = "committee"
+motion = "Reported as Committed"
+rc_number = 799
+tally = "12-2"
+url = "https://www.palegis.us/senate/committees/roll-call-votes/vote-list/vote-summary?committeecode=7&rollcallid=799&sessYr=2017&sessInd=0"
+
+[roll_calls.votes]
+baker = "Ayes"
+bartolotta = "Nays"
+boscola = "Ayes"
+farnese = "Ayes"
+fontana = "Ayes"
+gordner = "Ayes"
+greenleaf = "Ayes"
+haywood = "Not voting"
+killion_s9 = "Ayes"
+rafferty = "Ayes"
+regan = "Ayes"
+scarnati = "Nays"
+scavello = "Ayes"
+tomlinson_s6 = "Ayes"
+yudichak = "Ayes"
+
 [[sponsors]]
 member_id = "dinniman"
 palegis_name = "DINNIMAN"

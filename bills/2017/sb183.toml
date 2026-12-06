@@ -60,6 +60,30 @@ seq = 1
 pn = "0173"
 seq = 2
 
+[[roll_calls]]
+chamber = "senate"
+committee_code = 13
+date = "2017-06-06"
+kind = "committee"
+motion = "Reported as Amended"
+rc_number = 225
+tally = "11-0"
+url = "https://www.palegis.us/senate/committees/roll-call-votes/vote-list/vote-summary?committeecode=13&rollcallid=225&sessYr=2017&sessInd=0"
+
+[roll_calls.votes]
+disanto = "Not voting"
+folmer = "Ayes"
+laughlin = "Ayes"
+leach = "Ayes"
+mcilhinney = "Ayes"
+sabatina_s5 = "Ayes"
+scarnati = "Ayes"
+tartaglione = "Ayes"
+vogel = "Ayes"
+wagner = "Ayes"
+ward_kim = "Ayes"
+yudichak = "Ayes"
+
 [[sponsors]]
 member_id = "mcgarrigle"
 palegis_name = "McGARRIGLE"

@@ -63,6 +63,44 @@ seq = 6
 pn = "0971"
 seq = 1
 
+[[roll_calls]]
+chamber = "house"
+committee_code = 54
+date = "2017-04-25"
+kind = "committee"
+motion = "Report Bill As Committed (passed)"
+note = "No vote recorded for: Kristin Hill, Dom Costa."
+rc_number = 300
+tally = "26-0"
+url = "https://www.palegis.us/house/committees/roll-call-votes/vote-list/vote-summary?committeecode=54&rollcallid=300&sessYr=2017&sessInd=0"
+
+[roll_calls.votes]
+cephas = "Ayes"
+cook_h49 = "Ayes"
+davis = "Ayes"
+deasy = "Ayes"
+diamond = "Ayes"
+dowling = "Ayes"
+dunbar = "Ayes"
+harkins = "Ayes"
+helm = "Ayes"
+kaufer = "Ayes"
+kavulich = "Ayes"
+kirkland = "Not voting"
+klunk = "Ayes"
+kortz = "Ayes"
+kulik = "Ayes"
+lewis = "Ayes"
+mehaffie = "Ayes"
+neilson = "Ayes"
+nesbit = "Ayes"
+ortitay = "Ayes"
+petri = "Ayes"
+roae = "Ayes"
+rozzi = "Ayes"
+santora = "Ayes"
+wheeland = "Ayes"
+
 [[sponsors]]
 member_id = "dunbar"
 palegis_name = "DUNBAR"

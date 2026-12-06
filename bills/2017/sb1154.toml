@@ -39,6 +39,33 @@ seq = 3
 pn = "1742"
 seq = 1
 
+[[roll_calls]]
+chamber = "senate"
+committee_code = 39
+date = "2018-10-02"
+kind = "committee"
+motion = "Reported as Committed"
+rc_number = 1153
+tally = "12-2"
+url = "https://www.palegis.us/senate/committees/roll-call-votes/vote-list/vote-summary?committeecode=39&rollcallid=1153&sessYr=2017&sessInd=0"
+
+[roll_calls.votes]
+alloway = "Not voting"
+boscola = "Ayes"
+eichelberger = "Nays"
+farnese = "Ayes"
+gordner = "Nays"
+greenleaf = "Ayes"
+haywood = "Ayes"
+langerholc = "Ayes"
+leach = "Ayes"
+rafferty = "Ayes"
+reschenthaler = "Ayes"
+sabatina_s5 = "Ayes"
+scarnati = "Ayes"
+vulakovich = "Ayes"
+yaw = "Ayes"
+
 [[sponsors]]
 member_id = "reschenthaler"
 palegis_name = "RESCHENTHALER"

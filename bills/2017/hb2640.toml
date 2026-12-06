@@ -47,6 +47,45 @@ seq = 4
 pn = "3988"
 seq = 1
 
+[[roll_calls]]
+chamber = "house"
+committee_code = 8
+date = "2018-09-25"
+kind = "committee"
+motion = "Report Bill As Committed (passed)"
+rc_number = 1924
+tally = "26-0"
+url = "https://www.palegis.us/house/committees/roll-call-votes/vote-list/vote-summary?committeecode=8&rollcallid=1924&sessYr=2017&sessInd=0"
+
+[roll_calls.votes]
+bloom = "Ayes"
+bullock = "Ayes"
+carroll_h118 = "Ayes"
+causer = "Ayes"
+comitta_h156 = "Ayes"
+corbin = "Ayes"
+davis_h35 = "Ayes"
+everett = "Ayes"
+harris_jordan = "Ayes"
+james = "Ayes"
+krueger_braneky = "Ayes"
+mackenzie_h134 = "Ayes"
+maher = "Ayes"
+mccarter = "Ayes"
+mcneill = "Ayes"
+metzgar = "Ayes"
+o_neal = "Ayes"
+ortitay = "Ayes"
+pyle = "Ayes"
+rapp = "Ayes"
+sankey = "Not voting"
+snyder = "Ayes"
+tai = "Ayes"
+tallman = "Ayes"
+warner = "Ayes"
+warren = "Ayes"
+zimmerman = "Ayes"
+
 [[sponsors]]
 member_id = "mako"
 palegis_name = "MAKO"

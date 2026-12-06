@@ -55,6 +55,45 @@ seq = 5
 pn = "3883"
 seq = 1
 
+[[roll_calls]]
+chamber = "house"
+committee_code = 26
+date = "2018-09-24"
+kind = "committee"
+motion = "Report Bill As Committed (passed)"
+rc_number = 1883
+tally = "16-11"
+url = "https://www.palegis.us/house/committees/roll-call-votes/vote-list/vote-summary?committeecode=26&rollcallid=1883&sessYr=2017&sessInd=0"
+
+[roll_calls.votes]
+cephas = "Nays"
+cox = "Ayes"
+deasy = "Nays"
+delozier = "Ayes"
+donatucci = "Nays"
+dush_h66 = "Ayes"
+galloway = "Nays"
+gillen = "Ayes"
+grove = "Ayes"
+kauffman = "Ayes"
+keefer_h92 = "Ayes"
+keller_h85 = "Ayes"
+klunk = "Ayes"
+krueger_braneky = "Nays"
+mackenzie_h134 = "Ayes"
+maloney = "Ayes"
+mcginnis = "Ayes"
+mcneill = "Nays"
+mentzer = "Ayes"
+miller_dan = "Nays"
+mullery = "Nays"
+neilson = "Nays"
+nelson_eric = "Ayes"
+rader = "Ayes"
+ravenstahl = "Nays"
+snyder = "Nays"
+topper = "Ayes"
+
 [[sponsors]]
 member_id = "klunk"
 palegis_name = "KLUNK"

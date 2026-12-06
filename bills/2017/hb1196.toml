@@ -40,6 +40,45 @@ seq = 3
 pn = "2373"
 seq = 1
 
+[[roll_calls]]
+chamber = "house"
+committee_code = 24
+date = "2017-09-26"
+kind = "committee"
+motion = "Re-refer Bill To Another Committee (passed)"
+note = "No vote recorded for: Dom Costa."
+rc_number = 912
+tally = "27-0"
+url = "https://www.palegis.us/house/committees/roll-call-votes/vote-list/vote-summary?committeecode=24&rollcallid=912&sessYr=2017&sessInd=0"
+
+[roll_calls.votes]
+bizzarro = "Ayes"
+briggs = "Ayes"
+corbin = "Ayes"
+davis = "Ayes"
+dawkins = "Ayes"
+dean = "Ayes"
+delozier = "Ayes"
+english = "Ayes"
+everett = "Ayes"
+jozwiak = "Ayes"
+klunk = "Ayes"
+knowles = "Ayes"
+marsico = "Ayes"
+mcclinton = "Ayes"
+miller_dan = "Ayes"
+mullery = "Ayes"
+nesbit = "Ayes"
+neuman = "Ayes"
+petrarca = "Ayes"
+pyle = "Ayes"
+saccone = "Ayes"
+schemel = "Ayes"
+stephens = "Ayes"
+toohil = "Ayes"
+topper = "Ayes"
+white = "Ayes"
+
 [[sponsors]]
 member_id = "cutler"
 palegis_name = "CUTLER"

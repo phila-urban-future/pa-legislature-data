@@ -63,6 +63,82 @@ seq = 6
 pn = "0468"
 seq = 1
 
+[[roll_calls]]
+chamber = "house"
+committee_code = 26
+date = "2017-05-23"
+kind = "committee"
+motion = "To Table (failed)"
+note = "No vote recorded for: Marc Gergely, Daniel McNeill."
+rc_number = 447
+tally = "11-16"
+url = "https://www.palegis.us/house/committees/roll-call-votes/vote-list/vote-summary?committeecode=26&rollcallid=447&sessYr=2017&sessInd=0"
+
+[roll_calls.votes]
+bloom = "Nays"
+cephas = "Ayes"
+cox = "Nays"
+deasy = "Ayes"
+delozier = "Nays"
+donatucci = "Ayes"
+dush_h66 = "Nays"
+galloway = "Ayes"
+gillen = "Nays"
+grove = "Nays"
+kauffman = "Nays"
+keller_h85 = "Nays"
+klunk = "Nays"
+krueger_braneky = "Ayes"
+mackenzie_h134 = "Nays"
+maloney = "Nays"
+mcginnis = "Nays"
+mentzer = "Nays"
+miller_dan = "Ayes"
+murt = "Nays"
+neuman = "Ayes"
+rader = "Nays"
+ravenstahl = "Ayes"
+snyder = "Ayes"
+topper = "Nays"
+
+[[roll_calls]]
+chamber = "house"
+committee_code = 26
+date = "2017-05-23"
+kind = "committee"
+motion = "Report Bill As Committed (passed)"
+note = "No vote recorded for: Marc Gergely, Daniel McNeill."
+rc_number = 448
+tally = "16-11"
+url = "https://www.palegis.us/house/committees/roll-call-votes/vote-list/vote-summary?committeecode=26&rollcallid=448&sessYr=2017&sessInd=0"
+
+[roll_calls.votes]
+bloom = "Ayes"
+cephas = "Nays"
+cox = "Ayes"
+deasy = "Nays"
+delozier = "Ayes"
+donatucci = "Nays"
+dush_h66 = "Ayes"
+galloway = "Nays"
+gillen = "Ayes"
+grove = "Ayes"
+kauffman = "Ayes"
+keller_h85 = "Ayes"
+klunk = "Ayes"
+krueger_braneky = "Nays"
+mackenzie_h134 = "Ayes"
+maloney = "Ayes"
+mcginnis = "Ayes"
+mentzer = "Ayes"
+miller_dan = "Nays"
+murt = "Ayes"
+neuman = "Nays"
+rader = "Ayes"
+ravenstahl = "Nays"
+snyder = "Nays"
+topper = "Ayes"
+
 [[sponsors]]
 member_id = "lawrence"
 palegis_name = "LAWRENCE"

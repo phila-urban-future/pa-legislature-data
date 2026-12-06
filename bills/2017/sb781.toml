@@ -93,6 +93,71 @@ seq = 1
 pn = "0977"
 seq = 2
 
+[[roll_calls]]
+chamber = "senate"
+committee_code = 19
+date = "2017-06-30"
+kind = "committee"
+motion = "Reported as Amended"
+rc_number = 375
+tally = "13-2"
+url = "https://www.palegis.us/senate/committees/roll-call-votes/vote-list/vote-summary?committeecode=19&rollcallid=375&sessYr=2017&sessInd=0"
+
+[roll_calls.votes]
+bartolotta = "Nays"
+brewster = "Ayes"
+dinniman = "Ayes"
+farnese = "Ayes"
+gordner = "Ayes"
+langerholc = "Ayes"
+rafferty = "Ayes"
+sabatina_s5 = "Ayes"
+scarnati = "Ayes"
+scavello = "Ayes"
+stefano = "Ayes"
+tomlinson_s6 = "Ayes"
+vulakovich = "Ayes"
+wagner = "Nays"
+yudichak = "Ayes"
+
+[[roll_calls]]
+chamber = "senate"
+committee_code = 3
+date = "2017-07-08"
+kind = "committee"
+motion = "Re-Reported as Committed"
+rc_number = 402
+tally = "26-0"
+url = "https://www.palegis.us/senate/committees/roll-call-votes/vote-list/vote-summary?committeecode=3&rollcallid=402&sessYr=2017&sessInd=0"
+
+[roll_calls.votes]
+argall = "Ayes"
+baker = "Ayes"
+blake = "Ayes"
+brewster = "Ayes"
+browne = "Ayes"
+corman = "Ayes"
+costa = "Ayes"
+eichelberger = "Ayes"
+greenleaf = "Ayes"
+haywood = "Ayes"
+hughes = "Ayes"
+killion_s9 = "Ayes"
+langerholc = "Ayes"
+leach = "Ayes"
+martin = "Ayes"
+mensch = "Ayes"
+scarnati = "Ayes"
+scavello = "Ayes"
+schwank = "Ayes"
+street = "Ayes"
+tartaglione = "Ayes"
+vogel = "Ayes"
+vulakovich = "Ayes"
+wagner = "Ayes"
+ward_kim = "Ayes"
+yaw = "Ayes"
+
 [[sponsors]]
 member_id = "brooks"
 palegis_name = "BROOKS"

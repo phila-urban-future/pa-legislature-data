@@ -60,6 +60,33 @@ seq = 1
 pn = "1071"
 seq = 2
 
+[[roll_calls]]
+chamber = "senate"
+committee_code = 39
+date = "2017-09-19"
+kind = "committee"
+motion = "Reported as Amended"
+rc_number = 441
+tally = "14-1"
+url = "https://www.palegis.us/senate/committees/roll-call-votes/vote-list/vote-summary?committeecode=39&rollcallid=441&sessYr=2017&sessInd=0"
+
+[roll_calls.votes]
+alloway = "Ayes"
+boscola = "Ayes"
+eichelberger = "Nays"
+farnese = "Ayes"
+gordner = "Ayes"
+greenleaf = "Ayes"
+haywood = "Ayes"
+langerholc = "Ayes"
+leach = "Ayes"
+rafferty = "Ayes"
+reschenthaler = "Ayes"
+sabatina_s5 = "Ayes"
+scarnati = "Ayes"
+vulakovich = "Ayes"
+yaw = "Ayes"
+
 [[sponsors]]
 member_id = "hughes"
 palegis_name = "HUGHES"

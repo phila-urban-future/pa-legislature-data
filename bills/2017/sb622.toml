@@ -56,6 +56,30 @@ seq = 5
 pn = "0696"
 seq = 1
 
+[[roll_calls]]
+chamber = "senate"
+committee_code = 41
+date = "2017-06-19"
+kind = "committee"
+motion = "Reported as Committed"
+rc_number = 290
+tally = "11-1"
+url = "https://www.palegis.us/senate/committees/roll-call-votes/vote-list/vote-summary?committeecode=41&rollcallid=290&sessYr=2017&sessInd=0"
+
+[roll_calls.votes]
+alloway = "Ayes"
+dinniman = "Ayes"
+folmer = "Ayes"
+killion_s9 = "Ayes"
+leach = "Ayes"
+mcilhinney = "Ayes"
+regan = "Ayes"
+scarnati = "Ayes"
+schwank = "Ayes"
+stefano = "Ayes"
+white_s41 = "Ayes"
+williams_anthony = "Nays"
+
 [[sponsors]]
 member_id = "rafferty"
 palegis_name = "RAFFERTY"

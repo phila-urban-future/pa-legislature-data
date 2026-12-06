@@ -40,6 +40,45 @@ seq = 3
 pn = "3296"
 seq = 1
 
+[[roll_calls]]
+chamber = "house"
+committee_code = 24
+date = "2018-05-01"
+kind = "committee"
+motion = "Re-refer Bill To Another Committee (passed)"
+note = "No vote recorded for: Dom Costa."
+rc_number = 1494
+tally = "25-0"
+url = "https://www.palegis.us/house/committees/roll-call-votes/vote-list/vote-summary?committeecode=24&rollcallid=1494&sessYr=2017&sessInd=0"
+
+[roll_calls.votes]
+barbin = "Ayes"
+bizzarro = "Ayes"
+bloom = "Ayes"
+briggs = "Ayes"
+corbin = "Ayes"
+davis = "Ayes"
+dawkins = "Ayes"
+dean = "Not voting"
+delozier = "Ayes"
+english = "Not voting"
+everett = "Ayes"
+jozwiak = "Ayes"
+klunk = "Ayes"
+knowles = "Ayes"
+marsico = "Ayes"
+mcclinton = "Ayes"
+miller_dan = "Ayes"
+mullery = "Ayes"
+nesbit = "Ayes"
+petrarca = "Ayes"
+saccone = "Ayes"
+schemel = "Ayes"
+stephens = "Ayes"
+toohil = "Ayes"
+topper = "Ayes"
+white = "Ayes"
+
 [[sponsors]]
 member_id = "gillen"
 palegis_name = "GILLEN"

@@ -56,6 +56,30 @@ seq = 5
 pn = "1835"
 seq = 1
 
+[[roll_calls]]
+chamber = "senate"
+committee_code = 23
+date = "2018-06-12"
+kind = "committee"
+motion = "Reported as Committed"
+rc_number = 922
+tally = "9-3"
+url = "https://www.palegis.us/senate/committees/roll-call-votes/vote-list/vote-summary?committeecode=23&rollcallid=922&sessYr=2017&sessInd=0"
+
+[roll_calls.votes]
+alloway = "Ayes"
+aument = "Ayes"
+brewster = "Nays"
+browne = "Ayes"
+dinniman = "Ayes"
+disanto = "Ayes"
+eichelberger = "Ayes"
+folmer = "Ayes"
+leach = "Ayes"
+scarnati = "Ayes"
+tomlinson_s6 = "Nays"
+williams_anthony = "Nays"
+
 [[sponsors]]
 member_id = "eichelberger"
 palegis_name = "EICHELBERGER"

@@ -55,6 +55,30 @@ seq = 5
 pn = "2019"
 seq = 1
 
+[[roll_calls]]
+chamber = "senate"
+committee_code = 27
+date = "2018-10-02"
+kind = "committee"
+motion = "Reported as Committed"
+rc_number = 1162
+tally = "11-0"
+url = "https://www.palegis.us/senate/committees/roll-call-votes/vote-list/vote-summary?committeecode=27&rollcallid=1162&sessYr=2017&sessInd=0"
+
+[roll_calls.votes]
+argall = "Ayes"
+aument = "Ayes"
+blake = "Ayes"
+brooks = "Not voting"
+dinniman = "Ayes"
+disanto = "Ayes"
+regan = "Ayes"
+scarnati = "Ayes"
+schwank = "Ayes"
+street = "Ayes"
+vogel = "Ayes"
+yaw = "Ayes"
+
 [[sponsors]]
 member_id = "street"
 palegis_name = "STREET"

@@ -99,6 +99,30 @@ seq = 1
 pn = "0090"
 seq = 2
 
+[[roll_calls]]
+chamber = "senate"
+committee_code = 15
+date = "2017-01-25"
+kind = "committee"
+motion = "Reported as Amended"
+rc_number = 17
+tally = "8-4"
+url = "https://www.palegis.us/senate/committees/roll-call-votes/vote-list/vote-summary?committeecode=15&rollcallid=17&sessYr=2017&sessInd=0"
+
+[roll_calls.votes]
+blake = "Nays"
+brewster = "Nays"
+brooks = "Ayes"
+eichelberger = "Ayes"
+hughes = "Nays"
+hutchinson = "Ayes"
+langerholc = "Ayes"
+martin = "Ayes"
+mcgarrigle = "Ayes"
+scarnati = "Ayes"
+schwank = "Nays"
+wagner = "Ayes"
+
 [[sponsors]]
 member_id = "eichelberger"
 palegis_name = "EICHELBERGER"

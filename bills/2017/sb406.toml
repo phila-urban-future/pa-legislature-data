@@ -79,6 +79,30 @@ seq = 8
 pn = "0403"
 seq = 1
 
+[[roll_calls]]
+chamber = "senate"
+committee_code = 23
+date = "2017-03-29"
+kind = "committee"
+motion = "Reported as Committed"
+rc_number = 90
+tally = "9-0"
+url = "https://www.palegis.us/senate/committees/roll-call-votes/vote-list/vote-summary?committeecode=23&rollcallid=90&sessYr=2017&sessInd=0"
+
+[roll_calls.votes]
+aument = "Not voting"
+brewster = "Ayes"
+browne = "Ayes"
+dinniman = "Ayes"
+disanto = "Ayes"
+eichelberger = "Ayes"
+folmer = "Ayes"
+laughlin = "Ayes"
+leach = "Not voting"
+scarnati = "Ayes"
+tomlinson_s6 = "Not voting"
+williams_anthony = "Ayes"
+
 [[sponsors]]
 member_id = "rafferty"
 palegis_name = "RAFFERTY"

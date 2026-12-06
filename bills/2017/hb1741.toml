@@ -103,6 +103,45 @@ seq = 11
 pn = "2338"
 seq = 1
 
+[[roll_calls]]
+chamber = "house"
+committee_code = 28
+date = "2017-11-14"
+kind = "committee"
+motion = "Report Bill As Committed (passed)"
+note = "No vote recorded for: Paul Costa."
+rc_number = 1052
+tally = "16-7"
+url = "https://www.palegis.us/house/committees/roll-call-votes/vote-list/vote-summary?committeecode=28&rollcallid=1052&sessYr=2017&sessInd=0"
+
+[roll_calls.votes]
+boyle = "Ayes"
+burns = "Nays"
+cephas = "Nays"
+donatucci = "Nays"
+evankovich = "Ayes"
+flynn_h113 = "Not voting"
+harris_h82 = "Ayes"
+kampf = "Ayes"
+kortz = "Nays"
+kulik = "Nays"
+marshall = "Ayes"
+mcclinton = "Not voting"
+miccarelli = "Ayes"
+mustio = "Not voting"
+petri = "Nays"
+ravenstahl = "Not voting"
+reese = "Ayes"
+rothman_h87 = "Ayes"
+schweyer_h22 = "Nays"
+simmons = "Ayes"
+sonney = "Ayes"
+staats = "Ayes"
+taylor = "Ayes"
+tobash = "Ayes"
+topper = "Ayes"
+wheeland = "Ayes"
+
 [[sponsors]]
 member_id = "marshall"
 palegis_name = "MARSHALL"

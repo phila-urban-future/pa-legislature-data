@@ -65,6 +65,45 @@ seq = 6
 pn = "2618"
 seq = 1
 
+[[roll_calls]]
+chamber = "house"
+committee_code = 24
+date = "2018-06-20"
+kind = "committee"
+motion = "Report Bill As Committed (passed)"
+note = "No vote recorded for: Dom Costa."
+rc_number = 1765
+tally = "14-13"
+url = "https://www.palegis.us/house/committees/roll-call-votes/vote-list/vote-summary?committeecode=24&rollcallid=1765&sessYr=2017&sessInd=0"
+
+[roll_calls.votes]
+barbin = "Nays"
+bizzarro = "Nays"
+bloom = "Nays"
+briggs = "Ayes"
+corbin = "Ayes"
+davis = "Ayes"
+dawkins = "Ayes"
+dean = "Ayes"
+delozier = "Nays"
+english = "Ayes"
+everett = "Nays"
+jozwiak = "Nays"
+klunk = "Nays"
+knowles = "Nays"
+marsico = "Ayes"
+mcclinton = "Ayes"
+miller_dan = "Ayes"
+mullery = "Ayes"
+nesbit = "Nays"
+petrarca = "Nays"
+saccone = "Nays"
+schemel = "Nays"
+stephens = "Ayes"
+toohil = "Ayes"
+topper = "Nays"
+white = "Ayes"
+
 [[sponsors]]
 member_id = "dean"
 palegis_name = "DEAN"

@@ -167,6 +167,45 @@ seq = 19
 pn = "0142"
 seq = 1
 
+[[roll_calls]]
+chamber = "house"
+committee_code = 10
+date = "2017-02-08"
+kind = "committee"
+motion = "Report Bill As Committed (passed)"
+rc_number = 59
+tally = "26-0"
+url = "https://www.palegis.us/house/committees/roll-call-votes/vote-list/vote-summary?committeecode=10&rollcallid=59&sessYr=2017&sessInd=0"
+
+[roll_calls.votes]
+bizzarro = "Ayes"
+burns = "Ayes"
+caltagirone = "Ayes"
+davidson_h164 = "Ayes"
+davis = "Ayes"
+digirolamo = "Ayes"
+ellis = "Ayes"
+emrick = "Ayes"
+farry_h142 = "Ayes"
+flynn_h113 = "Ayes"
+godshall = "Ayes"
+heffley = "Ayes"
+kampf = "Ayes"
+kauffman = "Ayes"
+matzie = "Ayes"
+metzgar = "Ayes"
+miccarelli = "Ayes"
+neilson = "Ayes"
+nelson_eric = "Not voting"
+neuman = "Ayes"
+pickett = "Ayes"
+quigley = "Ayes"
+reese = "Ayes"
+schweyer_h22 = "Ayes"
+snyder = "Ayes"
+stephens = "Ayes"
+white = "Ayes"
+
 [[sponsors]]
 member_id = "day"
 palegis_name = "DAY"

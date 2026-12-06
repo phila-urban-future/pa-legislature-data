@@ -151,6 +151,45 @@ seq = 17
 pn = "1789"
 seq = 1
 
+[[roll_calls]]
+chamber = "house"
+committee_code = 22
+date = "2017-05-23"
+kind = "committee"
+motion = "Report Bill As Committed (passed)"
+note = "No vote recorded for: Dom Costa."
+rc_number = 443
+tally = "25-0"
+url = "https://www.palegis.us/house/committees/roll-call-votes/vote-list/vote-summary?committeecode=22&rollcallid=443&sessYr=2017&sessInd=0"
+
+[roll_calls.votes]
+bizzarro = "Ayes"
+culver_schlegel = "Ayes"
+davidson_h164 = "Ayes"
+davis = "Ayes"
+dawkins = "Not voting"
+day = "Ayes"
+deluca = "Ayes"
+driscoll = "Ayes"
+english = "Ayes"
+evankovich = "Not voting"
+flynn_h113 = "Ayes"
+gainey = "Ayes"
+godshall = "Ayes"
+irvin = "Ayes"
+kampf = "Ayes"
+mackenzie_h134 = "Ayes"
+matzie = "Ayes"
+mentzer = "Ayes"
+nesbit = "Ayes"
+pickett = "Ayes"
+quinn = "Ayes"
+roae = "Ayes"
+simmons = "Ayes"
+sonney = "Ayes"
+tobash = "Ayes"
+warren = "Ayes"
+
 [[sponsors]]
 member_id = "mentzer"
 palegis_name = "MENTZER"

@@ -59,6 +59,30 @@ seq = 1
 pn = "1091"
 seq = 2
 
+[[roll_calls]]
+chamber = "senate"
+committee_code = 9
+date = "2017-10-17"
+kind = "committee"
+motion = "Reported as Amended"
+rc_number = 480
+tally = "12-0"
+url = "https://www.palegis.us/senate/committees/roll-call-votes/vote-list/vote-summary?committeecode=9&rollcallid=480&sessYr=2017&sessInd=0"
+
+[roll_calls.votes]
+bartolotta = "Ayes"
+dinniman = "Ayes"
+hutchinson = "Ayes"
+leach = "Ayes"
+martin = "Ayes"
+scarnati = "Ayes"
+vogel = "Ayes"
+ward_kim = "Ayes"
+white_s41 = "Ayes"
+williams_anthony = "Ayes"
+yaw = "Ayes"
+yudichak = "Ayes"
+
 [[sponsors]]
 member_id = "langerholc"
 palegis_name = "LANGERHOLC"

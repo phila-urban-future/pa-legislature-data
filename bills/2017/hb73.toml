@@ -40,6 +40,45 @@ seq = 3
 pn = "0068"
 seq = 1
 
+[[roll_calls]]
+chamber = "house"
+committee_code = 12
+date = "2017-02-06"
+kind = "committee"
+motion = "Re-refer Bill To Another Committee (passed)"
+note = "No vote recorded for: Kristin Hill."
+rc_number = 14
+tally = "27-0"
+url = "https://www.palegis.us/house/committees/roll-call-votes/vote-list/vote-summary?committeecode=12&rollcallid=14&sessYr=2017&sessInd=0"
+
+[roll_calls.votes]
+brown_h189 = "Ayes"
+english = "Ayes"
+fee = "Ayes"
+gainey = "Ayes"
+gillen = "Ayes"
+grove = "Ayes"
+hickernell = "Ayes"
+hill_evans = "Ayes"
+kim_h103 = "Ayes"
+lewis = "Ayes"
+longietti = "Ayes"
+madden = "Ayes"
+mccarter = "Ayes"
+mcginnis = "Ayes"
+miller_dan = "Ayes"
+mullery = "Ayes"
+o_neill = "Ayes"
+quigley = "Ayes"
+rapp = "Ayes"
+reese = "Ayes"
+roebuck = "Ayes"
+schlossberg = "Ayes"
+solomon = "Ayes"
+staats = "Ayes"
+tallman = "Ayes"
+tobash = "Ayes"
+
 [[sponsors]]
 member_id = "godshall"
 palegis_name = "GODSHALL"

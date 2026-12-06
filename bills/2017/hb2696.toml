@@ -47,6 +47,45 @@ seq = 4
 pn = "4195"
 seq = 1
 
+[[roll_calls]]
+chamber = "house"
+committee_code = 42
+date = "2018-10-10"
+kind = "committee"
+motion = "Report Bill As Committed (passed)"
+note = "No vote recorded for: Dom Costa."
+rc_number = 2038
+tally = "27-0"
+url = "https://www.palegis.us/house/committees/roll-call-votes/vote-list/vote-summary?committeecode=42&rollcallid=2038&sessYr=2017&sessInd=0"
+
+[roll_calls.votes]
+barbin = "Ayes"
+barrar = "Ayes"
+bizzarro = "Ayes"
+boback = "Ayes"
+brown_h189 = "Ayes"
+burns = "Ayes"
+culver_schlegel = "Ayes"
+day = "Ayes"
+donatucci = "Ayes"
+farry_h142 = "Ayes"
+gillen = "Ayes"
+greiner = "Ayes"
+haggerty = "Ayes"
+hill_evans = "Ayes"
+james = "Ayes"
+jozwiak = "Ayes"
+kulik = "Ayes"
+mako = "Ayes"
+o_neal = "Ayes"
+ravenstahl = "Ayes"
+ryan = "Ayes"
+saccone = "Ayes"
+sainato = "Ayes"
+schweyer_h22 = "Ayes"
+tallman = "Ayes"
+white = "Ayes"
+
 [[sponsors]]
 member_id = "o_neal"
 palegis_name = "T. O'NEAL"

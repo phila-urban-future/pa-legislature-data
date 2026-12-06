@@ -51,6 +51,33 @@ seq = 1
 pn = "1472"
 seq = 2
 
+[[roll_calls]]
+chamber = "senate"
+committee_code = 39
+date = "2018-04-24"
+kind = "committee"
+motion = "Reported as Amended"
+rc_number = 812
+tally = "8-6"
+url = "https://www.palegis.us/senate/committees/roll-call-votes/vote-list/vote-summary?committeecode=39&rollcallid=812&sessYr=2017&sessInd=0"
+
+[roll_calls.votes]
+alloway = "Nays"
+boscola = "Ayes"
+eichelberger = "Nays"
+farnese = "Ayes"
+gordner = "Nays"
+greenleaf = "Ayes"
+haywood = "Not voting"
+langerholc = "Nays"
+leach = "Ayes"
+rafferty = "Ayes"
+reschenthaler = "Ayes"
+sabatina_s5 = "Nays"
+scarnati = "Ayes"
+vulakovich = "Nays"
+yaw = "Ayes"
+
 [[sponsors]]
 member_id = "greenleaf"
 palegis_name = "GREENLEAF"

@@ -63,6 +63,45 @@ seq = 6
 pn = "1354"
 seq = 1
 
+[[roll_calls]]
+chamber = "house"
+committee_code = 40
+date = "2017-12-12"
+kind = "committee"
+motion = "Report Bill As Committed (passed)"
+rc_number = 1146
+tally = "24-0"
+url = "https://www.palegis.us/house/committees/roll-call-votes/vote-list/vote-summary?committeecode=40&rollcallid=1146&sessYr=2017&sessInd=0"
+
+[roll_calls.votes]
+boyle = "Ayes"
+brown_h190 = "Ayes"
+charlton = "Ayes"
+comitta_h156 = "Ayes"
+corbin = "Ayes"
+corr = "Ayes"
+dean = "Ayes"
+dowling = "Ayes"
+fitzgerald = "Ayes"
+grove = "Ayes"
+haggerty = "Not voting"
+hill_evans = "Ayes"
+jozwiak = "Ayes"
+keller_h86 = "Ayes"
+kirkland = "Not voting"
+lewis = "Ayes"
+mcginnis = "Not voting"
+murt = "Ayes"
+o_brien = "Ayes"
+ortitay = "Ayes"
+quinn_h168 = "Ayes"
+rabb = "Ayes"
+roe = "Ayes"
+rothman_h87 = "Ayes"
+santora = "Ayes"
+vazquez = "Ayes"
+white = "Ayes"
+
 [[sponsors]]
 member_id = "caltagirone"
 palegis_name = "CALTAGIRONE"

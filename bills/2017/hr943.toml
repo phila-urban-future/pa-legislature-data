@@ -31,6 +31,45 @@ seq = 2
 pn = "3570"
 seq = 1
 
+[[roll_calls]]
+chamber = "house"
+committee_code = 55
+date = "2018-09-25"
+kind = "committee"
+motion = "Report Bill As Committed (passed)"
+note = "No vote recorded for: Kristin Hill."
+rc_number = 1960
+tally = "24-0"
+url = "https://www.palegis.us/house/committees/roll-call-votes/vote-list/vote-summary?committeecode=55&rollcallid=1960&sessYr=2017&sessInd=0"
+
+[roll_calls.votes]
+bernstine_h10 = "Ayes"
+boyle = "Not voting"
+briggs = "Ayes"
+brown_h190 = "Ayes"
+corbin = "Ayes"
+cox = "Ayes"
+daley = "Ayes"
+dawkins = "Ayes"
+delissio = "Ayes"
+gainey = "Ayes"
+kaufer = "Ayes"
+keefer_h92 = "Not voting"
+kinsey = "Ayes"
+kirkland = "Ayes"
+knowles = "Ayes"
+lawrence = "Ayes"
+lewis = "Ayes"
+mullery = "Ayes"
+rapp = "Ayes"
+roae = "Ayes"
+schemel = "Ayes"
+schlossberg = "Ayes"
+topper = "Ayes"
+walsh_h58 = "Ayes"
+ward_h80 = "Not voting"
+zimmerman = "Ayes"
+
 [[sponsors]]
 member_id = "tallman"
 palegis_name = "TALLMAN"

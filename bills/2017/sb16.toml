@@ -43,6 +43,32 @@ seq = 1
 pn = "0592"
 seq = 2
 
+[[roll_calls]]
+chamber = "senate"
+committee_code = 19
+date = "2018-09-26"
+kind = "committee"
+motion = "Reported as Amended"
+rc_number = 1129
+tally = "13-0"
+url = "https://www.palegis.us/senate/committees/roll-call-votes/vote-list/vote-summary?committeecode=19&rollcallid=1129&sessYr=2017&sessInd=0"
+
+[roll_calls.votes]
+bartolotta = "Ayes"
+brewster = "Ayes"
+dinniman = "Ayes"
+farnese = "Ayes"
+gordner = "Ayes"
+langerholc = "Ayes"
+rafferty = "Ayes"
+sabatina_s5 = "Ayes"
+scarnati = "Ayes"
+scavello = "Ayes"
+stefano = "Ayes"
+tomlinson_s6 = "Not voting"
+vulakovich = "Ayes"
+yudichak = "Ayes"
+
 [[sponsors]]
 member_id = "blake"
 palegis_name = "BLAKE"

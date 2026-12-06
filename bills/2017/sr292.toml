@@ -43,6 +43,30 @@ seq = 1
 pn = "1615"
 seq = 2
 
+[[roll_calls]]
+chamber = "senate"
+committee_code = 23
+date = "2018-09-25"
+kind = "committee"
+motion = "Reported as Amended"
+rc_number = 1118
+tally = "12-0"
+url = "https://www.palegis.us/senate/committees/roll-call-votes/vote-list/vote-summary?committeecode=23&rollcallid=1118&sessYr=2017&sessInd=0"
+
+[roll_calls.votes]
+alloway = "Ayes"
+aument = "Ayes"
+brewster = "Ayes"
+browne = "Ayes"
+dinniman = "Ayes"
+disanto = "Ayes"
+eichelberger = "Ayes"
+folmer = "Ayes"
+leach = "Ayes"
+scarnati = "Ayes"
+tomlinson_s6 = "Ayes"
+williams_anthony = "Ayes"
+
 [[sponsors]]
 member_id = "white_s41"
 palegis_name = "WHITE"
