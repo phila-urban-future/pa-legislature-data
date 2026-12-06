@@ -52,6 +52,31 @@ seq = 1
 pn = "0008"
 seq = 2
 
+[[roll_calls]]
+chamber = "senate"
+committee_code = 19
+date = "2015-06-24"
+kind = "committee"
+motion = "Reported as Amended"
+rc_number = 314
+tally = "13-0"
+url = "https://www.palegis.us/senate/committees/roll-call-votes/vote-list/vote-summary?committeecode=19&rollcallid=314&sessYr=2015&sessInd=0"
+
+[roll_calls.votes]
+bartolotta = "Ayes"
+boscola = "Ayes"
+brewster = "Ayes"
+browne = "Ayes"
+gordner = "Ayes"
+kitchen = "Ayes"
+rafferty = "Ayes"
+scarnati = "Ayes"
+stefano = "Ayes"
+tomlinson_s6 = "Ayes"
+vulakovich = "Ayes"
+wagner = "Ayes"
+wozniak = "Ayes"
+
 [[sponsors]]
 member_id = "greenleaf"
 palegis_name = "GREENLEAF"

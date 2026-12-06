@@ -52,6 +52,29 @@ seq = 1
 pn = "1230"
 seq = 2
 
+[[roll_calls]]
+chamber = "senate"
+committee_code = 15
+date = "2015-10-28"
+kind = "committee"
+motion = "Reported as Amended"
+rc_number = 484
+tally = "7-4"
+url = "https://www.palegis.us/senate/committees/roll-call-votes/vote-list/vote-summary?committeecode=15&rollcallid=484&sessYr=2015&sessInd=0"
+
+[roll_calls.votes]
+blake = "Nays"
+brooks = "Ayes"
+costa = "Nays"
+eichelberger = "Ayes"
+hutchinson = "Ayes"
+mcgarrigle = "Ayes"
+scarnati = "Ayes"
+smucker = "Nays"
+teplitz = "Nays"
+vogel = "Ayes"
+yudichak = "Ayes"
+
 [[sponsors]]
 member_id = "alloway"
 palegis_name = "ALLOWAY"

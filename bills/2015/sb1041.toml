@@ -87,6 +87,29 @@ seq = 9
 pn = "1344"
 seq = 1
 
+[[roll_calls]]
+chamber = "senate"
+committee_code = 9
+date = "2016-03-22"
+kind = "committee"
+motion = "Reported as Committed"
+rc_number = 663
+tally = "10-0"
+url = "https://www.palegis.us/senate/committees/roll-call-votes/vote-list/vote-summary?committeecode=9&rollcallid=663&sessYr=2015&sessInd=0"
+
+[roll_calls.votes]
+bartolotta = "Ayes"
+blake = "Ayes"
+dinniman = "Ayes"
+hutchinson = "Ayes"
+leach = "Ayes"
+scarnati = "Ayes"
+vogel = "Ayes"
+ward_kim = "Not voting"
+white_s41 = "Ayes"
+yaw = "Ayes"
+yudichak = "Ayes"
+
 [[sponsors]]
 member_id = "schwank"
 palegis_name = "SCHWANK"

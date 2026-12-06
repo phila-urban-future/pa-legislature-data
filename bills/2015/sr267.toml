@@ -59,6 +59,29 @@ seq = 1
 pn = "1530"
 seq = 2
 
+[[roll_calls]]
+chamber = "senate"
+committee_code = 33
+date = "2016-03-16"
+kind = "committee"
+motion = "Reported as Amended"
+rc_number = 651
+tally = "11-0"
+url = "https://www.palegis.us/senate/committees/roll-call-votes/vote-list/vote-summary?committeecode=33&rollcallid=651&sessYr=2015&sessInd=0"
+
+[roll_calls.votes]
+aument = "Ayes"
+baker = "Ayes"
+dinniman = "Ayes"
+haywood = "Ayes"
+hutchinson = "Ayes"
+kitchen = "Ayes"
+mensch = "Ayes"
+scarnati = "Ayes"
+schwank = "Ayes"
+smucker = "Ayes"
+vance = "Ayes"
+
 [[sponsors]]
 member_id = "schwank"
 palegis_name = "SCHWANK"

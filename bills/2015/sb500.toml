@@ -56,6 +56,29 @@ seq = 5
 pn = "0496"
 seq = 1
 
+[[roll_calls]]
+chamber = "senate"
+committee_code = 41
+date = "2015-02-23"
+kind = "committee"
+motion = "Reported as Committed"
+rc_number = 57
+tally = "6-5"
+url = "https://www.palegis.us/senate/committees/roll-call-votes/vote-list/vote-summary?committeecode=41&rollcallid=57&sessYr=2015&sessInd=0"
+
+[roll_calls.votes]
+alloway = "Ayes"
+dinniman = "Nays"
+folmer = "Ayes"
+leach = "Nays"
+mcilhinney = "Ayes"
+pileggi = "Nays"
+scarnati = "Ayes"
+schwank = "Nays"
+stefano = "Ayes"
+white_s41 = "Ayes"
+williams_anthony = "Nays"
+
 [[sponsors]]
 member_id = "wagner"
 palegis_name = "WAGNER"

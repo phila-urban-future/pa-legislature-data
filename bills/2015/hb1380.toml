@@ -81,6 +81,82 @@ seq = 8
 pn = "1917"
 seq = 1
 
+[[roll_calls]]
+chamber = "house"
+committee_code = 55
+date = "2015-06-26"
+kind = "committee"
+motion = "Report Bill As Committed (passed)"
+note = "No vote recorded for: Kristin Hill."
+rc_number = 750
+tally = "16-9"
+url = "https://www.palegis.us/house/committees/roll-call-votes/vote-list/vote-summary?committeecode=55&rollcallid=750&sessYr=2015&sessInd=0"
+
+[roll_calls.votes]
+baker_h68 = "Ayes"
+boyle = "Not voting"
+brown_h190 = "Nays"
+corbin = "Ayes"
+cox = "Ayes"
+daley = "Nays"
+dawkins = "Nays"
+day = "Ayes"
+delissio = "Nays"
+fabrizio = "Nays"
+farry_h142 = "Ayes"
+hahn = "Ayes"
+kaufer = "Ayes"
+krieger = "Ayes"
+lawrence = "Ayes"
+lewis = "Ayes"
+matzie = "Nays"
+mullery = "Ayes"
+o_brien = "Nays"
+schemel = "Nays"
+schlossberg = "Nays"
+toepel = "Ayes"
+toohil = "Ayes"
+topper = "Ayes"
+ward_h80 = "Ayes"
+
+[[roll_calls]]
+chamber = "house"
+committee_code = 55
+date = "2015-06-26"
+kind = "committee"
+motion = "To Table (failed)"
+note = "No vote recorded for: Kristin Hill."
+rc_number = 756
+tally = "9-16"
+url = "https://www.palegis.us/house/committees/roll-call-votes/vote-list/vote-summary?committeecode=55&rollcallid=756&sessYr=2015&sessInd=0"
+
+[roll_calls.votes]
+baker_h68 = "Nays"
+boyle = "Not voting"
+brown_h190 = "Ayes"
+corbin = "Nays"
+cox = "Nays"
+daley = "Ayes"
+dawkins = "Ayes"
+day = "Nays"
+delissio = "Ayes"
+fabrizio = "Ayes"
+farry_h142 = "Nays"
+hahn = "Nays"
+kaufer = "Nays"
+krieger = "Nays"
+lawrence = "Nays"
+lewis = "Nays"
+matzie = "Ayes"
+mullery = "Ayes"
+o_brien = "Ayes"
+schemel = "Nays"
+schlossberg = "Ayes"
+toepel = "Nays"
+toohil = "Nays"
+topper = "Nays"
+ward_h80 = "Nays"
+
 [[sponsors]]
 member_id = "krieger"
 palegis_name = "KRIEGER"

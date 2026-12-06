@@ -85,6 +85,67 @@ seq = 1
 pn = "0113"
 seq = 2
 
+[[roll_calls]]
+chamber = "senate"
+committee_code = 27
+date = "2015-02-24"
+kind = "committee"
+motion = "Reported as Amended"
+rc_number = 66
+tally = "11-0"
+url = "https://www.palegis.us/senate/committees/roll-call-votes/vote-list/vote-summary?committeecode=27&rollcallid=66&sessYr=2015&sessInd=0"
+
+[roll_calls.votes]
+argall = "Ayes"
+aument = "Ayes"
+brooks = "Ayes"
+dinniman = "Ayes"
+kitchen = "Ayes"
+scarnati = "Ayes"
+schwank = "Ayes"
+teplitz = "Ayes"
+vogel = "Ayes"
+ward_kim = "Ayes"
+yaw = "Ayes"
+
+[[roll_calls]]
+chamber = "senate"
+committee_code = 3
+date = "2015-10-26"
+kind = "committee"
+motion = "Re-Reported as Committed"
+rc_number = 475
+tally = "26-0"
+url = "https://www.palegis.us/senate/committees/roll-call-votes/vote-list/vote-summary?committeecode=3&rollcallid=475&sessYr=2015&sessInd=0"
+
+[roll_calls.votes]
+argall = "Ayes"
+baker = "Ayes"
+blake = "Ayes"
+brewster = "Ayes"
+browne = "Ayes"
+corman = "Ayes"
+costa = "Ayes"
+eichelberger = "Ayes"
+greenleaf = "Ayes"
+hughes = "Ayes"
+leach = "Ayes"
+mensch = "Ayes"
+rafferty = "Ayes"
+scarnati = "Ayes"
+scavello = "Ayes"
+schwank = "Ayes"
+smucker = "Ayes"
+tartaglione = "Ayes"
+teplitz = "Ayes"
+vance = "Ayes"
+vogel = "Ayes"
+vulakovich = "Ayes"
+wagner = "Ayes"
+ward_kim = "Ayes"
+wiley = "Ayes"
+wozniak = "Ayes"
+
 [[sponsors]]
 member_id = "schwank"
 palegis_name = "SCHWANK"

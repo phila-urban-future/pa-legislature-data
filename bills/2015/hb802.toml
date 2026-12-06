@@ -95,6 +95,45 @@ seq = 10
 pn = "0948"
 seq = 1
 
+[[roll_calls]]
+chamber = "house"
+committee_code = 34
+date = "2015-10-20"
+kind = "committee"
+motion = "Report Bill As Committed (passed)"
+note = "No vote recorded for: Daniel McNeill."
+rc_number = 1025
+tally = "24-0"
+url = "https://www.palegis.us/house/committees/roll-call-votes/vote-list/vote-summary?committeecode=34&rollcallid=1025&sessYr=2015&sessInd=0"
+
+[roll_calls.votes]
+briggs = "Ayes"
+brown_h189 = "Ayes"
+christiana = "Ayes"
+costa_h21 = "Ayes"
+davis = "Ayes"
+day = "Ayes"
+deasy = "Ayes"
+emrick = "Ayes"
+galloway = "Ayes"
+gibbons = "Not voting"
+gillespie = "Ayes"
+harhart = "Ayes"
+harris_jordan = "Ayes"
+hickernell = "Ayes"
+knowles = "Ayes"
+kortz = "Ayes"
+maher = "Not voting"
+mentzer = "Ayes"
+millard = "Ayes"
+mustio = "Ayes"
+parker_h200 = "Ayes"
+quinn = "Ayes"
+readshaw = "Not voting"
+santora = "Ayes"
+sonney = "Ayes"
+toepel = "Ayes"
+
 [[sponsors]]
 member_id = "readshaw"
 palegis_name = "READSHAW"

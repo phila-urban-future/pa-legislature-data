@@ -40,6 +40,45 @@ seq = 3
 pn = "1637"
 seq = 1
 
+[[roll_calls]]
+chamber = "house"
+committee_code = 54
+date = "2016-03-15"
+kind = "committee"
+motion = "Re-refer Bill To Another Committee (passed)"
+rc_number = 1432
+tally = "23-0"
+url = "https://www.palegis.us/house/committees/roll-call-votes/vote-list/vote-summary?committeecode=54&rollcallid=1432&sessYr=2015&sessInd=0"
+
+[roll_calls.votes]
+bradford = "Ayes"
+brown_h189 = "Ayes"
+costa_h21 = "Ayes"
+davis = "Ayes"
+deasy = "Ayes"
+diamond = "Ayes"
+dunbar = "Ayes"
+flynn_h113 = "Ayes"
+gainey = "Ayes"
+helm = "Ayes"
+kaufer = "Ayes"
+kavulich = "Ayes"
+klunk = "Ayes"
+kortz = "Ayes"
+kotik = "Ayes"
+mackenzie_h134 = "Ayes"
+masser = "Not voting"
+miccarelli = "Ayes"
+neilson = "Not voting"
+nesbit = "Ayes"
+ortitay = "Ayes"
+parker_h115 = "Ayes"
+payne = "Ayes"
+rozzi = "Not voting"
+santora = "Ayes"
+schemel = "Ayes"
+warner = "Not voting"
+
 [[sponsors]]
 member_id = "kinsey"
 palegis_name = "KINSEY"

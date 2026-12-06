@@ -22,6 +22,82 @@ seq = 1
 pn = "2681"
 seq = 1
 
+[[roll_calls]]
+chamber = "house"
+committee_code = 26
+date = "2016-06-14"
+kind = "committee"
+motion = "Adopt Amendment (passed)"
+note = "No vote recorded for: Marc Gergely, Daniel McNeill."
+rc_number = 1792
+tally = "15-12"
+url = "https://www.palegis.us/house/committees/roll-call-votes/vote-list/vote-summary?committeecode=26&rollcallid=1792&sessYr=2015&sessInd=0"
+
+[roll_calls.votes]
+bloom = "Ayes"
+cox = "Ayes"
+deasy = "Nays"
+delozier = "Ayes"
+donatucci = "Nays"
+dush_h66 = "Ayes"
+farina = "Nays"
+galloway = "Nays"
+gillen = "Ayes"
+gingrich = "Ayes"
+grove = "Ayes"
+harkins = "Nays"
+irvin = "Ayes"
+keller_h85 = "Ayes"
+krueger_braneky = "Nays"
+mackenzie_h134 = "Ayes"
+maloney = "Ayes"
+mentzer = "Ayes"
+murt = "Nays"
+neuman = "Nays"
+ravenstahl = "Nays"
+snyder = "Nays"
+topper = "Ayes"
+truitt = "Ayes"
+ward_h80 = "Ayes"
+
+[[roll_calls]]
+chamber = "house"
+committee_code = 26
+date = "2016-06-14"
+kind = "committee"
+motion = "To Table (passed)"
+note = "No vote recorded for: Marc Gergely, Daniel McNeill."
+rc_number = 1793
+tally = "14-13"
+url = "https://www.palegis.us/house/committees/roll-call-votes/vote-list/vote-summary?committeecode=26&rollcallid=1793&sessYr=2015&sessInd=0"
+
+[roll_calls.votes]
+bloom = "Nays"
+cox = "Nays"
+deasy = "Ayes"
+delozier = "Nays"
+donatucci = "Ayes"
+dush_h66 = "Nays"
+farina = "Ayes"
+galloway = "Ayes"
+gillen = "Ayes"
+gingrich = "Nays"
+grove = "Nays"
+harkins = "Ayes"
+irvin = "Nays"
+keller_h85 = "Nays"
+krueger_braneky = "Ayes"
+mackenzie_h134 = "Nays"
+maloney = "Nays"
+mentzer = "Nays"
+murt = "Ayes"
+neuman = "Ayes"
+ravenstahl = "Ayes"
+snyder = "Ayes"
+topper = "Nays"
+truitt = "Nays"
+ward_h80 = "Ayes"
+
 [[sponsors]]
 member_id = "mackenzie_h134"
 palegis_name = "MACKENZIE"

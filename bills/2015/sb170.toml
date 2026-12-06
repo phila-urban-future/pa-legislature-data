@@ -52,6 +52,29 @@ seq = 1
 pn = "1304"
 seq = 2
 
+[[roll_calls]]
+chamber = "senate"
+committee_code = 41
+date = "2016-06-15"
+kind = "committee"
+motion = "Reported as Amended"
+rc_number = 859
+tally = "10-0"
+url = "https://www.palegis.us/senate/committees/roll-call-votes/vote-list/vote-summary?committeecode=41&rollcallid=859&sessYr=2015&sessInd=0"
+
+[roll_calls.votes]
+alloway = "Ayes"
+dinniman = "Ayes"
+folmer = "Ayes"
+killion_s9 = "Ayes"
+leach = "Not voting"
+mcilhinney = "Ayes"
+scarnati = "Ayes"
+schwank = "Ayes"
+stefano = "Ayes"
+white_s41 = "Ayes"
+williams_anthony = "Ayes"
+
 [[sponsors]]
 member_id = "browne"
 palegis_name = "BROWNE"

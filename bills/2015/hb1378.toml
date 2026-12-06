@@ -72,6 +72,45 @@ seq = 7
 pn = "1972"
 seq = 1
 
+[[roll_calls]]
+chamber = "house"
+committee_code = 16
+date = "2015-11-09"
+kind = "committee"
+motion = "Report Bill As Committed (passed)"
+note = "No vote recorded for: Daniel McNeill."
+rc_number = 1088
+tally = "22-0"
+url = "https://www.palegis.us/house/committees/roll-call-votes/vote-list/vote-summary?committeecode=16&rollcallid=1088&sessYr=2015&sessInd=0"
+
+[roll_calls.votes]
+acosta = "Ayes"
+bloom = "Ayes"
+boyle = "Not voting"
+bradford = "Not voting"
+daley = "Ayes"
+davidson_h164 = "Ayes"
+dean = "Ayes"
+dunbar = "Ayes"
+evankovich = "Ayes"
+gabler = "Ayes"
+grove = "Not voting"
+harris_jordan = "Not voting"
+james = "Ayes"
+kaufer = "Ayes"
+kavulich = "Not voting"
+kinsey = "Ayes"
+knowles = "Ayes"
+lawrence = "Ayes"
+milne = "Ayes"
+o_neill = "Ayes"
+peifer = "Ayes"
+quigley = "Ayes"
+rapp = "Ayes"
+roae = "Ayes"
+sankey = "Ayes"
+wheatley = "Ayes"
+
 [[sponsors]]
 member_id = "milne"
 palegis_name = "MILNE"

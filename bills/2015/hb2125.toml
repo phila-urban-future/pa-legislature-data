@@ -81,6 +81,45 @@ seq = 8
 pn = "3447"
 seq = 1
 
+[[roll_calls]]
+chamber = "house"
+committee_code = 12
+date = "2016-06-07"
+kind = "committee"
+motion = "Report Bill As Committed (passed)"
+note = "No vote recorded for: Kristin Hill."
+rc_number = 1734
+tally = "14-11"
+url = "https://www.palegis.us/house/committees/roll-call-votes/vote-list/vote-summary?committeecode=12&rollcallid=1734&sessYr=2015&sessInd=0"
+
+[roll_calls.votes]
+brown_h189 = "Ayes"
+christiana = "Ayes"
+english = "Ayes"
+gillen = "Ayes"
+grove = "Ayes"
+harkins = "Nays"
+kim_h103 = "Nays"
+lewis = "Nays"
+longietti = "Nays"
+mccarter = "Nays"
+miller_dan = "Nays"
+mullery = "Nays"
+o_brien = "Nays"
+o_neill = "Nays"
+quigley = "Ayes"
+rapp = "Ayes"
+reese = "Ayes"
+roebuck = "Not voting"
+santarsiero_h31 = "Not voting"
+saylor = "Ayes"
+schlossberg = "Nays"
+schreiber = "Nays"
+staats = "Ayes"
+tallman = "Ayes"
+tobash = "Ayes"
+truitt = "Ayes"
+
 [[sponsors]]
 member_id = "saccone"
 palegis_name = "SACCONE"

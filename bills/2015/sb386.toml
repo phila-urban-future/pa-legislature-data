@@ -56,6 +56,29 @@ seq = 5
 pn = "0299"
 seq = 1
 
+[[roll_calls]]
+chamber = "senate"
+committee_code = 25
+date = "2015-04-15"
+kind = "committee"
+motion = "Reported as Committed"
+rc_number = 108
+tally = "11-0"
+url = "https://www.palegis.us/senate/committees/roll-call-votes/vote-list/vote-summary?committeecode=25&rollcallid=108&sessYr=2015&sessInd=0"
+
+[roll_calls.votes]
+aument = "Ayes"
+blake = "Ayes"
+browne = "Ayes"
+eichelberger = "Ayes"
+haywood = "Ayes"
+hutchinson = "Ayes"
+scarnati = "Ayes"
+teplitz = "Ayes"
+vance = "Ayes"
+ward_kim = "Ayes"
+wozniak = "Ayes"
+
 [[sponsors]]
 member_id = "pileggi"
 palegis_name = "PILEGGI"

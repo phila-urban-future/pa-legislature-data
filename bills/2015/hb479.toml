@@ -107,6 +107,82 @@ seq = 1
 pn = "0537"
 seq = 2
 
+[[roll_calls]]
+chamber = "house"
+committee_code = 55
+date = "2016-04-04"
+kind = "committee"
+motion = "Adopt Amendment (passed)"
+note = "No vote recorded for: Kristin Hill."
+rc_number = 1497
+tally = "25-0"
+url = "https://www.palegis.us/house/committees/roll-call-votes/vote-list/vote-summary?committeecode=55&rollcallid=1497&sessYr=2015&sessInd=0"
+
+[roll_calls.votes]
+baker_h68 = "Ayes"
+boyle = "Ayes"
+brown_h190 = "Ayes"
+corbin = "Ayes"
+cox = "Ayes"
+daley = "Ayes"
+dawkins = "Ayes"
+day = "Ayes"
+delissio = "Ayes"
+fabrizio = "Ayes"
+farry_h142 = "Ayes"
+hahn = "Ayes"
+kaufer = "Ayes"
+kinsey = "Ayes"
+lawrence = "Ayes"
+lewis = "Ayes"
+matzie = "Ayes"
+mullery = "Ayes"
+o_brien = "Not voting"
+schemel = "Ayes"
+schlossberg = "Ayes"
+toepel = "Ayes"
+toohil = "Ayes"
+topper = "Ayes"
+ward_h80 = "Ayes"
+
+[[roll_calls]]
+chamber = "house"
+committee_code = 55
+date = "2016-04-04"
+kind = "committee"
+motion = "Report Bill As Amended (passed)"
+note = "No vote recorded for: Kristin Hill."
+rc_number = 1498
+tally = "26-0"
+url = "https://www.palegis.us/house/committees/roll-call-votes/vote-list/vote-summary?committeecode=55&rollcallid=1498&sessYr=2015&sessInd=0"
+
+[roll_calls.votes]
+baker_h68 = "Ayes"
+boyle = "Ayes"
+brown_h190 = "Ayes"
+corbin = "Ayes"
+cox = "Ayes"
+daley = "Ayes"
+dawkins = "Ayes"
+day = "Ayes"
+delissio = "Ayes"
+fabrizio = "Ayes"
+farry_h142 = "Ayes"
+hahn = "Ayes"
+kaufer = "Ayes"
+kinsey = "Ayes"
+lawrence = "Ayes"
+lewis = "Ayes"
+matzie = "Ayes"
+mullery = "Ayes"
+o_brien = "Ayes"
+schemel = "Ayes"
+schlossberg = "Ayes"
+toepel = "Ayes"
+toohil = "Ayes"
+topper = "Ayes"
+ward_h80 = "Ayes"
+
 [[sponsors]]
 member_id = "fabrizio"
 palegis_name = "FABRIZIO"

@@ -56,6 +56,45 @@ seq = 5
 pn = "0754"
 seq = 1
 
+[[roll_calls]]
+chamber = "house"
+committee_code = 24
+date = "2015-06-16"
+kind = "committee"
+motion = "Re-refer Bill To Another Committee (passed)"
+rc_number = 509
+tally = "25-0"
+url = "https://www.palegis.us/house/committees/roll-call-votes/vote-list/vote-summary?committeecode=24&rollcallid=509&sessYr=2015&sessInd=0"
+
+[roll_calls.votes]
+barbin = "Ayes"
+bizzarro = "Ayes"
+briggs = "Ayes"
+costa_h21 = "Ayes"
+cox = "Not voting"
+davis = "Ayes"
+dawkins = "Ayes"
+dean = "Ayes"
+delozier = "Ayes"
+everett = "Ayes"
+jozwiak = "Ayes"
+keller_h86 = "Ayes"
+klunk = "Ayes"
+krieger = "Ayes"
+marsico = "Ayes"
+miller_dan = "Ayes"
+mullery = "Ayes"
+nesbit = "Ayes"
+neuman = "Ayes"
+petrarca = "Ayes"
+regan_h92 = "Ayes"
+saccone = "Ayes"
+stephens = "Ayes"
+toepel = "Ayes"
+toohil = "Not voting"
+vereb = "Ayes"
+white = "Ayes"
+
 [[sponsors]]
 member_id = "gainey"
 palegis_name = "GAINEY"

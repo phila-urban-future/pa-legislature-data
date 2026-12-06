@@ -40,6 +40,45 @@ seq = 3
 pn = "3044"
 seq = 1
 
+[[roll_calls]]
+chamber = "house"
+committee_code = 32
+date = "2016-05-23"
+kind = "committee"
+motion = "Re-refer Bill To Another Committee (passed)"
+rc_number = 1667
+tally = "20-0"
+url = "https://www.palegis.us/house/committees/roll-call-votes/vote-list/vote-summary?committeecode=32&rollcallid=1667&sessYr=2015&sessInd=0"
+
+[roll_calls.votes]
+bullock = "Ayes"
+daley = "Ayes"
+dawkins = "Ayes"
+delissio = "Ayes"
+driscoll = "Ayes"
+dush_h66 = "Ayes"
+english = "Ayes"
+farina = "Ayes"
+gillen = "Not voting"
+gingrich = "Ayes"
+hennessey = "Ayes"
+irvin = "Ayes"
+jozwiak = "Not voting"
+kaufer = "Not voting"
+klunk = "Ayes"
+longietti = "Ayes"
+mentzer = "Not voting"
+nelson_eric = "Not voting"
+ortitay = "Ayes"
+pashinski = "Not voting"
+peifer = "Ayes"
+ravenstahl = "Ayes"
+samuelson = "Not voting"
+savage = "Ayes"
+schemel = "Ayes"
+staats = "Ayes"
+tallman = "Ayes"
+
 [[sponsors]]
 member_id = "benninghoff"
 palegis_name = "BENNINGHOFF"

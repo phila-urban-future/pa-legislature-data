@@ -183,6 +183,45 @@ seq = 21
 pn = "0482"
 seq = 1
 
+[[roll_calls]]
+chamber = "house"
+committee_code = 55
+date = "2015-05-13"
+kind = "committee"
+motion = "Report Bill As Committed (passed)"
+note = "No vote recorded for: Kristin Hill."
+rc_number = 376
+tally = "18-9"
+url = "https://www.palegis.us/house/committees/roll-call-votes/vote-list/vote-summary?committeecode=55&rollcallid=376&sessYr=2015&sessInd=0"
+
+[roll_calls.votes]
+baker_h68 = "Ayes"
+boyle = "Ayes"
+brown_h190 = "Nays"
+corbin = "Ayes"
+cox = "Ayes"
+daley = "Nays"
+dawkins = "Nays"
+day = "Ayes"
+delissio = "Nays"
+fabrizio = "Nays"
+farry_h142 = "Ayes"
+hahn = "Ayes"
+kaufer = "Ayes"
+krieger = "Ayes"
+lawrence = "Ayes"
+lewis = "Ayes"
+matzie = "Nays"
+mullery = "Ayes"
+o_brien = "Nays"
+schemel = "Ayes"
+schlossberg = "Nays"
+toepel = "Ayes"
+toohil = "Ayes"
+topper = "Ayes"
+ward_h80 = "Ayes"
+waters = "Nays"
+
 [[sponsors]]
 member_id = "murt"
 palegis_name = "MURT"

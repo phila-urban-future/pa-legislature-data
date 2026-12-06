@@ -63,6 +63,45 @@ seq = 6
 pn = "1109"
 seq = 1
 
+[[roll_calls]]
+chamber = "house"
+committee_code = 38
+date = "2015-04-21"
+kind = "committee"
+motion = "Report Bill As Committed (passed)"
+rc_number = 238
+tally = "26-0"
+url = "https://www.palegis.us/house/committees/roll-call-votes/vote-list/vote-summary?committeecode=38&rollcallid=238&sessYr=2015&sessInd=0"
+
+[roll_calls.votes]
+barbin = "Ayes"
+briggs = "Ayes"
+carroll_h118 = "Ayes"
+culver_schlegel = "Ayes"
+donatucci = "Ayes"
+gainey = "Ayes"
+harhart = "Ayes"
+harper = "Ayes"
+heffley = "Ayes"
+hennessey = "Ayes"
+keller = "Ayes"
+keller_h86 = "Ayes"
+kinsey = "Ayes"
+marshall = "Ayes"
+marsico = "Ayes"
+matzie = "Ayes"
+parker_h200 = "Ayes"
+pyle = "Ayes"
+quinn = "Ayes"
+reese = "Ayes"
+santarsiero_h31 = "Ayes"
+saylor = "Ayes"
+schlossberg = "Ayes"
+simmons = "Not voting"
+taylor = "Ayes"
+vereb = "Ayes"
+watson = "Ayes"
+
 [[sponsors]]
 member_id = "davis"
 palegis_name = "DAVIS"

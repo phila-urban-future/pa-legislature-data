@@ -55,6 +55,45 @@ seq = 5
 pn = "3637"
 seq = 1
 
+[[roll_calls]]
+chamber = "house"
+committee_code = 24
+date = "2016-09-20"
+kind = "committee"
+motion = "Report Bill As Committed (passed)"
+rc_number = 2111
+tally = "21-6"
+url = "https://www.palegis.us/house/committees/roll-call-votes/vote-list/vote-summary?committeecode=24&rollcallid=2111&sessYr=2015&sessInd=0"
+
+[roll_calls.votes]
+barbin = "Ayes"
+bizzarro = "Ayes"
+briggs = "Nays"
+costa_h21 = "Ayes"
+cox = "Ayes"
+davis = "Nays"
+dawkins = "Nays"
+dean = "Nays"
+delozier = "Ayes"
+everett = "Ayes"
+jozwiak = "Ayes"
+keller_h86 = "Ayes"
+klunk = "Ayes"
+marsico = "Ayes"
+miller_dan = "Nays"
+mullery = "Ayes"
+nesbit = "Ayes"
+neuman = "Ayes"
+petrarca = "Ayes"
+regan_h92 = "Ayes"
+saccone = "Ayes"
+schemel = "Ayes"
+stephens = "Ayes"
+toepel = "Ayes"
+toohil = "Ayes"
+vereb = "Ayes"
+white = "Nays"
+
 [[sponsors]]
 member_id = "keller_h86"
 palegis_name = "M. K. KELLER"

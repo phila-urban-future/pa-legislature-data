@@ -47,6 +47,29 @@ seq = 4
 pn = "2026"
 seq = 1
 
+[[roll_calls]]
+chamber = "senate"
+committee_code = 41
+date = "2016-09-27"
+kind = "committee"
+motion = "Reported as Committed"
+rc_number = 1050
+tally = "8-0"
+url = "https://www.palegis.us/senate/committees/roll-call-votes/vote-list/vote-summary?committeecode=41&rollcallid=1050&sessYr=2015&sessInd=0"
+
+[roll_calls.votes]
+alloway = "Not voting"
+dinniman = "Ayes"
+folmer = "Ayes"
+killion_s9 = "Ayes"
+leach = "Ayes"
+mcilhinney = "Not voting"
+scarnati = "Not voting"
+schwank = "Ayes"
+stefano = "Ayes"
+white_s41 = "Ayes"
+williams_anthony = "Ayes"
+
 [[sponsors]]
 member_id = "alloway"
 palegis_name = "ALLOWAY"

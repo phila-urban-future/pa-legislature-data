@@ -39,6 +39,29 @@ seq = 3
 pn = "2136"
 seq = 1
 
+[[roll_calls]]
+chamber = "senate"
+committee_code = 35
+date = "2016-10-19"
+kind = "committee"
+motion = "Reported as Committed"
+rc_number = 1129
+tally = "11-0"
+url = "https://www.palegis.us/senate/committees/roll-call-votes/vote-list/vote-summary?committeecode=35&rollcallid=1129&sessYr=2015&sessInd=0"
+
+[roll_calls.votes]
+argall = "Ayes"
+bartolotta = "Ayes"
+blake = "Ayes"
+brooks = "Ayes"
+fontana = "Ayes"
+haywood = "Ayes"
+killion_s9 = "Ayes"
+kitchen = "Ayes"
+scarnati = "Ayes"
+scavello = "Ayes"
+wagner = "Ayes"
+
 [[sponsors]]
 member_id = "haywood"
 palegis_name = "HAYWOOD"

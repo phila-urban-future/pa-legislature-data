@@ -63,6 +63,32 @@ seq = 6
 pn = "0424"
 seq = 1
 
+[[roll_calls]]
+chamber = "senate"
+committee_code = 7
+date = "2016-06-07"
+kind = "committee"
+motion = "Reported as Committed"
+rc_number = 791
+tally = "14-0"
+url = "https://www.palegis.us/senate/committees/roll-call-votes/vote-list/vote-summary?committeecode=7&rollcallid=791&sessYr=2015&sessInd=0"
+
+[roll_calls.votes]
+baker = "Ayes"
+boscola = "Ayes"
+farnese = "Ayes"
+gordner = "Ayes"
+greenleaf = "Ayes"
+haywood = "Ayes"
+killion_s9 = "Ayes"
+rafferty = "Ayes"
+scarnati = "Ayes"
+scavello = "Ayes"
+tomlinson_s6 = "Ayes"
+vance = "Ayes"
+wozniak = "Ayes"
+yudichak = "Ayes"
+
 [[sponsors]]
 member_id = "vance"
 palegis_name = "VANCE"

@@ -48,6 +48,29 @@ seq = 4
 pn = "1095"
 seq = 1
 
+[[roll_calls]]
+chamber = "senate"
+committee_code = 25
+date = "2015-09-29"
+kind = "committee"
+motion = "Reported as Committed"
+rc_number = 428
+tally = "6-5"
+url = "https://www.palegis.us/senate/committees/roll-call-votes/vote-list/vote-summary?committeecode=25&rollcallid=428&sessYr=2015&sessInd=0"
+
+[roll_calls.votes]
+aument = "Ayes"
+blake = "Nays"
+browne = "Ayes"
+eichelberger = "Ayes"
+haywood = "Nays"
+hutchinson = "Ayes"
+scarnati = "Ayes"
+teplitz = "Nays"
+vance = "Nays"
+ward_kim = "Ayes"
+wozniak = "Nays"
+
 [[sponsors]]
 member_id = "white_s41"
 palegis_name = "WHITE"

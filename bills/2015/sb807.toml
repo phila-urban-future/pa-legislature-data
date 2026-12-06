@@ -52,6 +52,29 @@ seq = 1
 pn = "0973"
 seq = 2
 
+[[roll_calls]]
+chamber = "senate"
+committee_code = 23
+date = "2016-04-12"
+kind = "committee"
+motion = "Reported as Amended"
+rc_number = 719
+tally = "9-1"
+url = "https://www.palegis.us/senate/committees/roll-call-votes/vote-list/vote-summary?committeecode=23&rollcallid=719&sessYr=2015&sessInd=0"
+
+[roll_calls.votes]
+aument = "Ayes"
+browne = "Ayes"
+dinniman = "Ayes"
+eichelberger = "Ayes"
+folmer = "Ayes"
+leach = "Nays"
+scarnati = "Ayes"
+smucker = "Ayes"
+teplitz = "Ayes"
+tomlinson_s6 = "Ayes"
+williams_anthony = "Not voting"
+
 [[sponsors]]
 member_id = "aument"
 palegis_name = "AUMENT"

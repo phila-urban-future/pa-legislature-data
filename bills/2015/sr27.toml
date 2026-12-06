@@ -95,6 +95,67 @@ seq = 1
 pn = "0493"
 seq = 2
 
+[[roll_calls]]
+chamber = "senate"
+committee_code = 3
+date = "2015-05-04"
+kind = "committee"
+motion = "Re-Reported as Committed"
+rc_number = 139
+tally = "25-0"
+url = "https://www.palegis.us/senate/committees/roll-call-votes/vote-list/vote-summary?committeecode=3&rollcallid=139&sessYr=2015&sessInd=0"
+
+[roll_calls.votes]
+argall = "Ayes"
+baker = "Ayes"
+blake = "Ayes"
+browne = "Not voting"
+corman = "Ayes"
+costa = "Ayes"
+eichelberger = "Ayes"
+greenleaf = "Ayes"
+hughes = "Ayes"
+leach = "Ayes"
+mensch = "Ayes"
+rafferty = "Ayes"
+scarnati = "Ayes"
+scavello = "Ayes"
+schwank = "Ayes"
+smith_s37 = "Ayes"
+smucker = "Ayes"
+tartaglione = "Ayes"
+teplitz = "Ayes"
+vance = "Ayes"
+vogel = "Ayes"
+vulakovich = "Ayes"
+wagner = "Ayes"
+ward_kim = "Ayes"
+wiley = "Ayes"
+wozniak = "Ayes"
+
+[[roll_calls]]
+chamber = "senate"
+committee_code = 33
+date = "2015-02-25"
+kind = "committee"
+motion = "Reported as Amended"
+rc_number = 74
+tally = "10-0"
+url = "https://www.palegis.us/senate/committees/roll-call-votes/vote-list/vote-summary?committeecode=33&rollcallid=74&sessYr=2015&sessInd=0"
+
+[roll_calls.votes]
+aument = "Ayes"
+baker = "Not voting"
+dinniman = "Ayes"
+haywood = "Ayes"
+hutchinson = "Ayes"
+kitchen = "Ayes"
+mensch = "Ayes"
+scarnati = "Ayes"
+schwank = "Ayes"
+smucker = "Ayes"
+vance = "Ayes"
+
 [[sponsors]]
 member_id = "kitchen"
 palegis_name = "KITCHEN"

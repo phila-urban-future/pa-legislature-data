@@ -39,6 +39,29 @@ seq = 3
 pn = "2050"
 seq = 1
 
+[[roll_calls]]
+chamber = "senate"
+committee_code = 13
+date = "2016-09-26"
+kind = "committee"
+motion = "Reported as Committed"
+rc_number = 1021
+tally = "5-3"
+url = "https://www.palegis.us/senate/committees/roll-call-votes/vote-list/vote-summary?committeecode=13&rollcallid=1021&sessYr=2015&sessInd=0"
+
+[roll_calls.votes]
+baker = "Ayes"
+folmer = "Ayes"
+leach = "Nays"
+mcilhinney = "Not voting"
+sabatina_s5 = "Nays"
+scarnati = "Not voting"
+scavello = "Ayes"
+smucker = "Not voting"
+tartaglione = "Nays"
+wagner = "Ayes"
+yudichak = "Ayes"
+
 [[sponsors]]
 member_id = "baker"
 palegis_name = "BAKER"

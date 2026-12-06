@@ -87,6 +87,45 @@ seq = 9
 pn = "1721"
 seq = 1
 
+[[roll_calls]]
+chamber = "house"
+committee_code = 10
+date = "2016-05-04"
+kind = "committee"
+motion = "Report Bill As Committed (passed)"
+rc_number = 1600
+tally = "24-1"
+url = "https://www.palegis.us/house/committees/roll-call-votes/vote-list/vote-summary?committeecode=10&rollcallid=1600&sessYr=2015&sessInd=0"
+
+[roll_calls.votes]
+barrar = "Ayes"
+bizzarro = "Ayes"
+burns = "Ayes"
+daley_h49 = "Ayes"
+davis = "Ayes"
+delozier = "Ayes"
+digirolamo = "Ayes"
+evankovich = "Ayes"
+farry_h142 = "Ayes"
+flynn_h113 = "Ayes"
+godshall = "Ayes"
+kampf = "Ayes"
+kauffman = "Ayes"
+killion = "Not voting"
+longietti = "Ayes"
+masser = "Ayes"
+matzie = "Ayes"
+metzgar = "Not voting"
+miccarelli = "Nays"
+neuman = "Ayes"
+o_brien = "Ayes"
+pickett = "Ayes"
+quigley = "Ayes"
+schweyer_h22 = "Ayes"
+snyder = "Ayes"
+stephens = "Ayes"
+toepel = "Ayes"
+
 [[sponsors]]
 member_id = "maher"
 palegis_name = "MAHER"

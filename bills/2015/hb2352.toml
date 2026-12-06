@@ -55,6 +55,45 @@ seq = 5
 pn = "3876"
 seq = 1
 
+[[roll_calls]]
+chamber = "house"
+committee_code = 55
+date = "2016-10-18"
+kind = "committee"
+motion = "Report Bill As Committed (passed)"
+note = "No vote recorded for: Kristin Hill."
+rc_number = 2205
+tally = "25-0"
+url = "https://www.palegis.us/house/committees/roll-call-votes/vote-list/vote-summary?committeecode=55&rollcallid=2205&sessYr=2015&sessInd=0"
+
+[roll_calls.votes]
+baker_h68 = "Ayes"
+boyle = "Ayes"
+brown_h190 = "Ayes"
+corbin = "Ayes"
+cox = "Not voting"
+daley = "Ayes"
+dawkins = "Ayes"
+day = "Ayes"
+delissio = "Ayes"
+evankovich = "Ayes"
+fabrizio = "Ayes"
+farry_h142 = "Ayes"
+hahn = "Ayes"
+kaufer = "Ayes"
+kinsey = "Ayes"
+lawrence = "Ayes"
+lewis = "Ayes"
+matzie = "Ayes"
+mullery = "Ayes"
+o_brien = "Ayes"
+schemel = "Ayes"
+schlossberg = "Ayes"
+toepel = "Ayes"
+toohil = "Ayes"
+topper = "Not voting"
+ward_h80 = "Ayes"
+
 [[sponsors]]
 member_id = "baker_h68"
 palegis_name = "BAKER"

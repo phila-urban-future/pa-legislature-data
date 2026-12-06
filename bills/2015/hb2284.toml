@@ -47,6 +47,45 @@ seq = 4
 pn = "3760"
 seq = 1
 
+[[roll_calls]]
+chamber = "house"
+committee_code = 24
+date = "2016-10-19"
+kind = "committee"
+motion = "Report Bill As Committed (passed)"
+rc_number = 2222
+tally = "24-3"
+url = "https://www.palegis.us/house/committees/roll-call-votes/vote-list/vote-summary?committeecode=24&rollcallid=2222&sessYr=2015&sessInd=0"
+
+[roll_calls.votes]
+barbin = "Ayes"
+bizzarro = "Ayes"
+briggs = "Ayes"
+costa_h21 = "Ayes"
+cox = "Ayes"
+davis = "Ayes"
+dawkins = "Nays"
+dean = "Ayes"
+delozier = "Ayes"
+everett = "Ayes"
+jozwiak = "Ayes"
+keller_h86 = "Ayes"
+klunk = "Ayes"
+marsico = "Ayes"
+miller_dan = "Nays"
+mullery = "Ayes"
+nesbit = "Ayes"
+neuman = "Ayes"
+petrarca = "Ayes"
+regan_h92 = "Ayes"
+saccone = "Ayes"
+schemel = "Nays"
+stephens = "Ayes"
+toepel = "Ayes"
+toohil = "Ayes"
+vereb = "Ayes"
+white = "Ayes"
+
 [[sponsors]]
 member_id = "harhart"
 palegis_name = "HARHART"

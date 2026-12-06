@@ -22,6 +22,45 @@ seq = 1
 pn = "0126"
 seq = 1
 
+[[roll_calls]]
+chamber = "house"
+committee_code = 32
+date = "2015-06-24"
+kind = "committee"
+motion = "Bring Up The Bill For Consideration (passed)"
+rc_number = 664
+tally = "25-0"
+url = "https://www.palegis.us/house/committees/roll-call-votes/vote-list/vote-summary?committeecode=32&rollcallid=664&sessYr=2015&sessInd=0"
+
+[roll_calls.votes]
+daley = "Ayes"
+dawkins = "Not voting"
+delissio = "Ayes"
+driscoll = "Not voting"
+dush_h66 = "Ayes"
+english = "Ayes"
+evankovich = "Ayes"
+farina = "Ayes"
+gillen = "Ayes"
+gingrich = "Ayes"
+hennessey = "Ayes"
+irvin = "Ayes"
+jozwiak = "Ayes"
+kaufer = "Ayes"
+klunk = "Ayes"
+longietti = "Ayes"
+mentzer = "Ayes"
+ortitay = "Ayes"
+pashinski = "Ayes"
+peifer = "Ayes"
+ravenstahl = "Ayes"
+samuelson = "Ayes"
+schemel = "Ayes"
+schweyer_h22 = "Ayes"
+snyder = "Ayes"
+staats = "Ayes"
+tallman = "Ayes"
+
 [[sponsors]]
 member_id = "hickernell"
 palegis_name = "HICKERNELL"

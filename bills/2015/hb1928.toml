@@ -81,6 +81,45 @@ seq = 8
 pn = "3042"
 seq = 1
 
+[[roll_calls]]
+chamber = "house"
+committee_code = 36
+date = "2016-06-07"
+kind = "committee"
+motion = "Report Bill As Committed (passed)"
+note = "No vote recorded for: Kristin Hill."
+rc_number = 1695
+tally = "25-0"
+url = "https://www.palegis.us/house/committees/roll-call-votes/vote-list/vote-summary?committeecode=36&rollcallid=1695&sessYr=2015&sessInd=0"
+
+[roll_calls.votes]
+acosta = "Not voting"
+brown_h190 = "Not voting"
+bullock = "Ayes"
+cohen = "Ayes"
+cook_artis = "Ayes"
+daley = "Ayes"
+delissio = "Ayes"
+dunbar = "Ayes"
+dush_h66 = "Ayes"
+gabler = "Ayes"
+irvin = "Ayes"
+keller_h85 = "Ayes"
+knowles = "Ayes"
+mccarter = "Ayes"
+metcalfe = "Ayes"
+miller_brett = "Ayes"
+o_brien = "Ayes"
+pashinski = "Ayes"
+roae = "Ayes"
+saccone = "Ayes"
+sankey = "Ayes"
+sims = "Ayes"
+topper = "Ayes"
+truitt = "Ayes"
+ward_h80 = "Ayes"
+wheeland = "Ayes"
+
 [[sponsors]]
 member_id = "pickett"
 palegis_name = "PICKETT"

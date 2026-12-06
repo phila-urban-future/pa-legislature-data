@@ -87,6 +87,44 @@ seq = 9
 pn = "3174"
 seq = 1
 
+[[roll_calls]]
+chamber = "house"
+committee_code = 30
+date = "2016-05-18"
+kind = "committee"
+motion = "Report Bill As Committed (passed)"
+note = "No vote recorded for: Daniel McNeill."
+rc_number = 1652
+tally = "25-1"
+url = "https://www.palegis.us/house/committees/roll-call-votes/vote-list/vote-summary?committeecode=30&rollcallid=1652&sessYr=2015&sessInd=0"
+
+[roll_calls.votes]
+bradford = "Ayes"
+farina = "Ayes"
+farry_h142 = "Ayes"
+fee = "Ayes"
+freeman = "Ayes"
+greiner = "Ayes"
+harper = "Ayes"
+irvin = "Ayes"
+james = "Ayes"
+kavulich = "Ayes"
+kim_h103 = "Ayes"
+mahoney = "Ayes"
+maloney = "Nays"
+mcclinton = "Ayes"
+mcginnis = "Ayes"
+miller_brett = "Ayes"
+mullery = "Ayes"
+rader = "Ayes"
+schreiber = "Ayes"
+snyder = "Ayes"
+toohil = "Ayes"
+warner = "Ayes"
+wentling_h17 = "Ayes"
+wheeland = "Ayes"
+zimmerman = "Ayes"
+
 [[sponsors]]
 member_id = "schemel"
 palegis_name = "SCHEMEL"

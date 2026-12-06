@@ -79,6 +79,29 @@ seq = 8
 pn = "0652"
 seq = 1
 
+[[roll_calls]]
+chamber = "senate"
+committee_code = 41
+date = "2015-04-22"
+kind = "committee"
+motion = "Reported as Committed"
+rc_number = 130
+tally = "7-4"
+url = "https://www.palegis.us/senate/committees/roll-call-votes/vote-list/vote-summary?committeecode=41&rollcallid=130&sessYr=2015&sessInd=0"
+
+[roll_calls.votes]
+alloway = "Ayes"
+dinniman = "Nays"
+folmer = "Ayes"
+leach = "Nays"
+mcilhinney = "Ayes"
+pileggi = "Ayes"
+scarnati = "Ayes"
+schwank = "Nays"
+stefano = "Ayes"
+white_s41 = "Ayes"
+williams_anthony = "Nays"
+
 [[sponsors]]
 member_id = "aument"
 palegis_name = "AUMENT"

@@ -71,6 +71,44 @@ seq = 7
 pn = "1500"
 seq = 1
 
+[[roll_calls]]
+chamber = "senate"
+committee_code = 3
+date = "2016-01-19"
+kind = "committee"
+motion = "Reported as Committed"
+rc_number = 596
+tally = "18-8"
+url = "https://www.palegis.us/senate/committees/roll-call-votes/vote-list/vote-summary?committeecode=3&rollcallid=596&sessYr=2015&sessInd=0"
+
+[roll_calls.votes]
+argall = "Ayes"
+baker = "Ayes"
+blake = "Ayes"
+brewster = "Nays"
+browne = "Ayes"
+corman = "Ayes"
+costa = "Nays"
+eichelberger = "Ayes"
+greenleaf = "Ayes"
+hughes = "Nays"
+leach = "Nays"
+mensch = "Ayes"
+rafferty = "Ayes"
+scarnati = "Ayes"
+scavello = "Ayes"
+schwank = "Nays"
+smucker = "Ayes"
+tartaglione = "Nays"
+teplitz = "Ayes"
+vance = "Ayes"
+vogel = "Ayes"
+vulakovich = "Ayes"
+wagner = "Ayes"
+ward_kim = "Ayes"
+wiley = "Nays"
+wozniak = "Nays"
+
 [[sponsors]]
 member_id = "browne"
 palegis_name = "BROWNE"

@@ -73,6 +73,45 @@ seq = 7
 pn = "1995"
 seq = 1
 
+[[roll_calls]]
+chamber = "house"
+committee_code = 8
+date = "2016-06-27"
+kind = "committee"
+motion = "Report Bill As Committed (passed)"
+rc_number = 1952
+tally = "20-7"
+url = "https://www.palegis.us/house/committees/roll-call-votes/vote-list/vote-summary?committeecode=8&rollcallid=1952&sessYr=2015&sessInd=0"
+
+[roll_calls.votes]
+barbin = "Nays"
+bloom = "Nays"
+briggs = "Ayes"
+causer = "Ayes"
+christiana = "Nays"
+corbin = "Nays"
+everett = "Ayes"
+gabler = "Ayes"
+harris_jordan = "Nays"
+james = "Ayes"
+krueger_braneky = "Ayes"
+mackenzie_h134 = "Ayes"
+maher = "Ayes"
+marshall = "Ayes"
+mccarter = "Ayes"
+metzgar = "Ayes"
+mustio = "Nays"
+neuman = "Ayes"
+pyle = "Ayes"
+rapp = "Ayes"
+sankey = "Ayes"
+savage = "Ayes"
+schlossberg = "Ayes"
+schreiber = "Ayes"
+snyder = "Ayes"
+tallman = "Nays"
+vitali = "Ayes"
+
 [[sponsors]]
 member_id = "everett"
 palegis_name = "EVERETT"

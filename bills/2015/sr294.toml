@@ -59,6 +59,29 @@ seq = 1
 pn = "1637"
 seq = 2
 
+[[roll_calls]]
+chamber = "senate"
+committee_code = 57
+date = "2016-06-29"
+kind = "committee"
+motion = "Reported as Amended"
+rc_number = 954
+tally = "11-0"
+url = "https://www.palegis.us/senate/committees/roll-call-votes/vote-list/vote-summary?committeecode=57&rollcallid=954&sessYr=2015&sessInd=0"
+
+[roll_calls.votes]
+costa = "Ayes"
+folmer = "Ayes"
+greenleaf = "Ayes"
+hughes = "Ayes"
+mcgarrigle = "Ayes"
+rafferty = "Ayes"
+scarnati = "Ayes"
+smucker = "Ayes"
+wagner = "Ayes"
+wiley = "Ayes"
+wozniak = "Ayes"
+
 [[sponsors]]
 member_id = "stefano"
 palegis_name = "STEFANO"

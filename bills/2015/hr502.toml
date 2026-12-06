@@ -133,6 +133,51 @@ seq = 15
 pn = "2208"
 seq = 1
 
+[[roll_calls]]
+chamber = "house"
+committee_code = 44
+date = "2015-09-21"
+kind = "committee"
+motion = "Report Resolution as originated in Rules Committee (passed)"
+note = "No vote recorded for: Joseph Markosek."
+rc_number = 912
+tally = "18-15"
+url = "https://www.palegis.us/house/committees/roll-call-votes/vote-list/vote-summary?committeecode=44&rollcallid=912&sessYr=2015&sessInd=0"
+
+[roll_calls.votes]
+adolph = "Ayes"
+baker_h68 = "Ayes"
+carroll_h118 = "Nays"
+costa_h21 = "Nays"
+costa_h34 = "Nays"
+cutler = "Ayes"
+dermody = "Nays"
+ellis = "Ayes"
+evankovich = "Ayes"
+fabrizio = "Nays"
+frankel = "Nays"
+gabler = "Ayes"
+gingrich = "Ayes"
+godshall = "Ayes"
+goodman = "Nays"
+hanna = "Nays"
+harkins = "Nays"
+harris_h82 = "Ayes"
+harris_jordan = "Nays"
+james = "Ayes"
+kauffman = "Ayes"
+kinsey = "Nays"
+lawrence = "Ayes"
+parker_h200 = "Nays"
+pickett = "Ayes"
+reed = "Ayes"
+reese = "Ayes"
+sturla = "Nays"
+toohil = "Ayes"
+turzai = "Ayes"
+watson = "Ayes"
+youngblood = "Nays"
+
 [[sponsors]]
 member_id = "reed"
 palegis_name = "REED"

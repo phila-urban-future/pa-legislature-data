@@ -175,6 +175,43 @@ seq = 20
 pn = "0977"
 seq = 1
 
+[[roll_calls]]
+chamber = "house"
+committee_code = 56
+date = "2015-06-09"
+kind = "committee"
+motion = "Report Bill As Committed (passed)"
+rc_number = 472
+tally = "25-0"
+url = "https://www.palegis.us/house/committees/roll-call-votes/vote-list/vote-summary?committeecode=56&rollcallid=472&sessYr=2015&sessInd=0"
+
+[roll_calls.votes]
+acosta = "Ayes"
+cruz = "Ayes"
+dawkins = "Ayes"
+diamond = "Ayes"
+digirolamo = "Ayes"
+driscoll = "Ayes"
+emrick = "Ayes"
+heffley = "Ayes"
+kinsey = "Ayes"
+miller_dan = "Ayes"
+murt = "Ayes"
+nesbit = "Ayes"
+ortitay = "Ayes"
+pashinski = "Ayes"
+quigley = "Ayes"
+rader = "Ayes"
+roae = "Ayes"
+schlossberg = "Ayes"
+sims = "Ayes"
+staats = "Ayes"
+ward_h80 = "Ayes"
+warner = "Ayes"
+wentling_h17 = "Ayes"
+white = "Ayes"
+zimmerman = "Ayes"
+
 [[sponsors]]
 member_id = "miller_dan"
 palegis_name = "D. MILLER"

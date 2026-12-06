@@ -39,6 +39,32 @@ seq = 3
 pn = "2042"
 seq = 1
 
+[[roll_calls]]
+chamber = "senate"
+committee_code = 19
+date = "2016-09-27"
+kind = "committee"
+motion = "Reported as Committed"
+rc_number = 1061
+tally = "13-0"
+url = "https://www.palegis.us/senate/committees/roll-call-votes/vote-list/vote-summary?committeecode=19&rollcallid=1061&sessYr=2015&sessInd=0"
+
+[roll_calls.votes]
+bartolotta = "Ayes"
+boscola = "Ayes"
+brewster = "Ayes"
+browne = "Ayes"
+farnese = "Ayes"
+gordner = "Ayes"
+kitchen = "Ayes"
+rafferty = "Ayes"
+scarnati = "Not voting"
+stefano = "Ayes"
+tomlinson_s6 = "Ayes"
+vulakovich = "Ayes"
+wagner = "Ayes"
+wozniak = "Ayes"
+
 [[sponsors]]
 member_id = "rafferty"
 palegis_name = "RAFFERTY"

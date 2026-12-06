@@ -47,6 +47,29 @@ seq = 4
 pn = "0986"
 seq = 1
 
+[[roll_calls]]
+chamber = "senate"
+committee_code = 41
+date = "2015-06-17"
+kind = "committee"
+motion = "Reported as Committed"
+rc_number = 266
+tally = "10-0"
+url = "https://www.palegis.us/senate/committees/roll-call-votes/vote-list/vote-summary?committeecode=41&rollcallid=266&sessYr=2015&sessInd=0"
+
+[roll_calls.votes]
+alloway = "Ayes"
+dinniman = "Ayes"
+folmer = "Ayes"
+leach = "Not voting"
+mcilhinney = "Ayes"
+pileggi = "Ayes"
+scarnati = "Ayes"
+schwank = "Ayes"
+stefano = "Ayes"
+white_s41 = "Ayes"
+williams_anthony = "Ayes"
+
 [[sponsors]]
 member_id = "vulakovich"
 palegis_name = "VULAKOVICH"

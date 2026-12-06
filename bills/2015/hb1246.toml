@@ -135,6 +135,45 @@ seq = 15
 pn = "1640"
 seq = 1
 
+[[roll_calls]]
+chamber = "house"
+committee_code = 16
+date = "2015-12-08"
+kind = "committee"
+motion = "Report Bill As Committed (passed)"
+note = "No vote recorded for: Daniel McNeill."
+rc_number = 1242
+tally = "23-4"
+url = "https://www.palegis.us/house/committees/roll-call-votes/vote-list/vote-summary?committeecode=16&rollcallid=1242&sessYr=2015&sessInd=0"
+
+[roll_calls.votes]
+acosta = "Ayes"
+bloom = "Ayes"
+boyle = "Ayes"
+bradford = "Ayes"
+daley = "Ayes"
+davidson_h164 = "Ayes"
+dean = "Ayes"
+dunbar = "Ayes"
+evankovich = "Nays"
+gabler = "Ayes"
+grove = "Ayes"
+harris_jordan = "Ayes"
+james = "Ayes"
+kaufer = "Ayes"
+kavulich = "Ayes"
+kinsey = "Ayes"
+knowles = "Nays"
+lawrence = "Ayes"
+milne = "Ayes"
+o_neill = "Ayes"
+peifer = "Ayes"
+quigley = "Ayes"
+rapp = "Nays"
+roae = "Nays"
+sankey = "Ayes"
+wheatley = "Ayes"
+
 [[sponsors]]
 member_id = "youngblood"
 palegis_name = "YOUNGBLOOD"

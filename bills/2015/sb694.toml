@@ -48,6 +48,29 @@ seq = 4
 pn = "0693"
 seq = 1
 
+[[roll_calls]]
+chamber = "senate"
+committee_code = 23
+date = "2015-06-03"
+kind = "committee"
+motion = "Reported as Committed"
+rc_number = 216
+tally = "11-0"
+url = "https://www.palegis.us/senate/committees/roll-call-votes/vote-list/vote-summary?committeecode=23&rollcallid=216&sessYr=2015&sessInd=0"
+
+[roll_calls.votes]
+browne = "Ayes"
+dinniman = "Ayes"
+eichelberger = "Ayes"
+folmer = "Ayes"
+leach = "Ayes"
+pileggi = "Ayes"
+scarnati = "Ayes"
+smucker = "Ayes"
+teplitz = "Ayes"
+tomlinson_s6 = "Ayes"
+williams_anthony = "Ayes"
+
 [[sponsors]]
 member_id = "eichelberger"
 palegis_name = "EICHELBERGER"

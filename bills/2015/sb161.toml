@@ -47,6 +47,32 @@ seq = 4
 pn = "0097"
 seq = 1
 
+[[roll_calls]]
+chamber = "senate"
+committee_code = 39
+date = "2015-01-22"
+kind = "committee"
+motion = "Reported as Committed"
+rc_number = 18
+tally = "14-0"
+url = "https://www.palegis.us/senate/committees/roll-call-votes/vote-list/vote-summary?committeecode=39&rollcallid=18&sessYr=2015&sessInd=0"
+
+[roll_calls.votes]
+alloway = "Ayes"
+boscola = "Ayes"
+eichelberger = "Ayes"
+farnese = "Ayes"
+gordner = "Ayes"
+greenleaf = "Ayes"
+haywood = "Ayes"
+leach = "Ayes"
+pileggi = "Ayes"
+rafferty = "Ayes"
+scarnati = "Ayes"
+smith_s37 = "Ayes"
+vulakovich = "Ayes"
+yaw = "Ayes"
+
 [[sponsors]]
 member_id = "greenleaf"
 palegis_name = "GREENLEAF"

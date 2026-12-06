@@ -56,6 +56,35 @@ seq = 5
 pn = "0979"
 seq = 1
 
+[[roll_calls]]
+chamber = "senate"
+committee_code = 17
+date = "2015-09-17"
+kind = "committee"
+motion = "Senate Resolution 136"
+rc_number = 398
+tally = "16-0"
+url = "https://www.palegis.us/senate/committees/roll-call-votes/vote-list/vote-summary?committeecode=17&rollcallid=398&sessYr=2015&sessInd=0"
+
+[roll_calls.votes]
+alloway = "Ayes"
+boscola = "Ayes"
+brooks = "Ayes"
+corman = "Ayes"
+costa = "Ayes"
+farnese = "Ayes"
+folmer = "Ayes"
+fontana = "Ayes"
+gordner = "Ayes"
+hughes = "Ayes"
+mcilhinney = "Ayes"
+scarnati = "Ayes"
+stefano = "Not voting"
+tomlinson_s6 = "Ayes"
+white_s41 = "Ayes"
+williams_anthony = "Ayes"
+yaw = "Ayes"
+
 [[sponsors]]
 member_id = "greenleaf"
 palegis_name = "GREENLEAF"
