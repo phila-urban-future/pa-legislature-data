@@ -1,0 +1,22 @@
+chamber = "house"
+circulated_date = "2026-12-07"
+circulated_to = "All House Members"
+circulated_utc = "2026-12-07T14:49:00Z"
+memo_id = "50475"
+prime_sponsor = "mako"
+session_year = "2027"
+text = """
+In the near future, I plan on reintroducing House Bill 651 (2025-2026) to expand the number of installment payments an individual can make on their property taxes. Currently the Local Tax Collection Act limits municipalities’ ability to offer installment payment options. At this time Municipalities can authorize an individual to make up to 4 installment payments on their property taxes each year. I am proposing legislation that would increase this amount to 12 installments, thus giving individuals the ability to make monthly payments, making it easier for individuals to save the money they need to pay their property taxes.
+
+Please join me in co-sponsoring this important legislation that will help seniors across the state pay their property taxes easier."""
+title = "Property Tax Installment Payments"
+url = "https://www.palegis.us/house/co-sponsorship/memo?memoID=50475"
+
+[[sponsors]]
+district = "183"
+member_id = "mako"
+palegis_bio_id = "1758"
+palegis_name = "Zachary Mako"
+party = "R"
+role = "prime"
+seq = 0

@@ -1,0 +1,44 @@
+chamber = "senate"
+circulated_date = "2026-12-07"
+circulated_to = "All Senate Members"
+circulated_utc = "2026-12-07T15:14:00Z"
+memo_id = "50485"
+prime_sponsor = "cappelletti"
+session_year = "2027"
+text = """
+Access to consistent, high-quality maternal health care remains a challenge for many individuals in Pennsylvania, especially in rural areas where hospitals and maternity wards are continuing to close at alarming rates. For those who live far from a provider, face transportation, and/or financial barriers, receiving timely prenatal and postpartum care can be difficult and unaffordable.
+
+In the near future, we will introduce legislation to create a Maternal Health Monitoring Pilot Program in Pennsylvania to support remote patient monitoring for gestational hypertension and gestational diabetes. By implementing remote monitoring, we can help ensure individuals receive the care they need while minimizing barriers to access.
+
+Remote patient monitoring has been shown to improve health outcomes, reduce maternal mortality, and lower the overall cost of care. This program will allow providers to track key health indicators in real time, intervening early when complications arise, and ensuring better support for expecting and postpartum parents.
+
+Please join us in supporting this critical initiative to expand maternal health care access in Pennsylvania by co-sponsoring this legislation."""
+title = "Establishing a Remote Maternal Health Monitoring Program"
+url = "https://www.palegis.us/senate/co-sponsorship/memo?memoID=50485"
+
+[[sponsors]]
+district = "17"
+member_id = "cappelletti"
+palegis_bio_id = "1923"
+palegis_name = "Amanda Cappelletti"
+party = "D"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+district = "27"
+member_id = "culver"
+palegis_bio_id = "1202"
+palegis_name = "Lynda Schlegel Culver"
+party = "R"
+role = "prime"
+seq = 1
+
+[[sponsors]]
+district = "11"
+member_id = "culver"
+palegis_bio_id = "1202"
+palegis_name = "Judith Schwank"
+party = "D"
+role = "prime"
+seq = 2

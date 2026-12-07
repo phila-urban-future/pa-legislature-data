@@ -1,0 +1,40 @@
+chamber = "senate"
+circulated_date = "2026-12-07"
+circulated_to = "All Senate Members"
+circulated_utc = "2026-12-07T16:03:00Z"
+last_updated_utc = "2026-12-07T16:07:00Z"
+memo_id = "50495"
+prime_sponsor = "ward_judy"
+session_year = "2027"
+text = """
+Soon we plan to reintroduce legislation that will help our Commonwealth’s small businesses by allowing them to use the Net Operating Loss deduction. This was Senate Bill 722 of the 2025-26 session.
+
+The option of using various tax strategies is critical to small businesses, as they lack the ability of large business enterprises to access capital. The use of tax strategies gives these small businesses greater control over their financial positions. For example, if an owner sells some personal items to help the business make payroll, that owner can take the business loss against his or her tax bill created by selling the personal items.
+
+The Tax Reform Code of 1971 allows corporate taxpayers to deduct Pennsylvania losses in one year from Pennsylvania income in subsequent years, with limitations on the length of the carry forward period and the amount that is allowed to be carried.
+
+This legislation gives our small business owners this accounting tool, which is currently available to their large, corporate counterparts, and thus helps to create parity and fairness between these two groups. Our small businesses are the backbone of our economy, and they should be allowed the same tax advantages as large businesses.
+
+Co-sponsors of Senate Bill 722 were Senators Bartolotta, Brooks, Laughlin, Phillips-Hill, Hutchinson, Miller, Baker, Dush, Stefano and Robinson.
+
+Please join us in co-sponsoring this important legislation."""
+title = "Net Operating Loss for Small Business"
+url = "https://www.palegis.us/senate/co-sponsorship/memo?memoID=50495"
+
+[[sponsors]]
+district = "30"
+member_id = "ward_judy"
+palegis_bio_id = "1683"
+palegis_name = "Judy Ward"
+party = "R"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+district = "34"
+member_id = "rothman"
+palegis_bio_id = "1733"
+palegis_name = "Greg Rothman"
+party = "R"
+role = "prime"
+seq = 1

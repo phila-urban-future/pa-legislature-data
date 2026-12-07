@@ -1,0 +1,35 @@
+chamber = "house"
+circulated_date = "2026-12-07"
+circulated_to = "All House Members"
+circulated_utc = "2026-12-07T16:35:00Z"
+memo_id = "50500"
+prime_sponsor = "solomon"
+session_year = "2027"
+text = """
+As public servants, we are elected to represent our constituents and promote the general welfare of our communities. Every public official has a responsibility to fulfill the duties of their office with integrity. However, when an official is found guilty of criminal conduct related to their responsibilities, public trust in that office can be damaged.
+
+To ensure greater accountability, we will be introducing a constitutional amendment requiring the removal of civil officers following a finding or verdict of guilt, an admission or plea of guilt, or a plea of no contest to a crime related to improper conduct or that would render them ineligible to hold office. Under current case law, removal is required only after sentencing rather than upon a finding of guilt.
+
+Allowing an official to remain in office under these circumstances can distract from important government responsibilities. Pennsylvanians deserve to know that those entrusted with public office are held to the highest standards of accountability.
+
+Please join us in co-sponsoring this constitutional amendment to strengthen accountability among public officials and uphold the trust placed in them by the people they serve."""
+title = "Strengthening Accountability for Public Officials Convicted of Crimes"
+url = "https://www.palegis.us/house/co-sponsorship/memo?memoID=50500"
+
+[[sponsors]]
+district = "202"
+member_id = "solomon"
+palegis_bio_id = "1761"
+palegis_name = "Jared Solomon"
+party = "D"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+district = "181"
+member_id = "kenyatta"
+palegis_bio_id = "1860"
+palegis_name = "Malcolm Kenyatta"
+party = "D"
+role = "prime"
+seq = 1

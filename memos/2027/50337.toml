@@ -2,6 +2,7 @@ chamber = "house"
 circulated_date = "2026-12-04"
 circulated_to = "All House Members"
 circulated_utc = "2026-12-04T13:38:00Z"
+last_updated_utc = "2026-12-04T20:52:00Z"
 memo_id = "50337"
 prime_sponsor = "webster"
 session_year = "2027"
@@ -49,3 +50,12 @@ palegis_name = "Ben Waxman"
 party = "D"
 role = "prime"
 seq = 3
+
+[[sponsors]]
+district = "181"
+member_id = "waxman"
+palegis_bio_id = "1981"
+palegis_name = "Malcolm Kenyatta"
+party = "D"
+role = "prime"
+seq = 4

@@ -1,0 +1,36 @@
+chamber = "senate"
+circulated_date = "2026-12-07"
+circulated_to = "All Senate Members"
+circulated_utc = "2026-12-07T15:22:00Z"
+last_updated_utc = "2026-12-07T15:25:00Z"
+memo_id = "50490"
+prime_sponsor = "cappelletti"
+session_year = "2027"
+text = """
+The U.S. Supreme Court's decision in Dobbs v Jackson Women’s Health, declaring the U.S. Constitution confers no right to an abortion, has led to total or near total bans on abortion in many states. Nearly one in three women aged 15 to 44 live in states where abortion is banned or mostly banned. Women in these states are being denied urgent, and in some cases lifesaving, medical care.
+
+We will soon be introducing a package of bills to ensure the Commonwealth is not complicit in other states’ efforts to attack bodily autonomy. While we cannot prevent other states from criminalizing abortion, we can protect individuals seeking and providing reproductive health services in the Commonwealth. We can take a stance against the use of our criminal justice system from assisting in those prosecutions.
+
+Former Governor Wolf issued an executive order to protect persons seeking reproductive health care services in Pennsylvania and medical professionals offering those services from discipline in other states. However, legislation is needed to codify these protections and to reach beyond what the Governor can authorize. These bills also protect the privacy of providers and patients and prevent our medical boards and insurance companies from taking adverse action against providers who give out-of-state patients abortions that are legal in the Commonwealth.
+
+Taken together, these measures will ensure that everybody within our borders is protected in their right to access an abortion and the doctors and nurses who provide it are freely able to provide health care. Please join us in standing up for of the health and human rights of all Americans by cosponsoring these bills."""
+title = "Abortion Protections Package"
+url = "https://www.palegis.us/senate/co-sponsorship/memo?memoID=50490"
+
+[[sponsors]]
+district = "17"
+member_id = "cappelletti"
+palegis_bio_id = "1923"
+palegis_name = "Amanda Cappelletti"
+party = "D"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+district = "11"
+member_id = "schwank"
+palegis_bio_id = "1234"
+palegis_name = "Judith Schwank"
+party = "D"
+role = "prime"
+seq = 1

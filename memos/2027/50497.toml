@@ -1,0 +1,27 @@
+chamber = "senate"
+circulated_date = "2026-12-07"
+circulated_to = "All Senate Members"
+circulated_utc = "2026-12-07T16:07:00Z"
+last_updated_utc = "2026-12-07T16:09:00Z"
+memo_id = "50497"
+prime_sponsor = "brooks"
+session_year = "2027"
+text = """
+I will be reintroducing Senate Bill 821 of the 2025-2026 legislative session, which establishes a tax credit for taxes owed to the state Department of Revenue by Pennsylvania National Guard members.
+
+The tax credit would apply to both Army and Air National Guardsmen and women who are residents of the Commonwealth, have at least two years of service as a member of one of the two services, and are active members of either the Air or Army National Guard when they sign their tax return.
+
+Once the service member has completed two years of service with either the Pennsylvania Air or Army National Guard, and is otherwise qualified as described above, the service member may claim a $500 tax credit.
+
+Please join me in cosponsoring this important piece of legislation. Our Air and Army National Guard members deserve as much support as we can give. Previous cosponsors included Senators Culver, Costa, Santarsiero, Miller and Kane."""
+title = "National Guard Service Tax Credit"
+url = "https://www.palegis.us/senate/co-sponsorship/memo?memoID=50497"
+
+[[sponsors]]
+district = "50"
+member_id = "brooks"
+palegis_bio_id = "1087"
+palegis_name = "Michele Brooks"
+party = "R"
+role = "prime"
+seq = 0

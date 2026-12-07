@@ -1,0 +1,24 @@
+chamber = "house"
+circulated_date = "2026-12-07"
+circulated_to = "All House Members"
+circulated_utc = "2026-12-07T16:54:00Z"
+memo_id = "50507"
+prime_sponsor = "mustello"
+session_year = "2027"
+text = """
+In the near future, I will be re-introducing legislation that will increase the number of signatures needed for a candidate to file to run for school board director to 100. Currently, the Pennsylvania Election Code of 1937 requires school board director candidates to collect only 10 signatures.
+
+In Pennsylvania, school boards, created by the General Assembly, serve as local legislative bodies for the public schools within the framework of state laws. In addition to the administrative responsibilities such as choosing curriculum and hiring a superintendent, school board directors have the ability to levy taxes and the fiscal responsibility to adopt a budget for the school district. It should be more challenging to get on the ballot for any individual who has the ability to levy taxes.
+
+Please join me in cosponsoring this legislation."""
+title = "Increasing the Signature Requirements for School Board Candidates"
+url = "https://www.palegis.us/house/co-sponsorship/memo?memoID=50507"
+
+[[sponsors]]
+district = "11"
+member_id = "mustello"
+palegis_bio_id = "1868"
+palegis_name = "Marci Mustello"
+party = "R"
+role = "prime"
+seq = 0

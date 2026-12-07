@@ -1,0 +1,42 @@
+chamber = "house"
+circulated_date = "2026-12-05"
+circulated_to = "All House Members"
+circulated_utc = "2026-12-05T19:28:00Z"
+memo_id = "50452"
+prime_sponsor = "chambers"
+session_year = "2027"
+text = """
+Pennsylvania helps lead our nation in farming, producing food, fiber, and material that feed, clothe, and shelter folks across our country; supporting over 600,000 jobs; and contributing over $132B annually to our commonwealth. Building on that strength, Pennsylvania’s Agriculture Innovation Fund, established in 2024, helps farmers and agribusinesses continue to prosper by adopting the latest technology, best management practices, and sustainable innovations to benefit both the environment and their bottom line.
+
+Pennsylvania is uniquely positioned to continue to lead into the future, with the highest number of farmers under the age of 35 in the nation. To keep agriculture growing, we must ensure that Pennsylvania farmers and agribusinesses have the tools and capital they need to adapt to rising costs, changing markets, and climate pressures. PA farmers have a long and proud legacy of innovation, and this matching grant program is helping more of them stay strong, competitive, and on the land. However, the available funding thus far has fallen far short of demand, with less than 15% of qualified applications being funded.
+
+Our legislation increases funding for the Agriculture Innovation Fund to meet growing demand and build on a proven, successful program that is already working. Investing in agricultural innovation strengthens local economies, supports family-owned farms and businesses, improves food security, and delivers a strong return for taxpayers."""
+title = "Supporting Farmers, Growing Pennsylvania (Former HB2468)"
+url = "https://www.palegis.us/house/co-sponsorship/memo?memoID=50452"
+
+[[sponsors]]
+district = "41"
+member_id = "chambers"
+palegis_bio_id = "2084"
+palegis_name = "Brad Chambers"
+party = "D"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+district = "194"
+member_id = "khan"
+palegis_bio_id = "1983"
+palegis_name = "Tarik Khan"
+party = "D"
+role = "prime"
+seq = 1
+
+[[sponsors]]
+district = "82"
+member_id = "khan"
+palegis_bio_id = "1983"
+palegis_name = "Paul Takac"
+party = "D"
+role = "prime"
+seq = 2

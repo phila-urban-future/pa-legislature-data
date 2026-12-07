@@ -1,0 +1,31 @@
+chamber = "senate"
+circulated_date = "2026-12-07"
+circulated_to = "All Senate Members"
+circulated_utc = "2026-12-07T15:59:00Z"
+last_updated_utc = "2026-12-07T16:06:00Z"
+memo_id = "50493"
+prime_sponsor = "ward_judy"
+session_year = "2027"
+text = """
+In the near future, I will reintroduce Senate Bill 959 from the 2025-26 session. This legislation directs insurance companies to pay a dentist directly for services rendered to a patient. This solution is known as “assignment of benefits.”
+
+Thirty other states have enacted similar legislation giving patients the right to choose their providers based on their preference, even if the dentist does not participate within the patient’s insurance plan.
+
+The bill specifically allows a patient to authorize payment of insurance benefits directly to the dental service provider in accordance with the provisions of their insurance policy. Payment to the dental service provider from the insurer may not exceed the amount that the insurer would otherwise have paid without the assignment of payment.
+
+Without assignment of benefits, patients are forced to pay for the full amount of the dental service up front – which can be cost-prohibitive – or the dentist may risk performing a service without guarantee of payment. Assignment of benefits remedies this situation for all parties and thus improves access to care.
+
+Senators who co-sponsored Senate Bill 959 were Senator Fontana, Phillips-Hill, Bartolotta, Laughlin and Costa.
+
+Please join me in co-sponsoring this important legislation."""
+title = "Assignment of Benefits"
+url = "https://www.palegis.us/senate/co-sponsorship/memo?memoID=50493"
+
+[[sponsors]]
+district = "30"
+member_id = "ward_judy"
+palegis_bio_id = "1683"
+palegis_name = "Judy Ward"
+party = "R"
+role = "prime"
+seq = 0

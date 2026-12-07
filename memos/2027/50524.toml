@@ -1,0 +1,61 @@
+chamber = "house"
+circulated_date = "2026-12-07"
+circulated_to = "All House Members"
+circulated_utc = "2026-12-07T17:32:00Z"
+last_updated_utc = "2026-12-07T17:33:00Z"
+memo_id = "50524"
+prime_sponsor = "scott"
+session_year = "2027"
+text = """
+Many of the products that we use on a daily basis, like cosmetics, dental floss, and menstrual products, contain per- and polyfluoroalkyl substances (PFAS,) which are a group of over 7,800 human-made chemicals that are used due to their ability to repel dirt, water, and grease. These chemicals, which do not break down in the environment, have been found to potentially cause serious health problems, such as cancer, immune system suppression, increased cholesterol levels, pregnancy-induced hypertension, liver damage, reduced fertility, and increased risk of thyroid disease.
+
+Unfortunately, many of the juvenile products that we use to care for our children also contain PFAS, and children may be at an even higher risk of PFAS-exposure as they are more likely to put PFAS-containing products in their mouths. Further, not only do products that contain PFAS expose individuals to risk, but they can also contaminate our drinking water, which further increases health risks. When PFAS-containing products end up in landfills, the PFAS can leach into groundwater, which can then contaminate drinking water supplies.
+
+To address the risk of PFAS exposure from commonly used items, we will be introducing legislation to prohibit the use of PFAS in cosmetics, dental floss, juvenile products, and menstrual products. The prohibition would not go into effect immediately to give manufacturers time to adjust. We ask that you join us in this effort to protect the health of Pennsylvanians by reducing the use of PFAS and helping to decrease the dangers we face from these chemicals."""
+title = "Protecting Pennsylvanians by Banning PFAS in Certain Products"
+url = "https://www.palegis.us/house/co-sponsorship/memo?memoID=50524"
+
+[[sponsors]]
+district = "54"
+member_id = "scott"
+palegis_bio_id = "1950"
+palegis_name = "Greg Scott"
+party = "D"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+district = "40"
+member_id = "mihalek"
+palegis_bio_id = "1830"
+palegis_name = "Natalie Mihalek"
+party = "R"
+role = "prime"
+seq = 1
+
+[[sponsors]]
+district = "194"
+member_id = "mihalek"
+palegis_bio_id = "1830"
+palegis_name = "Tarik Khan"
+party = "D"
+role = "prime"
+seq = 2
+
+[[sponsors]]
+district = "144"
+member_id = "khan"
+palegis_bio_id = "1983"
+palegis_name = "Brian Munroe"
+party = "D"
+role = "prime"
+seq = 3
+
+[[sponsors]]
+district = "33"
+member_id = "munroe"
+palegis_bio_id = "1972"
+palegis_name = "Mandy Steele"
+party = "D"
+role = "prime"
+seq = 4

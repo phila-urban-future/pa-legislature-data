@@ -1,0 +1,58 @@
+chamber = "house"
+circulated_date = "2026-12-07"
+circulated_to = "All House Members"
+circulated_utc = "2026-12-07T14:08:00Z"
+last_updated_utc = "2026-12-07T14:12:00Z"
+memo_id = "50467"
+prime_sponsor = "davidson"
+session_year = "2027"
+text = """
+In the near future, I, and my colleague, Representative Reichard, will each re-introduce a piece of legislation to modernize Pennsylvania’s Liquor Code to improve operational flexibility for licensees and better align our laws with current economic and community activity patterns.
+
+The first bill, as introduced by myself, establishes a new event permit framework for a wide range of licensees, including restaurants, clubs, breweries, wineries, and distilleries. Under this legislation:
+
+Eligible licensees may apply for permits to extend sales hours for specific events (up to 4:00 a.m. the following day).
+
+Permits are limited in number annually and subject to spacing requirements to prevent overuse.
+
+Applicants must provide advance notice to the Pennsylvania Liquor Control Board and local law enforcement.
+
+A structured fee system supports administration while minimizing burden on recurring applicants.
+
+Additionally, the legislation clarifies existing restrictions in the Liquor Code to ensure consistency with the new permitting structure and eliminate ambiguity around lawful sales hours.
+
+The second bill, as introduced by Representative Reichard, updates Sunday sales hours for liquor licensees by allowing hotel and restaurant licensees to begin sales at 7:00 A.M. rather than 9:00 A.M. with the appropriate permit. This change reflects evolving consumer behavior, supports businesses that serve early-morning patrons, and brings Pennsylvania more in line with neighboring states.
+
+Together, these bills:
+
+Support Pennsylvania’s hospitality, tourism, and small business sectors
+
+Provide clear, predictable rules for special events and community gatherings
+
+Enhance regulatory oversight while offering reasonable flexibility
+
+Modernize outdates provisions of the Liquor Code to reflect current realities
+
+These reforms strike a balance between economic growth, public safety, and responsible alcohol service.
+
+Please join me in cosponsoring this commonsense update to Pennsylvania law."""
+title = "Modernizing Liquor Code Sales Hours and Establishing Event Permits"
+url = "https://www.palegis.us/house/co-sponsorship/memo?memoID=50467"
+
+[[sponsors]]
+district = "103"
+member_id = "davidson"
+palegis_bio_id = "2031"
+palegis_name = "Nathan Davidson"
+party = "D"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+district = "90"
+member_id = "reichard"
+palegis_bio_id = "2028"
+palegis_name = "Chad Reichard"
+party = "R"
+role = "prime"
+seq = 1

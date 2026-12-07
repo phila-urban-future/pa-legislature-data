@@ -1,0 +1,45 @@
+chamber = "house"
+circulated_date = "2026-12-07"
+circulated_to = "All House Members"
+circulated_utc = "2026-12-07T14:10:00Z"
+last_updated_utc = "2026-12-07T14:11:00Z"
+memo_id = "50466"
+prime_sponsor = "davidson"
+session_year = "2027"
+text = """
+Under current law, county correctional institutions are inspected by the Department of Corrections every 12 to 24 months to determine whether they are in compliance with minimum health and safety standards for food service. State correctional institutions are inspected and audited by the department’s Food Services Division. However, it has come to my attention that facilities in Dauphin County and other counties are not being inspected by food safety experts, putting the health and safety of incarcerated individuals in jeopardy.
+
+To guarantee that both state and county correctional institutions are abiding by minimum health and safety requirements in the storage, preparation and serving of food, I will be introducing legislation that would direct the Department of Agriculture to perform health and safety inspections of these institutions and publish the results of these inspections publicly.
+
+Correctional institutions have a duty to protect the fundamental well-being of incarcerated individuals – not to mention the correctional officers and other staff who often eat the same meals – from foodborne illnesses and other environmental hazards. Failure to do so would constitute a cruel and unusual punishment under the Eighth Amendment of the U.S. Constitution.
+
+I look forward to your support for this basic level of assurance that our correctional institutions are upholding their constitutional obligations and that they are maintaining a minimum set of health and safety standards for food storage, preparation, and service."""
+title = "Guaranteeing Health and Safety Standards in Prison Kitchens"
+url = "https://www.palegis.us/house/co-sponsorship/memo?memoID=50466"
+
+[[sponsors]]
+district = "103"
+member_id = "davidson"
+palegis_bio_id = "2031"
+palegis_name = "Nathan Davidson"
+party = "D"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+district = "104"
+member_id = "madsen"
+palegis_bio_id = "1959"
+palegis_name = "Dave Madsen"
+party = "D"
+role = "prime"
+seq = 1
+
+[[sponsors]]
+district = "182"
+member_id = "madsen"
+palegis_bio_id = "1959"
+palegis_name = "Ben Waxman"
+party = "D"
+role = "prime"
+seq = 2

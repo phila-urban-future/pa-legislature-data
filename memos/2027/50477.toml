@@ -1,0 +1,26 @@
+chamber = "senate"
+circulated_date = "2026-12-07"
+circulated_to = "All Senate Members"
+circulated_utc = "2026-12-07T14:50:00Z"
+memo_id = "50477"
+prime_sponsor = "gebhard"
+session_year = "2027"
+text = """
+In the near future I plan to reintroduce SB 1255 from last session. It was co-sponsored by Senators Bartolotta, Fontana, Rothman, Baker, Stefano, and J. Ward.
+
+Currently in Pennsylvania, employees receiving tips or gratuities for performing their job duties must claim those funds as compensation for Pennsylvania’s personal income tax. Elimination of this tax has gained bi-partisan support at the federal and state level. There have been multiple congressional bills introduced on this matter. This is an easy bipartisan issue Pennsylvania should follow.
+
+It is imperative that we provide tax relief for the citizens of this Commonwealth. Pennsylvania’s tipped workers are some of the hardest workers in the nation and they deserve to keep more of the money they earn in their pockets.
+
+Please join me in helping to provide tax relief for Pennsylvania’s service industry workers."""
+title = "No Tax on Tips"
+url = "https://www.palegis.us/senate/co-sponsorship/memo?memoID=50477"
+
+[[sponsors]]
+district = "48"
+member_id = "gebhard"
+palegis_bio_id = "1928"
+palegis_name = "Chris Gebhard"
+party = "R"
+role = "prime"
+seq = 0

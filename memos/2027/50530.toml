@@ -1,0 +1,41 @@
+chamber = "senate"
+circulated_date = "2026-12-07"
+circulated_to = "All Senate Members"
+circulated_utc = "2026-12-07T18:03:00Z"
+memo_id = "50530"
+prime_sponsor = "kearney"
+session_year = "2027"
+text = """
+In the near future, we will introduce legislation to grow livable, accessible, and more affordable communities by incentivizing multi-family home construction and redevelopment in areas that are best suited for it – near major transportation stops. To grow Pennsylvania and its economy, we need to attract new residents and companies with affordable and diverse housing choices.
+
+Pennsylvania is facing a critical housing shortage. By some estimates, Pennsylvania has a shortage of approximately 185,000 homes, and the state ranked 44th out of 50 states for the rate of housing built between 2017 and 2023, according to the Pew Research Center. The commonwealth is not building enough housing to meet the demand, causing home prices and rents to skyrocket and placing a financial burden on too many residents, including income-limited seniors.
+
+We need to build our way out of this hole so fewer Pennsylvanians are cost-burdened by housing. But rather than promoting more expensive housing types sprawled out across Pennsylvania’s dwindling prime agricultural lands, our policies should make it easier to build housing where we have existing infrastructure and easy transportation access to job centers, education, and healthcare.
+
+Transit-oriented communities are in high demand for young families and employers that we want to attract to and keep in Pennsylvania, as well as older adults seeking more affordable and high-quality ways to live and move. Fixed-route public transit serves 38 of Pennsylvania’s 67 counties. Multi-family housing and public transit are a natural combination that benefit each other – adding fare-paying riders to transit systems and nearby affordable mobility to residents.
+
+Transit-oriented housing takes advantage of Pennsylvania’s underutilized economic assets: our walkable Main Streets and the transit systems that support them. It is an important revitalization strategy for many of our core communities and downtowns. Incentivizing this more traditional community development also provides more opportunities for in-person socializing in an increasingly digital world, as well as cultural events that help our towns and cities thrive. Finally, it can provide new revenue streams to agencies by allowing them to repurpose underutilized property they own, helping stabilize and grow service where it is most needed.
+
+Although state governments cannot lower interest rates or bring down the cost of construction materials, we can make it simpler and timelier for builders to plan, design, and get shovels in the ground – saving on costs that currently are ultimately paid for by homebuyers and renters. This legislation incentivizes transit-oriented housing by setting goals for municipal zoning that allows for multifamily housing within walking distance of a transit station – such as a regional rail stop, a transit center, or a subway station.
+
+Transit-oriented communities are vital for the future of our cities and towns, and our neighbors across the Commonwealth. Please join us in growing Pennsylvania by making it easier to build more homes where they make the most sense."""
+title = "Transit-Oriented Housing"
+url = "https://www.palegis.us/senate/co-sponsorship/memo?memoID=50530"
+
+[[sponsors]]
+district = "26"
+member_id = "kearney"
+palegis_bio_id = "1800"
+palegis_name = "Timothy Kearney"
+party = "D"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+district = "1"
+member_id = "saval"
+palegis_bio_id = "1921"
+palegis_name = "Nikil Saval"
+party = "D"
+role = "prime"
+seq = 1

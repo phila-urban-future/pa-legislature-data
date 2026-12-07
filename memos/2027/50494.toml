@@ -1,0 +1,36 @@
+chamber = "senate"
+circulated_date = "2026-12-07"
+circulated_to = "All Senate Members"
+circulated_utc = "2026-12-07T16:02:00Z"
+last_updated_utc = "2026-12-07T16:03:00Z"
+memo_id = "50494"
+prime_sponsor = "brooks"
+session_year = "2027"
+text = """
+In the near future, we will be reintroducing Senate Bill 526 of last session to help our local communities recruit and retain volunteer firefighters and volunteer emergency medical technicians (EMTs) by creating a state tax credit for active volunteer firefighters and volunteer EMTs.
+
+A volunteer firefighter or volunteer EMT who has been active for two years will qualify for a $500 tax credit for taxes owed to the state Department of Revenue. In order to qualify, the volunteer firefighter or volunteer EMT must be a resident of the Commonwealth and an active member of a volunteer fire company or a nonprofit emergency medical services organization at the time their tax return is filed.
+
+Senate Bill 526 of the 2025-2026 legislative session was cosponsored by Senators Hutchinson, Langerholc, Fontana, Phillips-Hill, Mastriano, Bartolotta, Costa, Robinson, Boscola, Culver, Santarsiero, J. Ward, Tartaglione, Stefano, Kane, Dush and Collett.
+
+We hope you will join us in cosponsoring this legislation. Our volunteer fire companies and nonprofit emergency medical services organizations are in a state of crisis, with the ranks of volunteer firefighters and volunteer EMTS available to answer emergency calls dwindling to alarming lows. This tax credit is one way to help attract and keep those who willingly and unselfishly serve and protect the people and property in our communities."""
+title = "State Tax Credit for Volunteer Firefighters and Volunteer Emergency Medical Technicians"
+url = "https://www.palegis.us/senate/co-sponsorship/memo?memoID=50494"
+
+[[sponsors]]
+district = "50"
+member_id = "brooks"
+palegis_bio_id = "1087"
+palegis_name = "Michele Brooks"
+party = "R"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+district = "48"
+member_id = "gebhard"
+palegis_bio_id = "1928"
+palegis_name = "Chris Gebhard"
+party = "R"
+role = "prime"
+seq = 1

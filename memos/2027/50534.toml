@@ -1,0 +1,86 @@
+chamber = "senate"
+circulated_date = "2026-12-07"
+circulated_to = "All Senate Members"
+circulated_utc = "2026-12-07T18:20:00Z"
+last_updated_utc = "2026-12-07T18:25:00Z"
+memo_id = "50534"
+prime_sponsor = "phillips_hill"
+session_year = "2027"
+text = """
+In the near future, we will reintroduce Senate Bill 474 from last session to establish zero-based budgeting (ZBB), which would require every state agency to justify each dollar of spending through intensive and recurring budget reviews.
+
+Pennsylvania cannot afford to continue budgeting on autopilot. According to the Independent Fiscal Office (IFO)
+
+,
+
+the Commonwealth's General Fund surplus is depleted, and the enacted $52.17 billion budget still leaves Pennsylvania facing an underlying $5 billion structural deficit, a shortfall projected to grow to $7.4 billion by FY 2031–32.
+
+ZBB is a proven solution that requires justification of every dollar starting at zero rather than treating the previous year's spending as a guaranteed baseline. Research from McKinsey shows that organizations properly implementing ZBB reduce administrative and overhead costs by 10% to 25% (
+
+Five_myths_and_realities_about_zero based_budgeting.pdf
+
+), while public-sector analyses from the James Madison Institute find that gov
+
+O - Releases
+
+.ernments using ZBB routinely achieve 10% to 20% sustainable cost reductions without sacrificing core services. States like Georgia, Texas, and North Carolina have already turned to ZBB to bring discipline to taxpayer dollars.
+
+Every Dollar Justified: A Zero-Based Budgeting Handbook for Local Governments - James Madison Institute
+
+.
+
+Our bill will establish a five-year cycle by which twenty percent of all state programs will develop a zero-based budget every year. Each agency will be required to develop and submit a zero-base budget with the following components:
+
+A brief description of the mission of the agency and of its discrete activities.
+
+The statutory or legal justification for the agency and each activity.
+
+A quantitative estimate of any adverse impacts that could reasonably be expected should activities be discontinued, together with a full description of the methods by which the adverse impact is estimated.
+
+An itemized account of expenditures that would be required to maintain agency activity at the minimum level of service required by the statutory authority, together with a concise statement of the quantity and quality of services required at that minimum level.
+
+An itemized account of expenditures required to maintain agency activities at current levels of service, together with a concise statement of the quantity and quality of services being provided.
+
+A ranking of all activities that shows the relative contribution of each activity at current service levels to the overall goals and purposes of the agency.
+
+The legislature should require more intensive reviews of state agency spending, and evaluate the necessity, benefits and contributions of state programs. We must change how we budget the people of Pennsylvania’s hard-earned money. Please join us in cosponsoring this important legislation.
+
+Previous cosponsors include Senators Rothman, Hutchinson, Stefano, J. Ward, and Mastriano."""
+title = "Establishing Zero-Based Budgeting in Pennsylvania"
+url = "https://www.palegis.us/senate/co-sponsorship/memo?memoID=50534"
+
+[[sponsors]]
+district = "28"
+member_id = "phillips_hill"
+palegis_bio_id = "1801"
+palegis_name = "Kristin Phillips-Hill"
+party = "R"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+district = "31"
+member_id = "keefer"
+palegis_bio_id = "1748"
+palegis_name = "Dawn Keefer"
+party = "R"
+role = "prime"
+seq = 1
+
+[[sponsors]]
+district = "49"
+member_id = "keefer"
+palegis_bio_id = "1748"
+palegis_name = "Daniel Laughlin"
+party = "R"
+role = "prime"
+seq = 2
+
+[[sponsors]]
+district = "25"
+member_id = "laughlin"
+palegis_bio_id = "1766"
+palegis_name = "Cris Dush"
+party = "R"
+role = "prime"
+seq = 3

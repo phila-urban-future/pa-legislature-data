@@ -1,0 +1,36 @@
+chamber = "house"
+circulated_date = "2026-12-07"
+circulated_to = "All House Members"
+circulated_utc = "2026-12-07T14:49:00Z"
+last_updated_utc = "2026-12-07T14:51:00Z"
+memo_id = "50479"
+prime_sponsor = "harkins"
+session_year = "2027"
+text = """
+Under the County Pension Law, County Retirement Boards are required to review supplemental benefits provided to county annuitants at least once every three years. However, the law does not permit pension boards to determine the amount of any benefit increase. Instead, any increase must equal the percentage change in the Consumer Price Index for All Urban Consumers (CPI-U) for the Pennsylvania, New Jersey, Delaware, and Maryland region during the applicable review period. While this requirement is intended to help county retirees maintain the purchasing power of their benefits, it can result in substantial additional costs for counties and, ultimately, local taxpayers.
+
+To address this issue, we are introducing legislation to amend the County Pension Law to permit pension boards to grant smaller increases in supplemental benefits when appropriate, rather than requiring any increase to equal the applicable CPI-U adjustment. This proposal would provide counties with greater flexibility to manage pension costs while continuing to support county retirees through supplemental benefit increases.
+
+Please join us in supporting this commonsense legislation.
+
+Attachment - opens in a new tab"""
+title = "Updating the County Pension Law"
+url = "https://www.palegis.us/house/co-sponsorship/memo?memoID=50479"
+
+[[sponsors]]
+district = "1"
+member_id = "harkins"
+palegis_bio_id = "1081"
+palegis_name = "Patrick Harkins"
+party = "D"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+district = "2"
+member_id = "merski"
+palegis_bio_id = "1822"
+palegis_name = "Robert Merski"
+party = "D"
+role = "prime"
+seq = 1

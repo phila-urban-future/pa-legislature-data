@@ -1,0 +1,77 @@
+chamber = "senate"
+circulated_date = "2026-12-07"
+circulated_to = "All Senate Members"
+circulated_utc = "2026-12-07T18:25:00Z"
+memo_id = "50537"
+prime_sponsor = "street"
+session_year = "2027"
+text = """
+In the near future, I will reintroduce the ‘8 Can’t Wait’ legislation championed by my colleague Senator Vincent Hughes creating an explicit standard for use of force by Pennsylvania law enforcement officials. For too long we have ignored the racialized character of police violence and the growing body of research that shows the risk of being killed by police is largely predicated on one’s race. For too long we have tolerated policies that do little to prevent these atrocious instances of police violence from occurring. The recent deaths of unarmed black and brown people have only highlighted the need to address these systematically unfair and inadequate policies.
+
+According to data from Mapping Police Violence, in the U.S., black people are 2.9 times more likely to be killed by police than white people. In Pennsylvania, it is 4.7 times more likely. These statistics continue to be consistent with a 2019 collaborative research article by Rutgers University, Washington University in St. Louis, and University of Michigan, that found among all groups, black men and boys face the highest lifetime risk of being killed by police, which amounts to one in every 1,000 black men being killed by police. For young men of color, police use of force is among the leading causes of death.
+
+The standard shall include eight requirements:
+
+Requiring the exhaustion of all reasonable alternatives before using force;
+
+Requiring the use of force be reported, including when force has been threatened but not used;
+
+Banning chokeholds and strangleholds;
+
+Establishing a use of force continuum that limits the type of force and weapons that can be used for specific types of resistance;
+
+Requiring the use of de-escalation measures prior to the use of force;
+
+Establishing a duty to intervene and stop excessive force by another officer, as well as immediately reporting incidents to a supervisor;
+
+Banning shooting at a moving vehicle; and
+
+Requiring a warning be given prior to the use of fatal force.
+
+A 2016
+
+study
+
+entitled “Examining the Role of Use of Force Policies in Ending Police Violence,” found that if police departments implemented all eight of the use of force policies recommended, it would result in 72% fewer people being killed on average than departments with none of the policies in place.
+
+Please join me as a cosponsor of this this needed comprehensive reform to bring about the change people across our Commonwealth demand and deserve.
+
+--
+
+Previous Introductions:
+
+SB46
+
+(2025),
+
+SB66
+
+(2023),
+
+SB45
+
+(2021),
+
+SB1020
+
+(2020)"""
+title = "8 Can't Wait"
+url = "https://www.palegis.us/senate/co-sponsorship/memo?memoID=50537"
+
+[[sponsors]]
+district = "3"
+member_id = "street"
+palegis_bio_id = "1767"
+palegis_name = "Sharif Street"
+party = "D"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+district = "7"
+member_id = "hughes"
+palegis_bio_id = "152"
+palegis_name = "Vincent Hughes"
+party = "D"
+role = "prime"
+seq = 1

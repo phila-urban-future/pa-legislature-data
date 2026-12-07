@@ -1,0 +1,43 @@
+chamber = "house"
+circulated_date = "2026-12-07"
+circulated_to = "All House Members"
+circulated_utc = "2026-12-07T16:55:00Z"
+last_updated_utc = "2026-12-07T16:56:00Z"
+memo_id = "50509"
+prime_sponsor = "prokopiak"
+session_year = "2027"
+text = """
+For residents with life-sustaining equipment that supports vital organ functions, maintains life, or provides necessary mobility, preparation is key for a potential power outage so that it does not interrupt their life sustaining services. By creating a voluntary registry for residents with medical needs and life-sustaining devices, utility companies would be better able to serve their customers when or if a power outage occurs.
+
+For this reason, we will be introducing legislation that requires utility companies to maintain a list of residents with life-sustaining services, backup-power needs, emergency contacts, and outage-priority information that must be updated every quarter. This registry would provide residents with the option to voluntarily be added to a registry so that they could receive notifications about an outage. Additionally, this legislation would create a grant program for generators and battery packs for residents with life-sustaining equipment and prohibit utilities from cutting off their service for nonpayment for up to a year. With other states passing similar legislation after one of their residents has tragically passed, we must continue to act proactively to protect Pennsylvanians.
+
+Please join us in co-sponsoring this important bill to protect Pennsylvanians on life-sustaining equipment."""
+title = "Electric Outage Notifications for Residents with Life-Sustaining Equipment"
+url = "https://www.palegis.us/house/co-sponsorship/memo?memoID=50509"
+
+[[sponsors]]
+district = "140"
+member_id = "prokopiak"
+palegis_bio_id = "2017"
+palegis_name = "Jim Prokopiak"
+party = "D"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+district = "168"
+member_id = "borowski"
+palegis_bio_id = "1977"
+palegis_name = "Lisa Borowski"
+party = "D"
+role = "prime"
+seq = 1
+
+[[sponsors]]
+district = "151"
+member_id = "borowski"
+palegis_bio_id = "1977"
+palegis_name = "Melissa Cerrato"
+party = "D"
+role = "prime"
+seq = 2

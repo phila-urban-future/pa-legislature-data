@@ -1,0 +1,36 @@
+chamber = "house"
+circulated_date = "2026-12-07"
+circulated_to = "All House Members"
+circulated_utc = "2026-12-07T18:19:00Z"
+last_updated_utc = "2026-12-07T18:25:00Z"
+memo_id = "50535"
+prime_sponsor = "hill_evans"
+session_year = "2027"
+text = """
+Currently there are over 800,000 social workers serving communities across our nation, with projections showing continued growth in the field, estimated at around 6-7%. To recognize their invaluable contributions, we will be introducing a resolution designating March 2027 as “National Social Work Month” in Pennsylvania.
+
+Every day, social workers empower individuals, families, and communities to address challenges and reach their full potential. Their impact extends into schools, hospitals, the military, child welfare agencies, community centers, and all levels of government. From aiding veterans’ transitions to civilian life, to fortifying struggling families, to connecting people with transformative services, social workers play a crucial role in strengthening our communities.
+
+As economic inequality grows, health disparities widen, and our population ages, social workers have become more indispensable than ever throughout the United States and Pennsylvania.
+
+Please join us in honoring these professionals’ vital work by co-sponsoring this resolution. Thank you for your consideration."""
+title = 'Recognizing March 2027 as "National Social Work Month" in Pennsylvania'
+url = "https://www.palegis.us/house/co-sponsorship/memo?memoID=50535"
+
+[[sponsors]]
+district = "95"
+member_id = "hill_evans"
+palegis_bio_id = "1749"
+palegis_name = "Carol Hill-Evans"
+party = "D"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+district = "19"
+member_id = "abney"
+palegis_bio_id = "1933"
+palegis_name = "Aerion Abney"
+party = "D"
+role = "prime"
+seq = 1

@@ -1,0 +1,25 @@
+chamber = "senate"
+circulated_date = "2026-12-07"
+circulated_to = "All Senate Members"
+circulated_utc = "2026-12-07T18:24:00Z"
+last_updated_utc = "2026-12-07T18:25:00Z"
+memo_id = "50536"
+prime_sponsor = "street"
+session_year = "2027"
+text = """
+In the near future, I will introduce a legislative package aimed at improving conditions within our Commonwealth’s correctional facilities to protect the health, safety, dignity, and civic participation of incarcerated individuals, and promote more humane and effective correctional policies.
+
+Our Commonwealth’s correctional system should prioritize rehabilitation, public safety, and basic human dignity. Individuals who are incarcerated remain members of our communities and deserve access to adequate healthcare, communication with loved ones, safe living conditions, and meaningful opportunities to participate in civic life. This package advances a comprehensive approach to prison reform by addressing barriers to medical care, family communication, food safety, democratic participation, and fair political representation.
+
+Please join me in cosponsorship."""
+title = "Prison Reform Package"
+url = "https://www.palegis.us/senate/co-sponsorship/memo?memoID=50536"
+
+[[sponsors]]
+district = "3"
+member_id = "street"
+palegis_bio_id = "1767"
+palegis_name = "Sharif Street"
+party = "D"
+role = "prime"
+seq = 0

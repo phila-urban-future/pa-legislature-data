@@ -1,0 +1,36 @@
+chamber = "house"
+circulated_date = "2026-12-07"
+circulated_to = "All House Members"
+circulated_utc = "2026-12-07T14:47:00Z"
+last_updated_utc = "2026-12-07T14:48:00Z"
+memo_id = "50474"
+prime_sponsor = "harkins"
+session_year = "2027"
+text = """
+We are introducing legislation to clarify the Mechanics' Lien Law of 1963 in response to a recent Pennsylvania Superior Court decision. In R.A. Greig Equipment Company v. Mark Erie Hospitality, LLC, the court considered whether a heavy equipment rental company was entitled to a mechanics' lien after a customer allegedly damaged rented construction equipment and failed to pay rental fees. The court ultimately ruled that the rental company was not entitled to a lien, concluding that the equipment and unpaid rental charges did not qualify as "materials" under the statute because they were not physically incorporated into the completed improvement.
+
+Our legislation would clarify that materials subject to a mechanics' lien need not be physically incorporated into the final structure. Under Section 201 of the Mechanics' Lien Law, "materials" are defined to include building materials and supplies, as well as fixtures, machinery, and equipment reasonably necessary to and incorporated into an improvement. This amendment would expressly provide that rented equipment reasonably necessary for the construction of an improvement qualifies as "materials" for purposes of the law.
+
+Please join us in cosponsoring this legislation, which will address an inequitable result identified by the court's decision and ensure that construction equipment rental companies receive the protections intended under the Mechanics' Lien Law.
+
+Attachment - opens in a new tab"""
+title = "Revising the Mechanics’ Lien Law of 1963"
+url = "https://www.palegis.us/house/co-sponsorship/memo?memoID=50474"
+
+[[sponsors]]
+district = "1"
+member_id = "harkins"
+palegis_bio_id = "1081"
+palegis_name = "Patrick Harkins"
+party = "D"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+district = "2"
+member_id = "merski"
+palegis_bio_id = "1822"
+palegis_name = "Robert Merski"
+party = "D"
+role = "prime"
+seq = 1

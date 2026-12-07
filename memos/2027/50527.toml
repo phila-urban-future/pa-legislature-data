@@ -1,0 +1,54 @@
+chamber = "senate"
+circulated_date = "2026-12-07"
+circulated_to = "All Senate Members"
+circulated_utc = "2026-12-07T17:55:00Z"
+memo_id = "50527"
+prime_sponsor = "phillips_hill"
+session_year = "2027"
+text = """
+In the near future, we will reintroduce Senate Bill 1491 that establishes clear criteria for siting new high-voltage electric transmission facilities while standardizing the co-location process with the Pennsylvania Department of Transportation (PennDOT) and Pennsylvania Turnpike highway rights-of-way.
+
+Agriculture remains a leading economic driver in the Commonwealth, contributing $132 billion annually. However, our critical multi-million-dollar public investments in preserved farmland are increasingly targeted by utility companies utilizing eminent domain for interstate high-voltage transmission lines. Furthermore, the Commonwealth faces escalating demands for electric generation resources and grid reliability. By utilizing existing transportation corridors for new transmission line deployment, this bill will accelerate grid modernization, shield our independent agricultural communities from losing their property, and reduce regulatory gridlock that slows critical utility expansion.
+
+This legislation will do several things:
+
+Imposes a strict statutory preference order for siting new electric transmission facilities.
+
+Explicitly directs the Pennsylvania Public Utility Commission (PUC) and grid developers to avoid Agricultural Security Areas and lands under active agricultural conservation easements.
+
+Streamlines the placement and maintenance of high-voltage transmission lines directly along state highways, federally aided routes, and interstate highways.
+
+Pennsylvania leads the nation in permanently preserved farms. Yet, when utility grids expand through new routes, family farms are forced into costly eminent domain battles that strip away development rights and threaten multi-generational business operations. Co-locating utility infrastructure along existing highway infrastructure is a common-sense alternative that can speed the permitting process, keep project costs in-check, and lessen the burden on private landowners.
+
+Please join us in cosponsoring this important piece of legislation.
+
+Previous cosponsors include Senators Hutchinson and Culver."""
+title = "Modernizing Electric Grid Infrastructure Through PennDOT and Turnpike Right-of-Way Co-Location"
+url = "https://www.palegis.us/senate/co-sponsorship/memo?memoID=50527"
+
+[[sponsors]]
+district = "28"
+member_id = "phillips_hill"
+palegis_bio_id = "1801"
+palegis_name = "Kristin Phillips-Hill"
+party = "R"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+district = "18"
+member_id = "boscola"
+palegis_bio_id = "179"
+palegis_name = "Lisa Boscola"
+party = "D"
+role = "prime"
+seq = 1
+
+[[sponsors]]
+district = "23"
+member_id = "boscola"
+palegis_bio_id = "179"
+palegis_name = "Gene Yaw"
+party = "R"
+role = "prime"
+seq = 2

@@ -1,0 +1,36 @@
+chamber = "house"
+circulated_date = "2026-12-07"
+circulated_to = "All House Members"
+circulated_utc = "2026-12-07T16:27:00Z"
+last_updated_utc = "2026-12-07T16:29:00Z"
+memo_id = "50498"
+prime_sponsor = "neilson"
+session_year = "2027"
+text = """
+In 2027, PennDOT is scheduled to begin construction work to replace the 63-year-old Interstate 83 South Bridge in Harrisburg. Like every other standard bridge construction project, the contract for this project was awarded to the lowest bidder as mandated by state law. As a result, this project will not be completed until around 2039, with an estimated cost of $1.3 billion. Twelve years to replace a single bridge. When you compare that with the one-year reconstruction of the collapsed Fern Hollow Bridge in Pittsburgh and the twelve-day reconstruction of the collapsed portion of Interstate 95 in Northeast Philadelphia, it is obvious that we can do better.
+
+In both cases of the emergency reconstruction of the Fern Hollow Bridge and Interstate 95, instead of being stuck with the lowest bidder, PennDOT was permitted to use an alternative procurement method called Design Build Best Value (DBBV). This is an innovative procurement method that has been successfully used in states across the country to complete infrastructure projects. DBBV allows government agencies to consider factors beyond cost alone when awarding a contract. It minimizes risk to infrastructure owners, produces cost savings, and allows projects to be completed in record time. It is especially effective for large, complex infrastructure projects. In 2026, the General Assembly authorized the Pennsylvania Turnpike Commission to use DBBV in limited circumstances as part of Act 21 of 2026. While this is good progress, we need to do more and finally allow PennDOT to use DBBV in nonemergency situations.
+
+For this reason, we intend to re-introduce bipartisan legislation allowing PennDOT to use DBBV as an alternative procurement process for the design and construction of road and bridge projects. As the cost of infrastructure repair and replacement continues to rise, we need to look for innovative solutions to expedite project completion and save taxpayer dollars. DBBV can be this solution.
+
+Please join us in co-sponsoring this legislation."""
+title = "Speeding up Transportation Projects with Design Build Best Value Procurement"
+url = "https://www.palegis.us/house/co-sponsorship/memo?memoID=50498"
+
+[[sponsors]]
+district = "174"
+member_id = "neilson"
+palegis_bio_id = "1615"
+palegis_name = "Ed Neilson"
+party = "D"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+district = "62"
+member_id = "struzzi"
+palegis_bio_id = "1835"
+palegis_name = "James Struzzi"
+party = "R"
+role = "prime"
+seq = 1

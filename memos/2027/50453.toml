@@ -1,0 +1,65 @@
+chamber = "house"
+circulated_date = "2026-12-05"
+circulated_to = "All House Members"
+circulated_utc = "2026-12-05T19:34:00Z"
+last_updated_utc = "2026-12-05T19:35:00Z"
+memo_id = "50453"
+prime_sponsor = "chambers"
+session_year = "2027"
+text = """
+Before the federal Affordable Care Act became law, many children turned 18 and got the surprise of being dropped from their parent’s health insurance plan.
+
+Losing health insurance coverage led to many young, healthy people leaving the health insurance market entirely. And because there were not enough young, healthy people in the market to balance out sicker policyholders, insurance premiums became unaffordable for many young people. Without insurance, these young people risked incurring medical debt due to unforeseeable accidental injuries.
+
+The federal Affordable Care Act helped remedy this situation by allowing parents to keep their children on their health insurance policy until the child turns 26. But parts of the Affordable Care Act are still under threat.
+
+While current Pennsylvania law allows employers to cover an employee’s adult children until age 30, not many employers take advantage of this option. Thus, if the Affordable Care Act is ever struck down, many adult children will lose their health insurance coverage, and we may see another market spiral.
+
+I believe that is unacceptable and can be prevented by incorporating this key Affordable Care Act protection into state law. Please join me in providing health insurance coverage to young adults by supporting this legislation."""
+title = "Guaranteed Health Insurance Coverage up to Age 26 (Former HB404)"
+url = "https://www.palegis.us/house/co-sponsorship/memo?memoID=50453"
+
+[[sponsors]]
+district = "41"
+member_id = "chambers"
+palegis_bio_id = "2084"
+palegis_name = "Brad Chambers"
+party = "D"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+district = "194"
+member_id = "khan"
+palegis_bio_id = "1983"
+palegis_name = "Tarik Khan"
+party = "D"
+role = "prime"
+seq = 1
+
+[[sponsors]]
+district = "23"
+member_id = "khan"
+palegis_bio_id = "1983"
+palegis_name = "Dan Frankel"
+party = "D"
+role = "prime"
+seq = 2
+
+[[sponsors]]
+district = "137"
+member_id = "frankel"
+palegis_bio_id = "84"
+palegis_name = "Jeff Warren"
+party = "D"
+role = "prime"
+seq = 3
+
+[[sponsors]]
+district = "187"
+member_id = "warren_jeff"
+palegis_bio_id = "2086"
+palegis_name = "Rachel Cuevas"
+party = "D"
+role = "prime"
+seq = 4
