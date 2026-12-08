@@ -1,0 +1,43 @@
+chamber = "house"
+circulated_date = "2026-12-08"
+circulated_to = "All House Members"
+circulated_utc = "2026-12-08T15:11:00Z"
+last_updated_utc = "2026-12-08T15:13:00Z"
+memo_id = "50591"
+prime_sponsor = "guenst"
+session_year = "2027"
+text = """
+Women have served in the U.S. military since the Revolutionary War, but they were not permitted to serve as permanent members of the Armed Forces until the signing of the Women’s Armed Services Integration Act on June 12, 1948.
+
+Today, Pennsylvania is home to more than 64,000 women veterans, many of whom face unique challenges accessing healthcare, benefits, and support services. To recognize their contributions and raise awareness of these challenges, we plan to introduce a resolution designating June 12, 2027, as “Women Veterans Day” in Pennsylvania.
+
+Please join us in co-sponsoring this resolution to honor the service and sacrifices of women veterans throughout our Commonwealth."""
+title = "Women Veterans Day - June 12, 2027"
+url = "https://www.palegis.us/house/co-sponsorship/memo?memoID=50591"
+
+[[sponsors]]
+district = "152"
+member_id = "guenst"
+palegis_bio_id = "1913"
+palegis_name = "Nancy Guenst"
+party = "D"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+district = "60"
+member_id = "major"
+palegis_bio_id = "1926"
+palegis_name = "Abby Major"
+party = "R"
+role = "prime"
+seq = 1
+
+[[sponsors]]
+district = "40"
+member_id = "major"
+palegis_bio_id = "1926"
+palegis_name = "Natalie Mihalek"
+party = "R"
+role = "prime"
+seq = 2

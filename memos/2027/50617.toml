@@ -1,0 +1,31 @@
+chamber = "house"
+circulated_date = "2026-12-08"
+circulated_to = "All House Members"
+circulated_utc = "2026-12-08T17:33:00Z"
+last_updated_utc = "2026-12-08T17:34:00Z"
+memo_id = "50617"
+prime_sponsor = "davidson"
+session_year = "2027"
+text = """
+I plan to introduce legislation amending the Commonwealth Procurement Code (62 Pa.C.S.) to establish a formal interim notice-to-proceed mechanism for design, construction observation, and construction inspection services while a contract supplement or amendment awaits final execution.
+
+During active public infrastructure projects, unforeseen field conditions frequently require immediate engineering analysis or inspection adjustments. Because administrative review of a formal contract modification can take months, purchasing agencies often direct contracted firms to proceed with urgent work beforehand. Under current statute, however, agencies cannot compensate vendors for services rendered outside the effective dates of an executed agreement—forcing a choice between stalling critical public projects or exposing firms to uncompensated work.
+
+Proposed Section 906.1 resolves this statutory gap while maintaining strict fiscal guardrails:
+
+Authorized Interim Action: Permits the head, deputy, or designee of a purchasing agency to issue a binding written notice to proceed to a design professional already retained under an existing contract.
+
+Taxpayer Protections: Prohibits any payment until the contract supplement or amendment is fully executed. If the modification is not finalized, recovery is strictly limited to actual, reasonable expenses incurred prior to a stop-work notice—excluding anticipated profit, financing costs, and administrative overhead.
+
+Please join me in co-sponsoring this measure to prevent costly infrastructure delays and strengthen accountability in state procurement."""
+title = "Authorizing Interim Action"
+url = "https://www.palegis.us/house/co-sponsorship/memo?memoID=50617"
+
+[[sponsors]]
+district = "103"
+member_id = "davidson"
+palegis_bio_id = "2031"
+palegis_name = "Nathan Davidson"
+party = "D"
+role = "prime"
+seq = 0

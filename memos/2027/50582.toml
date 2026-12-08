@@ -1,0 +1,35 @@
+chamber = "house"
+circulated_date = "2026-12-07"
+circulated_to = "All House Members"
+circulated_utc = "2026-12-07T21:23:00Z"
+memo_id = "50582"
+prime_sponsor = "cepeda_freytiz"
+session_year = "2027"
+text = """
+Businesses falling behind on remitting the sales tax often find it hard to catch up – especially while trying to stay current with incoming transactions. In 2026, the Department of Revenue had a pilot program to help these businesses by offering software that collects sales and use tax in real time with each transaction and then remits it to the department, relieving the taxpayer entirely of the burden of handling sales and use taxes.
+
+Using these software programs ensures 100% compliance. It’s no wonder the program was highly successful. Three out of 4 participants liked the program so much they chose to continue using the software at their own expense after their term of participation ended. It offers key benefits that small businesses need – convenience, predictability, and automation.
+
+We will be introducing legislation to codify this program, allowing the Department of Revenue to mandate use of this software for taxpayers with certain arrearages. The department would cover the cost for the first year of participation. Taxpayers whose mandatory period of participation ends would be permitted to continue voluntarily using the software for sales tax collection and remittance.
+
+Please join us in taking this simple step toward easing the sales tax process for small businesses."""
+title = "Real Time Sales Tax Remittance"
+url = "https://www.palegis.us/house/co-sponsorship/memo?memoID=50582"
+
+[[sponsors]]
+district = "129"
+member_id = "cepeda_freytiz"
+palegis_bio_id = "1969"
+palegis_name = "Johanny Cepeda-Freytiz"
+party = "D"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+district = "135"
+member_id = "samuelson"
+palegis_bio_id = "80"
+palegis_name = "Steve Samuelson"
+party = "D"
+role = "prime"
+seq = 1

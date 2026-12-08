@@ -1,0 +1,34 @@
+chamber = "house"
+circulated_date = "2026-12-08"
+circulated_to = "All House Members"
+circulated_utc = "2026-12-08T15:50:00Z"
+last_updated_utc = "2026-12-08T15:51:00Z"
+memo_id = "50609"
+prime_sponsor = "kenyatta"
+session_year = "2027"
+text = """
+As tuition for American colleges and universities continues to rise and financial aid fails to keep up, many students are forced to ignore their basic needs. Though it may come as a surprise to some, between one-third and one-half of college students struggle to find enough to eat.
+
+Given that college is hard enough without worrying where your next meal will come from, I am introducing a bill to tackle the issue of food insecurity on campuses across Pennsylvania. The Hunger-Free Campus Grant Program would provide funds to public institutions of higher education that are designated as hunger-free campuses. To qualify, these institutions would be required to take certain actions to eliminate hunger on their campus, including providing a food pantry and establishing a hunger task force. Grant funds could be used to further address food insecurity on campus. While this initiative has received funding over the past few budget cycles, it is imperative that we protect this program under law to ensure it remains active and funded in the years to come.
+
+Right here in the richest country in the history of the world, many are denied the basic securities they need to survive. We can – and must – do better. Please join me in standing with the hardworking students of Pennsylvania by co-sponsoring this legislation."""
+title = "Hunger-Free College Campuses"
+url = "https://www.palegis.us/house/co-sponsorship/memo?memoID=50609"
+
+[[sponsors]]
+district = "181"
+member_id = "kenyatta"
+palegis_bio_id = "1860"
+palegis_name = "Malcolm Kenyatta"
+party = "D"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+district = "165"
+member_id = "o_mara"
+palegis_bio_id = "1855"
+palegis_name = "Jennifer O'Mara"
+party = "D"
+role = "prime"
+seq = 1

@@ -1,0 +1,27 @@
+chamber = "senate"
+circulated_date = "2026-12-07"
+circulated_to = "All Senate Members"
+circulated_utc = "2026-12-07T19:08:00Z"
+last_updated_utc = "2026-12-07T19:09:00Z"
+memo_id = "50555"
+prime_sponsor = "langerholc"
+session_year = "2027"
+text = """
+In the near future, I plan to reintroduce Senate Bill 469 from the previous session. This legislation would offer reduced fees for hunting and fishing licenses to law enforcement officers, including local police, state troopers, and corrections officers.
+
+Members of law enforcement put their lives on the line every day to protect our communities. Offering them hunting and fishing licenses for just $1 is a small token of appreciation for their dedication and bravery. Additionally, engaging in outdoor activities like hunting and fishing can have significant mental health benefits. Providing affordable licenses gives officers an opportunity to unwind and de-stress, promoting their overall well-being.
+
+This legislation passed the Senate unanimously last session. Previous co-sponsors include: Senators Culver, Stefano, Vogel, Bartolotta, Fontana, Miller, Costa, Robinson, Mastriano, and Brooks.
+
+Please join me in co-sponsoring this legislation."""
+title = "Reduced Hunting and Fishing License Fees for Law Enforcement"
+url = "https://www.palegis.us/senate/co-sponsorship/memo?memoID=50555"
+
+[[sponsors]]
+district = "35"
+member_id = "langerholc"
+palegis_bio_id = "1764"
+palegis_name = "Wayne Langerholc"
+party = "R"
+role = "prime"
+seq = 0

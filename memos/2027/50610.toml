@@ -1,0 +1,44 @@
+chamber = "house"
+circulated_date = "2026-12-08"
+circulated_to = "All House Members"
+circulated_utc = "2026-12-08T15:53:00Z"
+memo_id = "50610"
+prime_sponsor = "kenyatta"
+session_year = "2027"
+text = """
+According to the United States Environmental Protection Agency, environmental justice is the fair treatment and meaningful involvement of all people, regardless of income, race, color, national origin, Tribal affiliation, or disability, in decision-making and other activities that affect human health and the environment. Achievement of environmental justice is accomplished when everyone enjoys the same degree of protection from environmental and health hazards and has equal access to the decision-making process in order to have a healthy environment in which to live, play, work, learn, grow, worship, and engage in cultural and subsistence practices.
+
+National stories like the crisis with the drinking water system in Flint, Michigan, have shone a spotlight on local and statewide issues of environmental racism. It is imperative that government be responsive and accountable to such injustices, which is why I will be introducing legislation to codify the Office of Environmental Justice (OEJ) within the Pennsylvania Department of Environmental Protection.
+
+Under this legislation, the OEJ would continue to advise state agencies on issues of environmental justice and make recommendations for policies to address the concerns of burdened communities across the Commonwealth. In addition, it would work with a task force on the implementation of an action plan aimed at strengthening environmental justice policies and awareness.
+
+Please join me in co-sponsoring this vitally important legislation"""
+title = "Codification and Expansion of the Office of Environmental Justice"
+url = "https://www.palegis.us/house/co-sponsorship/memo?memoID=50610"
+
+[[sponsors]]
+district = "181"
+member_id = "kenyatta"
+palegis_bio_id = "1860"
+palegis_name = "Malcolm Kenyatta"
+party = "D"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+district = "187"
+member_id = "cuevas"
+palegis_bio_id = "2079"
+palegis_name = "Rachel Cuevas"
+party = "D"
+role = "prime"
+seq = 1
+
+[[sponsors]]
+district = "41"
+member_id = "cuevas"
+palegis_bio_id = "2079"
+palegis_name = "Brad Chambers"
+party = "D"
+role = "prime"
+seq = 2

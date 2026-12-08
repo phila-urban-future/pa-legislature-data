@@ -1,0 +1,43 @@
+chamber = "senate"
+circulated_date = "2026-12-08"
+circulated_to = "All Senate Members"
+circulated_utc = "2026-12-08T17:56:00Z"
+memo_id = "50621"
+prime_sponsor = "street"
+session_year = "2027"
+text = """
+In the near future, I will be reintroducing
+
+SB1411
+
+, school health services legislation requiring state funding for clinics known as School-Based Health Centers (SBHCs). This is companion legislation to
+
+HB1376
+
+(2025) and
+
+HB2597
+
+(2024), introduced by Representative Tarik Khan. 23 states have pursued funding legislation related to SBHCs, which provide mental health counseling, preventative care, dietary counseling, and other health services throughout the Commonwealth. However, Pennsylvania does not adequately fund these critical health centers.
+
+Please join me in cosponsoring this legislation."""
+title = "School-Based Health Center Funding"
+url = "https://www.palegis.us/senate/co-sponsorship/memo?memoID=50621"
+
+[[sponsors]]
+district = "3"
+member_id = "street"
+palegis_bio_id = "1767"
+palegis_name = "Sharif Street"
+party = "D"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+district = "5"
+member_id = "picozzi"
+palegis_bio_id = "2036"
+palegis_name = "Joe Picozzi"
+party = "R"
+role = "prime"
+seq = 1

@@ -1,0 +1,28 @@
+chamber = "house"
+circulated_date = "2026-12-08"
+circulated_to = "All House Members"
+circulated_utc = "2026-12-08T16:58:00Z"
+memo_id = "50613"
+prime_sponsor = "walsh"
+session_year = "2027"
+text = """
+In the near future, I will be re-introducing House Bill 2533 (2025-2026 Session) to empower municipalities to place a moratorium on Data Center development.
+
+Coinciding with advances in AI technology and demand, and Pennsylvania’s decision in 2021 to exempt data center equipment from the sales and use tax, our state has seen a proliferation of data center development over the last few years, with reports of more than fifty new data centers added and proposed in the state during this time.
+
+Our municipalities, which decide local land use policies, have struggled to understand the myriad environmental and community impacts of this new industry and to review and revise their zoning ordinances to keep up with the influx of interest from data center developers.
+
+I am therefore proposing to give municipalities the option of placing a moratorium on data center applications so that, if they choose, they can revise their ordinances and establish conditional use policies addressing issues like power supply, water consumption, noise and setbacks which they determine protect the community’s interest.
+
+Please join me in empowering our municipalities to place a moratorium on data center development and establish appropriate guardrails for this rapidly growing industry in their land use policies."""
+title = "Empowering Municipalities to Place a Moratorium on Data Center Development"
+url = "https://www.palegis.us/house/co-sponsorship/memo?memoID=50613"
+
+[[sponsors]]
+district = "117"
+member_id = "walsh"
+palegis_bio_id = "2032"
+palegis_name = "Jamie Walsh"
+party = "R"
+role = "prime"
+seq = 0

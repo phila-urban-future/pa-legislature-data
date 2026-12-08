@@ -1,0 +1,42 @@
+chamber = "house"
+circulated_date = "2026-12-08"
+circulated_to = "All House Members"
+circulated_utc = "2026-12-08T19:33:00Z"
+memo_id = "50629"
+prime_sponsor = "kosierowski"
+session_year = "2027"
+text = """
+In every community across Pennsylvania, there are people who live with limb loss or limb difference, including veterans and children. Yet many cannot access the orthotic and prosthetic devices required to safely move, work, care for their families, or participate in physical activity. Insurers in Pennsylvania often deny coverage for medically necessary devices and reimburse providers at unsustainably low levels, leaving patients and their families to shoulder thousands in out-of-pocket charges or rely on unsafe devices.
+
+We plan to introduce legislation to ensure that Pennsylvanians with limb loss, limb difference, and mobility impairments may access the orthotic and prosthetic devices they need to fully restore function. This legislation, called the So Every Body Can Move Act, will ensure coverage for orthotic and prosthetic devices in both commercial plans and government programs when a device is deemed necessary for physical activity by a physician or when it is required for bathing and showering.
+
+Please join us in supporting equitable access to orthotic and prosthetic care by cosponsoring this legislation. Together, we can ensure that every Pennsylvanian – regardless of disability, income, or insurance type – has the opportunity to move, work, play, and live with dignity."""
+title = "So Every Body Can Move Act"
+url = "https://www.palegis.us/house/co-sponsorship/memo?memoID=50629"
+
+[[sponsors]]
+district = "114"
+member_id = "kosierowski"
+palegis_bio_id = "1866"
+palegis_name = "Bridget Kosierowski"
+party = "D"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+district = "194"
+member_id = "khan"
+palegis_bio_id = "1983"
+palegis_name = "Tarik Khan"
+party = "D"
+role = "prime"
+seq = 1
+
+[[sponsors]]
+district = "113"
+member_id = "khan"
+palegis_bio_id = "1983"
+palegis_name = "Kyle Donahue"
+party = "D"
+role = "prime"
+seq = 2

@@ -1,0 +1,45 @@
+chamber = "house"
+circulated_date = "2026-12-08"
+circulated_to = "All House Members"
+circulated_utc = "2026-12-08T19:40:00Z"
+last_updated_utc = "2026-12-08T19:41:00Z"
+memo_id = "50632"
+prime_sponsor = "greiner"
+session_year = "2027"
+text = """
+In the near future, I plan to re-introduce last session's HB1584 which will provide for the preservation of small parcels of farmland under limited circumstances.
+
+The current law does not provide for the preservation of parcels less than ten acres in size. The current law likewise requires a minimum of 10 acres for a subdivision of already-preserved farmland. There are numerous circumstances where parcels of less than 10 acres are not preserved, are contiguous to already-preserved farmland, and the adjoining preserved farm owner wishes to add the smaller parcel to his or her preserved farm. There are likewise circumstances where contiguous preserved farm owners wish to convey smaller parcels from one owner to the other.
+
+Our legislation will require a county farmland preservation program to provide for such small-parcel preservation and subdivision and further, insulate any transfers from triggering roll-back tax penalties under the Clean and Green preferential tax assessment program.
+
+Please join me in co-sponsoring this legislation."""
+title = "Farmland Preservation - Parcels Less than 10 Acres in Size"
+url = "https://www.palegis.us/house/co-sponsorship/memo?memoID=50632"
+
+[[sponsors]]
+district = "43"
+member_id = "greiner"
+palegis_bio_id = "1632"
+palegis_name = "Keith Greiner"
+party = "R"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+district = "37"
+member_id = "fee"
+palegis_bio_id = "1625"
+palegis_name = "Mindy Fee"
+party = "R"
+role = "prime"
+seq = 1
+
+[[sponsors]]
+district = "26"
+member_id = "fee"
+palegis_bio_id = "1625"
+palegis_name = "Paul Friel"
+party = "D"
+role = "prime"
+seq = 2

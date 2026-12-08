@@ -1,0 +1,68 @@
+chamber = "house"
+circulated_date = "2026-12-07"
+circulated_to = "All House Members"
+circulated_utc = "2026-12-07T19:05:00Z"
+last_updated_utc = "2026-12-07T19:06:00Z"
+memo_id = "50554"
+prime_sponsor = "o_neal"
+session_year = "2027"
+text = """
+This Property Tax Reform Package consists of seven bills aimed at making meaningful and common-sense reforms to Pennsylvania's property tax system while we continue to debate greater-encompassing solutions. Taxpayers and homeowners are struggling, and while we can't solve every problem overnight, we can take practical steps right now to make property taxes more predictable, protect homeowners from unnecessary increases, and help Pennsylvanians afford to stay in the homes they've worked so hard to own.
+
+Property tax reform doesn't have to be an all-or-nothing proposition. Pennsylvanians shouldn't have to wait for a complete overhaul of our property tax system to get some relief. We have an opportunity to make meaningful changes right now, and that's exactly what this package is designed to do."""
+title = "Property Tax Reform Package"
+url = "https://www.palegis.us/house/co-sponsorship/memo?memoID=50554"
+
+[[sponsors]]
+district = "48"
+member_id = "o_neal"
+palegis_bio_id = "1797"
+palegis_name = "Timothy J. O'Neal"
+party = "R"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+district = "92"
+member_id = "anderson"
+palegis_bio_id = "2029"
+palegis_name = "Marc Anderson"
+party = "R"
+role = "prime"
+seq = 1
+
+[[sponsors]]
+district = "138"
+member_id = "anderson"
+palegis_bio_id = "2029"
+palegis_name = "Ann Flood"
+party = "R"
+role = "prime"
+seq = 2
+
+[[sponsors]]
+district = "183"
+member_id = "flood"
+palegis_bio_id = "1910"
+palegis_name = "Zachary Mako"
+party = "R"
+role = "prime"
+seq = 3
+
+[[sponsors]]
+district = "176"
+member_id = "mako"
+palegis_bio_id = "1758"
+palegis_name = "Jack Rader"
+party = "R"
+role = "prime"
+seq = 4
+
+[[sponsors]]
+district = "52"
+member_id = "rader"
+palegis_bio_id = "1703"
+palegis_name = "Ryan Warner"
+party = "R"
+role = "prime"
+seq = 5

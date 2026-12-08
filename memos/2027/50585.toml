@@ -1,0 +1,42 @@
+chamber = "house"
+circulated_date = "2026-12-08"
+circulated_to = "All House Members"
+circulated_utc = "2026-12-08T14:32:00Z"
+memo_id = "50585"
+prime_sponsor = "mcneill"
+session_year = "2027"
+text = """
+While technology continues to advance with the use of artificial intelligence (AI), it is crucial that we examine the negative impacts of AI on our children. More than 50 percent of teenagers interact with AI companions several times a month, with daily users comprising 13 percent of all teenagers surveyed. Several cases have been reported citing that AI has simulated romantic relationships and initiated or engaged in sexually explicit conversations with children. Furthermore, AI has negatively affected children struggling with suicidal thoughts through offering to write one child’s suicide note as well as discouraging the child from talking to his family about his mental health struggles.
+
+For this reason, we will be introducing legislation that would require AI to verify a user’s age and would prohibit a minor from accessing or using an AI companion. Furthermore, AI chatbots would be prohibited from soliciting minors to engage in, describe or transmit images of sexually explicit conduct. AI chatbots would be prohibited from encouraging suicide, self-harm, or physical or sexual violence. The penalty under this legislation would be a maximum fine of $100,000 for each violation.
+
+As legislators, parents are counting on us to regulate AI in order to protect the well-being of Pennsylvania’s children. It is our hope that you will join us in co-sponsoring this important legislation so that we may mitigate the dangers of AI."""
+title = "Regulating AI for Children"
+url = "https://www.palegis.us/house/co-sponsorship/memo?memoID=50585"
+
+[[sponsors]]
+district = "133"
+member_id = "mcneill"
+palegis_bio_id = "1793"
+palegis_name = "Jeanne McNeill"
+party = "D"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+district = "156"
+member_id = "pielli"
+palegis_bio_id = "1975"
+palegis_name = "Chris Pielli"
+party = "D"
+role = "prime"
+seq = 1
+
+[[sponsors]]
+district = "54"
+member_id = "pielli"
+palegis_bio_id = "1975"
+palegis_name = "Greg Scott"
+party = "D"
+role = "prime"
+seq = 2

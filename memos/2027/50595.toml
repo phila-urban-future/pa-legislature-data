@@ -1,0 +1,52 @@
+chamber = "house"
+circulated_date = "2026-12-08"
+circulated_to = "All House Members"
+circulated_utc = "2026-12-08T15:29:00Z"
+last_updated_utc = "2026-12-08T15:30:00Z"
+memo_id = "50595"
+prime_sponsor = "kenyatta"
+session_year = "2027"
+text = """
+The General Assistance (GA) program was a financial lifeline for many of our state’s most vulnerable residents. The program provided $200 on average a month to those who were unable to work, those caring for loved ones who were sick or disabled, veterans, women fleeing domestic violence and adults receiving substance use disorder treatment. This program provided assistance in paying for the basic necessities of life – things we often take for granted, such as toiletries, transportation, shelter, utilities or medication.
+
+Unfortunately, the GA program was eliminated in 2019, severing an important lifeline that helps connect people with emergency assistance during some of the most trying times of their lives. The elimination of this program only made it harder for Pennsylvanians struggling to stay above water or get on their feet.
+
+To address this, we will be introducing a bill to provide emergency relief to those who previously received support through GA. As state legislators, we must do all that we can to help Pennsylvania’s most vulnerable and neediest residents instead of causing irreparable harm. It is our hope that you will join us in supporting this vital legislation."""
+title = "Reauthorizing the General Assistance Program"
+url = "https://www.palegis.us/house/co-sponsorship/memo?memoID=50595"
+
+[[sponsors]]
+district = "181"
+member_id = "kenyatta"
+palegis_bio_id = "1860"
+palegis_name = "Malcolm Kenyatta"
+party = "D"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+district = "157"
+member_id = "shusterman"
+palegis_bio_id = "1851"
+palegis_name = "Melissa Shusterman"
+party = "D"
+role = "prime"
+seq = 1
+
+[[sponsors]]
+district = "184"
+member_id = "shusterman"
+palegis_bio_id = "1851"
+palegis_name = "Elizabeth Fiedler"
+party = "D"
+role = "prime"
+seq = 2
+
+[[sponsors]]
+district = "190"
+member_id = "fiedler"
+palegis_bio_id = "1861"
+palegis_name = "G. Roni Green"
+party = "D"
+role = "prime"
+seq = 3

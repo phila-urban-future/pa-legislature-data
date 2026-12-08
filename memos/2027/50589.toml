@@ -1,0 +1,68 @@
+chamber = "house"
+circulated_date = "2026-12-08"
+circulated_to = "All House Members"
+circulated_utc = "2026-12-08T15:02:00Z"
+last_updated_utc = "2026-12-08T15:05:00Z"
+memo_id = "50589"
+prime_sponsor = "hill_evans"
+session_year = "2027"
+text = """
+We will be reintroducing House Bill 1109, which would establish the End-of-Life Options Act in Pennsylvania. This legislation was previously introduced alongside companion legislation, Senate Bill 570, sponsored by Senator Lisa Boscola.
+
+This bill would allow terminally ill Pennsylvanians with six months or less to live to request prescription medication that they may choose to self-administer to end their lives peacefully and with dignity, subject to carefully established eligibility requirements and safeguards. While advances in modern medicine have extended life, they can also prolong suffering when pain and symptoms can no longer be managed. Every Pennsylvanian facing these circumstances deserves compassion, dignity, and the ability to make informed decisions about their end-of-life care.
+
+Medical aid in dying is authorized in 13 states and Washington, D.C., including neighboring New Jersey, Delaware, and New York. In 2026, Delaware, New York, and Illinois implemented laws establishing this end-of-life option, expanding on a framework first adopted by Oregon nearly 30 years ago.
+
+Modeled after Oregon’s Death with Dignity Act, this bill would establish strict eligibility requirements and safeguards to ensure decisions are voluntary, informed, and free from coercion. These protections include:
+
+• Eligibility limited to Pennsylvanians 18 years of age or older who have decision-making capacity and a terminal illness expected to result in death within six months.
+
+• Confirmation of diagnosis, prognosis, and decision-making capacity by two qualified medical providers.
+
+• Repeated oral requests, a witnessed written request, and required waiting periods.
+
+• Mental health evaluations if concerns arise about decision-making capacity.
+
+• The patient’s right to withdraw a request at any time, with no health care provider required to participate.
+
+This bill would not replace hospice or palliative care but would provide an additional option for those facing a terminal illness, ensuring every Pennsylvanian has the compassion, dignity, and freedom to make informed decisions about their end-of-life care.
+
+Please join us in co-sponsoring this important legislation to give terminally ill Pennsylvanians greater choice and peace of mind."""
+title = "End of Life Options Act: Providing Compassionate End-of-Life Choices for Terminally Ill Pennsylvanians"
+url = "https://www.palegis.us/house/co-sponsorship/memo?memoID=50589"
+
+[[sponsors]]
+district = "95"
+member_id = "hill_evans"
+palegis_bio_id = "1749"
+palegis_name = "Carol Hill-Evans"
+party = "D"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+district = "180"
+member_id = "giral"
+palegis_bio_id = "1980"
+palegis_name = "Jose Giral"
+party = "D"
+role = "prime"
+seq = 1
+
+[[sponsors]]
+district = "194"
+member_id = "giral"
+palegis_bio_id = "1980"
+palegis_name = "Tarik Khan"
+party = "D"
+role = "prime"
+seq = 2
+
+[[sponsors]]
+district = "157"
+member_id = "khan"
+palegis_bio_id = "1983"
+palegis_name = "Melissa Shusterman"
+party = "D"
+role = "prime"
+seq = 3

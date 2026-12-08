@@ -1,0 +1,53 @@
+chamber = "house"
+circulated_date = "2026-12-08"
+circulated_to = "All House Members"
+circulated_utc = "2026-12-08T15:37:00Z"
+memo_id = "50601"
+prime_sponsor = "davis"
+session_year = "2027"
+text = """
+Families across Pennsylvania are facing rising costs for their most basic needs—housing, food, health care and child care. To ease this burden, we are planning to introduce a refundable state child tax credit for families with children who are less than six years old. This proposal would create a refundable credit, and would include a phase-out for higher-income households to ensure that the most benefit will go to those with the most need.
+
+Research consistently shows that tax breaks for families with children reduce child poverty and improve economic stability; enhance child health, education and long-term outcomes; and support workforce participation by helping parents afford the costs of raising children.
+
+While we were able to implement a tax credit for child and dependent care in a previous legislative session, there is still more that we can do to help Pennsylvanians. Pennsylvania currently lacks a dedicated, state child tax credit, placing our families at a disadvantage compared to the 16 states that have already adopted similar policies. Supporting families is an investment in Pennsylvania’s future. A state child tax credit is a proven, effective policy that will strengthen our communities and promote economic opportunity for all.
+
+Please join us in co-sponsoring this legislation to deliver meaningful relief to Pennsylvania families."""
+title = "Child Tax Credit"
+url = "https://www.palegis.us/house/co-sponsorship/memo?memoID=50601"
+
+[[sponsors]]
+district = "141"
+member_id = "davis"
+palegis_bio_id = "1204"
+palegis_name = "Tina Davis"
+party = "D"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+district = "18"
+member_id = "allen"
+palegis_bio_id = "2080"
+palegis_name = "Bryan Allen"
+party = "D"
+role = "prime"
+seq = 1
+
+[[sponsors]]
+district = "118"
+member_id = "allen"
+palegis_bio_id = "2080"
+palegis_name = "Jim Haddock"
+party = "D"
+role = "prime"
+seq = 2
+
+[[sponsors]]
+district = "157"
+member_id = "haddock"
+palegis_bio_id = "1966"
+palegis_name = "Melissa Shusterman"
+party = "D"
+role = "prime"
+seq = 3

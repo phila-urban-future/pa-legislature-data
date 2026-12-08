@@ -2,6 +2,7 @@ chamber = "house"
 circulated_date = "2026-12-04"
 circulated_to = "All House Members"
 circulated_utc = "2026-12-04T19:07:00Z"
+last_updated_utc = "2026-12-08T13:05:00Z"
 memo_id = "50420"
 prime_sponsor = "sabih"
 session_year = "2027"
@@ -51,3 +52,12 @@ palegis_name = "Melissa Cerrato"
 party = "D"
 role = "prime"
 seq = 3
+
+[[sponsors]]
+district = "147"
+member_id = "cerrato"
+palegis_bio_id = "1974"
+palegis_name = "Margaret Burke"
+party = "D"
+role = "prime"
+seq = 4
