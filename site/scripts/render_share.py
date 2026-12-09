@@ -10,7 +10,7 @@ named cpuf-pa-memos-<card>-<date>.png. Cards load the Unbounded heading font fro
 import datetime, pathlib, sys
 from playwright.sync_api import sync_playwright
 
-CARDS = ["numbers", "issue", "housing", "region", "pace", "circulating", "gop-crossover", "dem-breaks", "senate-crossover"]
+CARDS = ["numbers", "issue", "housing", "region", "pace", "circulating", "gop-crossover", "dem-breaks", "senate-crossover"] + [f"delegation-{d}" for d in ("18", "14", "22", "36", "11", "45")]
 base, out = sys.argv[1].rstrip("/"), pathlib.Path(sys.argv[2])
 out.mkdir(parents=True, exist_ok=True)
 stamp = datetime.date.today().isoformat()

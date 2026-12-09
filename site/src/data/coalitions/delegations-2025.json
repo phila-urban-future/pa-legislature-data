@@ -1,0 +1,3628 @@
+{
+ "session": "2025",
+ "decisions": {
+  "house": 204,
+  "senate": 60
+ },
+ "districts": {
+  "18": {
+   "senator": {
+    "name": "Lisa M. Boscola",
+    "party": "D",
+    "district": "18",
+    "broke": 44,
+    "votes": 60
+   },
+   "house": [
+    {
+     "district": "138",
+     "name": "Ann Flood",
+     "party": "R",
+     "of_senate": 0.5226,
+     "of_house": 0.7492,
+     "broke": 32,
+     "votes": 204
+    },
+    {
+     "district": "137",
+     "name": "Joe Emrick",
+     "party": "R",
+     "of_senate": 0.1844,
+     "of_house": 0.9742,
+     "broke": 110,
+     "votes": 204
+    },
+    {
+     "district": "136",
+     "name": "Robert Freeman",
+     "party": "D",
+     "of_senate": 0.1717,
+     "of_house": 0.9995,
+     "broke": 2,
+     "votes": 204
+    },
+    {
+     "district": "135",
+     "name": "Steve Samuelson",
+     "party": "D",
+     "of_senate": 0.0599,
+     "of_house": 0.7395,
+     "broke": 3,
+     "votes": 204
+    },
+    {
+     "district": "131",
+     "name": "Milou Mackenzie",
+     "party": "R",
+     "of_senate": 0.0436,
+     "of_house": 0.0896,
+     "broke": 35,
+     "votes": 204
+    },
+    {
+     "district": "133",
+     "name": "Jeanne McNeill",
+     "party": "D",
+     "of_senate": 0.0176,
+     "of_house": 0.1821,
+     "broke": 3,
+     "votes": 204
+    }
+   ]
+  },
+  "14": {
+   "senator": {
+    "name": "Nick Miller",
+    "party": "D",
+    "district": "14",
+    "broke": 34,
+    "votes": 60
+   },
+   "house": [
+    {
+     "district": "183",
+     "name": "Zachary Mako",
+     "party": "R",
+     "of_senate": 0.4291,
+     "of_house": 0.6439,
+     "broke": 32,
+     "votes": 204
+    },
+    {
+     "district": "138",
+     "name": "Ann Flood",
+     "party": "R",
+     "of_senate": 0.2363,
+     "of_house": 0.2507,
+     "broke": 32,
+     "votes": 204
+    },
+    {
+     "district": "133",
+     "name": "Jeanne McNeill",
+     "party": "D",
+     "of_senate": 0.1066,
+     "of_house": 0.8179,
+     "broke": 3,
+     "votes": 204
+    },
+    {
+     "district": "134",
+     "name": "Peter Schweyer",
+     "party": "D",
+     "of_senate": 0.0697,
+     "of_house": 0.9713,
+     "broke": 1,
+     "votes": 204
+    },
+    {
+     "district": "22",
+     "name": "Joshua Siegel",
+     "party": "D",
+     "of_senate": 0.065,
+     "of_house": 1.0,
+     "broke": 0,
+     "votes": 120
+    },
+    {
+     "district": "132",
+     "name": "Michael Schlossberg",
+     "party": "D",
+     "of_senate": 0.0453,
+     "of_house": 0.242,
+     "broke": 1,
+     "votes": 204
+    },
+    {
+     "district": "135",
+     "name": "Steve Samuelson",
+     "party": "D",
+     "of_senate": 0.0285,
+     "of_house": 0.2605,
+     "broke": 3,
+     "votes": 204
+    },
+    {
+     "district": "131",
+     "name": "Milou Mackenzie",
+     "party": "R",
+     "of_senate": 0.0125,
+     "of_house": 0.0191,
+     "broke": 35,
+     "votes": 204
+    },
+    {
+     "district": "137",
+     "name": "Joe Emrick",
+     "party": "R",
+     "of_senate": 0.0066,
+     "of_house": 0.0258,
+     "broke": 110,
+     "votes": 204
+    }
+   ]
+  },
+  "22": {
+   "senator": {
+    "name": "Marty Flynn",
+    "party": "D",
+    "district": "22",
+    "broke": 30,
+    "votes": 60
+   },
+   "house": [
+    {
+     "district": "114",
+     "name": "Bridget Kosierowski",
+     "party": "D",
+     "of_senate": 0.4,
+     "of_house": 1.0,
+     "broke": 0,
+     "votes": 204
+    },
+    {
+     "district": "118",
+     "name": "Jim Haddock",
+     "party": "D",
+     "of_senate": 0.3929,
+     "of_house": 1.0,
+     "broke": 1,
+     "votes": 204
+    },
+    {
+     "district": "121",
+     "name": "Eddie Pashinski",
+     "party": "D",
+     "of_senate": 0.101,
+     "of_house": 0.2485,
+     "broke": 0,
+     "votes": 204
+    },
+    {
+     "district": "113",
+     "name": "Kyle Donahue",
+     "party": "D",
+     "of_senate": 0.052,
+     "of_house": 0.0928,
+     "broke": 0,
+     "votes": 204
+    },
+    {
+     "district": "112",
+     "name": "Kyle Mullins",
+     "party": "D",
+     "of_senate": 0.0486,
+     "of_house": 0.1178,
+     "broke": 0,
+     "votes": 204
+    },
+    {
+     "district": "120",
+     "name": "Brenda Pugh",
+     "party": "R",
+     "of_senate": 0.0055,
+     "of_house": 0.0173,
+     "broke": 80,
+     "votes": 204
+    }
+   ]
+  },
+  "36": {
+   "senator": {
+    "name": "James Andrew Malone",
+    "party": "D",
+    "district": "36",
+    "broke": 18,
+    "votes": 44
+   },
+   "house": [
+    {
+     "district": "37",
+     "name": "Mindy Fee",
+     "party": "R",
+     "of_senate": 0.3445,
+     "of_house": 0.8392,
+     "broke": 22,
+     "votes": 204
+    },
+    {
+     "district": "98",
+     "name": "Tom Jones",
+     "party": "R",
+     "of_senate": 0.2666,
+     "of_house": 0.6753,
+     "broke": 20,
+     "votes": 204
+    },
+    {
+     "district": "43",
+     "name": "Keith Greiner",
+     "party": "R",
+     "of_senate": 0.1833,
+     "of_house": 0.6186,
+     "broke": 13,
+     "votes": 204
+    },
+    {
+     "district": "41",
+     "name": "Brett Miller",
+     "party": "R",
+     "of_senate": 0.1321,
+     "of_house": 0.929,
+     "broke": 69,
+     "votes": 204
+    },
+    {
+     "district": "96",
+     "name": "Nikki Rivera",
+     "party": "D",
+     "of_senate": 0.0511,
+     "of_house": 0.815,
+     "broke": 0,
+     "votes": 204
+    },
+    {
+     "district": "97",
+     "name": "Steven Mentzer",
+     "party": "R",
+     "of_senate": 0.0225,
+     "of_house": 0.0647,
+     "broke": 29,
+     "votes": 204
+    }
+   ]
+  },
+  "11": {
+   "senator": {
+    "name": "Judith L. Schwank",
+    "party": "D",
+    "district": "11",
+    "broke": 15,
+    "votes": 59
+   },
+   "house": [
+    {
+     "district": "130",
+     "name": "David Maloney",
+     "party": "R",
+     "of_senate": 0.3669,
+     "of_house": 0.359,
+     "broke": 7,
+     "votes": 204
+    },
+    {
+     "district": "128",
+     "name": "Mark Gillen",
+     "party": "R",
+     "of_senate": 0.1676,
+     "of_house": 0.2462,
+     "broke": 45,
+     "votes": 204
+    },
+    {
+     "district": "124",
+     "name": "Jamie Barton",
+     "party": "R",
+     "of_senate": 0.1349,
+     "of_house": 0.0649,
+     "broke": 17,
+     "votes": 204
+    },
+    {
+     "district": "126",
+     "name": "Jacklyn Rusnock",
+     "party": "D",
+     "of_senate": 0.1284,
+     "of_house": 0.9991,
+     "broke": 1,
+     "votes": 204
+    },
+    {
+     "district": "99",
+     "name": "David Zimmerman",
+     "party": "R",
+     "of_senate": 0.0852,
+     "of_house": 0.1014,
+     "broke": 4,
+     "votes": 204
+    },
+    {
+     "district": "129",
+     "name": "Johanny Cepeda-Freytiz",
+     "party": "D",
+     "of_senate": 0.0631,
+     "of_house": 0.9995,
+     "broke": 1,
+     "votes": 204
+    },
+    {
+     "district": "127",
+     "name": "Manuel Guzman",
+     "party": "D",
+     "of_senate": 0.0359,
+     "of_house": 1.0,
+     "broke": 2,
+     "votes": 204
+    },
+    {
+     "district": "5",
+     "name": "Eric Weaknecht",
+     "party": "R",
+     "of_senate": 0.0177,
+     "of_house": 0.0145,
+     "broke": 1,
+     "votes": 204
+    }
+   ]
+  },
+  "45": {
+   "senator": {
+    "name": "Nick Pisciottano",
+    "party": "D",
+    "district": "45",
+    "broke": 10,
+    "votes": 57
+   },
+   "house": [
+    {
+     "district": "39",
+     "name": "Andrew Kuzma",
+     "party": "R",
+     "of_senate": 0.2617,
+     "of_house": 0.4541,
+     "broke": 70,
+     "votes": 204
+    },
+    {
+     "district": "25",
+     "name": "Brandon Markosek",
+     "party": "D",
+     "of_senate": 0.2334,
+     "of_house": 0.9995,
+     "broke": 0,
+     "votes": 204
+    },
+    {
+     "district": "35",
+     "name": "Dan Goughnour",
+     "party": "D",
+     "of_senate": 0.1891,
+     "of_house": 0.9994,
+     "broke": 0,
+     "votes": 198
+    },
+    {
+     "district": "38",
+     "name": "John Inglis III",
+     "party": "D",
+     "of_senate": 0.1535,
+     "of_house": 0.8792,
+     "broke": 0,
+     "votes": 204
+    },
+    {
+     "district": "32",
+     "name": "Joe McAndrew",
+     "party": "D",
+     "of_senate": 0.125,
+     "of_house": 0.4895,
+     "broke": 1,
+     "votes": 204
+    },
+    {
+     "district": "34",
+     "name": "Abigail Salisbury",
+     "party": "D",
+     "of_senate": 0.0155,
+     "of_house": 0.1605,
+     "broke": 0,
+     "votes": 204
+    },
+    {
+     "district": "42",
+     "name": "Dan Miller",
+     "party": "D",
+     "of_senate": 0.0127,
+     "of_house": 0.1514,
+     "broke": 0,
+     "votes": 120
+    },
+    {
+     "district": "36",
+     "name": "Jessica Benham",
+     "party": "D",
+     "of_senate": 0.0088,
+     "of_house": 0.1391,
+     "broke": 0,
+     "votes": 204
+    }
+   ]
+  },
+  "9": {
+   "senator": {
+    "name": "John I. Kane",
+    "party": "D",
+    "district": "9",
+    "broke": 8,
+    "votes": 59
+   },
+   "house": [
+    {
+     "district": "160",
+     "name": "Craig Williams",
+     "party": "R",
+     "of_senate": 0.306,
+     "of_house": 0.9998,
+     "broke": 127,
+     "votes": 203
+    },
+    {
+     "district": "158",
+     "name": "Christina Sappey",
+     "party": "D",
+     "of_senate": 0.2561,
+     "of_house": 0.4743,
+     "broke": 1,
+     "votes": 204
+    },
+    {
+     "district": "13",
+     "name": "John Lawrence",
+     "party": "R",
+     "of_senate": 0.1828,
+     "of_house": 0.2144,
+     "broke": 44,
+     "votes": 196
+    },
+    {
+     "district": "168",
+     "name": "Lisa Borowski",
+     "party": "D",
+     "of_senate": 0.086,
+     "of_house": 0.4452,
+     "broke": 2,
+     "votes": 204
+    },
+    {
+     "district": "161",
+     "name": "Leanne Krueger",
+     "party": "D",
+     "of_senate": 0.0853,
+     "of_house": 0.9151,
+     "broke": 0,
+     "votes": 204
+    },
+    {
+     "district": "159",
+     "name": "Carol Kazeem",
+     "party": "D",
+     "of_senate": 0.0828,
+     "of_house": 0.9999,
+     "broke": 0,
+     "votes": 204
+    }
+   ]
+  },
+  "2": {
+   "senator": {
+    "name": "Christine M. Tartaglione",
+    "party": "D",
+    "district": "2",
+    "broke": 8,
+    "votes": 60
+   },
+   "house": [
+    {
+     "district": "177",
+     "name": "Joseph Hohenstein",
+     "party": "D",
+     "of_senate": 0.293,
+     "of_house": 0.6604,
+     "broke": 0,
+     "votes": 204
+    },
+    {
+     "district": "180",
+     "name": "Jose Giral",
+     "party": "D",
+     "of_senate": 0.2258,
+     "of_house": 1.0,
+     "broke": 0,
+     "votes": 204
+    },
+    {
+     "district": "179",
+     "name": "Jason Dawkins",
+     "party": "D",
+     "of_senate": 0.16,
+     "of_house": 0.6382,
+     "broke": 2,
+     "votes": 204
+    },
+    {
+     "district": "202",
+     "name": "Jared Solomon",
+     "party": "D",
+     "of_senate": 0.1378,
+     "of_house": 0.9504,
+     "broke": 0,
+     "votes": 204
+    },
+    {
+     "district": "203",
+     "name": "Anthony Bellmon",
+     "party": "D",
+     "of_senate": 0.1324,
+     "of_house": 0.642,
+     "broke": 0,
+     "votes": 204
+    },
+    {
+     "district": "197",
+     "name": "Danilo Burgos",
+     "party": "D",
+     "of_senate": 0.0491,
+     "of_house": 0.264,
+     "broke": 2,
+     "votes": 204
+    }
+   ]
+  },
+  "16": {
+   "senator": {
+    "name": "Jarrett Coleman",
+    "party": "R",
+    "district": "16",
+    "broke": 7,
+    "votes": 60
+   },
+   "house": [
+    {
+     "district": "145",
+     "name": "Craig Staats",
+     "party": "R",
+     "of_senate": 0.3117,
+     "of_house": 0.9989,
+     "broke": 22,
+     "votes": 204
+    },
+    {
+     "district": "187",
+     "name": "Gary Day",
+     "party": "R",
+     "of_senate": 0.2774,
+     "of_house": 0.9995,
+     "broke": 38,
+     "votes": 204
+    },
+    {
+     "district": "143",
+     "name": "Shelby Labs",
+     "party": "R",
+     "of_senate": 0.169,
+     "of_house": 0.6977,
+     "broke": 112,
+     "votes": 204
+    },
+    {
+     "district": "131",
+     "name": "Milou Mackenzie",
+     "party": "R",
+     "of_senate": 0.1138,
+     "of_house": 0.5168,
+     "broke": 35,
+     "votes": 204
+    },
+    {
+     "district": "183",
+     "name": "Zachary Mako",
+     "party": "R",
+     "of_senate": 0.0795,
+     "of_house": 0.3559,
+     "broke": 32,
+     "votes": 204
+    },
+    {
+     "district": "132",
+     "name": "Michael Schlossberg",
+     "party": "D",
+     "of_senate": 0.0475,
+     "of_house": 0.758,
+     "broke": 1,
+     "votes": 204
+    },
+    {
+     "district": "134",
+     "name": "Peter Schweyer",
+     "party": "D",
+     "of_senate": 0.0007,
+     "of_house": 0.0287,
+     "broke": 1,
+     "votes": 204
+    }
+   ]
+  },
+  "10": {
+   "senator": {
+    "name": "Steven J. Santarsiero",
+    "party": "D",
+    "district": "10",
+    "broke": 7,
+    "votes": 60
+   },
+   "house": [
+    {
+     "district": "29",
+     "name": "Tim Brennan",
+     "party": "D",
+     "of_senate": 0.3603,
+     "of_house": 0.9991,
+     "broke": 3,
+     "votes": 204
+    },
+    {
+     "district": "31",
+     "name": "Perry Warren",
+     "party": "D",
+     "of_senate": 0.2348,
+     "of_house": 0.9995,
+     "broke": 0,
+     "votes": 204
+    },
+    {
+     "district": "143",
+     "name": "Shelby Labs",
+     "party": "R",
+     "of_senate": 0.1777,
+     "of_house": 0.3016,
+     "broke": 112,
+     "votes": 204
+    },
+    {
+     "district": "140",
+     "name": "Jim Prokopiak",
+     "party": "D",
+     "of_senate": 0.134,
+     "of_house": 0.8902,
+     "broke": 0,
+     "votes": 204
+    },
+    {
+     "district": "141",
+     "name": "Tina Davis",
+     "party": "D",
+     "of_senate": 0.0837,
+     "of_house": 0.9992,
+     "broke": 0,
+     "votes": 204
+    },
+    {
+     "district": "144",
+     "name": "Brian Munroe",
+     "party": "D",
+     "of_senate": 0.009,
+     "of_house": 0.078,
+     "broke": 2,
+     "votes": 204
+    }
+   ]
+  },
+  "44": {
+   "senator": {
+    "name": "Katie J. Muth",
+    "party": "D",
+    "district": "44",
+    "broke": 6,
+    "votes": 58
+   },
+   "house": [
+    {
+     "district": "26",
+     "name": "Paul Friel",
+     "party": "D",
+     "of_senate": 0.2997,
+     "of_house": 0.9991,
+     "broke": 1,
+     "votes": 204
+    },
+    {
+     "district": "74",
+     "name": "Dan Williams",
+     "party": "D",
+     "of_senate": 0.2011,
+     "of_house": 0.8807,
+     "broke": 0,
+     "votes": 204
+    },
+    {
+     "district": "155",
+     "name": "Danielle Friel Otten",
+     "party": "D",
+     "of_senate": 0.1685,
+     "of_house": 0.9647,
+     "broke": 1,
+     "votes": 204
+    },
+    {
+     "district": "167",
+     "name": "Kristine Howard",
+     "party": "D",
+     "of_senate": 0.1413,
+     "of_house": 0.7149,
+     "broke": 1,
+     "votes": 204
+    },
+    {
+     "district": "150",
+     "name": "Joe Webster",
+     "party": "D",
+     "of_senate": 0.0924,
+     "of_house": 0.8459,
+     "broke": 0,
+     "votes": 204
+    },
+    {
+     "district": "128",
+     "name": "Mark Gillen",
+     "party": "R",
+     "of_senate": 0.0696,
+     "of_house": 0.181,
+     "broke": 45,
+     "votes": 204
+    },
+    {
+     "district": "157",
+     "name": "Melissa Shusterman",
+     "party": "D",
+     "of_senate": 0.0246,
+     "of_house": 0.1615,
+     "broke": 1,
+     "votes": 204
+    },
+    {
+     "district": "146",
+     "name": "Joe Ciresi",
+     "party": "D",
+     "of_senate": 0.0023,
+     "of_house": 0.0218,
+     "broke": 1,
+     "votes": 204
+    }
+   ]
+  },
+  "8": {
+   "senator": {
+    "name": "Anthony H. Williams",
+    "party": "D",
+    "district": "8",
+    "broke": 6,
+    "votes": 59
+   },
+   "house": [
+    {
+     "district": "185",
+     "name": "Regina G. Young",
+     "party": "D",
+     "of_senate": 0.4504,
+     "of_house": 0.533,
+     "broke": 0,
+     "votes": 204
+    },
+    {
+     "district": "191",
+     "name": "Joanna McClinton",
+     "party": "D",
+     "of_senate": 0.1614,
+     "of_house": 0.9998,
+     "broke": 1,
+     "votes": 204
+    },
+    {
+     "district": "162",
+     "name": "David Delloso",
+     "party": "D",
+     "of_senate": 0.1394,
+     "of_house": 0.3758,
+     "broke": 0,
+     "votes": 204
+    },
+    {
+     "district": "186",
+     "name": "Jordan Harris",
+     "party": "D",
+     "of_senate": 0.1109,
+     "of_house": 0.8962,
+     "broke": 0,
+     "votes": 204
+    },
+    {
+     "district": "188",
+     "name": "Rick Krajewski",
+     "party": "D",
+     "of_senate": 0.0766,
+     "of_house": 0.7438,
+     "broke": 2,
+     "votes": 204
+    },
+    {
+     "district": "163",
+     "name": "Heather Boyd",
+     "party": "D",
+     "of_senate": 0.0519,
+     "of_house": 0.1972,
+     "broke": 0,
+     "votes": 204
+    },
+    {
+     "district": "10",
+     "name": "Amen Brown",
+     "party": "D",
+     "of_senate": 0.009,
+     "of_house": 0.084,
+     "broke": 0,
+     "votes": 204
+    }
+   ]
+  },
+  "19": {
+   "senator": {
+    "name": "Carolyn T. Comitta",
+    "party": "D",
+    "district": "19",
+    "broke": 6,
+    "votes": 60
+   },
+   "house": [
+    {
+     "district": "13",
+     "name": "John Lawrence",
+     "party": "R",
+     "of_senate": 0.4553,
+     "of_house": 0.7853,
+     "broke": 44,
+     "votes": 196
+    },
+    {
+     "district": "158",
+     "name": "Christina Sappey",
+     "party": "D",
+     "of_senate": 0.1929,
+     "of_house": 0.5255,
+     "broke": 1,
+     "votes": 204
+    },
+    {
+     "district": "157",
+     "name": "Melissa Shusterman",
+     "party": "D",
+     "of_senate": 0.1411,
+     "of_house": 0.8385,
+     "broke": 1,
+     "votes": 204
+    },
+    {
+     "district": "156",
+     "name": "Chris Pielli",
+     "party": "D",
+     "of_senate": 0.1112,
+     "of_house": 0.9997,
+     "broke": 1,
+     "votes": 204
+    },
+    {
+     "district": "167",
+     "name": "Kristine Howard",
+     "party": "D",
+     "of_senate": 0.0622,
+     "of_house": 0.2851,
+     "broke": 1,
+     "votes": 204
+    },
+    {
+     "district": "74",
+     "name": "Dan Williams",
+     "party": "D",
+     "of_senate": 0.03,
+     "of_house": 0.1191,
+     "broke": 0,
+     "votes": 204
+    },
+    {
+     "district": "155",
+     "name": "Danielle Friel Otten",
+     "party": "D",
+     "of_senate": 0.0068,
+     "of_house": 0.0353,
+     "broke": 1,
+     "votes": 204
+    }
+   ]
+  },
+  "42": {
+   "senator": {
+    "name": "Wayne D. Fontana",
+    "party": "D",
+    "district": "42",
+    "broke": 6,
+    "votes": 60
+   },
+   "house": [
+    {
+     "district": "27",
+     "name": "Daniel Deasy",
+     "party": "D",
+     "of_senate": 0.2563,
+     "of_house": 0.923,
+     "broke": 0,
+     "votes": 204
+    },
+    {
+     "district": "45",
+     "name": "Anita Kulik",
+     "party": "D",
+     "of_senate": 0.2142,
+     "of_house": 0.289,
+     "broke": 6,
+     "votes": 204
+    },
+    {
+     "district": "19",
+     "name": "Aerion Abney",
+     "party": "D",
+     "of_senate": 0.1483,
+     "of_house": 0.6828,
+     "broke": 0,
+     "votes": 204
+    },
+    {
+     "district": "21",
+     "name": "Lindsay Powell",
+     "party": "D",
+     "of_senate": 0.1152,
+     "of_house": 0.3451,
+     "broke": 1,
+     "votes": 204
+    },
+    {
+     "district": "42",
+     "name": "Dan Miller",
+     "party": "D",
+     "of_senate": 0.1138,
+     "of_house": 0.4894,
+     "broke": 0,
+     "votes": 120
+    },
+    {
+     "district": "36",
+     "name": "Jessica Benham",
+     "party": "D",
+     "of_senate": 0.0695,
+     "of_house": 0.3948,
+     "broke": 0,
+     "votes": 204
+    },
+    {
+     "district": "20",
+     "name": "Emily Kinkead",
+     "party": "D",
+     "of_senate": 0.063,
+     "of_house": 0.1967,
+     "broke": 3,
+     "votes": 204
+    },
+    {
+     "district": "30",
+     "name": "Arvind Venkat",
+     "party": "D",
+     "of_senate": 0.0194,
+     "of_house": 0.0253,
+     "broke": 7,
+     "votes": 204
+    }
+   ]
+  },
+  "3": {
+   "senator": {
+    "name": "Sharif Street",
+    "party": "D",
+    "district": "3",
+    "broke": 6,
+    "votes": 60
+   },
+   "house": [
+    {
+     "district": "198",
+     "name": "Darisha K. Parker",
+     "party": "D",
+     "of_senate": 0.2289,
+     "of_house": 0.8209,
+     "broke": 1,
+     "votes": 204
+    },
+    {
+     "district": "195",
+     "name": "Keith Harris",
+     "party": "D",
+     "of_senate": 0.1813,
+     "of_house": 0.8883,
+     "broke": 0,
+     "votes": 204
+    },
+    {
+     "district": "181",
+     "name": "Malcolm Kenyatta",
+     "party": "D",
+     "of_senate": 0.1576,
+     "of_house": 0.8005,
+     "broke": 0,
+     "votes": 204
+    },
+    {
+     "district": "197",
+     "name": "Danilo Burgos",
+     "party": "D",
+     "of_senate": 0.1464,
+     "of_house": 0.645,
+     "broke": 2,
+     "votes": 204
+    },
+    {
+     "district": "179",
+     "name": "Jason Dawkins",
+     "party": "D",
+     "of_senate": 0.1103,
+     "of_house": 0.3606,
+     "broke": 2,
+     "votes": 204
+    },
+    {
+     "district": "203",
+     "name": "Anthony Bellmon",
+     "party": "D",
+     "of_senate": 0.0901,
+     "of_house": 0.3578,
+     "broke": 0,
+     "votes": 204
+    },
+    {
+     "district": "190",
+     "name": "G. Roni Green",
+     "party": "D",
+     "of_senate": 0.0842,
+     "of_house": 0.1449,
+     "broke": 1,
+     "votes": 204
+    }
+   ]
+  },
+  "6": {
+   "senator": {
+    "name": "Frank A. Farry",
+    "party": "R",
+    "district": "6",
+    "broke": 5,
+    "votes": 60
+   },
+   "house": [
+    {
+     "district": "178",
+     "name": "Kristin Marcell",
+     "party": "R",
+     "of_senate": 0.3945,
+     "of_house": 0.9995,
+     "broke": 103,
+     "votes": 204
+    },
+    {
+     "district": "142",
+     "name": "Joe Hogan",
+     "party": "R",
+     "of_senate": 0.2159,
+     "of_house": 0.9998,
+     "broke": 145,
+     "votes": 204
+    },
+    {
+     "district": "144",
+     "name": "Brian Munroe",
+     "party": "D",
+     "of_senate": 0.1913,
+     "of_house": 0.9212,
+     "broke": 2,
+     "votes": 204
+    },
+    {
+     "district": "18",
+     "name": "Kathleen Tomlinson",
+     "party": "R",
+     "of_senate": 0.1683,
+     "of_house": 0.9995,
+     "broke": 162,
+     "votes": 204
+    },
+    {
+     "district": "140",
+     "name": "Jim Prokopiak",
+     "party": "D",
+     "of_senate": 0.0294,
+     "of_house": 0.1085,
+     "broke": 0,
+     "votes": 204
+    }
+   ]
+  },
+  "5": {
+   "senator": {
+    "name": "Joe Picozzi",
+    "party": "R",
+    "district": "5",
+    "broke": 5,
+    "votes": 60
+   },
+   "house": [
+    {
+     "district": "170",
+     "name": "Martina White",
+     "party": "R",
+     "of_senate": 0.3036,
+     "of_house": 0.9986,
+     "broke": 121,
+     "votes": 196
+    },
+    {
+     "district": "173",
+     "name": "Pat Gallagher",
+     "party": "D",
+     "of_senate": 0.2296,
+     "of_house": 0.9998,
+     "broke": 0,
+     "votes": 204
+    },
+    {
+     "district": "172",
+     "name": "Sean Dougherty",
+     "party": "D",
+     "of_senate": 0.2197,
+     "of_house": 1.0,
+     "broke": 0,
+     "votes": 204
+    },
+    {
+     "district": "174",
+     "name": "Ed Neilson",
+     "party": "D",
+     "of_senate": 0.2088,
+     "of_house": 0.999,
+     "broke": 0,
+     "votes": 204
+    },
+    {
+     "district": "177",
+     "name": "Joseph Hohenstein",
+     "party": "D",
+     "of_senate": 0.0339,
+     "of_house": 0.1602,
+     "broke": 0,
+     "votes": 204
+    },
+    {
+     "district": "202",
+     "name": "Jared Solomon",
+     "party": "D",
+     "of_senate": 0.0034,
+     "of_house": 0.0496,
+     "broke": 0,
+     "votes": 204
+    }
+   ]
+  },
+  "15": {
+   "senator": {
+    "name": "Patty Kim",
+    "party": "D",
+    "district": "15",
+    "broke": 4,
+    "votes": 59
+   },
+   "house": [
+    {
+     "district": "106",
+     "name": "Thomas Mehaffie",
+     "party": "R",
+     "of_senate": 0.4554,
+     "of_house": 0.9999,
+     "broke": 163,
+     "votes": 204
+    },
+    {
+     "district": "125",
+     "name": "Joe Kerwin",
+     "party": "R",
+     "of_senate": 0.3269,
+     "of_house": 0.2728,
+     "broke": 42,
+     "votes": 204
+    },
+    {
+     "district": "105",
+     "name": "Justin Fleming",
+     "party": "D",
+     "of_senate": 0.0973,
+     "of_house": 0.9993,
+     "broke": 0,
+     "votes": 204
+    },
+    {
+     "district": "104",
+     "name": "Dave Madsen",
+     "party": "D",
+     "of_senate": 0.09,
+     "of_house": 0.9996,
+     "broke": 0,
+     "votes": 204
+    },
+    {
+     "district": "103",
+     "name": "Nathan Davidson",
+     "party": "D",
+     "of_senate": 0.0301,
+     "of_house": 0.3676,
+     "broke": 0,
+     "votes": 204
+    }
+   ]
+  },
+  "12": {
+   "senator": {
+    "name": "Maria Collett",
+    "party": "D",
+    "district": "12",
+    "broke": 4,
+    "votes": 60
+   },
+   "house": [
+    {
+     "district": "151",
+     "name": "Melissa Cerrato",
+     "party": "D",
+     "of_senate": 0.217,
+     "of_house": 0.9992,
+     "broke": 1,
+     "votes": 204
+    },
+    {
+     "district": "53",
+     "name": "Steven Malagari",
+     "party": "D",
+     "of_senate": 0.146,
+     "of_house": 0.9986,
+     "broke": 0,
+     "votes": 204
+    },
+    {
+     "district": "70",
+     "name": "Matthew Bradford",
+     "party": "D",
+     "of_senate": 0.1355,
+     "of_house": 0.404,
+     "broke": 0,
+     "votes": 204
+    },
+    {
+     "district": "152",
+     "name": "Nancy Guenst",
+     "party": "D",
+     "of_senate": 0.1275,
+     "of_house": 0.903,
+     "broke": 1,
+     "votes": 204
+    },
+    {
+     "district": "61",
+     "name": "Liz Hanbidge",
+     "party": "D",
+     "of_senate": 0.1274,
+     "of_house": 0.5033,
+     "broke": 1,
+     "votes": 204
+    },
+    {
+     "district": "147",
+     "name": "Donna Scheuren",
+     "party": "R",
+     "of_senate": 0.0774,
+     "of_house": 0.1191,
+     "broke": 38,
+     "votes": 204
+    },
+    {
+     "district": "131",
+     "name": "Milou Mackenzie",
+     "party": "R",
+     "of_senate": 0.065,
+     "of_house": 0.0777,
+     "broke": 35,
+     "votes": 204
+    },
+    {
+     "district": "54",
+     "name": "Greg Scott",
+     "party": "D",
+     "of_senate": 0.0581,
+     "of_house": 0.647,
+     "broke": 0,
+     "votes": 204
+    },
+    {
+     "district": "153",
+     "name": "Benjamin Sanchez",
+     "party": "D",
+     "of_senate": 0.0452,
+     "of_house": 0.3224,
+     "broke": 1,
+     "votes": 204
+    }
+   ]
+  },
+  "31": {
+   "senator": {
+    "name": "Dawn W. Keefer",
+    "party": "R",
+    "district": "31",
+    "broke": 4,
+    "votes": 60
+   },
+   "house": [
+    {
+     "district": "92",
+     "name": "Marc Anderson",
+     "party": "R",
+     "of_senate": 0.605,
+     "of_house": 0.9999,
+     "broke": 8,
+     "votes": 204
+    },
+    {
+     "district": "47",
+     "name": "Joseph D'Orsie",
+     "party": "R",
+     "of_senate": 0.1754,
+     "of_house": 0.5918,
+     "broke": 15,
+     "votes": 204
+    },
+    {
+     "district": "196",
+     "name": "Seth Grove",
+     "party": "R",
+     "of_senate": 0.114,
+     "of_house": 0.2937,
+     "broke": 8,
+     "votes": 107
+    },
+    {
+     "district": "87",
+     "name": "Thomas Kutz",
+     "party": "R",
+     "of_senate": 0.0526,
+     "of_house": 0.1558,
+     "broke": 29,
+     "votes": 204
+    },
+    {
+     "district": "88",
+     "name": "Sheryl Delozier",
+     "party": "R",
+     "of_senate": 0.0308,
+     "of_house": 0.368,
+     "broke": 55,
+     "votes": 204
+    },
+    {
+     "district": "95",
+     "name": "Carol Hill-Evans",
+     "party": "D",
+     "of_senate": 0.0175,
+     "of_house": 0.4553,
+     "broke": 1,
+     "votes": 204
+    },
+    {
+     "district": "103",
+     "name": "Nathan Davidson",
+     "party": "D",
+     "of_senate": 0.0048,
+     "of_house": 0.0659,
+     "broke": 0,
+     "votes": 204
+    }
+   ]
+  },
+  "4": {
+   "senator": {
+    "name": "Art Haywood",
+    "party": "D",
+    "district": "4",
+    "broke": 3,
+    "votes": 53
+   },
+   "house": [
+    {
+     "district": "154",
+     "name": "Napoleon J. Nelson",
+     "party": "D",
+     "of_senate": 0.3607,
+     "of_house": 0.9995,
+     "broke": 0,
+     "votes": 204
+    },
+    {
+     "district": "153",
+     "name": "Benjamin Sanchez",
+     "party": "D",
+     "of_senate": 0.3096,
+     "of_house": 0.6776,
+     "broke": 1,
+     "votes": 204
+    },
+    {
+     "district": "200",
+     "name": "Christopher Rabb",
+     "party": "D",
+     "of_senate": 0.1272,
+     "of_house": 0.8894,
+     "broke": 4,
+     "votes": 204
+    },
+    {
+     "district": "201",
+     "name": "Andre Carroll",
+     "party": "D",
+     "of_senate": 0.0902,
+     "of_house": 0.9254,
+     "broke": 1,
+     "votes": 204
+    },
+    {
+     "district": "194",
+     "name": "Tarik Khan",
+     "party": "D",
+     "of_senate": 0.0575,
+     "of_house": 0.2206,
+     "broke": 0,
+     "votes": 204
+    },
+    {
+     "district": "152",
+     "name": "Nancy Guenst",
+     "party": "D",
+     "of_senate": 0.0446,
+     "of_house": 0.097,
+     "broke": 1,
+     "votes": 204
+    },
+    {
+     "district": "198",
+     "name": "Darisha K. Parker",
+     "party": "D",
+     "of_senate": 0.011,
+     "of_house": 0.1261,
+     "broke": 1,
+     "votes": 204
+    }
+   ]
+  },
+  "43": {
+   "senator": {
+    "name": "Jay Costa",
+    "party": "D",
+    "district": "43",
+    "broke": 3,
+    "votes": 60
+   },
+   "house": [
+    {
+     "district": "32",
+     "name": "Joe McAndrew",
+     "party": "D",
+     "of_senate": 0.3685,
+     "of_house": 0.5102,
+     "broke": 1,
+     "votes": 204
+    },
+    {
+     "district": "34",
+     "name": "Abigail Salisbury",
+     "party": "D",
+     "of_senate": 0.2291,
+     "of_house": 0.839,
+     "broke": 0,
+     "votes": 204
+    },
+    {
+     "district": "23",
+     "name": "Dan Frankel",
+     "party": "D",
+     "of_senate": 0.1256,
+     "of_house": 0.9992,
+     "broke": 0,
+     "votes": 204
+    },
+    {
+     "district": "36",
+     "name": "Jessica Benham",
+     "party": "D",
+     "of_senate": 0.0836,
+     "of_house": 0.4664,
+     "broke": 0,
+     "votes": 204
+    },
+    {
+     "district": "19",
+     "name": "Aerion Abney",
+     "party": "D",
+     "of_senate": 0.0699,
+     "of_house": 0.3163,
+     "broke": 0,
+     "votes": 204
+    },
+    {
+     "district": "24",
+     "name": "La'Tasha Mayes",
+     "party": "D",
+     "of_senate": 0.0632,
+     "of_house": 0.4072,
+     "broke": 0,
+     "votes": 204
+    },
+    {
+     "district": "38",
+     "name": "John Inglis III",
+     "party": "D",
+     "of_senate": 0.0596,
+     "of_house": 0.1207,
+     "broke": 0,
+     "votes": 204
+    }
+   ]
+  },
+  "38": {
+   "senator": {
+    "name": "Lindsey M. Williams",
+    "party": "D",
+    "district": "38",
+    "broke": 3,
+    "votes": 60
+   },
+   "house": [
+    {
+     "district": "33",
+     "name": "Mandy Steele",
+     "party": "D",
+     "of_senate": 0.3828,
+     "of_house": 0.9996,
+     "broke": 0,
+     "votes": 204
+    },
+    {
+     "district": "28",
+     "name": "Jeremy Shaffer",
+     "party": "R",
+     "of_senate": 0.3469,
+     "of_house": 0.8141,
+     "broke": 65,
+     "votes": 204
+    },
+    {
+     "district": "30",
+     "name": "Arvind Venkat",
+     "party": "D",
+     "of_senate": 0.1053,
+     "of_house": 0.4716,
+     "broke": 7,
+     "votes": 204
+    },
+    {
+     "district": "20",
+     "name": "Emily Kinkead",
+     "party": "D",
+     "of_senate": 0.0748,
+     "of_house": 0.803,
+     "broke": 3,
+     "votes": 204
+    },
+    {
+     "district": "21",
+     "name": "Lindsay Powell",
+     "party": "D",
+     "of_senate": 0.0636,
+     "of_house": 0.6549,
+     "broke": 1,
+     "votes": 204
+    },
+    {
+     "district": "24",
+     "name": "La'Tasha Mayes",
+     "party": "D",
+     "of_senate": 0.0263,
+     "of_house": 0.5928,
+     "broke": 0,
+     "votes": 204
+    }
+   ]
+  },
+  "27": {
+   "senator": {
+    "name": "Lynda Schlegel Culver",
+    "party": "R",
+    "district": "27",
+    "broke": 2,
+    "votes": 58
+   },
+   "house": [
+    {
+     "district": "109",
+     "name": "Robert Leadbeter",
+     "party": "R",
+     "of_senate": 0.289,
+     "of_house": 1.0,
+     "broke": 20,
+     "votes": 204
+    },
+    {
+     "district": "108",
+     "name": "Michael Stender",
+     "party": "R",
+     "of_senate": 0.2015,
+     "of_house": 0.9998,
+     "broke": 27,
+     "votes": 204
+    },
+    {
+     "district": "85",
+     "name": "David Rowe",
+     "party": "R",
+     "of_senate": 0.1953,
+     "of_house": 0.6702,
+     "broke": 17,
+     "votes": 204
+    },
+    {
+     "district": "107",
+     "name": "Joanne Stehr",
+     "party": "R",
+     "of_senate": 0.1574,
+     "of_house": 0.5164,
+     "broke": 15,
+     "votes": 204
+    },
+    {
+     "district": "117",
+     "name": "Jamie Walsh",
+     "party": "R",
+     "of_senate": 0.1366,
+     "of_house": 0.4592,
+     "broke": 4,
+     "votes": 204
+    },
+    {
+     "district": "119",
+     "name": "Alec Ryncavage",
+     "party": "R",
+     "of_senate": 0.0201,
+     "of_house": 0.3424,
+     "broke": 63,
+     "votes": 204
+    }
+   ]
+  },
+  "49": {
+   "senator": {
+    "name": "Daniel Laughlin",
+    "party": "R",
+    "district": "49",
+    "broke": 2,
+    "votes": 58
+   },
+   "house": [
+    {
+     "district": "1",
+     "name": "Patrick Harkins",
+     "party": "D",
+     "of_senate": 0.5189,
+     "of_house": 0.9998,
+     "broke": 1,
+     "votes": 204
+    },
+    {
+     "district": "4",
+     "name": "Jacob Banta",
+     "party": "R",
+     "of_senate": 0.2893,
+     "of_house": 0.8447,
+     "broke": 12,
+     "votes": 204
+    },
+    {
+     "district": "6",
+     "name": "Brad Roae",
+     "party": "R",
+     "of_senate": 0.0798,
+     "of_house": 0.1645,
+     "broke": 13,
+     "votes": 204
+    },
+    {
+     "district": "2",
+     "name": "Robert Merski",
+     "party": "D",
+     "of_senate": 0.0696,
+     "of_house": 1.0,
+     "broke": 1,
+     "votes": 204
+    },
+    {
+     "district": "3",
+     "name": "Ryan Bizzarro",
+     "party": "D",
+     "of_senate": 0.0422,
+     "of_house": 1.0,
+     "broke": 0,
+     "votes": 204
+    }
+   ]
+  },
+  "29": {
+   "senator": {
+    "name": "David G. Argall",
+    "party": "R",
+    "district": "29",
+    "broke": 2,
+    "votes": 60
+   },
+   "house": [
+    {
+     "district": "122",
+     "name": "Doyle Heffley",
+     "party": "R",
+     "of_senate": 0.278,
+     "of_house": 1.0,
+     "broke": 41,
+     "votes": 204
+    },
+    {
+     "district": "107",
+     "name": "Joanne Stehr",
+     "party": "R",
+     "of_senate": 0.1797,
+     "of_house": 0.4836,
+     "broke": 15,
+     "votes": 204
+    },
+    {
+     "district": "124",
+     "name": "Jamie Barton",
+     "party": "R",
+     "of_senate": 0.1736,
+     "of_house": 0.568,
+     "broke": 17,
+     "votes": 204
+    },
+    {
+     "district": "123",
+     "name": "Tim Twardzik",
+     "party": "R",
+     "of_senate": 0.133,
+     "of_house": 0.9994,
+     "broke": 38,
+     "votes": 204
+    },
+    {
+     "district": "116",
+     "name": "Dane Watro",
+     "party": "R",
+     "of_senate": 0.1132,
+     "of_house": 1.0,
+     "broke": 47,
+     "votes": 204
+    },
+    {
+     "district": "121",
+     "name": "Eddie Pashinski",
+     "party": "D",
+     "of_senate": 0.0629,
+     "of_house": 0.7513,
+     "broke": 0,
+     "votes": 204
+    },
+    {
+     "district": "117",
+     "name": "Jamie Walsh",
+     "party": "R",
+     "of_senate": 0.0597,
+     "of_house": 0.1646,
+     "broke": 4,
+     "votes": 204
+    }
+   ]
+  },
+  "46": {
+   "senator": {
+    "name": "Camera Bartolotta",
+    "party": "R",
+    "district": "46",
+    "broke": 2,
+    "votes": 60
+   },
+   "house": [
+    {
+     "district": "50",
+     "name": "Bud Cook",
+     "party": "R",
+     "of_senate": 0.4642,
+     "of_house": 0.9995,
+     "broke": 9,
+     "votes": 204
+    },
+    {
+     "district": "15",
+     "name": "Joshua Kail",
+     "party": "R",
+     "of_senate": 0.2381,
+     "of_house": 0.7123,
+     "broke": 30,
+     "votes": 204
+    },
+    {
+     "district": "48",
+     "name": "Timothy J. O'Neal",
+     "party": "R",
+     "of_senate": 0.2067,
+     "of_house": 1.0,
+     "broke": 36,
+     "votes": 204
+    },
+    {
+     "district": "46",
+     "name": "Jason Ortitay",
+     "party": "R",
+     "of_senate": 0.062,
+     "of_house": 0.8162,
+     "broke": 59,
+     "votes": 204
+    },
+    {
+     "district": "39",
+     "name": "Andrew Kuzma",
+     "party": "R",
+     "of_senate": 0.0157,
+     "of_house": 0.246,
+     "broke": 70,
+     "votes": 204
+    },
+    {
+     "district": "40",
+     "name": "Natalie Mihalek",
+     "party": "R",
+     "of_senate": 0.0131,
+     "of_house": 0.5449,
+     "broke": 83,
+     "votes": 204
+    }
+   ]
+  },
+  "40": {
+   "senator": {
+    "name": "Rosemary M. Brown",
+    "party": "R",
+    "district": "40",
+    "broke": 2,
+    "votes": 60
+   },
+   "house": [
+    {
+     "district": "176",
+     "name": "Jack Rader",
+     "party": "R",
+     "of_senate": 0.2566,
+     "of_house": 0.9998,
+     "broke": 40,
+     "votes": 204
+    },
+    {
+     "district": "115",
+     "name": "Maureen Madden",
+     "party": "D",
+     "of_senate": 0.2475,
+     "of_house": 0.9999,
+     "broke": 1,
+     "votes": 204
+    },
+    {
+     "district": "139",
+     "name": "Jeff Olsommer",
+     "party": "R",
+     "of_senate": 0.1547,
+     "of_house": 0.2654,
+     "broke": 38,
+     "votes": 204
+    },
+    {
+     "district": "113",
+     "name": "Kyle Donahue",
+     "party": "D",
+     "of_senate": 0.1354,
+     "of_house": 0.9072,
+     "broke": 0,
+     "votes": 204
+    },
+    {
+     "district": "112",
+     "name": "Kyle Mullins",
+     "party": "D",
+     "of_senate": 0.097,
+     "of_house": 0.8822,
+     "broke": 0,
+     "votes": 204
+    },
+    {
+     "district": "189",
+     "name": "Tarah Probst",
+     "party": "D",
+     "of_senate": 0.0695,
+     "of_house": 0.3236,
+     "broke": 3,
+     "votes": 204
+    },
+    {
+     "district": "111",
+     "name": "Jonathan Fritz",
+     "party": "R",
+     "of_senate": 0.039,
+     "of_house": 0.0308,
+     "broke": 40,
+     "votes": 204
+    }
+   ]
+  },
+  "17": {
+   "senator": {
+    "name": "Amanda M. Cappelletti",
+    "party": "D",
+    "district": "17",
+    "broke": 2,
+    "votes": 60
+   },
+   "house": [
+    {
+     "district": "149",
+     "name": "Tim Briggs",
+     "party": "D",
+     "of_senate": 0.3383,
+     "of_house": 0.9999,
+     "broke": 0,
+     "votes": 204
+    },
+    {
+     "district": "148",
+     "name": "Mary Jo Daley",
+     "party": "D",
+     "of_senate": 0.184,
+     "of_house": 0.5059,
+     "broke": 0,
+     "votes": 204
+    },
+    {
+     "district": "168",
+     "name": "Lisa Borowski",
+     "party": "D",
+     "of_senate": 0.1672,
+     "of_house": 0.3204,
+     "broke": 2,
+     "votes": 204
+    },
+    {
+     "district": "166",
+     "name": "Greg Vitali",
+     "party": "D",
+     "of_senate": 0.1194,
+     "of_house": 0.7384,
+     "broke": 6,
+     "votes": 204
+    },
+    {
+     "district": "70",
+     "name": "Matthew Bradford",
+     "party": "D",
+     "of_senate": 0.119,
+     "of_house": 0.2009,
+     "broke": 0,
+     "votes": 204
+    },
+    {
+     "district": "54",
+     "name": "Greg Scott",
+     "party": "D",
+     "of_senate": 0.0435,
+     "of_house": 0.2745,
+     "broke": 0,
+     "votes": 204
+    },
+    {
+     "district": "150",
+     "name": "Joe Webster",
+     "party": "D",
+     "of_senate": 0.0289,
+     "of_house": 0.0604,
+     "broke": 0,
+     "votes": 204
+    }
+   ]
+  },
+  "26": {
+   "senator": {
+    "name": "Timothy P. Kearney",
+    "party": "D",
+    "district": "26",
+    "broke": 2,
+    "votes": 60
+   },
+   "house": [
+    {
+     "district": "165",
+     "name": "Jennifer O'Mara",
+     "party": "D",
+     "of_senate": 0.4013,
+     "of_house": 0.9999,
+     "broke": 0,
+     "votes": 204
+    },
+    {
+     "district": "168",
+     "name": "Lisa Borowski",
+     "party": "D",
+     "of_senate": 0.1868,
+     "of_house": 0.2338,
+     "broke": 2,
+     "votes": 204
+    },
+    {
+     "district": "162",
+     "name": "David Delloso",
+     "party": "D",
+     "of_senate": 0.1193,
+     "of_house": 0.6238,
+     "broke": 0,
+     "votes": 204
+    },
+    {
+     "district": "163",
+     "name": "Heather Boyd",
+     "party": "D",
+     "of_senate": 0.1089,
+     "of_house": 0.8028,
+     "broke": 0,
+     "votes": 204
+    },
+    {
+     "district": "164",
+     "name": "Gina Curry",
+     "party": "D",
+     "of_senate": 0.0858,
+     "of_house": 0.9993,
+     "broke": 0,
+     "votes": 204
+    },
+    {
+     "district": "166",
+     "name": "Greg Vitali",
+     "party": "D",
+     "of_senate": 0.0648,
+     "of_house": 0.2616,
+     "broke": 6,
+     "votes": 204
+    },
+    {
+     "district": "161",
+     "name": "Leanne Krueger",
+     "party": "D",
+     "of_senate": 0.0327,
+     "of_house": 0.0848,
+     "broke": 0,
+     "votes": 204
+    }
+   ]
+  },
+  "35": {
+   "senator": {
+    "name": "Wayne Langerholc",
+    "party": "R",
+    "district": "35",
+    "broke": 2,
+    "votes": 60
+   },
+   "house": [
+    {
+     "district": "73",
+     "name": "Dallas Kephart",
+     "party": "R",
+     "of_senate": 0.4054,
+     "of_house": 1.0,
+     "broke": 9,
+     "votes": 204
+    },
+    {
+     "district": "75",
+     "name": "Mike Armanini",
+     "party": "R",
+     "of_senate": 0.1783,
+     "of_house": 0.3176,
+     "broke": 15,
+     "votes": 204
+    },
+    {
+     "district": "71",
+     "name": "Jim Rigby",
+     "party": "R",
+     "of_senate": 0.1657,
+     "of_house": 0.8381,
+     "broke": 46,
+     "votes": 204
+    },
+    {
+     "district": "77",
+     "name": "Scott Conklin",
+     "party": "D",
+     "of_senate": 0.1492,
+     "of_house": 0.9954,
+     "broke": 0,
+     "votes": 204
+    },
+    {
+     "district": "72",
+     "name": "Frank Burns",
+     "party": "D",
+     "of_senate": 0.1013,
+     "of_house": 0.9999,
+     "broke": 25,
+     "votes": 204
+    }
+   ]
+  },
+  "33": {
+   "senator": {
+    "name": "Doug Mastriano",
+    "party": "R",
+    "district": "33",
+    "broke": 2,
+    "votes": 60
+   },
+   "house": [
+    {
+     "district": "91",
+     "name": "Dan Moul",
+     "party": "R",
+     "of_senate": 0.2505,
+     "of_house": 1.0,
+     "broke": 28,
+     "votes": 204
+    },
+    {
+     "district": "90",
+     "name": "Chad Reichard",
+     "party": "R",
+     "of_senate": 0.2432,
+     "of_house": 0.9998,
+     "broke": 8,
+     "votes": 204
+    },
+    {
+     "district": "81",
+     "name": "Rich Irvin",
+     "party": "R",
+     "of_senate": 0.2373,
+     "of_house": 0.2705,
+     "broke": 31,
+     "votes": 204
+    },
+    {
+     "district": "193",
+     "name": "Torren Ecker",
+     "party": "R",
+     "of_senate": 0.152,
+     "of_house": 0.5477,
+     "broke": 13,
+     "votes": 120
+    },
+    {
+     "district": "89",
+     "name": "Rob Kauffman",
+     "party": "R",
+     "of_senate": 0.1167,
+     "of_house": 1.0,
+     "broke": 4,
+     "votes": 204
+    }
+   ]
+  },
+  "41": {
+   "senator": {
+    "name": "Joe Pittman",
+    "party": "R",
+    "district": "41",
+    "broke": 2,
+    "votes": 60
+   },
+   "house": [
+    {
+     "district": "66",
+     "name": "Brian Smith",
+     "party": "R",
+     "of_senate": 0.2536,
+     "of_house": 0.5448,
+     "broke": 14,
+     "votes": 204
+    },
+    {
+     "district": "62",
+     "name": "James Struzzi",
+     "party": "R",
+     "of_senate": 0.234,
+     "of_house": 0.9999,
+     "broke": 48,
+     "votes": 204
+    },
+    {
+     "district": "63",
+     "name": "Josh Bashline",
+     "party": "R",
+     "of_senate": 0.1987,
+     "of_house": 0.4098,
+     "broke": 11,
+     "votes": 204
+    },
+    {
+     "district": "60",
+     "name": "Abby Major",
+     "party": "R",
+     "of_senate": 0.1327,
+     "of_house": 0.9999,
+     "broke": 62,
+     "votes": 204
+    },
+    {
+     "district": "59",
+     "name": "Leslie Rossi",
+     "party": "R",
+     "of_senate": 0.1165,
+     "of_house": 0.5441,
+     "broke": 8,
+     "votes": 204
+    },
+    {
+     "district": "55",
+     "name": "Jill Cooper",
+     "party": "R",
+     "of_senate": 0.0645,
+     "of_house": 0.6159,
+     "broke": 21,
+     "votes": 204
+    }
+   ]
+  },
+  "37": {
+   "senator": {
+    "name": "Devlin J. Robinson",
+    "party": "R",
+    "district": "37",
+    "broke": 2,
+    "votes": 60
+   },
+   "house": [
+    {
+     "district": "44",
+     "name": "Valerie Gaydos",
+     "party": "R",
+     "of_senate": 0.429,
+     "of_house": 0.9999,
+     "broke": 72,
+     "votes": 204
+    },
+    {
+     "district": "45",
+     "name": "Anita Kulik",
+     "party": "D",
+     "of_senate": 0.1256,
+     "of_house": 0.711,
+     "broke": 6,
+     "votes": 204
+    },
+    {
+     "district": "39",
+     "name": "Andrew Kuzma",
+     "party": "R",
+     "of_senate": 0.1146,
+     "of_house": 0.3002,
+     "broke": 70,
+     "votes": 204
+    },
+    {
+     "district": "30",
+     "name": "Arvind Venkat",
+     "party": "D",
+     "of_senate": 0.0921,
+     "of_house": 0.5031,
+     "broke": 7,
+     "votes": 204
+    },
+    {
+     "district": "46",
+     "name": "Jason Ortitay",
+     "party": "R",
+     "of_senate": 0.0835,
+     "of_house": 0.1838,
+     "broke": 59,
+     "votes": 204
+    },
+    {
+     "district": "40",
+     "name": "Natalie Mihalek",
+     "party": "R",
+     "of_senate": 0.0653,
+     "of_house": 0.4551,
+     "broke": 83,
+     "votes": 204
+    },
+    {
+     "district": "28",
+     "name": "Jeremy Shaffer",
+     "party": "R",
+     "of_senate": 0.0649,
+     "of_house": 0.1859,
+     "broke": 65,
+     "votes": 204
+    },
+    {
+     "district": "42",
+     "name": "Dan Miller",
+     "party": "D",
+     "of_senate": 0.0199,
+     "of_house": 0.3591,
+     "broke": 0,
+     "votes": 120
+    },
+    {
+     "district": "27",
+     "name": "Daniel Deasy",
+     "party": "D",
+     "of_senate": 0.0051,
+     "of_house": 0.0768,
+     "broke": 0,
+     "votes": 204
+    }
+   ]
+  },
+  "1": {
+   "senator": {
+    "name": "Nikil Saval",
+    "party": "D",
+    "district": "1",
+    "broke": 2,
+    "votes": 60
+   },
+   "house": [
+    {
+     "district": "185",
+     "name": "Regina G. Young",
+     "party": "D",
+     "of_senate": 0.4121,
+     "of_house": 0.4665,
+     "broke": 0,
+     "votes": 204
+    },
+    {
+     "district": "184",
+     "name": "Elizabeth Fiedler",
+     "party": "D",
+     "of_senate": 0.2692,
+     "of_house": 0.9982,
+     "broke": 0,
+     "votes": 204
+    },
+    {
+     "district": "175",
+     "name": "MaryLouise Isaacson",
+     "party": "D",
+     "of_senate": 0.1435,
+     "of_house": 0.9979,
+     "broke": 0,
+     "votes": 204
+    },
+    {
+     "district": "182",
+     "name": "Ben Waxman",
+     "party": "D",
+     "of_senate": 0.0606,
+     "of_house": 0.9984,
+     "broke": 0,
+     "votes": 204
+    },
+    {
+     "district": "177",
+     "name": "Joseph Hohenstein",
+     "party": "D",
+     "of_senate": 0.0506,
+     "of_house": 0.177,
+     "broke": 0,
+     "votes": 204
+    },
+    {
+     "district": "181",
+     "name": "Malcolm Kenyatta",
+     "party": "D",
+     "of_senate": 0.021,
+     "of_house": 0.2017,
+     "broke": 0,
+     "votes": 204
+    },
+    {
+     "district": "186",
+     "name": "Jordan Harris",
+     "party": "D",
+     "of_senate": 0.0134,
+     "of_house": 0.1038,
+     "broke": 0,
+     "votes": 204
+    },
+    {
+     "district": "197",
+     "name": "Danilo Burgos",
+     "party": "D",
+     "of_senate": 0.0115,
+     "of_house": 0.0963,
+     "broke": 2,
+     "votes": 204
+    },
+    {
+     "district": "10",
+     "name": "Amen Brown",
+     "party": "D",
+     "of_senate": 0.0114,
+     "of_house": 0.1013,
+     "broke": 0,
+     "votes": 204
+    },
+    {
+     "district": "195",
+     "name": "Keith Harris",
+     "party": "D",
+     "of_senate": 0.0051,
+     "of_house": 0.0475,
+     "broke": 0,
+     "votes": 204
+    }
+   ]
+  },
+  "32": {
+   "senator": {
+    "name": "Patrick J. Stefano",
+    "party": "R",
+    "district": "32",
+    "broke": 2,
+    "votes": 60
+   },
+   "house": [
+    {
+     "district": "78",
+     "name": "Jesse Topper",
+     "party": "R",
+     "of_senate": 0.3508,
+     "of_house": 0.6989,
+     "broke": 41,
+     "votes": 204
+    },
+    {
+     "district": "69",
+     "name": "Carl Metzgar",
+     "party": "R",
+     "of_senate": 0.3492,
+     "of_house": 1.0,
+     "broke": 18,
+     "votes": 204
+    },
+    {
+     "district": "52",
+     "name": "Ryan Warner",
+     "party": "R",
+     "of_senate": 0.1494,
+     "of_house": 0.9999,
+     "broke": 15,
+     "votes": 204
+    },
+    {
+     "district": "51",
+     "name": "Charity Krupa",
+     "party": "R",
+     "of_senate": 0.1262,
+     "of_house": 0.9999,
+     "broke": 16,
+     "votes": 204
+    },
+    {
+     "district": "71",
+     "name": "Jim Rigby",
+     "party": "R",
+     "of_senate": 0.024,
+     "of_house": 0.1619,
+     "broke": 46,
+     "votes": 204
+    },
+    {
+     "district": "58",
+     "name": "Eric Davanzo",
+     "party": "R",
+     "of_senate": 0.0004,
+     "of_house": 0.007,
+     "broke": 40,
+     "votes": 204
+    }
+   ]
+  },
+  "47": {
+   "senator": {
+    "name": "Elder A. Vogel",
+    "party": "R",
+    "district": "47",
+    "broke": 2,
+    "votes": 60
+   },
+   "house": [
+    {
+     "district": "14",
+     "name": "Roman Kozak",
+     "party": "R",
+     "of_senate": 0.2982,
+     "of_house": 1.0,
+     "broke": 30,
+     "votes": 204
+    },
+    {
+     "district": "15",
+     "name": "Joshua Kail",
+     "party": "R",
+     "of_senate": 0.2452,
+     "of_house": 0.2875,
+     "broke": 30,
+     "votes": 204
+    },
+    {
+     "district": "8",
+     "name": "Aaron Bernstine",
+     "party": "R",
+     "of_senate": 0.2423,
+     "of_house": 0.337,
+     "broke": 9,
+     "votes": 204
+    },
+    {
+     "district": "12",
+     "name": "Stephenie Scialabba",
+     "party": "R",
+     "of_senate": 0.1226,
+     "of_house": 0.9998,
+     "broke": 4,
+     "votes": 137
+    },
+    {
+     "district": "16",
+     "name": "Robert Matzie",
+     "party": "D",
+     "of_senate": 0.0918,
+     "of_house": 1.0,
+     "broke": 0,
+     "votes": 204
+    }
+   ]
+  },
+  "39": {
+   "senator": {
+    "name": "Kim L. Ward",
+    "party": "R",
+    "district": "39",
+    "broke": 2,
+    "votes": 60
+   },
+   "house": [
+    {
+     "district": "59",
+     "name": "Leslie Rossi",
+     "party": "R",
+     "of_senate": 0.3432,
+     "of_house": 0.4558,
+     "broke": 8,
+     "votes": 204
+    },
+    {
+     "district": "58",
+     "name": "Eric Davanzo",
+     "party": "R",
+     "of_senate": 0.2724,
+     "of_house": 0.9928,
+     "broke": 40,
+     "votes": 204
+    },
+    {
+     "district": "57",
+     "name": "Eric Nelson",
+     "party": "R",
+     "of_senate": 0.1465,
+     "of_house": 1.0,
+     "broke": 50,
+     "votes": 204
+    },
+    {
+     "district": "55",
+     "name": "Jill Cooper",
+     "party": "R",
+     "of_senate": 0.1413,
+     "of_house": 0.384,
+     "broke": 21,
+     "votes": 204
+    },
+    {
+     "district": "56",
+     "name": "Brian Rasel",
+     "party": "R",
+     "of_senate": 0.0963,
+     "of_house": 0.9994,
+     "broke": 15,
+     "votes": 204
+    }
+   ]
+  },
+  "30": {
+   "senator": {
+    "name": "Judy Ward",
+    "party": "R",
+    "district": "30",
+    "broke": 1,
+    "votes": 59
+   },
+   "house": [
+    {
+     "district": "81",
+     "name": "Rich Irvin",
+     "party": "R",
+     "of_senate": 0.3112,
+     "of_house": 0.7295,
+     "broke": 31,
+     "votes": 204
+    },
+    {
+     "district": "80",
+     "name": "Scott Barger",
+     "party": "R",
+     "of_senate": 0.1881,
+     "of_house": 1.0,
+     "broke": 4,
+     "votes": 204
+    },
+    {
+     "district": "78",
+     "name": "Jesse Topper",
+     "party": "R",
+     "of_senate": 0.1646,
+     "of_house": 0.3011,
+     "broke": 41,
+     "votes": 204
+    },
+    {
+     "district": "171",
+     "name": "Kerry Benninghoff",
+     "party": "R",
+     "of_senate": 0.1268,
+     "of_house": 0.5107,
+     "broke": 28,
+     "votes": 204
+    },
+    {
+     "district": "86",
+     "name": "Perry A. Stambaugh",
+     "party": "R",
+     "of_senate": 0.1254,
+     "of_house": 0.3754,
+     "broke": 13,
+     "votes": 204
+    },
+    {
+     "district": "85",
+     "name": "David Rowe",
+     "party": "R",
+     "of_senate": 0.0514,
+     "of_house": 0.2764,
+     "broke": 17,
+     "votes": 204
+    },
+    {
+     "district": "79",
+     "name": "Louis Schmitt",
+     "party": "R",
+     "of_senate": 0.0325,
+     "of_house": 0.9998,
+     "broke": 17,
+     "votes": 120
+    }
+   ]
+  },
+  "25": {
+   "senator": {
+    "name": "Cris Dush",
+    "party": "R",
+    "district": "25",
+    "broke": 1,
+    "votes": 60
+   },
+   "house": [
+    {
+     "district": "67",
+     "name": "Martin Causer",
+     "party": "R",
+     "of_senate": 0.4535,
+     "of_house": 1.0,
+     "broke": 35,
+     "votes": 204
+    },
+    {
+     "district": "76",
+     "name": "Stephanie Borowicz",
+     "party": "R",
+     "of_senate": 0.1654,
+     "of_house": 0.7965,
+     "broke": 7,
+     "votes": 204
+    },
+    {
+     "district": "75",
+     "name": "Mike Armanini",
+     "party": "R",
+     "of_senate": 0.1531,
+     "of_house": 0.6824,
+     "broke": 15,
+     "votes": 204
+    },
+    {
+     "district": "82",
+     "name": "Paul Takac",
+     "party": "D",
+     "of_senate": 0.0852,
+     "of_house": 1.0,
+     "broke": 1,
+     "votes": 204
+    },
+    {
+     "district": "66",
+     "name": "Brian Smith",
+     "party": "R",
+     "of_senate": 0.0831,
+     "of_house": 0.4551,
+     "broke": 14,
+     "votes": 204
+    },
+    {
+     "district": "171",
+     "name": "Kerry Benninghoff",
+     "party": "R",
+     "of_senate": 0.0595,
+     "of_house": 0.4893,
+     "broke": 28,
+     "votes": 204
+    }
+   ]
+  },
+  "7": {
+   "senator": {
+    "name": "Vincent J. Hughes",
+    "party": "D",
+    "district": "7",
+    "broke": 1,
+    "votes": 60
+   },
+   "house": [
+    {
+     "district": "148",
+     "name": "Mary Jo Daley",
+     "party": "D",
+     "of_senate": 0.3657,
+     "of_house": 0.494,
+     "broke": 0,
+     "votes": 204
+    },
+    {
+     "district": "194",
+     "name": "Tarik Khan",
+     "party": "D",
+     "of_senate": 0.2243,
+     "of_house": 0.7793,
+     "broke": 0,
+     "votes": 204
+    },
+    {
+     "district": "190",
+     "name": "G. Roni Green",
+     "party": "D",
+     "of_senate": 0.1721,
+     "of_house": 0.8551,
+     "broke": 1,
+     "votes": 204
+    },
+    {
+     "district": "192",
+     "name": "Morgan Cephas",
+     "party": "D",
+     "of_senate": 0.0989,
+     "of_house": 0.9996,
+     "broke": 2,
+     "votes": 204
+    },
+    {
+     "district": "10",
+     "name": "Amen Brown",
+     "party": "D",
+     "of_senate": 0.0601,
+     "of_house": 0.8161,
+     "broke": 0,
+     "votes": 204
+    },
+    {
+     "district": "54",
+     "name": "Greg Scott",
+     "party": "D",
+     "of_senate": 0.0253,
+     "of_house": 0.0785,
+     "broke": 0,
+     "votes": 204
+    },
+    {
+     "district": "188",
+     "name": "Rick Krajewski",
+     "party": "D",
+     "of_senate": 0.0181,
+     "of_house": 0.2561,
+     "broke": 2,
+     "votes": 204
+    },
+    {
+     "district": "200",
+     "name": "Christopher Rabb",
+     "party": "D",
+     "of_senate": 0.0175,
+     "of_house": 0.1106,
+     "broke": 4,
+     "votes": 204
+    },
+    {
+     "district": "201",
+     "name": "Andre Carroll",
+     "party": "D",
+     "of_senate": 0.0079,
+     "of_house": 0.0731,
+     "broke": 1,
+     "votes": 204
+    },
+    {
+     "district": "198",
+     "name": "Darisha K. Parker",
+     "party": "D",
+     "of_senate": 0.0051,
+     "of_house": 0.053,
+     "broke": 1,
+     "votes": 204
+    },
+    {
+     "district": "195",
+     "name": "Keith Harris",
+     "party": "D",
+     "of_senate": 0.0047,
+     "of_house": 0.0666,
+     "broke": 0,
+     "votes": 204
+    }
+   ]
+  },
+  "21": {
+   "senator": {
+    "name": "Scott E. Hutchinson",
+    "party": "R",
+    "district": "21",
+    "broke": 1,
+    "votes": 60
+   },
+   "house": [
+    {
+     "district": "65",
+     "name": "Kathy Rapp",
+     "party": "R",
+     "of_senate": 0.3962,
+     "of_house": 0.8145,
+     "broke": 12,
+     "votes": 204
+    },
+    {
+     "district": "64",
+     "name": "R. Lee James",
+     "party": "R",
+     "of_senate": 0.2036,
+     "of_house": 0.8346,
+     "broke": 41,
+     "votes": 204
+    },
+    {
+     "district": "63",
+     "name": "Josh Bashline",
+     "party": "R",
+     "of_senate": 0.1818,
+     "of_house": 0.59,
+     "broke": 11,
+     "votes": 204
+    },
+    {
+     "district": "17",
+     "name": "Timothy Bonner",
+     "party": "R",
+     "of_senate": 0.0719,
+     "of_house": 0.3372,
+     "broke": 39,
+     "votes": 204
+    },
+    {
+     "district": "11",
+     "name": "Marci Mustello",
+     "party": "R",
+     "of_senate": 0.0641,
+     "of_house": 1.0,
+     "broke": 28,
+     "votes": 204
+    },
+    {
+     "district": "8",
+     "name": "Aaron Bernstine",
+     "party": "R",
+     "of_senate": 0.0589,
+     "of_house": 0.4653,
+     "broke": 9,
+     "votes": 204
+    },
+    {
+     "district": "4",
+     "name": "Jacob Banta",
+     "party": "R",
+     "of_senate": 0.0234,
+     "of_house": 0.1549,
+     "broke": 12,
+     "votes": 204
+    }
+   ]
+  },
+  "28": {
+   "senator": {
+    "name": "Kristin Phillips-Hill",
+    "party": "R",
+    "district": "28",
+    "broke": 1,
+    "votes": 60
+   },
+   "house": [
+    {
+     "district": "94",
+     "name": "Wendy Fink",
+     "party": "R",
+     "of_senate": 0.2994,
+     "of_house": 0.9998,
+     "broke": 6,
+     "votes": 204
+    },
+    {
+     "district": "93",
+     "name": "Mike Jones",
+     "party": "R",
+     "of_senate": 0.2599,
+     "of_house": 0.9998,
+     "broke": 20,
+     "votes": 204
+    },
+    {
+     "district": "169",
+     "name": "Kate Klunk",
+     "party": "R",
+     "of_senate": 0.2087,
+     "of_house": 1.0,
+     "broke": 19,
+     "votes": 204
+    },
+    {
+     "district": "196",
+     "name": "Seth Grove",
+     "party": "R",
+     "of_senate": 0.1529,
+     "of_house": 0.7064,
+     "broke": 8,
+     "votes": 107
+    },
+    {
+     "district": "47",
+     "name": "Joseph D'Orsie",
+     "party": "R",
+     "of_senate": 0.0674,
+     "of_house": 0.4077,
+     "broke": 15,
+     "votes": 204
+    },
+    {
+     "district": "95",
+     "name": "Carol Hill-Evans",
+     "party": "D",
+     "of_senate": 0.0117,
+     "of_house": 0.5447,
+     "broke": 1,
+     "votes": 204
+    }
+   ]
+  },
+  "23": {
+   "senator": {
+    "name": "Gene Yaw",
+    "party": "R",
+    "district": "23",
+    "broke": 1,
+    "votes": 60
+   },
+   "house": [
+    {
+     "district": "68",
+     "name": "Clint Owlett",
+     "party": "R",
+     "of_senate": 0.3987,
+     "of_house": 1.0,
+     "broke": 13,
+     "votes": 204
+    },
+    {
+     "district": "84",
+     "name": "Joe Hamm",
+     "party": "R",
+     "of_senate": 0.358,
+     "of_house": 1.0,
+     "broke": 4,
+     "votes": 204
+    },
+    {
+     "district": "110",
+     "name": "Tina Pickett",
+     "party": "R",
+     "of_senate": 0.1342,
+     "of_house": 0.5883,
+     "broke": 11,
+     "votes": 204
+    },
+    {
+     "district": "76",
+     "name": "Stephanie Borowicz",
+     "party": "R",
+     "of_senate": 0.0532,
+     "of_house": 0.2035,
+     "broke": 7,
+     "votes": 204
+    },
+    {
+     "district": "83",
+     "name": "Jamie Flick",
+     "party": "R",
+     "of_senate": 0.0497,
+     "of_house": 0.9998,
+     "broke": 40,
+     "votes": 204
+    },
+    {
+     "district": "85",
+     "name": "David Rowe",
+     "party": "R",
+     "of_senate": 0.0061,
+     "of_house": 0.0535,
+     "broke": 17,
+     "votes": 204
+    }
+   ]
+  },
+  "20": {
+   "senator": {
+    "name": "Lisa Baker",
+    "party": "R",
+    "district": "20",
+    "broke": 0,
+    "votes": 60
+   },
+   "house": [
+    {
+     "district": "111",
+     "name": "Jonathan Fritz",
+     "party": "R",
+     "of_senate": 0.492,
+     "of_house": 0.9692,
+     "broke": 40,
+     "votes": 204
+    },
+    {
+     "district": "139",
+     "name": "Jeff Olsommer",
+     "party": "R",
+     "of_senate": 0.1712,
+     "of_house": 0.7345,
+     "broke": 38,
+     "votes": 204
+    },
+    {
+     "district": "110",
+     "name": "Tina Pickett",
+     "party": "R",
+     "of_senate": 0.1505,
+     "of_house": 0.4117,
+     "broke": 11,
+     "votes": 204
+    },
+    {
+     "district": "117",
+     "name": "Jamie Walsh",
+     "party": "R",
+     "of_senate": 0.0707,
+     "of_house": 0.3763,
+     "broke": 4,
+     "votes": 204
+    },
+    {
+     "district": "189",
+     "name": "Tarah Probst",
+     "party": "D",
+     "of_senate": 0.0581,
+     "of_house": 0.676,
+     "broke": 3,
+     "votes": 204
+    },
+    {
+     "district": "120",
+     "name": "Brenda Pugh",
+     "party": "R",
+     "of_senate": 0.0331,
+     "of_house": 0.9827,
+     "broke": 80,
+     "votes": 204
+    },
+    {
+     "district": "119",
+     "name": "Alec Ryncavage",
+     "party": "R",
+     "of_senate": 0.0244,
+     "of_house": 0.6573,
+     "broke": 63,
+     "votes": 204
+    }
+   ]
+  },
+  "50": {
+   "senator": {
+    "name": "Michele Brooks",
+    "party": "R",
+    "district": "50",
+    "broke": 0,
+    "votes": 60
+   },
+   "house": [
+    {
+     "district": "6",
+     "name": "Brad Roae",
+     "party": "R",
+     "of_senate": 0.2986,
+     "of_house": 0.8355,
+     "broke": 13,
+     "votes": 204
+    },
+    {
+     "district": "17",
+     "name": "Timothy Bonner",
+     "party": "R",
+     "of_senate": 0.2362,
+     "of_house": 0.6628,
+     "broke": 39,
+     "votes": 204
+    },
+    {
+     "district": "65",
+     "name": "Kathy Rapp",
+     "party": "R",
+     "of_senate": 0.1506,
+     "of_house": 0.1854,
+     "broke": 12,
+     "votes": 204
+    },
+    {
+     "district": "7",
+     "name": "Parke Wentling",
+     "party": "R",
+     "of_senate": 0.1037,
+     "of_house": 1.0,
+     "broke": 21,
+     "votes": 204
+    },
+    {
+     "district": "9",
+     "name": "Marla Brown",
+     "party": "R",
+     "of_senate": 0.1017,
+     "of_house": 1.0,
+     "broke": 25,
+     "votes": 204
+    },
+    {
+     "district": "64",
+     "name": "R. Lee James",
+     "party": "R",
+     "of_senate": 0.0674,
+     "of_house": 0.1654,
+     "broke": 41,
+     "votes": 204
+    },
+    {
+     "district": "8",
+     "name": "Aaron Bernstine",
+     "party": "R",
+     "of_senate": 0.0418,
+     "of_house": 0.1977,
+     "broke": 9,
+     "votes": 204
+    }
+   ]
+  },
+  "48": {
+   "senator": {
+    "name": "Chris Gebhard",
+    "party": "R",
+    "district": "48",
+    "broke": 0,
+    "votes": 60
+   },
+   "house": [
+    {
+     "district": "102",
+     "name": "Russ Diamond",
+     "party": "R",
+     "of_senate": 0.2815,
+     "of_house": 0.9994,
+     "broke": 17,
+     "votes": 204
+    },
+    {
+     "district": "5",
+     "name": "Eric Weaknecht",
+     "party": "R",
+     "of_senate": 0.281,
+     "of_house": 0.9853,
+     "broke": 1,
+     "votes": 204
+    },
+    {
+     "district": "124",
+     "name": "Jamie Barton",
+     "party": "R",
+     "of_senate": 0.1778,
+     "of_house": 0.3671,
+     "broke": 17,
+     "votes": 204
+    },
+    {
+     "district": "99",
+     "name": "David Zimmerman",
+     "party": "R",
+     "of_senate": 0.0861,
+     "of_house": 0.439,
+     "broke": 4,
+     "votes": 204
+    },
+    {
+     "district": "101",
+     "name": "John Schlegel",
+     "party": "R",
+     "of_senate": 0.0808,
+     "of_house": 1.0,
+     "broke": 14,
+     "votes": 204
+    },
+    {
+     "district": "98",
+     "name": "Tom Jones",
+     "party": "R",
+     "of_senate": 0.0503,
+     "of_house": 0.3249,
+     "broke": 20,
+     "votes": 204
+    },
+    {
+     "district": "37",
+     "name": "Mindy Fee",
+     "party": "R",
+     "of_senate": 0.0259,
+     "of_house": 0.1608,
+     "broke": 22,
+     "votes": 204
+    },
+    {
+     "district": "130",
+     "name": "David Maloney",
+     "party": "R",
+     "of_senate": 0.0167,
+     "of_house": 0.0699,
+     "broke": 7,
+     "votes": 204
+    }
+   ]
+  },
+  "13": {
+   "senator": {
+    "name": "Scott Martin",
+    "party": "R",
+    "district": "13",
+    "broke": 0,
+    "votes": 60
+   },
+   "house": [
+    {
+     "district": "100",
+     "name": "Bryan Cutler",
+     "party": "R",
+     "of_senate": 0.5101,
+     "of_house": 1.0,
+     "broke": 28,
+     "votes": 204
+    },
+    {
+     "district": "97",
+     "name": "Steven Mentzer",
+     "party": "R",
+     "of_senate": 0.184,
+     "of_house": 0.9351,
+     "broke": 29,
+     "votes": 204
+    },
+    {
+     "district": "99",
+     "name": "David Zimmerman",
+     "party": "R",
+     "of_senate": 0.1304,
+     "of_house": 0.4593,
+     "broke": 4,
+     "votes": 204
+    },
+    {
+     "district": "128",
+     "name": "Mark Gillen",
+     "party": "R",
+     "of_senate": 0.0803,
+     "of_house": 0.3496,
+     "broke": 45,
+     "votes": 204
+    },
+    {
+     "district": "43",
+     "name": "Keith Greiner",
+     "party": "R",
+     "of_senate": 0.0641,
+     "of_house": 0.3816,
+     "broke": 13,
+     "votes": 204
+    },
+    {
+     "district": "49",
+     "name": "Ismail Smith-Wade-El",
+     "party": "D",
+     "of_senate": 0.0187,
+     "of_house": 0.9993,
+     "broke": 0,
+     "votes": 204
+    },
+    {
+     "district": "96",
+     "name": "Nikki Rivera",
+     "party": "D",
+     "of_senate": 0.0066,
+     "of_house": 0.1851,
+     "broke": 0,
+     "votes": 204
+    },
+    {
+     "district": "41",
+     "name": "Brett Miller",
+     "party": "R",
+     "of_senate": 0.0057,
+     "of_house": 0.071,
+     "broke": 69,
+     "votes": 204
+    }
+   ]
+  },
+  "24": {
+   "senator": {
+    "name": "Tracy Pennycuick",
+    "party": "R",
+    "district": "24",
+    "broke": 0,
+    "votes": 59
+   },
+   "house": [
+    {
+     "district": "130",
+     "name": "David Maloney",
+     "party": "R",
+     "of_senate": 0.3415,
+     "of_house": 0.5711,
+     "broke": 7,
+     "votes": 204
+    },
+    {
+     "district": "147",
+     "name": "Donna Scheuren",
+     "party": "R",
+     "of_senate": 0.2386,
+     "of_house": 0.8809,
+     "broke": 38,
+     "votes": 204
+    },
+    {
+     "district": "146",
+     "name": "Joe Ciresi",
+     "party": "D",
+     "of_senate": 0.1085,
+     "of_house": 0.978,
+     "broke": 1,
+     "votes": 204
+    },
+    {
+     "district": "131",
+     "name": "Milou Mackenzie",
+     "party": "R",
+     "of_senate": 0.1035,
+     "of_house": 0.2967,
+     "broke": 35,
+     "votes": 204
+    },
+    {
+     "district": "128",
+     "name": "Mark Gillen",
+     "party": "R",
+     "of_senate": 0.089,
+     "of_house": 0.2235,
+     "broke": 45,
+     "votes": 204
+    },
+    {
+     "district": "70",
+     "name": "Matthew Bradford",
+     "party": "D",
+     "of_senate": 0.0552,
+     "of_house": 0.3948,
+     "broke": 0,
+     "votes": 204
+    },
+    {
+     "district": "61",
+     "name": "Liz Hanbidge",
+     "party": "D",
+     "of_senate": 0.0524,
+     "of_house": 0.4963,
+     "broke": 1,
+     "votes": 204
+    },
+    {
+     "district": "150",
+     "name": "Joe Webster",
+     "party": "D",
+     "of_senate": 0.0105,
+     "of_house": 0.0931,
+     "broke": 0,
+     "votes": 204
+    }
+   ]
+  },
+  "34": {
+   "senator": {
+    "name": "Greg Rothman",
+    "party": "R",
+    "district": "34",
+    "broke": 0,
+    "votes": 60
+   },
+   "house": [
+    {
+     "district": "86",
+     "name": "Perry A. Stambaugh",
+     "party": "R",
+     "of_senate": 0.4157,
+     "of_house": 0.6246,
+     "broke": 13,
+     "votes": 204
+    },
+    {
+     "district": "125",
+     "name": "Joe Kerwin",
+     "party": "R",
+     "of_senate": 0.1945,
+     "of_house": 0.7272,
+     "broke": 42,
+     "votes": 204
+    },
+    {
+     "district": "199",
+     "name": "Barbara Gleim",
+     "party": "R",
+     "of_senate": 0.1727,
+     "of_house": 1.0,
+     "broke": 3,
+     "votes": 201
+    },
+    {
+     "district": "193",
+     "name": "Torren Ecker",
+     "party": "R",
+     "of_senate": 0.1216,
+     "of_house": 0.4523,
+     "broke": 13,
+     "votes": 120
+    },
+    {
+     "district": "87",
+     "name": "Thomas Kutz",
+     "party": "R",
+     "of_senate": 0.0717,
+     "of_house": 0.8444,
+     "broke": 29,
+     "votes": 204
+    },
+    {
+     "district": "88",
+     "name": "Sheryl Delozier",
+     "party": "R",
+     "of_senate": 0.0133,
+     "of_house": 0.6318,
+     "broke": 55,
+     "votes": 204
+    },
+    {
+     "district": "103",
+     "name": "Nathan Davidson",
+     "party": "D",
+     "of_senate": 0.0104,
+     "of_house": 0.5666,
+     "broke": 0,
+     "votes": 204
+    }
+   ]
+  }
+ }
+}
