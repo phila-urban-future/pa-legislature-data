@@ -1,0 +1,178 @@
+{
+ "session": "2025",
+ "chamber": "senate",
+ "final_only": true,
+ "decisions": 60,
+ "people": [
+  {
+   "id": "boscola",
+   "name": "Lisa M. Boscola",
+   "party": "D",
+   "district": "18",
+   "votes": 60,
+   "broke": 44
+  },
+  {
+   "id": "miller_nick",
+   "name": "Nick Miller",
+   "party": "D",
+   "district": "14",
+   "votes": 60,
+   "broke": 34
+  },
+  {
+   "id": "flynn",
+   "name": "Marty Flynn",
+   "party": "D",
+   "district": "22",
+   "votes": 60,
+   "broke": 30
+  },
+  {
+   "id": "malone",
+   "name": "James Andrew Malone",
+   "party": "D",
+   "district": "36",
+   "votes": 44,
+   "broke": 18
+  },
+  {
+   "id": "schwank",
+   "name": "Judith L. Schwank",
+   "party": "D",
+   "district": "11",
+   "votes": 59,
+   "broke": 15
+  },
+  {
+   "id": "pisciottano",
+   "name": "Nick Pisciottano",
+   "party": "D",
+   "district": "45",
+   "votes": 57,
+   "broke": 10
+  }
+ ],
+ "pairs": [
+  {
+   "a": "boscola",
+   "b": "miller_nick",
+   "both": 34,
+   "expected": 32.8,
+   "z": 1.7,
+   "eligible": 60
+  },
+  {
+   "a": "boscola",
+   "b": "flynn",
+   "both": 28,
+   "expected": 28.7,
+   "z": -1.0,
+   "eligible": 60
+  },
+  {
+   "a": "boscola",
+   "b": "malone",
+   "both": 18,
+   "expected": 17.5,
+   "z": 0.9,
+   "eligible": 44
+  },
+  {
+   "a": "boscola",
+   "b": "schwank",
+   "both": 15,
+   "expected": 14.6,
+   "z": 0.7,
+   "eligible": 59
+  },
+  {
+   "a": "boscola",
+   "b": "pisciottano",
+   "both": 10,
+   "expected": 9.8,
+   "z": 0.5,
+   "eligible": 57
+  },
+  {
+   "a": "miller_nick",
+   "b": "flynn",
+   "both": 24,
+   "expected": 23.5,
+   "z": 0.4,
+   "eligible": 60
+  },
+  {
+   "a": "miller_nick",
+   "b": "malone",
+   "both": 15,
+   "expected": 13.9,
+   "z": 0.9,
+   "eligible": 44
+  },
+  {
+   "a": "miller_nick",
+   "b": "schwank",
+   "both": 12,
+   "expected": 12.3,
+   "z": -0.3,
+   "eligible": 59
+  },
+  {
+   "a": "miller_nick",
+   "b": "pisciottano",
+   "both": 10,
+   "expected": 8.7,
+   "z": 1.4,
+   "eligible": 57
+  },
+  {
+   "a": "flynn",
+   "b": "malone",
+   "both": 11,
+   "expected": 12.1,
+   "z": -0.8,
+   "eligible": 44
+  },
+  {
+   "a": "flynn",
+   "b": "schwank",
+   "both": 9,
+   "expected": 11.1,
+   "z": -1.5,
+   "eligible": 59
+  },
+  {
+   "a": "flynn",
+   "b": "pisciottano",
+   "both": 8,
+   "expected": 7.8,
+   "z": 0.1,
+   "eligible": 57
+  },
+  {
+   "a": "malone",
+   "b": "schwank",
+   "both": 5,
+   "expected": 5.1,
+   "z": -0.0,
+   "eligible": 43
+  },
+  {
+   "a": "malone",
+   "b": "pisciottano",
+   "both": 1,
+   "expected": 2.6,
+   "z": -1.4,
+   "eligible": 44
+  },
+  {
+   "a": "schwank",
+   "b": "pisciottano",
+   "both": 5,
+   "expected": 4.5,
+   "z": 0.5,
+   "eligible": 56
+  }
+ ]
+}
