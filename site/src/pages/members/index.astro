@@ -1,5 +1,6 @@
 ---
 import Layout from "../../layouts/Layout.astro";
+import LegislatorTabs from "../../components/LegislatorTabs.astro";
 import { districtPath, cap, getStore, sessionLabel } from "../../lib/data";
 const base = import.meta.env.BASE_URL.replace(/\/$/, "");
 const { members, sponsoredBy, votesBy, sessions } = getStore();
@@ -9,6 +10,7 @@ const rows = [...members.values()].map((m) => {
 }).sort((a, b) => (b.t.session_year.localeCompare(a.t.session_year)) || a.t.chamber.localeCompare(b.t.chamber) || Number(a.t.district ?? 0) - Number(b.t.district ?? 0));
 ---
 <Layout title="Members">
+  <LegislatorTabs />
   <h1>Members</h1>
   <p class="muted">{members.size} legislators who sponsored or voted on a bill in the record, by their most recent seat.</p>
   <div class="table-scroll">

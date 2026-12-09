@@ -1,0 +1,15 @@
+---
+// The three ways in to "Legislators" in the main nav: find yours, browse everyone, browse seats.
+const base = import.meta.env.BASE_URL.replace(/\/$/, "");
+const path = Astro.url.pathname.slice(base.length);
+const tabs = [["/reps/", "Your reps"], ["/members/", "Members"], ["/districts/", "Districts"]];
+---
+<nav class="tabs" aria-label="Legislators">
+  {tabs.map(([p, label]) => <a href={`${base}${p}`} aria-current={path.startsWith(p) ? "page" : undefined}>{label}</a>)}
+</nav>
+<style>
+  .tabs { display: flex; gap: 6px; margin: 0 0 18px; border-bottom: 1px solid var(--line); }
+  .tabs a { padding: 8px 14px; color: var(--muted); border-bottom: 2px solid transparent; margin-bottom: -1px; }
+  .tabs a:hover { text-decoration: none; color: var(--ink); }
+  .tabs a[aria-current="page"] { color: var(--accent); border-bottom-color: var(--accent); font-weight: 600; }
+</style>

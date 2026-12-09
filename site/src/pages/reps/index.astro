@@ -3,6 +3,7 @@
 // location, or a tap on the map, then the House and Senate districts that contain it,
 // found in this repository's own district shapes, and who holds each seat.
 import Layout from "../../layouts/Layout.astro";
+import LegislatorTabs from "../../components/LegislatorTabs.astro";
 import { getStore, holderOf, seatSession, sessionLabel } from "../../lib/data";
 const base = import.meta.env.BASE_URL.replace(/\/$/, "");
 const { districts } = getStore();
@@ -31,6 +32,7 @@ for (const d of districts.values()) {
 const payload = JSON.stringify({ base, seat: sessionLabel(seat), prev: sessionLabel(prev), info });
 ---
 <Layout title="Your representatives" description="Find your Pennsylvania state representative and state senator by address.">
+  <LegislatorTabs />
   <h1>Your representatives</h1>
   <p class="lede">Find the state representative and state senator for any address in Pennsylvania, and how your House district sits inside your Senate district.</p>
 

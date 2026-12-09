@@ -1,6 +1,7 @@
 ---
 import Layout from "../../layouts/Layout.astro";
 import { cap, fmtDate, getStore, memos, sessionLabel } from "../../lib/data";
+import { HOUSING, URBANISM, memoTopics } from "../../lib/topics";
 const base = import.meta.env.BASE_URL.replace(/\/$/, "");
 const all = memos();
 const session = all[0]?.session_year;
@@ -9,6 +10,15 @@ const { members } = getStore();
 const name = (s: { member_id?: string; palegis_name?: string }) => (s.member_id && members.get(s.member_id)?.full_name) || s.palegis_name || s.member_id || "";
 const counts = { house: list.filter((m) => m.chamber === "house").length, senate: list.filter((m) => m.chamber === "senate").length };
 const introduced = list.filter((m) => m.introduced_as).length;
+const topics = await memoTopics();
+const topicOf = (id: string) => topics.get(id);
+const tagsOf = (id: string) => { const t = topicOf(id); return !t ? "" : [...(t.housing ? ["housing", `housing:${t.housing}`] : []), ...(t.urb ? ["urbanism", `urbanism:${t.urb}`] : []), `area:${t.area}`].join(" "); };
+const mix = (m: (typeof list)[number]) => { const s = new Set(m.sponsors.map((x) => x.party)); return s.has("D") && s.has("R") ? "both" : s.has("R") ? "R" : "D"; };
+const nOf = (f: (t: NonNullable<ReturnType<typeof topicOf>>) => boolean) => list.filter((m) => { const t = topicOf(m.memo_id); return t && f(t); }).length;
+const areaN = new Map<string, { name: string; n: number }>();
+for (const m of list) { const t = topicOf(m.memo_id); if (!t) continue; const a = areaN.get(t.area) ?? { name: t.areaName, n: 0 }; a.n++; areaN.set(t.area, a); }
+const areas = [...areaN.entries()].filter(([id]) => id !== "ceremonial" && id !== "other").sort((a, b) => b[1].n - a[1].n);
+const hasTopics = topics.size > 0;
 ---
 <Layout title="Co-sponsorship memos" description="Pennsylvania legislators' co-sponsorship memos: the bills they plan to introduce.">
   <h1>Co-sponsorship memos</h1>
@@ -17,8 +27,24 @@ const introduced = list.filter((m) => m.introduced_as).length;
     <p>{list.length.toLocaleString()} memos for the {sessionLabel(session)} session so far: {counts.house} in the House, {counts.senate} in the Senate. {introduced} have been introduced as bills.</p>
     <form class="filters" id="mf" onsubmit="return false">
       <input type="search" name="q" placeholder="Search title, text or sponsor" aria-label="Search memos" />
+      {hasTopics && <select name="topic" aria-label="Topic">
+        <option value="">All topics</option>
+        <optgroup label="Housing">
+          <option value="housing">All housing ({nOf((t) => !!t.housing)})</option>
+          {Object.entries(HOUSING).map(([k, v]) => <option value={`housing:${k}`}>{v} ({nOf((t) => t.housing === k)})</option>)}
+        </optgroup>
+        <optgroup label="Urbanism">
+          <option value="urbanism">All urbanism ({nOf((t) => !!t.urb)})</option>
+          {Object.entries(URBANISM).map(([k, v]) => <option value={`urbanism:${k}`}>{v} ({nOf((t) => t.urb === k)})</option>)}
+        </optgroup>
+        <optgroup label="Subject area">
+          {areas.map(([id, a]) => <option value={`area:${id}`}>{a.name} ({a.n})</option>)}
+        </optgroup>
+      </select>}
       <select name="chamber" aria-label="Chamber"><option value="">Both chambers</option><option value="house">House</option><option value="senate">Senate</option></select>
       <select name="party" aria-label="Party of the circulating member"><option value="">Any party</option><option value="D">Democrat</option><option value="R">Republican</option></select>
+      <select name="mix" aria-label="Signers"><option value="">Any signers</option><option value="both">Both parties</option><option value="R">Republicans only</option><option value="D">Democrats only</option></select>
+      <select name="since" aria-label="Circulated"><option value="">Any time</option><option value="1">Last day</option><option value="3">Last 3 days</option><option value="7">Last 7 days</option></select>
     </form>
     <p class="small muted" id="mcount"></p>
     <div class="table-scroll">
@@ -26,10 +52,11 @@ const introduced = list.filter((m) => m.introduced_as).length;
         <thead><tr><th>Circulated</th><th>Memo</th><th>By</th><th>Chamber</th></tr></thead>
         <tbody>
           {list.map((m) => { const lead = m.sponsors[0]; const more = m.sponsors.length - 1; return (
-            <tr data-chamber={m.chamber} data-party={lead?.party ?? ""} data-text={`${m.title} ${m.sponsors.map(name).join(" ")} ${m.text.slice(0, 600)}`.toLowerCase()}>
+            <tr data-chamber={m.chamber} data-party={lead?.party ?? ""} data-mix={mix(m)} data-date={m.circulated_date} data-topics={tagsOf(m.memo_id)} data-text={`${m.title} ${m.sponsors.map(name).join(" ")} ${m.text.slice(0, 600)}`.toLowerCase()}>
               <td style="white-space:nowrap">{fmtDate(m.circulated_date)}</td>
-              <td><a href={`${base}/memos/${m.session_year}/${m.memo_id}/`}><b>{m.title}</b></a>{m.introduced_as && <span class="chip tone-active" style="margin-left:6px">Introduced</span>}</td>
-              <td>{lead && <>{name(lead)} <span class={`party-${lead.party}`}>{lead.party}</span></>}{more > 0 && <span class="muted small"> +{more}</span>}</td>
+              <td><a href={`${base}/memos/${m.session_year}/${m.memo_id}/`}><b>{m.title}</b></a>{m.introduced_as && <span class="chip tone-active" style="margin-left:6px">Introduced</span>}
+                {(() => { const t = topicOf(m.memo_id); return t && (t.housing || t.urb) ? <div class="mtags">{t.housing && <button type="button" class="mtag mtag--h" data-topic={`housing:${t.housing}`}>Housing: {HOUSING[t.housing]?.split(":")[0]}</button>}{t.urb && <button type="button" class="mtag mtag--u" data-topic={`urbanism:${t.urb}`}>Urbanism: {URBANISM[t.urb] ?? t.urb}</button>}</div> : null; })()}</td>
+              <td>{lead && <><button type="button" class="msp" data-sponsor={name(lead)}>{name(lead)}</button> <span class={`party-${lead.party}`}>{lead.party}</span></>}{more > 0 && <span class="muted small"> +{more}</span>}</td>
               <td>{cap(m.chamber)}</td>
             </tr>); })}
         </tbody>
@@ -39,22 +66,52 @@ const introduced = list.filter((m) => m.introduced_as).length;
   <script is:inline>
     const f = document.getElementById("mf");
     const rows = [...document.querySelectorAll("#memos tbody tr")];
-    function go() {
+    const latest = rows.length ? new Date(rows[0].dataset.date + "T12:00:00").getTime() : 0;
+    const names = ["q", "topic", "chamber", "party", "mix", "since"];
+    const el = (n) => f && f.elements[n];
+    function go(push) {
       if (!f) return;
-      const q = f.q.value.toLowerCase().trim(), c = f.chamber.value, p = f.party.value;
+      const q = el("q").value.toLowerCase().trim(), c = el("chamber").value, p = el("party").value;
+      const tp = el("topic") ? el("topic").value : "", mx = el("mix").value, days = Number(el("since").value) || 0;
       let n = 0;
       for (const r of rows) {
-        const ok = (!c || r.dataset.chamber === c) && (!p || r.dataset.party === p) && (!q || q.split(/\s+/).every((w) => r.dataset.text.includes(w)));
+        const d = r.dataset;
+        const ok = (!c || d.chamber === c) && (!p || d.party === p) && (!mx || d.mix === mx)
+          && (!tp || d.topics.split(" ").includes(tp))
+          && (!days || latest - new Date(d.date + "T12:00:00").getTime() < days * 86400000)
+          && (!q || q.split(/\s+/).every((w) => d.text.includes(w)));
         r.hidden = !ok; if (ok) n++;
       }
       document.getElementById("mcount").textContent = `${n.toLocaleString()} shown, newest first`;
+      if (push) {
+        const u = new URLSearchParams();
+        for (const k of names) if (el(k) && el(k).value) u.set(k, el(k).value);
+        history.replaceState(null, "", u.size ? `?${u}` : location.pathname);
+      }
     }
-    f?.addEventListener("input", go); go();
+    if (f) {
+      const u = new URLSearchParams(location.search);
+      for (const k of names) if (el(k) && u.has(k)) { el(k).value = u.get(k); if (el(k).value !== u.get(k)) el(k).value = ""; }
+      f.addEventListener("input", () => go(true));
+      document.getElementById("memos").addEventListener("click", (e) => {
+        const b = e.target.closest("[data-sponsor],[data-topic]");
+        if (!b) return;
+        if (b.dataset.sponsor) el("q").value = b.dataset.sponsor; else if (el("topic")) el("topic").value = b.dataset.topic;
+        go(true); f.scrollIntoView({ behavior: "smooth", block: "start" });
+      });
+    }
+    go(false);
   </script>
 </Layout>
 <style>
   .lede { font-size: 1.05rem; max-width: 760px; }
   .filters { display: flex; flex-wrap: wrap; gap: 8px; margin: 16px 0 8px; }
   .filters input { flex: 1 1 260px; padding: 6px 10px; font: inherit; border: 1px solid var(--line); border-radius: 6px; background: var(--card); }
+  .msp { all: unset; cursor: pointer; text-decoration: underline dotted; text-underline-offset: 2px; }
+  .msp:hover { color: var(--accent); }
+  .mtags { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 4px; }
+  .mtag { all: unset; cursor: pointer; font-size: 0.72rem; padding: 1px 8px; border-radius: 999px; background: var(--panel); color: var(--muted); border: 1px solid var(--line); }
+  .mtag:hover { border-color: var(--accent); color: var(--accent); }
+  .mtag--h { color: #1f5f45; } .mtag--u { color: #1e4a7a; }
   .filters select { padding: 6px; font: inherit; border: 1px solid var(--line); border-radius: 6px; background: var(--card); }
 </style>
