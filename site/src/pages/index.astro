@@ -3,6 +3,7 @@ import Layout from "../layouts/Layout.astro";
 import BillCard from "../components/BillCard.astro";
 import Signup from "../components/Signup.astro";
 import RollCall from "../components/RollCall.astro";
+import MemoStats from "../components/MemoStats.astro";
 import { billLabel, cap, fmtDate, getStore, lastAction, leadership, memos, rollCallId, rollCallLabel, seatSession, sessionLabel } from "../lib/data";
 import { stageOf } from "../lib/stage";
 import { allRollCalls, partySplit } from "../lib/votes";
@@ -53,6 +54,8 @@ const nextParty = (c: string, p: string) => seatedNext.filter((m) => m.terms.som
       </div>
     </section>
   )}
+
+  {nextMemos.length > 0 && <MemoStats memos={nextMemos} />}
 
   <Signup variant="compact" />
 
