@@ -52,6 +52,21 @@ ACTION_CHAMBER = {**CHAMBER, "E": "governor"}
 VOTE = {"Yea": "Ayes", "Y": "Ayes", "Nay": "Nays", "N": "Nays", "NV": "Not voting",
         "LVE": "Excused", "E": "Excused"}
 
+ROMAN = {"II", "III", "IV", "VI", "VII", "VIII", "IX"}
+
+
+def tidy_name(printed):
+    """A name as palegis printed it, in normal capitals. Palegis prints surnames in capitals ("SMITH") and
+    mixed ("DeLUCA", "McGINNIS"); a word with a run of three or more capitals is lowered and capitalised,
+    keeping a Mc/Mac/De/Di/La/Le prefix as printed ("DeLUCA" -> "DeLuca"), except Roman numerals."""
+    def fix(word):
+        if word in ROMAN or not re.search(r"[A-Z]{3,}", word):
+            return word
+        m = re.match(r"^(Mc|Mac|De|Di|La|Le)(?=[A-Z]{2})", word)
+        head, rest = (m.group(1), word[m.end():]) if m else ("", word)
+        return head + re.sub(r"[A-Za-z]+", lambda w: w.group(0).capitalize(), rest)
+    return " ".join(fix(w) for w in printed.split(" "))
+
 
 def slug(s):
     s = unicodedata.normalize("NFKD", s).encode("ascii", "ignore").decode().lower()
@@ -166,7 +181,7 @@ class Members:
              or self.find(self.outside, chamber, district, first, last, bio_id)
              or self.add_outside(chamber, district, printed, first, last, party, bio_id))
         if p in self.outside:
-            full = printed if printed != printed.upper() else printed.title()
+            full = tidy_name(printed)
             if len(full.split()) > len(p["full_name"].split()):
                 p["full_name"] = full     # a roll call's full name beats a sponsor list's surname
             p["district"] = p.get("district") or district
@@ -199,7 +214,7 @@ class Members:
         return hit[0] if hit else None
 
     def add_outside(self, chamber, district, printed, first, last, party, bio_id):
-        full = printed if printed != printed.upper() else printed.title()
+        full = tidy_name(printed)
         known = self.committed_id(chamber, district, first, last, bio_id)
         if known:
             p = {"member_id": known["member_id"], "full_name": known["full_name"], "last": last, "first": first,
