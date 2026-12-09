@@ -1,0 +1,58 @@
+chamber = "house"
+circulated_date = "2026-12-09"
+circulated_to = "All House Members"
+circulated_utc = "2026-12-09T20:47:00Z"
+memo_id = "50740"
+prime_sponsor = "kenyatta"
+session_year = "2027"
+text = """
+­­­­­­­­­­­­Pennsylvania law has long protected voters from interference and intimidation by generally prohibiting law enforcement officers from being within 100 feet of a polling place on Election Day, subject to limited exceptions. This legislation simply states explicitly that this existing protection applies to all federal, state, and local law enforcement officers and agents.
+
+Pennsylvania voters deserve to cast their ballots free from interference and intimidation. That is why we ask that you join us in clarifying and reinforcing the protections currently in place by co-sponsoring this important proposal."""
+title = "Protecting Voters from Intimidation"
+url = "https://www.palegis.us/house/co-sponsorship/memo?memoID=50740"
+
+[[sponsors]]
+district = "181"
+member_id = "kenyatta"
+palegis_bio_id = "1860"
+palegis_name = "Malcolm Kenyatta"
+party = "D"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+district = "156"
+member_id = "pielli"
+palegis_bio_id = "1975"
+palegis_name = "Chris Pielli"
+party = "D"
+role = "prime"
+seq = 1
+
+[[sponsors]]
+district = "61"
+member_id = "pielli"
+palegis_bio_id = "1975"
+palegis_name = "Liz Hanbidge"
+party = "D"
+role = "prime"
+seq = 2
+
+[[sponsors]]
+district = "26"
+member_id = "hanbidge"
+palegis_bio_id = "1834"
+palegis_name = "Paul Friel"
+party = "D"
+role = "prime"
+seq = 3
+
+[[sponsors]]
+district = "31"
+member_id = "friel"
+palegis_bio_id = "1942"
+palegis_name = "Perry Warren"
+party = "D"
+role = "prime"
+seq = 4

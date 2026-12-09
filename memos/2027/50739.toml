@@ -1,0 +1,39 @@
+chamber = "house"
+circulated_date = "2026-12-09"
+circulated_to = "All House Members"
+circulated_utc = "2026-12-09T20:35:00Z"
+last_updated_utc = "2026-12-09T20:36:00Z"
+memo_id = "50739"
+prime_sponsor = "mako"
+session_year = "2027"
+text = """
+In the near future, I plan to re-introduce legislation amending the Price Gouging Act (former HB 1914).
+
+Act 133 of 2006 prohibits sellers from charging “unconscionably excessive” prices for all consumer goods and services when a state of disaster emergency is declared by the governor. This prohibition is effective for the duration of the declaration (initially 90 days, but renewable) plus an additional 30 days after termination. This is an excessively long period compared to other state laws and has resulted in situations where pricing restrictions from a disaster declaration for a winter snowstorm remained in place until June or beyond. In fact, emergency declarations issued for winter storms in early March can remain in place and maintain price restrictions through the Fourth of July.
+
+Consequently, on January 10, 2018, Governor Wolf signed a disaster declaration to combat the Heroin and Opioid Epidemic. Although it is important to note the seriousness of this epidemic, this action by the governor was the Commonwealth’s first declaration for a non-natural disaster, but it still triggered the provisions of the Price Gouging Act, and with 13 subsequent and consecutive renewals since then, all manufacturers, distributors and retailers statewide on all consumer goods and services are subject to pricing restrictions. This situation brings into sharp focus the need to amend the law so that its restraints on commerce apply only to the extent necessary.
+
+This proposal will:
+
+Require that the declaration expressly state if the price gouging provisions are applicable during the time period of the declaration.
+
+Limit the duration of pricing restrictions to 15 days (with extensions up to 60 days).
+
+Limit applicability to those goods and services necessary for use or consumption.
+
+Provide guidance as to what prices would not violate the law -- with safe harbors for prices that are 10% or less above specified benchmarks or consistent with external market prices.
+
+Simplify the compliance process (important for small businesses).
+
+Please join me in co-sponsoring this legislation which is supported by the following organizations:"""
+title = "Price Gouging"
+url = "https://www.palegis.us/house/co-sponsorship/memo?memoID=50739"
+
+[[sponsors]]
+district = "183"
+member_id = "mako"
+palegis_bio_id = "1758"
+palegis_name = "Zachary Mako"
+party = "R"
+role = "prime"
+seq = 0

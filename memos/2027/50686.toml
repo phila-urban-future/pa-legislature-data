@@ -1,0 +1,42 @@
+chamber = "senate"
+circulated_date = "2026-12-09"
+circulated_to = "All Senate Members"
+circulated_utc = "2026-12-09T17:08:00Z"
+last_updated_utc = "2026-12-09T17:09:00Z"
+memo_id = "50686"
+prime_sponsor = "kearney"
+session_year = "2027"
+text = """
+Soon our offices will re-introduce Senate Bill 317 of the 2025-2026 Session aimed at improving access to effective care for thousands of Pennsylvanians who suffer from eating disorders.
+
+Too many victims do not receive the treatment they require and eating disorders are associated with some of the highest levels of medical and social disability of any psychiatric disorder. Often, insurance companies only cover treatment that focuses on raising patients to a minimally adequate weight and does not tackle the underlying psychological issues that cause the disorder. Without addressing these causal and maintaining factors, most patients will quickly lose weight and relapse.
+
+According to a 2020 Deloitte Study, 15% of women will struggle with some form of eating disorder, including but not limited to anorexia nervosa, bulimia nervosa, and binge eating. Yet those suffering from an eating disorder often do not seek treatment; with the same study reporting only 27% of individuals seeking treatment. Without treatment, up to 15% of individuals with eating disorders will die or suffer from long-term chronic illness.
+
+Effective treatment takes time and consistency. Many patients need intensive outpatient care and support to interrupt and eliminate symptomatic behaviors. However, because few insurance plans in Pennsylvania cover such programs and facilities beyond “minimally accepted treatment”, Pennsylvanians are denied access to the most effective and efficient treatment available.
+
+Our bill requires that Pennsylvania’s insurers cover effective care for treating eating disorders and the underlying issues that cause them.
+
+Please join us in supporting this important legislation.
+
+If you have questions about this legislation, please contact Cameron Allen in my office at Cameron.allen@pasenate.com."""
+title = "Treatment for Eating Disorders"
+url = "https://www.palegis.us/senate/co-sponsorship/memo?memoID=50686"
+
+[[sponsors]]
+district = "26"
+member_id = "kearney"
+palegis_bio_id = "1800"
+palegis_name = "Timothy Kearney"
+party = "D"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+district = "10"
+member_id = "santarsiero"
+palegis_bio_id = "1179"
+palegis_name = "Steven Santarsiero"
+party = "D"
+role = "prime"
+seq = 1

@@ -1,0 +1,52 @@
+chamber = "house"
+circulated_date = "2026-12-09"
+circulated_to = "All House Members"
+circulated_utc = "2026-12-09T19:00:00Z"
+last_updated_utc = "2026-12-09T19:01:00Z"
+memo_id = "50710"
+prime_sponsor = "friel"
+session_year = "2027"
+text = """
+All across the Commonwealth, our communities are experiencing a tremendous increase in data center proposals. Due to this recent influx, many municipalities are finding themselves playing catch-up: rushing to develop data center ordinances, managing conditional use hearings, and generally trying to protect their communities in this new context, all while lacking the information and resources needed to do so.
+
+Local government officials need time right now: time to develop zoning ordinances that ensure the safety of their communities and the appropriateness of any data center that could be built there. With that in mind, we are introducing legislation that gives municipalities the option to enact two six-month pauses on all data center applications while they develop the proper ordinances and protections for their communities. These windows of time will give local officials some breathing room, allowing for thorough research, consideration, and decision-making.
+
+Please join us in ensuring that municipalities have the time they need to make decisions that are in the best interests of their communities."""
+title = "Zoning Consideration Period for Data Centers"
+url = "https://www.palegis.us/house/co-sponsorship/memo?memoID=50710"
+
+[[sponsors]]
+district = "26"
+member_id = "friel"
+palegis_bio_id = "1942"
+palegis_name = "Paul Friel"
+party = "D"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+district = "113"
+member_id = "donahue"
+palegis_bio_id = "1963"
+palegis_name = "Kyle Donahue"
+party = "D"
+role = "prime"
+seq = 1
+
+[[sponsors]]
+district = "112"
+member_id = "donahue"
+palegis_bio_id = "1963"
+palegis_name = "Kyle Mullins"
+party = "D"
+role = "prime"
+seq = 2
+
+[[sponsors]]
+district = "156"
+member_id = "mullins"
+palegis_bio_id = "1844"
+palegis_name = "Chris Pielli"
+party = "D"
+role = "prime"
+seq = 3

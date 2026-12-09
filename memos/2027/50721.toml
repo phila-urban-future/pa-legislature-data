@@ -1,0 +1,29 @@
+chamber = "house"
+circulated_date = "2026-12-09"
+circulated_to = "All House Members"
+circulated_utc = "2026-12-09T19:21:00Z"
+last_updated_utc = "2026-12-09T19:22:00Z"
+memo_id = "50721"
+prime_sponsor = "rigby"
+session_year = "2027"
+text = """
+In the near future, I intend to introduce a legislative package reforming Pennsylvania’s current transit local match framework.
+
+As background, Act 44 of 2007 was developed at a time when local governments generally possessed greater financial flexibility. Over time, rising operating expenses, inflation, workforce costs, fuel costs, and capital needs have placed increasing pressure on both transit agencies and the local governments that support them. Yet, current law has limited the ability of transit agencies to fully leverage innovative funding partnerships and locally generated revenues.
+
+To that end, my legislation establishes three reforms. First, it would allow public transit agencies to use additional local revenue sources to meet matching requirements without increasing the Commonwealth’s funding responsibility. Second, it would create a waiver program to provide relief to counties with less ability to raise local funds. Third, it would limit annual increases in local match requirements for certain transit organizations, helping protect local governments from sudden and unaffordable cost increases while maintaining current funding requirements.
+
+Together, these three reforms create a balanced, comprehensive approach to transit funding sustainability. The package strengthens the partnership between the Commonwealth, transit agencies, counties, municipalities and local stakeholders while helping to ensure that essential public transportation services remain available for years to come.
+
+Thank you, and please consider joining me in cosponsoring this important legislation, strengthening the long-term sustainability of Pennsylvania’s public transportation while preserving local participation and accountability."""
+title = "Pennsylvania Transit Local Match"
+url = "https://www.palegis.us/house/co-sponsorship/memo?memoID=50721"
+
+[[sponsors]]
+district = "71"
+member_id = "rigby"
+palegis_bio_id = "1836"
+palegis_name = "Jim Rigby"
+party = "R"
+role = "prime"
+seq = 0

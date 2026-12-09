@@ -1,0 +1,36 @@
+chamber = "house"
+circulated_date = "2026-12-09"
+circulated_to = "All House Members"
+circulated_utc = "2026-12-09T18:15:00Z"
+last_updated_utc = "2026-12-09T18:16:00Z"
+memo_id = "50704"
+prime_sponsor = "frankel"
+session_year = "2027"
+text = """
+For nearly 40 years, the Pennsylvanian Health Care Cost Containment Council (PHC4) has served as an independent, nonpartisan source of health care data for policymakers, providers, purchasers, researchers, and patients. By collecting and analyzing information on health care costs, quality, utilization, and hospital finances, PHC4 promotes transparency, supports evidence-based policymaking, and helps Pennsylvanians make informed health care decisions.
+
+PHC4’s enabling law includes a sunset provision that creates unnecessary uncertainty for an agency performing an ongoing and vital public function. Eliminating the sunset will give PHC4 continuity of operations while preserving its existing statutory responsibilities, governance structure, and accountability.
+
+This bill passed the House last session by a vote of 200 to 3.
+
+Please join me in ensuring that PHC4 can continue providing transparent, objective health care information that supports better policymaking and improved health outcomes for Pennsylvanians."""
+title = "Ensuring Health Care Transparency and Accountability"
+url = "https://www.palegis.us/house/co-sponsorship/memo?memoID=50704"
+
+[[sponsors]]
+district = "23"
+member_id = "frankel"
+palegis_bio_id = "84"
+palegis_name = "Dan Frankel"
+party = "D"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+district = "193"
+member_id = "wallen"
+palegis_bio_id = "2064"
+palegis_name = "Catherine Wallen"
+party = "R"
+role = "prime"
+seq = 1

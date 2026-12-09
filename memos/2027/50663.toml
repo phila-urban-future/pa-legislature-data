@@ -1,0 +1,40 @@
+chamber = "house"
+circulated_date = "2026-12-09"
+circulated_to = "All House Members"
+circulated_utc = "2026-12-09T14:52:00Z"
+last_updated_utc = "2026-12-09T14:53:00Z"
+memo_id = "50663"
+prime_sponsor = "kinkead"
+session_year = "2027"
+text = """
+Buying a home is the gateway to the American Dream. It provides stability, helps grow generational wealth and creates a sense of pride in ownership. It’s a place to build a family and memories – a place for your kids to look back on as they have kids of their own.
+
+Imagine, now, that buying that home puts your life in danger. That your safe haven turns into a house of horror. That after years of hiding from a dangerous stalker, they easily find your address through a simple web search, merely because you wanted a place to call home. A place for your family to put down roots. A place to finally rest after running for years. Right now, victims of stalking, domestic violence and human trafficking don’t have the option to purchase a house without putting their lives in immediate danger despite a state program initially intended to protect their addresses.
+
+This legislature created the Address Confidentiality Program to provide an extra layer of protection to victims of crime so that their voting record, apartment address, etc. did not fall into the hands of someone with nefarious intent. Unfortunately, our predecessors left a glaring hole in this program by failing to include deeds. As such, victims of crime must choose between their safety and a home to rebuild their lives and heal.
+
+Currently, the only recourse for these survivors is to 1) establish an LLC (though under Pennsylvania law the owner of such an entity is public record as well), 2) go through the arduous and expensive process of legally changing their name (thereby allowing the perpetrator to strip them not only of their safety, but also of their very identity), or 3) rent forever (an option that is getting increasingly more expensive and unpredictable).
+
+Representative Kutz and I will be reintroducing legislation to address this glaring oversight. When this bill was introduced as HB 2730 last session, the following Members co-sponsored it: Hill-Evans, Rivera, Sanchez, Inglis, Dougherty, Shusterman, Malagari, Hanbidge, Criesi, and Parker.
+
+It is critical that we support these individuals as they work to rebuild their lives. This is a simple addition to an existing program that could make a world of difference. Please join us in support of this legislation."""
+title = "Expanding the Address Confidentiality Program to Protect Crime Victims' Deeds (formerly HB 2730)"
+url = "https://www.palegis.us/house/co-sponsorship/memo?memoID=50663"
+
+[[sponsors]]
+district = "20"
+member_id = "kinkead"
+palegis_bio_id = "1896"
+palegis_name = "Emily Kinkead"
+party = "D"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+district = "87"
+member_id = "kutz"
+palegis_bio_id = "1955"
+palegis_name = "Thomas Kutz"
+party = "R"
+role = "prime"
+seq = 1

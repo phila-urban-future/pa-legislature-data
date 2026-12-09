@@ -1,0 +1,37 @@
+chamber = "house"
+circulated_date = "2026-12-09"
+circulated_to = "All House Members"
+circulated_utc = "2026-12-09T21:12:00Z"
+memo_id = "50749"
+prime_sponsor = "curry"
+session_year = "2027"
+text = """
+Dental health is far more than just about keeping teeth clean; it affects our ability to communicate, eat, and express emotions. Regular dental visits are essential not only for maintaining oral hygiene but also for early detection of oral, head, and neck cancers. Furthermore, poor dental health can negatively impact our self-esteem and productivity, leading to unnecessary expenses that can add up to hundreds of dollars each year.
+
+Unfortunately, Pennsylvania is failing its most vulnerable citizens. In 2011, cuts to the state's Medical Assistance program severely limited dental coverage for low-income residents, leaving many without essential care. While routine cleanings and fillings are still covered, services like root canals, treatment for periodontal disease, and emergency exams were eliminated due to cost concerns.
+
+To address this, we are introducing legislation aimed at restoring the critical dental coverage that was lost. This bill ensures that Medical Assistance will once again provide a comprehensive dental benefit package, including the services that were available before the 2011 cuts, without reducing any existing coverage.
+
+We believe that everyone deserves access to quality health care, and no one should have to choose between paying for basic needs and affording necessary dental procedures.
+
+Please join us in co-sponsoring this important legislation"""
+title = "Restoring Dental Coverage for Medical Assistance Recipients"
+url = "https://www.palegis.us/house/co-sponsorship/memo?memoID=50749"
+
+[[sponsors]]
+district = "164"
+member_id = "curry"
+palegis_bio_id = "1932"
+palegis_name = "Gina Curry"
+party = "D"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+district = "20"
+member_id = "kinkead"
+palegis_bio_id = "1896"
+palegis_name = "Emily Kinkead"
+party = "D"
+role = "prime"
+seq = 1

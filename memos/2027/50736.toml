@@ -1,0 +1,35 @@
+chamber = "house"
+circulated_date = "2026-12-09"
+circulated_to = "All House Members"
+circulated_utc = "2026-12-09T20:28:00Z"
+memo_id = "50736"
+prime_sponsor = "donahue"
+session_year = "2027"
+text = """
+As Pennsylvania experiences an unprecedented surge in data center proposals, our local zoning boards and planning commissions are dedicating significant amounts of time, taxpayer dollars, and staffing resources to review these large, complex projects. However, many of these applications are speculative and will never actually materialize. This speculative rush needlessly burdens municipal governments and alarms residents, inflates load forecasts and undermines resource planning efforts within our regional transmission organization, threatening grid reliability.
+
+To address this issue, we will soon introduce legislation requiring any data center applicant seeking zoning or land-use approval to demonstrate that they have submitted an interconnection application with the applicable electric utility provider and paid all mandatory fees and costs associated with the application.
+
+By linking local zoning reviews to concrete proof of an active pursuit of utility interconnection, we can ensure that municipalities only spend time and resources reviewing projects that have a legitimate path to construction. This simple requirement filters out speculative data center proposals, saves time for local elected officials and planning boards, and safeguards community resources.
+
+We hope that you will join me in co-sponsoring this important legislation."""
+title = "Combating Speculative Data Center Development"
+url = "https://www.palegis.us/house/co-sponsorship/memo?memoID=50736"
+
+[[sponsors]]
+district = "113"
+member_id = "donahue"
+palegis_bio_id = "1963"
+palegis_name = "Kyle Donahue"
+party = "D"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+district = "184"
+member_id = "fiedler"
+palegis_bio_id = "1861"
+palegis_name = "Elizabeth Fiedler"
+party = "D"
+role = "prime"
+seq = 1

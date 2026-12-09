@@ -1,0 +1,35 @@
+chamber = "house"
+circulated_date = "2026-12-09"
+circulated_to = "All House Members"
+circulated_utc = "2026-12-09T17:43:00Z"
+memo_id = "50694"
+prime_sponsor = "kenyatta"
+session_year = "2027"
+text = """
+Far too often, we hear reports of sensitive data systems being threatened and breached by cybercriminals, often resulting in the exposure of people’s personal information. In 2025, a cyberattack on Change Healthcare, a nationwide healthcare payment processor, resulted in one of the largest healthcare data breaches in U.S. history, which compromised an estimated one hundred million people’s personal and health information. This is just one example of the devastating impacts that cyberattacks can have on our daily lives, and with our growing dependence on technology, it is crucial that we establish the highest possible level of cybersecurity in Pennsylvania.
+
+For these reasons, I will be reintroducing former House Bill 2672 to establish a Cybersecurity Coordination Board, which will act as a centralized, integrated system of cybersecurity across all Pennsylvania agencies and branches. The board will gain the knowledge needed to strengthen cybersecurity by conducting audits and analyzing current federal, state and local protocols. This will modernize Pennsylvania’s cybersecurity standards, policies and procedures, and help to prevent future cyberattacks and data breaches from putting our personal data at risk.
+
+Each day, our systems are monitored by cybercriminals and hackers seeking new ways to invade and exploit sensitive personal data, causing consumers heartache and financial loss. These cyberattacks will only continue to grow in frequency and severity, largely due to advancements in artificial intelligence models. We must act now to identify and implement a unified model of cybersecurity to help ensure our data systems can withstand the threat of compromise. Once this is achieved, we can all take comfort in knowing that our most sensitive personal information is safe and secure.
+
+Please join me in supporting these efforts to strengthen our digital infrastructure and protect all consumers from the growing threat of cybercrime."""
+title = "Cybersecurity Coordination Board"
+url = "https://www.palegis.us/house/co-sponsorship/memo?memoID=50694"
+
+[[sponsors]]
+district = "181"
+member_id = "kenyatta"
+palegis_bio_id = "1860"
+palegis_name = "Malcolm Kenyatta"
+party = "D"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+district = "146"
+member_id = "ciresi"
+palegis_bio_id = "1847"
+palegis_name = "Joe Ciresi"
+party = "D"
+role = "prime"
+seq = 1

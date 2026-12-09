@@ -1,0 +1,48 @@
+chamber = "house"
+circulated_date = "2026-12-09"
+circulated_to = "All House Members"
+circulated_utc = "2026-12-09T17:40:00Z"
+memo_id = "50693"
+prime_sponsor = "kenyatta"
+session_year = "2027"
+text = """
+Trial by jury is an essential component of our judicial system. However, jurors are only paid $9 per day for the first three days of jury duty and $25 per day for subsequent days. This compensation is not sufficient in addressing missed work to attend jury duty. Adequate compensation that is consistent with prevailing wages increases the diversity of jurors and ensures that individuals of all income classes can fulfill their civic duty without financial stress.
+
+Fair juror compensation is fundamental in ensuring that economic inequities do not affect participation in jury duty. It is our hope that you will join us in supporting jurors and the efficiency of Pennsylvania’s judicial system by prioritizing the need to both study and increase juror compensation.
+
+Document #1
+
+This resolution would direct the Joint State Government Commission to conduct a study regarding juror compensation and provide recommendations on improving financial support for jurors.
+
+Document #2
+
+This bill would increase juror compensation to $40 per day for the first three days of juror service and $50 per day for subsequent days of juror service. The county commissioners in each county would be required to select the method of compensation."""
+title = "Studying and Increasing Juror Compensation"
+url = "https://www.palegis.us/house/co-sponsorship/memo?memoID=50693"
+
+[[sponsors]]
+district = "181"
+member_id = "kenyatta"
+palegis_bio_id = "1860"
+palegis_name = "Malcolm Kenyatta"
+party = "D"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+district = "179"
+member_id = "dawkins"
+palegis_bio_id = "1685"
+palegis_name = "Jason Dawkins"
+party = "D"
+role = "prime"
+seq = 1
+
+[[sponsors]]
+district = "149"
+member_id = "dawkins"
+palegis_bio_id = "1685"
+palegis_name = "Tim Briggs"
+party = "D"
+role = "prime"
+seq = 2

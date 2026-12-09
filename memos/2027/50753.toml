@@ -1,0 +1,39 @@
+chamber = "house"
+circulated_date = "2026-12-09"
+circulated_to = "All House Members"
+circulated_utc = "2026-12-09T21:17:00Z"
+memo_id = "50753"
+prime_sponsor = "zimmerman"
+session_year = "2027"
+text = """
+We plan to reintroduce legislation that would amend the Disease Prevention and Control Law of 1955 (DPCL) by authorizing counties without their own health department to receive communicable disease data from the Pennsylvania Department of Health for their jurisdictions.
+
+The DPCL places primary responsibility for the prevention and control of communicable diseases with local departments of health and with the Department of Health for those counties that do not have their own health departments. The DPCL prohibits both state and local health departments from disclosing reports of diseases, any records maintained as result of any action taken in consequence of such reports, and any other records maintained pursuant to the DPCL or any regulations, to any person outside of the Department of Health or local health department, except for specific instances.
+
+With only seven county health departments in the Commonwealth, most counties fall under the Department of Health for communicable disease prevention and control. This means that while more specific geographic information of communicable diseases is available to those areas with local health departments, those counties without local health departments do not have the ability to focus on specific areas within their jurisdictions or adequately map areas hit hardest by a communicable disease. This lack of specific data then hampers a county from being able to direct resources and form an adequate local response. While counties can elect to form their own health departments, this is very cost prohibitive for many counties, and this should not stop counties from trying to protect their citizens.
+
+Our bill will not compromise the confidentiality of patient information. No information will be released beyond the county in which the person resides and each county that elects to obtain this information will be required to abide by all confidentiality rules.
+
+Please join me in sponsoring this important piece of legislation to improve local response to benefit the health and safety of the citizens of this Commonwealth.
+
+Previous cosponsors of HB 694, 2025-2026: GREINER"""
+title = "County Health Information Legislation (Prior HB 694, 2025-2026)"
+url = "https://www.palegis.us/house/co-sponsorship/memo?memoID=50753"
+
+[[sponsors]]
+district = "99"
+member_id = "zimmerman"
+palegis_bio_id = "1711"
+palegis_name = "David Zimmerman"
+party = "R"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+district = "43"
+member_id = "greiner"
+palegis_bio_id = "1632"
+palegis_name = "Keith Greiner"
+party = "R"
+role = "prime"
+seq = 1

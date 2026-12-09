@@ -1,0 +1,44 @@
+chamber = "house"
+circulated_date = "2026-12-09"
+circulated_to = "All House Members"
+circulated_utc = "2026-12-09T17:52:00Z"
+memo_id = "50698"
+prime_sponsor = "kenyatta"
+session_year = "2027"
+text = """
+Public assets that communities across the Commonwealth rely on can be expensive to operate and maintain, sometimes costing millions of dollars due to debt and rising rates. These assets can include water and sewage systems, school buildings, public transit, public parking facilities, airports, and many other community necessities.
+
+Currently, Pennsylvania has roughly 2,000 authorities that manage these valuable public assets. Although these entities receive significant tax dollars from both state and local governments, they do not fall under the oversight of the Auditor General, who is responsible for auditing important taxpayer-funded entities such as public pension funds, local governments, school districts, and even entire state departments and commissions, but not municipal authorities.
+
+To address this gap, I am introducing legislation to transfer the authority to audit the books, accounts, records, and performance of any county and municipal authority from the Attorney General to the Auditor General. This transfer better aligns the responsibility with the role of the Auditor General and will authorize the office to examine local authorities’ accounts. As a result, public entities will benefit, as this oversight will help deter any potential misuse or misallocation of funds and ensure the best use of their resources.
+
+Please join me in co-sponsoring this legislation to help responsibly manage and maintain the public assets that are essential to sustaining our communities across Pennsylvania."""
+title = "Authorizing the Auditor General to audit Municipal Authorities"
+url = "https://www.palegis.us/house/co-sponsorship/memo?memoID=50698"
+
+[[sponsors]]
+district = "181"
+member_id = "kenyatta"
+palegis_bio_id = "1860"
+palegis_name = "Malcolm Kenyatta"
+party = "D"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+district = "36"
+member_id = "benham"
+palegis_bio_id = "1899"
+palegis_name = "Jessica Benham"
+party = "D"
+role = "prime"
+seq = 1
+
+[[sponsors]]
+district = "136"
+member_id = "benham"
+palegis_bio_id = "1899"
+palegis_name = "Robert Freeman"
+party = "D"
+role = "prime"
+seq = 2

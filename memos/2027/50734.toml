@@ -1,0 +1,87 @@
+chamber = "house"
+circulated_date = "2026-12-09"
+circulated_to = "All House Members"
+circulated_utc = "2026-12-09T20:25:00Z"
+memo_id = "50734"
+prime_sponsor = "owlett"
+session_year = "2027"
+text = """
+Round 2. Every member of this chamber represents students, employees or alumni of our State-owned universities, and many of us represent the communities built around them. Last month, the Chancellor of the State System of Higher Education unilaterally called for the closing (“wind-down”) of Commonwealth University's Mansfield campus by summer 2028. His actions were made without any authorization from the Legislature or Board of Governors and have caused irreversible damage to our university and community. The students, families, employees, and the local community who would live with a closure deserve to have input and know what must happen before that decision is made.
+
+The following package of bills will be introduced soon establishing requirements and procedures that must be followed before any closure of a State System institution or campus can occur. The package also includes the first round of bills aimed at making general reforms to PASSHE’s administrative operations that will be coming in January.
+
+In addition to the Save Mansfield Memo circulated on December 2, 2026, please join us in cosponsoring this package so that these decisions follow a fair, open and predictable process and much needed PASSHE reforms."""
+title = "PASSHE Reform Package 2"
+url = "https://www.palegis.us/house/co-sponsorship/memo?memoID=50734"
+
+[[sponsors]]
+district = "68"
+member_id = "owlett"
+palegis_bio_id = "1796"
+palegis_name = "Clint Owlett"
+party = "R"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+district = "111"
+member_id = "fritz"
+palegis_bio_id = "1752"
+palegis_name = "Jonathan Fritz"
+party = "R"
+role = "prime"
+seq = 1
+
+[[sponsors]]
+district = "104"
+member_id = "fritz"
+palegis_bio_id = "1752"
+palegis_name = "Dave Madsen"
+party = "D"
+role = "prime"
+seq = 2
+
+[[sponsors]]
+district = "67"
+member_id = "madsen"
+palegis_bio_id = "1959"
+palegis_name = "Martin Causer"
+party = "R"
+role = "prime"
+seq = 3
+
+[[sponsors]]
+district = "84"
+member_id = "causer"
+palegis_bio_id = "982"
+palegis_name = "Joe Hamm"
+party = "R"
+role = "prime"
+seq = 4
+
+[[sponsors]]
+district = "49"
+member_id = "hamm"
+palegis_bio_id = "1904"
+palegis_name = "Ismail Smith-Wade-El"
+party = "D"
+role = "prime"
+seq = 5
+
+[[sponsors]]
+district = "110"
+member_id = "smith_wade_el"
+palegis_bio_id = "1948"
+palegis_name = "Tina Pickett"
+party = "R"
+role = "prime"
+seq = 6
+
+[[sponsors]]
+district = "83"
+member_id = "pickett"
+palegis_bio_id = "97"
+palegis_name = "Jamie Flick"
+party = "R"
+role = "prime"
+seq = 7

@@ -1,0 +1,25 @@
+chamber = "house"
+circulated_date = "2026-12-09"
+circulated_to = "All House Members"
+circulated_utc = "2026-12-09T19:20:00Z"
+last_updated_utc = "2026-12-09T19:21:00Z"
+memo_id = "50720"
+prime_sponsor = "freeman"
+session_year = "2027"
+text = """
+In the near future, I plan to introduce legislation that would require the Department of Education, in consultation with the Department of Health, to develop policies and procedures requiring high schools to provide and maintain the opioid antagonist, naloxone, onsite in each public-school facility.
+
+Under the legislation, school nurses, teachers, or other individuals trained and considered qualified by the department may administer naloxone to a student or staff member experiencing the symptoms of an opioid overdose. Individuals who, acting in good faith, administer the medication will be immune from criminal prosecution, will not be subject to professional review, and may not be held liable for civil damages from any acts or omissions resulting from administration of the opioid antagonist.
+
+The opioid crisis knows no age and ensuring that our high schools are properly equipped with the tools necessary to prepare and respond to overdoses will not only encourage a larger conversation on addiction, but most importantly save lives. Please join me in co-sponsoring this legislation."""
+title = "Requiring Naloxone (Narcan) in High Schools"
+url = "https://www.palegis.us/house/co-sponsorship/memo?memoID=50720"
+
+[[sponsors]]
+district = "136"
+member_id = "freeman"
+palegis_bio_id = "136"
+palegis_name = "Robert Freeman"
+party = "D"
+role = "prime"
+seq = 0

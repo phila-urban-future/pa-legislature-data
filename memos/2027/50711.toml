@@ -1,0 +1,28 @@
+chamber = "house"
+circulated_date = "2026-12-09"
+circulated_to = "All House Members"
+circulated_utc = "2026-12-09T19:01:00Z"
+memo_id = "50711"
+prime_sponsor = "freeman"
+session_year = "2027"
+text = """
+In the near future, I will introduce legislation that amends the Election Code to require State House and Senate candidates, in addition to filing campaign expense reports on the second Friday before the election, to also file expense reports on or before the sixth Tuesday prior to the election.
+
+Currently, State House and Senate candidates are only required to file expense reports on the second Friday before the election and candidates for State-wide office are required to file by the sixth Tuesday prior to the election as well as the second Friday before the election.
+
+By requiring this additional deadline for State House and Senate candidates, my legislation provides earlier disclosure and greater transparency regarding contributions made to candidates for the General Assembly. The additional deadline will also decrease the amount of time and effort involved in filing the second Friday report, as the time span and information would be subsequently reduced as a result of the additional report covering part of the time period currently covered by the second Friday report.
+
+Furthermore, this legislation would also require reports by candidates and political committees to include an itemized list and the dollar amounts of expenditures that were reimbursements for expenses incurred.
+
+Please join me in co-sponsoring this simple, but effective election transparency legislation."""
+title = "Campaign Finance Reports for State House and Senate Candidates"
+url = "https://www.palegis.us/house/co-sponsorship/memo?memoID=50711"
+
+[[sponsors]]
+district = "136"
+member_id = "freeman"
+palegis_bio_id = "136"
+palegis_name = "Robert Freeman"
+party = "D"
+role = "prime"
+seq = 0

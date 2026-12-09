@@ -1,0 +1,69 @@
+chamber = "senate"
+circulated_date = "2026-12-09"
+circulated_to = "All Senate Members"
+circulated_utc = "2026-12-09T20:56:00Z"
+last_updated_utc = "2026-12-09T21:31:00Z"
+memo_id = "50743"
+prime_sponsor = "saval"
+session_year = "2027"
+text = """
+In the near future, we will be introducing legislation to authorize the Pennsylvania Department of Transportation (PennDOT) to incorporate parking-protected bike lanes (PPBLs) into its roadway designs and reconstruction projects throughout the Commonwealth. This legislation will follow versions introduced in prior sessions, allowing PennDOT the option of incorporating PPBLs without mandating their universal adoption.
+
+PPBLs are a proven safety enhancement, placing a row of parking spaces between moving traffic and a designated bike lane. This design creates a physical buffer that improves safety for bicyclists and pedestrians, calms vehicle traffic, and increases comfort for bicyclists of all ages and abilities. This design is widely used in cities across the country and endorsed by the Federal Highway Administration (FHWA) as a best practice for complete streets design.
+
+Currently, the Pennsylvania vehicle code does not permit PennDOT’s to implement PPBLs into street designs, despite strong support from municipalities and transportation planners in urban, suburban, and rural communities alike. To resolve this, our legislation will explicitly authorize PennDOT to incorporate PPBLs and pedestrian plazas into its designs for state-owned roads, in coordination with local governments.
+
+The impetus behind this legislation comes from two tragic deaths. Susan Hicks was killed by a driver while biking near University of Pittsburgh’s campus in 2016, and Emily Fredricks was killed by a driver while biking to work in an unprotected bike lane in Philadelphia in 2017. Their legacy has inspired nearly a decade of advocacy across the commonwealth in support of this commonsense and lifesaving legislation. In response to this advocacy, PennDOT has allowed a pilot program for the installation of PPBLs on 15 routes in Philadelphia to study their impact on safety, traffic, and overall ridership.
+
+Preliminary findings
+
+from studies of corridors with PPBLs installed show decreases in severe and fatal crashes, a 30% reduction in driver speeds, and a significant increase in bicycle ridership.
+
+As we work to build safer, more sustainable, and more equitable transportation networks that get all Pennsylvanians where we need to go, enabling PennDOT to implement current, evidence-based design standards is a crucial step forward. We invite you to join us in co-sponsoring this important legislation to improve safety and expand transportation options for all Pennsylvanians."""
+title = "Parking-Protected Bike Lanes"
+url = "https://www.palegis.us/senate/co-sponsorship/memo?memoID=50743"
+
+[[sponsors]]
+district = "1"
+member_id = "saval"
+palegis_bio_id = "1921"
+palegis_name = "Nikil Saval"
+party = "D"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+district = "38"
+member_id = "williams_lindsey"
+palegis_bio_id = "1803"
+palegis_name = "Lindsey Williams"
+party = "D"
+role = "prime"
+seq = 1
+
+[[sponsors]]
+district = "26"
+member_id = "williams_lindsey"
+palegis_bio_id = "1803"
+palegis_name = "Timothy Kearney"
+party = "D"
+role = "prime"
+seq = 2
+
+[[sponsors]]
+district = "14"
+member_id = "kearney"
+palegis_bio_id = "1800"
+palegis_name = "Nick Miller"
+party = "D"
+role = "prime"
+seq = 3
+
+[[sponsors]]
+district = "22"
+member_id = "miller_nick"
+palegis_bio_id = "2009"
+palegis_name = "Marty Flynn"
+party = "D"
+role = "prime"
+seq = 4

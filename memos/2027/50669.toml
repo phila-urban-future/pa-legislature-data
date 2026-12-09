@@ -1,0 +1,38 @@
+chamber = "house"
+circulated_date = "2026-12-09"
+circulated_to = "All House Members"
+circulated_utc = "2026-12-09T15:55:00Z"
+last_updated_utc = "2026-12-09T16:01:00Z"
+memo_id = "50669"
+prime_sponsor = "kutz"
+session_year = "2027"
+text = """
+We soon plan to introduce legislation that will require the Pennsylvania Department of Education (PDE) to create a comprehensive higher education comparison tool. This comparison tool will provide valuable information to students seeking to compare institutions of higher education and allow them to make more informed decisions regarding their higher education options.
+
+Under this legislation, students will have the ability to compare institutions of higher education based on various factors such as programs of study, enrollment, net tuition and fees, student financial aid data, average total debt borrowed, graduation and retention rates, and student loan default rates. Additionally, students will be able to identify and compare High Priority Occupations in the Commonwealth, which will be searchable by county and include information on educational attainment, wages, and employment demand.
+
+This legislation will enable prospective students to make informed decisions about their choice of institution and program of study, by considering factors such as affordability, student outcomes, employment demand and student loan repayment rates. This will result in improved student success and reduced student loan debt burdens.
+
+This legislation will not require PDE to collect any new data. PDE is already required to collect the data the comparison tool would feature; this legislation would simply require that it’s made available to the public in one easy-to-access location.
+
+Please join us in cosponsoring this important legislation. By providing students and their families with access to comprehensive and easily comparable information about institutions of higher education, we can help to ensure that they are able to make well-informed choices about their academic and financial futures."""
+title = "Preparing College-Seeking Students for Financial Success (Students Right to Know)"
+url = "https://www.palegis.us/house/co-sponsorship/memo?memoID=50669"
+
+[[sponsors]]
+district = "87"
+member_id = "kutz"
+palegis_bio_id = "1955"
+palegis_name = "Thomas Kutz"
+party = "R"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+district = "105"
+member_id = "fleming"
+palegis_bio_id = "1960"
+palegis_name = "Justin Fleming"
+party = "D"
+role = "prime"
+seq = 1

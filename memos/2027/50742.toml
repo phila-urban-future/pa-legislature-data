@@ -1,0 +1,27 @@
+chamber = "house"
+circulated_date = "2026-12-09"
+circulated_to = "All House Members"
+circulated_utc = "2026-12-09T20:56:00Z"
+last_updated_utc = "2026-12-09T20:57:00Z"
+memo_id = "50742"
+prime_sponsor = "mako"
+session_year = "2027"
+text = """
+In the near future I will be re-introducing legislation (prior HB 2232) to allow a law enforcement officer to file an appeal with a court of competent jurisdiction to challenge their separation record.
+
+Under current law, a law enforcement officer may request a correction or removal of a portion of their separation record if they believe it is incorrect. It is then at the discretion of the law enforcement agency to either allow or disallow the correction of the record.
+
+Currently, there is no outside entity to provide a review of the determination of the law enforcement agency, even if the officer disagrees with the determination. My bill will allow the officer to appeal to a court of competent jurisdiction to review the determination made by the law enforcement agency regarding the officer's separation record. This additional review will help to create a fair process for an officer who is challenging their record.
+
+Please join me in co-sponsoring this important piece of legislation."""
+title = "Law Enforcement Officer Separation Record Appeal"
+url = "https://www.palegis.us/house/co-sponsorship/memo?memoID=50742"
+
+[[sponsors]]
+district = "183"
+member_id = "mako"
+palegis_bio_id = "1758"
+palegis_name = "Zachary Mako"
+party = "R"
+role = "prime"
+seq = 0

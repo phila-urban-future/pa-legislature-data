@@ -1,0 +1,31 @@
+chamber = "house"
+circulated_date = "2026-12-09"
+circulated_to = "All House Members"
+circulated_utc = "2026-12-09T17:56:00Z"
+last_updated_utc = "2026-12-09T17:58:00Z"
+memo_id = "50701"
+prime_sponsor = "gleim"
+session_year = "2027"
+text = """
+I intend to reintroduce HB958 of the 2025-26 session. This legislation is designed to help local communities and businesses better comply with Municipal Separate Storm Sewer Systems (MS4) standards through enhancing our data collection.
+
+Pennsylvania’s DEP has implemented federally mandated MS4 stormwater requirements since 2004 by requiring certain municipalities to have five-year MS4 permits. The stipulations of the permits rely on stormwater and water quality computer models that are often years old, and this out-of-date data costs our communities time, money and opportunities. For example, in 2019, a DEP report claimed York County was the second-highest contributor of pollutants such as nitrogen, phosphorous and sediment into the Susquehanna River and Chesapeake Bay. However, when York County began conducting real-time water quality monitoring, the actual data found that the computer models that DEP relied on were massively overestimating these pollutants – and in the case of sediment, by hundreds of millions of pounds.
+
+How can we prove our MS4 actions are working, or necessary, if we don’t have accurate data?
+
+My legislation will enhance the quality of the data DEP uses when determining a municipality’s MS4 compliance. Instead of relying on outdated models each year, the department shall utilize water quality testing results from County Conservation Districts, the Fish and Boat Commission, DCNR, the Game Commission, institutions of higher learning, or private labs accredited by DEP to perform water quality testing.
+
+Increased testing, as well as testers, will enable our communities to show DEP that we are compliant with federal EPA water quality standards.
+
+Please join me in co-sponsoring this much needed legislation."""
+title = "MS4 Data & Testing Expansion – Encouraging Accurate Watershed Storm Water Plans (Prior HB958, 2025-26)"
+url = "https://www.palegis.us/house/co-sponsorship/memo?memoID=50701"
+
+[[sponsors]]
+district = "199"
+member_id = "gleim"
+palegis_bio_id = "1864"
+palegis_name = "Barbara Gleim"
+party = "R"
+role = "prime"
+seq = 0

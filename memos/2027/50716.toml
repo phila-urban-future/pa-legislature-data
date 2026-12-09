@@ -1,0 +1,24 @@
+chamber = "house"
+circulated_date = "2026-12-09"
+circulated_to = "All House Members"
+circulated_utc = "2026-12-09T19:06:00Z"
+memo_id = "50716"
+prime_sponsor = "freeman"
+session_year = "2027"
+text = """
+In the near future, I will be introducing legislation that would amend the Housing Authorities Law.
+
+This bill would allow housing authorities in cities of the third class and second class A, to establish a police force, similar to the system in place in Philadelphia and Pittsburgh. Housing authority police forces would enhance public housing safety and encourage community policing efforts. The public housing police force would undergo the same training as municipal police officers, ensuring quality protection for the residents.
+
+Please join me in co-sponsoring this legislation that will enable more housing authorities to better protect their residents."""
+title = "Housing Authority Police"
+url = "https://www.palegis.us/house/co-sponsorship/memo?memoID=50716"
+
+[[sponsors]]
+district = "136"
+member_id = "freeman"
+palegis_bio_id = "136"
+palegis_name = "Robert Freeman"
+party = "D"
+role = "prime"
+seq = 0

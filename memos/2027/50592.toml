@@ -2,6 +2,7 @@ chamber = "house"
 circulated_date = "2026-12-08"
 circulated_to = "All House Members"
 circulated_utc = "2026-12-08T15:17:00Z"
+last_updated_utc = "2026-12-09T17:06:00Z"
 memo_id = "50592"
 prime_sponsor = "marcell"
 session_year = "2027"
@@ -30,3 +31,12 @@ palegis_name = "Kristin Marcell"
 party = "R"
 role = "prime"
 seq = 0
+
+[[sponsors]]
+district = "202"
+member_id = "solomon"
+palegis_bio_id = "1761"
+palegis_name = "Jared Solomon"
+party = "D"
+role = "prime"
+seq = 1

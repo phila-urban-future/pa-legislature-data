@@ -1,0 +1,48 @@
+chamber = "house"
+circulated_date = "2026-12-09"
+circulated_to = "All House Members"
+circulated_utc = "2026-12-09T20:58:00Z"
+memo_id = "50744"
+prime_sponsor = "davidson"
+session_year = "2027"
+text = """
+In the near future, I plan to re-introduce legislation to improve transparency and due process for property owners who receive municipal zoning enforcement notices.
+
+Under current Pennsylvania law, municipalities must provide written notice when they initiate zoning enforcement proceedings. These notices must identify the property, describe the alleged violation, cite the applicable ordinance, state compliance deadlines, and inform the recipient of their right to appeal to the zoning hearing board. The notice must also state that failure to comply may result in sanctions.
+
+However, current law does not clearly require the notice to explain that failure to appeal within the required timeframe may make the alleged violation final and unappealable, nor does it require municipalities to clearly explain that penalties may accrue for each successive day the violation continues. This gap can create serious consequences for homeowners and small property owners who are attempting to understand and resolve a local zoning issue without legal counsel.
+
+My legislation would amend the Pennsylvania Municipalities Planning Code to require zoning enforcement notices to clearly state, where applicable, that an additional penalty may accrue for each successive day of the violation. The proposal would preserve municipal enforcement authority while ensuring that residents receive plain, complete notice of the potential consequences before deadlines expire.
+
+This is a modest, commonsense reform. Property owners should not need to hire an attorney simply to understand the stakes of a zoning notice. Clearer notices will help residents make informed decisions, reduce confusion, and promote fairer interactions between municipalities and the people they serve.
+
+Please join me in cosponsoring this legislation to strengthen due process and improve transparency in local zoning enforcement."""
+title = "Improve Municipal Zoning Enforcement Notices"
+url = "https://www.palegis.us/house/co-sponsorship/memo?memoID=50744"
+
+[[sponsors]]
+district = "103"
+member_id = "davidson"
+palegis_bio_id = "2031"
+palegis_name = "Nathan Davidson"
+party = "D"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+district = "105"
+member_id = "fleming"
+palegis_bio_id = "1960"
+palegis_name = "Justin Fleming"
+party = "D"
+role = "prime"
+seq = 1
+
+[[sponsors]]
+district = "104"
+member_id = "fleming"
+palegis_bio_id = "1960"
+palegis_name = "Dave Madsen"
+party = "D"
+role = "prime"
+seq = 2

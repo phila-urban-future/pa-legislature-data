@@ -1,0 +1,43 @@
+chamber = "house"
+circulated_date = "2026-12-09"
+circulated_to = "All House Members"
+circulated_utc = "2026-12-09T14:50:00Z"
+last_updated_utc = "2026-12-09T14:51:00Z"
+memo_id = "50662"
+prime_sponsor = "boyd"
+session_year = "2027"
+text = """
+Pennsylvania is known for its long tradition of distilling rye whiskey, dating back to the 1700s. Pennsylvania rye whiskey is recognized throughout the world for its distinct flavor and quality. Today, Pennsylvania distillers continue to craft rye whiskey using Pennsylvania-grown ingredients, just as they did centuries ago. The rye whiskey industry supports economic growth in Pennsylvania agriculture, tourism, and the broader spirits industry.
+
+In the near future, I will be introducing legislation, along with Representatives Paul Takac and Marla Brown, to designate rye whiskey as the official state spirit of the Commonwealth. Designating rye whiskey as the official state spirit will provide the formal recognition it deserves as a product of great historical and economic significance in our Commonwealth's rich history.
+
+Please join me in sponsoring this legislation to acknowledge Pennsylvania rye whiskey's important historical significance and its modern-day contributions to our Commonwealth."""
+title = "Rye Whiskey as State Spirit"
+url = "https://www.palegis.us/house/co-sponsorship/memo?memoID=50662"
+
+[[sponsors]]
+district = "163"
+member_id = "boyd"
+palegis_bio_id = "2015"
+palegis_name = "Heather Boyd"
+party = "D"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+district = "82"
+member_id = "takac"
+palegis_bio_id = "1953"
+palegis_name = "Paul Takac"
+party = "D"
+role = "prime"
+seq = 1
+
+[[sponsors]]
+district = "9"
+member_id = "takac"
+palegis_bio_id = "1953"
+palegis_name = "Marla Brown"
+party = "R"
+role = "prime"
+seq = 2

@@ -1,0 +1,34 @@
+chamber = "house"
+circulated_date = "2026-12-09"
+circulated_to = "All House Members"
+circulated_utc = "2026-12-09T17:15:00Z"
+last_updated_utc = "2026-12-09T17:16:00Z"
+memo_id = "50690"
+prime_sponsor = "solomon"
+session_year = "2027"
+text = """
+In the 2024 general election, 66 candidates for the General Assembly were listed by the Department of State as having failed to file their final pre-election campaign finance reports, limiting voters' access to important campaign finance information before Election Day. Similar concerns emerged in 2026, when numerous reports remained unavailable to the public just days before Election Day. Voters deserve to have the full picture of the campaigns they are supporting or opposing, and we believe we can leverage modern technology to bridge this gap in information access.
+
+To that end, we will be introducing a resolution that directs the Joint State Government Commission to conduct a comprehensive study to identify the necessary technology and practices required for the implementation of a system capable of reporting campaign contributions within 24 hours of receipt. The study will also recommend legislative and administrative actions to effectively implement the proposed 24-hour timeframe and suggest appropriate penalties for failure to report within 24 hours.
+
+Pennsylvania deserves an informed electorate and a fair democratic process. Please join us in supporting this study to identify how Pennsylvania can provide more timely public access to campaign finance information through a 24-hour reporting system."""
+title = "Studying 24-Hour Turnaround for Campaign Contribution Disclosure"
+url = "https://www.palegis.us/house/co-sponsorship/memo?memoID=50690"
+
+[[sponsors]]
+district = "202"
+member_id = "solomon"
+palegis_bio_id = "1761"
+palegis_name = "Jared Solomon"
+party = "D"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+district = "181"
+member_id = "kenyatta"
+palegis_bio_id = "1860"
+palegis_name = "Malcolm Kenyatta"
+party = "D"
+role = "prime"
+seq = 1

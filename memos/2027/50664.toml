@@ -1,0 +1,41 @@
+chamber = "senate"
+circulated_date = "2026-12-09"
+circulated_to = "All Senate Members"
+circulated_utc = "2026-12-09T14:59:00Z"
+memo_id = "50664"
+prime_sponsor = "kearney"
+session_year = "2027"
+text = """
+There are approximately 138,600 Pennsylvanians who sustain a traumatic brain injury each year, with 18,788 of those cases requiring hospitalization. The long-term effects of these injuries can vary, with many cases resulting in a life-altering disability. Early and consistent treatment is thus vital to ensuring a good outcome.
+
+It’s critical that these injuries be addressed as early as possible. Insurance coverage of treatment can ensure that patients receive appropriate care. We are therefore introducing legislation that will require commercial health insurers to include post-acute neurorehabilitation as a benefit in their policies.
+
+By requiring this coverage, the Commonwealth can substantially reduce long-term care obligations and improve outcomes for individuals with acquired brain injury. A recent Brandeis University study shows that the Commonwealth could save an average of $1.5 million per person on long-term services and support if appropriate access to services is provided when needed.
+
+This legislation will help close the gap in coverage between the public and private sectors in coverage for neurorehabilitation services.
+
+If you have any questions, please contact Cameron Allen at
+
+cameron.allen@pasenate.com
+
+."""
+title = "Ensuring Coverage for Post-Acute Neuro-Rehabilitation"
+url = "https://www.palegis.us/senate/co-sponsorship/memo?memoID=50664"
+
+[[sponsors]]
+district = "26"
+member_id = "kearney"
+palegis_bio_id = "1800"
+palegis_name = "Timothy Kearney"
+party = "D"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+district = "30"
+member_id = "ward_judy"
+palegis_bio_id = "1683"
+palegis_name = "Judy Ward"
+party = "R"
+role = "prime"
+seq = 1
