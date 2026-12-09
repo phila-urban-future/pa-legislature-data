@@ -2,6 +2,7 @@
 // One roll call: label, tally, map, and every member's vote in a sortable table.
 import { type Bill, type RollCall, VOTE_ORDER, countVotes, countyOf, getStore, rollCallId, rollCallLabel, sortName, termFor } from "../lib/data";
 import { VOTE_COLORS, voteMap } from "../lib/maps";
+import { VOTE_LABEL } from "../lib/votes";
 import DistrictMap from "./DistrictMap.astro";
 interface Props { bill: Bill; rc: RollCall }
 const { bill, rc } = Astro.props;
@@ -34,6 +35,7 @@ for (const r of rows) {
     {(counts.Excused + counts["Not voting"]) > 0 && <span> · {counts.Excused} excused, {counts["Not voting"]} not voting</span>}
   </p>
   {rc.note && <p class="note small">{rc.note}</p>}
+  <figure class="seats" data-seats data-chamber={rc.chamber} data-kind={rc.kind}></figure>
   <DistrictMap spec={spec} height={rc.chamber === "senate" ? 320 : 380}
     legend={[{ color: VOTE_COLORS.Ayes, label: "Aye" }, { color: VOTE_COLORS.Nays, label: "Nay" }, { color: VOTE_COLORS.Excused, label: "Excused / not voting" }, { color: "#ddd3c8", label: rc.kind === "committee" ? "Not on committee" : "No vote recorded" }]} />
   <details>
@@ -49,12 +51,12 @@ for (const r of rows) {
         </tr></thead>
         <tbody>
           {rows.map((r) => (
-            <tr>
+            <tr data-vote={r.vote} data-party={r.party ?? ""} data-name={r.name} data-district={r.district ?? ""}>
               <td data-v={sortName(r.name)}><a href={`${base}/members/${r.id}/`}>{r.name}</a></td>
               <td class={`party-${r.party}`}><b>{r.party ?? "—"}</b></td>
               <td data-v={r.district ?? ""}>{r.district ?? "—"}</td>
               <td>{r.county ?? ""}</td>
-              <td data-v={VOTE_ORDER[r.vote]}><b style={`color:${VOTE_COLORS[r.vote]}`}>{r.vote}</b></td>
+              <td data-v={VOTE_ORDER[r.vote]}><b style={`color:${VOTE_COLORS[r.vote]}`}>{VOTE_LABEL[r.vote] ?? r.vote}</b></td>
             </tr>
           ))}
         </tbody>
@@ -71,4 +73,63 @@ for (const r of rows) {
   .rc__split { margin-right: 10px; }
   .rc table { margin-top: 8px; max-width: 760px; }
   summary { cursor: pointer; color: var(--link); }
+  .seats { margin: 10px 0 4px; max-width: 560px; }
+  .seats :global(svg) { width: 100%; height: auto; display: block; }
+  .seats :global(figcaption) { display: flex; flex-wrap: wrap; gap: 4px 14px; font-size: 0.8rem; color: var(--muted); margin-top: 2px; }
+  .seats :global(figcaption i) { display: inline-block; width: 10px; height: 10px; border-radius: 50%; margin-right: 5px; vertical-align: -1px; }
 </style>
+<script>
+  // The seat chart is drawn in the browser from the member table already on the page, so it adds nothing to the
+  // page weight. Seats are a parliament-style hemicycle: one dot per member, grouped by party (Democrats left,
+  // Republicans right) and then by vote. palegis doesn't publish seat assignments, so position within a party
+  // block carries no meaning; the chart works for any size, from a 203-member House to an 11-member committee.
+  const COLOR: Record<string, string> = { Ayes: "#1b9e77", Nays: "#d95f02", Excused: "#cfc7bd", "Not voting": "#cfc7bd" };
+  const LABEL: Record<string, string> = { Ayes: "Aye", Nays: "Nay", Excused: "Excused", "Not voting": "Not voting" };
+  const VOTE_RANK: Record<string, number> = { Ayes: 0, Nays: 1, Excused: 2, "Not voting": 3 };
+  const PARTY_RANK = (p: string) => (p === "D" ? 0 : p === "R" ? 2 : p ? 1 : 3);
+
+  function seatsFor(n: number) {
+    const rows = Math.max(1, Math.round(Math.sqrt(n / 3)));
+    const inner = 0.34;
+    const radii = Array.from({ length: rows }, (_, i) => (rows === 1 ? 1 : inner + ((1 - inner) * i) / (rows - 1)));
+    const sum = radii.reduce((a, b) => a + b, 0);
+    const counts = radii.map((r) => Math.round((n * r) / sum));
+    let diff = n - counts.reduce((a, b) => a + b, 0), i = rows - 1;
+    while (diff !== 0) { counts[i] += Math.sign(diff); diff -= Math.sign(diff); i = (i - 1 + rows) % rows; }
+    const seats: { x: number; y: number; t: number; r: number }[] = [];
+    radii.forEach((r, ri) => {
+      const c = counts[ri];
+      for (let j = 0; j < c; j++) { const t = c === 1 ? Math.PI / 2 : Math.PI * (1 - j / (c - 1)); seats.push({ x: r * Math.cos(t), y: -r * Math.sin(t), t, r }); }
+    });
+    seats.sort((a, b) => b.t - a.t || a.r - b.r);
+    const R = 240;
+    const arc = counts[rows - 1] > 1 ? (Math.PI * R) / (counts[rows - 1] - 1) : R;
+    const radial = rows > 1 ? ((1 - inner) * R) / (rows - 1) : R;
+    return { seats, R, dot: Math.min(0.43 * Math.min(arc, radial), 20) };
+  }
+
+  for (const fig of document.querySelectorAll<HTMLElement>("figure[data-seats]")) {
+    const people = [...fig.closest(".rc")!.querySelectorAll<HTMLElement>("tbody tr")].map((tr) => ({
+      vote: tr.dataset.vote ?? "Not voting", party: tr.dataset.party ?? "", name: tr.dataset.name ?? "", district: tr.dataset.district ?? "",
+    }));
+    if (!people.length) continue;
+    people.sort((a, b) => PARTY_RANK(a.party) - PARTY_RANK(b.party) || VOTE_RANK[a.vote] - VOTE_RANK[b.vote] || a.name.localeCompare(b.name));
+    const { seats, R, dot } = seatsFor(people.length);
+    const pad = dot + 6, W = 2 * R + 2 * pad, H = R + pad + dot + 30;
+    const count = (v: string) => people.filter((p) => p.vote === v).length;
+    const ayes = count("Ayes"), nays = count("Nays");
+    const dots = seats.map((s, k) => {
+      const p = people[k];
+      return `<circle cx="${(pad + R + s.x * R).toFixed(1)}" cy="${(pad + R + s.y * R).toFixed(1)}" r="${dot.toFixed(1)}" fill="${COLOR[p.vote] ?? "#cfc7bd"}" stroke="${p.party === "D" ? "#1d4ed8" : p.party === "R" ? "#b91c1c" : "#6e6168"}" stroke-width="${Math.max(1.2, dot * 0.16).toFixed(1)}"><title>${p.name}${p.party ? ` (${p.party}${p.district ? "-" + p.district : ""})` : ""}: ${LABEL[p.vote] ?? p.vote}</title></circle>`;
+    }).join("");
+    const nD = people.filter((p) => p.party === "D").length, nR = people.filter((p) => p.party === "R").length;
+    const label = (x: number, anchor: string, txt: string, color: string) => `<text x="${x}" y="${H - 6}" text-anchor="${anchor}" font-size="15" font-weight="700" fill="${color}">${txt}</text>`;
+    fig.innerHTML = `<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Seat chart: ${ayes} Aye, ${nays} Nay">
+      ${dots}
+      <text x="${pad + R}" y="${pad + R - 6}" text-anchor="middle" font-size="34" font-weight="700" fill="#1c1419">${ayes}\u2013${nays}</text>
+      <text x="${pad + R}" y="${pad + R + 18}" text-anchor="middle" font-size="14" fill="#6e6168">Aye \u2013 Nay</text>
+      ${nD ? label(pad, "start", `Democrats ${nD}`, "#1d4ed8") : ""}${nR ? label(W - pad, "end", `Republicans ${nR}`, "#b91c1c") : ""}
+    </svg>
+    <figcaption><span><i style="background:#1b9e77"></i>Aye</span><span><i style="background:#d95f02"></i>Nay</span><span><i style="background:#cfc7bd"></i>Excused or not voting</span><span>Each dot is a member (hover for a name), ringed in the party colour and grouped by party, then by vote.</span></figcaption>`;
+  }
+</script>

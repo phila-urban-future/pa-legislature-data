@@ -29,3 +29,23 @@ export function againstParty(bill: Bill, rc: RollCall, memberId: string, vote: V
   if (!s || s.Ayes === s.Nays) return false;
   return (s.Ayes > s.Nays ? "Ayes" : "Nays") !== vote;
 }
+
+/** What one member's vote is called: a member votes Aye or Nay; the totals are Ayes and Nays. */
+export const VOTE_LABEL: Record<string, string> = { Ayes: "Aye", Nays: "Nay", Excused: "Excused", "Not voting": "Not voting" };
+
+/**
+ * A title a reader can scan. The memo title the sponsor circulated is plain language ("Prescription Privileges
+ * for Psychologists"), so it comes first. Without one, an official title like "An Act amending the act of ... known
+ * as the X Law, providing for Y." is shortened to "Y (X Law)"; anything that doesn't fit that shape is left whole.
+ */
+export function plainTitle(bill: Bill): string {
+  if (bill.cosponsorship_memo_title) return bill.cosponsorship_memo_title.trim();
+  const t = bill.title.trim();
+  const provides = t.match(/(?:^|[,;] )(?:further )?providing for (.+?)\.?$/i);
+  const law = t.match(/(?:known as|referred to as) (?:the )?(.+?)(?:,| in | providing|$)/i);
+  if (provides && /^an act amending/i.test(t)) {
+    const what = provides[1].replace(/^./, (c) => c.toUpperCase());
+    return law ? `${what} (${law[1].replace(/\.$/, "")})` : what;
+  }
+  return t;
+}
