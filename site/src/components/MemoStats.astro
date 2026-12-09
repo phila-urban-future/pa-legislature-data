@@ -4,63 +4,15 @@
 // labels come from lib/topics.ts and regions from taxonomy/district_regions.csv.
 import BarChart from "./BarChart.astro";
 import type { Memo } from "../lib/data";
-import { cap, fmtDate } from "../lib/data";
-import { regionGroup } from "../lib/regions";
-import { memoTopics } from "../lib/topics";
+import { fmtDate } from "../lib/data";
+import { COLORS, MIX_LEGEND, memoStats } from "../lib/memostats";
 interface Props { memos: Memo[] }
 const { memos } = Astro.props;
 const base = import.meta.env.BASE_URL.replace(/\/$/, "");
-const topics = await memoTopics();
-
-const mixOf = (m: Memo) => { const s = new Set(m.sponsors.map((x) => x.party)); return s.has("D") && s.has("R") ? "both" : s.has("R") ? "R" : "D"; };
-const COLORS = { D: "#1d4ed8", both: "#7a5c99", R: "#b91c1c", house: "#6a1a49", senate: "#c9a66b" };
-const MIX_LEGEND = { D: "Democrats only", both: "Both parties", R: "Republicans only" };
-const tally = (ms: Memo[]) => (["D", "both", "R"] as const).map((k) => ({ key: k, n: ms.filter((m) => mixOf(m) === k).length }));
-
-const total = memos.length;
-const nBoth = memos.filter((m) => mixOf(m) === "both").length;
-const circulators = new Map<string, { name: string; party: string; n: number }>();
-for (const m of memos) {
-  const lead = m.sponsors.find((s) => s.seq === 0) ?? m.sponsors[0];
-  if (!lead) continue;
-  const key = lead.member_id ?? lead.palegis_name ?? "?";
-  const c = circulators.get(key) ?? { name: lead.palegis_name ?? key, party: lead.party ?? "?", n: 0 };
-  c.n++; circulators.set(key, c);
-}
-const revived = memos.filter((m) => /\((?:prior|former)\s+(?:hb|sb)\s*\d+/i.test(m.title)).length;
-const seen = [...new Set(memos.map((m) => m.circulated_date))].sort();
-// every calendar day from the first memo to the last, so quiet days (a Sunday) show as gaps
-const days: string[] = [];
-for (let d = new Date(seen[0] + "T12:00:00Z"); d <= new Date(seen[seen.length - 1] + "T12:00:00Z"); d.setUTCDate(d.getUTCDate() + 1)) days.push(d.toISOString().slice(0, 10));
-
-// by issue
-const areaRows = (() => {
-  const by = new Map<string, { name: string; ms: Memo[] }>();
-  for (const m of memos) {
-    const t = topics.get(m.memo_id); if (!t) continue;
-    const a = by.get(t.area) ?? { name: t.areaName, ms: [] }; a.ms.push(m); by.set(t.area, a);
-  }
-  return [...by.entries()].filter(([id]) => id !== "ceremonial" && id !== "other")
-    .sort((a, b) => b[1].ms.length - a[1].ms.length)
-    .map(([id, a]) => ({ label: a.name, href: `${base}/memos/?topic=area:${id}`, segs: tally(a.ms) }));
-})();
-// housing lanes
-const HOUSING = [["supply", "Supply: zoning and building rules"], ["stability", "Stability: renters and homeowners"], ["subsidy", "Subsidy"], ["financing", "Financing"], ["property_tax", "Property tax"]] as const;
-const housingRows = HOUSING.map(([k, label]) => ({ label, href: `${base}/memos/?topic=housing:${k}`, segs: tally(memos.filter((m) => topics.get(m.memo_id)?.housing === k)) }));
-// by region of the circulating member's district
-const regionRows = (() => {
-  const by = new Map<string, Memo[]>();
-  for (const m of memos) {
-    const lead = m.sponsors.find((s) => s.seq === 0) ?? m.sponsors[0];
-    const g = regionGroup(m.chamber, lead?.district); if (!g) continue;
-    by.set(g, [...(by.get(g) ?? []), m]);
-  }
-  return [...by.entries()].sort((a, b) => b[1].length - a[1].length).map(([g, ms]) => ({ label: g, segs: tally(ms) }));
-})();
-// pace
-const perDay = days.map((d) => ({ d, house: memos.filter((m) => m.circulated_date === d && m.chamber === "house").length, senate: memos.filter((m) => m.circulated_date === d && m.chamber === "senate").length }));
+const S = await memoStats(memos, base);
+const { total, nBoth, revived, days, perDay, areaRows, housingRows, regionRows, topCirc } = S;
 const peak = Math.max(1, ...perDay.map((x) => x.house + x.senate));
-const topCirc = [...circulators.values()].sort((a, b) => b.n - a.n).slice(0, 12);
+const circulatorsSize = S.nCirculating;
 ---
 <section class="mstats" id="memo-stats">
   <h2>What&rsquo;s being introduced so far</h2>
@@ -68,7 +20,7 @@ const topCirc = [...circulators.values()].sort((a, b) => b.n - a.n).slice(0, 12)
   <div class="mstats__nums">
     <div class="stat"><div class="stat__n">{total.toLocaleString()}</div><div class="stat__l">memos: {memos.filter((m) => m.chamber === "house").length} House, {memos.filter((m) => m.chamber === "senate").length} Senate</div></div>
     <div class="stat"><div class="stat__n">{nBoth}</div><div class="stat__l">with Democrats and Republicans on the same memo ({Math.round((nBoth / total) * 100)}%)</div></div>
-    <div class="stat"><div class="stat__n">{circulators.size}</div><div class="stat__l">members circulating at least one</div></div>
+    <div class="stat"><div class="stat__n">{circulatorsSize}</div><div class="stat__l">members circulating at least one</div></div>
     <div class="stat"><div class="stat__n">{revived}</div><div class="stat__l">revive a bill from last session</div></div>
   </div>
 
