@@ -49,6 +49,18 @@ jobs:
           # The email signup form appears once this repository variable is set
           # (Settings > Secrets and variables > Actions > Variables).
           BUTTONDOWN_USERNAME: ${{ vars.BUTTONDOWN_USERNAME }}
+          # Set the repository variable SITE_DOMAIN (for example data.cpuf.org) once its DNS points at GitHub
+          # Pages: the site is then built for https://<domain>/pa-legislature/. Unset, it stays at the
+          # github.io address.
+          SITE_URL: ${{ vars.SITE_DOMAIN && format('https://{0}', vars.SITE_DOMAIN) || '' }}
+          BASE_PATH: ${{ vars.SITE_DOMAIN && '/pa-legislature' || '' }}
+      - name: Place the site under /pa-legislature on the custom domain
+        if: vars.SITE_DOMAIN != ''
+        run: |
+          mkdir -p _site/pa-legislature
+          mv site/dist/* _site/pa-legislature/
+          rm -rf site/dist && mv _site site/dist
+          printf '<!doctype html><meta charset="utf-8"><meta http-equiv="refresh" content="0; url=/pa-legislature/"><link rel="canonical" href="/pa-legislature/"><a href="/pa-legislature/">Pennsylvania General Assembly record</a>\n' > site/dist/index.html
       - uses: actions/upload-pages-artifact@v3
         if: github.event_name != 'pull_request'
         with:
