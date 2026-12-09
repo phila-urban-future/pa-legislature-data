@@ -1,28 +1,186 @@
 ---
 import Layout from "../../layouts/Layout.astro";
-import { billLabel, cap, committeeName, rollCallId, sessionLabel } from "../../lib/data";
-import { allRollCalls, partySplit } from "../../lib/votes";
+import { areas, getStore, sessionLabel } from "../../lib/data";
 const base = import.meta.env.BASE_URL.replace(/\/$/, "");
-const rcs = allRollCalls();
+const { sessions } = getStore();
+const topics = areas().areas.filter((a) => a.id !== "city_property");
 ---
-<Layout title="Roll calls">
-  <h1>Roll calls</h1>
-  <p class="muted">{rcs.length} floor and committee roll calls with each member&rsquo;s vote. Committee roll calls carry no date on palegis.</p>
-  <div class="table-scroll">
-    <table class="list">
-      <thead><tr><th>Date</th><th>Session</th><th>Bill</th><th>Where</th><th>Tally</th><th>By party</th></tr></thead>
-      <tbody>
-        {rcs.map(({ bill, rc }) => (
-          <tr>
-            <td style="white-space:nowrap">{rc.date ?? "—"}</td>
-            <td>{sessionLabel(bill.session_year)}</td>
-            <td><a href={`${base}/bills/${bill.session_year}/${bill.bill_id}/#${rollCallId(rc)}`}><b>{billLabel(bill.bill_id)}</b></a></td>
-            <td>{rc.kind === "floor" ? `${cap(rc.chamber)} floor` : `${cap(rc.chamber)} ${committeeName(rc.chamber, rc.committee_code, bill.session_year)}`}</td>
-            <td>{rc.tally.split(",")[0]}</td>
-            <td class="small">{Object.entries(partySplit(bill, rc)).map(([p, s]) => <span style="margin-right:8px"><b class={`party-${p}`}>{p}</b> {s.Ayes}–{s.Nays}</span>)}</td>
-          </tr>
-        ))}
-      </tbody>
-    </table>
-  </div>
+<Layout title="Votes" description="How Pennsylvania legislators voted on bills, searchable by bill title, topic and lawmaker.">
+  <h1>Votes</h1>
+  <p class="lede">How each member voted, on the floor and in committee. Look up a bill by what it does, filter by topic, or pick a lawmaker to see how they voted.</p>
+
+  <form class="vf" id="vf" onsubmit="return false">
+    <label class="vf__q">Search
+      <input type="search" name="q" placeholder="Bill title, keyword, sponsor or bill number" autocomplete="off" />
+    </label>
+    <label>Session
+      <select name="session">{sessions.map((s) => <option value={s}>{sessionLabel(s)}</option>)}</select>
+    </label>
+    <label>Vote type
+      <select name="kind">
+        <option value="final">Final passage</option>
+        <option value="floor">All floor votes</option>
+        <option value="committee">Committee votes</option>
+        <option value="all">Everything</option>
+      </select>
+    </label>
+    <label>Chamber
+      <select name="ch"><option value="">Both</option><option value="h">House</option><option value="s">Senate</option></select>
+    </label>
+    <label>Topic
+      <select name="topic"><option value="">All topics</option>{topics.map((t) => <option value={t.id}>{t.name}</option>)}</select>
+    </label>
+    <label>Outcome
+      <select name="outcome">
+        <option value="">Any</option><option value="passed">More Ayes than Nays</option><option value="failed">More Nays than Ayes</option>
+        <option value="split">Contested (at least 10% Nay)</option><option value="close">Close (margin of 10 or fewer)</option>
+      </select>
+    </label>
+    <label class="vf__who">Lawmaker
+      <input type="search" name="who" list="vf-people" placeholder="Start typing a name" autocomplete="off" />
+      <datalist id="vf-people"></datalist>
+    </label>
+    <label>Voted
+      <select name="as"><option value="">Any way</option><option value="A">Aye</option><option value="N">Nay</option><option value="E">Excused or not voting</option></select>
+    </label>
+  </form>
+  <p class="small muted" id="vcount" aria-live="polite">Loading…</p>
+
+  <ol class="vl" id="vlist"></ol>
+  <p><button type="button" id="vmore" class="vmore" hidden>Show more</button></p>
+  <p class="small muted vf__note">Committee roll calls carry no date on palegis. A member is placed in the party they held in that session. Each bill page shows the full vote with a seat chart and map.</p>
 </Layout>
+<style is:global>
+  .vf { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; margin: 18px 0 8px; align-items: end; }
+  .vf label { display: flex; flex-direction: column; gap: 4px; font-size: 0.8rem; font-weight: 600; color: var(--muted); min-width: 0; }
+  .vf__q, .vf__who { grid-column: span 2; }
+  .vf input, .vf select { font: inherit; font-weight: 400; color: var(--ink); padding: 7px 10px; border: 1px solid var(--line); border-radius: 6px; background: var(--card); min-width: 0; width: 100%; }
+  .vl { list-style: none; margin: 8px 0 0; padding: 0; }
+  .vl__day { margin: 18px 0 4px; font-size: 0.8rem; font-weight: 700; letter-spacing: 0.04em; text-transform: uppercase; color: var(--muted); }
+  .vr { padding: 10px 0; border-top: 1px solid var(--line); display: grid; grid-template-columns: 1fr 230px; gap: 4px 18px; }
+  .vr__title { font-weight: 600; font-size: 1.02rem; line-height: 1.3; }
+  .vr__meta { grid-column: 1; font-size: 0.82rem; color: var(--muted); }
+  .vr__meta b { color: var(--ink); font-weight: 600; }
+  .vr__res { grid-column: 2; grid-row: 1 / span 2; align-self: center; }
+  .vr__tally { font-size: 0.9rem; font-variant-numeric: tabular-nums; margin-bottom: 3px; }
+  .vr__bar { display: flex; height: 10px; border-radius: 3px; overflow: hidden; background: #e5ddd3; }
+  .vr__bar span { display: block; height: 100%; }
+  .vr__parties { font-size: 0.78rem; margin-top: 4px; color: var(--muted); }
+  .vr__who { margin-top: 3px; font-size: 0.85rem; font-weight: 600; }
+  .chip2 { display: inline-block; font-size: 0.72rem; padding: 1px 8px; border-radius: 999px; background: var(--panel); border: 1px solid var(--line); margin-left: 6px; white-space: nowrap; color: var(--ink); }
+  .vmore { font: inherit; padding: 8px 18px; border: 1px solid var(--accent); border-radius: 999px; background: transparent; color: var(--accent); cursor: pointer; font-weight: 600; }
+  .vf__note { margin-top: 24px; max-width: 760px; }
+  .lede { font-size: 1.05rem; max-width: 760px; }
+  @media (max-width: 760px) {
+    .vf { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .vr { grid-template-columns: 1fr; } .vr__res { grid-column: 1; grid-row: auto; }
+  }
+</style>
+<script is:inline define:vars={{ base, topicNames: Object.fromEntries(topics.map((t) => [t.id, t.name])) }}>
+  const f = document.getElementById("vf"), list = document.getElementById("vlist"), count = document.getElementById("vcount");
+  const more = document.getElementById("vmore"), dl = document.getElementById("vf-people");
+  const el = (n) => f.elements[n];
+  const names = ["q", "session", "kind", "ch", "topic", "outcome", "who", "as"];
+  const PAGE = 50;
+  let data = null, limit = PAGE, whoIds = [];
+  const esc = (s) => String(s).replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+  const day = (d) => d ? new Date(d + "T12:00:00").toLocaleDateString("en-US", { month: "long", day: "numeric", year: "numeric" }) : "Committee votes (no date on palegis)";
+  const memo = new Map();
+  // floor rows: one character per member of the chamber ("-" = no vote recorded); committee rows: "index+code" pairs
+  const votesOf = (r) => {
+    let m = memo.get(r);
+    if (!m) {
+      m = new Map();
+      if (r.k === "f") { const start = data.spans[r.c][0]; for (let j = 0; j < r.v.length; j++) if (r.v[j] !== "-") m.set(start + j, r.v[j]); }
+      else if (r.v) for (const x of r.v.split(",")) m.set(Number(x.slice(0, -1)), x.slice(-1));
+      memo.set(r, m);
+    }
+    return m;
+  };
+  const LABEL = { A: "Aye", N: "Nay", E: "Excused", X: "Not voting" }, COLOR = { A: "var(--ayes)", N: "var(--nays)", E: "var(--other)", X: "var(--other)" };
+
+  let loaded = "";
+  async function load(session, kind) {
+    const kinds = kind === "committee" ? ["committee"] : kind === "all" ? ["floor", "committee"] : ["floor"];
+    const key = session + kinds.join();
+    if (key === loaded) return;
+    count.textContent = "Loading…";
+    const parts = await Promise.all(kinds.map(async (k) => (await fetch(`${base}/votes/data/${session}-${k}.json`)).json()));
+    data = { session, people: parts[0].people, spans: parts[0].spans, rows: parts.flatMap((p) => p.rows) };
+    data.rows.sort((a, b) => b.d.localeCompare(a.d));
+    loaded = key;
+    memo.clear();
+    dl.innerHTML = [...new Set(data.people.map((p) => p[1]))].sort().map((n) => `<option value="${esc(n)}">`).join("");
+  }
+
+  function match(r) {
+    const q = el("q").value.toLowerCase().trim(), k = el("kind").value, ch = el("ch").value, tp = el("topic").value, oc = el("outcome").value;
+    if (k === "final" && !(r.k === "f" && /final passage/i.test(r.m))) return false;
+    if (k === "floor" && r.k !== "f") return false;
+    if (k === "committee" && r.k !== "c") return false;
+    if (ch && r.c !== ch) return false;
+    if (tp && r.a !== tp) return false;
+    const tot = r.y + r.n;
+    if (oc === "passed" && !(r.y > r.n)) return false;
+    if (oc === "failed" && !(r.n > r.y)) return false;
+    if (oc === "split" && !(tot && r.n / tot >= 0.1 && r.y > 0)) return false;
+    if (oc === "close" && !(tot && Math.abs(r.y - r.n) <= 10)) return false;
+    if (q && !q.split(/\s+/).every((w) => (r.t + " " + r.bl + " " + r.b + " " + r.s + " " + r.m + " " + (topicNames[r.a] ?? "")).toLowerCase().includes(w))) return false;
+    if (whoIds.length) {
+      const v = votesOf(r), as = el("as").value;
+      const mine = whoIds.map((i) => v.get(i)).filter(Boolean);
+      if (!mine.length) return false;
+      if (as && !mine.some((c) => (as === "E" ? c === "E" || c === "X" : c === as))) return false;
+    }
+    return true;
+  }
+
+  function row(r) {
+    const tot = r.y + r.n || 1;
+    const parties = Object.entries(r.ps).map(([p, s]) => `<b class="party-${esc(p)}">${esc(p)}</b> ${s[0]}–${s[1]}`).join(" &nbsp; ");
+    let mine = "";
+    if (whoIds.length) {
+      const v = votesOf(r);
+      mine = whoIds.filter((i) => v.get(i)).map((i) => `<div class="vr__who" style="color:${COLOR[v.get(i)]}">${esc(data.people[i][1])}: ${LABEL[v.get(i)]}</div>`).join("");
+    }
+    const motion = r.m ? " · " + esc(r.m.toLowerCase().replace(/^./, (c) => c.toUpperCase())) : "";
+    return `<li class="vr">
+      <a class="vr__title" href="${base}/bills/${data.session}/${r.b}/#${r.id}">${esc(r.t)}</a>
+      <div class="vr__meta"><b>${esc(r.bl)}</b> · ${esc(r.w)}${motion}${r.a && topicNames[r.a] ? `<span class="chip2">${esc(topicNames[r.a])}</span>` : ""}</div>
+      <div class="vr__res"><div class="vr__tally"><b style="color:var(--ayes)">${r.y}</b> Aye – <b style="color:var(--nays)">${r.n}</b> Nay</div>
+        <div class="vr__bar"><span style="width:${(r.y / tot) * 100}%;background:var(--ayes)"></span><span style="width:${(r.n / tot) * 100}%;background:var(--nays)"></span></div>
+        <div class="vr__parties">${parties}</div>${mine}</div>
+    </li>`;
+  }
+
+  function render(push) {
+    if (!data) return;
+    const who = el("who").value.trim().toLowerCase();
+    whoIds = who ? data.people.map((p, i) => [p, i]).filter(([p]) => p[1].toLowerCase().includes(who)).map(([, i]) => i) : [];
+    const shown = data.rows.filter(match);
+    const slice = shown.slice(0, limit);
+    let html = "", last = null;
+    for (const r of slice) {
+      if (r.d !== last) { html += `<li class="vl__day" aria-hidden="true">${esc(day(r.d))}</li>`; last = r.d; }
+      html += row(r);
+    }
+    list.innerHTML = html;
+    count.textContent = shown.length ? `${shown.length.toLocaleString()} roll call${shown.length === 1 ? "" : "s"}${shown.length > slice.length ? `, showing the newest ${slice.length}` : ""}` : "No roll calls match. Try fewer filters.";
+    more.hidden = shown.length <= slice.length;
+    if (push) {
+      const u = new URLSearchParams();
+      for (const n of names) if (el(n).value && !(n === "session" && el(n).selectedIndex === 0) && !(n === "kind" && el(n).value === "final")) u.set(n, el(n).value);
+      history.replaceState(null, "", u.size ? `?${u}` : location.pathname);
+    }
+  }
+
+  const u = new URLSearchParams(location.search);
+  for (const n of names) if (u.has(n)) { el(n).value = u.get(n); if (el(n).tagName === "SELECT" && el(n).value !== u.get(n)) el(n).selectedIndex = 0; }
+  f.addEventListener("input", async (e) => {
+    limit = PAGE;
+    if (e.target === el("session") || e.target === el("kind")) await load(el("session").value, el("kind").value);
+    render(true);
+  });
+  more.addEventListener("click", () => { limit += PAGE; render(false); });
+  load(el("session").value, el("kind").value).then(() => render(false));
+</script>
