@@ -4,18 +4,15 @@ interface Props { title: string; description?: string }
 const { title, description } = Astro.props;
 const base = import.meta.env.BASE_URL.replace(/\/$/, "");
 const path = Astro.url.pathname.slice(base.length);
-const nav = [
-  ["/", "Overview"],
-  ["/bills/", "Bills"],
-  ["/issues/", "Issues"],
-  ["/memos/", "Memos"],
-  ["/votes/", "Roll calls"],
-  ["/reps/", "Your reps"],
-  ["/members/", "Members"],
-  ["/districts/", "Districts"],
-  ["/data/", "Data"],
+// [href, label, every path that lights it up]. The logo is the way back to the overview.
+const nav: [string, string, string[]][] = [
+  ["/memos/", "Memos", ["/memos/"]],
+  ["/bills/", "Bills", ["/bills/", "/issues/"]],
+  ["/votes/", "Votes", ["/votes/"]],
+  ["/reps/", "Legislators", ["/reps/", "/members/", "/districts/"]],
+  ["/data/", "Data", ["/data/"]],
 ];
-const active = (p: string) => (p === "/" ? path === "/" : path.startsWith(p));
+const active = (paths: string[]) => paths.some((p) => path.startsWith(p));
 // Two looks for the board to compare, picked at build time: SITE_THEME=mulberry (default) or newsprint.
 const theme = process.env.SITE_THEME === "newsprint" ? "newsprint" : "mulberry";
 const logo = theme === "newsprint"
@@ -45,7 +42,8 @@ const fonts = theme === "newsprint"
           <span class="brand__title">Pennsylvania General<br />Assembly record</span>
         </a>
         <nav class="site-nav">
-          {nav.map(([p, label]) => <a href={`${base}${p}`} aria-current={active(p) ? "page" : undefined}>{label}</a>)}
+          {nav.map(([p, label, paths]) => <a href={`${base}${p}`} aria-current={active(paths) ? "page" : undefined}>{label}</a>)}
+          <a class="site-nav__cta" href={`${base}/subscribe/`}>Get updates</a>
         </nav>
       </div>
     </header>
@@ -90,6 +88,7 @@ const fonts = theme === "newsprint"
   [data-theme="newsprint"] .brand { color: var(--ink); }
   [data-theme="newsprint"] .brand__title { border-left-color: var(--line); }
   [data-theme="newsprint"] .site-nav a { color: var(--ink); }
+  [data-theme="newsprint"] .site-nav__cta { border-color: var(--ink); }
   [data-theme="newsprint"] .site-footer { background: #fff; color: var(--muted); border-top: 2px solid var(--ink); }
   [data-theme="newsprint"] .site-footer a { color: var(--ink); }
   [data-theme="newsprint"] h1 { font-size: 2rem; }
@@ -113,6 +112,8 @@ const fonts = theme === "newsprint"
   .brand__title { font-size: 0.95rem; line-height: 1.3; padding-left: 14px; border-left: 1px solid rgba(255,255,255,0.4); }
     .site-nav { display: flex; flex-wrap: wrap; gap: 4px 16px; }
   .site-nav a { color: #fff; opacity: 0.85; font-size: 0.95rem; }
+  .site-nav__cta { opacity: 1 !important; font-weight: 600; padding: 4px 12px; border: 1px solid rgba(255,255,255,0.7); border-radius: 999px; }
+  .site-nav__cta:hover { background: rgba(255,255,255,0.15); text-decoration: none; }
   .site-nav a[aria-current="page"] { opacity: 1; font-weight: 600; text-decoration: underline; text-underline-offset: 4px; }
   .site-footer { background: var(--accent); color: rgba(255,255,255,0.85); padding: 24px 0 32px; font-size: 0.85rem; }
   .site-footer__inner { display: flex; align-items: center; gap: 16px 28px; flex-wrap: wrap; }

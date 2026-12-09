@@ -17,6 +17,10 @@ on:
     paths:
       - "site/**"
       - ".github/workflows/site.yml"
+  schedule:
+    # Memo topic labels come from PA Housing Votes' feed, which its triage run rewrites half an hour after
+    # the 8am Eastern memo refresh. Rebuild after that so the topic filter sees the day's labels.
+    - cron: "20 14 * * 1-5"
   workflow_dispatch:
 
 permissions:

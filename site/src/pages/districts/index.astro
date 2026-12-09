@@ -1,5 +1,6 @@
 ---
 import Layout from "../../layouts/Layout.astro";
+import LegislatorTabs from "../../components/LegislatorTabs.astro";
 import { getStore, holderOf, seatSession, sessionLabel } from "../../lib/data";
 const base = import.meta.env.BASE_URL.replace(/\/$/, "");
 const { districts } = getStore();
@@ -11,6 +12,7 @@ const holder = (chamber: "house" | "senate", district: string) => {
 const list = (c: string) => [...districts.values()].filter((d) => d.chamber === c).sort((a, b) => Number(a.district) - Number(b.district));
 ---
 <Layout title="Districts">
+  <LegislatorTabs />
   <h1>Districts</h1>
   <p class="muted">Every House and Senate district under the 2022 map, with the member holding it in the {sessionLabel(current)} session.</p>
   {["senate", "house"].map((c) => <>
