@@ -1,0 +1,1098 @@
+{
+ "session": "2025",
+ "chamber": "house",
+ "final_only": true,
+ "decisions": 204,
+ "people": [
+  {
+   "id": "mehaffie",
+   "name": "Thomas Mehaffie",
+   "party": "R",
+   "district": "106",
+   "votes": 204,
+   "broke": 163
+  },
+  {
+   "id": "tomlinson",
+   "name": "Kathleen Tomlinson",
+   "party": "R",
+   "district": "18",
+   "votes": 204,
+   "broke": 162
+  },
+  {
+   "id": "hogan",
+   "name": "Joe Hogan",
+   "party": "R",
+   "district": "142",
+   "votes": 204,
+   "broke": 145
+  },
+  {
+   "id": "williams_craig",
+   "name": "Craig Williams",
+   "party": "R",
+   "district": "160",
+   "votes": 203,
+   "broke": 127
+  },
+  {
+   "id": "white",
+   "name": "Martina White",
+   "party": "R",
+   "district": "170",
+   "votes": 196,
+   "broke": 121
+  },
+  {
+   "id": "labs",
+   "name": "Shelby Labs",
+   "party": "R",
+   "district": "143",
+   "votes": 204,
+   "broke": 112
+  },
+  {
+   "id": "emrick",
+   "name": "Joe Emrick",
+   "party": "R",
+   "district": "137",
+   "votes": 204,
+   "broke": 110
+  },
+  {
+   "id": "marcell",
+   "name": "Kristin Marcell",
+   "party": "R",
+   "district": "178",
+   "votes": 204,
+   "broke": 103
+  },
+  {
+   "id": "mihalek",
+   "name": "Natalie Mihalek",
+   "party": "R",
+   "district": "40",
+   "votes": 204,
+   "broke": 83
+  },
+  {
+   "id": "pugh",
+   "name": "Brenda Pugh",
+   "party": "R",
+   "district": "120",
+   "votes": 204,
+   "broke": 80
+  },
+  {
+   "id": "gaydos",
+   "name": "Valerie Gaydos",
+   "party": "R",
+   "district": "44",
+   "votes": 204,
+   "broke": 72
+  },
+  {
+   "id": "kuzma",
+   "name": "Andrew Kuzma",
+   "party": "R",
+   "district": "39",
+   "votes": 204,
+   "broke": 70
+  },
+  {
+   "id": "miller_brett",
+   "name": "Brett Miller",
+   "party": "R",
+   "district": "41",
+   "votes": 204,
+   "broke": 69
+  },
+  {
+   "id": "shaffer",
+   "name": "Jeremy Shaffer",
+   "party": "R",
+   "district": "28",
+   "votes": 204,
+   "broke": 65
+  },
+  {
+   "id": "ryncavage",
+   "name": "Alec Ryncavage",
+   "party": "R",
+   "district": "119",
+   "votes": 204,
+   "broke": 63
+  },
+  {
+   "id": "major",
+   "name": "Abby Major",
+   "party": "R",
+   "district": "60",
+   "votes": 204,
+   "broke": 62
+  }
+ ],
+ "pairs": [
+  {
+   "a": "mehaffie",
+   "b": "tomlinson",
+   "both": 148,
+   "expected": 150.0,
+   "z": -1.4,
+   "eligible": 204
+  },
+  {
+   "a": "mehaffie",
+   "b": "hogan",
+   "both": 133,
+   "expected": 136.0,
+   "z": -1.8,
+   "eligible": 204
+  },
+  {
+   "a": "mehaffie",
+   "b": "williams_craig",
+   "both": 123,
+   "expected": 121.1,
+   "z": 1.1,
+   "eligible": 203
+  },
+  {
+   "a": "mehaffie",
+   "b": "white",
+   "both": 116,
+   "expected": 115.7,
+   "z": 0.2,
+   "eligible": 196
+  },
+  {
+   "a": "mehaffie",
+   "b": "labs",
+   "both": 109,
+   "expected": 108.1,
+   "z": 0.6,
+   "eligible": 204
+  },
+  {
+   "a": "mehaffie",
+   "b": "emrick",
+   "both": 105,
+   "expected": 106.1,
+   "z": -0.7,
+   "eligible": 204
+  },
+  {
+   "a": "mehaffie",
+   "b": "marcell",
+   "both": 99,
+   "expected": 99.7,
+   "z": -0.4,
+   "eligible": 204
+  },
+  {
+   "a": "mehaffie",
+   "b": "mihalek",
+   "both": 78,
+   "expected": 80.9,
+   "z": -2.2,
+   "eligible": 204
+  },
+  {
+   "a": "mehaffie",
+   "b": "pugh",
+   "both": 78,
+   "expected": 78.1,
+   "z": -0.1,
+   "eligible": 204
+  },
+  {
+   "a": "mehaffie",
+   "b": "gaydos",
+   "both": 69,
+   "expected": 70.4,
+   "z": -1.3,
+   "eligible": 204
+  },
+  {
+   "a": "mehaffie",
+   "b": "kuzma",
+   "both": 67,
+   "expected": 68.4,
+   "z": -1.4,
+   "eligible": 204
+  },
+  {
+   "a": "mehaffie",
+   "b": "miller_brett",
+   "both": 67,
+   "expected": 67.6,
+   "z": -0.6,
+   "eligible": 204
+  },
+  {
+   "a": "mehaffie",
+   "b": "shaffer",
+   "both": 64,
+   "expected": 63.7,
+   "z": 0.3,
+   "eligible": 204
+  },
+  {
+   "a": "mehaffie",
+   "b": "ryncavage",
+   "both": 61,
+   "expected": 61.8,
+   "z": -0.8,
+   "eligible": 204
+  },
+  {
+   "a": "mehaffie",
+   "b": "major",
+   "both": 59,
+   "expected": 60.9,
+   "z": -1.9,
+   "eligible": 204
+  },
+  {
+   "a": "tomlinson",
+   "b": "hogan",
+   "both": 144,
+   "expected": 137.2,
+   "z": 3.9,
+   "eligible": 204
+  },
+  {
+   "a": "tomlinson",
+   "b": "williams_craig",
+   "both": 121,
+   "expected": 121.2,
+   "z": -0.1,
+   "eligible": 203
+  },
+  {
+   "a": "tomlinson",
+   "b": "white",
+   "both": 116,
+   "expected": 116.0,
+   "z": 0.0,
+   "eligible": 196
+  },
+  {
+   "a": "tomlinson",
+   "b": "labs",
+   "both": 112,
+   "expected": 108.5,
+   "z": 2.4,
+   "eligible": 204
+  },
+  {
+   "a": "tomlinson",
+   "b": "emrick",
+   "both": 106,
+   "expected": 106.3,
+   "z": -0.2,
+   "eligible": 204
+  },
+  {
+   "a": "tomlinson",
+   "b": "marcell",
+   "both": 103,
+   "expected": 100.0,
+   "z": 2.1,
+   "eligible": 204
+  },
+  {
+   "a": "tomlinson",
+   "b": "mihalek",
+   "both": 81,
+   "expected": 81.2,
+   "z": -0.2,
+   "eligible": 204
+  },
+  {
+   "a": "tomlinson",
+   "b": "pugh",
+   "both": 79,
+   "expected": 78.3,
+   "z": 0.6,
+   "eligible": 204
+  },
+  {
+   "a": "tomlinson",
+   "b": "gaydos",
+   "both": 70,
+   "expected": 70.5,
+   "z": -0.5,
+   "eligible": 204
+  },
+  {
+   "a": "tomlinson",
+   "b": "kuzma",
+   "both": 64,
+   "expected": 68.5,
+   "z": -4.1,
+   "eligible": 204
+  },
+  {
+   "a": "tomlinson",
+   "b": "miller_brett",
+   "both": 68,
+   "expected": 67.7,
+   "z": 0.3,
+   "eligible": 204
+  },
+  {
+   "a": "tomlinson",
+   "b": "shaffer",
+   "both": 64,
+   "expected": 63.9,
+   "z": 0.1,
+   "eligible": 204
+  },
+  {
+   "a": "tomlinson",
+   "b": "ryncavage",
+   "both": 60,
+   "expected": 62.0,
+   "z": -2.1,
+   "eligible": 204
+  },
+  {
+   "a": "tomlinson",
+   "b": "major",
+   "both": 60,
+   "expected": 60.9,
+   "z": -1.0,
+   "eligible": 204
+  },
+  {
+   "a": "hogan",
+   "b": "williams_craig",
+   "both": 110,
+   "expected": 113.0,
+   "z": -1.3,
+   "eligible": 203
+  },
+  {
+   "a": "hogan",
+   "b": "white",
+   "both": 108,
+   "expected": 108.4,
+   "z": -0.2,
+   "eligible": 196
+  },
+  {
+   "a": "hogan",
+   "b": "labs",
+   "both": 107,
+   "expected": 102.6,
+   "z": 2.1,
+   "eligible": 204
+  },
+  {
+   "a": "hogan",
+   "b": "emrick",
+   "both": 100,
+   "expected": 100.6,
+   "z": -0.3,
+   "eligible": 204
+  },
+  {
+   "a": "hogan",
+   "b": "marcell",
+   "both": 98,
+   "expected": 95.2,
+   "z": 1.4,
+   "eligible": 204
+  },
+  {
+   "a": "hogan",
+   "b": "mihalek",
+   "both": 76,
+   "expected": 78.0,
+   "z": -1.1,
+   "eligible": 204
+  },
+  {
+   "a": "hogan",
+   "b": "pugh",
+   "both": 74,
+   "expected": 75.3,
+   "z": -0.7,
+   "eligible": 204
+  },
+  {
+   "a": "hogan",
+   "b": "gaydos",
+   "both": 67,
+   "expected": 68.0,
+   "z": -0.6,
+   "eligible": 204
+  },
+  {
+   "a": "hogan",
+   "b": "kuzma",
+   "both": 58,
+   "expected": 66.1,
+   "z": -4.7,
+   "eligible": 204
+  },
+  {
+   "a": "hogan",
+   "b": "miller_brett",
+   "both": 62,
+   "expected": 65.3,
+   "z": -2.0,
+   "eligible": 204
+  },
+  {
+   "a": "hogan",
+   "b": "shaffer",
+   "both": 60,
+   "expected": 61.8,
+   "z": -1.2,
+   "eligible": 204
+  },
+  {
+   "a": "hogan",
+   "b": "ryncavage",
+   "both": 59,
+   "expected": 59.9,
+   "z": -0.6,
+   "eligible": 204
+  },
+  {
+   "a": "hogan",
+   "b": "major",
+   "both": 60,
+   "expected": 59.1,
+   "z": 0.6,
+   "eligible": 204
+  },
+  {
+   "a": "williams_craig",
+   "b": "white",
+   "both": 99,
+   "expected": 99.0,
+   "z": 0.0,
+   "eligible": 195
+  },
+  {
+   "a": "williams_craig",
+   "b": "labs",
+   "both": 94,
+   "expected": 94.2,
+   "z": -0.1,
+   "eligible": 203
+  },
+  {
+   "a": "williams_craig",
+   "b": "emrick",
+   "both": 84,
+   "expected": 92.4,
+   "z": -3.4,
+   "eligible": 203
+  },
+  {
+   "a": "williams_craig",
+   "b": "marcell",
+   "both": 87,
+   "expected": 88.2,
+   "z": -0.4,
+   "eligible": 203
+  },
+  {
+   "a": "williams_craig",
+   "b": "mihalek",
+   "both": 67,
+   "expected": 73.2,
+   "z": -3.0,
+   "eligible": 203
+  },
+  {
+   "a": "williams_craig",
+   "b": "pugh",
+   "both": 67,
+   "expected": 70.7,
+   "z": -1.7,
+   "eligible": 203
+  },
+  {
+   "a": "williams_craig",
+   "b": "gaydos",
+   "both": 61,
+   "expected": 64.0,
+   "z": -1.4,
+   "eligible": 203
+  },
+  {
+   "a": "williams_craig",
+   "b": "kuzma",
+   "both": 55,
+   "expected": 62.2,
+   "z": -3.3,
+   "eligible": 203
+  },
+  {
+   "a": "williams_craig",
+   "b": "miller_brett",
+   "both": 63,
+   "expected": 61.8,
+   "z": 0.6,
+   "eligible": 203
+  },
+  {
+   "a": "williams_craig",
+   "b": "shaffer",
+   "both": 60,
+   "expected": 58.4,
+   "z": 0.8,
+   "eligible": 203
+  },
+  {
+   "a": "williams_craig",
+   "b": "ryncavage",
+   "both": 53,
+   "expected": 56.5,
+   "z": -1.8,
+   "eligible": 203
+  },
+  {
+   "a": "williams_craig",
+   "b": "major",
+   "both": 52,
+   "expected": 56.2,
+   "z": -2.0,
+   "eligible": 203
+  },
+  {
+   "a": "white",
+   "b": "labs",
+   "both": 93,
+   "expected": 91.3,
+   "z": 0.7,
+   "eligible": 196
+  },
+  {
+   "a": "white",
+   "b": "emrick",
+   "both": 90,
+   "expected": 89.7,
+   "z": 0.1,
+   "eligible": 196
+  },
+  {
+   "a": "white",
+   "b": "marcell",
+   "both": 87,
+   "expected": 85.4,
+   "z": 0.7,
+   "eligible": 196
+  },
+  {
+   "a": "white",
+   "b": "mihalek",
+   "both": 71,
+   "expected": 70.8,
+   "z": 0.1,
+   "eligible": 196
+  },
+  {
+   "a": "white",
+   "b": "pugh",
+   "both": 66,
+   "expected": 68.2,
+   "z": -0.9,
+   "eligible": 196
+  },
+  {
+   "a": "white",
+   "b": "gaydos",
+   "both": 59,
+   "expected": 62.0,
+   "z": -1.3,
+   "eligible": 196
+  },
+  {
+   "a": "white",
+   "b": "kuzma",
+   "both": 60,
+   "expected": 60.3,
+   "z": -0.1,
+   "eligible": 196
+  },
+  {
+   "a": "white",
+   "b": "miller_brett",
+   "both": 61,
+   "expected": 59.8,
+   "z": 0.6,
+   "eligible": 196
+  },
+  {
+   "a": "white",
+   "b": "shaffer",
+   "both": 59,
+   "expected": 56.5,
+   "z": 1.2,
+   "eligible": 196
+  },
+  {
+   "a": "white",
+   "b": "ryncavage",
+   "both": 54,
+   "expected": 54.7,
+   "z": -0.3,
+   "eligible": 196
+  },
+  {
+   "a": "white",
+   "b": "major",
+   "both": 51,
+   "expected": 53.9,
+   "z": -1.4,
+   "eligible": 196
+  },
+  {
+   "a": "labs",
+   "b": "emrick",
+   "both": 90,
+   "expected": 86.9,
+   "z": 1.2,
+   "eligible": 204
+  },
+  {
+   "a": "labs",
+   "b": "marcell",
+   "both": 99,
+   "expected": 83.3,
+   "z": 5.9,
+   "eligible": 204
+  },
+  {
+   "a": "labs",
+   "b": "mihalek",
+   "both": 71,
+   "expected": 69.6,
+   "z": 0.5,
+   "eligible": 204
+  },
+  {
+   "a": "labs",
+   "b": "pugh",
+   "both": 70,
+   "expected": 67.4,
+   "z": 1.0,
+   "eligible": 204
+  },
+  {
+   "a": "labs",
+   "b": "gaydos",
+   "both": 62,
+   "expected": 61.2,
+   "z": 0.3,
+   "eligible": 204
+  },
+  {
+   "a": "labs",
+   "b": "kuzma",
+   "both": 53,
+   "expected": 59.5,
+   "z": -2.7,
+   "eligible": 204
+  },
+  {
+   "a": "labs",
+   "b": "miller_brett",
+   "both": 64,
+   "expected": 59.1,
+   "z": 2.2,
+   "eligible": 204
+  },
+  {
+   "a": "labs",
+   "b": "shaffer",
+   "both": 55,
+   "expected": 56.0,
+   "z": -0.4,
+   "eligible": 204
+  },
+  {
+   "a": "labs",
+   "b": "ryncavage",
+   "both": 54,
+   "expected": 54.4,
+   "z": -0.2,
+   "eligible": 204
+  },
+  {
+   "a": "labs",
+   "b": "major",
+   "both": 53,
+   "expected": 53.5,
+   "z": -0.2,
+   "eligible": 204
+  },
+  {
+   "a": "emrick",
+   "b": "marcell",
+   "both": 89,
+   "expected": 81.9,
+   "z": 2.6,
+   "eligible": 204
+  },
+  {
+   "a": "emrick",
+   "b": "mihalek",
+   "both": 73,
+   "expected": 68.7,
+   "z": 1.7,
+   "eligible": 204
+  },
+  {
+   "a": "emrick",
+   "b": "pugh",
+   "both": 64,
+   "expected": 66.2,
+   "z": -0.9,
+   "eligible": 204
+  },
+  {
+   "a": "emrick",
+   "b": "gaydos",
+   "both": 65,
+   "expected": 60.6,
+   "z": 1.8,
+   "eligible": 204
+  },
+  {
+   "a": "emrick",
+   "b": "kuzma",
+   "both": 54,
+   "expected": 58.7,
+   "z": -2.0,
+   "eligible": 204
+  },
+  {
+   "a": "emrick",
+   "b": "miller_brett",
+   "both": 64,
+   "expected": 58.3,
+   "z": 2.2,
+   "eligible": 204
+  },
+  {
+   "a": "emrick",
+   "b": "shaffer",
+   "both": 58,
+   "expected": 55.1,
+   "z": 1.2,
+   "eligible": 204
+  },
+  {
+   "a": "emrick",
+   "b": "ryncavage",
+   "both": 52,
+   "expected": 53.8,
+   "z": -0.8,
+   "eligible": 204
+  },
+  {
+   "a": "emrick",
+   "b": "major",
+   "both": 53,
+   "expected": 52.9,
+   "z": 0.1,
+   "eligible": 204
+  },
+  {
+   "a": "marcell",
+   "b": "mihalek",
+   "both": 69,
+   "expected": 66.3,
+   "z": 1.0,
+   "eligible": 204
+  },
+  {
+   "a": "marcell",
+   "b": "pugh",
+   "both": 66,
+   "expected": 64.0,
+   "z": 0.7,
+   "eligible": 204
+  },
+  {
+   "a": "marcell",
+   "b": "gaydos",
+   "both": 61,
+   "expected": 58.7,
+   "z": 0.9,
+   "eligible": 204
+  },
+  {
+   "a": "marcell",
+   "b": "kuzma",
+   "both": 51,
+   "expected": 56.7,
+   "z": -2.2,
+   "eligible": 204
+  },
+  {
+   "a": "marcell",
+   "b": "miller_brett",
+   "both": 60,
+   "expected": 56.4,
+   "z": 1.4,
+   "eligible": 204
+  },
+  {
+   "a": "marcell",
+   "b": "shaffer",
+   "both": 54,
+   "expected": 53.5,
+   "z": 0.2,
+   "eligible": 204
+  },
+  {
+   "a": "marcell",
+   "b": "ryncavage",
+   "both": 52,
+   "expected": 52.3,
+   "z": -0.1,
+   "eligible": 204
+  },
+  {
+   "a": "marcell",
+   "b": "major",
+   "both": 52,
+   "expected": 51.4,
+   "z": 0.3,
+   "eligible": 204
+  },
+  {
+   "a": "mihalek",
+   "b": "pugh",
+   "both": 57,
+   "expected": 55.2,
+   "z": 0.6,
+   "eligible": 204
+  },
+  {
+   "a": "mihalek",
+   "b": "gaydos",
+   "both": 57,
+   "expected": 51.0,
+   "z": 2.3,
+   "eligible": 204
+  },
+  {
+   "a": "mihalek",
+   "b": "kuzma",
+   "both": 50,
+   "expected": 49.2,
+   "z": 0.3,
+   "eligible": 204
+  },
+  {
+   "a": "mihalek",
+   "b": "miller_brett",
+   "both": 50,
+   "expected": 49.1,
+   "z": 0.3,
+   "eligible": 204
+  },
+  {
+   "a": "mihalek",
+   "b": "shaffer",
+   "both": 47,
+   "expected": 46.8,
+   "z": 0.1,
+   "eligible": 204
+  },
+  {
+   "a": "mihalek",
+   "b": "ryncavage",
+   "both": 46,
+   "expected": 45.6,
+   "z": 0.1,
+   "eligible": 204
+  },
+  {
+   "a": "mihalek",
+   "b": "major",
+   "both": 49,
+   "expected": 45.0,
+   "z": 1.5,
+   "eligible": 204
+  },
+  {
+   "a": "pugh",
+   "b": "gaydos",
+   "both": 47,
+   "expected": 49.1,
+   "z": -0.8,
+   "eligible": 204
+  },
+  {
+   "a": "pugh",
+   "b": "kuzma",
+   "both": 44,
+   "expected": 47.7,
+   "z": -1.4,
+   "eligible": 204
+  },
+  {
+   "a": "pugh",
+   "b": "miller_brett",
+   "both": 47,
+   "expected": 47.4,
+   "z": -0.2,
+   "eligible": 204
+  },
+  {
+   "a": "pugh",
+   "b": "shaffer",
+   "both": 43,
+   "expected": 45.2,
+   "z": -0.8,
+   "eligible": 204
+  },
+  {
+   "a": "pugh",
+   "b": "ryncavage",
+   "both": 56,
+   "expected": 44.7,
+   "z": 4.4,
+   "eligible": 204
+  },
+  {
+   "a": "pugh",
+   "b": "major",
+   "both": 47,
+   "expected": 43.8,
+   "z": 1.2,
+   "eligible": 204
+  },
+  {
+   "a": "gaydos",
+   "b": "kuzma",
+   "both": 38,
+   "expected": 43.9,
+   "z": -2.2,
+   "eligible": 204
+  },
+  {
+   "a": "gaydos",
+   "b": "miller_brett",
+   "both": 44,
+   "expected": 43.9,
+   "z": 0.0,
+   "eligible": 204
+  },
+  {
+   "a": "gaydos",
+   "b": "shaffer",
+   "both": 49,
+   "expected": 42.3,
+   "z": 2.4,
+   "eligible": 204
+  },
+  {
+   "a": "gaydos",
+   "b": "ryncavage",
+   "both": 36,
+   "expected": 40.8,
+   "z": -1.8,
+   "eligible": 204
+  },
+  {
+   "a": "gaydos",
+   "b": "major",
+   "both": 41,
+   "expected": 40.1,
+   "z": 0.3,
+   "eligible": 204
+  },
+  {
+   "a": "kuzma",
+   "b": "miller_brett",
+   "both": 39,
+   "expected": 42.7,
+   "z": -1.4,
+   "eligible": 204
+  },
+  {
+   "a": "kuzma",
+   "b": "shaffer",
+   "both": 36,
+   "expected": 40.7,
+   "z": -1.8,
+   "eligible": 204
+  },
+  {
+   "a": "kuzma",
+   "b": "ryncavage",
+   "both": 42,
+   "expected": 39.9,
+   "z": 0.7,
+   "eligible": 204
+  },
+  {
+   "a": "kuzma",
+   "b": "major",
+   "both": 41,
+   "expected": 39.4,
+   "z": 0.6,
+   "eligible": 204
+  },
+  {
+   "a": "miller_brett",
+   "b": "shaffer",
+   "both": 47,
+   "expected": 40.8,
+   "z": 2.2,
+   "eligible": 204
+  },
+  {
+   "a": "miller_brett",
+   "b": "ryncavage",
+   "both": 40,
+   "expected": 39.6,
+   "z": 0.2,
+   "eligible": 204
+  },
+  {
+   "a": "miller_brett",
+   "b": "major",
+   "both": 37,
+   "expected": 39.0,
+   "z": -0.8,
+   "eligible": 204
+  },
+  {
+   "a": "shaffer",
+   "b": "ryncavage",
+   "both": 35,
+   "expected": 37.8,
+   "z": -1.1,
+   "eligible": 204
+  },
+  {
+   "a": "shaffer",
+   "b": "major",
+   "both": 36,
+   "expected": 37.2,
+   "z": -0.4,
+   "eligible": 204
+  },
+  {
+   "a": "ryncavage",
+   "b": "major",
+   "both": 40,
+   "expected": 36.8,
+   "z": 1.3,
+   "eligible": 204
+  }
+ ]
+}

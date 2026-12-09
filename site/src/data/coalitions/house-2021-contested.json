@@ -1,0 +1,234 @@
+{
+ "session": "2021",
+ "chamber": "house",
+ "final_only": false,
+ "decisions": 312,
+ "people": [
+  {
+   "id": "burns",
+   "name": "Frank Burns",
+   "party": "D",
+   "district": "72",
+   "votes": 307,
+   "broke": 160
+  },
+  {
+   "id": "sainato",
+   "name": "Sainato",
+   "party": "D",
+   "district": "9",
+   "votes": 312,
+   "broke": 137
+  },
+  {
+   "id": "longietti",
+   "name": "Longietti",
+   "party": "D",
+   "district": "7",
+   "votes": 312,
+   "broke": 115
+  },
+  {
+   "id": "snyder",
+   "name": "Snyder",
+   "party": "D",
+   "district": "50",
+   "votes": 312,
+   "broke": 114
+  },
+  {
+   "id": "kulik",
+   "name": "Anita Kulik",
+   "party": "D",
+   "district": "45",
+   "votes": 312,
+   "broke": 104
+  },
+  {
+   "id": "matzie",
+   "name": "Robert Matzie",
+   "party": "D",
+   "district": "16",
+   "votes": 312,
+   "broke": 73
+  },
+  {
+   "id": "deluca",
+   "name": "DeLUCA",
+   "party": "D",
+   "district": "32",
+   "votes": 276,
+   "broke": 62
+  }
+ ],
+ "pairs": [
+  {
+   "a": "burns",
+   "b": "sainato",
+   "both": 134,
+   "expected": 131.4,
+   "z": 2.1,
+   "eligible": 307
+  },
+  {
+   "a": "burns",
+   "b": "longietti",
+   "both": 112,
+   "expected": 111.2,
+   "z": 0.8,
+   "eligible": 307
+  },
+  {
+   "a": "burns",
+   "b": "snyder",
+   "both": 110,
+   "expected": 109.9,
+   "z": 0.1,
+   "eligible": 307
+  },
+  {
+   "a": "burns",
+   "b": "kulik",
+   "both": 100,
+   "expected": 100.2,
+   "z": -0.2,
+   "eligible": 307
+  },
+  {
+   "a": "burns",
+   "b": "matzie",
+   "both": 68,
+   "expected": 69.9,
+   "z": -2.2,
+   "eligible": 307
+  },
+  {
+   "a": "burns",
+   "b": "deluca",
+   "both": 58,
+   "expected": 59.4,
+   "z": -1.9,
+   "eligible": 274
+  },
+  {
+   "a": "sainato",
+   "b": "longietti",
+   "both": 113,
+   "expected": 108.0,
+   "z": 3.0,
+   "eligible": 312
+  },
+  {
+   "a": "sainato",
+   "b": "snyder",
+   "both": 108,
+   "expected": 106.4,
+   "z": 1.0,
+   "eligible": 312
+  },
+  {
+   "a": "sainato",
+   "b": "kulik",
+   "both": 96,
+   "expected": 97.1,
+   "z": -0.6,
+   "eligible": 312
+  },
+  {
+   "a": "sainato",
+   "b": "matzie",
+   "both": 67,
+   "expected": 69.4,
+   "z": -1.6,
+   "eligible": 312
+  },
+  {
+   "a": "sainato",
+   "b": "deluca",
+   "both": 58,
+   "expected": 59.5,
+   "z": -1.2,
+   "eligible": 276
+  },
+  {
+   "a": "longietti",
+   "b": "snyder",
+   "both": 99,
+   "expected": 95.6,
+   "z": 1.7,
+   "eligible": 312
+  },
+  {
+   "a": "longietti",
+   "b": "kulik",
+   "both": 84,
+   "expected": 86.6,
+   "z": -1.3,
+   "eligible": 312
+  },
+  {
+   "a": "longietti",
+   "b": "matzie",
+   "both": 61,
+   "expected": 64.0,
+   "z": -1.5,
+   "eligible": 312
+  },
+  {
+   "a": "longietti",
+   "b": "deluca",
+   "both": 56,
+   "expected": 56.4,
+   "z": -0.3,
+   "eligible": 276
+  },
+  {
+   "a": "snyder",
+   "b": "kulik",
+   "both": 92,
+   "expected": 88.7,
+   "z": 1.6,
+   "eligible": 312
+  },
+  {
+   "a": "snyder",
+   "b": "matzie",
+   "both": 62,
+   "expected": 64.4,
+   "z": -1.3,
+   "eligible": 312
+  },
+  {
+   "a": "snyder",
+   "b": "deluca",
+   "both": 58,
+   "expected": 57.1,
+   "z": 0.6,
+   "eligible": 276
+  },
+  {
+   "a": "kulik",
+   "b": "matzie",
+   "both": 60,
+   "expected": 61.2,
+   "z": -0.6,
+   "eligible": 312
+  },
+  {
+   "a": "kulik",
+   "b": "deluca",
+   "both": 54,
+   "expected": 54.0,
+   "z": -0.0,
+   "eligible": 276
+  },
+  {
+   "a": "matzie",
+   "b": "deluca",
+   "both": 46,
+   "expected": 45.8,
+   "z": 0.1,
+   "eligible": 276
+  }
+ ]
+}
