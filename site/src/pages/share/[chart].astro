@@ -8,9 +8,10 @@ import { COLORS, MIX_LEGEND, memoStats } from "../../lib/memostats";
 import BarChart from "../../components/BarChart.astro";
 import gop from "../../data/coalitions/house-2025-final.json";
 import dem from "../../data/coalitions/house-2021-contested.json";
+import sen from "../../data/coalitions/senate-2025-final.json";
 
 export function getStaticPaths() {
-  return ["issue", "housing", "region", "pace", "circulating", "numbers", "gop-crossover", "dem-breaks"].map((chart) => ({ params: { chart } }));
+  return ["issue", "housing", "region", "pace", "circulating", "numbers", "gop-crossover", "dem-breaks", "senate-crossover"].map((chart) => ({ params: { chart } }));
 }
 const { chart } = Astro.params;
 const base = import.meta.env.BASE_URL.replace(/\/$/, "");
@@ -31,6 +32,12 @@ const BLOCS: Record<string, { data: typeof gop; party: string; title: string; su
   "gop-crossover": {
     data: gop, party: "R", top: 9, title: "The House Republicans who vote with the Democratic majority",
     sub: `On the ${gop.decisions} House final-passage votes in 2025\u201326 where Republicans and Democrats split`,
+    unit: "of the votes where they went against their own party's majority",
+    note: "Pairs that break together more than chance",
+  },
+  "senate-crossover": {
+    data: sen, party: "D", top: 6, title: "The Senate Democrats who vote with the Republican majority",
+    sub: `On the ${sen.decisions} Senate final-passage votes in 2025\u201326 where Democrats and Republicans split`,
     unit: "of the votes where they went against their own party's majority",
     note: "Pairs that break together more than chance",
   },
@@ -107,6 +114,7 @@ const short = (d: string) => new Date(d + "T12:00:00Z").toLocaleDateString("en-U
             ))}
           </div>
           <p class="rates__unit">Share {bloc.unit}.</p>
+          {blocPairs.length === 0 && <div class="pairs"><h2>{bloc.note}</h2><p class="pairs__none">None. Each breaks often, but no pair breaks together more than their own totals and the votes' pull would produce.</p></div>}
           {blocPairs.length > 0 && <div class="pairs">
             <h2>{bloc.note}</h2>
             <p>{blocPairs.map((p) => <span class="pair">{surname(nameOf(p.a))} + {surname(nameOf(p.b))}</span>)}</p>
@@ -154,10 +162,11 @@ const short = (d: string) => new Date(d + "T12:00:00Z").toLocaleDateString("en-U
   .rates__track { height: 34px; background: #e9e0d6; border-radius: 3px; overflow: hidden; }
   .rates__track span { display: block; height: 100%; }
   .rates__n { font-variant-numeric: tabular-nums; font-size: 26px; font-weight: 700; }
-  .card[data-chart="gop-crossover"] h1, .card[data-chart="dem-breaks"] h1 { font-size: 44px; }
+  .card[data-chart="gop-crossover"] h1, .card[data-chart="dem-breaks"] h1, .card[data-chart="senate-crossover"] h1 { font-size: 44px; }
   .rates__unit { font-size: 22px; color: #6e6168; margin: 12px 0 0; }
   .pairs { margin-top: 26px; border-top: 2px solid #e3d9ce; padding-top: 18px; }
   .pairs h2 { font-family: "Unbounded", system-ui, sans-serif; font-weight: 600; font-size: 24px; margin: 0 0 12px; }
+  .pairs__none { font-size: 25px; line-height: 1.4; color: #4a3f45; margin: 0; }
   .pair { display: inline-block; font-size: 25px; padding: 6px 16px; border-radius: 999px; background: #efe8e0; border: 1px solid #e3d9ce; margin: 0 10px 10px 0; }
   .pace { display: flex; align-items: flex-end; gap: 10px; height: 700px; border-bottom: 3px solid #1c1419; }
   .pace__col { flex: 1; text-align: center; font-size: 20px; }
