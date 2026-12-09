@@ -2,7 +2,7 @@
 // issue, kind of housing, region, day and circulating member. Issue labels come from lib/topics.ts and regions
 // from taxonomy/district_regions.csv.
 import type { Memo } from "./data";
-import { fmtDate } from "./data";
+import { fmtDate, getStore } from "./data";
 import { regionGroup } from "./regions";
 import { memoTopics } from "./topics";
 
@@ -15,6 +15,7 @@ const tally = (ms: Memo[]) => (["D", "both", "R"] as const).map((k) => ({ key: k
 
 export async function memoStats(memos: Memo[], base: string) {
   const topics = await memoTopics();
+  const { members } = getStore();
   const total = memos.length;
   const nBoth = memos.filter((m) => mixOf(m) === "both").length;
   const circulators = new Map<string, { name: string; party: string; n: number }>();
@@ -22,7 +23,7 @@ export async function memoStats(memos: Memo[], base: string) {
     const lead = m.sponsors.find((s) => s.seq === 0) ?? m.sponsors[0];
     if (!lead) continue;
     const key = lead.member_id ?? lead.palegis_name ?? "?";
-    const c = circulators.get(key) ?? { name: lead.palegis_name ?? key, party: lead.party ?? "?", n: 0 };
+    const c = circulators.get(key) ?? { name: (lead.member_id && members.get(lead.member_id)?.full_name) || lead.palegis_name || key, party: lead.party ?? "?", n: 0 };
     c.n++; circulators.set(key, c);
   }
   const revived = memos.filter((m) => /\((?:prior|former)\s+(?:hb|sb)\s*\d+/i.test(m.title)).length;

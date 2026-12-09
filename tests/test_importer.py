@@ -258,3 +258,12 @@ class ImporterOrder(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class TidyNameTest(unittest.TestCase):
+    def test_palegis_capitals_become_names(self):
+        for printed, want in [("DeLUCA", "DeLuca"), ("McGINNIS", "McGinnis"), ("DiGIROLAMO", "DiGirolamo"),
+                              ("O'NEILL", "O'Neill"), ("BROWN-AMEN", "Brown-Amen"), ("SMITH", "Smith"),
+                              ("JOHN SMITH", "John Smith"), ("John Inglis III", "John Inglis III"),
+                              ("Martina White", "Martina White")]:
+            self.assertEqual(I.tidy_name(printed), want)
