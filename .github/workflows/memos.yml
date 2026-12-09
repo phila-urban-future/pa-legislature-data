@@ -28,6 +28,7 @@ on:
 
 permissions:
   contents: write
+  actions: write   # to start the site build after a memo commit (see "Rebuild the site")
 
 concurrency:
   group: memos
@@ -77,6 +78,7 @@ jobs:
           python harvester/memos.py parse --session "$SESSION"
 
       - name: Load and push
+        id: push
         if: github.event_name != 'pull_request' && steps.gate.outputs.skip != 'true'
         run: |
           pip install --quiet gitsheets==0.8.0
@@ -89,7 +91,7 @@ jobs:
             # main can move while a run is harvesting (a merged PR): replay the memo commit
             # on top and retry. Memo records don't overlap other changes, so this doesn't conflict.
             for attempt in 1 2 3; do
-              git pull --rebase --quiet origin main && git push origin HEAD:main && exit 0
+              git pull --rebase --quiet origin main && git push origin HEAD:main && echo "pushed=true" >> "$GITHUB_OUTPUT" && exit 0
               sleep 10
             done
             echo "could not push the memo commit after 3 tries" >&2
@@ -97,3 +99,11 @@ jobs:
           else
             echo "no memo changes"
           fi
+
+      # A push made with GITHUB_TOKEN doesn't start other workflows, and site.yml doesn't watch memos/
+      # anyway, so ask for the build directly. Without this the site shows yesterday's memos.
+      - name: Rebuild the site
+        if: steps.push.outputs.pushed == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run site.yml --ref main
