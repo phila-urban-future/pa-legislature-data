@@ -9,9 +9,13 @@ import BarChart from "../../components/BarChart.astro";
 import gop from "../../data/coalitions/house-2025-final.json";
 import dem from "../../data/coalitions/house-2021-contested.json";
 import sen from "../../data/coalitions/senate-2025-final.json";
+import deleg from "../../data/coalitions/delegations-2025.json";
+import { regionGroup } from "../../lib/regions";
 
+// Senate districts with a delegation card: the Democrats who vote with the Republican majority most.
 export function getStaticPaths() {
-  return ["issue", "housing", "region", "pace", "circulating", "numbers", "gop-crossover", "dem-breaks", "senate-crossover"].map((chart) => ({ params: { chart } }));
+  const DELEGATIONS = ["18", "14", "22", "36", "11", "45"];
+  return ["issue", "housing", "region", "pace", "circulating", "numbers", "gop-crossover", "dem-breaks", "senate-crossover", ...DELEGATIONS.map((d) => `delegation-${d}`)].map((chart) => ({ params: { chart } }));
 }
 const { chart } = Astro.params;
 const base = import.meta.env.BASE_URL.replace(/\/$/, "");
@@ -54,6 +58,17 @@ const shownIds = bloc ? bloc.data.people.filter((p) => p.party === bloc.party).s
 const blocPairs = bloc ? bloc.data.pairs.filter((p) => p.z >= 2 && shownIds.includes(p.a) && shownIds.includes(p.b)).sort((a, b) => b.z - a.z) : [];
 const nameOf = (id: string) => bloc!.data.people.find((p) => p.id === id)?.name ?? id;
 if (bloc) CARDS[chart!] = { title: bloc.title, sub: bloc.sub };
+// A Senate district and the House members whose districts overlap it.
+const dm = chart!.match(/^delegation-(\d+)$/);
+const dd = dm ? (deleg.districts as Record<string, (typeof deleg.districts)["18"]>)[dm[1]] : undefined;
+if (dd) {
+  const region = regionGroup("senate", dd.senator.district);
+  CARDS[chart!] = {
+    title: `${dd.senator.name}'s Senate district, and the House members inside it`,
+    sub: `Senate District ${dd.senator.district}${region ? `, ${region}` : ""}. The ${dd.house.length} House districts that overlap it, by how much of the Senate district each covers`,
+  };
+}
+const pct = (n: number, d: number) => Math.round((n / d) * 100);
 const card = CARDS[chart!];
 // Keep a year span like 2021\u201322 on one line.
 const titleHtml = card.title.replace(/(\d{4})\u2013(\d{2})/g, (_m, a, b) => `<span style="white-space:nowrap">${a}\u2013${b}</span>`);
@@ -120,6 +135,24 @@ const short = (d: string) => new Date(d + "T12:00:00Z").toLocaleDateString("en-U
             <p>{blocPairs.map((p) => <span class="pair">{surname(nameOf(p.a))} + {surname(nameOf(p.b))}</span>)}</p>
           </div>}
         </>}
+        {dd && <>
+          <div class="dg">
+            <div class="dg__head"><span>Member</span><span>Share of the Senate district covered</span><span>Votes against own party</span></div>
+            <div class="dg__row dg__sen">
+              <div class="dg__name">{dd.senator.name}<small>Senator, {dd.senator.party}-{dd.senator.district}</small></div>
+              <div class="dg__bar"><span style="width:100%;background:#d9cfc4"></span></div>
+              <div class="dg__rate" style={`color:${dd.senator.party === "R" ? COLORS.R : COLORS.D}`}>{pct(dd.senator.broke, dd.senator.votes)}%</div>
+            </div>
+            {dd.house.map((h) => (
+              <div class="dg__row">
+                <div class="dg__name">{h.name}<small>House, {h.party}-{h.district}</small></div>
+                <div class="dg__bar"><span style={`width:${Math.max(h.of_senate * 100, 1.5)}%;background:${h.party === "R" ? COLORS.R : COLORS.D}`}></span><b>{pct(h.of_senate, 1)}%</b></div>
+                <div class="dg__rate">{pct(h.broke, h.votes)}%</div>
+              </div>
+            ))}
+          </div>
+          <p class="rates__unit">Share of party-split final-passage votes in 2025–26 where the member voted against their own party's majority: {deleg.decisions.senate} Senate votes, {deleg.decisions.house} House votes. Overlap is by area, on the 2022 maps.</p>
+        </>}
         {chart === "numbers" && <div class="nums">
           <div><b>{S.total.toLocaleString()}</b><span>co-sponsorship memos: {S.nHouse} House, {S.nSenate} Senate</span></div>
           <div><b>{S.nBoth}</b><span>with Democrats and Republicans on the same memo ({Math.round((S.nBoth / S.total) * 100)}%)</span></div>
@@ -128,7 +161,7 @@ const short = (d: string) => new Date(d + "T12:00:00Z").toLocaleDateString("en-U
         </div>}
       </div>
       <footer class="card__foot">
-        <span>{bloc ? "Pairs are scored against randomized votes that keep each member's total and each vote's breakers fixed (z of 2 or more)." : "A co-sponsorship memo is the earliest public sign of a bill."}</span>
+        <span>{dd ? "The Senate and House vote on different bills, so these rates are each member's own, not a pairing." : bloc ? "Pairs are scored against randomized votes that keep each member's total and each vote's breakers fixed (z of 2 or more)." : "A co-sponsorship memo is the earliest public sign of a bill."}</span>
         <span>Source: Pennsylvania General Assembly records. Counted by CPUF.</span>
       </footer>
     </article>
@@ -168,6 +201,17 @@ const short = (d: string) => new Date(d + "T12:00:00Z").toLocaleDateString("en-U
   .pairs h2 { font-family: "Unbounded", system-ui, sans-serif; font-weight: 600; font-size: 24px; margin: 0 0 12px; }
   .pairs__none { font-size: 25px; line-height: 1.4; color: #4a3f45; margin: 0; }
   .pair { display: inline-block; font-size: 25px; padding: 6px 16px; border-radius: 999px; background: #efe8e0; border: 1px solid #e3d9ce; margin: 0 10px 10px 0; }
+  .dg__head { display: grid; grid-template-columns: 330px 1fr 150px; gap: 18px; font-size: 18px; color: #6e6168; padding-bottom: 8px; border-bottom: 2px solid #e3d9ce; }
+  .dg__head span:last-child { text-align: right; }
+  .dg__row { display: grid; grid-template-columns: 330px 1fr 150px; gap: 18px; align-items: center; padding: 10px 0; border-bottom: 1px solid #e3d9ce; font-size: 26px; }
+  .dg__sen { background: #efe8e0; margin: 0 -14px; padding: 14px 14px; border-radius: 6px; }
+  .dg__name { line-height: 1.15; }
+  .dg__name small { display: block; font-size: 19px; color: #6e6168; }
+  .dg__bar { position: relative; height: 34px; background: #ece3d9; border-radius: 3px; }
+  .dg__bar span { display: block; height: 100%; border-radius: 3px; }
+  .dg__bar b { position: absolute; right: 10px; top: 3px; font-size: 22px; }
+  .dg__rate { text-align: right; font-weight: 700; font-size: 30px; font-variant-numeric: tabular-nums; }
+  .card[data-chart^="delegation"] h1 { font-size: 40px; }
   .pace { display: flex; align-items: flex-end; gap: 10px; height: 700px; border-bottom: 3px solid #1c1419; }
   .pace__col { flex: 1; text-align: center; font-size: 20px; }
   .pace__n { font-weight: 700; margin-bottom: 4px; min-height: 26px; }
