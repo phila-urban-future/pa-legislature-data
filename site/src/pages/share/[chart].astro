@@ -6,9 +6,11 @@
 import { memos, seatSession } from "../../lib/data";
 import { COLORS, MIX_LEGEND, memoStats } from "../../lib/memostats";
 import BarChart from "../../components/BarChart.astro";
+import gop from "../../data/coalitions/house-2025-final.json";
+import dem from "../../data/coalitions/house-2021-contested.json";
 
 export function getStaticPaths() {
-  return ["issue", "housing", "region", "pace", "circulating", "numbers"].map((chart) => ({ params: { chart } }));
+  return ["issue", "housing", "region", "pace", "circulating", "numbers", "gop-crossover", "dem-breaks"].map((chart) => ({ params: { chart } }));
 }
 const { chart } = Astro.params;
 const base = import.meta.env.BASE_URL.replace(/\/$/, "");
@@ -24,7 +26,30 @@ const CARDS: Record<string, { title: string; sub: string }> = {
   circulating: { title: "Who is circulating the most memos", sub: `${S.total.toLocaleString()} memos from ${S.nCirculating} members, ${S.first} to ${S.last}` },
   numbers: { title: `The ${years} session so far`, sub: `Co-sponsorship memos, ${S.first} to ${S.last}` },
 };
+// Voting blocs: how often members vote against their own party's majority when the parties' majorities split.
+const BLOCS: Record<string, { data: typeof gop; party: string; title: string; sub: string; unit: string; note: string; top: number }> = {
+  "gop-crossover": {
+    data: gop, party: "R", top: 9, title: "The House Republicans who vote with the Democratic majority",
+    sub: `On the ${gop.decisions} House final-passage votes in 2025\u201326 where Republicans and Democrats split`,
+    unit: "of the votes where they went against their own party's majority",
+    note: "Pairs that break together more than chance",
+  },
+  "dem-breaks": {
+    data: dem, party: "D", top: 7, title: "The House Democrats who broke with their party in 2021\u201322",
+    sub: `On the ${dem.decisions} contested floor votes where Democrats and Republicans split, mostly amendments and procedural votes`,
+    unit: "of those votes where they went against their own party's majority",
+    note: "Pairs that break together more than chance",
+  },
+};
+const bloc = BLOCS[chart!];
+const surname = (n: string) => n.trim().split(/\s+/).slice(-1)[0];
+const shownIds = bloc ? bloc.data.people.filter((p) => p.party === bloc.party).slice(0, bloc.top).map((p) => p.id) : [];
+const blocPairs = bloc ? bloc.data.pairs.filter((p) => p.z >= 2 && shownIds.includes(p.a) && shownIds.includes(p.b)).sort((a, b) => b.z - a.z) : [];
+const nameOf = (id: string) => bloc!.data.people.find((p) => p.id === id)?.name ?? id;
+if (bloc) CARDS[chart!] = { title: bloc.title, sub: bloc.sub };
 const card = CARDS[chart!];
+// Keep a year span like 2021\u201322 on one line.
+const titleHtml = card.title.replace(/(\d{4})\u2013(\d{2})/g, (_m, a, b) => `<span style="white-space:nowrap">${a}\u2013${b}</span>`);
 const recent = S.perDay.slice(-21);
 const peak = Math.max(1, ...recent.map((x) => x.house + x.senate));
 const short = (d: string) => new Date(d + "T12:00:00Z").toLocaleDateString("en-US", { month: "short", day: "numeric", timeZone: "UTC" });
@@ -43,7 +68,7 @@ const short = (d: string) => new Date(d + "T12:00:00Z").toLocaleDateString("en-U
     <article class="card" data-chart={chart} id="card">
       <header class="card__top"><img src={`${base}/cpuf-logo-horizontal-white.svg`} alt="Center for Philadelphia's Urban Future" /><span>Pennsylvania General Assembly record</span></header>
       <div class="card__body">
-        <h1>{card.title}</h1>
+        <h1 set:html={titleHtml} />
         <p class="card__sub">{card.sub}</p>
 
         {chart === "issue" && <BarChart rows={S.areaRows.slice(0, 14).map((r) => ({ ...r, href: undefined }))} colors={COLORS} legend={MIX_LEGEND} />}
@@ -71,6 +96,22 @@ const short = (d: string) => new Date(d + "T12:00:00Z").toLocaleDateString("en-U
           <div class="pace__labels">{recent.map((x) => <span>{short(x.d)}</span>)}</div>
           <p class="bars__legend"><span><i style={`background:${COLORS.house}`}></i>House</span><span><i style={`background:${COLORS.senate}`}></i>Senate</span></p>
         </>}
+        {bloc && <>
+          <div class="rates">
+            {bloc.data.people.filter((p) => p.party === bloc.party).slice(0, bloc.top).map((p) => (
+              <div class="rates__row">
+                <div class="rates__name">{p.name}<small>{p.party}-{p.district}</small></div>
+                <div class="rates__track"><span style={`width:${(p.broke / p.votes) * 100}%;background:${bloc.party === "R" ? COLORS.R : COLORS.D}`}></span></div>
+                <div class="rates__n">{Math.round((p.broke / p.votes) * 100)}%</div>
+              </div>
+            ))}
+          </div>
+          <p class="rates__unit">Share {bloc.unit}.</p>
+          {blocPairs.length > 0 && <div class="pairs">
+            <h2>{bloc.note}</h2>
+            <p>{blocPairs.map((p) => <span class="pair">{surname(nameOf(p.a))} + {surname(nameOf(p.b))}</span>)}</p>
+          </div>}
+        </>}
         {chart === "numbers" && <div class="nums">
           <div><b>{S.total.toLocaleString()}</b><span>co-sponsorship memos: {S.nHouse} House, {S.nSenate} Senate</span></div>
           <div><b>{S.nBoth}</b><span>with Democrats and Republicans on the same memo ({Math.round((S.nBoth / S.total) * 100)}%)</span></div>
@@ -79,7 +120,7 @@ const short = (d: string) => new Date(d + "T12:00:00Z").toLocaleDateString("en-U
         </div>}
       </div>
       <footer class="card__foot">
-        <span>A co-sponsorship memo is the earliest public sign of a bill.</span>
+        <span>{bloc ? "Pairs are scored against randomized votes that keep each member's total and each vote's breakers fixed (z of 2 or more)." : "A co-sponsorship memo is the earliest public sign of a bill."}</span>
         <span>Source: Pennsylvania General Assembly records. Counted by CPUF.</span>
       </footer>
     </article>
@@ -107,6 +148,17 @@ const short = (d: string) => new Date(d + "T12:00:00Z").toLocaleDateString("en-U
   .card[data-chart="housing"] .bars__row { padding: 16px 0; }
   .card[data-chart="region"] .bars__track { height: 44px; }
   .card[data-chart="housing"] .bars__track { height: 48px; }
+  .rates__row { display: grid; grid-template-columns: 300px 1fr 80px; gap: 18px; align-items: center; padding: 5px 0; font-size: 26px; }
+  .rates__name { text-align: right; line-height: 1.15; }
+  .rates__name small { display: block; font-size: 19px; color: #6e6168; }
+  .rates__track { height: 34px; background: #e9e0d6; border-radius: 3px; overflow: hidden; }
+  .rates__track span { display: block; height: 100%; }
+  .rates__n { font-variant-numeric: tabular-nums; font-size: 26px; font-weight: 700; }
+  .card[data-chart="gop-crossover"] h1, .card[data-chart="dem-breaks"] h1 { font-size: 44px; }
+  .rates__unit { font-size: 22px; color: #6e6168; margin: 12px 0 0; }
+  .pairs { margin-top: 26px; border-top: 2px solid #e3d9ce; padding-top: 18px; }
+  .pairs h2 { font-family: "Unbounded", system-ui, sans-serif; font-weight: 600; font-size: 24px; margin: 0 0 12px; }
+  .pair { display: inline-block; font-size: 25px; padding: 6px 16px; border-radius: 999px; background: #efe8e0; border: 1px solid #e3d9ce; margin: 0 10px 10px 0; }
   .pace { display: flex; align-items: flex-end; gap: 10px; height: 700px; border-bottom: 3px solid #1c1419; }
   .pace__col { flex: 1; text-align: center; font-size: 20px; }
   .pace__n { font-weight: 700; margin-bottom: 4px; min-height: 26px; }

@@ -10,7 +10,7 @@ named cpuf-pa-memos-<card>-<date>.png. Cards load the Unbounded heading font fro
 import datetime, pathlib, sys
 from playwright.sync_api import sync_playwright
 
-CARDS = ["numbers", "issue", "housing", "region", "pace", "circulating"]
+CARDS = ["numbers", "issue", "housing", "region", "pace", "circulating", "gop-crossover", "dem-breaks"]
 base, out = sys.argv[1].rstrip("/"), pathlib.Path(sys.argv[2])
 out.mkdir(parents=True, exist_ok=True)
 stamp = datetime.date.today().isoformat()
@@ -20,7 +20,7 @@ with sync_playwright() as p:
     for name in CARDS:
         page.goto(f"{base}/share/{name}/", wait_until="networkidle")
         page.evaluate("document.fonts.ready")
-        dest = out / f"cpuf-pa-memos-{name}-{stamp}.png"
+        dest = out / f"cpuf-pa-{name}-{stamp}.png"
         page.locator("#card").screenshot(path=str(dest))
         print(dest)
     browser.close()
