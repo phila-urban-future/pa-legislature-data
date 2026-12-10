@@ -4,7 +4,10 @@
 // one to a PNG. Not linked from the site and kept out of search. The numbers come from lib/memostats.ts, so a
 // card always matches the overview.
 import { memos, seatSession } from "../../lib/data";
-import { COLORS, MIX_LEGEND, memoStats } from "../../lib/memostats";
+import { MIX_LEGEND, memoStats } from "../../lib/memostats";
+// CPUF brand kit (github.com/phila-urban-future/brand): cards sit on mulberry, text is white, marks use the
+// approved mulberry pairings (sage, white, yellow, salmon). Party is sage / salmon, both parties white.
+const COLORS: Record<string, string> = { D: "#91CFA7", both: "#FFFFFF", R: "#FBB571", house: "#FFE587", senate: "#91CFA7" };
 import BarChart from "../../components/BarChart.astro";
 import gop from "../../data/coalitions/house-2025-final.json";
 import dem from "../../data/coalitions/house-2021-contested.json";
@@ -84,7 +87,7 @@ const short = (d: string) => new Date(d + "T12:00:00Z").toLocaleDateString("en-U
     <title>{card.title}</title>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Unbounded:wght@600&display=swap" />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700&family=Inter:wght@400;500;600&display=swap" />
   </head>
   <body>
     <article class="card" data-chart={chart} id="card">
@@ -140,7 +143,7 @@ const short = (d: string) => new Date(d + "T12:00:00Z").toLocaleDateString("en-U
             <div class="dg__head"><span>Member</span><span>Share of the Senate district covered</span><span>Votes against own party</span></div>
             <div class="dg__row dg__sen">
               <div class="dg__name">{dd.senator.name}<small>Senator, {dd.senator.party}-{dd.senator.district}</small></div>
-              <div class="dg__bar"><span style="width:100%;background:#d9cfc4"></span></div>
+              <div class="dg__bar"><span style="width:100%;background:rgba(255,255,255,.4)"></span></div>
               <div class="dg__rate" style={`color:${dd.senator.party === "R" ? COLORS.R : COLORS.D}`}>{pct(dd.senator.broke, dd.senator.votes)}%</div>
             </div>
             {dd.house.map((h) => (
@@ -169,21 +172,22 @@ const short = (d: string) => new Date(d + "T12:00:00Z").toLocaleDateString("en-U
 </html>
 <style is:global>
   * { box-sizing: border-box; }
-  body { margin: 0; background: #f7f2ec; }
-  .card { width: 1080px; height: 1350px; display: flex; flex-direction: column; background: #f7f2ec; color: #1c1419; font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; overflow: hidden; }
-  .card__top { background: #6a1a49; color: #fff; padding: 30px 56px; display: flex; align-items: center; justify-content: space-between; }
+  body { margin: 0; background: #6a1a49; }
+  .card { width: 1080px; height: 1350px; display: flex; flex-direction: column; background: #6a1a49; color: #fff; font-family: "Inter", system-ui, sans-serif; overflow: hidden; }
+  .card__top { padding: 44px 56px 0; display: flex; align-items: center; justify-content: space-between; }
   .card__top img { height: 76px; width: auto; display: block; }
-  .card__top span { font-size: 24px; opacity: 0.9; text-align: right; max-width: 380px; line-height: 1.25; }
-  .card__body { flex: 1; padding: 52px 56px 0; min-height: 0; }
-  .card h1 { font-family: "Unbounded", system-ui, sans-serif; font-weight: 600; font-size: 50px; line-height: 1.15; margin: 0 0 16px; letter-spacing: 0; }
-  .card__sub { font-size: 27px; line-height: 1.35; color: #6e6168; margin: 0 0 34px; }
-  .card__note { font-size: 23px; line-height: 1.45; color: #6e6168; margin-top: 24px; }
-  .card__foot { display: flex; flex-direction: column; gap: 6px; padding: 22px 56px 34px; border-top: 2px solid #e3d9ce; font-size: 21px; color: #6e6168; }
-  .card .bars__legend { display: flex; flex-wrap: wrap; color: #6e6168; font-size: 24px; gap: 8px 30px; margin: 0 0 22px; }
+  .card__top span { font-size: 18px; font-weight: 600; letter-spacing: .12em; text-transform: uppercase; color: #ffe587; text-align: right; max-width: 330px; line-height: 1.3; }
+  .card__body { flex: 1; padding: 36px 56px 0; min-height: 0; }
+  .card h1 { font-family: "Bricolage Grotesque", "Helvetica Neue", sans-serif; font-weight: 700; font-size: 66px; line-height: 1.0; margin: 0 0 18px; letter-spacing: -.015em; }
+  .card__sub { font-size: 26px; line-height: 1.35; margin: 0 0 30px; }
+  .card__note { font-size: 22px; line-height: 1.45; margin-top: 24px; }
+  .card__foot { display: flex; flex-direction: column; gap: 6px; padding: 22px 56px 34px; border-top: 2px solid rgba(255,255,255,.35); font-size: 20px; }
+  .card .bars__legend { display: flex; flex-wrap: wrap; font-size: 23px; gap: 8px 30px; margin: 0 0 22px; color: #fff; }
   .card .bars__legend i { display: inline-block; width: 20px; height: 20px; border-radius: 4px; margin-right: 9px; vertical-align: -3px; }
   .card .bars__row { grid-template-columns: 330px 1fr 64px; gap: 18px; padding: 7px 0; font-size: 25px; }
-  .card .bars__track { height: 34px; }
-  .card .bars__n { font-size: 24px; }
+  .card .bars__track { height: 34px; background: rgba(255,255,255,.1); border-radius: 3px; overflow: hidden; }
+  .card .bars__track span { border-right: 2px solid #6a1a49; }
+  .card .bars__n { font-size: 24px; font-weight: 600; }
   .card[data-chart="circulating"] .bars__row { grid-template-columns: 250px 1fr 54px; padding: 9px 0; }
   .card[data-chart="region"] .bars__row { padding: 9px 0; }
   .card[data-chart="housing"] .bars__row { padding: 16px 0; }
@@ -191,37 +195,37 @@ const short = (d: string) => new Date(d + "T12:00:00Z").toLocaleDateString("en-U
   .card[data-chart="housing"] .bars__track { height: 48px; }
   .rates__row { display: grid; grid-template-columns: 300px 1fr 80px; gap: 18px; align-items: center; padding: 5px 0; font-size: 26px; }
   .rates__name { text-align: right; line-height: 1.15; }
-  .rates__name small { display: block; font-size: 19px; color: #6e6168; }
-  .rates__track { height: 34px; background: #e9e0d6; border-radius: 3px; overflow: hidden; }
+  .rates__name small { display: block; font-size: 19px; }
+  .rates__track { height: 34px; background: rgba(255,255,255,.12); border-radius: 3px; overflow: hidden; }
   .rates__track span { display: block; height: 100%; }
-  .rates__n { font-variant-numeric: tabular-nums; font-size: 26px; font-weight: 700; }
-  .card[data-chart="gop-crossover"] h1, .card[data-chart="dem-breaks"] h1, .card[data-chart="senate-crossover"] h1 { font-size: 44px; }
-  .rates__unit { font-size: 22px; color: #6e6168; margin: 12px 0 0; }
-  .pairs { margin-top: 26px; border-top: 2px solid #e3d9ce; padding-top: 18px; }
-  .pairs h2 { font-family: "Unbounded", system-ui, sans-serif; font-weight: 600; font-size: 24px; margin: 0 0 12px; }
-  .pairs__none { font-size: 25px; line-height: 1.4; color: #4a3f45; margin: 0; }
-  .pair { display: inline-block; font-size: 25px; padding: 6px 16px; border-radius: 999px; background: #efe8e0; border: 1px solid #e3d9ce; margin: 0 10px 10px 0; }
-  .dg__head { display: grid; grid-template-columns: 330px 1fr 150px; gap: 18px; font-size: 18px; color: #6e6168; padding-bottom: 8px; border-bottom: 2px solid #e3d9ce; }
+  .rates__n { font-variant-numeric: tabular-nums; font-size: 26px; font-weight: 600; }
+  .card[data-chart="gop-crossover"] h1, .card[data-chart="dem-breaks"] h1, .card[data-chart="senate-crossover"] h1 { font-size: 54px; }
+  .rates__unit { font-size: 21px; margin: 12px 0 0; }
+  .pairs { margin-top: 26px; border-top: 2px solid rgba(255,255,255,.35); padding-top: 18px; }
+  .pairs h2 { font-family: "Bricolage Grotesque", sans-serif; font-weight: 700; font-size: 28px; margin: 0 0 12px; color: #ffe587; }
+  .pairs__none { font-size: 25px; line-height: 1.4; margin: 0; }
+  .pair { display: inline-block; font-size: 25px; padding: 6px 16px; border-radius: 999px; background: rgba(255,255,255,.12); border: 1px solid rgba(255,255,255,.4); margin: 0 10px 10px 0; }
+  .dg__head { display: grid; grid-template-columns: 330px 1fr 150px; gap: 18px; font-size: 18px; font-weight: 600; padding-bottom: 8px; border-bottom: 2px solid #fff; }
   .dg__head span:last-child { text-align: right; }
-  .dg__row { display: grid; grid-template-columns: 330px 1fr 150px; gap: 18px; align-items: center; padding: 10px 0; border-bottom: 1px solid #e3d9ce; font-size: 26px; }
-  .dg__sen { background: #efe8e0; margin: 0 -14px; padding: 14px 14px; border-radius: 6px; }
+  .dg__row { display: grid; grid-template-columns: 330px 1fr 150px; gap: 18px; align-items: center; padding: 10px 0; border-bottom: 1px solid rgba(255,255,255,.25); font-size: 26px; }
+  .dg__sen { background: rgba(255,255,255,.12); margin: 0 -14px; padding: 14px 14px; border-radius: 6px; }
   .dg__name { line-height: 1.15; }
-  .dg__name small { display: block; font-size: 19px; color: #6e6168; }
-  .dg__bar { position: relative; height: 34px; background: #ece3d9; border-radius: 3px; }
+  .dg__name small { display: block; font-size: 19px; }
+  .dg__bar { position: relative; height: 34px; background: rgba(255,255,255,.1); border-radius: 3px; }
   .dg__bar span { display: block; height: 100%; border-radius: 3px; }
-  .dg__bar b { position: absolute; right: 10px; top: 3px; font-size: 22px; }
+  .dg__bar b { position: absolute; right: 10px; top: 3px; font-size: 22px; font-weight: 600; }
   .dg__rate { text-align: right; font-weight: 700; font-size: 30px; font-variant-numeric: tabular-nums; }
-  .card[data-chart^="delegation"] h1 { font-size: 40px; }
-  .pace { display: flex; align-items: flex-end; gap: 10px; height: 700px; border-bottom: 3px solid #1c1419; }
+  .card[data-chart^="delegation"] h1 { font-size: 46px; }
+  .pace { display: flex; align-items: flex-end; gap: 10px; height: 700px; border-bottom: 3px solid #fff; }
   .pace__col { flex: 1; text-align: center; font-size: 20px; }
   .pace__n { font-weight: 700; margin-bottom: 4px; min-height: 26px; }
   .pace__stack { display: flex; flex-direction: column; width: 100%; min-height: 1px; }
   .pace__stack span { display: block; width: 100%; }
   .pace__labels { display: flex; gap: 10px; margin: 8px 0 26px; }
-  .pace__labels span { flex: 1; text-align: center; font-size: 17px; color: #6e6168; line-height: 1.2; }
+  .pace__labels span { flex: 1; text-align: center; font-size: 17px; line-height: 1.2; }
   astro-dev-toolbar { display: none !important; }
   .nums { display: grid; grid-template-columns: 1fr 1fr; gap: 26px; margin-top: 10px; }
-  .nums div { background: #efe8e0; border: 1px solid #e3d9ce; border-radius: 14px; padding: 34px 30px; }
-  .nums b { display: block; font-family: "Unbounded", system-ui, sans-serif; font-weight: 600; font-size: 88px; line-height: 1.05; color: #6a1a49; }
-  .nums span { display: block; font-size: 27px; line-height: 1.35; color: #4a3f45; margin-top: 14px; }
+  .nums div { background: rgba(255,255,255,.1); border-radius: 14px; padding: 34px 30px; }
+  .nums b { display: block; font-family: "Bricolage Grotesque", sans-serif; font-weight: 700; font-size: 100px; line-height: 1.0; color: #ffe587; }
+  .nums span { display: block; font-size: 27px; line-height: 1.35; margin-top: 14px; }
 </style>
