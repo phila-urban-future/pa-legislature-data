@@ -214,12 +214,15 @@ def parse_memo(page: str, memo_id: str, chamber: str, session: str) -> dict:
     }
     mi = L.index("Memo", ci)
     sponsors = []
+    used_links: set = set()
     for i in range(ci + 1, mi):
         m = SEAT.match(L[i])
         if not m:
             continue
         bio = next((BIO.search(h) for at, h in p.links
-                    if BIO.search(h) and at <= i and at >= i - 3), None)
+                    if BIO.search(h) and at <= i and at >= i - 3 and BIO.search(h).group(2) not in used_links), None)
+        if bio:
+            used_links.add(bio.group(2))
         sponsors.append({
             "seq": len(sponsors),
             "role": "prime",
@@ -258,6 +261,40 @@ def member_ids_by_bio(members_ndjson: str | None = None) -> dict[str, str]:
     return out
 
 
+def _last(name: str) -> str:
+    return re.sub(r"[^a-z]", "", (name or "").split()[-1].lower()) if (name or "").split() else ""
+
+
+def member_index(members_ndjson: str | None = None) -> dict[str, dict]:
+    """member_id -> {"lasts": surnames it goes by, "seats": {(chamber, district)}}, for checking sponsor matches."""
+    if members_ndjson:
+        recs = [json.loads(line) for line in open(members_ndjson, encoding="utf-8")]
+    else:
+        recs = [tomllib.load(open(f, "rb")) for f in glob.glob(os.path.join(ROOT, "members", "*.toml"))]
+    out = {}
+    for m in recs:
+        lasts = {_last(m.get("full_name", ""))} | {_last(n) for n in m.get("palegis_names", [])}
+        seats = {(t["chamber"], str(t["district"])) for t in m.get("terms", []) if t.get("district")}
+        out[m["member_id"]] = {"lasts": lasts - {""}, "seats": seats}
+    return out
+
+
+def resolve_sponsor(s: dict, chamber: str, by_bio: dict, index: dict) -> str | None:
+    """member_id for one sponsor row, or None. A bio ID is only trusted when the member's surname
+    matches the name palegis printed; a row whose link was missing used to pick up the previous
+    sponsor's link, which put the wrong person on the memo. Falls back to surname plus seat."""
+    last = _last(s.get("palegis_name", ""))
+    mid = by_bio.get(s.get("palegis_bio_id", ""))
+    if mid and last in index.get(mid, {}).get("lasts", ()):
+        return mid
+    seat = (chamber, str(s.get("district", "")))
+    hits = [k for k, v in index.items() if last in v["lasts"] and seat in v["seats"]]
+    if len(hits) == 1:
+        return hits[0]
+    hits = [k for k, v in index.items() if last in v["lasts"]]
+    return hits[0] if len(hits) == 1 and hits[0] not in by_bio.values() else None
+
+
 def committed_records(session: str) -> dict[str, dict]:
     """The memos already in the sheet, memo_id -> record."""
     out = {}
@@ -279,6 +316,7 @@ def parse(args):
     meta_path = os.path.join(d, "fetched.json")
     meta = json.load(open(meta_path)) if os.path.exists(meta_path) else {}
     by_bio = member_ids_by_bio(args.members)
+    index = member_index(args.members)
     recs = committed_records(args.session)
     kept = len(recs)
     unresolved = set()
@@ -290,10 +328,12 @@ def parse(args):
             recs[memo_id] = parse_memo(fh.read(), memo_id, m["chamber"], args.session)
     for rec in recs.values():
         for s in rec["sponsors"]:
-            mid = by_bio.get(s.get("palegis_bio_id", ""))
+            mid = resolve_sponsor(s, rec["chamber"], by_bio, index)
             if mid:
                 s["member_id"] = mid
-            elif not s.get("member_id"):
+                s["palegis_bio_id"] = next((b for b, m in by_bio.items() if m == mid), s.get("palegis_bio_id"))
+            else:
+                s.pop("member_id", None); s.pop("palegis_bio_id", None)
                 unresolved.add((s.get("palegis_bio_id"), s["palegis_name"]))
         if rec["sponsors"][0].get("member_id"):
             rec["prime_sponsor"] = rec["sponsors"][0]["member_id"]
