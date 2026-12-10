@@ -1,9 +1,16 @@
 ---
 import SortableTables from "../components/SortableTables.astro";
-interface Props { title: string; description?: string }
-const { title, description } = Astro.props;
+interface Props { title: string; description?: string; image?: string }
+const { title, description, image } = Astro.props;
 const base = import.meta.env.BASE_URL.replace(/\/$/, "");
 const path = Astro.url.pathname.slice(base.length);
+// The preview image shown when a page is shared (public/og/, made by scripts/render_og.py), by section.
+const SECTION_IMAGE: Record<string, string> = {
+  memos: "memos", bills: "bills", issues: "bills", votes: "votes", members: "legislators", reps: "legislators",
+  districts: "legislators", leadership: "legislators", data: "data",
+};
+const ogImage = new URL(`${base}/og/${image ?? SECTION_IMAGE[path.split("/")[1]] ?? "default"}.png`, Astro.site ?? Astro.url).href;
+const pageTitle = `${title} \u00b7 Pennsylvania General Assembly record`;
 // [href, label, every path that lights it up]. The logo is the way back to the overview.
 const nav: [string, string, string[]][] = [
   ["/memos/", "Memos", ["/memos/"]],
@@ -27,8 +34,21 @@ const fonts = theme === "newsprint"
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>{title} · Pennsylvania General Assembly record</title>
+    <title>{pageTitle}</title>
     {description && <meta name="description" content={description} />}
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Pennsylvania General Assembly record" />
+    <meta property="og:title" content={pageTitle} />
+    {description && <meta property="og:description" content={description} />}
+    <meta property="og:url" content={Astro.url.href} />
+    <meta property="og:image" content={ogImage} />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Center for Philadelphia's Urban Future: Pennsylvania General Assembly record" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content={pageTitle} />
+    {description && <meta name="twitter:description" content={description} />}
+    <meta name="twitter:image" content={ogImage} />
     <link rel="icon" href={`${base}/favicon.svg`} type="image/svg+xml" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
