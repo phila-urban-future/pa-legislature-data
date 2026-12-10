@@ -1,0 +1,121 @@
+---
+import Layout from "../../layouts/Layout.astro";
+import BarChart from "../../components/BarChart.astro";
+import Signup from "../../components/Signup.astro";
+import { posts, weekday } from "../../lib/blog";
+import { fmtDate, memos as allMemos, sessionLabel } from "../../lib/data";
+import { COLORS, MIX_LEGEND, memoStats } from "../../lib/memostats";
+import { memoTopics } from "../../lib/topics";
+import { cap } from "../../lib/data";
+
+export function getStaticPaths() {
+  return posts().map((p) => ({ params: { date: p.date }, props: { post: p } }));
+}
+const { post } = Astro.props;
+const base = import.meta.env.BASE_URL.replace(/\/$/, "");
+const list = posts();
+const i = list.findIndex((p) => p.date === post.date);
+const newer = list[i - 1], older = list[i + 1];
+
+const day = post.memos;
+const S = await memoStats(day, base);
+// running totals through this day, for the pace chart
+const through = allMemos().filter((m) => m.session_year === day[0].session_year && m.circulated_date <= post.date);
+const T = await memoStats(through, base);
+const peak = Math.max(1, ...T.perDay.map((x) => x.house + x.senate));
+const topics = await memoTopics();
+const lead = (m: (typeof day)[number]) => m.sponsors.find((s) => s.seq === 0) ?? m.sponsors[0];
+
+// notable memos, grouped by issue; the biggest groups first
+const groups = new Map<string, { name: string; ms: typeof day }>();
+for (const m of day) {
+  const t = topics.get(m.memo_id);
+  if (!t || t.area === "ceremonial" || t.area === "other") continue;
+  const g = groups.get(t.area) ?? { name: t.areaName, ms: [] }; g.ms.push(m); groups.set(t.area, g);
+}
+const grouped = [...groups.values()].sort((a, b) => b.ms.length - a.ms.length).slice(0, 8);
+const topArea = S.areaRows[0]?.label;
+const title = `${day.length.toLocaleString()} new memos${topArea ? `, led by ${topArea.toLowerCase()}` : ""}`;
+const housingN = day.filter((m) => topics.get(m.memo_id)?.housing).length;
+const topPeople = S.topCirc.slice(0, 5);
+---
+<Layout title={`${weekday(post.date)}: ${title}`} description={`${day.length} co-sponsorship memos circulated in the Pennsylvania General Assembly on ${weekday(post.date)}: by issue, region and who is circulating them.`}>
+  {!post.approved && <p class="draft-banner"><b>Draft.</b> Not published. Approve it by adding <code>src/data/blog/{post.date}.toml</code>.</p>}
+  <p class="small muted"><a href={`${base}/blog/`}>Blog</a> · {weekday(post.date)}, {post.date.slice(0, 4)}</p>
+  <h1>{title}</h1>
+  {post.note && <p class="lede">{post.note}</p>}
+  <p>{S.nHouse.toLocaleString()} House and {S.nSenate.toLocaleString()} Senate co-sponsorship memos circulated on {weekday(post.date)}, from {S.nCirculating} members. {S.nBoth > 0 ? <>{S.nBoth} had both Democrats and Republicans on the same memo. </> : <>None had both parties on the same memo. </>}{S.revived > 0 && <>{S.revived} revive a bill from last session. </>}{housingN > 0 && <>{housingN} touch housing. </>}A memo is the earliest public sign of a bill.</p>
+
+  <div class="mstats__nums">
+    <div class="stat"><div class="stat__n">{day.length.toLocaleString()}</div><div class="stat__l">new memos today: {S.nHouse.toLocaleString()} House, {S.nSenate.toLocaleString()} Senate</div></div>
+    <div class="stat"><div class="stat__n">{S.nCirculating}</div><div class="stat__l">members circulating at least one</div></div>
+    <div class="stat"><div class="stat__n">{T.total.toLocaleString()}</div><div class="stat__l">memos so far in the {sessionLabel(day[0].session_year)} session</div></div>
+  </div>
+
+  {S.areaRows.length > 0 && <>
+    <h2>By issue</h2>
+    <p class="small muted">Subject areas are assigned by rules and are sometimes wrong. Bars show who is on the memo.</p>
+    <BarChart id="chart-issue" rows={S.areaRows} colors={COLORS} legend={MIX_LEGEND} />
+  </>}
+
+  {S.regionRows.length > 0 && <>
+    <h2>Where they&rsquo;re coming from</h2>
+    <p class="small muted">By the region of the member who circulated the memo.</p>
+    <BarChart id="chart-region" rows={S.regionRows} colors={COLORS} legend={MIX_LEGEND} />
+  </>}
+
+  <h2>Who is circulating the most today</h2>
+  <BarChart id="chart-circ" rows={topPeople.map((c) => ({ label: c.name, segs: [{ key: c.party, n: c.n }] }))} colors={COLORS} />
+
+  <h2>The session so far</h2>
+  <div class="pace" role="img" aria-label="Memos circulated per day">
+    {T.perDay.map((x) => (
+      <div class={`pace__col${x.d === post.date ? " pace__col--today" : ""}`} title={`${fmtDate(x.d)}: ${x.house} House, ${x.senate} Senate`}>
+        <div class="pace__n small">{x.house + x.senate}</div>
+        <div class="pace__stack" style={`height:${((x.house + x.senate) / peak) * 120}px`}>
+          <span style={`height:${(x.senate / (x.house + x.senate || 1)) * 100}%;background:${COLORS.senate}`}></span>
+          <span style={`height:${(x.house / (x.house + x.senate || 1)) * 100}%;background:${COLORS.house}`}></span>
+        </div>
+        <div class="pace__d small muted">{fmtDate(x.d).replace(/, \d{4}/, "")}</div>
+      </div>
+    ))}
+  </div>
+  <p class="bars__legend small"><span class="lg"><i style={`background:${COLORS.house}`}></i>House</span> <span class="lg"><i style={`background:${COLORS.senate}`}></i>Senate</span></p>
+
+  {grouped.length > 0 && <>
+    <h2>The memos</h2>
+    {grouped.map((g) => (
+      <section class="grp">
+        <h3>{g.name} <span class="muted small">{g.ms.length}</span></h3>
+        <ul>
+          {g.ms.slice(0, 5).map((m) => (
+            <li><a href={`${base}/memos/${m.session_year}/${m.memo_id}/`}>{m.title}</a> <span class="muted small">{lead(m)?.palegis_name}, {cap(m.chamber)}</span></li>
+          ))}
+        </ul>
+        {g.ms.length > 5 && <p class="small"><a href={`${base}/memos/?q=&topic=area:${[...groups.entries()].find(([, v]) => v === g)?.[0]}`}>and {g.ms.length - 5} more →</a></p>}
+      </section>
+    ))}
+  </>}
+
+  <p class="small"><a href={`${base}/memos/`}>Search every memo, with filters →</a></p>
+  <nav class="blog-nav small">
+    {older ? <a href={`${base}/blog/${older.date}/`}>← {weekday(older.date)}</a> : <span></span>}
+    {newer ? <a href={`${base}/blog/${newer.date}/`}>{weekday(newer.date)} →</a> : <span></span>}
+  </nav>
+  <Signup />
+</Layout>
+<style>
+  .draft-banner { background: #fff4d6; border: 1px solid #e6c766; padding: 8px 12px; border-radius: 6px; }
+  .mstats__nums { display: grid; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); gap: 10px; margin: 14px 0 4px; }
+  h2 { margin-top: 28px; }
+  .pace { display: flex; align-items: flex-end; gap: 6px; overflow-x: auto; padding: 4px 0 2px; }
+  .pace__col { flex: 1 0 34px; text-align: center; opacity: .55; }
+  .pace__col--today { opacity: 1; }
+  .pace__stack { display: flex; flex-direction: column; width: 100%; min-height: 1px; }
+  .pace__stack span { display: block; width: 100%; }
+  .pace__n { line-height: 1.6; }
+  .lg i { display: inline-block; width: 10px; height: 10px; border-radius: 2px; margin-right: 5px; }
+  .bars__legend { display: flex; gap: 16px; color: var(--muted); }
+  .grp ul { margin: 4px 0 6px; padding-left: 18px; }
+  .blog-nav { display: flex; justify-content: space-between; margin: 24px 0; }
+</style>
