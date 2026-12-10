@@ -154,7 +154,7 @@ const short = (d: string) => new Date(d + "T12:00:00Z").toLocaleDateString("en-U
           <p class="rates__unit">Share of party-split final-passage votes in 2025–26 where the member voted against their own party's majority: {deleg.decisions.senate} Senate votes, {deleg.decisions.house} House votes. Overlap is by area, on the 2022 maps.</p>
         </>}
         {chart === "numbers" && <div class="nums">
-          <div><b>{S.total.toLocaleString()}</b><span>co-sponsorship memos: {S.nHouse} House, {S.nSenate} Senate</span></div>
+          <div><b>{S.total.toLocaleString()}</b><span>co-sponsorship memos: {S.nHouse.toLocaleString()} House, {S.nSenate.toLocaleString()} Senate</span></div>
           <div><b>{S.nBoth}</b><span>with Democrats and Republicans on the same memo ({Math.round((S.nBoth / S.total) * 100)}%)</span></div>
           <div><b>{S.nCirculating}</b><span>members circulating at least one</span></div>
           <div><b>{S.revived}</b><span>revive a bill from last session</span></div>

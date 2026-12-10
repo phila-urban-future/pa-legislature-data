@@ -18,7 +18,7 @@ const circulatorsSize = S.nCirculating;
   <h2>What&rsquo;s being introduced so far</h2>
   <p class="small muted">From {total.toLocaleString()} co-sponsorship memos, {fmtDate(days[0])} to {fmtDate(days[days.length - 1])}. A memo is the earliest public sign of a bill. Bars are split by who is on the memo: Democrats only, both parties, or Republicans only.</p>
   <div class="mstats__nums">
-    <div class="stat"><div class="stat__n">{total.toLocaleString()}</div><div class="stat__l">memos: {memos.filter((m) => m.chamber === "house").length} House, {memos.filter((m) => m.chamber === "senate").length} Senate</div></div>
+    <div class="stat"><div class="stat__n">{total.toLocaleString()}</div><div class="stat__l">memos: {memos.filter((m) => m.chamber === "house").length.toLocaleString()} House, {memos.filter((m) => m.chamber === "senate").length.toLocaleString()} Senate</div></div>
     <div class="stat"><div class="stat__n">{nBoth}</div><div class="stat__l">with Democrats and Republicans on the same memo ({Math.round((nBoth / total) * 100)}%)</div></div>
     <div class="stat"><div class="stat__n">{circulatorsSize}</div><div class="stat__l">members circulating at least one</div></div>
     <div class="stat"><div class="stat__n">{revived}</div><div class="stat__l">revive a bill from last session</div></div>
