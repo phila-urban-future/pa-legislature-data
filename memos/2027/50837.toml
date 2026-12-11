@@ -1,0 +1,37 @@
+chamber = "house"
+circulated_date = "2026-12-10"
+circulated_to = "All House Members"
+circulated_utc = "2026-12-10T18:04:00Z"
+last_updated_utc = "2026-12-10T18:05:00Z"
+memo_id = "50837"
+prime_sponsor = "guzman"
+session_year = "2027"
+text = """
+Unexpected credit card surcharges at checkout can leave consumers paying fees they were never clearly informed about. These additional charges are often disclosed only at the final step of a purchase, giving customers little opportunity to make an informed decision.
+
+I will soon be introducing legislation to increase transparency in credit card transactions by requiring merchants to clearly disclose credit card surcharges before a transaction is completed.
+
+This legislation will:
+
+Require merchants to disclose any credit card surcharge before completing a transaction.
+
+Prohibit surcharges that exceed the actual cost to the merchant of processing the credit card payment.
+
+Grant enforcement authority to the Bureau of Consumer Protection in the Office of Attorney General.
+
+Direct any collected penalties to the General Fund.
+
+Why it matters:
+
+Consumers deserve to know the full cost of a purchase before they pay. This legislation establishes clear expectations for businesses, helps prevent unexpected fees, and promotes greater transparency in everyday transactions."""
+title = "Transparent Payment Fees Act (Former HB 1780)"
+url = "https://www.palegis.us/house/co-sponsorship/memo?memoID=50837"
+
+[[sponsors]]
+district = "127"
+member_id = "guzman"
+palegis_bio_id = "1908"
+palegis_name = "Manuel Guzman"
+party = "D"
+role = "prime"
+seq = 0

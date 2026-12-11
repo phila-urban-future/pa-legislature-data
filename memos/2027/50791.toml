@@ -1,0 +1,27 @@
+chamber = "house"
+circulated_date = "2026-12-10"
+circulated_to = "All House Members"
+circulated_utc = "2026-12-10T15:22:00Z"
+last_updated_utc = "2026-12-10T15:23:00Z"
+memo_id = "50791"
+prime_sponsor = "bernstine"
+session_year = "2027"
+text = """
+As we represent the hardworking citizens of our districts, we must ensure that their voice is able to be heard throughout our government. An active and vocal citizenry is vital to maintaining an effective government. Citizens in Pennsylvania have been at the forefront of driving positive change, both in state government, and for America as a whole.
+
+Unfortunately, the powerful voice of our citizenry is being drowned out by special interests. Moreover, these special interests often use the taxpayer's own money to lobby and fight against Pennsylvanians.
+
+That is why I will be introducing legislation to ban the use of taxpayer money to pay for lobbyists. Taxpayer funded lobbyists are an affront our rich heritage of citizen engagement and I look forward to working with you to restore the power of Pennsylvania's citizens.
+
+Thank you for your interest and support in this important piece of legislation."""
+title = "Taxpayer-funded Lobbyist Prohibition Act"
+url = "https://www.palegis.us/house/co-sponsorship/memo?memoID=50791"
+
+[[sponsors]]
+district = "8"
+member_id = "bernstine"
+palegis_bio_id = "1742"
+palegis_name = "Aaron Bernstine"
+party = "R"
+role = "prime"
+seq = 0

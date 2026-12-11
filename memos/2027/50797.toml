@@ -1,0 +1,33 @@
+chamber = "house"
+circulated_date = "2026-12-10"
+circulated_to = "All House Members"
+circulated_utc = "2026-12-10T16:02:00Z"
+memo_id = "50797"
+prime_sponsor = "solomon"
+session_year = "2027"
+text = """
+We believe that public money should be spent transparently. To help meet that goal, we are proposing that funds appropriated to members of the Pennsylvania House of Representatives for legislative expenses—money used for travel and lodging, administrative services, food and beverage, office rent, and more—be published on a publicly accessible website maintained by the Office of the Chief Clerk.
+
+Although monthly reports on House expense reimbursements are available through Right-to-Know requests, Pennsylvanians should have easier access to information about the funds allocated to their elected representatives. Pennsylvanians deserve to know how taxpayer dollars are allocated without having to navigate a complicated process to access that information.
+
+Please join us in supporting this measure to increase transparency and accountability among our elected government officials."""
+title = "Increasing Transparency Through Public Expense Records for Legislators"
+url = "https://www.palegis.us/house/co-sponsorship/memo?memoID=50797"
+
+[[sponsors]]
+district = "202"
+member_id = "solomon"
+palegis_bio_id = "1761"
+palegis_name = "Jared Solomon"
+party = "D"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+district = "181"
+member_id = "kenyatta"
+palegis_bio_id = "1860"
+palegis_name = "Malcolm Kenyatta"
+party = "D"
+role = "prime"
+seq = 1

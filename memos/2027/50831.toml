@@ -1,0 +1,35 @@
+chamber = "senate"
+circulated_date = "2026-12-10"
+circulated_to = "All Senate Members"
+circulated_utc = "2026-12-10T17:44:00Z"
+memo_id = "50831"
+prime_sponsor = "tartaglione"
+session_year = "2027"
+text = """
+In the near future, we intend to introduce legislation that would amend Pennsylvania’s Wage Payment and Collection Law to help enforce its provisions and improve employer adherence to the payment of employee wages. This bill was introduced as SB 341 in the 2025-26 session. Members who co-sponsored this legislation previously include Senators Kane, Fontana, Hughes, Street, Schwank, Haywood, and Costa.
+
+Wage theft is often discreet, systematic, and may go unnoticed by employees for significant periods of time. Furthermore, when employees become aware of underpayment, reclaiming what they are owed can be difficult. Reporting an employer for wage theft risks retaliation that can threaten hours and employment status and the process of filing a wage complaint can often lead to costly legal proceedings. Simultaneously, bad-faith employers have little incentive to pay the correct wages to their workers because the penalties for violating this law are outdated - lagging far behind other states who have accounted for inflation and wage growth - and therefore fail to deter initial or repeat offenses. Finally, the Department of Labor and Industry does not always have the capacity to proactively investigate employers, especially within high-violation industries, nor does it collect and report data on violations of the Wage Payment and Collection Law.
+
+Our legislation would update the Wage Payment and Collection Law and bring it into alignment with wage payment laws in other states by raising penalties for violators and repeat offenders. Under this legislation, retaliation against employees reporting violations by their employers would be punishable through substantial fines and employees would have the ability to collect damages for back-wages owed to them. To ensure sufficient funding for the increased enforcement and reporting duties that would become mandatory for the Department under these provisions, we also establish a Wage Enforcement Fund which would be subsidized through the penalties collected under this act.
+
+Please join us in co-sponsoring this legislation. It is imperative that we protect our workers from wage theft and support employers who play by the rules."""
+title = "Strengthening the Wage Payment and Collection Law"
+url = "https://www.palegis.us/senate/co-sponsorship/memo?memoID=50831"
+
+[[sponsors]]
+district = "2"
+member_id = "tartaglione"
+palegis_bio_id = "277"
+palegis_name = "Christine Tartaglione"
+party = "D"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+district = "15"
+member_id = "kim"
+palegis_bio_id = "1636"
+palegis_name = "Patty Kim"
+party = "D"
+role = "prime"
+seq = 1

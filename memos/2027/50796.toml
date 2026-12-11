@@ -1,0 +1,40 @@
+chamber = "house"
+circulated_date = "2026-12-10"
+circulated_to = "All House Members"
+circulated_utc = "2026-12-10T15:57:00Z"
+last_updated_utc = "2026-12-10T15:58:00Z"
+memo_id = "50796"
+prime_sponsor = "krajewski"
+session_year = "2027"
+text = """
+Going on strike is a fundamental, powerful and federally protected right of workers fighting for a fair contract, but it poses a serious financial challenge. While bosses are fully protected in hiring temporary replacement workers, Pennsylvania regulations specifically bar striking workers from collecting unemployment. This creates an uneven playing field during contract negotiations, as workers face the threat of economic insecurity and hardship if bargaining fails.
+
+I believe the right thing to do is to provide striking employees the same eligibility status as any other eligible unemployed person who meets all other requirements under our Unemployment Compensation Law. Our neighbors in New York and New Jersey have laws on their books that allow for this. Pennsylvania should follow suit.
+
+I plan on reintroducing former House Bill 145 which would amend Section 402 of the Unemployment Compensation Law to remove existing language that currently prohibits employees from collecting UC benefits if their unemployment is due to a stoppage of work that is a result of a labor dispute. Additionally, when these work stoppages do occur, unemployed persons will not be deemed to have “voluntarily left work”.
+
+For the last two sessions, this bill received bi-partisan support from my colleagues and passed the House of Representatives but was never considered by the Senate.
+
+Please join me in co-sponsoring this bi-partisan pro-worker bill.
+
+Co-sponsors of former House Bill 145: KRAJEWSKI, FIEDLER, RABB, WAXMAN, BRENNAN, GREEN, SANCHEZ, PROBST, McNEILL, GIRAL, D. WILLIAMS, PIELLI, KENYATTA, HILL-EVANS, SCHLOSSBERG, RIVERA, MAYES, O'MARA, KHAN, NEILSON AND CURRY"""
+title = "UC for Striking Workers"
+url = "https://www.palegis.us/house/co-sponsorship/memo?memoID=50796"
+
+[[sponsors]]
+district = "188"
+member_id = "krajewski"
+palegis_bio_id = "1918"
+palegis_name = "Rick Krajewski"
+party = "D"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+district = "184"
+member_id = "fiedler"
+palegis_bio_id = "1861"
+palegis_name = "Elizabeth Fiedler"
+party = "D"
+role = "prime"
+seq = 1

@@ -1,0 +1,37 @@
+chamber = "senate"
+circulated_date = "2026-12-10"
+circulated_to = "All Senate Members"
+circulated_utc = "2026-12-10T19:21:00Z"
+memo_id = "50849"
+prime_sponsor = "pisciottano"
+session_year = "2027"
+text = """
+In the near future, Sen. Hughes and I plan to reintroduce SB 1507 to prohibit companies from colluding through pricing algorithms, raising prices, and costing Pennsylvanians millions of dollars.
+
+As our world becomes more interconnected and complicated, the rise of algorithmic and artificial intelligence (AI) aided pricing structures have undoubtedly become more prevalent in the goods and services we use every day. The use of these algorithms has raised concerns of heightened prices, that hurt the Pennsylvania consumer. More specifically, these structures, while employed by firms within the same industry, produce collusive-like scenarios where consumers pay artificially high prices. Price collusion distorts the free market and has been illegal since the signing of the Sherman Antitrust Act in 1890. We need to update our laws to reflect the use of new technology in today’s marketplace.
+
+In an active case, Kalibrate allegedly used an algorithm to recommend gasoline prices, using nonpublic competitor data, across California. The complaint alleges that the algorithm raised the price of gasoline by 30 cents higher than the market would have set, with each cent costing consumers $134 million annually. Under this algorithm, consumers spend up to $144 extra yearly. Although this case is just in California, Kalibrate operates within every State, including Pennsylvania.
+
+This legislation creates a prohibition on the distribution and use of collusive algorithmic pricing structures within the same relevant markets in addition to the use of common AIs to set prices. This bill will allow for quicker and more accurate enforcement of Federal Antitrust Law, promoting a more competitive market and allowing for lower prices, benefiting Pennsylvanians.
+
+Previous cosponsors include: Sens. Haywood, Tartaglione, Costa, Kane, Kearney, and Cappelletti. We plan to coordinate companion legislation with Rep. Khan and Rep. Hayes in the House. We hope you will join us in cosponsoring this legislation."""
+title = "Algorithmic Price-Fixing Prevention"
+url = "https://www.palegis.us/senate/co-sponsorship/memo?memoID=50849"
+
+[[sponsors]]
+district = "45"
+member_id = "pisciottano"
+palegis_bio_id = "1900"
+palegis_name = "Nick Pisciottano"
+party = "D"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+district = "7"
+member_id = "hughes"
+palegis_bio_id = "152"
+palegis_name = "Vincent Hughes"
+party = "D"
+role = "prime"
+seq = 1

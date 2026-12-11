@@ -1,0 +1,33 @@
+chamber = "house"
+circulated_date = "2026-12-10"
+circulated_to = "All House Members"
+circulated_utc = "2026-12-10T14:42:00Z"
+memo_id = "50774"
+prime_sponsor = "kenyatta"
+session_year = "2027"
+text = """
+Our municipal workers provide invaluable services that maintain the health, safety, and quality of life in the communities across our state. Due to the nature of public service work, these employees face a heightened risk of assault while on the job. Under current law, certain public servants are covered by increased protections against assault, with assailants facing harsher penalties for assault on these individuals. However, many municipal workers are not covered by these enhanced protections.
+
+In the past, municipal workers who I have met with expressed a need for additional protections against assault. That is why we will be introducing legislation to add municipal employees to this group of protected individuals. This legislation will provide the workers who keep our communities running with the same safeguards against assault as other public servants in Pennsylvania.
+
+Please join us in cosponsoring this legislation to protect the safety of our dedicated municipal workers. Your consideration is greatly appreciated."""
+title = "Protections for Municipal Workers"
+url = "https://www.palegis.us/house/co-sponsorship/memo?memoID=50774"
+
+[[sponsors]]
+district = "181"
+member_id = "kenyatta"
+palegis_bio_id = "1860"
+palegis_name = "Malcolm Kenyatta"
+party = "D"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+district = "83"
+member_id = "flick"
+palegis_bio_id = "1954"
+palegis_name = "Jamie Flick"
+party = "R"
+role = "prime"
+seq = 1

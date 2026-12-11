@@ -1,0 +1,27 @@
+chamber = "senate"
+circulated_date = "2026-12-10"
+circulated_to = "All Senate Members"
+circulated_utc = "2026-12-10T21:39:00Z"
+last_updated_utc = "2026-12-10T21:58:00Z"
+memo_id = "50868"
+prime_sponsor = "comitta"
+session_year = "2027"
+text = """
+In the near future, I plan on introducing a resolution designating January 2027 as "School Directors Recognition Month" in Pennsylvania.
+
+School board directors volunteer their time and effort to ensure our public schools are governed well, for the benefit of students and the whole community. PA has approximately 4500 school directors serving 500 public school districts. 41% of school directors attended the schools in the district where they serve, while 94% of school directors have children who attend school in their district.
+
+The school director's position is not an easy one, they are key decision-makers on issues such as school safety and security, budgeting, policy, hiring, and textbooks. They also identify school funding issues, charter schools, and teacher/substitute shortages as top concerns for public schools.
+
+I hope you will join me in co-sponsoring this resolution."""
+title = 'January 2027 as "School Directors Recognition Month"'
+url = "https://www.palegis.us/senate/co-sponsorship/memo?memoID=50868"
+
+[[sponsors]]
+district = "19"
+member_id = "comitta"
+palegis_bio_id = "1790"
+palegis_name = "Carolyn Comitta"
+party = "D"
+role = "prime"
+seq = 0

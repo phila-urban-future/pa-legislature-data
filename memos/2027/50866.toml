@@ -1,0 +1,51 @@
+chamber = "house"
+circulated_date = "2026-12-10"
+circulated_to = "All House Members"
+circulated_utc = "2026-12-10T21:26:00Z"
+memo_id = "50866"
+prime_sponsor = "twardzik"
+session_year = "2027"
+text = """
+In the near future, we will be re-introducing legislation to provide the Department of Health with more oversight when determining whether a physician should be included in the registry of physicians that are authorized to certify individuals for medical marijuana use in this Commonwealth.
+
+Two articles published in August 2024
+
+[1]
+
+and December 2024
+
+[2]
+
+highlighted some of the deficiencies in the state’s Medical Marijuana Act regarding the Department of Health’s oversight of the physician registry, including a finding that a small number of physicians approved one-third of all medical marijuana certifications in Pennsylvania in a single year. Under that Act, the Department must determine that the physician is, by training or experience, qualified to treat a serious medical condition and that the physician has successfully completed a four-hour training course. As part of its review, the Department receives information from the Department of State whether the physician has a valid, unexpired, unrevoked and unsuspended Pennsylvania license to practice medicine and whether the physician is subject to discipline. As such, the Department lacks clear statutory authority to place conditions on a physician for inclusion in the registry. Further, there is a lack of clear statutory authority regarding when the Department may deny an application for inclusion in the registry for prior conduct.
+
+This legislation is not meant to make it more difficult for physicians to be included in the registry, but rather to give the Department more oversight to protect the health and safety of the patients enrolled in the program. Our bill will strengthen the program and ensure that the Department continues to provide needed oversight of the medical marijuana program.
+
+Please join us in co-sponsoring this important piece of legislation.
+
+[1]
+
+https://www.spotlightpa.org/news/2024/08/medical-marijuana-card-doctor-misconduct/
+
+[2]
+
+https://www.spotlightpa.org/news/2024/12/pennsylvania-medical-marijuana-top-doctor-certification/"""
+title = "Medical Marijuana Physician Registry Program_ DOH Oversight"
+url = "https://www.palegis.us/house/co-sponsorship/memo?memoID=50866"
+
+[[sponsors]]
+district = "123"
+member_id = "twardzik"
+palegis_bio_id = "1906"
+palegis_name = "Tim Twardzik"
+party = "R"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+district = "107"
+member_id = "stehr"
+palegis_bio_id = "1961"
+palegis_name = "Joanne Stehr"
+party = "R"
+role = "prime"
+seq = 1

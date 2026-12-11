@@ -1,0 +1,36 @@
+chamber = "house"
+circulated_date = "2026-12-10"
+circulated_to = "All House Members"
+circulated_utc = "2026-12-10T16:32:00Z"
+last_updated_utc = "2026-12-10T16:33:00Z"
+memo_id = "50803"
+prime_sponsor = "hill_evans"
+session_year = "2027"
+text = """
+Emergency Medical Services (EMS) are on the front lines of crisis response, often risking their own safety, delivering lifesaving care around the clock. Doctors, nurses, paramedics, EMTs, firefighters, police, 911 dispatchers, and other first responders serve their communities by helping neighbors in their time of need.
+
+Today’s EMS clinicians bring advanced skills and innovative tools to these moments. Evolving models of care, such as prehospital ultrasound, early stroke recognition, and whole blood transfusion, serve patients across the country, from all walks of life. These advancements are creating a measurable difference well before a patient reaches the hospital.
+
+To honor these courageous professionals, we will be introducing a resolution designating May 16-22, 2027, as “Emergency Medical Services Week” in Pennsylvania. Let us recognize the heroes behind the patch and reaffirm our commitment, as partners and communities, to “Improving Outcomes, Together.”
+
+Please join us in recognizing the strength, dedication, and sacrifice of our EMS workers by co-sponsoring this resolution."""
+title = 'Designating the week of May 16-22, 2027, as "Emergency Medical Services (EMS) Week" in Pennsylvania'
+url = "https://www.palegis.us/house/co-sponsorship/memo?memoID=50803"
+
+[[sponsors]]
+district = "95"
+member_id = "hill_evans"
+palegis_bio_id = "1749"
+palegis_name = "Carol Hill-Evans"
+party = "D"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+district = "71"
+member_id = "rigby"
+palegis_bio_id = "1836"
+palegis_name = "Jim Rigby"
+party = "R"
+role = "prime"
+seq = 1

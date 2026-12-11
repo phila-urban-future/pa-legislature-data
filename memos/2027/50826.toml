@@ -1,0 +1,43 @@
+chamber = "senate"
+circulated_date = "2026-12-10"
+circulated_to = "All Senate Members"
+circulated_utc = "2026-12-10T17:17:00Z"
+memo_id = "50826"
+prime_sponsor = "miller_nick"
+session_year = "2027"
+text = """
+In the near future, we plan to reintroduce legislation that would require insurance coverage in Pennsylvania for standard fertility preservation services for cancer patients who must undergo medically necessary treatment that results in infertility. Last session, this bill was introduced as SB 1315 which was amended and passed unanimously from the Senate Banking and Insurance Committee.
+
+More than 90,000 Pennsylvanians are
+
+diagnosed
+
+with cancer each year - nearly 4,000 of whom are young adults. Thankfully, survival rates are on the rise, yet the lifesaving treatments required, including chemotherapy, radiation, and surgery, carry a high likelihood of permanent infertility.
+
+For patients of reproductive age, fertility preservation may be medically recommended prior to treatment. However, these services can be prohibitively expensive and are inconsistently covered by insurers, leaving many with a nearly impossible choice between the treatment they need to survive and preserving their ability to have children.
+
+That is why we will introduce legislation to give more patients access to the option of fertility preservation before treatment begins. This legislation will provide more patients with access to fertility preservation options prior to beginning treatment. 23 states have already taken this important step to expand insurance coverage for oncofertility benefits: California, Colorado, Connecticut, Delaware, Florida, Georgia, Hawaii, Illinois, Kentucky, Louisiana, Maine, Maryland, Massachusetts, Montana, Nevada, New Hampshire, New Jersey, New York, Oklahoma, Rhode Island, Texas, Utah, Virginia, and District of Columbia.
+
+Fertility preservation offers hope to individuals who wish to build a family in the future, and it is especially life-changing for those who have just received a cancer diagnosis. Both men and women may experience infertility as a result of treatment, but surviving cancer should not mean losing the opportunity to start or grow a family.
+
+Prior cosponsors include: Bartolotta, Boscola, Brooks, Collett, Costa, Culver, Farry, Haywood, Kane, Kim, Malone, Pisciottano, Schwank, Vogel and J. Ward. We respectfully ask you to join in lending your name to this legislation to expand access to fertility preservation services to cancer patients in Pennsylvania."""
+title = "Protecting Parenthood After Cancer – Coverage for Fertility Preservation"
+url = "https://www.palegis.us/senate/co-sponsorship/memo?memoID=50826"
+
+[[sponsors]]
+district = "14"
+member_id = "miller_nick"
+palegis_bio_id = "2009"
+palegis_name = "Nick Miller"
+party = "D"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+district = "39"
+member_id = "ward_kim"
+palegis_bio_id = "1188"
+palegis_name = "Kim Ward"
+party = "R"
+role = "prime"
+seq = 1

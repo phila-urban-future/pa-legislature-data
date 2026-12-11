@@ -1,0 +1,63 @@
+chamber = "senate"
+circulated_date = "2026-12-10"
+circulated_to = "All Senate Members"
+circulated_utc = "2026-12-10T15:04:00Z"
+memo_id = "50781"
+prime_sponsor = "kearney"
+session_year = "2027"
+text = """
+In light of the 2025 bankruptcy and closure of Crozer Health, formerly Delaware County’s main health system, we will soon introduce legislation to provide critical guardrails on healthcare mergers and other major financial transactions. Crozer’s demise is sadly only a representative case of consolidation and corporate abuse of a critical industry, often perpetrated by private equity firms, and it is time for the state to enact the lessons learned by this and other tragedies.
+
+Healthcare consolidation and closures are occurring at alarming rates in Pennsylvania. Consolidation is contributing to healthcare deserts across the Commonwealth and affecting quality of life as communities are left without reasonable access to healthcare services.
+
+In recent years, private equity firms employing leveraged buyout strategies have increasingly entered and grown in the US healthcare sector, growing from 325 private equity acquisitions in 2010 to over 1,400 in 2021, and over 2,000 in 2024 and 2025. An increasing share of Pennsylvania’s healthcare providers have been rolled up by private equity firms that promise to maintain services, jobs, and keep the doors open. However, oftentimes private equity firms employ financial strategies and deals that undercut operations, short- and long-term feasibility, affordability, and access to healthcare in the communities they serve.
+
+This issue is affecting rural, urban, and suburban communities throughout the country. Many states are creating laws to address the risks to their healthcare systems, and Pennsylvania must not be left behind.
+
+As legislators, we must ensure that we are protecting the sustainability and affordability of the state’s healthcare market. Our legislation proposes a process for evaluating large financial transactions involving healthcare entities and allowing for intervention when they pose a threat to public’s access to care.
+
+The Attorney General’s office has limited authority to review healthcare mergers and is missing many of the tools necessary to effectively oversee ill-fated mergers and financial transactions that undermine the sustainability of healthcare institutions’ operations and patient access to quality care. Without needed state statutes to protect the interests of patients in Pennsylvania, our state is fighting with one hand tied behind its back to combat predatory mergers and anticompetitive business practices in healthcare.
+
+Our legislation will provide the Attorney General with the necessary authority to evaluate for-profit healthcare mergers, roll ups, and large financial transactions and allow for intervention when they pose a threat to the public interest in healthcare access, affordability, and fair competition.
+
+This framework allows for evaluating deals on a case-by-case basis to determine what is in the best interest of patients, communities, and their right to accessible and affordable healthcare. It provides transparency and accountability for all taxpayers whose dollars fund the American healthcare system.
+
+Please join us in creating a better policy to protect Pennsylvania’s health systems and access to healthcare for all Pennsylvanians."""
+title = "For Profit Healthcare Reform: Protecting Pennsylvania Healthcare from Corporate Abuse"
+url = "https://www.palegis.us/senate/co-sponsorship/memo?memoID=50781"
+
+[[sponsors]]
+district = "26"
+member_id = "kearney"
+palegis_bio_id = "1800"
+palegis_name = "Timothy Kearney"
+party = "D"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+district = "9"
+member_id = "kane"
+palegis_bio_id = "1925"
+palegis_name = "John Kane"
+party = "D"
+role = "prime"
+seq = 1
+
+[[sponsors]]
+district = "17"
+member_id = "cappelletti"
+palegis_bio_id = "1923"
+palegis_name = "Amanda Cappelletti"
+party = "D"
+role = "prime"
+seq = 2
+
+[[sponsors]]
+district = "8"
+member_id = "williams_anthony"
+palegis_bio_id = "153"
+palegis_name = "Anthony Williams"
+party = "D"
+role = "prime"
+seq = 3

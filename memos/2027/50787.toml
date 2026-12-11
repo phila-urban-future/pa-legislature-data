@@ -1,0 +1,33 @@
+chamber = "house"
+circulated_date = "2026-12-10"
+circulated_to = "All House Members"
+circulated_utc = "2026-12-10T15:08:00Z"
+memo_id = "50787"
+prime_sponsor = "davidson"
+session_year = "2027"
+text = """
+Automated License Plate Reader (ALPR) systems present a serious threat to the rights and privacy of American drivers. ALPR technology is used by law enforcement agencies throughout the country, resulting in many drivers, especially those in more populated areas, being under near constant surveillance without their knowledge or consent. Civil rights groups have raised awareness of the issue of law enforcement agencies using ALPR information in an abusive or discriminatory manner. This past May, a Texas sheriff used ALPR information to track the license plate of a woman who the sheriff suspected of having a self-managed abortion. This is an invasion of a person’s privacy and Pennsylvania systems should not be used to assist in these questionable investigations.
+
+In order to protect the privacy of individuals who travel within our Commonwealth, I plan to introduce legislation which would prohibit law enforcement agencies from sharing ALPR information with any federal, state, local or out-of-state agency for the purpose of investigating or enforcing a law that denies or interferes with a person’s right to obtain healthcare services.
+
+Please join me in co-sponsoring this important legislation. As public officials, we must safeguard the rights and privacy of all residents of Pennsylvania, as well as those who travel through our state."""
+title = "Safeguarding Privacy on Pennsylvania Roads"
+url = "https://www.palegis.us/house/co-sponsorship/memo?memoID=50787"
+
+[[sponsors]]
+district = "103"
+member_id = "davidson"
+palegis_bio_id = "2031"
+palegis_name = "Nathan Davidson"
+party = "D"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+district = "88"
+member_id = "agerton"
+palegis_bio_id = "2071"
+palegis_name = "Sara Agerton"
+party = "D"
+role = "prime"
+seq = 1

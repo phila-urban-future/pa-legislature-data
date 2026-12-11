@@ -1,0 +1,44 @@
+chamber = "house"
+circulated_date = "2026-12-10"
+circulated_to = "All House Members"
+circulated_utc = "2026-12-10T15:08:00Z"
+memo_id = "50785"
+prime_sponsor = "davidson"
+session_year = "2027"
+text = """
+When domestic violence survivors are given a Protection from Abuse Order (PFA) or accept a PFA agreement, many believe the pain and fear of living with abuse are over. However, this is not always the case. Our current laws allow repeat PFA offenders to continue to contact, harass, and abuse their victims with only minimal repercussions, forcing survivors to face their abuser again and again. It is obvious that this blatant injustice cannot continue to stand.
+
+For this reason, we will be introducing a package of two bills that would strengthen enforcement for PFA violations. The first bill would create a scale for repeated violations of a PFA to ensure repeat violations are appropriately punished. The second bill would raise the grading for an offense committed while in violation of a PFA by one degree up to and including a third-degree felony.
+
+This bill creates a grading scale for repeat PFA violations and requires the arresting police officer or sheriff to report an arrest for indirect criminal contempt of a PFA to the National Crime Information Center and the Commonwealth Law Enforcement Assistance Network within 24 hours of the arrest.
+
+We have waited far too long to address the injustice of repeat PFA violators. With this legislation, we can hold accountable those who continue to disrespect our laws and prey upon the people they have hurt. Please join us in supporting this commonsense legislation to further protect our domestic abuse survivors."""
+title = "Repeated Violations of Protection From Abuse Orders and Agreements"
+url = "https://www.palegis.us/house/co-sponsorship/memo?memoID=50785"
+
+[[sponsors]]
+district = "103"
+member_id = "davidson"
+palegis_bio_id = "2031"
+palegis_name = "Nathan Davidson"
+party = "D"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+district = "20"
+member_id = "kinkead"
+palegis_bio_id = "1896"
+palegis_name = "Emily Kinkead"
+party = "D"
+role = "prime"
+seq = 1
+
+[[sponsors]]
+district = "105"
+member_id = "fleming"
+palegis_bio_id = "1960"
+palegis_name = "Justin Fleming"
+party = "D"
+role = "prime"
+seq = 2

@@ -1,0 +1,36 @@
+chamber = "senate"
+circulated_date = "2026-12-10"
+circulated_to = "All Senate Members"
+circulated_utc = "2026-12-10T19:26:00Z"
+last_updated_utc = "2026-12-10T19:27:00Z"
+memo_id = "50852"
+prime_sponsor = "pisciottano"
+session_year = "2027"
+text = """
+Shared equity agreements allow homeowners to receive a lump sum of money by selling a percentage of their home equity. These agreements neither accrue interest nor have principal payments and therefore are not regulated as mortgages. Instead, the issuing entities receive a percentage of the home’s future value, unless the homeowner buys back their share of the home. These contracts can be complex, often require large balloon payments at the end of the contract term, and may impose limits on renovations, renting the property, or obtaining additional financing. Currently, there are no statutes in the Commonwealth that regulate shared equity agreements.
+
+As products tied to the sale of home equity continue to expand, it is essential that our laws keep pace. As such, we will soon reintroduce SB1402, a Senate companion to a bipartisan bill to be introduced in the House by Representatives Bloam, Venkat, Powell, and Twardzik. Our legislation creates a new chapter under Title 7 (Banks and Banking) to establish licensing requirements and regulatory standards for shared equity providers and agreements.
+
+The companion legislation (HB 2120) passed the House by a vote of 190-11 last session. Previous Senate cosponsors include: Sens. Fontana, Haywood, Costa, Collett, Schwank, Malone, and Kearney.
+
+Please join us in co-sponsoring this important legislation to provide Pennsylvanians with the protection and transparency they deserve when considering selling equity in what is commonly their most valuable financial asset, their home."""
+title = "Protections for Homeowners Entering Shared Equity Agreements"
+url = "https://www.palegis.us/senate/co-sponsorship/memo?memoID=50852"
+
+[[sponsors]]
+district = "45"
+member_id = "pisciottano"
+palegis_bio_id = "1900"
+palegis_name = "Nick Pisciottano"
+party = "D"
+role = "prime"
+seq = 0
+
+[[sponsors]]
+district = "1"
+member_id = "saval"
+palegis_bio_id = "1921"
+palegis_name = "Nikil Saval"
+party = "D"
+role = "prime"
+seq = 1
