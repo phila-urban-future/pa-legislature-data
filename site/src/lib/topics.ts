@@ -9,7 +9,7 @@ export const HOUSING: Record<string, string> = {
   subsidy: "Subsidy", financing: "Financing", property_tax: "Property tax",
 };
 export const URBANISM: Record<string, string> = {
-  transit: "Transit", street_safety: "Street safety", roads_pricing_ev: "Roads, pricing and EVs", land_use_local: "Land use and local",
+  housing_supply: "Housing supply", transit: "Transit", street_safety: "Street safety", roads_pricing_ev: "Roads, pricing and EVs", land_use_local: "Land use and local",
 };
 
 const FEED = process.env.MEMO_TOPICS_FEED

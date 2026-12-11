@@ -49,14 +49,15 @@ const hasTopics = topics.size > 0;
     <p class="small muted" id="mcount"></p>
     <div class="table-scroll">
       <table class="list" id="memos">
-        <thead><tr><th>Circulated</th><th>Memo</th><th>By</th><th>Chamber</th></tr></thead>
+        <thead><tr><th>Circulated</th><th>Memo</th><th>Circulated by</th><th>Chamber</th></tr></thead>
         <tbody>
           {list.map((m) => { const lead = m.sponsors[0]; const more = m.sponsors.length - 1; return (
             <tr data-chamber={m.chamber} data-party={lead?.party ?? ""} data-mix={mix(m)} data-date={m.circulated_date} data-topics={tagsOf(m.memo_id)} data-text={`${m.title} ${m.sponsors.map(name).join(" ")} ${m.text.slice(0, 600)}`.toLowerCase()}>
               <td style="white-space:nowrap">{fmtDate(m.circulated_date)}</td>
               <td><a href={`${base}/memos/${m.session_year}/${m.memo_id}/`}><b>{m.title}</b></a>{m.introduced_as && <span class="chip tone-active" style="margin-left:6px">Introduced</span>}
-                {(() => { const t = topicOf(m.memo_id); return t && (t.housing || t.urb) ? <div class="mtags">{t.housing && <button type="button" class="mtag mtag--h" data-topic={`housing:${t.housing}`}>Housing: {HOUSING[t.housing]?.split(":")[0]}</button>}{t.urb && <button type="button" class="mtag mtag--u" data-topic={`urbanism:${t.urb}`}>Urbanism: {URBANISM[t.urb] ?? t.urb}</button>}</div> : null; })()}</td>
-              <td>{lead && <><button type="button" class="msp" data-sponsor={name(lead)}>{name(lead)}</button> <span class={`party-${lead.party}`}>{lead.party}</span></>}{more > 0 && <span class="muted small"> +{more}</span>}</td>
+                {(() => { const t = topicOf(m.memo_id); if (!t) return null; const area = t.area !== "other" && t.area !== "ceremonial" ? <button type="button" class="mtag" data-topic={`area:${t.area}`}>{t.areaName}</button> : null;
+                  return (t.housing || t.urb || area) ? <div class="mtags">{t.housing && <button type="button" class="mtag mtag--h" data-topic={`housing:${t.housing}`}>Housing: {HOUSING[t.housing]?.split(":")[0]}</button>}{t.urb && <button type="button" class="mtag mtag--u" data-topic={`urbanism:${t.urb}`}>Urbanism: {URBANISM[t.urb] ?? t.urb}</button>}{!t.housing && !t.urb && area}</div> : null; })()}</td>
+              <td>{lead && <><button type="button" class="msp" data-sponsor={name(lead)}>{name(lead)}</button> <span class={`party-${lead.party}`}>{lead.party}</span></>}<div class="signers small">{m.sponsors.length === 1 ? "1 signer" : `${m.sponsors.length} signers`}{mix(m) === "both" ? <span class="chip chip--both" title="Signed by both Democrats and Republicans">D+R</span> : m.sponsors.length > 1 ? <span class="muted"> · {mix(m)} only</span> : null}</div></td>
               <td>{cap(m.chamber)}</td>
             </tr>); })}
         </tbody>
@@ -112,6 +113,8 @@ const hasTopics = topics.size > 0;
   .mtags { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 4px; }
   .mtag { all: unset; cursor: pointer; font-size: 0.72rem; padding: 1px 8px; border-radius: 999px; background: var(--panel); color: var(--muted); border: 1px solid var(--line); }
   .mtag:hover { border-color: var(--accent); color: var(--accent); }
+  .signers { margin-top: 2px; color: var(--muted); }
+  .chip--both { margin-left: 6px; padding: 0 7px; background: #FFE587; border-color: #DAB51A; color: #000; font-size: 0.7rem; }
   .mtag--h { color: #1f5f45; } .mtag--u { color: #1e4a7a; }
   .filters select { padding: 6px; font: inherit; border: 1px solid var(--line); border-radius: 6px; background: var(--card); }
 </style>
