@@ -7,6 +7,14 @@ import { fmtDate, memos as allMemos, sessionLabel } from "../../lib/data";
 import { COLORS, MIX_LEGEND, memoStats } from "../../lib/memostats";
 import { memoTopics } from "../../lib/topics";
 import { cap } from "../../lib/data";
+import { existsSync, readdirSync } from "node:fs";
+import { join } from "node:path";
+
+// Share cards for the day: PNGs in public/blog/<date>/ are shown with a download link (file name decides the label and order).
+const CARD_LABELS: [string, string][] = [
+  ["subjects", "All memos by subject"], ["housing", "Housing memos"], ["transport", "Transit, roads and EVs"], ["streets-land-use", "Streets, housing supply and land use"],
+  ["energy-bills", "Energy bills and utilities"], ["energy-supply", "Energy supply and power"], ["data-centers", "Data centers"], ["ai", "Artificial intelligence"], ["property-tax", "Property taxes"],
+];
 
 export function getStaticPaths() {
   return posts().map((p) => ({ params: { date: p.date }, props: { post: p } }));
@@ -38,6 +46,9 @@ const topArea = S.areaRows[0]?.label;
 const title = `${day.length.toLocaleString()} new memos${topArea ? `, led by ${topArea.toLowerCase()}` : ""}`;
 const housingN = day.filter((m) => topics.get(m.memo_id)?.housing).length;
 const topPeople = S.topCirc.slice(0, 5);
+const cardDir = join(process.cwd(), "public", "blog", post.date);
+const have = existsSync(cardDir) ? new Set(readdirSync(cardDir)) : new Set<string>();
+const cards = CARD_LABELS.filter(([k]) => have.has(`${k}.png`)).map(([k, label]) => ({ src: `${base}/blog/${post.date}/${k}.png`, label }));
 ---
 <Layout title={`${weekday(post.date)}: ${title}`} description={`${day.length} co-sponsorship memos circulated in the Pennsylvania General Assembly on ${weekday(post.date)}: by issue, region and who is circulating them.`}>
   {!post.approved && <p class="draft-banner"><b>Draft.</b> Not published. Approve it by adding <code>src/data/blog/{post.date}.toml</code>.</p>}
@@ -51,6 +62,19 @@ const topPeople = S.topCirc.slice(0, 5);
     <div class="stat"><div class="stat__n">{S.nCirculating}</div><div class="stat__l">members circulating at least one</div></div>
     <div class="stat"><div class="stat__n">{T.total.toLocaleString()}</div><div class="stat__l">memos so far in the {sessionLabel(day[0].session_year)} session</div></div>
   </div>
+
+  {cards.length > 0 && <>
+    <h2>Graphics for sharing</h2>
+    <p class="small muted">Made from the memo record. Free to post with credit to CPUF; each image links to the full-size file.</p>
+    <div class="cards">
+      {cards.map((c) => (
+        <figure class="card">
+          <a href={c.src} download><img src={c.src} alt={`${c.label}: co-sponsorship memos through ${weekday(post.date)}`} loading="lazy" width="540" height="675" /></a>
+          <figcaption class="small"><b>{c.label}</b> · <a href={c.src} download>Download</a></figcaption>
+        </figure>
+      ))}
+    </div>
+  </>}
 
   {S.areaRows.length > 0 && <>
     <h2>By issue</h2>
@@ -117,5 +141,9 @@ const topPeople = S.topCirc.slice(0, 5);
   .lg i { display: inline-block; width: 10px; height: 10px; border-radius: 2px; margin-right: 5px; }
   .bars__legend { display: flex; gap: 16px; color: var(--muted); }
   .grp ul { margin: 4px 0 6px; padding-left: 18px; }
+  .cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); gap: 14px; margin: 10px 0; }
+  .card { margin: 0; }
+  .card img { width: 100%; height: auto; border: 1px solid var(--line); border-radius: 4px; display: block; }
+  .card figcaption { margin-top: 4px; }
   .blog-nav { display: flex; justify-content: space-between; margin: 24px 0; }
 </style>
