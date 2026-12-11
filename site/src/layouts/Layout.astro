@@ -6,7 +6,7 @@ const base = import.meta.env.BASE_URL.replace(/\/$/, "");
 const path = Astro.url.pathname.slice(base.length);
 // The preview image shown when a page is shared (public/og/, made by scripts/render_og.py), by section.
 const SECTION_IMAGE: Record<string, string> = {
-  memos: "memos", bills: "bills", issues: "bills", votes: "votes", members: "legislators", reps: "legislators",
+  memos: "memos", blog: "memos", bills: "bills", issues: "bills", votes: "votes", members: "legislators", reps: "legislators",
   districts: "legislators", leadership: "legislators", data: "data",
 };
 const ogImage = new URL(`${base}/og/${image ?? SECTION_IMAGE[path.split("/")[1]] ?? "default"}.png`, Astro.site ?? Astro.url).href;
@@ -14,6 +14,7 @@ const pageTitle = `${title} \u00b7 Pennsylvania General Assembly record`;
 // [href, label, every path that lights it up]. The logo is the way back to the overview.
 const nav: [string, string, string[]][] = [
   ["/memos/", "Memos", ["/memos/"]],
+  ["/blog/", "Blog", ["/blog/"]],
   ["/bills/", "Bills", ["/bills/", "/issues/"]],
   ["/votes/", "Votes", ["/votes/"]],
   ["/reps/", "Legislators", ["/reps/", "/members/", "/districts/"]],
